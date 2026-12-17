@@ -1,0 +1,51 @@
+# Vidya Open: make a release with the zip of everything. Started by hand only (Actions tab, "release", "Run workflow").
+# Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
+name: release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Every file matches SHA256SUMS.txt before anything is released
+        run: python verify.py
+      - name: Build the zip
+        id: zip
+        run: |
+          set -eu
+          VERSION=$(python -c "import re;print(re.search(r'__version__\s*=\s*\"([^\"]+)\"', open('vidya/__init__.py').read()).group(1))")
+          ZIP="vidya-open-${VERSION}.zip"
+          python scripts/make_release_zip.py "$RUNNER_TEMP/$ZIP" | tee "$RUNNER_TEMP/$ZIP.sha256"
+          test -f "docs/release_notes/v${VERSION}.md"
+          {
+            cat "docs/release_notes/v${VERSION}.md"
+            echo
+            echo '```'
+            cat "$RUNNER_TEMP/$ZIP.sha256"
+            echo '```'
+            echo "Merkle root of the files inside: \`$(cat MERKLE_ROOT.txt)\`"
+            echo
+            echo "Made from commit \`${GITHUB_SHA}\`."
+          } > "$RUNNER_TEMP/notes.md"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "zip=$RUNNER_TEMP/$ZIP" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/$ZIP.sha256" >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${{ steps.zip.outputs.version }}" \
+            --target "$GITHUB_SHA" \
+            --title "Vidya Open ${{ steps.zip.outputs.version }} (first public release)" \
+            --notes-file "$RUNNER_TEMP/notes.md" \
+            "${{ steps.zip.outputs.zip }}" "${{ steps.zip.outputs.zip }}.sha256"

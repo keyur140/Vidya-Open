@@ -11,7 +11,8 @@
 | What | Value |
 |---|---|
 | Registration | not yet (only the author can register; planned by 26 December 2026) |
-| OSF project | link added here when the release files are on OSF |
+| OSF project | none: on 17 December 2026 OSF did not allow a new project to be created, so the files are attached to the registration itself |
+| Registration draft | prepared on 17 December 2026 with the OSF Preregistration form, private until the author registers it |
 | Plan | `preregistration/osf_preregistration.md` (draft v0.1) and `reports/Preregistration.pdf` |
 | Release archived with it | `vidya-open-0.1.0.zip`, with `SHA256SUMS.txt` and `MERKLE_ROOT.txt` inside; the zip's own SHA-256 is given on the GitHub release page and on OSF |
 | Translation results archived with it | `BENCHMARKS.md`, `runs/benchmarks/translation_audits.json`, every audit's sample, key and grades (`runs/translate/audit/`, `runs/ui_translate/audit/`), failed audits included |
@@ -20,7 +21,7 @@
 
 ## Steps
 
-1. Done, 17 December 2026: first public release on GitHub (https://github.com/keyur140/Vidya-Open) with the release zip.
-2. The same zip and the plan are uploaded to the OSF project, and each uploaded file is checked against its SHA-256.
+1. Done, 17 December 2026: the repository is public on GitHub (https://github.com/keyur140/Vidya-Open). The release zip is published there by the `release` workflow, which the author starts.
+2. The same zip, the plan, the benchmarks and the checksum files are attached to the OSF registration draft, and each uploaded file is checked against its SHA-256.
 3. The author registers the plan on OSF (this locks it). Only the author can do this step.
 4. The OSF registration link and date are written here and in `preregistration/osf_preregistration.md`; then the confirmatory studies are run once.

@@ -246,6 +246,8 @@ Author's go on 17 Dec 2026 to publish on GitHub and OSF. Nothing was public befo
 - Chart fix: the right half of `reports/figures/languages.png` (interface texts per language) was empty, because it still counted the first-draft sources, which are all 0 now that every text is reviewed. It now shows reviewed-and-rewritten and reviewed-and-confirmed texts from `app/data/ui/` (`vidya/impact_charts.py`); the PDFs that use it were rebuilt (issue 26).
 - Wiki: 11 pages in `wiki/` (home, getting started, languages, how translation works, benchmarks, infrastructure, reproduce and verify, known issues, preregistration, licence, questions and answers); `.github/workflows/wiki.yml` copies them to the GitHub wiki.
 - `INFRASTRUCTURE.md` said the files are "signed"; they carry SHA-256 fingerprints and are not signed yet, so the word was corrected.
+- Release: `scripts/make_release_zip.py` makes `vidya-open-0.1.0.zip` from the tracked files in a fixed order with one fixed date, so the same commit gives the same zip; `.github/workflows/release.yml` (started by hand) verifies the files, builds the zip and publishes the release with its SHA-256; notes in `docs/release_notes/v0.1.0.md`.
+- OSF: a new OSF project could not be created on 17 Dec 2026, so the files are attached to the registration draft itself (`OSF_REGISTRATION.md`).
 - Checks before publishing: pytest 112 passed; `verify.py` VERIFIED after the checksum list was rewritten; the app was tested as served from a sub-folder (as on GitHub Pages): it loads, a lesson opens, the Gujarati interface works, 0 failed requests.
 - Not done, on purpose: the release is not signed (the signing key is the author's step, issue 24); the OSF registration, which freezes the plan, is the author's step.
 
