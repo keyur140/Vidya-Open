@@ -7,15 +7,15 @@ All the heavy work is done once, before release: translating, checking, and pack
 
 | Stage | Where it runs | Measured |
 |---|---|---|
-| Build, once per release | One ordinary computer, CPU only (this run: 4 cores, 15 GB memory, no GPU), with open models run locally: NLLB-200 distilled 600M (678 MB), LaBSE (1.8 GB), an NLI model (38 MB) | Final pass for 16 languages: 0.6 to 11.8 minutes per language, 80.5 minutes in all |
+| Build, once per release | One ordinary computer, CPU only (this run: 4 cores, 15.7 GiB memory, no GPU), with open models run locally: NLLB-200 distilled 600M (651 MB), LaBSE (1.9 GB), a DeBERTa-v3-base NLI model (369 MB) and all-MiniLM-L6-v2 (91 MB) | Final pass for 16 languages: 0.6 to 11.8 minutes per language, 80.5 minutes in all |
 | Review, once per change | Hosted AI (Claude) as reviewer and as blind graders | 136 blind audits, 60 failed and fixed; AI-graded only |
 | Learning, every day | The learner's own browser, offline | 0 requests to other hosts; tampered pack refused |
 
 ![Minutes of the final translation pass per language](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f13_build_minutes.png)
 
 ## The app on the device
-- Size: 143 MB with all 358 lesson packs.
-- First visit: 274,722 bytes; first screen 5,050 ms and a lesson 183 ms on a simulated low-cost phone.
+- Size: 137.4 MB with all 358 lesson packs.
+- First visit: 274,722 bytes transferred; first screen 5,050 ms and a lesson 183 ms on a simulated low-cost phone.
 - Optional, experimental AI tutor: off by default. If switched on, it downloads a small open model once (SmolLM2-1.7B) and runs it on the device (needs WebGPU). It is not covered by the automated tests.
 
 ![Megabytes a learner downloads](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/reports/figures/download.png)

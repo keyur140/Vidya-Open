@@ -16,7 +16,7 @@ the finished app does not.
 
 | Stage | Where it runs | What it uses | Measured |
 |---|---|---|---|
-| 1. Build (once per release) | One ordinary computer, CPU only (this run: 4 cores, 15 GB memory, no GPU) | Open models run locally: NLLB-200 distilled 600M (CTranslate2 int8, 678 MB, SHA-256 in `data/_cache/mt/model.sha256`), LaBSE sentence check (1.8 GB), NLI DeBERTa-v3 check (38 MB); rule checks, release gate, 3-source fact check, second maths solver | Final pass for 16 languages: 0.6 to 11.8 minutes per language, 80.5 minutes in all, two languages at a time (`runs/translate/manifests/*-pass44.json`); each 6,379 of 6,379 sentences ready |
+| 1. Build (once per release) | One ordinary computer, CPU only (this run: 4 cores, 15.7 GiB memory, no GPU) | Open models run locally: NLLB-200 distilled 600M (CTranslate2 int8, 651 MB), LaBSE sentence check (1.9 GB), DeBERTa-v3-base NLI meaning check (369 MB) and, for interface drafts, all-MiniLM-L6-v2 (91 MB); the SHA-256 of each model file is in `REPRODUCE.md`; rule checks, release gate, 3-source fact check, second maths solver | Final pass for 16 languages: 0.6 to 11.8 minutes per language, 80.5 minutes in all, two languages at a time (`runs/translate/manifests/*-pass44.json`); each 6,379 of 6,379 sentences ready |
 | 1b. Review (once per change) | Hosted AI (Claude), as reviewer and as blind graders | Every lesson sentence and interface string reviewed; 136 blind audits, 60 failed and fixed (`BENCHMARKS.md`) | AI-graded only (🟡); no native-speaker check yet |
 | 2. Learning (every day) | The learner's own browser, offline | Pre-built packs, local search, exact maths, encrypted local storage | 0 requests to other hosts (B1); tampered pack refused (B2); unchanged pack verified (B3); learner name not stored readably (B4) (`runs/benchmarks/privacy_integrity.json`) |
 
@@ -25,8 +25,8 @@ the finished app does not.
 ![Megabytes a learner downloads](reports/figures/download.png)
 
 ## The app on the device
-- Size: 143 MB with all 358 lesson packs (110 MB packs, 33 MB code and interface); 161 lessons in each of 16 languages plus 10,286 lessons in the 70 base packs.
-- First visit: 274,722 bytes; first screen 5,050 ms, lesson 183 ms on a simulated low-cost phone (CPU 6 times slower, slow network) (`runs/perf/current.json`).
+- Size: 137.4 MB (137,366,832 bytes in 4,317 files) with all 358 lesson packs (113.6 MB packs, 23.7 MB everything else); 161 lessons in each of 16 languages plus 10,286 lessons in the 70 base packs.
+- First visit: 274,722 bytes transferred; first screen 5,050 ms, lesson 183 ms on a simulated low-cost phone (CPU 6 times slower, slow network) (`runs/perf/current.json`). The part of the app kept for offline use from the start is 3.8 MB (54 files listed in `app/version.json`); every other pack is fetched only when the learner opens it.
 - Screens: 100 phone-to-desktop screens checked, 0 with sideways scroll, 0 buttons under 40 px (`runs/responsive/results.json`); 44 screens, 0 accessibility violations (axe-core 4.14.0).
 - Every file has a SHA-256 in `SHA256SUMS.txt`; the Merkle root in `MERKLE_ROOT.txt`; `python verify.py` re-checks them and rebuilds the maths pack byte for byte.
 - Optional, experimental AI tutor: off by default; if switched on it downloads a small open model once (SmolLM2-1.7B) and runs it on the device (needs WebGPU). Not covered by the automated tests.

@@ -24,7 +24,7 @@ python scripts/benchmarks_table.py            # rewrites BENCHMARKS.md from the 
 The same three steps run on GitHub on every push: [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml).
 
 ## Rebuild
-[REPRODUCE.md](https://github.com/keyur140/Vidya-Open/blob/main/REPRODUCE.md) gives the full steps, the model fingerprints and the order of the runs. The translation models (about 2.7 GB) are not in the repository; they are downloaded by the build and checked against the fingerprints in that file.
+[REPRODUCE.md](https://github.com/keyur140/Vidya-Open/blob/main/REPRODUCE.md) gives the full steps, the model fingerprints and the order of the runs. The four models of the translation step (about 3.0 GB) are not in the repository. One is converted by hand and three are downloaded on first use; their fingerprints are listed in that file so that you can compare them yourself.
 
 ## Not in place yet
 The release is not signed with a key. Creating the signing key is the author's own step ([ISSUES.md](https://github.com/keyur140/Vidya-Open/blob/main/ISSUES.md), issue 24). Until then, trust rests on the fingerprints and on the public history of this repository.
