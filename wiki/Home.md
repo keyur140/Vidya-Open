@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/mascot.png" alt="Vidi the owl, the mascot of Vidya Open" width="150"></p>
 
-![version](https://img.shields.io/badge/version-0.1.0-blue) ![code](https://img.shields.io/badge/code-AGPL--3.0--only-green) ![lessons](https://img.shields.io/badge/lessons-CC%20BY--SA%204.0-green) ![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational) ![audits](https://img.shields.io/badge/blind%20audits-136%20(60%20failed%2C%20all%20listed)-orange) ![offline](https://img.shields.io/badge/works-offline-purple)
+![version](https://img.shields.io/badge/version-0.1.0-blue) ![code](https://img.shields.io/badge/code-AGPL--3.0--only%20or%20commercial%20(dual%20licence)-green) ![lessons](https://img.shields.io/badge/lessons-CC%20BY--SA%204.0-green) ![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational) ![audits](https://img.shields.io/badge/blind%20audits-136%20(60%20failed%2C%20all%20listed)-orange) ![offline](https://img.shields.io/badge/works-offline-purple)
 
 Free, offline learning app with lessons in English and 16 more languages. It runs in a web browser, needs no account, and works without internet after the first visit.
 
@@ -11,7 +11,7 @@ Free, offline learning app with lessons in English and 16 more languages. It run
 - **Every benchmark and audit, failed ones included:** [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md)
 - **What went wrong and what was done:** [ISSUES.md](https://github.com/keyur140/Vidya-Open/blob/main/ISSUES.md)
 
-**Author:** KEYUR SHAILESHKUMAR PATEL, ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X). MSc Artificial Intelligence student, Brunel University London; KP26 Research Lab, London. Contact: kp26.research.lab@gmail.com
+**Author (sole author):** KEYUR SHAILESHKUMAR PATEL, ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X). MSc Artificial Intelligence student, Brunel University London; KP26 Research Lab, London. Contact: kp26.research.lab@gmail.com
 *Conducted independently; not an official Brunel University London project.*
 
 ## In easy words

@@ -21,7 +21,7 @@ AUTHOR = {
     "note": "Conducted independently; not an official Brunel University London project.",
 }
 
-# Placeholder slots for the three colleagues (filled in AUTHORS.md / CITATION.cff later).
-CONTRIBUTORS_PENDING = 3
+# Sole author; there are no co-authors.
+CONTRIBUTORS_PENDING = 0
 
 MASTER_SEED = 20261111

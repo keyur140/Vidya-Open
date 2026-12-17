@@ -43,7 +43,7 @@ Laws change. The dates and rules below were checked against public sources on 12
 | Parents, guardians and teachers | Decide for children; may see progress data |
 | Speakers of low-resource languages | Get weaker machine translation, so risk getting worse lessons |
 | Publishers whose pages are read for fact-checking | Have rights over their text and their servers |
-| Future contributors, reviewers and co-authors | Need fair credit and clear rules |
+| Future contributors and reviewers | Need fair credit and clear rules |
 | Other researchers | Rely on the results being honest and repeatable |
 
 ## 3. Risk register
@@ -83,7 +83,7 @@ Likelihood and impact are judged Low, Medium or High **after** the safeguards li
 | Can a learner delete their data? | Yes: Settings has "Delete all learners and progress", and clearing the browser's site data does the same. Nothing exists elsewhere | ✅ · ⚠️ add deleting one learner without deleting the others |
 | Shared family or school devices | Profiles on one device can be opened by anyone who has the device, unless safety mode with a PIN is on | ⚠️ say this clearly in the first-run screen |
 
-**UK law note.** UK data-protection law (UK GDPR and the Data Protection Act 2018) was amended by the Data (Use and Access) Act 2025. Since 5 February 2026, online services likely to be used by children must take "children's higher protection matters" into account when designing the service. A separate code of practice for education technology has been promised. Vidya Open's "collect nothing" design is the strongest answer to both, but the team should read the edtech code when it is published. ⚠️
+**UK law note.** UK data-protection law (UK GDPR and the Data Protection Act 2018) was amended by the Data (Use and Access) Act 2025. Since 5 February 2026, online services likely to be used by children must take "children's higher protection matters" into account when designing the service. A separate code of practice for education technology has been promised. Vidya Open's "collect nothing" design is the strongest answer to both, but the author should read the edtech code when it is published. ⚠️
 
 ## 5. Children: the UK Children's Code, standard by standard
 
@@ -127,7 +127,7 @@ The Children's Code (Age Appropriate Design Code) has 15 standards. It applies t
 **EU AI Act.**
 - **Transparency (Article 50)** has applied since 2 August 2026. People must be told when they are interacting with an AI system, and AI-generated content must be marked. The app labels AI tutor answers and machine translations. ✅
 - **High-risk education uses (Annex III).** AI used to decide admission, evaluate learning outcomes, assess the right level of education, or monitor tests is high-risk. These duties now apply from 2 December 2027 (moved from 2 August 2026 by the Digital Omnibus, Regulation (EU) 2026/1744). Vidya Open keeps AI **out** of all four uses. ℹ️
-- **Standing rule for the team:** if an AI model is ever allowed to mark, place, certify or monitor learners, stop and do a full high-risk review first. ⚠️
+- **Standing rule:** if an AI model is ever allowed to mark, place, certify or monitor learners, stop and do a full high-risk review first. ⚠️
 - **Roles.** The project builds on open models made by others and offers a free, open-source tool. Whether that makes the project a "provider" or "deployer" under the Act depends on facts a lawyer should assess. ⚠️
 
 **Children and generative AI.** International guidance (for example UNESCO's 2023 guidance on generative AI in education) advises caution with young children and a minimum age of 13 for independent use. In line with that:
@@ -204,7 +204,7 @@ The calculator disguise exists for learners whose education is forbidden or dang
 - **Reproducibility.** Fixed random seed, SHA-256 for every file, a Merkle root for each release, run manifests, and a one-command rebuild. ✅
 - **Honest record.** Every change made after seeing results is logged with the reason (DECISIONS.md), including our own mistakes. ✅
 - **AI assistance.** The software, lesson drafts and documents were prepared with the help of an AI assistant (Claude, by Anthropic), under the author's direction. The author set the goals, made the decisions recorded in DECISIONS.md, and is responsible for the work. AI tools are not authors. ⚠️ Keep this statement, or the venue's own wording, in any paper or preregistration.
-- **Authorship.** Lead author first; others by recorded contribution (AUTHORS.md, GOVERNANCE.md). ✅
+- **Authorship.** One author, the sole copyright holder; no co-authors. Later contributors are thanked, with their role recorded (AUTHORS.md, GOVERNANCE.md). ✅
 - **Conflicts of interest.** None declared: no funding, no payments, no commercial partner. ⚠️ Update this if that changes.
 - **Any future study with real learners,** above all children, needs ethics approval, informed consent from parents or guardians, the child's own agreement, safeguarding, and a data-protection plan **before** it starts. ⚠️
 
@@ -213,7 +213,7 @@ The calculator disguise exists for learners whose education is forbidden or dang
 - **Languages.** 16 languages are translated. Every lesson sentence was reviewed by an AI reviewer, and each language passed blind AI audits with 0 serious errors (136 audits, 60 of them failed and were fixed; BENCHMARKS.md, 17 December 2026). A lesson is shown in a language only if every one of its sentences passed the checks; otherwise the learner sees the clean English lesson, labelled (decision A4, 21 November 2026). Today all 161 lessons are shown in each of the 16 languages. ⚠️ No native speaker has checked any language yet; the word choices to check first are listed per language in `review/native/`.
 - **The app's own buttons and menus are translated into the same 16 languages** (added 12 November 2026). The shortest button words come from a word list drafted by an AI assistant; longer text is machine-translated with the same checks as lessons; texts the open model could not translate safely were drafted by an AI assistant and kept only if they passed the same automatic checks (D49, 21 November 2026; labelled `ai-draft`); anything that still fails stays in English. Counted words follow each language's plural rules (D50). Right-to-left languages mirror the whole page. ✅ Every interface text was then reviewed by an AI reviewer and blind-audited (D61); 1,575 to 1,580 of 1,580 are translated per language. ⚠️ None of it has been checked by a native speaker yet.
 - **Design and culture.** The look is inspired by the colours of ancient Indian places of learning (indigo, saffron, terracotta, sandalwood, teal) and simple geometric patterns. It deliberately uses **no religious symbols**, so that it belongs to learners of every faith and does not mark a learner's device with any religion. ✅
-- **Screens.** One layout adapts to phones, tablets, laptops and desktops, in light and dark; an automatic test checks five screen sizes on every build. ✅ · Reported by the team: a co-author tested v0.1 and a v0.2 build on a laptop, and the project lead ran it from Netlify successfully. ⚠️ Phones and tablets are still only emulated; try real devices and other browsers before launch.
+- **Screens.** One layout adapts to phones, tablets, laptops and desktops, in light and dark; an automatic test checks five screen sizes on every build. ✅ · Reported by the author: v0.1 and a v0.2 build were tested on a laptop, and the author ran it from Netlify successfully. ⚠️ Phones and tablets are still only emulated; try real devices and other browsers before launch.
 - **Accessibility.** An automated WCAG 2.1 A/AA audit of 11 screens finds 0 violations. Read-aloud, large text, high contrast, reduced motion and keyboard use are supported. ✅ Automated tools find only part of the problems. ⚠️ Test with blind, deaf, dyslexic and motor-impaired learners.
 - **Devices.** The app is a web app that works offline on low-cost phones; the optional AI tutor needs a stronger device and is never required. ✅
 - **Cost.** Free, with no in-app purchases and no data used after install. ✅

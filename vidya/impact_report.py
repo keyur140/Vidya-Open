@@ -174,7 +174,7 @@ def build(out=ROOT / "reports" / "impact_report.pdf", personal: bool = True):
         "<b>Not the first offline learning app.</b> Others exist, such as Kolibri and Kiwix. Saying otherwise would hurt your credibility.",
         "<b>What can be new:</b> (1) an open, reproducible count of free, openly licensed education across <b>every field × every level × every living "
         "language</b>; (2) an offline learning app whose tutor must <b>prove every sentence</b> with a word-for-word quote, tested with planted errors. "
-        "Before writing 'first' in a paper, the team must do a proper literature search. If that search finds no earlier work of this full scope, you can say so then.",
+        "Before writing 'first' in a paper, the author must do a proper literature search. If that search finds no earlier work of this full scope, you can say so then.",
     ])
     sec7 += [P("<b>Is this genius?</b>", "p"),
           P("'Genius' is not a label that serious researchers give themselves, and reviewers distrust it. What people respect is this: work that is "

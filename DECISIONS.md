@@ -16,7 +16,7 @@ All of these happened **before** the OSF preregistration was frozen, during deve
 |---|---|---|---|---|
 | D1 | 2026-11-11 | The verifier wrongly blocked 16 of 128 genuine one-sentence quotes such as "38 + 25 = ?" and "Division undoes multiplication.", because the rule needed at least 4 *words* and maths symbols do not count as words. | R2 now accepts a quote of 4+ words **or** one complete sentence of the source. A 3-word fragment that is not a full sentence is still blocked. | Genuine-sentence acceptance: 87.5% → 100%. |
 | D2 | 2026-11-11 | 33 of 159 planted "number swap" errors got through. Example: changing the 2 in "2 + 3" to 3 passed, because 3 already appeared elsewhere in the quote. | R3 now counts numbers. Each number in the learner-facing sentence must appear in the quote **at least as many times**. | Number-swap detection: 79.2% → 100%. |
-| D3 | 2026-11-11 | Free-text "chat" lines with no digits could carry false claims. 312 of 315 planted false chat claims passed (99% leak). | R5 now allows only a fixed list of approved encouragement phrases (`CHAT_PHRASES`, 17 phrases). Anything factual must be a quoted fact line. | Chat-claim detection: 1.0% → 100%. Trade-off: the tutor's small talk is less free. This can be switched back if the team prefers; it would then be reported as a known leak. |
+| D3 | 2026-11-11 | Free-text "chat" lines with no digits could carry false claims. 312 of 315 planted false chat claims passed (99% leak). | R5 now allows only a fixed list of approved encouragement phrases (`CHAT_PHRASES`, 17 phrases). Anything factual must be a quoted fact line. | Chat-claim detection: 1.0% → 100%. Trade-off: the tutor's small talk is less free. This can be switched back if the author prefers; it would then be reported as a known leak. |
 | D4 | 2026-11-11 | The JavaScript/Python parity test found that the app's stop-word list was built wrongly, because of operator precedence in `("…" + "…".split(" "))`. The app and the research code disagreed on 1 of 600 cases. | Fixed the JS bracket. The parity test now runs on every build. | Parity: 599/600 → 600/600. |
 
 Rule for the future: once the preregistration is frozen on OSF, any change like these must be logged here **and** in `deviations.json`, and reported in the paper as a deviation.
@@ -230,10 +230,10 @@ languages; the per-language pass rates are reported and low-resource languages n
 - **Limits:** screen sizes are emulated in one browser engine; real devices and other browsers still need a hand check. Very old
   browsers and basic feature phones are not supported.
 
-## Real-device testing reported by the team (2026-11-12)
+## Real-device testing reported by the author (2026-11-12)
 
-- A co-author tested the earliest version (v0.1) and a v0.2 build on a laptop. The project lead deployed the app to Netlify (a public
-  web host) and reported that it worked. These are reported by the team, not recorded by the automatic test suite.
+- The earliest version (v0.1) and a v0.2 build were tested on a laptop. The author deployed the app to Netlify (a public
+  web host) and reported that it worked. These are reported by the author, not recorded by the automatic test suite. (Wording corrected on 17 Dec 2026: the project has one author and no co-authors.)
 - Not yet tried on real phones or tablets; those sizes are only checked by emulation (tests/e2e/responsive.py).
 
 ## Decision D21 (project lead, 2026-11-12): one lesson standard, and many more publishers

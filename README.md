@@ -1,7 +1,7 @@
 # Vidya Open 📚
 
 [![version](https://img.shields.io/badge/version-0.1.0-blue)](CHANGES.md)
-[![licence: AGPL-3.0](https://img.shields.io/badge/code-AGPL--3.0--only-green)](LICENSE)
+[![licence: AGPL-3.0-only or commercial](https://img.shields.io/badge/code-AGPL--3.0--only%20or%20commercial%20(dual%20licence)-green)](LICENSE)
 [![content: CC BY-SA 4.0](https://img.shields.io/badge/lessons-CC%20BY--SA%204.0-green)](LICENSE-CONTENT.md)
 [![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational)](BENCHMARKS.md)
 [![audits](https://img.shields.io/badge/blind%20audits-136%20(60%20failed%2C%20all%20listed)-orange)](BENCHMARKS.md)
@@ -12,9 +12,9 @@
 
 **Free, offline, verified education for every human.** Any age, any subject, any language. No internet needed after download, no cost, no account, and learners' data never leaves their device.
 
-**Lead author:** KEYUR SHAILESHKUMAR PATEL · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
+**Author:** KEYUR SHAILESHKUMAR PATEL · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
 MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK · KP26 Research Lab, London, UK · Contact: kp26.research.lab@gmail.com
-*Conducted independently; not an official Brunel University London project.* Co-authors: see [AUTHORS.md](AUTHORS.md).
+*Conducted independently; not an official Brunel University London project.* Sole author; see [AUTHORS.md](AUTHORS.md).
 
 
 <!-- PLAIN:START -->
@@ -310,9 +310,9 @@ Improvement happens in three checkable ways.
 7. Get lessons reviewed by external teachers (teacher review mode is built, D34), and replicate results independently.
 8. More curricula as country views (India, the USA, Singapore, France), compared by the D48 rule; the source list is shown to the author before any crawling (D37, D45).
 
-## Team
+## Author
 
-Vidya Open is a team project: the lead author plus three co-authors (slots reserved). See [AUTHORS.md](AUTHORS.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md).
+Vidya Open has one author, KEYUR SHAILESHKUMAR PATEL, who is the sole copyright holder. There are no co-authors. Changes from others are welcome and are thanked as contributions. See [AUTHORS.md](AUTHORS.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md).
 
 ## Impact, in detail
 
@@ -341,9 +341,9 @@ Machine-readable metadata: [CITATION.cff](CITATION.cff). An OSF DOI will be adde
 
 ## Licences
 
-Code: GNU AGPL-3.0-only ([LICENSE](LICENSE)). Lesson content written for Vidya Open: CC BY-SA 4.0 ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)). Material from others keeps its own licence (Oak National Academy: Open Government Licence v3.0; NLLB-200 machine translations: CC BY-NC 4.0; others as listed in `data/catalog/catalog.yaml`).
+Code: dual licence. Either GNU AGPL-3.0-only ([LICENSE](LICENSE)), or a separate paid commercial licence from the author ([COMMERCIAL.md](COMMERCIAL.md)). Lesson content written for Vidya Open: CC BY-SA 4.0 ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)). Material from others keeps its own licence (Oak National Academy: Open Government Licence v3.0; NLLB-200 machine translations: CC BY-NC 4.0; others as listed in `data/catalog/catalog.yaml`).
 
-Other option for the code: a separate paid commercial licence from the author ([COMMERCIAL.md](COMMERCIAL.md)). Ownership and third-party notices: [NOTICE.md](NOTICE.md). How to rebuild and check everything: [REPRODUCE.md](REPRODUCE.md).
+Ownership (one author, sole copyright holder) and third-party notices: [NOTICE.md](NOTICE.md). How to rebuild and check everything: [REPRODUCE.md](REPRODUCE.md).
 
 **Ethical Charter** ([ETHICAL_CHARTER.md](ETHICAL_CHARTER.md)): made for learning, never against learners. No tracking, no adverts, no charge to learn, no fact without its source; never for surveillance of learners, weapons, policing, deception or gatekeeping. The charter is the condition for using the *name* Vidya Open; it is not an extra condition added to the AGPL.
 

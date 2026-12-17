@@ -23,7 +23,7 @@ reported separately.
 We also lock away true claims, so we can show the checker does not simply say "no" to everything. And when two countries teach
 the same topic, we keep both lessons, show what is the same and what differs, and never quietly drop or merge anything.
 
-Co-authors: three slots reserved; to be added before freezing, with CRediT roles (see AUTHORS.md).
+Sole author. There are no co-authors (see AUTHORS.md).
 
 **Human participants:** none. All studies are computational. No personal data is collected; the app stores learner data only on learners' own devices, and none of it is used in this research.
 

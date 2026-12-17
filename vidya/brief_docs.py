@@ -56,7 +56,7 @@ S = {"h1": sty("h1", fontName="DVB", fontSize=20, leading=25, textColor=C["blue"
      "bul": sty("bul", leftIndent=12, bulletIndent=2, spaceAfter=2)}
 AUTHOR = ("<b>KEYUR SHAILESHKUMAR PATEL</b> · ORCID 0009-0008-5261-043X<br/>MSc Artificial Intelligence student, Department of "
           "Computer Science, Brunel University London, UK · KP26 Research Lab, London, UK<br/><i>Conducted independently; not an official "
-          "Brunel University London project.</i> Co-authors: three places reserved.")
+          "Brunel University London project.</i> Sole author.")
 
 
 def P(t, s="p"):
@@ -294,7 +294,7 @@ def roadmap():
     _ok = json.loads((ROOT / "runs/oak/courses.json").read_text(encoding="utf-8")) if (ROOT / "runs/oak/courses.json").exists() else {}
     _n = sum(len(json.loads(f.read_text(encoding="utf-8"))["skills"]) for f in (ROOT / "packs").glob("*-en.json")) + sum(v["lessons"] for v in _ok.values())
     steps = [("Now", f"{_n:,} lessons,\n17 languages", C["green"]), ("Next", "Expert and native-\nspeaker review", C["teal"]),
-             ("Then", "OSF freeze, add\nco-authors", C["blue"]), ("Grow", "Supervised\nevaluation", C["purple"]),
+             ("Then", "OSF freeze,\nconfirmatory runs", C["blue"]), ("Grow", "Supervised\nevaluation", C["purple"]),
              ("Reach", "200 languages\nand more", C["orange"])]
     w = W / len(steps)
     d.add(Line(8, 24 * mm, W - 8, 24 * mm, strokeColor=colors.HexColor("#c9d2e3"), strokeWidth=4))
@@ -407,9 +407,9 @@ def project_brief(out=ROOT / "reports" / "Project_Brief.pdf"):
     st += [Spacer(1, 2 * mm), box([P("<b>Honest limits.</b> Most subjects have only starter lessons, and most non-maths lessons stay hidden until their facts are confirmed. "
                                      "Translations of lessons and of the interface are machine-made, then reviewed and blind-audited by an AI, and not yet checked by native speakers. No real learners have been studied, "
                                      "and there is no outside teacher review yet. The Atlas and AI-model studies still need to run. Nothing is peer-reviewed or replicated yet. Vidya Open does not replace schools or certificates.", "card")], "red")]
-    st += section("7 · Team and how to cite", "navy" if False else "blue")
-    st += [P("Collaborative project: lead author plus three co-authors (places reserved), ordered by contribution (CRediT)."),
-           box([P("PATEL, K. S., [co-authors] (2026). <i>Vidya Open: Free, Offline, Verified Education for Every Human</i> (Version 0.1.0). "
+    st += section("7 · Author and how to cite", "navy" if False else "blue")
+    st += [P("One author, the sole copyright holder. There are no co-authors."),
+           box([P("PATEL, K. S. (2026). <i>Vidya Open: Free, Offline, Verified Education for Every Human</i> (Version 0.1.0). "
                   "ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.", "card")], "blue"),
            Spacer(1, 3 * mm),
            P("Sources: UNESCO, <i>More children out of school for the 7th year in a row, up to 273 million</i> (25 Mar 2026), "

@@ -6,24 +6,23 @@
 ## In plain words
 
 This page says who decides what. The project lead (KEYUR SHAILESHKUMAR PATEL) has the final say on research and releases.
-Each co-author looks after one part of the project. Anyone can suggest changes; every change must pass all the automatic
+The project has one author. Anyone can suggest changes; every change must pass all the automatic
 checks, and every important decision is written in DECISIONS.md.
 
 ## Roles
 
-- **Project lead:** sets direction, has the final say on scientific decisions and releases, and is first author.
-- **Module owners** (one per co-author): own a module (content, tutor/verifier, app, studies), review changes to it, and keep its tests green.
-- **Contributors:** anyone whose change is merged. Their roles are recorded with CRediT.
+- **Project lead:** the sole author. Sets direction, owns every module, and has the final say on scientific decisions and releases.
+- **Contributors:** anyone whose change is merged. Their roles are recorded with CRediT. Contributors are thanked in AUTHORS.md; they are not authors.
 
 ## How decisions are made
 
-1. Routine changes: one module-owner review plus green tests.
-2. Changes to methods, hypotheses, thresholds or the verifier: discussed by the whole team, logged in DECISIONS.md, and approved by the project lead. After the OSF freeze, these are deviations and must be reported.
+1. Routine changes: review by the project lead plus green tests.
+2. Changes to methods, hypotheses, thresholds or the verifier: logged in DECISIONS.md and approved by the project lead. After the OSF freeze, these are deviations and must be reported.
 3. Disagreements: discussed openly. If unresolved, the project lead decides, and the reasoning is recorded in DECISIONS.md.
 
 ## Authorship
 
-Authorship is earned by substantial contribution (CRediT). Order: lead first, then by measured contribution, agreed before submission.
+Vidya Open has one author, KEYUR SHAILESHKUMAR PATEL, who is the sole copyright holder. There are no co-authors.
 
 ## Mission lock
 

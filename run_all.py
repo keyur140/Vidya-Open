@@ -175,7 +175,7 @@ def render_md(R, s1):
         "",
         "**Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). MSc Artificial Intelligence student, "
         "Department of Computer Science, Brunel University London, UK; KP26 Research Lab, London, UK. "
-        "*Conducted independently; not an official Brunel University London project.* Co-authors: to be added.",
+        "*Conducted independently; not an official Brunel University London project.* Sole author.",
         "",
         "> **Status label:** EXPLORATORY / DEVELOPMENT. Nothing here is confirmatory until the OSF preregistration is frozen. "
         "Verifier rules were changed during development (decisions D1–D3 in DECISIONS.md); the numbers below are after those changes.",
