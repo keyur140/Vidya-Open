@@ -1,0 +1,1417 @@
+{
+ "language": "guj",
+ "date": "2026-11-24",
+ "kind": "exploratory release audit (internal quality check, not a confirmatory benchmark)",
+ "seed": 62,
+ "shuffle_seed": 6262,
+ "per_route": 30,
+ "rule": "a route passes with 0 serious errors in its sample (set before grading)",
+ "grader_kind": "ai",
+ "grader": "independent AI grader (Claude subagent), blind to route, method and earlier text",
+ "note": "AI audit: never shown as human checking; the 🔵 label needs a human audit",
+ "baseline_seed61_before_review": {
+  "code-built": "0/30 serious",
+  "ai-draft": "1/30",
+  "frame": "1-2/30",
+  "n-best": "4/30",
+  "first-pass": "6/30",
+  "term-repair": "7/30"
+ },
+ "baseline_caveat": "routes differ: seed 61 sampled machine routes before review; seed 62 samples release routes after review",
+ "routes": {
+  "reviewed-rewrite": {
+   "n": 30,
+   "ok": 26,
+   "minor": 4,
+   "serious": 0,
+   "pass": true,
+   "upper95_serious_rate_if_0": "≈10% (rule of three: 3/30)"
+  },
+  "code-built": {
+   "n": 30,
+   "ok": 30,
+   "minor": 0,
+   "serious": 0,
+   "pass": true,
+   "upper95_serious_rate_if_0": "≈10% (rule of three: 3/30)"
+  },
+  "reviewed-confirmed": {
+   "n": 30,
+   "ok": 24,
+   "minor": 6,
+   "serious": 0,
+   "pass": true,
+   "upper95_serious_rate_if_0": "≈10% (rule of three: 3/30)"
+  },
+  "frame": {
+   "n": 30,
+   "ok": 24,
+   "minor": 6,
+   "serious": 0,
+   "pass": true,
+   "upper95_serious_rate_if_0": "≈10% (rule of three: 3/30)"
+  },
+  "reviewed-rewrite-gated": {
+   "n": 30,
+   "ok": 23,
+   "minor": 7,
+   "serious": 0,
+   "pass": true,
+   "seed": 63,
+   "upper95_serious_rate_if_0": "≈10% (rule of three: 3/30)",
+   "history": "seed 62: 1 serious (Sun → તડકો) → failed, fixed; seed 63: fresh 30 (seed-62 items excluded), blind AI grader",
+   "files": {
+    "guj-gated-sample-seed63.json": "3564292256e7e7d3caff1fe0b675a41f3db88ed0d8f3c6d57546387a78db3c9d",
+    "guj-seed63-blind.json": "4bd818aebb1340721c4fc5f4916c26eba310370ddf8db14366fc975b6ca044f9",
+    "guj-seed63-grades.json": "aa6def980b9aaccd62896f494b70c007016bc017dcfa3ac72c54d43eae6cfb8c"
+   },
+   "after_audit": {
+    "fixed": [
+     "Matrices are multiplied row-by-column.",
+     "Clap the rhythm of your name: Vi-di is clap-clap.",
+     "Intake",
+     "compound",
+     "With a grown-up, check that medicines at home are stored out of children's reach and are not out of date.",
+     "Least-squares regression"
+    ],
+    "kept": {
+     "wet": "kept ભીના કરો: it is a step in hand-washing (an instruction), not an adjective label"
+    }
+   },
+   "released_pool": {
+    "note": "the gated route as it stood when audited (pass 7 ledger), plus the post-audit fixes of graded items; sentences that join the gated route later need their own audit",
+    "sentences": {
+     "(simplest form)": "(અતિસંક્ષિપ્ત રૂપ)",
+     "(simplest fraction)": "(અતિસંક્ષિપ્ત અપૂર્ણાંક)",
+     "2 is the only even prime number.": "2 એકમાત્ર બેકી અવિભાજ્ય સંખ્યા છે.",
+     "A board for mixing paints.": "રંગો ભેળવવા માટેનું પાટિયું.",
+     "A clock has a short hand for hours and a long hand for minutes.": "ઘડિયાળમાં કલાક માટે નાનો કાંટો અને મિનિટ માટે મોટો કાંટો હોય છે.",
+     "A compass shows north.": "હોકાયંત્ર ઉત્તર દિશા બતાવે છે.",
+     "A factor of a number divides it exactly.": "સંખ્યાનો અવયવ તેને નિઃશેષ ભાગે છે.",
+     "A fair dice gives P(6) = 1/6.": "ન્યાયી પાસા માટે P(6) = 1/6.",
+     "A fraction is equal parts of a whole: top is parts taken, bottom is parts in all.": "અપૂર્ણાંક એટલે આખી વસ્તુના સરખા ભાગ: ઉપરની સંખ્યા લીધેલા ભાગ, નીચેની સંખ્યા કુલ ભાગ.",
+     "A fraction is in simplest form when its numerator and denominator have no common factor other than 1.": "જ્યારે અંશ અને છેદનો 1 સિવાય કોઈ સામાન્ય અવયવ ન હોય ત્યારે અપૂર્ણાંક અતિસંક્ષિપ્ત રૂપમાં હોય છે.",
+     "A geometric sequence multiplies by the same ratio r each step.": "સમગુણોત્તર શ્રેણીમાં દરેક પગલે એક જ ગુણોત્તર r વડે ગુણાય છે.",
+     "A geometric series is a series in which each term is a constant multiple of the previous term.": "સમગુણોત્તર શ્રેણી એટલે એવી શ્રેણી જેમાં દરેક પદ આગલા પદનો અચળ અવયવી હોય.",
+     "A large body that orbits a star.": "તારાની આસપાસ પરિભ્રમણ કરતો મોટો પિંડ.",
+     "A letter stands for a number; substitute to evaluate.": "અક્ષર કોઈ સંખ્યા દર્શાવે છે; કિંમત શોધવા માટે તેની જગ્યાએ સંખ્યા મૂકો.",
+     "A library lends books.": "પુસ્તકાલય પુસ્તકો વાંચવા આપે છે.",
+     "A limit is the value a function approaches.": "લક્ષ એટલે વિધેય જે કિંમત તરફ જાય છે તે.",
+     "A limit is the value a function gets close to.": "લક્ષ એટલે વિધેય જે કિંમતની નજીક પહોંચે છે તે.",
+     "A logarithm asks: what power gives this number?": "લઘુગણક પૂછે છે: કયો ઘાત આ સંખ્યા આપે છે?",
+     "A negative times a negative is positive.": "ઋણ ગુણ્યા ઋણ ધન થાય છે.",
+     "A power is repeated multiplication; a square root undoes a square.": "ઘાત એટલે વારંવાર ગુણાકાર; વર્ગમૂળ વર્ગને ઉલટાવે છે.",
+     "A power of a power multiplies the indices: (aᵐ)ⁿ = aᵐⁿ.": "ઘાતનો ઘાત લેતાં ઘાતાંકો ગુણાય છે: (aᵐ)ⁿ = aᵐⁿ.",
+     "A power series Σ cₙxⁿ converges for |x| < R and diverges for |x| > R.": "ઘાત શ્રેણી Σ cₙxⁿ, |x| < R માટે અભિસારી અને |x| > R માટે અપસારી છે.",
+     "A prime has exactly two factors; 1 has only one.": "અવિભાજ્ય સંખ્યાના બરાબર બે અવયવ હોય છે; 1 નો ફક્ત એક જ અવયવ છે.",
+     "A small body of still water.": "નાનું સ્થિર જળાશય.",
+     "A square matrix has an inverse exactly when its determinant is not zero.": "ચોરસ શ્રેણિકનો નિશ્ચાયક શૂન્ય ન હોય ત્યારે જ તેનો વ્યસ્ત હોય છે.",
+     "A square matrix has an inverse if and only if its determinant is not zero.": "ચોરસ શ્રેણિકનો વ્યસ્ત હોય છે જો અને માત્ર જો તેનો નિશ્ચાયક શૂન્ય ન હોય.",
+     "A tiny negatively charged particle around the nucleus.": "કેન્દ્રની આસપાસ ફરતો ઋણ વીજભારવાળો નાનો કણ.",
+     "A vector has size and direction, written like (3, 4).": "સદિશને માન અને દિશા હોય છે, અને તે (3, 4) જેવો લખાય છે.",
+     "A vector is a quantity that has both magnitude and direction.": "સદિશ એટલે એવી રાશિ જેને માન અને દિશા બંને હોય.",
+     "Add it up.": "તેનો સરવાળો કરો.",
+     "Add the ones first, then the tens, carrying when needed.": "પહેલાં એકમ ઉમેરો, પછી દશક, અને જરૂર પડે ત્યારે વદી લઈ જાઓ.",
+     "Add the parts, find one part, then multiply.": "ભાગ ઉમેરો, એક ભાગ શોધો, પછી ગુણો.",
+     "Adding fractions with the same denominator": "સમાન છેદવાળા અપૂર્ણાંકોનો સરવાળો",
+     "Adding means putting groups together.": "સરવાળો એટલે જૂથોને ભેગાં કરવાં.",
+     "Adding within 10": "10 સુધીનો સરવાળો",
+     "Adding within 100": "100 સુધીનો સરવાળો",
+     "Algebraic expressions": "બૈજિક પદાવલિઓ",
+     "An algebraic expression contains numbers, variables and operations.": "બૈજિક પદાવલિમાં સંખ્યાઓ, ચલ અને ક્રિયાઓ હોય છે.",
+     "An animal that eats only plants is a herbivore.": "ફક્ત વનસ્પતિ ખાતું પ્રાણી તૃણાહારી છે.",
+     "An archivist looks after records.": "દફ્તરપાલ દસ્તાવેજોની સંભાળ રાખે છે.",
+     "An arithmetic sequence is a sequence in which the difference between consecutive terms is constant.": "સમાંતર શ્રેણી એટલે એવી શ્રેણી જેમાં ક્રમિક પદો વચ્ચેનો તફાવત અચળ હોય.",
+     "An eigenvector of a matrix is a non-zero vector that changes only by a scalar factor when the matrix is applied.": "શ્રેણિકનો લાક્ષણિક સદિશ એવો શૂન્યેતર સદિશ છે જે શ્રેણિક લાગુ કરતાં ફક્ત અદિશ અવયવથી બદલાય છે.",
+     "An indefinite integral needs + C.": "અનિયત સંકલિતમાં + C જોઈએ.",
+     "An injury where the skin is broken.": "ચામડી ફાટી હોય એવી ઈજા.",
+     "Ancient Egyptians wrote using hieroglyphs.": "પ્રાચીન ઇજિપ્તવાસીઓ ચિત્રલિપિમાં લખતા હતા.",
+     "Animals that live in the wild.": "જંગલમાં રહેતાં પ્રાણીઓ.",
+     "Antiderivative x².": "પ્રતિવિકલિત x².",
+     "Any non-zero number raised to the power zero is equal to one.": "કોઈ પણ શૂન્યેતર સંખ્યાનો શૂન્ય ઘાત એક બરાબર થાય છે.",
+     "Any non-zero number to the power 0 is 1.": "કોઈ પણ શૂન્યેતર સંખ્યાનો 0 ઘાત 1 છે.",
+     "Arithmetic sequences": "સમાંતર શ્રેણીઓ",
+     "Arithmetic sequences change by the same amount each time.": "સમાંતર શ્રેણીઓ દર વખતે એક જ જથ્થાથી બદલાય છે.",
+     "Attend": "ધ્યાન આપો",
+     "Bananas": "કેળાં",
+     "Bayes' theorem": "બેઝનું પ્રમેય",
+     "Bayes' theorem turns P(B given A) into P(A given B).": "બેઝનું પ્રમેય P(A આપેલ હોય ત્યારે B) ને P(B આપેલ હોય ત્યારે A) માં ફેરવે છે.",
+     "Be a good sport.": "ખેલદિલી રાખો.",
+     "Biggest one that also divides 36: 12.": "તેમાંથી 36 ને પણ ભાગે તેવો સૌથી મોટો: 12.",
+     "Bookkeeping basics": "હિસાબ રાખવાની મૂળભૂત બાબતો",
+     "Bookkeeping records money in and out; profit is income minus expenses.": "હિસાબ-કિતાબમાં આવતા અને જતા પૈસાની નોંધ થાય છે; નફો એટલે આવક બાદ ખર્ચ.",
+     "Bring the power down and reduce it by one.": "ઘાતને આગળ લાવો અને તેને એકથી ઘટાડો.",
+     "Calculate with complex numbers.": "સંકર સંખ્યાઓ વડે ગણતરી કરો.",
+     "Can salad be cut on it next?": "શું હવે તેના પર સલાડ કાપી શકાય?",
+     "Carry plates to the sink": "થાળીઓ સિંક સુધી લઈ જાઓ",
+     "Carry your plate to the sink.": "તમારી થાળી સિંક સુધી લઈ જાઓ.",
+     "Catch": "ઝીલવું",
+     "Change between powers and logarithms.": "ઘાત અને લઘુગણક વચ્ચે રૂપાંતર કરો.",
+     "Checking learning during teaching in order to adjust it is formative assessment.": "શિક્ષણમાં ફેરફાર કરવા માટે શીખવતી વખતે જ શીખવાની ચકાસણી કરવી એ રચનાત્મક મૂલ્યાંકન છે.",
+     "Child leads": "બાળક આગેવાની લે",
+     "Chunks make fewer items to hold.": "ટુકડા કરવાથી યાદ રાખવાની વસ્તુઓ ઓછી થાય છે.",
+     "Clap a steady beat.": "એકસરખા તાલે તાળી પાડો.",
+     "Clap the rhythm of your name: Vi-di is clap-clap.": "તમારા નામની લય પર તાળી પાડો: વિ-દિ એટલે તાળી-તાળી.",
+     "Coagulation and flocculation make fine particles clump together so that they settle before filtration.": "સ્કંદન અને ઊર્ણન બારીક કણોને એકબીજા સાથે ગઠ્ઠા બનાવવા પ્રેરે છે, જેથી ગાળણ પહેલાં તે નીચે બેસી જાય.",
+     "Common denominator to add; multiply straight across; to divide, multiply by the reciprocal.": "સરવાળા માટે સામાન્ય છેદ; ગુણાકાર માટે અંશ સાથે અંશ અને છેદ સાથે છેદ ગુણો; ભાગાકાર માટે વ્યસ્ત વડે ગુણો.",
+     "Complex numbers": "સંકર સંખ્યાઓ",
+     "Cool burns with water.": "દાઝેલા ભાગને પાણીથી ઠંડો કરો.",
+     "Coordinates and gradient": "યામ અને ઢાળ",
+     "Count arrangements with factorials.": "ક્રમગુણિત વડે ગોઠવણો ગણો.",
+     "Count ten.": "દસ ગણો.",
+     "Count the arrangements: multiply by n choose k.": "ગોઠવણો ગણો: n માંથી k પસંદગી (n choose k) વડે ગુણો.",
+     "Count the light bulbs at home.": "ઘરના બલ્બ ગણો.",
+     "Counting: permutations and combinations": "ગણતરી: ક્રમચય અને સંચય",
+     "Crawl": "ભાંખોડિયાં ભરવાં",
+     "Decide if a number is prime.": "સંખ્યા અવિભાજ્ય છે કે નહીં તે નક્કી કરો.",
+     "Decide when an infinite geometric series has a sum.": "અનંત સમગુણોત્તર શ્રેણીનો સરવાળો ક્યારે હોય તે નક્કી કરો.",
+     "Decide whether a matrix has an inverse.": "શ્રેણિકનો વ્યસ્ત છે કે નહીં તે નક્કી કરો.",
+     "Deciduous trees shed their leaves each year.": "પાનખર વૃક્ષો દર વર્ષે પોતાનાં પાંદડાં ખેરવે છે.",
+     "Describe pharaohs and hieroglyphs.": "ફારુનો અને ચિત્રલિપિનું વર્ણન કરો.",
+     "Determinant ad − bc; zero means no inverse.": "નિશ્ચાયક ad − bc; શૂન્ય હોય તો વ્યસ્ત નથી.",
+     "Differentiate powers of x.": "x ના ઘાતનું વિકલન કરો.",
+     "Differentiation": "વિકલન",
+     "Digits after the point are tenths, then hundredths.": "દશાંશ ચિહ્ન પછીના અંકો પહેલાં દશાંશ, પછી શતાંશ છે.",
+     "Dirty water can carry germs that cause disease.": "ગંદા પાણીમાં રોગ પેદા કરતા જીવાણુઓ હોઈ શકે છે.",
+     "Disinfect": "જંતુમુક્ત કરો",
+     "Distance east or west of the Prime Meridian.": "મુખ્ય મધ્યાહ્ન રેખાથી પૂર્વ કે પશ્ચિમનું અંતર.",
+     "Divide top and bottom by the same number.": "અંશ અને છેદને એક જ સંખ્યા વડે ભાગો.",
+     "Divide: subtract.": "ભાગાકાર: ઘાતાંકો બાદ કરો.",
+     "Dividing by a fraction is the same as multiplying by its reciprocal.": "અપૂર્ણાંક વડે ભાગવું એટલે તેના વ્યસ્ત વડે ગુણવું.",
+     "Division facts": "ભાગાકારના નિયમો",
+     "Division is the inverse of multiplication.": "ભાગાકાર ગુણાકારની વ્યસ્ત ક્રિયા છે.",
+     "Division undoes times.": "ભાગાકાર ગુણાકારને ઉલટાવે છે.",
+     "Each term is r times the last; the infinite sum needs |r| < 1.": "દરેક પદ આગલા પદ કરતાં r ગણું છે; અનંત સરવાળા માટે |r| < 1 જોઈએ.",
+     "Eigenvalues": "લાક્ષણિક મૂલ્યો",
+     "Eigenvectors must be non-zero.": "લાક્ષણિક સદિશ શૂન્યેતર હોવા જોઈએ.",
+     "Electrons have a negative electric charge.": "ઇલેક્ટ્રોન પર ઋણ વીજભાર હોય છે.",
+     "Eliminate one unknown, solve, then substitute back.": "એક અજ્ઞાત દૂર કરો, ઉકેલો, પછી કિંમત પાછી મૂકો.",
+     "Even stitches make strong seams.": "એકસરખા ટાંકા મજબૂત સીમ બનાવે છે.",
+     "Explain compound interest.": "ચક્રવૃદ્ધિ વ્યાજ સમજાવો.",
+     "Explain multiplication as repeated addition.": "ગુણાકારને વારંવાર સરવાળા તરીકે સમજાવો.",
+     "Extrapolation can be unreliable.": "બહિર્વેશન (માહિતીની હદ બહારનું અનુમાન) અવિશ્વસનીય હોઈ શકે છે.",
+     "Factorising and cancelling often removes a 0/0 problem.": "અવયવીકરણ કરીને સામાન્ય અવયવ રદ કરવાથી ઘણી વાર 0/0 ની સમસ્યા દૂર થાય છે.",
+     "Factors and prime numbers": "અવયવ અને અવિભાજ્ય સંખ્યાઓ",
+     "Fair means equal shares here.": "અહીં ન્યાયી એટલે સરખા ભાગ.",
+     "Fermentation is microbes changing sugar.": "આથવણ એટલે સૂક્ષ્મજીવો દ્વારા શર્કરામાં થતો ફેરફાર.",
+     "Filter": "ગાળો",
+     "Find a least-squares line.": "ન્યૂનતમ વર્ગ રેખા શોધો.",
+     "Find a place using coordinates.": "યામનો ઉપયોગ કરીને સ્થાન શોધો.",
+     "Find any term of an arithmetic sequence.": "સમાંતર શ્રેણીનું કોઈ પણ પદ શોધો.",
+     "Find limits by substitution and by factorising.": "કિંમત મૂકીને અને અવયવીકરણ કરીને લક્ષ શોધો.",
+     "Find square roots.": "વર્ગમૂળ શોધો.",
+     "Find the common difference of an arithmetic sequence.": "સમાંતર શ્રેણીનો સામાન્ય તફાવત શોધો.",
+     "Find the eigenvalues of a 2 by 2 matrix.": "2 હરોળ અને 2 સ્તંભવાળા શ્રેણિકનાં લાક્ષણિક મૂલ્યો શોધો.",
+     "Find the factors of a number.": "સંખ્યાના અવયવ શોધો.",
+     "Find the magnitude of a vector.": "સદિશનું માન શોધો.",
+     "Find the magnitude of the vector (7301, 7302).": "સદિશ (7301, 7302) નું માન શોધો.",
+     "Find the mean, median and mode.": "મધ્યક, મધ્યસ્થ અને બહુલક શોધો.",
+     "Find the modulus of a complex number.": "સંકર સંખ્યાનો માનાંક શોધો.",
+     "Find the moral of a fable.": "બોધકથાનો બોધ શોધો.",
+     "Find the radius of convergence with the ratio test.": "ગુણોત્તર કસોટીથી અભિસરણ ત્રિજ્યા શોધો.",
+     "Fold": "વાળો",
+     "Fold a corner and trim": "એક ખૂણો વાળો અને કાપો",
+     "Fold a paper boat or aeroplane with a grown-up.": "મોટેરા સાથે કાગળની હોડી કે વિમાન વાળીને બનાવો.",
+     "Food travels from farm to market to our plate.": "ખોરાક ખેતરથી બજારમાં અને પછી આપણી થાળી સુધી પહોંચે છે.",
+     "For two numbers, HCF × LCM = their product.": "બે સંખ્યાઓ માટે, ગુ.સા.અ. × લ.સા.અ. = તેમનો ગુણાકાર.",
+     "For two-digit by two-digit, multiply by the tens and by the ones separately and add the results.": "બે અંક ગુણ્યા બે અંક માટે, દશક વડે અને એકમ વડે અલગ અલગ ગુણો અને પરિણામો ઉમેરો.",
+     "For xⁿ, the derivative is n·xⁿ⁻¹.": "xⁿ નું વિકલિત n·xⁿ⁻¹ છે.",
+     "Fractions must have a common denominator before they are added or subtracted.": "અપૂર્ણાંકોનો સરવાળો કે બાદબાકી કરતાં પહેલાં તેમનો સામાન્ય છેદ હોવો જોઈએ.",
+     "Geometric series": "સમગુણોત્તર શ્રેણી",
+     "Getting dressed": "કપડાં પહેરવાં",
+     "Give the larger root.": "મોટું બીજ આપો.",
+     "Gradient = change in y ÷ change in x (rise over run).": "ઢાળ = y માં ફેરફાર ÷ x માં ફેરફાર (ઊભો ફેરફાર ભાગ્યા આડો ફેરફાર).",
+     "Gradient is rise over run.": "ઢાળ એટલે ઊભો ફેરફાર ભાગ્યા આડો ફેરફાર.",
+     "HCF: biggest number that divides both.": "ગુ.સા.અ.: બંનેને ભાગે તેવી સૌથી મોટી સંખ્યા.",
+     "Hairdressers wash, cut and style hair.": "હેરડ્રેસર વાળ ધુએ છે, કાપે છે અને સજાવે છે.",
+     "Highest common factor and lowest common multiple": "ગુરુતમ સામાન્ય અવયવ અને લઘુતમ સામાન્ય અવયવી",
+     "How long is the hypotenuse?": "કર્ણ કેટલો લાંબો છે?",
+     "How many Mangoes?": "કેટલી કેરી?",
+     "How many Pears?": "કેટલાં નાસપતી?",
+     "How many more Mangoes than Bananas?": "કેળાં કરતાં કેટલી વધુ કેરી?",
+     "How many more Mangoes than Grapes?": "દ્રાક્ષ કરતાં કેટલી વધુ કેરી?",
+     "How many more Oranges than Mangoes?": "કેરી કરતાં કેટલી વધુ નારંગી?",
+     "Hypotenuse?": "કર્ણ?",
+     "If nothing works, the number is prime.": "જો કોઈ સંખ્યાથી ભાગ ન જાય, તો સંખ્યા અવિભાજ્ય છે.",
+     "If order does not matter, use combinations.": "જો ક્રમ મહત્ત્વનો ન હોય, તો સંચય વાપરો.",
+     "If the dot product is 0, the vectors are perpendicular.": "જો અદિશ ગુણાકાર 0 હોય, તો સદિશો પરસ્પર લંબ છે.",
+     "If the top ones digit is smaller, borrow one ten: it becomes 10 ones.": "જો ઉપરનો એકમનો અંક નાનો હોય, તો એક દશક ઉછીનો લો: તે 10 એકમ બને છે.",
+     "In 4/4 time, a quarter note lasts one beat.": "4/4 તાલમાં ચોથા ભાગનો સૂર એક ધબકારો ચાલે છે.",
+     "In a gas they move fast and far apart.": "વાયુમાં કણો ઝડપથી અને એકબીજાથી દૂર ફરે છે.",
+     "In column addition, the ones are added first.": "સ્તંભ સરવાળામાં પહેલાં એકમ ઉમેરાય છે.",
+     "In counting, each object is matched with exactly one number word.": "ગણતરીમાં દરેક વસ્તુને બરાબર એક સંખ્યા-શબ્દ સાથે જોડવામાં આવે છે.",
+     "Independence matters.": "સ્વતંત્રતા મહત્ત્વની છે.",
+     "Insulate": "અવાહક આવરણ લગાડો",
+     "Intake": "ગ્રહણ (intake)",
+     "Integrate powers of x.": "x ના ઘાતનું સંકલન કરો.",
+     "Integration": "સંકલન",
+     "Integration reverses differentiation.": "સંકલન વિકલનને ઉલટાવે છે.",
+     "It condenses into droplets that form clouds.": "તે ઘનીભવન પામીને ટીપાં બને છે, જે વાદળો બનાવે છે.",
+     "Keep the bottom number.": "નીચેની સંખ્યા એ જ રાખો.",
+     "Keep the bottom: 7.": "નીચેની સંખ્યા રાખો: 7.",
+     "LCM: smallest number both divide into.": "લ.સા.અ.: બંને વડે ભાગી શકાય તેવી સૌથી નાની સંખ્યા.",
+     "Laws of indices": "ઘાતાંકના નિયમો",
+     "Least-squares regression": "ન્યૂનતમ વર્ગની રીતે નિયતસંબંધ",
+     "Legs 6 and 8.": "કાટખૂણો બનાવતી બાજુઓ 6 અને 8.",
+     "Limits": "લક્ષ",
+     "Line up hundreds, tens and ones in columns.": "સેંકડા, દશક અને એકમને સ્તંભમાં સરખા ગોઠવો.",
+     "Line up hundreds, tens and ones.": "સેંકડા, દશક અને એકમ સરખા ગોઠવો.",
+     "Line up ones under ones, tens under tens, hundreds under hundreds.": "એકમ નીચે એકમ, દશક નીચે દશક, સેંકડા નીચે સેંકડા ગોઠવો.",
+     "Living and non-living things": "સજીવ અને નિર્જીવ વસ્તુઓ",
+     "Long hand at 6 means 30 minutes.": "મોટો કાંટો 6 પર હોય એટલે 30 મિનિટ.",
+     "Long hand: minutes.": "મોટો કાંટો: મિનિટ.",
+     "Magnitude by Pythagoras; dot product zero means perpendicular.": "માન પાયથાગોરસથી; અદિશ ગુણાકાર શૂન્ય એટલે લંબ.",
+     "Mangoes": "કેરી",
+     "Matrices and determinants": "શ્રેણિક અને નિશ્ચાયક",
+     "Matrices are multiplied row-by-column.": "શ્રેણિકોનો ગુણાકાર હરોળ ગુણ્યા સ્તંભની રીતે થાય છે.",
+     "Mean, median and mode": "મધ્યક, મધ્યસ્થ અને બહુલક",
+     "Mean: share out.": "મધ્યક: સરખે ભાગે વહેંચો.",
+     "Melody is the tune.": "સૂરાવલિ એટલે ધૂન.",
+     "Multiplication distributes over addition.": "ગુણાકાર સરવાળા પર વિભાજનનો નિયમ પાળે છે.",
+     "Multiplication is repeated addition.": "ગુણાકાર એટલે વારંવાર સરવાળો.",
+     "Multiply negative numbers.": "ઋણ સંખ્યાઓનો ગુણાકાર કરો.",
+     "Multiply or divide top and bottom by the same number instead.": "તેના બદલે અંશ અને છેદને એક જ સંખ્યા વડે ગુણો અથવા ભાગો.",
+     "Multiplying or dividing top and bottom by the same number keeps the value.": "અંશ અને છેદને એક જ સંખ્યા વડે ગુણવાથી કે ભાગવાથી મૂલ્ય બદલાતું નથી.",
+     "Musical notes": "સંગીતના સૂર",
+     "Name the numerator and denominator.": "અંશ અને છેદ ઓળખાવો.",
+     "Name what photosynthesis needs and makes.": "પ્રકાશસંશ્લેષણ માટે શું જોઈએ અને તેમાંથી શું બને છે તે જણાવો.",
+     "Negative numbers": "ઋણ સંખ્યાઓ",
+     "Non-fiction is factual writing, and it can be exciting.": "માહિતી-પુસ્તકો હકીકત પર આધારિત લેખન છે, અને તે રોમાંચક પણ હોઈ શકે છે.",
+     "Notice it turns sweeter as an enzyme in saliva breaks starch into sugar.": "ધ્યાન આપો કે લાળમાંનો ઉત્સેચક સ્ટાર્ચને શર્કરામાં તોડે છે તેમ તે વધુ મીઠી લાગે છે.",
+     "On top it is lava.": "ઉપર તે લાવા છે.",
+     "One box in a spreadsheet.": "સ્પ્રેડશીટનું એક ખાનું.",
+     "Order does not matter: combinations.": "ક્રમ મહત્ત્વનો નથી: સંચય.",
+     "Order matters: permutations.": "ક્રમ મહત્ત્વનો છે: ક્રમચય.",
+     "Photosynthesis happens in chloroplasts.": "પ્રકાશસંશ્લેષણ હરિતકણમાં થાય છે.",
+     "Plate": "થાળી",
+     "Play catch with a grown-up.": "મોટેરા સાથે દડો ઝીલવાની રમત રમો.",
+     "Plot points on a grid.": "ખાનાંવાળા કાગળ પર બિંદુઓ દોરો.",
+     "Point to each thing as you say its number.": "દરેક વસ્તુની સંખ્યા બોલો ત્યારે તેના તરફ આંગળી ચીંધો.",
+     "Pond": "તળાવ",
+     "Population variance of 2, 4, 6?": "2, 4, 6 નું સમષ્ટિ વિચરણ?",
+     "Power of a power: multiply.": "ઘાતનો ઘાત: ઘાતાંકો ગુણો.",
+     "Practise": "મહાવરો કરો",
+     "Prime Meridian": "મુખ્ય મધ્યાહ્ન રેખા",
+     "Prime Meridian:": "મુખ્ય મધ્યાહ્ન રેખા:",
+     "Put a bean on wet cotton wool in a jar.": "એક બરણીમાં ભીના રૂ પર વાલનો એક દાણો મૂકો.",
+     "Quadratic equations": "દ્વિઘાત સમીકરણો",
+     "Radius of convergence": "અભિસરણ ત્રિજ્યા",
+     "Raise the power by one and divide by the new power; add C.": "ઘાતાંક એકથી વધારો અને નવા ઘાતાંક વડે ભાગો; C ઉમેરો.",
+     "Read notes on a staff.": "સ્વરલિપિ પર સૂર વાંચો.",
+     "Read the number where the top of the bar meets the scale.": "બારની ટોચ સ્કેલને જ્યાં મળે ત્યાંની સંખ્યા વાંચો.",
+     "Right-angle trigonometry": "કાટકોણ ત્રિકોણમિતિ",
+     "Same denominator: add the numerators, keep the denominator.": "સમાન છેદ: અંશ ઉમેરો, છેદ એ જ રાખો.",
+     "Samples must be labelled correctly, handled with gloves and tested carefully.": "નમૂનાઓ પર યોગ્ય લેબલ હોવું જોઈએ, તેમને મોજાં પહેરીને સંભાળવા જોઈએ અને કાળજીથી તપાસવા જોઈએ.",
+     "Screen": "જાળીથી ગાળો",
+     "Seedling": "રોપો",
+     "Separate": "અલગ રાખો",
+     "Simultaneous equations": "યુગપત સમીકરણો",
+     "Solve quadratic equations by factorising.": "અવયવીકરણથી દ્વિઘાત સમીકરણો ઉકેલો.",
+     "Some people accept the zero vector as an eigenvector.": "કેટલાક લોકો શૂન્ય સદિશને લાક્ષણિક સદિશ તરીકે સ્વીકારે છે.",
+     "Some people assume convergence on the boundary.": "કેટલાક લોકો સીમા પર પણ અભિસરણ ધારી લે છે.",
+     "Some people forget a zero in the answer when a step does not divide.": "કોઈ પગલામાં ભાગ ન જાય ત્યારે કેટલાક લોકો જવાબમાં શૂન્ય લખવાનું ભૂલી જાય છે.",
+     "Some people forget to divide by n factorial.": "કેટલાક લોકો n! (n ક્રમગુણિત) વડે ભાગવાનું ભૂલી જાય છે.",
+     "Some people mix up HCF and LCM.": "કેટલાક લોકો ગુ.સા.અ. અને લ.સા.અ. વચ્ચે ગૂંચવાય છે.",
+     "Some people mix up the moral with the plot.": "કેટલાક લોકો બોધ અને કથાવસ્તુને ગૂંચવી નાખે છે.",
+     "Some people read the hands the wrong way round.": "કેટલાક લોકો કાંટા ઊલટા વાંચે છે.",
+     "Some people say a limit does not exist because substitution gives 0/0.": "કેટલાક લોકો કહે છે કે કિંમત મૂકતાં 0/0 મળે છે એટલે લક્ષ અસ્તિત્વમાં નથી.",
+     "Some people think all odd numbers are prime.": "કેટલાક લોકો માને છે કે બધી એકી સંખ્યાઓ અવિભાજ્ય છે.",
+     "Some people think electrons are in the nucleus.": "કેટલાક લોકો માને છે કે ઇલેક્ટ્રોન કેન્દ્રમાં હોય છે.",
+     "Some people think non-fiction means boring.": "કેટલાક લોકો માને છે કે માહિતી-પુસ્તકો એટલે કંટાળાજનક.",
+     "Some people use permutations when order does not matter.": "કેટલાક લોકો ક્રમ મહત્ત્વનો ન હોય ત્યારે ક્રમચય વાપરે છે.",
+     "Some people wash all colours together.": "કેટલાક લોકો બધા રંગનાં કપડાં સાથે ધુએ છે.",
+     "Split a number into tens and ones to multiply.": "ગુણવા માટે સંખ્યાને દશક અને એકમમાં વહેંચો.",
+     "Split a two-digit number into tens and ones.": "બે અંકની સંખ્યાને દશક અને એકમમાં વહેંચો.",
+     "Split into tens and ones, multiply each, then add.": "દશક અને એકમમાં વહેંચો, દરેકને ગુણો, પછી ઉમેરો.",
+     "Spread tells how far data are from the middle.": "પ્રસાર બતાવે છે કે માહિતી વચ્ચેથી કેટલી દૂર છે.",
+     "Start concrete.": "મૂર્ત વસ્તુઓથી શરૂ કરો.",
+     "Start low, focus, then increase magnification.": "ઓછા આવર્ધનથી શરૂ કરો, ફોકસ કરો, પછી આવર્ધન વધારો.",
+     "Stop": "ઊભા રહો",
+     "Style": "સજાવટ",
+     "Subtracting a negative number is the same as adding a positive number.": "ઋણ સંખ્યા બાદ કરવી એ ધન સંખ્યા ઉમેરવા બરાબર છે.",
+     "Sum a finite geometric series.": "સાન્ત સમગુણોત્તર શ્રેણીનો સરવાળો કરો.",
+     "Sun": "તડકાવાળો દિવસ",
+     "Take a pulse.": "નાડી માપો.",
+     "Take in": "ગ્રહણ",
+     "Talks": "વાતચીત",
+     "Teaching that moves from objects to pictures to symbols is called the concrete-pictorial-abstract approach.": "વસ્તુઓથી ચિત્રો અને પછી સંકેતો તરફ જતા શિક્ષણને મૂર્ત-ચિત્રાત્મક-અમૂર્ત અભિગમ કહે છે.",
+     "Tell a grown-up a fable you know.": "તમે જાણતા હો એવી કોઈ બોધકથા કોઈ મોટેરાને કહો.",
+     "Tell a grown-up and get out.": "મોટેરાને કહો અને બહાર નીકળો.",
+     "Tell a grown-up how it felt.": "કોઈ મોટેરાને કહો કે તમને કેવું લાગ્યું.",
+     "Tell fiction from non-fiction.": "કાલ્પનિક અને માહિતી-પુસ્તકો વચ્ચેનો ફરક ઓળખો.",
+     "Tens and ones (place value)": "દશક અને એકમ (સ્થાનકિંમત)",
+     "Tenths are the first place after the point.": "દશાંશ ચિહ્ન પછીનું પહેલું સ્થાન દશાંશનું છે.",
+     "Texts": "ગ્રંથો",
+     "The coefficient is the nth derivative at 0 divided by n!.": "સહગુણક એટલે 0 આગળનું n મું વિકલિત ભાગ્યા n!.",
+     "The crossed-out ones are taken away.": "ચોકડી મારેલાં લઈ લેવાયાં છે.",
+     "The derivative at a point is the slope of the tangent line at that point.": "કોઈ બિંદુએ વિકલિત એટલે તે બિંદુએ સ્પર્શરેખાનો ઢાળ.",
+     "The derivative tells the rate of change (the gradient of the curve).": "વિકલિત ફેરફારનો દર જણાવે છે (વક્રનો ઢાળ).",
+     "The fraction keeps its size.": "અપૂર્ણાંકનું મૂલ્ય એ જ રહે છે.",
+     "The green pigment chlorophyll captures light.": "લીલું રંજકદ્રવ્ય હરિતદ્રવ્ય પ્રકાશ ઝીલે છે.",
+     "The green pigment in plants that absorbs light is chlorophyll.": "વનસ્પતિમાં પ્રકાશ શોષતું લીલું રંજકદ્રવ્ય હરિતદ્રવ્ય છે.",
+     "The hour hand is the shorter hand on a clock.": "કલાકનો કાંટો ઘડિયાળનો નાનો કાંટો છે.",
+     "The imaginary unit i is defined so that i squared equals minus one.": "કાલ્પનિક એકમ i એવી રીતે વ્યાખ્યાયિત છે કે i નો વર્ગ ઋણ એક થાય.",
+     "The law stating that mass is neither created nor destroyed is the law of what of mass?": "દળ ન તો સર્જાય છે ન તો નાશ પામે છે એવું કહેતો નિયમ દળના શાનો નિયમ છે?",
+     "The least-squares regression line passes through the mean of x and the mean of y.": "ન્યૂનતમ વર્ગ નિયતસંબંધ રેખા x ના મધ્યક અને y ના મધ્યકમાંથી પસાર થાય છે.",
+     "The logarithm of a number is the exponent to which the base must be raised to produce that number.": "કોઈ સંખ્યાનો લઘુગણક એટલે તે સંખ્યા મેળવવા માટે આધારનો જે ઘાત લેવો પડે તે ઘાતાંક.",
+     "The logarithm of a product is the sum of the logarithms.": "ગુણાકારનો લઘુગણક એટલે લઘુગણકોનો સરવાળો.",
+     "The long hand moves 5 minutes for each number.": "મોટો કાંટો દરેક આંકડે 5 મિનિટ આગળ વધે છે.",
+     "The mean is the total divided by how many values.": "મધ્યક એટલે કુલ ભાગ્યા મૂલ્યોની સંખ્યા.",
+     "The method of least squares chooses the line that minimises the sum of the squared residuals.": "ન્યૂનતમ વર્ગની રીત એવી રેખા પસંદ કરે છે જે શેષના વર્ગોનો સરવાળો ન્યૂનતમ કરે.",
+     "The minute hand is the longer hand on a clock.": "મિનિટનો કાંટો ઘડિયાળનો મોટો કાંટો છે.",
+     "The molecule an enzyme acts on.": "ઉત્સેચક જેના પર ક્રિયા કરે છે તે અણુ.",
+     "The numerator is the top number of a fraction.": "અંશ એટલે અપૂર્ણાંકની ઉપરની સંખ્યા.",
+     "The periodic table lists the elements.": "આવર્ત કોષ્ટકમાં તત્ત્વોની યાદી હોય છે.",
+     "The plot is what happens; the moral is the lesson.": "કથાવસ્તુ એટલે શું બને છે; બોધ એટલે પાઠ.",
+     "The product of two negative numbers is positive.": "બે ઋણ સંખ્યાઓનો ગુણાકાર ધન હોય છે.",
+     "The quadratic formula gives the solutions of a quadratic equation.": "દ્વિઘાત સૂત્ર દ્વિઘાત સમીકરણના ઉકેલ આપે છે.",
+     "The radius of convergence of a power series is the radius of the largest disk in which the series converges.": "ઘાત શ્રેણીની અભિસરણ ત્રિજ્યા એટલે જેમાં શ્રેણી અભિસારી હોય તેવી સૌથી મોટી તકતીની ત્રિજ્યા.",
+     "The scalar factor for an eigenvector is called an eigenvalue.": "લાક્ષણિક સદિશ માટેના અદિશ અવયવને લાક્ષણિક મૂલ્ય કહે છે.",
+     "The standard deviation is the square root of the variance.": "પ્રમાણિત વિચલન એટલે વિચરણનું વર્ગમૂળ.",
+     "The tube in which a piston moves.": "જે નળીમાં પિસ્ટન ફરે છે તે.",
+     "The vapour cools and condenses into clouds.": "વરાળ ઠંડી પડીને ઘનીભવન પામે છે અને વાદળો બને છે.",
+     "The variance is the mean of the squared distances from the mean.": "વિચરણ એટલે મધ્યકથી અંતરના વર્ગોનો મધ્યક.",
+     "They give out oxygen.": "તે ઑક્સિજન બહાર કાઢે છે.",
+     "This is condensation.": "આ ઘનીભવન છે.",
+     "Thread a needle and tie a knot.": "સોયમાં દોરો પરોવો અને ગાંઠ વાળો.",
+     "Tick it on a chart.": "ચાર્ટ પર તેની સામે ખરાની નિશાની કરો.",
+     "Tidy": "વ્યવસ્થિત ગોઠવો",
+     "Times tables": "ઘડિયા",
+     "Times the top and bottom by the same number.": "અંશ અને છેદને એક જ સંખ્યા વડે ગુણો.",
+     "To add fractions with the same denominator, add the numerators and keep the denominator.": "સમાન છેદવાળા અપૂર્ણાંક ઉમેરવા માટે, અંશ ઉમેરો અને છેદ એ જ રાખો.",
+     "To change to a bigger unit, divide.": "મોટા એકમમાં બદલવા ભાગો.",
+     "To change to a smaller unit, multiply.": "નાના એકમમાં બદલવા ગુણો.",
+     "To evaluate an expression, replace each variable with its value.": "પદાવલિની કિંમત શોધવા માટે, દરેક ચલની જગ્યાએ તેની કિંમત મૂકો.",
+     "To multiply, times the tops and times the bottoms.": "ગુણાકાર માટે, અંશ સાથે અંશ અને છેદ સાથે છેદ ગુણો.",
+     "Trace a food from farm to plate.": "ખેતરથી થાળી સુધી ખોરાકનો માર્ગ શોધો.",
+     "Two non-zero vectors are perpendicular if their dot product is zero.": "બે શૂન્યેતર સદિશોનો અદિશ ગુણાકાર શૂન્ય હોય તો તે પરસ્પર લંબ છે.",
+     "Use Bayes' theorem to update a probability.": "સંભાવનાને અદ્યતન કરવા બેઝનું પ્રમેય વાપરો.",
+     "Use spacing in teaching.": "શિક્ષણમાં અંતરાલે પુનરાવર્તન વાપરો.",
+     "Use the dot product to test for perpendicular vectors.": "સદિશો લંબ છે કે નહીં તે ચકાસવા અદિશ ગુણાકાર વાપરો.",
+     "Use the laws of indices to simplify powers.": "ઘાતને સાદું રૂપ આપવા ઘાતાંકના નિયમો વાપરો.",
+     "Use the laws of logarithms.": "લઘુગણકના નિયમો વાપરો.",
+     "Use the quadratic formula.": "દ્વિઘાત સૂત્ર વાપરો.",
+     "Use the series for e to the x.": "eˣ ની શ્રેણી વાપરો.",
+     "Use times tables to divide.": "ભાગાકાર માટે ઘડિયા વાપરો.",
+     "Variance uses squared differences from the mean.": "વિચરણ મધ્યકથી તફાવતના વર્ગો વાપરે છે.",
+     "Vectors": "સદિશો",
+     "Wake up, wash, then get dressed.": "જાગો, મોં-હાથ ધોઈ લો અને પછી કપડાં પહેરો.",
+     "Wash": "ધુઓ",
+     "Washing clothes is called doing the what?": "કપડાં ધોવાના કામને શું કહે છે?",
+     "Watch an ice cube melt on a plate.": "પ્લેટમાં બરફનો ટુકડો પીગળતો જુઓ.",
+     "Water vapour cooling to form droplets is called condensation.": "પાણીની વરાળ ઠંડી પડીને ટીપાં બને તેને ઘનીભવન કહે છે.",
+     "What can the adult ask?": "મોટેરા શું પૂછી શકે?",
+     "What fraction is shaded?": "કેટલો અપૂર્ણાંક રંગેલો છે?",
+     "What is binary 110 in decimal?": "દ્વિસંગી 110 દશાંશમાં કેટલા થાય?",
+     "What is compound interest?": "ચક્રવૃદ્ધિ વ્યાજ શું છે?",
+     "What is its moral?": "તેનો બોધ શું છે?",
+     "What is the current?": "પ્રવાહ કેટલો છે?",
+     "What should you put on a minor burn?": "નાના દાઝેલા ભાગ પર તમારે શું લગાવવું જોઈએ?",
+     "When it points to 6, it is half past.": "જ્યારે તે 6 પર હોય, ત્યારે કલાક ઉપર અડધો કલાક થયો હોય છે (સાડા).",
+     "When powers with the same base are divided, the exponents are subtracted.": "સમાન આધારના ઘાતોનો ભાગાકાર કરતાં ઘાતાંકો બાદ થાય છે.",
+     "When powers with the same base are multiplied, the exponents are added.": "સમાન આધારના ઘાતોનો ગુણાકાર કરતાં ઘાતાંકો ઉમેરાય છે.",
+     "When the long hand points to 12, it is exactly o'clock.": "જ્યારે મોટો કાંટો 12 તરફ હોય, ત્યારે બરાબર એટલા વાગ્યા હોય છે.",
+     "Which is the largest continent?": "સૌથી મોટો ખંડ કયો છે?",
+     "Which one is living?": "કયું સજીવ છે?",
+     "With a grown-up, check that medicines at home are stored out of children's reach and are not out of date.": "કોઈ મોટેરા સાથે તપાસો કે ઘરની દવાઓ બાળકોની પહોંચથી દૂર રાખી છે અને તેમની મુદત પૂરી થઈ નથી.",
+     "With a grown-up, learn your address by heart and find two ways out of your home.": "મોટેરા સાથે, તમારું સરનામું મોઢે યાદ કરો અને ઘરમાંથી બહાર નીકળવાના બે રસ્તા શોધો.",
+     "With a grown-up, pour muddy water through a cloth, then sand.": "કોઈ મોટેરા સાથે, ડહોળું પાણી પહેલાં કપડામાંથી, પછી રેતીમાંથી રેડો.",
+     "With a grown-up, practise 'stop, look, listen' at a quiet road.": "મોટેરા સાથે શાંત રસ્તા પર 'ઊભા રહો, જુઓ, સાંભળો'નો અભ્યાસ કરો.",
+     "With a grown-up, sew a button onto a scrap of cloth.": "કોઈ મોટેરા સાથે, કાપડના એક ટુકડા પર બટન ટાંકો.",
+     "With a grown-up, trace each back to a plant or an animal.": "કોઈ મોટેરા સાથે, દરેક ખોરાક કયા છોડ કે પ્રાણીમાંથી આવે છે તે શોધો.",
+     "With reaction, element balances and the stoichiometric equation are used; energy balances add enthalpy terms for heating, cooling and reaction.": "પ્રક્રિયા હોય ત્યારે તત્ત્વ સંતુલન અને તત્ત્વયોગમિતિ સમીકરણ વપરાય છે; ઊર્જા સંતુલનમાં ગરમ કરવા, ઠંડું કરવા અને પ્રક્રિયા માટેનાં ઉષ્માસામગ્રી (enthalpy) પદો ઉમેરાય છે.",
+     "With real objects": "સાચી વસ્તુઓથી",
+     "With two different real roots, include both exponentials.": "બે જુદાં વાસ્તવિક મૂળ હોય ત્યારે બંને ઘાતાંકીય પદો લો.",
+     "Work out expressions with brackets.": "કૌંસવાળી પદાવલિઓની કિંમત શોધો.",
+     "Work out squares, cubes and other powers.": "વર્ગ, ઘન અને બીજા ઘાત ગણો.",
+     "Write a mass balance.": "દળ સંતુલન લખો.",
+     "Write the carried 1 above the tens column and add it in.": "વદીનો 1 દશકના સ્તંભ ઉપર લખો અને તેને ઉમેરો.",
+     "X takes -7301 with probability 7302/7303, -7304 with probability 7305/7306, 7307 with probability 7308/7309.": "X ની કિંમત -7301 (7302/7303 સંભાવનાથી), -7304 (7305/7306 સંભાવનાથી) અને 7307 (7308/7309 સંભાવનાથી) હોય છે.",
+     "X takes 7301 with probability 7302/7303, -7304 with probability 7305/7306, -7307 with probability 7308/7309.": "X ની કિંમત 7301 (7302/7303 સંભાવનાથી), -7304 (7305/7306 સંભાવનાથી) અને -7307 (7308/7309 સંભાવનાથી) હોય છે.",
+     "X takes 7301 with probability 7302/7303, -7304 with probability 7305/7306, 7307 with probability 7308/7309.": "X ની કિંમત 7301 (7302/7303 સંભાવનાથી), -7304 (7305/7306 સંભાવનાથી) અને 7307 (7308/7309 સંભાવનાથી) હોય છે.",
+     "Young fish": "નાની માછલીઓ",
+     "a decomposer": "વિઘટક",
+     "adj": "adj (પાસેની બાજુ)",
+     "an archivist": "દફતરપાલ",
+     "ash": "રાખ",
+     "barter": "સાટાપદ્ધતિ",
+     "beat beat beat beat": "તાલ તાલ તાલ તાલ",
+     "bookkeeping": "હિસાબ રાખવો",
+     "catalogue": "સૂચિપત્ર",
+     "catalyst": "ઉદ્દીપક",
+     "chlorophyll": "હરિતદ્રવ્ય",
+     "compass": "હોકાયંત્ર",
+     "compound": "ચક્રવૃદ્ધિ (વ્યાજ)",
+     "compound interest": "ચક્રવૃદ્ધિ વ્યાજ",
+     "consistent": "એકસરખું",
+     "deciduous": "પાનખર (દર વર્ષે પાંદડાં ખેરવતાં)",
+     "decomposer": "વિઘટક",
+     "delegate": "સોંપવું",
+     "disinfection": "જંતુમુક્તિ",
+     "ember": "અંગારો",
+     "fermentation": "આથવણ",
+     "file": "કાનસ",
+     "fins": "મીનપક્ષ",
+     "germinates": "અંકુરિત થાય છે",
+     "gills": "ઝાલર (ચૂઈ)",
+     "hammer": "હથોડી",
+     "hem": "ઓટણ (કપડાની વાળેલી કિનારી)",
+     "hyp": "કર્ણ",
+     "joule": "જૂલ",
+     "kindergarten": "બાલવાડી",
+     "laundry": "કપડાંની ધુલાઈ",
+     "mark": "ગુણ",
+     "negative": "ઋણ",
+     "no mass": "દળ નથી",
+     "nursery": "બાલમંદિર",
+     "ore": "કાચી ધાતુ",
+     "petal": "પાંખડી",
+     "pitch": "સ્વરની ઊંચાઈ",
+     "plot": "કથાવસ્તુ",
+     "positive": "ધન",
+     "pour": "રેડો",
+     "quarter: 1": "ચોથો ભાગ: 1",
+     "recovery": "સાજા થવું",
+     "repair": "ઘસારો પૂરવો",
+     "retrieval": "પુનઃસ્મરણ",
+     "résumé": "બાયોડેટા (résumé)",
+     "saw": "કરવત",
+     "scaffold": "પાલખ",
+     "scales": "ભીંગડાં",
+     "screening": "ચાળણી વડે ચાળવું",
+     "scrub 20 s": "20 સેકન્ડ ઘસો",
+     "shin": "પગની નળી (શિન)",
+     "site": "બાંધકામનું સ્થળ",
+     "sole": "પગનું તળિયું (જૂતાનું તળિયું)",
+     "staff": "સ્વરલિપિની પાંચ રેખાઓ (staff)",
+     "stitch": "ટાંકો",
+     "summative": "સત્રાંત (સારાંશ) મૂલ્યાંકન",
+     "sunny": "તડકાવાળું",
+     "the Prime Meridian": "મુખ્ય મધ્યાહ્ન રેખા",
+     "the Tropic of Cancer": "કર્કવૃત્ત",
+     "the melody": "સૂરાવલિ",
+     "upside down": "ઊંધું",
+     "vanishing point": "લોપ બિંદુ",
+     "wet": "ભીના કરો",
+     "wrench": "પાનું (રેન્ચ)"
+    }
+   },
+   "later_audits": [
+    {
+     "seed": 64,
+     "n": 25,
+     "sample": "all sentences that joined the gated route after the seed-63 audit (pass 10-12: picture descriptions and fixes)",
+     "ok": 20,
+     "minor": 5,
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "guj-gated-later-seed64.json": "52b0fe300ae4c0dc4f6db5b2ad7f3ad689a7d1556bbc21ebbb71caa2604bddf2",
+      "guj-seed64-blind.json": "e089d84d4d0b4f8f383557dc16d6b225bdbd277bd5292669f69f0eff9195b58c",
+      "guj-seed64-grades.json": "b9214a26b526e5c269e1def86057838f1ee9de8ca8477b678c938e926726ff10"
+     },
+     "after_audit": {
+      "fixed": [
+       "a curve approximated by polynomials",
+       "a box with push, friction and gravity forces",
+       "substitution",
+       "primes up to 30 highlighted",
+       "a staff with whole, half and quarter notes"
+      ]
+     },
+     "released_pool": {
+      "sentences": {
+       "a 2 by 2 matrix": "2 હરોળ અને 2 સ્તંભવાળો શ્રેણિક",
+       "a box with push, friction and gravity forces": "ધક્કો, ઘર્ષણ અને ગુરુત્વાકર્ષણનાં બળો લાગતું ખોખું",
+       "a circle with its radius": "ત્રિજ્યા દર્શાવતું વર્તુળ",
+       "a complex number as a point": "બિંદુ રૂપે સંકર સંખ્યા",
+       "a curve approximated by polynomials": "બહુપદીઓ વડે આસન્ન રીતે દર્શાવેલો વક્ર",
+       "a direction that only stretches": "એવી દિશા જેમાં સદિશ ફક્ત લંબાય છે",
+       "a drum keeping the beat": "તાલ જાળવતો ઢોલ",
+       "a first aid kit": "પ્રાથમિક સારવારની પેટી",
+       "a logarithm curve": "લઘુગણકનો વક્ર",
+       "a map with a key and a compass arrow": "સંકેત-સૂચિ અને હોકાયંત્રના તીરવાળો નકશો",
+       "a parabola crossing at 2 and 3": "2 અને 3 આગળ અક્ષને છેદતો પરવલય",
+       "a ruler": "માપપટ્ટી",
+       "a seed with water grows into a seedling": "પાણી મળતાં બીજમાંથી રોપો ઊગે છે",
+       "a staff with whole, half and quarter notes": "પૂર્ણ, અડધા અને ચોથા ભાગના સૂર (notes) વાળી સ્વરલિપિની પાંચ રેખાઓ (staff)",
+       "a vector": "સદિશ",
+       "add the indices": "ઘાતાંકો ઉમેરો",
+       "an enzyme turns a substrate into a product": "ઉત્સેચક પ્રક્રિયકને નીપજમાં ફેરવે છે",
+       "concrete, pictorial, abstract": "મૂર્ત, ચિત્રાત્મક, અમૂર્ત",
+       "halves filling a bar": "પટ્ટીને ભરતા અડધા ભાગ",
+       "primes up to 30 highlighted": "30 સુધીની અવિભાજ્ય સંખ્યાઓ ચિહ્નિત કરેલી",
+       "screen, filter, disinfect": "ચાળો, ગાળો, જંતુમુક્ત કરો",
+       "substitution": "આદેશ (substitution)",
+       "tens rods and ones cubes": "દશકની સળીઓ અને એકમના ઘન",
+       "the equator and the Prime Meridian on a globe": "પૃથ્વીના ગોળા પર વિષુવવૃત્ત અને મુખ્ય રેખાંશવૃત્ત",
+       "the scales of justice": "ન્યાયનું ત્રાજવું"
+      }
+     }
+    },
+    {
+     "seed": 67,
+     "n": 34,
+     "sample": "all lesson sentences changed by the germs fix (graded together with the 32 Easy paragraphs)",
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "guj-seed67-blind.json": "b2e0b5ac6bd4be50de8df828627a0b557cc7d714328ce0f6c0f144f1c216eb5e",
+      "guj-seed67-grades.json": "330dd4bf67db4ea008af10ad98f4a348c84265fdc66f0f4a37003bdcc84ec0d2",
+      "guj-easy-blind.json": "fc2ec69d9806b2e99baf97bf7da08a9c6b9b6b33dcc11fda19e6c02e6a165500",
+      "guj-easy-grades.json": "d33c92eca51cd4f42c882c0389f2810c2c7a4ee63c172a4f942600619230f6fe"
+     },
+     "released_pool": {
+      "sentences": {
+       "Dirty water can carry germs that cause disease.": "ગંદા પાણીમાં રોગ પેદા કરતા જંતુઓ હોઈ શકે છે.",
+       "Clear water can still contain harmful germs.": "ચોખ્ખું દેખાતું પાણી પણ હાનિકારક જંતુઓ ધરાવી શકે છે.",
+       "Soap, water and 20 seconds of scrubbing remove germs.": "સાબુ, પાણી અને 20 સેકન્ડ ઘસવાથી જંતુઓ દૂર થાય છે.",
+       "Germs, vaccines and the immune system": "જંતુઓ, રસી અને રોગપ્રતિકારક તંત્ર",
+       "Some germs make us ill.": "કેટલાક જંતુઓ આપણને બીમાર બનાવે છે.",
+       "Washing hands with soap and clean water removes germs that can make us ill.": "સાબુ અને સ્વચ્છ પાણીથી હાથ ધોવાથી આપણને બીમાર કરી શકે તેવા જંતુઓ દૂર થાય છે.",
+       "Soap molecules have one end that sticks to water and one that sticks to oils, so they lift dirt and germs off the skin to be rinsed away.": "સાબુના અણુઓનો એક છેડો પાણીને ચોંટે છે અને બીજો તેલને ચોંટે છે, તેથી તે ચામડી પરથી મેલ અને જંતુઓને ઉઠાવી લે છે, જે પછી પાણીથી ધોવાઈ જાય છે.",
+       "Vaccines show the immune system a harmless version or part of a germ, so it can respond faster later.": "રસીઓ રોગપ્રતિકારક તંત્રને જંતુનું હાનિરહિત સ્વરૂપ કે તેનો ભાગ બતાવે છે, જેથી તે પછીથી વધુ ઝડપથી પ્રતિભાવ આપી શકે.",
+       "Vaccines help the immune system recognise germs.": "રસીઓ રોગપ્રતિકારક તંત્રને જંતુઓને ઓળખવામાં મદદ કરે છે.",
+       "Which word means: “A tiny germ that reproduces inside cells.”": "કયા શબ્દનો અર્થ છે: “કોષોની અંદર પ્રજનન કરતું ખૂબ નાનું જંતુ.”",
+       "2 seconds is too short to remove germs.": "જંતુઓ દૂર કરવા માટે 2 સેકન્ડ બહુ ઓછી છે.",
+       "Which word means: “Helps lift dirt and germs off skin.”": "કયા શબ્દનો અર્થ છે: “ચામડી પરથી ગંદકી અને જંતુઓ દૂર કરવામાં મદદ કરે છે.”",
+       "Vaccines help the _____ recognise germs.": "રસી _____ ને જંતુઓ ઓળખવામાં મદદ કરે છે.",
+       "Killing harmful germs in water, for example with chlorine, is called disinfection.": "પાણીમાંના હાનિકારક જંતુઓને મારી નાખવાને, ઉદાહરણ તરીકે ક્લોરિનથી, જંતુમુક્તિ કહેવામાં આવે છે.",
+       "Large objects are screened out, small particles settle or are filtered out, and then the water is disinfected, often with chlorine, to kill germs.": "મોટી વસ્તુઓને જાળી વડે અલગ કરાય છે, નાના કણો નીચે બેસી જાય છે અથવા ગાળી લેવાય છે, અને પછી જંતુઓને મારવા પાણીને, ઘણી વાર ક્લોરિનથી, જંતુમુક્ત કરાય છે.",
+       "Killing harmful germs in water, for example with chlorine, is called _____.": "પાણીમાં હાનિકારક જંતુઓને મારી નાખવું, ઉદાહરણ તરીકે ક્લોરિનથી, તેને _____ કહેવામાં આવે છે.",
+       "White blood cells make antibodies that recognise specific germs.": "શ્વેત રક્તકણો એન્ટિબોડી બનાવે છે, જે ચોક્કસ જંતુઓને ઓળખે છે.",
+       "germ": "જંતુ",
+       "Fill the gap: Killing harmful germs in water, for example with chlorine, is called _____.": "ખાલી જગ્યા ભરો: પાણીમાં હાનિકારક જંતુઓને મારી નાખવું, ઉદાહરણ તરીકે ક્લોરિનથી, તેને _____ કહેવામાં આવે છે.",
+       "germs": "જંતુઓ",
+       "Scrubbing with soap is what removes germs.": "સાબુથી ઘસીને ધોવાથી જ જંતુઓ દૂર થાય છે.",
+       "A tiny germ that reproduces inside cells.": "કોષોની અંદર પ્રજનન કરતું ખૂબ નાનું જંતુ.",
+       "Washing hands with soap and water removes germs.": "સાબુ અને પાણીથી હાથ ધોવાથી જંતુઓ દૂર થાય છે.",
+       "Fill the gap: Vaccines help the _____ recognise germs.": "ખાલી જગ્યા ભરો: રસી _____ ને જંતુઓ ઓળખવામાં મદદ કરે છે.",
+       "Vaccines train the immune system to recognise a germ so the body can fight it quickly.": "રસીઓ રોગપ્રતિકારક તંત્રને જંતુ ઓળખતાં શીખવે છે, જેથી શરીર તેની સામે ઝડપથી લડી શકે.",
+       "Some germs are too small, so disinfection kills them.": "કેટલાક જંતુઓ ખૂબ નાના હોય છે, તેથી જંતુમુક્તિ તેમને મારી નાખે છે.",
+       "That is the meaning of “germs”.": "એ “જંતુઓ” નો અર્થ છે.",
+       "Illness caused by germs.": "જંતુઓ દ્વારા થતી બીમારી.",
+       "Helps lift dirt and germs off skin.": "ચામડી પરથી ગંદકી અને જંતુઓ દૂર કરવામાં મદદ કરે છે.",
+       "What does “germs” mean?": "“જંતુઓ” નો અર્થ શું છે?",
+       "Germs travel on hands.": "જંતુઓ હાથ દ્વારા ફેલાય છે.",
+       "Germs can pass from person to person.": "જંતુઓ એક વ્યક્તિમાંથી બીજી વ્યક્તિમાં ફેલાઈ શકે છે.",
+       "Which word means: “Illness caused by germs.”": "કયા શબ્દનો અર્થ છે: “જંતુઓ દ્વારા થતી બીમારી.”",
+       "To kill remaining germs": "બાકીના જંતુઓને મારી નાખવા માટે"
+      }
+     }
+    },
+    {
+     "seed": 77,
+     "shuffle_seed": 7777,
+     "date": "2026-11-29",
+     "kind": "release re-audit after spelling/context fixes (pass 22)",
+     "pass": false,
+     "per_route": {
+      "reviewed-confirmed": {
+       "ok": 30
+      },
+      "changed-29nov": {
+       "ok": 23,
+       "minor": 4
+      },
+      "code-built": {
+       "ok": 29,
+       "minor": 1
+      },
+      "reviewed-rewrite": {
+       "ok": 27,
+       "minor": 2,
+       "serious": 1
+      },
+      "reviewed-rewrite-gated": {
+       "minor": 2,
+       "ok": 27,
+       "serious": 1
+      },
+      "frame": {
+       "ok": 22,
+       "minor": 7,
+       "serious": 1
+      },
+      "reviewed-rewrite-gated-new": {
+       "ok": 1
+      }
+     },
+     "serious_ids": [
+      "g044",
+      "g064",
+      "g150"
+     ],
+     "files": {
+      "grades": "runs/translate/audit/guj-seed77-grades.json",
+      "sample": "runs/translate/audit/guj-release-sample-seed77.json",
+      "grades_sha256": "b2f7fee2b682d26b6a77ad989b5f799aeb5808519c3d5a84f0e194dfdfbfc32d"
+     },
+     "note": "FAILED (3 serious: reviewed-rewrite 1, gated 1, frame 1). Kept as failed; all 3 serious and 16 minor fixed (decisions guj_after_audit77.json, guj_binary_unify.json, pattern write_like); re-audit with fresh seed 78. AI grader, so 🟡."
+    },
+    {
+     "seed": 78,
+     "shuffle_seed": 7878,
+     "date": "2026-11-29",
+     "pass": true,
+     "per_route": {
+      "frame": {
+       "ok": 30
+      },
+      "changed-after-77": {
+       "ok": 40,
+       "minor": 3
+      },
+      "reviewed-rewrite": {
+       "ok": 28,
+       "minor": 2
+      },
+      "reviewed-rewrite-gated": {
+       "ok": 28,
+       "minor": 2
+      },
+      "reviewed-confirmed": {
+       "ok": 29,
+       "minor": 1
+      },
+      "code-built": {
+       "ok": 30
+      },
+      "gated-not-released": {
+       "ok": 1
+      }
+     },
+     "serious": 0,
+     "minor_ids": [
+      "h003",
+      "h053",
+      "h080",
+      "h107",
+      "h108",
+      "h132",
+      "h176",
+      "h186"
+     ],
+     "rule": "0 serious; blind AI grader reading one file; fresh seed",
+     "grader_kind": "ai",
+     "sample": "release sample seed 78 (5 routes x 30) + all 43 sentences changed after audit 77 + every gated sentence not yet released",
+     "files": {
+      "guj-seed78-blind.json": "2b5db2ab9796a41fbf6e92f26d93b73a21346c9693c367af15b8589b03bef681",
+      "guj-seed78-grades.json": "cb2b6aaa930f9a71638fd852caa59a7f3241cbec3a256ec7fc65854ec6d7a7e2"
+     },
+     "released_pool": {
+      "note": "exact texts graded in seed 78 (no serious)",
+      "sentences": {
+       "Line up ones under ones, tens under tens, hundreds under hundreds.": "એકમ નીચે એકમ, દશક નીચે દશક, સેંકડા નીચે સેંકડા ગોઠવો.",
+       "Find the common difference of an arithmetic sequence.": "સમાંતર શ્રેણીનો સામાન્ય તફાવત શોધો.",
+       "Laws of indices": "ઘાતાંકના નિયમો",
+       "Antiderivative x².": "પ્રતિવિકલિત x².",
+       "A tiny germ that reproduces inside cells.": "કોષોની અંદર પ્રજનન કરતું ખૂબ નાનું જંતુ.",
+       "Point to each thing as you say its number.": "દરેક વસ્તુની સંખ્યા બોલો ત્યારે તેના તરફ આંગળી ચીંધો.",
+       "Spread tells how far data are from the middle.": "પ્રસાર બતાવે છે કે માહિતી વચ્ચેથી કેટલી દૂર છે.",
+       "A negative times a negative is positive.": "ઋણ ગુણ્યા ઋણ ધન થાય છે.",
+       "Separate": "અલગ રાખો",
+       "The variance is the mean of the squared distances from the mean.": "વિચરણ એટલે મધ્યકથી અંતરના વર્ગોનો મધ્યક.",
+       "Algebraic expressions": "બૈજિક પદાવલિઓ",
+       "One box in a spreadsheet.": "સ્પ્રેડશીટનું એક ખાનું.",
+       "Order does not matter: combinations.": "ક્રમ મહત્ત્વનો નથી: સંચય.",
+       "Style": "સજાવટ",
+       "laundry": "કપડાંની ધુલાઈ",
+       "Split into tens and ones, multiply each, then add.": "દશક અને એકમમાં વહેંચો, દરેકને ગુણો, પછી ઉમેરો.",
+       "A board for mixing paints.": "રંગો ભેળવવા માટેનું પાટિયું.",
+       "Matrices and determinants": "શ્રેણિક અને નિશ્ચાયક",
+       "Hypotenuse?": "કર્ણ?",
+       "Negative numbers": "ઋણ સંખ્યાઓ",
+       "pyramids by the Nile": "નાઇલ નદી પાસે પિરામિડ",
+       "pour": "રેડો",
+       "Describe pharaohs and hieroglyphs.": "ફારુનો અને ચિત્રલિપિનું વર્ણન કરો.",
+       "halves filling a bar": "પટ્ટીને ભરતા અડધા ભાગ",
+       "catalyst": "ઉદ્દીપક",
+       "The radius of convergence of a power series is the radius of the largest disk in which the series converges.": "ઘાત શ્રેણીની અભિસરણ ત્રિજ્યા એટલે જેમાં શ્રેણી અભિસારી હોય તેવી સૌથી મોટી તકતીની ત્રિજ્યા.",
+       "The least-squares regression line passes through the mean of x and the mean of y.": "ન્યૂનતમ વર્ગ નિયતસંબંધ રેખા x ના મધ્યક અને y ના મધ્યકમાંથી પસાર થાય છે.",
+       "A fair dice gives P(6) = 1/6.": "ન્યાયી પાસા માટે P(6) = 1/6.",
+       "A library lends books.": "પુસ્તકાલય પુસ્તકો વાંચવા આપે છે.",
+       "Wash": "ધુઓ",
+       "Living and non-living things": "સજીવ અને નિર્જીવ વસ્તુઓ"
+      }
+     }
+    },
+    {
+     "seed": 79,
+     "shuffle_seed": 7979,
+     "date": "2026-12-03",
+     "kind": "mini audit: unreviewed-gap texts and changes after audit 78",
+     "pass": false,
+     "per_route": {
+      "unreviewed-gap-rewritten": {
+       "ok": 340,
+       "minor": 17,
+       "serious": 2
+      },
+      "unreviewed-gap-confirmed": {
+       "ok": 101,
+       "minor": 4
+      },
+      "after-audit78-rewritten": {
+       "ok": 20,
+       "minor": 2
+      }
+     },
+     "serious": 2,
+     "serious_ids": [
+      "ga166",
+      "ga172"
+     ],
+     "minor": 23,
+     "rule": "0 serious; blind AI grader reading one file; fresh seed",
+     "grader_kind": "ai",
+     "note": "FAILED. Kept as failed; every serious and minor finding fixed (decisions guj_after_audit79.json, staff@arts, bread loanword, power unified as કાર્યત્વરા). Changed texts go to a fresh-seed re-audit.",
+     "files": {
+      "guj-seed79-a-blind.json": "d99cb2a0ac5939b2409a5eaf83c00a0b82faa081c5f152662b20c0a3aaa621a6",
+      "guj-seed79-a-grades.json": "877fd16a2dd20ccd753f88530afe7d4abe30451000673ded53ec593914b601c8",
+      "guj-seed79-b-blind.json": "5209c40fac9e344118e351e0d13c86f71274e252927e7bfedefe07d29bfd16d3",
+      "guj-seed79-b-grades.json": "1a4bd1ac39dfb80c925a314cbb4b2f89ee7b1f532b3eba56f2a560a8b83ba5f5",
+      "guj-seed79-key.json": "2ef8a739295e9eb022e13fa53b43f3d6f2b0eb4bc36a0b201aa37988758d591e"
+     }
+    },
+    {
+     "seed": 80,
+     "shuffle_seed": 8080,
+     "date": "2026-12-03",
+     "kind": "re-audit after failed audit 79: all 43 changed texts, every gated text not yet released (19), and 40 random decoys",
+     "n": 102,
+     "per_route": {
+      "decoy-first-pass": {
+       "ok": 9
+      },
+      "changed-after-79": {
+       "ok": 41,
+       "minor": 2
+      },
+      "gated-not-released": {
+       "ok": 18,
+       "minor": 1
+      },
+      "decoy-reviewed-rewrite": {
+       "minor": 1,
+       "ok": 13
+      },
+      "decoy-frame": {
+       "ok": 4,
+       "minor": 1
+      },
+      "decoy-reviewed-rewrite-gated": {
+       "minor": 1,
+       "ok": 4
+      },
+      "decoy-ai-draft": {
+       "ok": 3
+      },
+      "decoy-n-best": {
+       "ok": 1
+      },
+      "decoy-term-repair": {
+       "ok": 1
+      },
+      "decoy-code-built": {
+       "ok": 2
+      }
+     },
+     "serious": 0,
+     "minor": 6,
+     "pass": true,
+     "rule": "0 serious; blind AI grader reading one file; fresh seed",
+     "grader_kind": "ai",
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "Some reptiles have three; humans have four.": "કેટલાક સરીસૃપના હૃદયમાં ત્રણ ખાનાં હોય છે; માણસના હૃદયમાં ચાર.",
+       "There are _____ continents.": "કુલ _____ ખંડ છે.",
+       "Read notes on a staff.": "સ્વરપટ્ટી પર સૂર વાંચો.",
+       "Samples must be labelled correctly, handled with gloves and tested carefully.": "નમૂનાઓ પર યોગ્ય લેબલ હોવું જોઈએ, તેમને મોજાં પહેરીને સંભાળવા જોઈએ અને કાળજીથી તપાસવા જોઈએ.",
+       "What is binary 110 in decimal?": "દ્વિઆધારી 110 દશાંશમાં કેટલા થાય?",
+       "Factorising and cancelling often removes a 0/0 problem.": "અવયવીકરણ કરીને સામાન્ય અવયવ રદ કરવાથી ઘણી વાર 0/0 ની સમસ્યા દૂર થાય છે.",
+       "A saw cuts by moving back and forth.": "કરવત આગળ-પાછળ ચલાવવાથી કાપે છે.",
+       "Publicity is making something widely known.": "પ્રસિદ્ધિ એટલે કોઈ વસ્તુને વ્યાપક રીતે જાણીતી બનાવવી.",
+       "Green comes from yellow and blue.": "પીળો અને વાદળી ભેળવવાથી લીલો રંગ બને છે.",
+       "Study sessions spread out over time.": "સમયાંતરે વહેંચાયેલાં અભ્યાસ-સત્રો.",
+       "The largest continent is _____.": "સૌથી મોટો ખંડ _____ છે.",
+       "A file smooths surfaces.": "કાનસ સપાટીને લીસી બનાવે છે.",
+       "Protons are positive, not electrons.": "ધન વિદ્યુતભાર પ્રોટોન પર હોય છે, ઇલેક્ટ્રોન પર નહીં.",
+       "Use Bayes' theorem to update a probability.": "સંભાવનાને સુધારવા બેઝનું પ્રમેય વાપરો.",
+       "Holidays are not a listed article.": "રજાઓ યાદીમાંની કોઈ કલમ નથી.",
+       "amps": "એમ્પિયર",
+       "The law stating that mass is neither created nor destroyed is the law of _____ of mass.": "દળ ન તો સર્જાય છે ન તો નાશ પામે છે એવું કહેતો નિયમ દળ _____ નો નિયમ છે.",
+       "Solve quadratic equations by factorising.": "અવયવીકરણથી દ્વિઘાત સમીકરણો ઉકેલો.",
+       "Sew a running stitch and a seam.": "કાચા ટાંકા અને એક સાંધો સીવો.",
+       "hieroglyphics": "ચિત્રલિપિ",
+       "The steady pulse in music.": "સંગીતમાં નિયમિત ધબકાર.",
+       "Not alive, like a rock.": "નિર્જીવ, જેમ કે પથ્થર.",
+       "exhaust": "એક્ઝોસ્ટ (ધુમાડો બહાર કાઢવો)",
+       "A power of a power multiplies the indices: (aᵐ)ⁿ = aᵐⁿ.": "ઘાતનો ઘાત લેતાં ઘાતાંકો ગુણાય છે: (aᵐ)ⁿ = aᵐⁿ.",
+       "Some people mix up the moral with the plot.": "કેટલાક લોકો બોધ અને કથાવસ્તુને ગૂંચવી નાખે છે.",
+       "Wash": "ધુઓ"
+      }
+     },
+     "files": {
+      "guj-seed80-blind.json": "45a768205bfdce60c4eedb474669d081c49869c9b047c575857c28421d63700e",
+      "guj-seed80-grades.json": "1b48cdd957501fec9a2e12255171a7783256718be338c769170fe466869ec063",
+      "guj-seed80-key.json": "2700dafaaf4e33e6d345c2aa168dc6eb3cc32d3d8117f5123a3b1a52f9ae346c"
+     },
+     "after_audit": {
+      "fixed": [
+       "Computer scientists compare algorithms by how their running time grows with the size of the input.",
+       "Samples must be labelled correctly, handled with gloves and tested carefully.",
+       "A tree that bears cones.",
+       "pay interest",
+       "Summative assessment sums up learning at the end."
+      ],
+      "kept": {
+       "exhaust": "glossary for the exhaust step of the four-stroke engine; 'expelling the smoke' names the step, as the lesson needs"
+      }
+     }
+    },
+    {
+     "seed": 83,
+     "date": "2026-12-03",
+     "kind": "mini audit of the last fixes (lesson + interface) with decoys",
+     "n": 30,
+     "per_route": {
+      "decoy-lesson": {
+       "ok": 13,
+       "minor": 2
+      },
+      "decoy-ui": {
+       "ok": 10
+      },
+      "ui-held": {
+       "ok": 4
+      },
+      "lesson-gated-new": {
+       "minor": 1
+      }
+     },
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "guj-seed83-blind.json": "0ff0373a5572bae280f194b09b079735997ef117bb8364b7a6bbec8b377aa50a",
+      "guj-seed83-grades.json": "3c3c2f5b0c04658ceb47afd77b079d73a7ce27f832ae0e68362aa6c545a313a3",
+      "guj-seed83-mini-key.json": "63ef7b8c70e1fb4f14f676b117d5eb68cff6d9ac77ba1bccdcd31295bec28872"
+     },
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "Summative assessment sums up learning at the end.": "સંકલિત (સત્રાંત) મૂલ્યાંકન અંતે શીખેલાનો સારાંશ આપે છે."
+      }
+     },
+     "after_audit": {
+      "fixed": [
+       "The instructions on a medicine.",
+       "A group of players on the same side in a game is a team."
+      ],
+      "kept": [
+       "Summative assessment sums up learning at the end. (two graders suggested opposite terms)"
+      ],
+      "note": "Kept: these texts passed this audit with no serious finding. The suggestions are style preferences, and several reverse a fix made after the previous audit (for example 'Technology inside', 'identity'), so changing them again would only restart the gate. Listed for the native-speaker review."
+     }
+    },
+    {
+     "seed": 84,
+     "shuffle_seed": 8484,
+     "date": "2026-12-03",
+     "kind": "mini audit: the 73 texts reviewed after pass 28 (never reviewed before) plus 27 decoys",
+     "n": 100,
+     "per_route": {
+      "reviewed-after-p28": {
+       "ok": 66,
+       "minor": 7
+      },
+      "decoy-reviewed-rewrite": {
+       "minor": 1,
+       "ok": 13
+      },
+      "decoy-n-best": {
+       "ok": 1
+      },
+      "decoy-first-pass": {
+       "minor": 1,
+       "ok": 6
+      },
+      "decoy-reviewed-rewrite-gated": {
+       "ok": 2
+      },
+      "decoy-code-built": {
+       "ok": 1
+      },
+      "decoy-frame": {
+       "ok": 2
+      }
+     },
+     "serious": 0,
+     "minor": 9,
+     "pass": true,
+     "grader_kind": "ai",
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "Volume is how loud it is.": "અવાજનું પ્રમાણ (વૉલ્યુમ) એટલે અવાજ કેટલો મોટો છે.",
+       "West is at a right angle to north.": "પશ્ચિમ દિશા ઉત્તર સાથે કાટખૂણો બનાવે છે.",
+       "Recovery is getting better.": "સાજા થવું એટલે તબિયતમાં સુધારો થવો.",
+       "Fins are for swimming and steering.": "મીનપક્ષ તરવા અને દિશા બદલવા માટે હોય છે.",
+       "East is at a right angle to north.": "પૂર્વ દિશા ઉત્તર સાથે કાટખૂણો બનાવે છે.",
+       "the Tropic of Cancer": "કર્કવૃત્ત",
+       "Compound interest grows savings faster.": "ચક્રવૃદ્ધિ વ્યાજથી બચત ઝડપથી વધે છે.",
+       "Up is not a compass direction.": "ઉપર એ હોકાયંત્રની દિશા નથી.",
+       "The joule measures energy.": "જૂલ ઊર્જા માપવાનો એકમ છે.",
+       "a drum keeping the beat": "તાલ જાળવતો ઢોલ",
+       "A tendon joins muscle to bone.": "સ્નાયુબંધ સ્નાયુને હાડકા સાથે જોડે છે."
+      }
+     },
+     "after_audit": {
+      "queued": [
+       {
+        "en": "To find a percentage of an amount, multiply: 20% of 150 = 0.2 × 150 = 30.",
+        "reason": "Imperative 'ગુણો' is terse/unnatural; 'ગુણાકાર કરો' is standard.",
+        "suggested": "કોઈ જથ્થાના ટકા શોધવા માટે ગુણાકાર કરો: 150 ના 20% = 0.2 × 150 = 30."
+       },
+       {
+        "en": "Fill the gap: In 4/4 time, a quarter note lasts _____ beat.",
+        "reason": "'ધબકાર' (heartbeat) is less natural than the musical term 'માત્રા' for beat.",
+        "suggested": "ખાલી જગ્યા ભરો: 4/4 તાલમાં ચતુર્થાંશ સ્વર _____ માત્રા સુધી ચાલે છે."
+       },
+       {
+        "en": "A hem is a folded and sewn edge, not a join between two pieces.",
+        "reason": "'કિનારી' means border/edge generally; the sewing term for hem is 'ઓટણ'.",
+        "suggested": "ઓટણ (હેમ) એ વાળીને સીવેલી ધાર છે, બે ટુકડા વચ્ચેનું જોડાણ નથી."
+       },
+       {
+        "en": "In 4/4 time, a quarter note lasts _____ beat.",
+        "reason": "'ધબકાર' (heartbeat) is less natural than the musical term 'માત્રા' for beat.",
+        "suggested": "4/4 તાલમાં ચતુર્થાંશ સ્વર _____ માત્રા સુધી ચાલે છે."
+       },
+       {
+        "en": "Keep it to one or two pages, put the newest items first, use clear headings, tell the truth and check spelling.",
+        "reason": "'વસ્તુઓ' is odd for CV entries; 'વિગતો' reads more naturally.",
+        "suggested": "એક કે બે પાના પૂરતું રાખો, સૌથી નવી વિગતો પહેલાં મૂકો, સ્પષ્ટ શીર્ષકો વાપરો, સાચું લખો અને જોડણી તપાસો."
+       },
+       {
+        "en": "Fill the gap: In 4/4 time, a whole note lasts _____ beats.",
+        "reason": "'ધબકાર' (heartbeat) is less natural than the musical term 'માત્રા' for beats.",
+        "suggested": "ખાલી જગ્યા ભરો: 4/4 તાલમાં પૂર્ણ સ્વર _____ માત્રા સુધી ચાલે છે."
+       },
+       {
+        "en": "Compound interest grows savings faster.",
+        "reason": "Comparative 'faster' weakened to 'ઝડપથી'; 'વધુ ઝડપથી' is closer.",
+        "suggested": "ચક્રવૃદ્ધિ વ્યાજથી બચત વધુ ઝડપથી વધે છે."
+       },
+       {
+        "en": "A zip is a fastener.",
+        "reason": "'બંધ કરવાનું સાધન' is an awkward rendering of 'fastener'.",
+        "suggested": "ઝિપ કપડાં બંધ કરવાની એક સાંકળી (ફાસ્ટનર) છે."
+       },
+       {
+        "en": "In 4/4 time, a whole note lasts _____ beats.",
+        "reason": "'ધબકાર' (heartbeat) is less natural than the musical term 'માત્રા' for beats.",
+        "suggested": "4/4 તાલમાં પૂર્ણ સ્વર _____ માત્રા સુધી ચાલે છે."
+       }
+      ],
+      "note": "minor findings queued for the next Gujarati review batch (musical 'beat' term ધબકાર vs માત્રા is a term decision across all music sentences)"
+     },
+     "files": {
+      "guj-seed84-blind.json": "9f33538359d6acf86943efde392224bd077600cb63816b504503532c0a5ec60c",
+      "guj-seed84-grades.json": "a6779a3e99825a5cc50687c131567d3a1489f3de85c37aa5dc298004fed319bc",
+      "guj-seed84-key.json": "e12b2c297e636815cac61d41d84408693353be2cc8411952a23c4d545ce57718"
+     }
+    },
+    {
+     "seed": 761,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 45,
+     "per_route": {
+      "fix": {
+       "ok": 4,
+       "minor": 3
+      },
+      "sense": {
+       "minor": 12,
+       "ok": 12,
+       "serious": 4
+      },
+      "decoy": {
+       "ok": 6,
+       "minor": 4
+      }
+     },
+     "serious": 4,
+     "pass": false,
+     "grader_kind": "ai",
+     "files": {
+      "guj-seed761-blind.json": "af0fd3d4bb707ca525c7ae557941f020fdd0b1c5692d46503c4e3bd259ef132d",
+      "guj-seed761-grades.json": "2e137db175dc4f21ce9c2f60e19af4d7d5b176ba5a250f7196e13d7a0a47103c",
+      "guj-seed761-sense-key.json": "2a8d64f5cb29915b58d36f663bba1f394843ed4a05c616cbd847cf95f065584b"
+     }
+    },
+    {
+     "seed": 775,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 58,
+     "per_route": {
+      "sense": {
+       "ok": 23,
+       "serious": 1,
+       "minor": 4
+      },
+      "decoy": {
+       "ok": 7,
+       "serious": 1,
+       "minor": 2
+      },
+      "fix": {
+       "ok": 18,
+       "minor": 2
+      }
+     },
+     "serious": 2,
+     "pass": false,
+     "grader_kind": "ai",
+     "files": {
+      "guj-seed775-blind.json": "6960c9a2d8906973c0799906493edc14c202c4ae102cd5ea0c4c61dd5beb71e9",
+      "guj-seed775-grades.json": "bb8659b32d8a14bda0525d3271b2d107683b552ca0d6dd576741d33a50b7d0ab",
+      "guj-seed775-sense-key.json": "e008ebad491d81cb3c4ec4893aa4f1467ac3651256349e03fbbc684f6d5075d2"
+     }
+    },
+    {
+     "seed": 776,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 59,
+     "per_route": {
+      "sense": {
+       "minor": 6,
+       "ok": 22
+      },
+      "fix": {
+       "ok": 19,
+       "minor": 2
+      },
+      "decoy": {
+       "minor": 2,
+       "ok": 8
+      }
+     },
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "guj-seed776-blind.json": "91b666ff5c4c2744d3e16f64808140f69c46fe1fe7f6b797d3a87fdfc57105ac",
+      "guj-seed776-grades.json": "2376ccc03aec7bcd6f6f3a46fc4333503115889c1284787707e368323634fc61",
+      "guj-seed776-sense-key.json": "0c96f1503c6d61c87bfc77b1fc7dbe0b9f3e9dccb9f96423eef3e1393575e490"
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "feed@farming",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "feed": "પશુઆહાર"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "To put things in their place.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "To put things in their place.": "વસ્તુઓને તેમની જગ્યાએ મૂકવી."
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "To collect the grown fish.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "To collect the grown fish.": "ઉછરેલી માછલી ભેગી કરવી."
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "A living thing that eats others.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "A living thing that eats others.": "બીજા સજીવોને ખાતો સજીવ."
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "A plan for what will be taught in one lesson is called a lesson what?",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "A plan for what will be taught in one lesson is called a lesson what?": "એક પાઠમાં શું શીખવાશે તેની યોજનાને પાઠ-શું કહેવાય છે?"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "plan@business",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "plan": "યોજના બનાવવી"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "consumer@science",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "consumer": "ઉપભોક્તા"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "To decide what to do and how.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "To decide what to do and how.": "શું કરવું અને કેવી રીતે, તે નક્કી કરવું."
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "subject@humanities",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "subject": "મુખ્ય વિષય"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "precipitation",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "precipitation": "વર્ષણ"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "feed@engineering",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "feed": "કાચો માલ"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "To gently lengthen a muscle.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "To gently lengthen a muscle.": "સ્નાયુને ધીમેથી લંબાવવો."
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "A plan for what will be taught in one lesson is a lesson plan.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "A plan for what will be taught in one lesson is a lesson plan.": "એક પાઠમાં શું શીખવાશે તેની યોજનાને પાઠ-યોજના કહે છે."
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "promotion",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "promotion": "પ્રચાર"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "Real objects you can touch.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "Real objects you can touch.": "તમે અડકી શકો તેવી વાસ્તવિક વસ્તુઓ."
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "plan@engineering",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "plan": "ઇમારતનો નકશો"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "To gather ripe crops.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "To gather ripe crops.": "પાકેલો પાક ભેગો કરવો."
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "harvest",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "harvest": "ઉપજ એકઠી કરવી"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "concrete@teaching",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "concrete": "મૂર્ત"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "fold",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "fold": "ગડી વાળવી"
+      }
+     }
+    },
+    {
+     "seed": 776,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "To keep cold.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "To keep cold.": "ઠંડું રાખવું."
+      }
+     }
+    }
+   ]
+  }
+ },
+ "files": {
+  "guj-release-sample-seed62.json": "b9316398b13510e6d19adfbeef603c8db9effda36636d449cace5fdac7bb3355",
+  "guj-seed62-blind.json": "54bbb124fcfe65c22dbb4e1edc873ca296b7cda6aae01dd23b282961ece44ada",
+  "guj-seed62-key.json": "5832de08bf4689c74c0d9c87def9cc392d51a8a7f392f6e3c49ce2ea395338e9",
+  "guj-seed62-grades.json": "54f03216d8f7d40f41facad02a7b9798f90eaecdc34ff5ba0dbde4296c6d1249"
+ },
+ "author": {
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "after_audit": {
+  "date": "2026-11-24",
+  "fixed": [
+   "Sun",
+   "civilian",
+   "screening",
+   "Something that can cause harm.",
+   "A CV, also called a résumé, is a short document that lists your education, skills and work experience.",
+   "Pin",
+   "hard hat",
+   "open question",
+   "note",
+   "Taking away within 10",
+   "Adding within 10",
+   "Adding within 100",
+   "Subtracting within 100",
+   "Count one kind of food in your kitchen today and again in a week.",
+   "Vital signs",
+   "vital signs",
+   "They measure vital signs such as temperature and pulse.",
+   "When it points to 6, it is half past.",
+   "Brush twice a day with fluoride toothpaste.",
+   "The shared ideas, customs and way of life of a group of people are its culture.",
+   "Trees that keep green leaves throughout the year are evergreen.",
+   "The main thing in a photo.",
+   "Land used to grow crops or raise animals.",
+   "1 litre = 1000 millilitres.",
+   "One litre is equal to 1000 millilitres."
+  ],
+  "note": "18 minor issues and the 1 serious (gated route) were corrected after grading; the seed-62 results above describe the text as graded. The gated route stays locked until a fresh audit (seed 63) passes."
+ },
+ "easy_words": {
+  "file": "vidya/mt_review/guj-easy.json",
+  "first_audit": "1 serious → failed",
+  "second_audit": "0 serious → passed"
+ }
+}

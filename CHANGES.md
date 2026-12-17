@@ -1,0 +1,249 @@
+# Changes since the handover zip (vidya-open.zip, SHA-256 472fab4a…014f)
+
+Copy these files over the same paths in `vidya-open/`.
+
+| File | What changed (2026-11-28) |
+|---|---|
+| `tests/perf/bench_maths_second_solver.py` | New text parsers (3×3 determinants, radius of convergence, Taylor coefficients, unit questions) and a picture reader that uses only the drawing's geometry |
+| `runs/benchmarks/maths_second_solver.json` | Run I: 2486/2486 solved, 2486 agree, 0 disagree |
+| `runs/benchmarks/maths_second_solver_log.md` | Runs F to I, including the 6 bar-chart disagreements in run H (solver bugs, fixed) |
+| `requirements.txt` | Added scikit-learn and wordfreq: 5 tests failed on a clean install without them |
+| `requirements.txt` (again, 28 Nov 11:45) | Added unidecode (pass 2 crashed without it for every non-Latin-script language), orjson, matplotlib, markdown (imported by project code, not installed on a clean setup) |
+| `runs/translate/models_pass2_sha256.txt` | SHA-256 of the NLLB-600M int8 and LaBSE files used for pass 2 |
+| `vidya/translate.py` | D62: minus-sign/bracket check (T2) and third-script letter check (purity) |
+| `DECISIONS.md` | Added D62 |
+| `scripts/rerun15.sh` | Rebuilt from the old logs (the original was not in the zip). Run for passes 2-5 |
+| `vidya/engine/patterns/<iso>.json` (14 new + amh) | D62: 77 code-built sentence templates per language, AI-written (Claude), not checked by native speakers; each used only after it passes the checks on real sentences. Amharic `opp_side` fixed (ትይዩ means parallel) |
+| `vidya/mt_drafts/<iso>.json` (14 new + amh) | Question frames (fill the gap, which word means, what does X mean, that is the meaning of X) for every language; Amharic also has 1,039 AI sentence drafts |
+| `vidya/mt_terms/amh.json` | Amharic loanwords and proper names (2,055 forms, listed with የ/ከ/በ/ለ prefixes and stems) and 11 native words that look like English sounds |
+| `vidya/mt_review/amh.json` | Amharic review store (AI reviewer, not a native speaker): all 4,155 sentences reviewed, 2,268 rewritten, 1,887 confirmed |
+| `vidya/engine/patterns/amh.json`, `vidya/mt_drafts/amh.json` (28 Nov 21:45) | Amharic templates and drafts aligned with the review terms: 50 of 77 patterns reworded (width ወርድ, opposite ተቃራኒ, ratio ጥምርታ, HCF ታላቁ የጋራ አካፋይ, ones/tens አሐዶች/አሥሮች, instructions in 2nd person singular). Each changed pattern is checked again on real sentences before use |
+| `review-decisions/` | The reviewer's rewrite decisions per batch, with a reason for each rewrite |
+| `harness_run15.sh` | Harness only (not part of the study): runs one language at a time and saves outputs after each |
+
+## In plain words
+The second maths checker now answers every one of the 2,486 maths questions by itself, including the 268 picture questions, and it agrees with the app on all of them. The list of Python packages was missing two that some tests need. The script that re-translates the other 15 languages was rebuilt and has now been run. Each of the 15 languages now has ready-made sentence templates and question frames, and all 4,155 Amharic sentences have been checked one by one (2,268 rewritten). The Amharic templates now use the same words as the checked sentences.
+
+## 3 Dec 2026: ownership (author's go)
+- LICENSE: "and Vidya Open contributors" -> "Sole author and sole copyright holder." Licence unchanged (AGPL-3.0-only code, CC BY-SA 4.0 content).
+- LICENSE-CONTENT.md: attribution line now names only the author.
+- CONTRIBUTING.md: rule 6, contributor licence agreement required before any outside contribution is merged (keeps dual licensing possible).
+- SHA256SUMS.txt / MERKLE_ROOT.txt are regenerated at the next full rebuild (run_all.py).
+
+## 3 Dec 2026: research name KP26 Research Lab (author's go)
+- Affiliation (2) "Independent researcher" -> "KP26 Research Lab, London, UK" in 824 files (code headers, docs, CITATION.cff, packs, UI sources). "Conducted independently; not an official Brunel University London project." kept everywhere.
+- Lab contact email kp26.research.lab@gmail.com added to README header and CITATION.cff (no personal email anywhere).
+- Co-author placeholders removed (sole author): CITATION.cff, README citation, app About card, impact report.
+- Translated texts that still say "independent researcher" in other languages are updated at each language's next UI/pack rebuild; PDFs and SHA256SUMS at the next full rebuild.
+- All changed files: kp26-brand-files.tgz; originals in review/before_kp26.tgz.
+
+## 4 Dec 2026: Bengali lessons and interface brought to the Gujarati standard
+All files: `ben-review-20261204.tgz`; native-speaker list `native-review/ben.json`, terms `native-review/ben_terms.md`.
+- Lessons: every unready sentence reviewed (891 model drafts + 986 failed texts written by hand); store 5,500+ items. Pass 17: 161 of 161 lessons offered, 6,379 of 6,379 sentences ready.
+- Lesson audits: 301 FAILED (1 serious: "transition matrix"), kept as failed; all findings fixed incl. minors. 302 PASSED (0 serious in 766), mini audits 303 (0/33), 309 (0/45) and 314 (0/33) PASSED.
+- Term unifications: data উপাত্ত, distribution বণ্টন (বিন্যাস = permutation), want ইচ্ছা (not শখ = hobby), vital signs জীবনলক্ষণ, median মধ্যক, count on "আরও N গুনুন".
+- Interface: all 1,580 strings reviewed. Bug found: 76 strings were marked "confirmed" with a corrected text that the build ignores, so the old machine text was shown (e.g. "গাণিতিক" for Mathematics); set to "rewritten". Rus and Guj checked: 0 such strings.
+- Interface audits 304, 305, 306, 307 (samples) and 308, 310, 311, 312, 313 (every string, four blind graders) FAILED with 19, 2, 1, 1, 5, 1, 2, 2, 2 serious; every fail is kept and every finding fixed. From 313 the grader rule says a house-term deviation is at most minor (set before grading). Audit 315 (every string) PASSED: 0 serious in 1,578. 1,579 of 1,580 strings shown.
+- Deterministic scans added to the routine: two English strings with one Bengali text; added brackets or quotes.
+- Orthography and maths-trap scans: clean apart from maths symbols (2πr, λv); 8 two-spelling words unified (ধমনী, নির্দেশাবলি, মিশর, জোহানেস, বাদামি, নিচের, আইগেনমান, আইগেনভেক্টর). Register scan: instructions use আপনি everywhere (5 code-built templates and 4 texts fixed; dialogue between friends keeps তুমি). Mini audit 316 PASSED (0/37). Pass 19: 161/161 lessons, 6,379/6,379 ready.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every Bengali lesson can now be shown in Bengali, and every button and message was checked one by one. The interface needed many rounds: independent blind checkers kept finding a few wrong words, which were fixed each time, until a full check found no serious errors. A native speaker should still confirm the word choices in the list.
+
+## 3 Dec 2026: Gujarati and Russian interface review, audits, passes
+All files: `guj-rus-ui-review-20261203.tgz`; decisions in `review-decisions/` (guj_ui_c*, rus_ui_*, *after_audit*).
+- New D61 rule: every interface string is reviewed like lesson sentences. Store `vidya/mt_review/<iso>-ui.json`, applied in `vidya/ui_translate.py` (step 4). A rewrite is shown if it passes every deterministic check and the meaning check; if only the meaning check fails it is held until a blind audit grades that exact text.
+- Gujarati interface: all 1,580 strings reviewed. Audit 81 FAILED (1 serious: "Advanced probability" read as "high likelihood"), kept as failed and fixed; audits 82 and 83 PASSED (0 serious). 1,579 of 1,580 strings shown.
+- Russian interface: all 1,580 strings reviewed (166 had been left in English). Audits 204 and 205 PASSED (0 serious). 1,575 of 1,580 shown (the rest are names kept in Latin).
+- Gujarati lessons: audit 79 FAILED (recorded), re-audit 80 and 83 PASSED; "power" in physics unified as કાર્યત્વરા; 73 never-reviewed texts reviewed. Audit 84 (the 73 texts) PASSED, 0 serious; 9 minor queued (incl. the music term for "beat"). Pass 30: 161 of 161 lessons, all 6,379 sentences ready.
+- Russian lessons: audit 203 PASSED; pass 14: 161 of 161 lessons, 6,379 of 6,379 sentences.
+- `app/js/app.js`: "Imported N approval(s)" now uses two proper strings, so languages get real plural forms (`vidya/ui_plurals.json`).
+- `vidya/ui_translate.py`: « » „ count as quotation marks. `vidya/translate.py`: "KP26 Research Lab" and "WebGPU" added to the names kept in Latin letters.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every button, menu and message in Gujarati and Russian has now been checked one by one, and many wrong machine translations were fixed. Independent blind checks found no serious errors in the final texts. Every Gujarati and Russian lesson can now be shown in that language.
+
+## 10 Dec 2026: licence, ownership and reproducibility files (approved by the author 10 Dec)
+- New COMMERCIAL.md (dual licence: AGPL free / paid commercial via lab email; what a paid licence cannot cover), NOTICE.md (ownership + third-party licences), REPRODUCE.md (commands, frozen seed 20261111, model names + SHA-256).
+- LICENSE: "Other option" paragraph; README: sell-it answer + Licences links; CITATION.cff: commercial note.
+- tests/test_contact.py: only the lab email appears (reserved example domains allowed). pytest 108 passed.
+- SHA256SUMS/MERKLE_ROOT to be regenerated at release.
+
+## 14 Dec 2026: Urdu review, audits, passes
+All files: `urd-review-20261214.tgz`; native-speaker list `native-review/urd.json` (22 terms).
+- Lessons: all 3,612 queued sentences reviewed, then the leftover lists of pass 6 (658 not ready, 887 failed) and the never-queued texts. Own loanword and native-word lists; spelling sweep; homoglyph and maths-trap scans: 0 hits.
+- Interface: all 1,579 strings in the review store reviewed (139 had been left in English).
+- Interface audit 541 (every string, four blind graders): PASSED, 0 serious in 1,573; 23 minor, 20 fixed, 3 kept with reasons (`review/urd_ui_kept_541.json`).
+- Lesson audit 542 (all 489 audit-gated sentences + 30 per route): FAILED, 3 serious in 609, all one term ("complex number" written مخلوط, which reads as "mixed"; now مختلط). The fail is kept; 62 texts and 3 code patterns fixed, including minors.
+- Lesson audit 543 (fresh seed): PASSED, 0 serious in 593; 16 minor, 15 texts and 1 pattern fixed, 7 kept with reasons (`review/urd_minor_queue_543.json`). Mini audit 544 of the changed texts with decoys: PASSED, 0 serious in 64.
+- Pass 9 was stopped at the start (fixes not applied yet) and is marked aborted. Pass 12: 6,379 of 6,379 sentences ready. Interface: 1,577 of 1,580 strings shown (the other 3 are names or code kept in Latin letters).
+- Slip recorded: a shell command damaged the Urdu word list on 14 Dec; it was restored from the pass 6 snapshot and all affected steps were repeated.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every Urdu lesson sentence and every button and message was checked one by one. An independent blind check found one wrong maths word (for "complex number"); it was fixed everywhere and a new blind check found no serious errors. A native speaker should still confirm the 22 listed word choices.
+
+## 14 Dec 2026: Persian (Dari) review, audits, passes
+All files: `prs-review-20261214.tgz`; native-speaker list `native-review/prs.json` (28 terms).
+- Lessons: all 3,866 queued sentences reviewed (3,662 rewritten into Dari as used in Afghan schools), then the leftover lists of pass 6 (517 not ready, 780 failed). No never-queued texts were left. Own loanword and native-word lists; two store sweeps; homoglyph and maths-trap scans: 0 real hits (2 false hits checked by hand).
+- Interface: all 1,579 strings in the review store reviewed (135 had been left in English).
+- Lesson audit 562 (all 599 audit-gated sentences + 30 per route, four blind graders): PASSED, 0 serious in 719; 22 minor, 18 fixed with a same-term sweep (34 texts), 4 kept with reasons (`review/prs_kept_562.json`).
+- Interface audit 561 (every string, four blind graders): FAILED, 2 serious in 1,574 ("code" misspelt کود, which reads as "fertiliser"; a count placeholder put after "before"). The fail is kept; 50 strings fixed, including minors and the same misspelling in 3 other strings and 1 lesson sentence; 2 kept with reasons (`review/prs_ui_kept_561.json`).
+- Interface audit 563 (fresh seed, every string): PASSED, 0 serious in 1,574; 18 minor, 23 strings fixed, 1 kept. Mini audits of the changed texts with decoys: 564 PASSED (0 serious in 49) and 565 PASSED (0 serious in 42); remaining minors are queued (`review/prs_minor_queue_564.json`, `review/prs_minor_queue_565.json`).
+- Pass 9: 6,379 of 6,379 sentences ready. Interface: 1,577 of 1,580 strings shown (the other 3 are names or code kept in Latin letters).
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every Dari lesson sentence and every button and message was checked one by one. An independent blind check of the buttons and messages found two real mistakes; they were fixed and a new blind check of every string found no serious errors. The blind check of the lessons found no serious errors. A native speaker should still confirm the 28 listed word choices.
+
+## 14 Dec 2026: Pashto review, audits, passes
+All files: `pbt-review-20261214.tgz`; native-speaker list `native-review/pbt.json` (25 terms).
+- Lessons: all 3,712 queued sentences reviewed (Pashto as written in Afghanistan), then the leftover lists of pass 6 (562 not ready, 905 failed). Own loanword and native-word lists; spelling sweep (92 texts); homoglyph and maths-trap scans: 0 real hits.
+- Interface: all 1,579 strings in the review store reviewed (161 had been left in English).
+- Lesson audit 582 (all 746 audit-gated sentences + route samples, four blind graders): FAILED, 8 serious in 858 (for example "crawl" written as a word for drinking, "referee", "scissors", "irrigation", "invoice is a bill"). The fail is kept; 96 texts fixed with same-term sweeps, plus 2 code patterns and 4 interface strings.
+- Lesson audit 583 (fresh seed): PASSED, 0 serious in 841; 31 minor, 37 texts and 1 pattern fixed, 5 kept with reasons (`review/pbt_kept_583.json`).
+- Interface audits (every string, four blind graders): 581 FAILED (3 serious in 1,576: "Year {0}" read as "{0} years", "humanitarian law" written as human rights, a lost negation); 584 FAILED (1 serious: "Welcome:" read as a greeting); 585 FAILED (1 serious: "Light" as a physics topic written as the adjective "bright"). All fails are kept; 64, 39 and 25 strings fixed, including minors.
+- Interface audit 586 (fresh seed): PASSED, 0 serious in 1,576; 23 minor, 23 strings fixed, 3 kept. Mini audit 587 of all changed texts with decoys: PASSED, 0 serious in 64; 12 minors queued for the native speaker (`review/pbt_minor_queue_587.json`).
+- Pass 10: 6,379 of 6,379 sentences ready. Interface: 1,576 of 1,580 strings shown (3 are names or code kept in Latin letters).
+- Slip recorded: one audit record was written twice by a mistyped command; the duplicate entry was removed from the gate file.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every Pashto lesson sentence and every button and message was checked one by one. Independent blind checks found some wrong words (for example for "crawl", "referee" and "Light"); each was fixed everywhere it appeared, and new blind checks then found no serious errors in the lessons or the interface. A native speaker should still confirm the 25 listed word choices.
+
+## 15 Dec 2026: Chinese (Mandarin) review, audits, passes
+All files: `cmn-review-20261215.tgz`; native-speaker list `native-review/cmn.json` (18 terms).
+- Lessons: all 3,878 queued sentences reviewed (Simplified Chinese as used in mainland China), then the leftover lists of pass 6 (742 not ready, 885 failed). Own word list `vidya/mt_terms/cmn.json` (24 phonetic loanword spellings; the transliteration check finds 0 hits for Chinese). Punctuation sweep (36 half-width marks made full-width); Traditional-character check: 0; homoglyph and maths-trap scans: 0 real hits (2 false positives).
+- Interface: all 1,585 strings in the review store reviewed (291 had been left in English).
+- Interface audit 621 (every string, four blind graders): FAILED, 37 serious in 1,574. All were in 103 strings where an earlier confirmed text no longer matched the model output, so raw model text was shown (for example 化学学, 经典机械学). The fail is kept; those strings were pinned to their reviewed texts and 86 more strings fixed, including minors ("lesson" written as "course", "check" wording).
+- Interface audit 622 (fresh seed): PASSED, 0 serious in 1,574; 28 minors fixed, 2 kept with reasons.
+- Lesson audit 623 (all 863 audit-gated sentences + route samples, four blind graders): FAILED, 5 serious in 983 ("Power" as "doing work", "Reflect" as "retell", "small numbers" as "decimals", the code keyword "for", a garbled probability sentence). The fail is kept; 48 texts and 3 code patterns fixed, including minors.
+- Lesson audit 624 (fresh seed): PASSED, 0 serious in 963; 23 texts and 1 pattern fixed. Mini audit 625 of all changed texts with decoys: PASSED, 0 serious in 74; 5 minors queued for the native speaker (`review/cmn_minor_queue_625.json`).
+- Pass 10: 6,379 of 6,379 sentences ready. Interface: 1,577 of 1,580 strings shown (Escape, Vidya and one name stay in Latin letters). Pass 11 after adding the word list: 6,379 of 6,379 ready (inputs unchanged during the run).
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every Chinese lesson sentence and every button and message was checked one by one. The first blind check of the buttons and menus found many wrong words, because some older checked texts were not being used; this was fixed for all of them. The first blind check of the lessons found 5 wrong words. After fixing everything, new blind checks found no serious errors. A native speaker should still confirm the 18 listed word choices.
+
+## 15 Dec 2026: French review, audits, passes
+All files: `fra-review-20261215.tgz`; native-speaker list `native-review/fra.json` (23 terms).
+- Lessons: all 4,261 queued sentences reviewed (standard French as used in France, "vous" throughout), then the leftover lists of pass 6 (570 not ready, 266 failed). Own word list `vidya/mt_terms/fra.json` (Latin script, so no loanword list; a reviewed same-spelling list instead). Sentence patterns rewritten to "vous" forms; sweeps for spacing before ? : ; ! %, « » quotes, word cards with articles and planet names; homoglyph and maths-trap scans: 0 real hits.
+- Engine change (D62): `vidya/translate.py` pure(): in a Latin-script language an unchanged copy of the English still fails, unless the exact English is on the language's reviewed `same_spelling` list in `mt_terms` (for French: planets such as Jupiter, code such as in and move_forward(), language names such as Hindi, and subject labels such as Sports or Fractions). Before this change these words could only pass with an added article or gloss.
+- Lesson audit 641 (all 263 audit-gated sentences + 30 per route, four blind graders): PASSED, 0 serious in 383; 29 texts and 3 patterns fixed after it (for example "How many ones are in N?" now asks for the ones digit, which is what the maths code expects).
+- Interface: all 1,580 strings reviewed (800 rewritten, 103 that had been left in English written). Interface audit 642 (every string, four blind graders): PASSED, 0 serious in 1,576; all 73 minors fixed, plus the same change in sister strings (101 strings).
+- Mini audit 643 of every changed or held text with decoys: FAILED, 1 serious in 161 (the code word "in" from a Python diagram was shown to the grader without its context and read as an untranslated word). The fail is kept; the item now carries its code context in audits, and the 3 minors were fixed.
+- Mini audit 644 (fresh seed): PASSED, 0 serious in 162; 2 minors queued for the native speaker (`review/fra_minor_queue_644.json`).
+- Pass 13: 6,379 of 6,379 sentences ready (inputs unchanged during the run). Interface: 1,580 of 1,580 strings shown, 0 kept in English.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every French lesson sentence and every button and message was checked one by one. Blind checks by separate graders found no serious errors in the lessons or the buttons. One small follow-up check failed once, because a word from a computer program was shown without saying it was code; that is now fixed and the repeat check passed. Numbers keep the English decimal point, because the app copies digits exactly. A native speaker should still confirm the 23 listed word choices.
+
+## 15 Dec 2026: Spanish review, audits, passes
+All files: `spa-review-20261215.tgz`; native-speaker list `native-review/spa.json` (24 terms).
+- Lessons: all 4,267 queued sentences reviewed (neutral international Spanish, "tú" throughout), then the leftover lists of pass 6 (525 not ready, 241 failed). Reviewed same-spelling list in `vidya/mt_terms/spa.json` (74 entries, for example newton, gas, tractor, bug, tempo, CO₂, language names and key names). Sweeps: lesson goals as infinitives, word cards without articles, sin as sen, T/F as V/F, IF…THEN as SI…ENTONCES, centuries as "siglo XVIII (18)", every fill-the-gap answer checked against its translated fact; sentence patterns aligned; homoglyph and maths-trap scans: 0 real hits.
+- Lesson audit 661 (all 140 audit-gated sentences + 30 per route, four blind graders): PASSED, 0 serious in 260; 7 of 8 minors fixed, 1 kept with a reason ("Test" = "Análisis" in a lab diagram, `review/spa_kept_661.json`). A new leak check (`review/leakcheck.py`) then found 30 glossary meanings that contained the word they define, which gave the answer away in "Which word means" quizzes; all 30 were rewritten.
+- Interface: all 1,580 strings reviewed (814 rewritten, including 82 that had been left in English). Interface audit 662 (every string, four blind graders): PASSED, 0 serious in 1,576. All 48 minors fixed; 5 in other words than the grader suggested, and in one the pronoun of "approve them" was kept because the app approves whole lessons (reasons in `review/spa_ui_kept_662.json`). Same change made in sister strings, plus 3 grammar fixes from a scan (y becomes e before i/hi, o becomes u before o): 58 strings in all.
+- Mini audit 663 of every text changed or held since the audits (69 lesson texts including the quiz frames built from changed meanings, 58 interface strings, the perspective gap item) with 20 decoys: PASSED, 0 serious in 148; 2 minors (the same "approve them" point in two strings) queued for the native speaker (`review/spa_minor_queue_663.json`).
+- Pass 9: 6,379 of 6,379 sentences ready (inputs unchanged during the run); 161 of 161 lessons shown in Spanish; 221 gap items kept, 0 dropped. Interface: 1,580 of 1,580 strings shown, 0 kept in English.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+- Found during this work, for all languages (not yet done): the interface string collector skips single lowercase words, so "right" (in the answer count line) and "new" (lesson list tag) stay in English in every language; the leak check should also be run on the languages finished earlier.
+
+### In plain words
+Every Spanish lesson sentence and every button and message was checked one by one. Blind checks by separate graders found no serious errors in the lessons, the buttons or the final changes. Some word meanings used in quizzes gave the answer away, so 30 of them were rewritten. Numbers keep the English decimal point, because the app copies digits exactly. A native speaker should still confirm the 24 listed word choices.
+
+## 15 Dec 2026: Portuguese review, audits, passes
+All files: `por-review-20261215.tgz`; native-speaker list `native-review/por.json` (25 terms).
+- Variety: Brazilian Portuguese, "você" throughout (author's choice on 15 Dec 2026).
+- Lessons: all 4,212 queued sentences reviewed, then the leftover lists of pass 6 (426 not ready, 337 failed); review store `vidya/mt_review/por.json` has 5,075 items (3,667 rewritten, 1,408 confirmed). Reviewed same-spelling list in `vidya/mt_terms/por.json` (81 entries, for example marketing, bug, lava, newton, watt, latitude, design, feedback, language and key names). Sweeps: lesson goals as infinitives, word cards without articles, sin as sen, T/F as V/F, IF…THEN as SE…ENTÃO, HCF/LCM as MDC/MMC, BCE/CE as AEC/EC, the quadratic formula as "fórmula de Bhaskara", centuries as "século XVIII (18)", every fill-the-gap answer checked against its translated fact (221 kept, 0 inside a word); sentence patterns aligned; homoglyph and maths-trap scans: 0 real hits; reverse term check: 20 flags, all false alarms. Leak check: 3 glossary meanings rewritten; 9 left are root overlaps the English has too (for example "compound interest" / "Interest earned on interest").
+- Engine change (D62, `vidya/engine/patterns.py`): a language can set `"digit_grouping": "none"` in `vidya/engine/patterns/<iso>.json`; numbers built by code then lose their thousands commas ("1,000 years" becomes "1000 anos"), because in Portuguese a comma is the decimal mark. Portuguese uses it. Tests: 108 passed.
+- Audit method change: blind lesson files now carry a short note in square brackets that says where a short item is used (diagram label and its neighbours, word card, meaning, answer choice and its question, step of a worked example), from the English lesson packs (`review/lesson_ctx.py`, `review/lesson_audit_build_ctx.py`). The answer key keeps the plain English.
+- Lesson audits (four blind graders each): 681 FAILED (1 serious: "1,000 anos", fixed by the engine change; 17 minor), 682 FAILED (1 serious: the lab step "Test" read as "Análise" without context, now "Teste"; 10 minor), 683 FAILED (1 serious: the Python keyword "in" shown without context; text kept, context notes added; 7 minor), 684 PASSED, 0 serious in 307. Fixes in `review/decisions/por_fix681-684.json` (33); 12 minors kept with written reasons (`review/por_kept_681-684.json`).
+- Interface: all 1,580 strings reviewed (912 rewritten in the end, including the 80 that had been left in English). Interface audit 685 (every string, four blind graders): PASSED, 0 serious in 1,576; all 22 minors fixed, plus 3 sister strings (`review/decisions/por_ui_fix685.json`).
+- Mini audit 686 of every text changed or held since the audits (3 lesson texts, including the held clock sentence, and 25 interface strings) with 20 decoys: PASSED, 0 serious in 48; 1 minor queued for the native speaker (`review/por_minor_queue_686.json`).
+- Pass 14: 6,379 of 6,379 sentences ready (inputs unchanged during the run); 161 of 161 lessons shown in Portuguese. Interface: 1,580 of 1,580 strings shown, 0 kept in English, 0 drifted.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+- Found during this work, for all languages (not yet done): French, Spanish, Russian and Indonesian also write a decimal comma, so they should switch on `digit_grouping` and rerun their passes; Russian has reviewed texts "12,000" and "1:50,000", Indonesian has "1:50,000".
+
+### In plain words
+Every Portuguese lesson sentence and every button and message was checked one by one, in Brazilian Portuguese. The first three blind lesson checks each found one serious error; all were fixed, and the fourth check found none. One of them was a real bug: numbers like "1,000" read as "one" in Portuguese, so the app now writes "1000" there. The blind checks of the buttons and of the final changes found no serious errors. A native speaker should still confirm the 25 listed word choices.
+
+## 15 Dec 2026: Indonesian review, audits, passes
+All files: `ind-review-20261215.tgz`; native-speaker list `native-review/ind.json` (27 terms).
+- Register: standard Indonesian, "kamu" throughout (the tutor character says "aku"; buttons where the learner speaks use "saya").
+- Lessons: all 4,247 queued sentences reviewed, then the leftover lists of pass 6 (375 not ready, 194 failed) and 197 extra items (gap sentences and course-specific meanings such as feed in farming, plan in engineering and Wash in daily life). Review store `vidya/mt_review/ind.json` has 5,003 items (3,907 rewritten, 1,096 confirmed). Reviewed same-spelling list in `vidya/mt_terms/ind.json` (106 entries, for example atom, gas, planet, orbit, habitat, museum, newton, joule, virus, protein, code words and key names). Sweeps: register (no Anda, no Malay forms), lesson goals in meN- form, bilangan for numbers and angka for digits, sisi miring for hypotenuse, FPB/KPK, B/S for T/F, JIKA…MAKA, SM/M, ordinals as "ke‑18" with a non-breaking hyphen (a plain hyphen before a digit reads as a minus sign in the checks), curly quotes outside code; sentence patterns aligned (for example "tempat desimal", "Bagilah N menurut rasio …"). Leak check: 6 meanings that contained their own word rewritten. Homoglyph and maths-trap scans: 0 real hits. Reverse term check: 4 texts fixed.
+- Lesson audit 701 (all 331 audit-gated sentences + 30 per route, four blind graders, context notes): PASSED, 0 serious in 451. Of 12 minors, 8 fixed (12 texts with sister sentences, `review/decisions/ind_fix701.json` and `ind_fix701b.json`) and 4 kept with written reasons (`review/ind_kept_701.json`).
+- Pass 8 was stopped before its end because one fix had failed its number check and was not yet in the store; the manifest is marked and the run was repeated as pass 9.
+- Interface: all 1,580 strings reviewed (831 rewritten, including the 85 that had been left in English). Interface audit 702 (every string, four blind graders): PASSED, 0 serious in 1,576. Of 15 minors, 13 fixed plus 3 sister strings where "baru" could be read as "new" (`review/decisions/ind_ui_fix702.json`, 16 strings) and 2 kept with written reasons (`review/ind_ui_kept_702.json`).
+- Mini audit 703 of every text changed or held since the audits (15 lesson texts and 16 interface strings) with 20 decoys: PASSED, 0 serious in 51; 3 minors queued for the native speaker (`review/ind_minor_queue_703.json`).
+- Pass 10: 6,379 of 6,379 sentences ready (inputs unchanged during the run); 161 of 161 lessons shown in Indonesian. Interface: 1,580 of 1,580 strings shown, 0 kept in English, 0 drifted.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every Indonesian lesson sentence and every button and message was checked one by one. Blind checks by separate graders found no serious errors in the lessons, the buttons or the final changes. Small wording points they raised were fixed, or kept with a written reason. Numbers keep the English decimal point, because the app copies digits exactly. A native speaker should still confirm the 27 listed word choices.
+
+## 15 Dec 2026: Swahili review, audits, passes
+All files: `swh-review-20261215.tgz`; native-speaker list `native-review/swh.json` (32 terms).
+- Register: standard Swahili (Kiswahili sanifu), singular imperatives, lesson goals as ku- infinitives, curly quotes outside code, decimal point and thousands comma kept, KK/BK for BC/AD.
+- Lessons: all 3,974 queued sentences reviewed, then the leftover lists of pass 6 (507 not ready, 488 failed; gap frames and audit-gated items taken out of the lists first). Review store `vidya/mt_review/swh.json` has 4,969 items (4,344 rewritten, 625 confirmed). Reviewed same-spelling list in `vidya/mt_terms/swh.json` (59 entries). One store sweep (`review/decisions/swh_sweep1.json`, 18 texts).
+- Lesson audit 721 (all audit-gated sentences + 30 per route, four blind graders, context notes): FAILED, 3 serious in 786 (screening in water treatment given as a medical check; "dissolves" written with the word for "melts"; exhaust as an action instead of the gases) and 34 minor. The fail is kept. Fixes with sister sentences: `review/decisions/swh_fix721.json` (99 texts); kept with written reasons: `review/swh_kept_721.json`.
+- Lesson audit 722 (fresh seed, same design): PASSED, 0 serious in 773, 14 minor. 19 texts fixed (`review/decisions/swh_fix722.json`), 3 kept with written reasons (`review/swh_kept_722.json`).
+- Sentence patterns: after a wording change the count-on pattern failed its own round-trip check on 1 of 5 examples, so its 30 sentences fell back in pass 10. Eight candidates were tested (`review/swh_pattest.py`); "Anzia {N1} kisha hesabu kwenda mbele {N2}." and the matching count-back pattern passed and are used from pass 11.
+- Interface: all 1,580 strings reviewed (994 rewritten, including the 135 that had been left in English; 586 confirmed). A tool mistake during this work (chunk numbers reused after a rebuild had changed the order) put wrong texts on 281 entries; it was found the same hour, repaired from the saved order and the decision files, and checked entry by entry (0 mismatches); the tool now refuses to run after a rebuild. Backup: `review/swh-ui_before_repair_1550.json`.
+- Interface audit 723 (every string, four blind graders): PASSED, 0 serious in 1,576, 37 minor. 34 strings fixed (`review/decisions/swh_ui_fix723.json`), 5 kept with written reasons (`review/swh_ui_kept_723.json`).
+- Mini audit 724 of every text changed or held since the audits (78 lesson texts and 34 interface strings) with 20 decoys: PASSED, 0 serious in 132; 6 minors queued for the native speaker (`review/swh_minor_queue_724.json`).
+- Pass 12: 6,379 of 6,379 sentences ready (inputs unchanged during the run); 161 of 161 lessons shown in Swahili. Interface: 1,580 of 1,580 strings shown, 0 kept in English.
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every Swahili lesson sentence and every button and message was checked one by one. The first blind lesson check found three serious errors; all were fixed, and the second check found none. The blind checks of the buttons and of the final changes found no serious errors. Small wording points were fixed, or kept with a written reason. A native speaker should still confirm the 32 listed word choices.
+
+## 16 Dec 2026: Hausa review, audits, passes
+All files: `hau-review-20261216.tgz`; native-speaker list `native-review/hau.json` (40 terms).
+- Register (user decision, 15 Dec): Hausa "you" has gender, so the app speaks without gender: plain commands (Rubuta, Zaɓi) and the plural ku / -ku where "you" is needed; never ka/ki. 13 sentence patterns that used "ka" were rewritten and tested. Standard Nigerian boko spelling with ɓ ɗ ƙ, curly quotes outside code, decimal point and thousands comma kept, M./K.M. for CE/BCE.
+- Lessons: all 3,673 queued sentences reviewed, then the leftover lists of pass 6 (482 not ready, 810 failed). Review store `vidya/mt_review/hau.json` has 4,971 items (4,795 rewritten, 176 confirmed). Reviewed same-spelling list in `vidya/mt_terms/hau.json` (380 entries). Sweeps, trap scan, reverse check and leak check run (14 definitions that gave away their answer were reworded).
+- Lesson audit 741 (all audit-gated sentences + 30 per route, four blind graders, context notes): FAILED, 5 serious in 987 and 72 minor. Three were real (photo "off-centre" rule, cloth called garments, spreadsheet "tables" as furniture). Two came from the audit builder: it showed one course's word ("concrete" as the teaching sense, "consumer" as the food-chain sense) with another course's context. The fail is kept. All 77 findings fixed with their sister sentences (`review/decisions/hau_fix741_a.json`, `hau_fix741_b.json`, 144 texts) plus 5 patterns and 1 quiz frame; 3 kept with reasons (`review/hau_kept_741.json`). New course-aware builder `review/lesson_audit_build_ctx2.py` shows each course-only word with its own course context.
+- Lesson audit 742 (fresh seed): FAILED, 1 serious in 984 (photo "steadiness" written as peace of mind) and 24 minor. Fail kept; 31 texts fixed (`review/decisions/hau_fix742.json`), 5 kept (`review/hau_kept_742.json`).
+- Lesson audit 743 (fresh seed): PASSED, 0 serious in 982, 22 minor. 18 texts fixed (`review/decisions/hau_fix743.json`), 3 kept (`review/hau_kept_743.json`). Course-only variants graded in this audit were released as their own pools.
+- Interface: all 1,580 strings reviewed (1,192 rewritten, including the 233 that had been left in English; 388 confirmed). Decisions `review/decisions/hau_ui_c0-13.py`, `hau_ui_missing.json`.
+- Interface audit 744 (every string, four blind graders): PASSED, 0 serious in 1,572, 41 minor. 38 strings fixed (`review/decisions/hau_ui_fix744.json`), 3 kept with reasons (`review/hau_ui_kept_744.json`).
+- Mini audit 745 of every text changed or held since the audits (23 lesson texts and 38 interface strings) with 20 decoys: PASSED, 0 serious in 81; 4 minors queued for the native speaker (`review/hau_minor_queue_745.json`).
+- Pass 11: 6,379 of 6,379 sentences ready (inputs unchanged during the run); 161 of 161 lessons shown in Hausa. Interface: 1,576 of 1,580 strings translated; the other 4 are the same in Hausa ({0} MB, {0} kB, {0} · Vidya Open, · KS{0}{1}{2}).
+- All audits are AI-graded (label stays 🟡); a native-speaker check is still needed for 🔵.
+
+### In plain words
+Every Hausa lesson sentence and every button and message was checked one by one. The first blind lesson check found five serious errors (two of them caused by the checking tool itself, which was then fixed), the second found one, and the third found none. The blind checks of the buttons and of the final changes found no serious errors. The app talks to learners without assuming they are a boy or a girl. A native speaker should still confirm the 40 listed word choices.
+
+## 17 Dec 2026: word senses by course, gap-exercise fix (D63), readiness check
+All files: `sense-review-20261217.tgz`.
+- Readiness check of all 16 languages, card by card and course by course. Found: English words with several meanings had the wrong meaning in some courses (for example "concrete" as building material in the teaching course in 10 languages, "plan" as a decision instead of a building drawing in engineering, "feed" as animal food in engineering, "consumer" as a buyer in the food-chain lesson). 60 course-specific texts written in 14 languages (`review/sense/<iso>_sense_fix.json`); Hausa and Portuguese needed none.
+- Engine fix D63 (`gap_hit()` in `vidya/translate.py`): the blank of a fill-the-gap exercise now goes on a whole word, at the same place as in English; a 1-2 letter answer may not sit inside a word. Before, French and Swahili put the blank inside "source" and "Machungwa", and 9 languages blanked the wrong "plan". 21 exercises corrected, 2 left out. Tests: `tests/test_gap_hit.py`; pytest 112 passed.
+- Blind word-sense audits (one AI grader each, fresh seeds 761-785, every changed text plus all course-dependent cards and quiz items, with 10 decoys): 25 audits, 11 FAILED and kept on record (Gujarati 761, 775; Chinese 764, 777, 779, 783; French 765, 782; Hindi 766; Russian 770; Arabic 774). Every finding was fixed or kept with a written reason (`review/<iso>_kept_<seed>.json`), then audited again. Final audits all passed with 0 serious: amh 762, arb 781, ben 763, cmn 784, fra 785, guj 776, hin 778, ind 767, pbt 768, prs 769, rus 780, spa 771, swh 772, urd 773. Minors of the passing audits are queued for native speakers (`review/<iso>_minor_queue_<seed>.json`).
+- Also fixed on the way: definitions written as "in order to …" instead of "to …" (Gujarati 6, Hindi 1, Arabic 4); the lesson-plan question whose answer did not fit (8 languages); Russian "harvest" card now covers crops and fish ("сбор урожая или улова"); Russian, Arabic, Hindi "plan" in business is now the verb.
+- Found and fixed: the zip of 16 Dec carried an old `CHANGES.md`; the app's own copy of the lesson files (`app/packs/`) was last built on 3 Dec and is rebuilt for the release.
+- Final pass 44 for all 16 languages on the final engine (inputs unchanged during every run): each 6,379 of 6,379 sentences ready, 161 of 161 lessons, 0 lessons falling back to English. English word cards left: 87, all kept the same on purpose (CPU, magma, byte and similar loanwords). `app/packs/` rebuilt from this pass.
+- Browser checks re-run on the rebuilt app: privacy B1 to B4 passed (the script now chooses the learner again after a reload; before, one extra step stopped with an error); screen sizes found the "Filter & test" button at 38 px, under the 40 px rule, now 44 px, re-run 100 screens, 0 small buttons; accessibility found 2 serious contrast findings (filter chips turned dark blue with dark text under the mouse, contrast 1.9), own hover colour added in `app/styles.css`, re-run 44 screens, 0 violations; speed: first screen 5,050 ms, lesson 183 ms, 274,722 bytes on the simulated cheap phone. `BENCHMARKS.md` regenerated: 136 audits, 60 failed, all listed.
+- Contact (author's choice, 17 Dec): the lab address kp26.research.lab@gmail.com is the one public contact; `AUTHORS.md` now says so, matching `CITATION.cff`. `reports/Impact_In_Detail.pdf` regenerated from the rebuilt app.
+- The external reviewer of 20 Nov 2026 is no longer named (author's decision, 17 Dec: no reply yet to the request to be named). Wording changed in `preregistration/osf_preregistration.md` (2b), `DECISIONS.md` (D-entry on external validation) and `vidya/external_validation.py`; the content of the advice is unchanged.
+
+### In plain words
+Some word cards used the wrong meaning of a word for their subject, for example "concrete" meaning cement in a lesson about teaching with real objects. They were all corrected in every language, and some fill-the-gap questions that had the gap in the middle of a word were fixed in the app's code. Each language was then checked again by an independent AI grader until no serious error was left; the failed checks are kept on record.
+
+## 17 Dec 2026 (evening): first public release, version 0.1.0
+Author's go on 17 Dec 2026 to publish on GitHub and OSF. Nothing was public before this date.
+- Version: stays 0.1.0. The version number is written into every lesson pack, so this is the first public version and no pack was rebuilt for a number change.
+- Licence notes: `LICENSE`, `NOTICE.md`, `COMMERCIAL.md`, `GOVERNANCE.md`, `LICENSE-CONTENT.md`, the two pack data cards and the licence table in `ETHICS_AND_COMPLIANCE.md` no longer describe an earlier Apache-2.0 phase, because no earlier version was released to the public. The licence itself is unchanged: AGPL-3.0-or-later for code with a commercial option, CC BY-SA 4.0 for content. The history of the decision stays in `DECISIONS.md` (D47).
+- Documents that still carried November translation numbers (3 to 75 of 161 lessons, 84 to 95% of the interface) now state the current facts from the run files: `README.md`, `RESULTS.md`, `ETHICS_AND_COMPLIANCE.md` (section 12), `data_cards/interface_translation.md`, `vidya/plain.py`, `run_all.py` (sections 12 and 13), `vidya/impact_detailed.py`, `vidya/impact_report.py`, `vidya/brief_docs.py`, `vidya/exploratory_report.py`. New script `scripts/refresh_docs.py` rebuilds these texts, the charts and the PDFs from the current files.
+- All nine PDFs in `reports/` rebuilt. `reports/Preregistration.pdf` had still named the external reviewer; it is rebuilt from the corrected text. A scan of the text of every PDF found no reviewer name, no private address and no old numbers.
+- New release files: `ISSUES.md` (25 known issues, open ones included), `BENCHMARKS.md` (every audit, failed ones included), `INFRASTRUCTURE.md`, `runs/benchmarks/offline_comparison.md` with the address and SHA-256 of each source page (the pages themselves belong to their owners and are not copied), `AUTHORS.yaml`, `.zenodo.json`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `OSF_REGISTRATION.md`, `.gitattributes`, `.github/workflows/tests.yml` (tests, `verify.py`, benchmark table check) and `.github/workflows/pages.yml` (publishes `app/` as the live app page).
+- New folder `review/`: the working files of the language review (decision files, audit builders, grader prompts, grade files, kept-with-reason lists, native-speaker lists), so every number in `BENCHMARKS.md` can be traced. Backups, logs and model files are left out.
+- `README.md`: links to the live app, the download, the benchmarks and the known issues; a diagram of how a translation reaches a learner.
+- `CITATION.cff`: release date 17 Dec 2026, repository and app addresses added.
+- Checksum list: the 51 England-curriculum course packs in `packs/` (`oak-<course>-ks<N>.json`) were missing from `SHA256SUMS.txt`, because the rule that leaves out a language still in translation read "ks1" as a language code. Fixed in `vidya/provenance.py`; the packs are now listed (issue 25).
+- Checks before publishing: pytest 112 passed; `verify.py` VERIFIED after the checksum list was rewritten; the app was tested as served from a sub-folder (as on GitHub Pages): it loads, a lesson opens, the Gujarati interface works, 0 failed requests.
+- Not done, on purpose: the release is not signed (the signing key is the author's step, issue 24); the OSF registration, which freezes the plan, is the author's step.
+
+### In plain words
+This is the first time Vidya Open is put in public. Before that, the papers that still showed old numbers were rewritten from the newest results, the reports were printed again, and the working files of the language checks were added so that anyone can see where each number comes from. The licence is the same as planned; the notes only stop talking about an earlier phase that was never public.

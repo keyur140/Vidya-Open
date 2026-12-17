@@ -1,0 +1,43 @@
+{
+ "app": "/tmp/before/app",
+ "cases": {
+  "writing is refused": {
+   "ok": false,
+   "stuck_at": "open the app",
+   "page_errors": [
+    "The operation is insecure."
+   ],
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"#add\") to be visible\n"
+  },
+  "storage is full": {
+   "ok": false,
+   "stuck_at": "open the app",
+   "page_errors": [
+    "Quota exceeded"
+   ],
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"#add\") to be visible\n"
+  },
+  "storage starts failing during use": {
+   "ok": false,
+   "stuck_at": "see the result after the last question",
+   "page_errors": [
+    "Quota exceeded",
+    "Quota exceeded"
+   ],
+   "error": "Page.wait_for_selector: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"#retake\") to be visible\n"
+  },
+  "no storage at all": {
+   "ok": true,
+   "questions": 10,
+   "result": "Keep going! 50%",
+   "told_learner": false
+  },
+  "storage works (control)": {
+   "ok": true,
+   "questions": 10,
+   "result": "Keep going! 40%",
+   "told_learner": null
+  }
+ },
+ "passed": false
+}

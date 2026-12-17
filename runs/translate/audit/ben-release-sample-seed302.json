@@ -1,0 +1,927 @@
+{
+ "language": "ben",
+ "seed": 302,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3540,
+  "reviewed-confirmed": 814,
+  "code-built": 324,
+  "reviewed-rewrite-gated": 646,
+  "frame": 932
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Which number times 2 is 6?",
+    "tr": "কোন সংখ্যাকে 2 দিয়ে গুণ করলে 6 হয়?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 10 is 120?",
+    "tr": "কোন সংখ্যাকে 10 দিয়ে গুণ করলে 120 হয়?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 2 is 14?",
+    "tr": "কোন সংখ্যাকে 2 দিয়ে গুণ করলে 14 হয়?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Simplify 7301/7302 fully.",
+    "tr": "7301/7302-কে সম্পূর্ণ সরল করুন।",
+    "check": null,
+    "pattern": "simplify"
+   },
+   {
+    "en": "Start at 10 and count back 0.",
+    "tr": "10 থেকে শুরু করে 0 পিছিয়ে গুনুন।",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, -7303) and (-7304, -7305, -7306).",
+    "tr": "(7301, -7302, -7303) ও (-7304, -7305, -7306)-এর ডট গুণফল নির্ণয় করুন।",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "A disease affects 7301/7302 of people.",
+    "tr": "একটি রোগ 7301/7302 মানুষকে আক্রান্ত করে।",
+    "check": null,
+    "pattern": "disease"
+   },
+   {
+    "en": "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+    "tr": "y″ − 7301y = 7302-এর জন্য বৈশিষ্ট্যসূচক সমীকরণের বড় মূলটি নির্ণয় করুন।",
+    "check": null,
+    "pattern": "char_root"
+   },
+   {
+    "en": "How many ways can you arrange 7301 of 7302 different items in a row?",
+    "tr": "7302টি ভিন্ন জিনিস থেকে 7301টি জিনিস এক সারিতে কত উপায়ে সাজানো যায়?",
+    "check": null,
+    "pattern": "arrange"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+    "tr": "(7301, 7302, -7303) ও (-7304, -7305, -7306)-এর ডট গুণফল নির্ণয় করুন।",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Start at 5 and count back 5.",
+    "tr": "5 থেকে শুরু করে 5 পিছিয়ে গুনুন।",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "How many tens are in 7301?",
+    "tr": "7301-এ কতগুলি দশক আছে?",
+    "check": null,
+    "pattern": "tens_in"
+   },
+   {
+    "en": "Find the real part of (-7301 + 7302i)(-7303 + 7304i).",
+    "tr": "(-7301 + 7302i)(-7303 + 7304i)-এর বাস্তব অংশ নির্ণয় করুন।",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Find the LCM of 7301 and 7302.",
+    "tr": "7301 ও 7302-এর লসাগু নির্ণয় করুন।",
+    "check": null,
+    "pattern": "lcm"
+   },
+   {
+    "en": "Which number times 11 is 55?",
+    "tr": "কোন সংখ্যাকে 11 দিয়ে গুণ করলে 55 হয়?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "5 tens + 6 ones = 56",
+    "tr": "5 দশক + 6 একক = 56",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+    "tr": "(-7301, -7302) ও (-7303, -7304) বিন্দুগামী রেখার ঢাল নির্ণয় করুন।",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Which number times 7 is 21?",
+    "tr": "কোন সংখ্যাকে 7 দিয়ে গুণ করলে 21 হয়?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the determinant of [[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]].",
+    "tr": "[[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]]-এর নির্ণায়ক নির্ণয় করুন।",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 5 and count back 2.",
+    "tr": "5 থেকে শুরু করে 2 পিছিয়ে গুনুন।",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+    "tr": "দুই অবস্থার একটি শৃঙ্খল 7301/7302 সম্ভাবনায় A থেকে B-তে এবং 7303/7304 সম্ভাবনায় B থেকে A-তে যায়।",
+    "check": null,
+    "pattern": "chain"
+   },
+   {
+    "en": "Find 7301x − 7302 when x = 7303.",
+    "tr": "x = 7303 হলে 7301x − 7302 নির্ণয় করুন।",
+    "check": null,
+    "pattern": "find_when"
+   },
+   {
+    "en": "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+    "tr": "প্রথম পদ 7302 ও সাধারণ অনুপাত -7303/7304 বিশিষ্ট গুণোত্তর ধারার প্রথম 7301টি পদের সমষ্টি নির্ণয় করুন।",
+    "check": null,
+    "pattern": "geo_sum"
+   },
+   {
+    "en": "Start at 1 and count back 1.",
+    "tr": "1 থেকে শুরু করে 1 পিছিয়ে গুনুন।",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the limit as x → -7301 of (x² + 7302x) / (x + 7303).",
+    "tr": "x → -7301 হলে (x² + 7302x) / (x + 7303)-এর সীমা নির্ণয় করুন।",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "What is 7301% of 7302?",
+    "tr": "7302-এর 7301% কত?",
+    "check": null,
+    "pattern": "percent_of"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and x − 7304y = 7305.",
+    "tr": "সমাধান করুন: 7301x + 7302y = -7303 এবং x − 7304y = 7305।",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, 7303], [7304, -7305, 7306], [7307, 7308, 7309]].",
+    "tr": "[[-7301, 7302, 7303], [7304, -7305, 7306], [7307, 7308, 7309]]-এর নির্ণায়ক নির্ণয় করুন।",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find f′(7304).",
+    "tr": "f′(7304) নির্ণয় করুন।",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Answer 63.",
+    "tr": "উত্তর 63।",
+    "check": null,
+    "pattern": "answer_n"
+   }
+  ],
+  "frame": [
+   {
+    "en": "Which word means: “Explains the symbols on a map.”",
+    "tr": "কোন শব্দের অর্থ: “মানচিত্রের প্রতীকগুলোর অর্থ বুঝিয়ে দেয়।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “hard”.",
+    "tr": "এটাই “শক্ত”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Trees that keep green leaves throughout the year are _____.",
+    "tr": "শূন্যস্থান পূরণ করুন: যে গাছের পাতা সারা বছর সবুজ থাকে, তাকে বলা হয় _____।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “timeline”.",
+    "tr": "এটাই “সময়রেখা”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “formula”.",
+    "tr": "এটাই “সূত্র”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Food given to animals.”",
+    "tr": "কোন শব্দের অর্থ: “প্রাণীদের দেওয়া খাবার।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “chill”.",
+    "tr": "এটাই “ঠান্ডা করা”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The green substance in leaves that captures light.”",
+    "tr": "কোন শব্দের অর্থ: “পাতার সবুজ পদার্থ, যা আলো শোষণ করে।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “flexible”.",
+    "tr": "এটাই “নমনীয়”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “lens” mean?",
+    "tr": "“লেন্স” মানে কী?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Flows and fills the bottom of a container.”",
+    "tr": "কোন শব্দের অর্থ: “এটি বয়ে যায় এবং পাত্রের নিচের অংশ ভরে তোলে।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “CPU” mean?",
+    "tr": "“CPU” মানে কী?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “supplier” mean?",
+    "tr": "“সরবরাহকারী” মানে কী?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The parts that hold a building up.”",
+    "tr": "কোন শব্দের অর্থ: “যে অংশগুলো একটি ভবনকে খাড়া করে ধরে রাখে।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “community”.",
+    "tr": "এটাই “সম্প্রদায়”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The Japanese art of folding paper is called _____.",
+    "tr": "শূন্যস্থান পূরণ করুন: কাগজ ভাঁজ করার জাপানি শিল্পকে বলা হয় _____।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A material that lets light pass through so that objects can be seen clearly is _____.",
+    "tr": "শূন্যস্থান পূরণ করুন: যে উপাদান আলোকে এমনভাবে যেতে দেয় যে বস্তু স্পষ্ট দেখা যায়, তা হলো _____।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “clinical trial”.",
+    "tr": "এটাই “ক্লিনিক্যাল ট্রায়াল”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A formal meeting where an employer asks a job applicant questions is an _____.",
+    "tr": "শূন্যস্থান পূরণ করুন: যে আনুষ্ঠানিক বৈঠকে নিয়োগকর্তা চাকরিপ্রার্থীকে প্রশ্ন করেন, তা হলো একটি _____।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A decade is a period of _____ years.",
+    "tr": "শূন্যস্থান পূরণ করুন: এক দশক হল _____ বছরের একটি সময়কাল।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The part of a plant that grows into a new plant.”",
+    "tr": "কোন শব্দের অর্থ: “উদ্ভিদের এমন অংশ যা নতুন উদ্ভিদে পরিণত হয়।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “concrete” mean?",
+    "tr": "“কংক্রিট” মানে কী?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “steady state”.",
+    "tr": "এটাই “স্থির অবস্থা”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Finding and fixing errors in a program is called _____.",
+    "tr": "শূন্যস্থান পূরণ করুন: প্রোগ্রামের ভুল খুঁজে বের করে ঠিক করাকে বলা হয় _____।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “gravity” mean?",
+    "tr": "“মাধ্যাকর্ষণ” মানে কী?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A small amount taken for testing.”",
+    "tr": "কোন শব্দের অর্থ: “পরীক্ষার জন্য নেওয়া অল্প পরিমাণ।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A sticky layer of bacteria on teeth.”",
+    "tr": "কোন শব্দের অর্থ: “দাঁতের ওপর ব্যাকটেরিয়ার একটি আঠালো স্তর।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “continent” mean?",
+    "tr": "“মহাদেশ” মানে কী?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The largest planet in the solar system is _____.",
+    "tr": "শূন্যস্থান পূরণ করুন: সৌরজগতের বৃহত্তম গ্রহ হলো _____।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “force”.",
+    "tr": "এটাই “বল”-এর অর্থ।",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "A temporary frame for working at height.",
+    "tr": "উচ্চতায় কাজ করার জন্য একটি অস্থায়ী কাঠামো।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Write a simple algorithm.",
+    "tr": "একটি সহজ অ্যালগরিদম লিখুন।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Income is 500 and expenses are 320.",
+    "tr": "আয় 500 এবং খরচ 320।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "five",
+    "tr": "পাঁচ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "plan",
+    "tr": "পরিকল্পনা",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Describe basic safety equipment.",
+    "tr": "মৌলিক নিরাপত্তা সরঞ্জাম বর্ণনা করুন।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "tree",
+    "tr": "গাছ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Glass",
+    "tr": "কাচ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Market",
+    "tr": "বাজার",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Construction safety",
+    "tr": "নির্মাণ নিরাপত্তা",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Foundation",
+    "tr": "ভিত্তি",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "flexibility",
+    "tr": "নমনীয়তা",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "bug",
+    "tr": "বাগ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Documents",
+    "tr": "নথিপত্র",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Where food comes from",
+    "tr": "খাদ্য কোথা থেকে আসে",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "nutrient",
+    "tr": "পুষ্টি উপাদান",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "biology",
+    "tr": "জীববিজ্ঞান",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain where and when the Industrial Revolution began.",
+    "tr": "শিল্প বিপ্লব কোথায় এবং কখন শুরু হয়েছিল তা ব্যাখ্যা করুন।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Machines and factories changed how goods were made.",
+    "tr": "যন্ত্রপাতি ও কারখানা বদলে দিয়েছে পণ্য তৈরির পদ্ধতি।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A loan is borrowed money.",
+    "tr": "ঋণ হচ্ছে ধার নেওয়া টাকা।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "steam",
+    "tr": "বাষ্প",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A strong password should be long and unique.",
+    "tr": "একটি শক্তিশালী পাসওয়ার্ড দীর্ঘ এবং অনন্য হওয়া উচিত।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "lim x→3 of (x² − 9)/(x − 3)?",
+    "tr": "lim x→3 of (x² − 9)/(x − 3)?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Weather and climate",
+    "tr": "আবহাওয়া ও জলবায়ু",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think democracy only means voting.",
+    "tr": "কিছু লোক মনে করে গণতন্ত্র মানে শুধু ভোট দেওয়া।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The natural home of a plant or animal is called its what?",
+    "tr": "কোন উদ্ভিদ বা প্রাণীর প্রাকৃতিক বাসস্থানকে কী বলা হয়?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Pictures",
+    "tr": "ছবি",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Europe",
+    "tr": "ইউরোপ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Result",
+    "tr": "ফলাফল",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "from tradition, through testing, to evidence",
+    "tr": "ঐতিহ্য থেকে, পরীক্ষার মাধ্যমে, প্রমাণের দিকে",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "What is magma called when it reaches the surface?",
+    "tr": "ম্যাগমা ভূপৃষ্ঠে পৌঁছালে তাকে কী বলে?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is its area in cm²?",
+    "tr": "এর ক্ষেত্রফল কত cm²?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fold a paper boat or aeroplane with a grown-up.",
+    "tr": "একজন বড়র সঙ্গে মিলে কাগজের নৌকা বা উড়োজাহাজ ভাঁজ করে বানান।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Measurements such as temperature and pulse.",
+    "tr": "তাপমাত্রা ও নাড়ির মতো পরিমাপ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "immune system",
+    "tr": "রোগ প্রতিরোধ ব্যবস্থা",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Risk assessment ranks hazards by likelihood and severity; the hierarchy of controls prefers removing a hazard to relying on protective equipment.",
+    "tr": "ঝুঁকি মূল্যায়ন বিপদগুলোকে সম্ভাবনা ও তীব্রতা অনুযায়ী সাজায়; নিয়ন্ত্রণের ক্রমবিন্যাসে সুরক্ষা সরঞ্জামের ওপর নির্ভর করার চেয়ে বিপদটি দূর করাকে আগে রাখা হয়।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A microphone sends sound into the computer.",
+    "tr": "মাইক্রোফোন কম্পিউটারে শব্দ পাঠায়।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Today, do one kind thing without being asked.",
+    "tr": "আজ কেউ না বললেও একটি দয়ার কাজ করুন।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Ash is made of tiny rock pieces from eruptions.",
+    "tr": "ছাই তৈরি হয় অগ্ন্যুৎপাতের ফলে বেরোনো পাথরের ক্ষুদ্র টুকরো দিয়ে।",
+    "check": "LaBSE sentence 0.862 >= calibrated threshold 0.848",
+    "pattern": null
+   },
+   {
+    "en": "Fold on a flat table and press each fold firmly.",
+    "tr": "একটি সমতল টেবিলের ওপর ভাঁজ করুন এবং প্রতিটি ভাঁজ জোরে চেপে দিন।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Little ones learn numbers by hearing them.",
+    "tr": "ছোটরা সংখ্যা শুনে শুনে শেখে।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How many Grapes?",
+    "tr": "কয়টি আঙুর?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Read label",
+    "tr": "লেবেলটি পড়ুন",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Water vapour cooling to form droplets is called condensation.",
+    "tr": "জলীয় বাষ্প ঠান্ডা হয়ে ফোঁটা তৈরি হওয়াকে ঘনীভবন বলে।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "An element is a substance made of only one kind of atom.",
+    "tr": "মৌল হলো এমন পদার্থ, যা কেবল এক ধরনের পরমাণু দিয়ে তৈরি।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Printing helped spread new ideas during the Renaissance and the Reformation, and it made spelling and language more standard over time.",
+    "tr": "রেনেসাঁ ও ধর্মসংস্কারের সময় মুদ্রণ নতুন ধারণা ছড়িয়ে দিতে সাহায্য করেছিল, এবং সময়ের সঙ্গে বানান ও ভাষাকে আরও প্রমিত করে তোলে।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "To try things and find out.",
+    "tr": "কিছু করে দেখে খুঁজে বের করা।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "rainfall",
+    "tr": "বৃষ্টিপাত",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Curiosity is wanting to know.",
+    "tr": "কৌতূহল মানে জানতে চাওয়া।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Places",
+    "tr": "স্থান",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "clinical trial",
+    "tr": "ক্লিনিক্যাল ট্রায়াল",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which nutrient helps the body grow and repair?",
+    "tr": "কোন পুষ্টি উপাদান শরীরের বৃদ্ধি ও ক্ষয়পূরণে সাহায্য করে?",
+    "check": "LaBSE sentence 0.879 >= calibrated threshold 0.848",
+    "pattern": null
+   },
+   {
+    "en": "Kilo means thousand, centi means hundredth, milli means thousandth.",
+    "tr": "কিলো মানে হাজার, সেন্টি মানে শতাংশ (একশো ভাগের এক ভাগ), মিলি মানে হাজার ভাগের এক ভাগ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Start with objects, then pictures, then symbols.",
+    "tr": "বস্তু দিয়ে শুরু করুন, তারপর ছবি, তারপর প্রতীক।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "three ways to help at home",
+    "tr": "বাড়িতে সাহায্য করার তিনটি উপায়",
+    "check": "LaBSE sentence 0.957 >= calibrated threshold 0.848",
+    "pattern": null
+   },
+   {
+    "en": "Electrons have a negative electric charge.",
+    "tr": "ইলেকট্রনের ঋণাত্মক বৈদ্যুতিক আধান থাকে।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Know what antibiotics can and cannot treat.",
+    "tr": "অ্যান্টিবায়োটিক কী কী চিকিৎসা করতে পারে আর কী পারে না, তা জেনে নিন।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Take a pulse.",
+    "tr": "নাড়ি দেখুন।",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "After dinner there are plates on the table.",
+    "tr": "রাতের খাবারের পর টেবিলে থালা পড়ে থাকে।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Red, yellow and blue are primary colours.",
+    "tr": "লাল, হলুদ ও নীল হলো মৌলিক রং।",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Algebraic expressions",
+    "tr": "বীজগাণিতিক রাশি",
+    "check": "deterministic checks pass; round trip logged (chrF 0.076, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "non-fiction",
+    "tr": "তথ্যমূলক বই",
+    "check": "deterministic checks pass; round trip logged (chrF 0.08, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Teaching that moves from objects to pictures to symbols is called the concrete-pictorial-abstract approach.",
+    "tr": "যে শিক্ষণ বস্তু থেকে ছবি, তারপর প্রতীকে যায়, তাকে মূর্ত-চিত্রভিত্তিক-বিমূর্ত পদ্ধতি বলা হয়।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.498, bi 0.0475); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Many spoken agreements are contracts too.",
+    "tr": "মুখে করা অনেক সমঝোতাও চুক্তি।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.297, bi 0.0019); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "sound energy",
+    "tr": "শব্দশক্তি",
+    "check": "deterministic checks pass; round trip logged (chrF 0.277, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "fins",
+    "tr": "পাখনা",
+    "check": "deterministic checks pass; round trip logged (chrF 0.1, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Start at 3 and count on 4.",
+    "tr": "3 থেকে শুরু করে আরও 4 গুনুন।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.28, bi 0.5176); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Which is the fact?",
+    "tr": "কোনটি তথ্য?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.113, bi 0.5645); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Liquids flow and take the shape of their container.",
+    "tr": "তরল বয়ে যায় এবং পাত্রের আকার নেয়।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.548, bi 0.004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Notice it turns sweeter as an enzyme in saliva breaks starch into sugar.",
+    "tr": "লক্ষ করুন, লালার একটি এনজাইম শ্বেতসারকে চিনিতে ভাঙতে থাকায় এটি আরও মিষ্টি লাগে।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.369, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Sweets are a want.",
+    "tr": "মিষ্টি হলো শখের জিনিস।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.26, bi 0.0093); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "An ecosystem is a community of living things interacting with each other and with their non-living environment.",
+    "tr": "বাস্তুতন্ত্র হলো জীবের একটি সম্প্রদায়, যারা একে অপরের সঙ্গে এবং তাদের জড় পরিবেশের সঙ্গে মিথস্ক্রিয়া করে।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.58, bi 0.5522); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "What is binary 110 in decimal?",
+    "tr": "বাইনারি 110 দশমিকে কত?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.598, bi 0.446); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count the sides and corners of a shape.",
+    "tr": "কোনো আকৃতির বাহু ও কোণ গুনুন।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.535, bi 0.1682); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The short hand is just past 3 and the long hand points to 6.",
+    "tr": "ছোট কাঁটা 3-এর একটু পরে আছে, আর বড় কাঁটা 6-এর দিকে।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.343, bi 0.0109); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Deciduous trees shed their leaves each year.",
+    "tr": "পর্ণমোচী গাছ প্রতি বছর পাতা ঝরায়।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.362, bi 0.0102); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Change between powers and logarithms.",
+    "tr": "ঘাত ও লগারিদমের মধ্যে রূপান্তর করুন।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.491, bi 0.2639); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A bar chart shows amounts as bars.",
+    "tr": "একটি দণ্ডলেখ পরিমাণগুলো দণ্ড দিয়ে দেখায়।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.12, bi 0.0021); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Able to bend without breaking.",
+    "tr": "না ভেঙে বাঁকতে পারে।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.223, bi 0.0307); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "timber",
+    "tr": "নির্মাণকাঠ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.096, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "These are rich in protein.",
+    "tr": "এগুলো আমিষে সমৃদ্ধ।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.444, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "fox",
+    "tr": "খেঁকশিয়াল",
+    "check": "deterministic checks pass; round trip logged (chrF 0.104, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Remember",
+    "tr": "মনে করা",
+    "check": "deterministic checks pass; round trip logged (chrF 0.017, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "halves filling a bar",
+    "tr": "অর্ধেকগুলো দিয়ে একটি দণ্ড ভরানো",
+    "check": "deterministic checks pass; round trip logged (chrF 0.207, bi 0.0079); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Differentiate powers of x.",
+    "tr": "x-এর ঘাতের অন্তরকলন করুন।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.181, bi 0.0669); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A factor of a number divides it exactly.",
+    "tr": "কোনো সংখ্যার গুণনীয়ক সংখ্যাটিকে নিঃশেষে ভাগ করে।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.533, bi 0.4758); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Logic and truth tables",
+    "tr": "যুক্তি ও সত্যসারণি",
+    "check": "deterministic checks pass; round trip logged (chrF 0.422, bi 0.0446); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "barter",
+    "tr": "বিনিময় প্রথা",
+    "check": "deterministic checks pass; round trip logged (chrF 0.069, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "What is a good thing to say?",
+    "tr": "কোনটি বলা ভালো?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.142, bi 0.0136); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "mark",
+    "tr": "নম্বর",
+    "check": "deterministic checks pass; round trip logged (chrF 0.069, bi None); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

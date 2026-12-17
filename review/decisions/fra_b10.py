@@ -1,0 +1,70 @@
+D={}
+D[1]="Pourquoi construit-on les fondations en premier ?"
+D[2]="Les ouvriers portent des casques de chantier, des chaussures de sécurité et des vêtements à haute visibilité."
+D[4]='le béton'; D[5]='les fondations'
+D[6]="les fondations d'abord, puis les murs, puis le toit"
+D[7]='le casque de chantier'; D[9]="l'échafaudage"; D[10]='le chantier'
+D[11]="Une structure courbe au-dessus d'une ouverture."
+D[12]="Un dispositif qui ouvre ou ferme un circuit."
+D[13]="Un dessin d'un bâtiment vu de dessus."
+D[16]="Les architectes conçoivent des bâtiments solides, utiles et agréables à regarder."
+D[17]="L'architecture associe conception, fonction et sécurité."
+D[18]="L'architecture est l'art et la science de concevoir des bâtiments."
+D[20]='Bâtiment'
+D[21]="Les bâtiments doivent aussi être sûrs, utiles et adaptés à leur emplacement."
+D[22]="Les bâtiments doivent être solides, utiles et beaux."
+D[23]="Décrivez des bâtiments célèbres et leurs caractéristiques."
+D[24]='Concevoir'
+D[27]='Bâtiments célèbres'
+D[28]="Indiquez la porte, les fenêtres et le toit."
+D[30]='Solide, utile et beau'; D[31]='Solide, utile et beau.'
+D[32]="La grande pyramide de Gizeh, en Égypte, et le Taj Mahal, en Inde, sont des exemples célèbres d'architecture."
+D[33]="L'écrivain romain Vitruve a nommé les trois qualités firmitas, utilitas et venustas : solidité, utilité et beauté."
+D[34]="L'art et la science de concevoir des bâtiments, c'est l'architecture."
+D[35]="La matière qui entre dans un procédé."
+D[36]="Les éléments qui maintiennent un bâtiment debout."
+D[37]="Pensez : il tient debout, il fonctionne bien, il est beau."
+D[38]="Quelles sont les trois qualités d'un bon bâtiment ?"
+D[42]='un astronaute'
+D[43]="l'arc"; D[44]="l'architecte"
+D[46]="concevoir, construire, bâtiment"
+D[48]="Peut-on ensuite y couper de la salade ?"
+D[49]='Nettoyer'
+D[51]='Cuire'
+D[53]="L'hygiène alimentaire consiste à manipuler les aliments de façon qu'ils puissent être mangés sans danger."
+D[54]="Quatre règles aident : nettoyer les mains et les surfaces, séparer les aliments crus et cuits, bien cuire, et réfrigérer rapidement les aliments."
+D[50]="Nettoyer, séparer, cuire et réfrigérer."
+D[55]="L'HACCP (analyse des dangers et points critiques pour leur maîtrise) est le système que les entreprises alimentaires utilisent pour repérer et maîtriser les dangers pour la sécurité."
+D[57]="La vitesse à laquelle l'énergie est utilisée."
+D[58]="Comment s'appelle une maladie causée par des aliments contenant des bactéries nocives ? Une intoxication… ?"
+D[59]="Une maladie causée par des aliments contenant des bactéries nocives est une intoxication alimentaire."
+D[60]="La viande crue est-elle rangée sous les aliments prêts à manger ?"
+D[61]="Gardez les aliments propres, faites-les bien cuire et gardez-les au froid."
+D[62]="Regardez dans le réfrigérateur avec un adulte."
+D[64]='Pas cuit.'
+D[65]="Évitez la contamination croisée."
+D[67]="La viande crue peut porter des bactéries."
+D[68]='Séparer'
+D[69]="Certaines personnes utilisent la même planche à découper pour la viande crue et la salade."
+D[70]="Conservez les aliments en sécurité."
+D[71]="La date après laquelle un aliment peut être dangereux."
+D[72]="Le transfert de bactéries nocives d'un aliment ou d'une surface à une autre est la contamination croisée."
+D[73]="Garder au froid."
+D[74]="Utilisez des planches différentes, ou lavez-les bien entre deux utilisations."
+D[75]="Lavez d'abord la planche, ou utilisez-en une autre."
+D[76]="nettoyer, séparer, cuire (puis réfrigérer)"
+D[77]='la coloration'; D[78]='la contamination croisée'; D[79]="l'étiquetage"; D[80]="l'intoxication"
+D[81]="Un outil à main à tête lourde, qui sert à enfoncer des clous, est un marteau."
+D[82]="Un casque de chantier qui protège la tête."
+D[83]="Un écrou est abîmé parce que la clé était trop grande."
+D[84]="Un outil pour saisir et plier."
+D[85]="Un outil est un instrument qui sert à faire un travail précis."
+D[86]="Un outil qui sert à tourner les écrous et les boulons est une clé (clé plate)."
+D[87]="Comment s'appelle l'outil qui sert à tourner les écrous et les boulons ?"
+D[89]="Choisissez le bon outil à main."
+D[93]="Les outils à main sont actionnés par l'utilisateur : le marteau enfonce les clous, le tournevis tourne les vis, la clé tourne les écrous et les boulons."
+D[91]='Protection des yeux'
+D[94]='Bonne taille'; D[95]='Bon outil'
+D[96]="Certaines personnes utilisent un tournevis comme levier."
+D[98]="L'outil n'était pas adapté."
+D[99]="Le couple est une force de rotation : la force multipliée par la distance au pivot ; c'est pourquoi une clé plus longue fait tourner plus facilement un écrou serré."

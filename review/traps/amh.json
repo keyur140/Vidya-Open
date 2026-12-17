@@ -1,0 +1,79 @@
+{
+ "homoglyph": [],
+ "trap_wrong": [
+  [
+   "\\bfunctions?\\b(?=.*(f\\(|graph|input|output))",
+   "A composite function applies one function then another: f(g(x)) means do g first, then f.",
+   "የተቀናበረ ተግባር አንዱን ተግባር ከዚያም ሌላውን ይተገብራል፦ f(g(x)) ማለት መጀመሪያ g፣ ከዚያም f መተግበር ማለት ነው።"
+  ],
+  [
+   "\\bfunctions?\\b(?=.*(f\\(|graph|input|output))",
+   "A function gives one output for each input.",
+   "አንድ ተግባር ለእያንዳንዱ ግብዓት አንድ ውፅዓት ይሰጣል።"
+  ],
+  [
+   "\\bfunctions?\\b(?=.*(f\\(|graph|input|output))",
+   "A function is a rule that assigns exactly one output to each input.",
+   "ተግባር ለእያንዳንዱ ግብዓት በትክክል አንድ ውፅዓት የሚመድብ ደንብ ነው።"
+  ],
+  [
+   "\\bfunctions?\\b(?=.*(f\\(|graph|input|output))",
+   "A function takes an input and gives one output: f(x) = 2x + 1 gives f(3) = 7.",
+   "ተግባር ግብዓት ይቀበላል፤ አንድ ውፅዓትም ይሰጣል፦ f(x) = 2x + 1፣ f(3) = 7 ይሰጣል።"
+  ],
+  [
+   "\\bfunctions?\\b(?=.*(f\\(|graph|input|output))",
+   "The domain of a function is the set of its possible inputs.",
+   "የአንድ ተግባር ክልል የሚቻሉት ግብዓቶች ስብስብ ነው።"
+  ],
+  [
+   "\\b(the|a|its) mean\\b",
+   "Bigger spread means values are further from the mean.",
+   "ትልቅ ስርጭት ማለት እሴቶቹ ከአማካዩ ይበልጥ የራቁ ናቸው ማለት ነው።"
+  ],
+  [
+   "\\bMercury\\b",
+   "In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "ከፀሐይ በቅደም ተከተል: ሜርኩሪ፣ ቬነስ፣ ምድር፣ ማርስ፣ ጁፒተር፣ ሳተርን፣ ዩራነስ፣ ኔፕቱን።"
+  ],
+  [
+   "\\bMercury\\b",
+   "Mercury",
+   "ሜርኩሪ"
+  ],
+  [
+   "\\bMercury\\b",
+   "Mercury, Venus, Earth…",
+   "ሜርኩሪ፣ ቬነስ፣ ምድር..."
+  ],
+  [
+   "\\bMercury\\b",
+   "The planet closest to the Sun is Mercury.",
+   "ከፀሐይ ጋር በጣም ቅርብ የሆነው ፕላኔት ሜርኩሪ ነው።"
+  ],
+  [
+   "\\b(powers?|exponents?|indices)\\b(?=.*(\\d|[a-z]ᵐ|x\\b|base|zero|logarithm|series|multipl|equation))",
+   "Nuclear power came in the 20th century.",
+   "የኒውክሌር ኃይል የመጣው በ20ኛው ክፍለ ዘመን ነው።"
+  ]
+ ],
+ "trap_count": {
+  "\\bcharges?\\b(?=.*(electr|positive|negative|ion|proton))": 3,
+  "\\bmass\\b": 13,
+  "\\b(unit of power|watts?)\\b": 5,
+  "\\bcurrent\\b(?=.*(electr|amp|circuit|flow))": 10,
+  "\\bseries\\b": 18,
+  "\\broots?\\b": 14,
+  "\\bdegrees?\\b": 17,
+  "\\b(the|a|its) mean\\b": 8,
+  "\\bproduct of\\b": 4,
+  "\\bpowers? of\\b": 7,
+  "\\b(powers?|exponents?|indices)\\b(?=.*(\\d|[a-z]ᵐ|x\\b|base|zero|logarithm|series|multipl|equation))": 24,
+  "\\btimes tables?\\b": 2,
+  "\\bfactors?\\b(?=.*\\d)": 8,
+  "\\bfunctions?\\b(?=.*(f\\(|graph|input|output))": 6,
+  "\\bprimes?\\b(?! (minister|meridian))": 14,
+  "\\b(odd|even) numbers?\\b": 1,
+  "\\bMercury\\b": 4
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "language": "por",
+ "note": "AI-chosen terms that a native speaker should confirm (🟡→🔵 handoff). Each: term, options, chosen, why. Brazilian Portuguese.",
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)",
+ "items": [
+  {
+   "en": "variety of Portuguese",
+   "options": [
+    "Brazilian Portuguese",
+    "European Portuguese",
+    "neutral"
+   ],
+   "chosen": "Brazilian Portuguese (chosen by the author on 15 Dec 2026): tela, arquivo, celular, ônibus, equipe, registro, controle",
+   "why": "most readers; a native speaker from Portugal or Africa may want different words in places"
+  },
+  {
+   "en": "decimal numbers in lessons and interface",
+   "options": [
+    "0.25 (point)",
+    "0,25 (comma)"
+   ],
+   "chosen": "0.25 (point kept)",
+   "why": "the number check copies digits exactly, so the English decimal point stays; Brazil normally writes a comma"
+  },
+  {
+   "en": "large numbers",
+   "options": [
+    "12000",
+    "12.000",
+    "12 000"
+   ],
+   "chosen": "12000 (no separator); code-built '1,000 years' now becomes '1000 anos' (engine option digit_grouping 'none')",
+   "why": "a comma reads as a decimal point in Portuguese (blind audit 681 found '1,000 anos')"
+  },
+  {
+   "en": "addressing the learner (children too)",
+   "options": [
+    "você",
+    "tu"
+   ],
+   "chosen": "você everywhere; buttons and menu items use the infinitive (Criar um teste)",
+   "why": "one friendly Brazilian register"
+  },
+  {
+   "en": "quiz frames",
+   "options": [
+    "Complete a lacuna: … / Esse é o significado de “X”. / O que significa “X”? / Qual palavra significa: “…”?",
+    "other wording"
+   ],
+   "chosen": "the first set",
+   "why": "short and clear for children"
+  },
+  {
+   "en": "school levels",
+   "options": [
+    "Ensino fundamental I / Ensino fundamental II / Ensino médio",
+    "Primário / Secundário inferior / Secundário superior"
+   ],
+   "chosen": "Brazilian stage names, with the app's own age ranges kept (5–12, 11–15, 14–18)",
+   "why": "Brazilian readers know these names; the age ranges are international, not Brazilian"
+  },
+  {
+   "en": "England Key Stage and Year",
+   "options": [
+    "Etapa-chave {0} / Ano {0}",
+    "keep Key Stage"
+   ],
+   "chosen": "Etapa-chave {0}; Ano {0}",
+   "why": "no Brazilian equivalent; translated literally"
+  },
+  {
+   "en": "placement quiz",
+   "options": [
+    "Nivelamento / teste de nivelamento",
+    "Colocação",
+    "Nível inicial"
+   ],
+   "chosen": "Nivelamento",
+   "why": "usual Brazilian term for a placement test"
+  },
+  {
+   "en": "learner",
+   "options": [
+    "estudante",
+    "aluno",
+    "aprendiz"
+   ],
+   "chosen": "estudante in the interface; aluno is also used inside lessons",
+   "why": "neutral for children and adults"
+  },
+  {
+   "en": "lesson",
+   "options": [
+    "lição",
+    "aula"
+   ],
+   "chosen": "lição for the app's lessons; aula in teacher-training topics (Planejamento de aulas, plano de aula)",
+   "why": "aula is a class session, lição the learning unit"
+  },
+  {
+   "en": "SHA-256 fingerprint",
+   "options": [
+    "impressão digital",
+    "assinatura digital",
+    "hash"
+   ],
+   "chosen": "impressão digital",
+   "why": "same image as the English; 'assinatura' would mean a signature"
+  },
+  {
+   "en": "Go deeper (lesson view)",
+   "options": [
+    "Aprofundar",
+    "Ir mais fundo"
+   ],
+   "chosen": "Aprofundar",
+   "why": "short button label"
+  },
+  {
+   "en": "flashcards",
+   "options": [
+    "cartões de revisão",
+    "flashcards",
+    "cartões de memória"
+   ],
+   "chosen": "cartões de revisão",
+   "why": "plain Portuguese; 'flashcards' is also understood"
+  },
+  {
+   "en": "quadratic formula",
+   "options": [
+    "fórmula de Bhaskara",
+    "fórmula quadrática",
+    "fórmula resolvente"
+   ],
+   "chosen": "fórmula de Bhaskara",
+   "why": "the Brazilian school name; Portugal says fórmula resolvente"
+  },
+  {
+   "en": "HCF / LCM and BCE / CE",
+   "options": [
+    "MDC / MMC and AEC / EC",
+    "m.d.c. / m.m.c. and a.C. / d.C."
+   ],
+   "chosen": "MDC / MMC; AEC / EC",
+   "why": "school abbreviations; AEC/EC keeps the neutral era names of the English"
+  },
+  {
+   "en": "sine and centuries",
+   "options": [
+    "sen 30°; século XVIII (18)",
+    "sin 30°; século 18"
+   ],
+   "chosen": "sen; Roman numeral plus the digits in brackets",
+   "why": "Brazilian school notation, digits kept for the number check"
+  },
+  {
+   "en": "feed",
+   "options": [
+    "ração (farming) / alimentação (engineering)",
+    "one word"
+   ],
+   "chosen": "ração for animal feed, alimentação for a machine feed",
+   "why": "two different meanings in the English lessons"
+  },
+  {
+   "en": "safety mode",
+   "options": [
+    "modo de segurança",
+    "modo seguro"
+   ],
+   "chosen": "modo de segurança",
+   "why": "also the Windows name"
+  },
+  {
+   "en": "teacher view: tests passed",
+   "options": [
+    "testes concluídos com aprovação",
+    "testes aprovados",
+    "aprovações em testes"
+   ],
+   "chosen": "testes concluídos com aprovação",
+   "why": "blind audit 685 found 'aprovações em testes' could be mixed up with a teacher's approvals"
+  },
+  {
+   "en": "soldering and welding",
+   "options": [
+    "Solda com estanho / soldagem",
+    "soldadura"
+   ],
+   "chosen": "Soldering = Solda com estanho; Welding = soldagem",
+   "why": "Brazilian trade words; soldadura is European"
+  },
+  {
+   "en": "health subjects",
+   "options": [
+    "Obstetrícia, Fonoaudiologia, Auxiliar em saúde bucal",
+    "literal translations"
+   ],
+   "chosen": "Midwifery = Obstetrícia; Speech therapy = Fonoaudiologia; Dental assisting = Auxiliar em saúde bucal",
+   "why": "Brazilian course and profession names"
+  },
+  {
+   "en": "template (cutting or design)",
+   "options": [
+    "molde",
+    "modelo"
+   ],
+   "chosen": "molde",
+   "why": "blind audit 681: 'modelo' was read as a model"
+  },
+  {
+   "en": "clock hands",
+   "options": [
+    "ponteiro longo / curto",
+    "ponteiro dos minutos / das horas"
+   ],
+   "chosen": "ponteiro longo and ponteiro curto, as in the English lesson",
+   "why": "kept after audit 684 because the lesson teaches 'long hand' and 'short hand'"
+  },
+  {
+   "en": "Vidi (the owl)",
+   "options": [
+    "a Vidi (feminine)",
+    "o Vidi"
+   ],
+   "chosen": "a Vidi, orgulhosa",
+   "why": "same as the other languages"
+  },
+  {
+   "en": "minor queued from mini audit 686",
+   "options": [
+    "✓ mostrado a partir da lição, em vez disso ({0})",
+    "✓ texto da lição mostrado no lugar ({0})"
+   ],
+   "chosen": "✓ mostrado a partir da lição, em vez disso ({0}) (graded minor; meaning right)",
+   "why": "rule: minors from the final passing mini audit go to the native speaker, not applied"
+  }
+ ]
+}

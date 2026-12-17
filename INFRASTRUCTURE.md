@@ -1,0 +1,34 @@
+# Vidya Open infrastructure: what it is and what was measured
+
+Author: KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). KP26 Research Lab, London.
+Conducted independently; not an official Brunel University London project.
+
+Facts only, taken from this repository's run files on 17 Dec 2026. No comparison with other systems is made here, and no
+claim about energy or data-centre use, because neither has been measured.
+
+## Easy words
+Vidya Open does all the heavy work once, before release: it translates the lessons, checks every fact and sentence, and
+packs everything into signed files. A learner's phone then only opens those files. It needs no internet, no server and
+no AI service while the learner uses it. The building step used hosted AI reviewers (Claude) to check the translations;
+the finished app does not.
+
+## Two stages
+
+| Stage | Where it runs | What it uses | Measured |
+|---|---|---|---|
+| 1. Build (once per release) | One ordinary computer, CPU only (this run: 4 cores, 15 GB memory, no GPU) | Open models run locally: NLLB-200 distilled 600M (CTranslate2 int8, 678 MB, SHA-256 in `data/_cache/mt/model.sha256`), LaBSE sentence check (1.8 GB), NLI DeBERTa-v3 check (38 MB); rule checks, release gate, 3-source fact check, second maths solver | Final pass for 16 languages: 0.6 to 11.8 minutes per language, 80.5 minutes in all, two languages at a time (`runs/translate/manifests/*-pass44.json`); each 6,379 of 6,379 sentences ready |
+| 1b. Review (once per change) | Hosted AI (Claude), as reviewer and as blind graders | Every lesson sentence and interface string reviewed; 136 blind audits, 60 failed and fixed (`BENCHMARKS.md`) | AI-graded only (🟡); no native-speaker check yet |
+| 2. Learning (every day) | The learner's own browser, offline | Pre-built packs, local search, exact maths, encrypted local storage | 0 requests to other hosts (B1); tampered pack refused (B2); unchanged pack verified (B3); learner name not stored readably (B4) (`runs/benchmarks/privacy_integrity.json`) |
+
+## The app on the device
+- Size: 143 MB with all 358 lesson packs (110 MB packs, 33 MB code and interface); 161 lessons in each of 16 languages plus 10,286 lessons in the 70 base packs.
+- First visit: 274,722 bytes; first screen 5,050 ms, lesson 183 ms on a simulated low-cost phone (CPU 6 times slower, slow network) (`runs/perf/current.json`).
+- Screens: 100 phone-to-desktop screens checked, 0 with sideways scroll, 0 buttons under 40 px (`runs/responsive/results.json`); 44 screens, 0 accessibility violations (axe-core 4.14.0).
+- Every file has a SHA-256 in `SHA256SUMS.txt`; the Merkle root in `MERKLE_ROOT.txt`; `python verify.py` re-checks them and rebuilds the maths pack byte for byte.
+- Optional, experimental AI tutor: off by default; if switched on it downloads a small open model once (SmolLM2-1.7B) and runs it on the device (needs WebGPU). Not covered by the automated tests.
+
+## Not measured (stated so nobody assumes otherwise)
+- Energy use of the build or of the app.
+- Any saving in data-centre use compared with other approaches.
+- How the app behaves on real low-cost phones (only a simulated one).
+- Whether a similar system exists elsewhere (no systematic search has been made).

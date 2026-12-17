@@ -1,0 +1,907 @@
+{
+ "grader_kind": "ai",
+ "grader": "independent AI grader (Claude subagent), blind to route, method and earlier text",
+ "rule": "\"serious\" = changes the meaning, uses a wrong term, changes/drops/adds a number, breaks a formula or symbol, or is ungrammatical enough to mislead a learner. \"minor\" = meaning correct but wording unnatural or awkward, a small spelling or inflection slip, or a less common synonym. \"ok\" = correct and natural.",
+ "grades": [
+  {
+   "id": "c000",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c001",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c002",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c003",
+   "grade": "minor",
+   "reason": "'የቤተሰብ ድምፅ አካሂድ' is awkward for 'hold a vote'; ድምፅ አሰጣጥ is the natural phrase.",
+   "suggested": "በዚህ ቅዳሜና እሁድ ምን እንደሚበሰል የቤተሰብ ድምፅ አሰጣጥ አካሂድ።"
+  },
+  {
+   "id": "c004",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c005",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c006",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c007",
+   "grade": "minor",
+   "reason": "'ኃይል' (physical force/power) used for exponent power; the maths term ዘፍ or a rephrase with አርቢ is clearer.",
+   "suggested": "የዘፍ ዘፍ አርቢዎቹን ያባዛል፦ (aᵐ)ⁿ = aᵐⁿ።"
+  },
+  {
+   "id": "c008",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c009",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c010",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c011",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c012",
+   "grade": "minor",
+   "reason": "'Legs' (of a right triangle) rendered as generic 'sides'.",
+   "suggested": "ቀጥተኛ ጎኖቹ 6 እና 8።"
+  },
+  {
+   "id": "c013",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c014",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c015",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c016",
+   "grade": "minor",
+   "reason": "Definition phrased as a clause 'is not alive'; noun-like phrase is more natural.",
+   "suggested": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “ሕይወት የሌለው፣ እንደ ድንጋይ።”"
+  },
+  {
+   "id": "c017",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c018",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c019",
+   "grade": "minor",
+   "reason": "'ሲነኩ ይቀዘቅዛሉ' = 'become cold when touched', not 'feel cold'.",
+   "suggested": "አምስት ነገሮችን ፈትሽ፦ የትኞቹ ይታጠፋሉ? የትኞቹ ብርሃን ያሳልፋሉ? የትኞቹ ሲነኩ ቀዝቃዛ ይሰማሉ?"
+  },
+  {
+   "id": "c020",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c021",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c022",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c023",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c024",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c025",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c026",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c027",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c028",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c029",
+   "grade": "serious",
+   "reason": "Adds 'was founded' (የተመሠረተው); English only says it followed/came after WWII.",
+   "suggested": "ከሁለተኛው የዓለም ጦርነት በኋላ የመጣ ነው።"
+  },
+  {
+   "id": "c030",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c031",
+   "grade": "minor",
+   "reason": "Latin full stop instead of Amharic ።.",
+   "suggested": "መውጫ መንገድ።"
+  },
+  {
+   "id": "c032",
+   "grade": "minor",
+   "reason": "Latin ':' and '.' punctuation; 'build up' as መጨመር is loose (ይከማቻል is closer).",
+   "suggested": "የመጀመሪያ መሣሪያቸው ሚዛን ነው፦ ወደ ውስጥ የሚገባው መውጣት ወይም መከማቸት አለበት።"
+  },
+  {
+   "id": "c033",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c034",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c035",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c036",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c037",
+   "grade": "minor",
+   "reason": "'like terms' as 'ተመሳሳይ ክፍሎች' (similar parts) is not the usual maths term.",
+   "suggested": "ተመሳሳይ ተርሞች (like terms) ብቻ ሊደመሩ ይችላሉ፦ 2x + 3x = 5x።"
+  },
+  {
+   "id": "c038",
+   "grade": "minor",
+   "reason": "Latin full stop instead of ።.",
+   "suggested": "ነጥቦች፦ (1,2), (2,4), (3,5)።"
+  },
+  {
+   "id": "c039",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c040",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c041",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c042",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c043",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c044",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c045",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c046",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c047",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c048",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c049",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c050",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c051",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c052",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c053",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c054",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c055",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c056",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c057",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c058",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c059",
+   "grade": "minor",
+   "reason": "'አደጋ' means danger/accident; 'hazard' (source of danger) is better as አደገኛ ነገር.",
+   "suggested": "ይህ “አደገኛ ነገር” የሚለው ቃል ትርጉም ነው።"
+  },
+  {
+   "id": "c060",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c061",
+   "grade": "minor",
+   "reason": "Adds 'right' (መብት); 'privacy' is just ግላዊነት.",
+   "suggested": "ይህ “ግላዊነት” የሚለው ቃል ትርጉም ነው።"
+  },
+  {
+   "id": "c062",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c063",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c064",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c065",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c066",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c067",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c068",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c069",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c070",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c071",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c072",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c073",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c074",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c075",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c076",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c077",
+   "grade": "minor",
+   "reason": "'ደህንነቱ ላይጠበቅ የሚችልበት' is awkward.",
+   "suggested": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “ከዚያ በኋላ ምግቡ ለመብላት አስተማማኝ ላይሆን የሚችልበት ቀን።”"
+  },
+  {
+   "id": "c078",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c079",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c080",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c081",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c082",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c083",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c084",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c085",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c086",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c087",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c088",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c089",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c090",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c091",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c092",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c093",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c094",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c095",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c096",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c097",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c098",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c099",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c100",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c101",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c102",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c103",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c104",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c105",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c106",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c107",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c108",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c109",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c110",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c111",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c112",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c113",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c114",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c115",
+   "grade": "minor",
+   "reason": "'የተላከ' (was sent) past tense; definition should be general 'የሚላክ'.",
+   "suggested": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “በአውታረ መረብ በኩል የሚላክ ትንሽ የመረጃ ክፍል።”"
+  },
+  {
+   "id": "c116",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c117",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c118",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c119",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c120",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c121",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c122",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c123",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c124",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c125",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c126",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c127",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c128",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c129",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c130",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c131",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c132",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c133",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c134",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c135",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c136",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c137",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c138",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c139",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c140",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c141",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c142",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c143",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c144",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c145",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c146",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c147",
+   "grade": "minor",
+   "reason": "'እሽ' is a rare imperative and easily confused with እሺ; ፈትግ is the natural word for scrubbing hands.",
+   "suggested": "ለ20 ሰከንድ ፈትግ።"
+  },
+  {
+   "id": "c148",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "c149",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  }
+ ]
+}

@@ -1,0 +1,907 @@
+{
+ "grader_kind": "ai",
+ "grader": "independent AI grader (Claude subagent), blind to route, method and earlier text",
+ "rule": "serious = changes the meaning, uses a wrong term, changes/drops/adds a number, breaks a formula or symbol, or is ungrammatical enough to mislead a learner; minor = meaning correct but wording unnatural or awkward, a small spelling or inflection slip, or a less common synonym; ok = correct and natural.",
+ "grades": [
+  {
+   "id": "a000",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a001",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a002",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a003",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a004",
+   "grade": "minor",
+   "reason": "'መወሰኛ' is an uncommon coinage for determinant; standard usage is 'ዲተርሚናንት'.",
+   "suggested": "የ[[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]] ዲተርሚናንት (determinant) ፈልግ።"
+  },
+  {
+   "id": "a005",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a006",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a007",
+   "grade": "minor",
+   "reason": "Doubled genitive 'የ“የመድኃኒት' is awkward.",
+   "suggested": "ይህ “የመድኃኒት ማዘዣ” የሚለው ቃል ትርጉም ነው።"
+  },
+  {
+   "id": "a008",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a009",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a010",
+   "grade": "serious",
+   "reason": "'መኖሪያ ቤት ነው' reads as 'it is a dwelling house'; the term 'habitat' is lost as the subject, so the definition no longer says what a habitat is.",
+   "suggested": "የተፈጥሮ መኖሪያ (habitat) የሕያዋን ፍጥረታት ቤት ነው፤ መላመዶች ሕያዋን ፍጥረታት በውስጡ በሕይወት እንዲቆዩ ይረዷቸዋል።"
+  },
+  {
+   "id": "a011",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a012",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a013",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a014",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a015",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a016",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a017",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a018",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a019",
+   "grade": "minor",
+   "reason": "Missing object marker -ን on the definite object; slightly unnatural.",
+   "suggested": "የ(7301, -7302, -7303) እና የ(-7304, -7305, -7306) የነጥብ ብዜቱን (dot product) ፈልግ።"
+  },
+  {
+   "id": "a020",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a021",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a022",
+   "grade": "serious",
+   "reason": "'ይሰበሰባል' means 'is gathered/collected', which is the wrong term for mathematical convergence.",
+   "suggested": "ማለቂያ የሌለው የጂኦሜትሪክ ተከታታይ የጋራ ጥምርታው ፍጹም እሴት ከአንድ በታች ሲሆን ወደ አንድ የተወሰነ እሴት ይቀርባል (converges)።"
+  },
+  {
+   "id": "a023",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a024",
+   "grade": "minor",
+   "reason": "'ልምምድ' means rehearsal/exercise rather than practice in the sense of applied activity.",
+   "suggested": "የማስተማር ዘዴና ተግባር።"
+  },
+  {
+   "id": "a025",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a026",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a027",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a028",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a029",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a030",
+   "grade": "minor",
+   "reason": "'screen' and 'filter' both become 'ማጣራት', which is repetitive and blurs the distinction.",
+   "suggested": "በፍርግርግ መለየት፣ ማጣራት፣ ጀርም ማጥፋት"
+  },
+  {
+   "id": "a031",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a032",
+   "grade": "minor",
+   "reason": "'ማስተካከል' (adjust/fix) is a weak rendering of hair 'style'.",
+   "suggested": "ማሳመር"
+  },
+  {
+   "id": "a033",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a034",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a035",
+   "grade": "minor",
+   "reason": "'ኃይል' usually means force/power; energy is better 'ጉልበት' or 'ኢነርጂ' (the course uses ኃይል for force elsewhere).",
+   "suggested": "የምግብ ሰንሰለት፣ አንድ ሕያው ፍጡር በሚበላበት ጊዜ ጉልበት (ኢነርጂ) እንዴት ወደ ሌላ ሕያው ፍጡር እንደሚሸጋገር ያሳያል።"
+  },
+  {
+   "id": "a036",
+   "grade": "minor",
+   "reason": "'ቀመር' means formula; characteristic equation is better 'ባሕሪያዊ እኩልታ'.",
+   "suggested": "ለ y″ + 7301y′ − 7302y = 7303፣ የባሕሪያዊ እኩልታውን ትልቁን ሥር ፈልግ።"
+  },
+  {
+   "id": "a037",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a038",
+   "grade": "minor",
+   "reason": "Added 'ነው' turns the definition clue into a full sentence, inconsistent with the other definition clues.",
+   "suggested": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “መመሪያዎችን የሚከተል የኮምፒውተር አንጎል።”"
+  },
+  {
+   "id": "a039",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a040",
+   "grade": "minor",
+   "reason": "Missing object marker -ን on the definite object; slightly unnatural.",
+   "suggested": "የ(7301, 7302, -7303) እና የ(-7304, -7305, -7306) የነጥብ ብዜቱን (dot product) ፈልግ።"
+  },
+  {
+   "id": "a041",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a042",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a043",
+   "grade": "minor",
+   "reason": "'ውጤት' means result; greenhouse effect is usually 'የግሪንሃውስ ተጽዕኖ'.",
+   "suggested": "የግሪንሃውስ ተጽዕኖን በቀላሉ አብራራ።"
+  },
+  {
+   "id": "a044",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a045",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a046",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a047",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a048",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a049",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a050",
+   "grade": "minor",
+   "reason": "'ተጫወቱ' is plural/polite (or 'they played'), and 'በጣም' adds emphasis; the convention is 2nd person singular.",
+   "suggested": "ጥሩ ተጫወትክ!"
+  },
+  {
+   "id": "a051",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a052",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a053",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a054",
+   "grade": "minor",
+   "reason": "Missing object marker -ን on the definite object; slightly unnatural.",
+   "suggested": "የ(7301, -7302, 7303) እና የ(-7304, -7305, -7306) የነጥብ ብዜቱን (dot product) ፈልግ።"
+  },
+  {
+   "id": "a055",
+   "grade": "minor",
+   "reason": "Missing object marker -ን on the definite object; slightly unnatural.",
+   "suggested": "የ7301, 7302, 7303, 7304 መካከለኛ እሴቱን (median) ፈልግ።"
+  },
+  {
+   "id": "a056",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a057",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a058",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a059",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a060",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a061",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a062",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a063",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a064",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a065",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a066",
+   "grade": "minor",
+   "reason": "'ማስተካከል' (adjust/fix) is a weak rendering of hair 'style'.",
+   "suggested": "ማጠብ፣ መቁረጥ፣ ማሳመር"
+  },
+  {
+   "id": "a067",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a068",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a069",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a070",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a071",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a072",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a073",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a074",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a075",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a076",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a077",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a078",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a079",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a080",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a081",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a082",
+   "grade": "minor",
+   "reason": "'መወሰኛ' is an uncommon coinage for determinant; standard usage is 'ዲተርሚናንት'.",
+   "suggested": "የ[[7301, 7302, 7303], [-7304, 7305, -7306], [7307, 7308, 7309]] ዲተርሚናንት (determinant) ፈልግ።"
+  },
+  {
+   "id": "a083",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a084",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a085",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a086",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a087",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a088",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a089",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a090",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a091",
+   "grade": "minor",
+   "reason": "'ሕግን ያዘጋጃሉ' (prepare law) is unnatural; the usual phrase is 'ሕግ ያወጣሉ'.",
+   "suggested": "መንግሥታት ሕጎችን ያወጣሉ።"
+  },
+  {
+   "id": "a092",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a093",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a094",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a095",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a096",
+   "grade": "minor",
+   "reason": "'የጊዜ ማራራቅ' is an awkward calque for spacing (spaced practice).",
+   "suggested": "በማስተማር ጊዜ ትምህርቱን በተራራቀ ጊዜ መድገምን ተጠቀም።"
+  },
+  {
+   "id": "a097",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a098",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a099",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a100",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a101",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a102",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a103",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a104",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a105",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a106",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a107",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a108",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a109",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a110",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a111",
+   "grade": "minor",
+   "reason": "Missing object marker -ን on the definite object; slightly unnatural.",
+   "suggested": "የ(-7301, -7302, -7303) እና የ(-7304, 7305, -7306) የነጥብ ብዜቱን (dot product) ፈልግ።"
+  },
+  {
+   "id": "a112",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a113",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a114",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a115",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a116",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a117",
+   "grade": "serious",
+   "reason": "Drops 'seems': it now says land actually meets the sky, which changes the definition of the horizon.",
+   "suggested": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “መሬት ከሰማይ ጋር የሚገናኝ የሚመስልበት ቦታ።”"
+  },
+  {
+   "id": "a118",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a119",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a120",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a121",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a122",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a123",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a124",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a125",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a126",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a127",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a128",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a129",
+   "grade": "minor",
+   "reason": "'መዝገብ' means register/record rather than a file.",
+   "suggested": "የተጻፈ ፋይል።"
+  },
+  {
+   "id": "a130",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a131",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a132",
+   "grade": "minor",
+   "reason": "'ተቀባይነት' means acceptability, not the act of acceptance; the list is also slightly awkward.",
+   "suggested": "ይህ አብዛኛውን ጊዜ የውል ሐሳብ ማቅረብን፣ ሐሳቡን መቀበልንና ዋጋ ያለው ነገር መለዋወጥን ያካትታል።"
+  },
+  {
+   "id": "a133",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a134",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a135",
+   "grade": "minor",
+   "reason": "'ሚዛን' suggests a weighing scale; a chart axis scale is better 'መለኪያ'.",
+   "suggested": "እሴቱን ለማንበብ ከአሞሌው አናት በአግድም ወደ መለኪያው ሂድ።"
+  },
+  {
+   "id": "a136",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a137",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a138",
+   "grade": "minor",
+   "reason": "'መወሰኛ' is an uncommon coinage for determinant; standard usage is 'ዲተርሚናንት'.",
+   "suggested": "የ[[7301, -7302], [-7303, 7304]] ዲተርሚናንት (determinant) ፈልግ።"
+  },
+  {
+   "id": "a139",
+   "grade": "minor",
+   "reason": "'የተለያዩ' reads as 'various/different' rather than physically separate.",
+   "suggested": "እንደገና ሊደረደሩ የሚችሉ ተነጣጥለው የሚገኙ ፊደሎች።"
+  },
+  {
+   "id": "a140",
+   "grade": "minor",
+   "reason": "'የሚገልጽ' (expresses/describes) is less natural than 'የሚያሳይ' (shows).",
+   "suggested": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “አቅጣጫ የሚያሳይ መሣሪያ።”"
+  },
+  {
+   "id": "a141",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a142",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a143",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a144",
+   "grade": "minor",
+   "reason": "'ይወቁ' is polite/plural; the convention is 2nd person singular masculine.",
+   "suggested": "መሠረታዊ የሸማቾች መብቶችን እወቅ።"
+  },
+  {
+   "id": "a145",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a146",
+   "grade": "minor",
+   "reason": "Latin full stop instead of '።', stray space after 'የ', and 'ቢት' should be plural.",
+   "suggested": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “የ8 ቢቶች ቡድን።”"
+  },
+  {
+   "id": "a147",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a148",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "a149",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  }
+ ]
+}

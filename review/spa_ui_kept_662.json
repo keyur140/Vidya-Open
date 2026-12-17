@@ -1,0 +1,33 @@
+{
+ "audit": "spa UI 662 (PASS, 0 serious, 48 minor)",
+ "kept": {
+  "For teachers and subject experts: check the facts of lessons still waiting for three independent publishers, and approve them by name.": {
+   "suggested_part": "apruébalos (the facts)",
+   "kept_part": "apruébalas (the lessons)",
+   "why": "In the app a teacher approves a lesson, not single facts: 'check every fact of a waiting lesson and approve it by name' and 'Approved. Learners on this device can now see this lesson.' The other part of this minor (esperan a -> esperan la confirmación de) was fixed. Same for the sister string with 'that are still waiting'."
+  },
+  "⬇ Save all {0} for offline ({1})": {
+   "suggested_part": "Guardar todo ({0})",
+   "kept_part": "Guardar todos los cursos ({0})",
+   "why": "{0} is the number of England curriculum courses not yet saved (app.js viewPackChooser), so the noun is named and 'all' is kept."
+  },
+  "Each source sentence is fingerprinted, so anyone can repeat the check.": {
+   "note": "Grader suggestion followed: 'source sentence' means a sentence from a publisher source in the 'Why trust this?' panel (app.js trustHtml), not the English original."
+  },
+  "Battery saver uses a black screen and no moving effects. It saves the most power on phones with OLED screens.": {
+   "suggested_part": "Ahorra más energía en los teléfonos con pantalla OLED.",
+   "kept_part": "Donde más energía ahorra es en los teléfonos con pantalla OLED.",
+   "why": "Keeps 'the most' exactly (the saving is greatest on OLED phones)."
+  },
+  "Best next for me": {
+   "suggested_part": "Lo mejor para mí a continuación",
+   "kept_part": "Las más adecuadas para mí ahora",
+   "why": "It is a lesson sort option next to 'Las más cortas primero'; the sort labels now all agree with 'lecciones' (feminine plural)."
+  },
+  "Teacher training without subject specialisation": {
+   "suggested_part": "Formación de docentes sin especialización en una materia",
+   "kept_part": "Formación docente sin especialización en una materia",
+   "why": "Same start as the sister subject 'Formación docente con especialización en una materia'; the grader's point (missing 'una') was fixed."
+  }
+ }
+}

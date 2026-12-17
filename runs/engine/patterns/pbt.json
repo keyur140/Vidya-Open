@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} درجې",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 درجې",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} ثانیې",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 ثانیې",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "{N1} له میلاد مخکې",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "3000 له میلاد مخکې",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "{N1} میلادي",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "1440 میلادي",
+       true,
+       "round trip"
+      ],
+      [
+       "2000 CE",
+       "2000 میلادي",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} کاله",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1,000 کاله",
+       true,
+       "round trip"
+      ],
+      [
+       "10 years",
+       "10 کاله",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100 کاله",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "تر {N1} پورې شمېرل",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "تر 10 پورې شمېرل",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "تر 20 پورې شمېرل",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "تر {N1} پورې جمع کول",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "تر 10 پورې جمع کول",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Adding within 100",
+       "تر 100 پورې جمع کول",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 2
+    }
+   },
+   "validated": false
+  },
+  "start_with": {
+   "template": "له {N1} څخه پیل وکړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "له 2 څخه پیل وکړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "له 7 څخه پیل وکړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "له {N1} څخه پیل وکړئ او {N2} مخکې وشمېرئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "له 2 څخه پیل وکړئ او 0 مخکې وشمېرئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "له 8 څخه پیل وکړئ او 1 مخکې وشمېرئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "له 5 څخه پیل وکړئ او 1 مخکې وشمېرئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "له 8 څخه پیل وکړئ او 2 مخکې وشمېرئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "له 4 څخه پیل وکړئ او 1 مخکې وشمېرئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "له {N1} څخه پیل وکړئ او {N2} شاته وشمېرئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "له 5 څخه پیل وکړئ او 0 شاته وشمېرئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "له 6 څخه پیل وکړئ او 0 شاته وشمېرئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "له 6 څخه پیل وکړئ او 3 شاته وشمېرئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "له 4 څخه پیل وکړئ او 4 شاته وشمېرئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "له 9 څخه پیل وکړئ او 8 شاته وشمېرئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "په {N1} کې څو لسګونه دي؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "په 63 کې څو لسګونه دي؟",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "په 7301 کې څو لسګونه دي؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} لسګونه + {N2} یوونه = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 لسګونه + 7 یوونه = 47",
+       true,
+       "round trip"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 لسګونه + 8 یوونه = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 لسګونه + 6 یوونه = 56",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "ځواب {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "ځواب 63.",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "ځواب 35.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}: {N1} ولیکئ، {N2} انتقال کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13: 3 ولیکئ، 1 انتقال کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14: 4 ولیکئ، 1 انتقال کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13: 3 ولیکئ، 1 انتقال کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "نو {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "نو 20 ÷ 4 = 5.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "نو 156 ÷ 4 = 39.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "نو 1 + ½ + ¼ + … = 2.",
+       true,
+       "LaBSE sentence 0.877 >= calibrated threshold 0.840"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "کوم عدد چې په {N1} ضرب شي {N2} کېږي؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "کوم عدد چې په 9 ضرب شي 36 کېږي؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "کوم عدد چې په 2 ضرب شي 14 کېږي؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "کوم عدد چې په 5 ضرب شي 20 کېږي؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "کوم عدد چې په 8 ضرب شي 32 کېږي؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "کوم عدد چې په 2 ضرب شي 6 کېږي؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "{F1} د اعشاري عدد په توګه ولیکئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "7/10 د اعشاري عدد په توګه ولیکئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "7301/7302 د اعشاري عدد په توګه ولیکئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3}، باقي {N4}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3، باقي 3.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "یو مثلث {N1}° او {N2}° زاویې لري.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "یو مثلث 50° او 60° زاویې لري.",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "یو مثلث 7301° او 7302° زاویې لري.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "{F1} حل کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "4x − 3 = 21 حل کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "x² − 7x + 12 = 0 حل کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "x² − 7301x + 7302 = 7303 حل کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "x² + 7301x − 7302 = 7303 حل کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "x² + 7301x + 7302 = 7303 حل کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "له {N2} څخه {N1}% څو کېږي؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "له 80 څخه 15% څو کېږي؟",
+       true,
+       "round trip"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "له 7302 څخه 7301% څو کېږي؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "په یوه کڅوړه کې {N1} سرې او {N2} آبي ګیندې دي.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "په یوه کڅوړه کې 3 سرې او 5 آبي ګیندې دي.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "په یوه کڅوړه کې 7301 سرې او 7302 آبي ګیندې دي.",
+       true,
+       "LaBSE sentence 0.863 >= calibrated threshold 0.840"
+      ]
+     ],
+     "validated": false,
+     "uses": 2
+    }
+   },
+   "validated": false
+  },
+  "share": {
+   "template": "{N1} په {N2} نسبت ووېشئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "40 په 2 : 3 نسبت ووېشئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "7301 په 7302 : 7303 نسبت ووېشئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "{F1} پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "f(g(3)) پیدا کړئ.",
+       true,
+       "LaBSE 0.959 >= calibrated threshold 0.803"
+      ],
+      [
+       "Find n.",
+       "n پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find f′(2).",
+       "f′(2) پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find x.",
+       "x پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find f(g(7303)).",
+       "f(g(7303)) پیدا کړئ.",
+       true,
+       "LaBSE 0.953 >= calibrated threshold 0.803"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "په {N1} کې څو یوونه دي؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "په 7301 کې څو یوونه دي؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(دا د {F1} په څېر ولیکئ)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(دا د 7301/7302 په څېر ولیکئ)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "{F1} په بشپړه توګه ساده کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "7301/7302 په بشپړه توګه ساده کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "یو مستطیل {N1} cm اوږد او {N2} cm پلن دی.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "یو مستطیل 7301 cm اوږد او 7302 cm پلن دی.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "په {N1} متره کې څو سانتي متره دي؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "په 7301 متره کې څو سانتي متره دي؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "په {N1} کیلومتره کې څو متره دي؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "په 7301 کیلومتره کې څو متره دي؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "{N1} سانتي متره په مترو ولیکئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "7301 سانتي متره په مترو ولیکئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "په {N1} لیترو کې څو ملي لیتره دي؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "په 7301 لیترو کې څو ملي لیتره دي؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "په {N1} کیلوګرامه کې څو ګرامه دي؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "په 7301 کیلوګرامه کې څو ګرامه دي؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "یوه {N1}° ده.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "یوه 7301° ده.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "د {F1} اوسط پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "د 7301, 7302, 7303 اوسط پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "د 7301, 7302, 7303, 7304, 7305, 7306, 7307 اوسط پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "د 7301, 7302, 7303, 7304 اوسط پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "د 7301, 7302, 7303, 7304, 7305 اوسط پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "د {F1} میانه پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "د 7301, 7302, 7303, 7304, 7305, 7306, 7307 میانه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "د 7301, 7302, 7303 میانه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "د 7301, 7302, 7303, 7304, 7305, 7306 میانه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "د 7301, 7302, 7303, 7304 میانه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "د 7301, 7302, 7303, 7304, 7305 میانه پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "د {F1} د بدلون ساحه پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "د 7301, 7302, 7303, 7304, 7305, 7306, 7307 د بدلون ساحه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "د 7301, 7302, 7303, 7304 د بدلون ساحه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "د 7301, 7302, 7303, 7304, 7305, 7306 د بدلون ساحه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "د 7301, 7302, 7303, 7304, 7305 د بدلون ساحه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "د 7301, 7302, 7303 د بدلون ساحه پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "کله چې x = {N1} وي، {F1} پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "کله چې x = -7303 وي، 7301x + 7302 پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "کله چې x = 7303 وي، 7301x + 7302 پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "کله چې x = -7303 وي، 7301x − 7302 پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "کله چې x = 7303 وي، 7301x − 7302 پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "{F1} حل کړئ. x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "7301x − 7302 = 7303 حل کړئ. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "7301x − 7302 = -7303 حل کړئ. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "7301x + 7302 = 7303 حل کړئ. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "7301x + 7302 = -7303 حل کړئ. x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "د هغې کرښې میلان پیدا کړئ چې له {F1} او {F2} څخه تېرېږي.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "د هغې کرښې میلان پیدا کړئ چې له (7301, -7302) او (7303, 7304) څخه تېرېږي.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "د هغې کرښې میلان پیدا کړئ چې له (7301, -7302) او (7303, -7304) څخه تېرېږي.",
+       true,
+       "LaBSE sentence 0.912 >= calibrated threshold 0.840"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "د هغې کرښې میلان پیدا کړئ چې له (7301, 7302) او (7303, -7304) څخه تېرېږي.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "د هغې کرښې میلان پیدا کړئ چې له (-7301, -7302) او (-7303, -7304) څخه تېرېږي.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "د هغې کرښې میلان پیدا کړئ چې له (-7301, 7302) او (7303, 7304) څخه تېرېږي.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "د هغې دایرې محیط چې شعاع یې {N1} ده، تر {N2} اعشاري ځای پورې پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "د هغې دایرې محیط چې شعاع یې 7301 ده، تر 7302 اعشاري ځای پورې پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "د هغې دایرې مساحت چې شعاع یې {N1} ده، تر {N2} اعشاري ځای پورې پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "د هغې دایرې مساحت چې شعاع یې 7301 ده، تر 7302 اعشاري ځای پورې پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "د {N1} تر ټولو کوچنی اولیه عامل کوم دی؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "د 7301 تر ټولو کوچنی اولیه عامل کوم دی؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "(که {N1} اولیه وي، {N2} ولیکئ.)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(که 7302 اولیه وي، 7303 ولیکئ.)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "د {N1} او {N2} تر ټولو کوچنی ګډ مضرب پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "د 7301 او 7302 تر ټولو کوچنی ګډ مضرب پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "د {N1} او {N2} تر ټولو لوی ګډ عامل پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "د 7301 او 7302 تر ټولو لوی ګډ عامل پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "یو قایم الزاویه مثلث لنډې ضلعې {N1} او {N2} لري.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "یو قایم الزاویه مثلث لنډې ضلعې 7301 او 7302 لري.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_side": {
+   "template": "یو قایم الزاویه مثلث وتر {N1} او یوه ضلع {N2} لري.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "یو قایم الزاویه مثلث وتر 7301 او یوه ضلع 7302 لري.",
+       true,
+       "LaBSE sentence 0.847 >= calibrated threshold 0.840"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "choose": {
+   "template": "که ترتیب مهم نه وي، له {N2} شیانو څخه {N1} شیان په څو لارو ټاکلای شئ؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "که ترتیب مهم نه وي، له 7302 شیانو څخه 7301 شیان په څو لارو ټاکلای شئ؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "له {N2} بېلو شیانو څخه {N1} شیان په یوه کتار کې په څو لارو ترتیبولای شئ؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "له 7302 بېلو شیانو څخه 7301 شیان په یوه کتار کې په څو لارو ترتیبولای شئ؟",
+       true,
+       "LaBSE sentence 0.868 >= calibrated threshold 0.840"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "یوه هڅه د {N1} احتمال سره بریالۍ کېږي.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "یوه هڅه د 7301/7302 احتمال سره بریالۍ کېږي.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "له {N1} څخه تر {N2} پورې د {F1} dx انټیګرال محاسبه کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "له 7303 څخه تر 7304 پورې د 7301x^7302 dx انټیګرال محاسبه کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "په {N1} اساس د {N2} log = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "په 7301 اساس د 7302 log = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "د ترادف {F1} {N1}مه جمله پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "د ترادف 7302, 7303, 7304, 7305, … 7301مه جمله پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "د ترادف 7302, 7303, 7304, -7305, … 7301مه جمله پیدا کړئ.",
+       true,
+       "LaBSE sentence 0.861 >= calibrated threshold 0.840"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "د ترادف 7302, 7303, -7304, -7305, … 7301مه جمله پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "د ترادف -7302, -7303, -7304, -7305, … 7301مه جمله پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "د ترادف -7302, 7303, 7304, 7305, … 7301مه جمله پیدا کړئ.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 8
+    }
+   },
+   "validated": false
+  },
+  "solve_sys": {
+   "template": "حل کړئ: {F1} او {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "حل کړئ: 7301x + 7302y = -7303 او 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "حل کړئ: x + 7301y = 7302 او 7303x − 7304y = -7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "حل کړئ: 7301x + 7302y = 7303 او 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "حل کړئ: x + 7301y = -7302 او 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "حل کړئ: x + 7301y = 7302 او 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "د {F1} د ټول نفوس واریانس پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "د 7301, 7302, 7303 د ټول نفوس واریانس پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "د 7301, 7302, 7303, 7304 د ټول نفوس واریانس پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "د 7301, 7302, 7303, 7304, 7305 د ټول نفوس واریانس پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_ang": {
+   "template": "یو قایم الزاویه مثلث وتر {N1} او یوه زاویه {N2}° لري.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "یو قایم الزاویه مثلث وتر 7301 او یوه زاویه 7302° لري.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "د زاویې مخامخ ضلع تر {N1} اعشاري ځایونو پورې پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "د زاویې مخامخ ضلع تر 7303 اعشاري ځایونو پورې پیدا کړئ.",
+       true,
+       "LaBSE sentence 0.843 >= calibrated threshold 0.840"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "adj_side": {
+   "template": "د زاویې څنګ ته ضلع تر {N1} اعشاري ځایونو پورې پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "د زاویې څنګ ته ضلع تر 7303 اعشاري ځایونو پورې پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "imag": {
+   "template": "د {F1} خیالي برخه پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "د (7301 − 7302i)(7303 + 7304i) خیالي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "د (7301 + 7302i)(-7303 − 7304i) خیالي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "د (-7301 − 7302i)(-7303 + 7304i) خیالي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "د (7301 + 7302i)(7303 − 7304i) خیالي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "د (7301 − 7302i)(-7303 + 7304i) خیالي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "د {F1} حقیقي برخه پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "د (-7301 − 7302i)(-7303 − 7304i) حقیقي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "د (7301 − 7302i)(7303 + 7304i) حقیقي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "د (-7301 − 7302i)(7303 + 7304i) حقیقي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "د (-7301 + 7302i)(7303 − 7304i) حقیقي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "د (7301 + 7302i)(7303 + 7304i) حقیقي برخه پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "کله چې x → {N1} وي، د {F1} حد پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "کله چې x → -7301 وي، د (x² − 7302x − 7303) / (x + 7304) حد پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "کله چې x → 7301 وي، د (x² − 7302x) / (x − 7303) حد پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "کله چې x → 7301 وي، د (x² − 7302) / (x − 7303) حد پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "کله چې x → 7301 وي، د (x² − 7302x + 7303) / (x − 7304) حد پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "کله چې x → -7301 وي، د (x² + 7302x + 7303) / (x + 7304) حد پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "د {F1} دیترمینان پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "د [[7301, 7302], [7303, 7304]] دیترمینان پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "د [[7301, -7302], [-7303, 7304]] دیترمینان پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "د [[7301, -7302], [7303, 7304]] دیترمینان پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "د [[-7301, 7302], [7303, -7304]] دیترمینان پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "د [[-7301, -7302], [7303, 7304]] دیترمینان پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "د {F1} تر ټولو لوی ځانګړی ارزښت پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "د [[7301, -7302], [7303, 7304]] تر ټولو لوی ځانګړی ارزښت پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "د [[7301, 7302], [-7303, -7304]] تر ټولو لوی ځانګړی ارزښت پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "د [[7301, 7302], [7303, 7304]] تر ټولو لوی ځانګړی ارزښت پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "د [[7301, 7302], [-7303, 7304]] تر ټولو لوی ځانګړی ارزښت پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "د [[-7301, 7302], [7303, -7304]] تر ټولو لوی ځانګړی ارزښت پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "د ټکو {F1} لپاره د لږو مربعاتو میلان b پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "د ټکو (7301, 7302), (7303, 7304), (7305, 7306) لپاره د لږو مربعاتو میلان b پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "د ټکو (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308) لپاره د لږو مربعاتو میلان b پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "د ټکو (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310) لپاره د لږو مربعاتو میلان b پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "د هغې هندسي لړۍ تر لایتناهي پورې مجموعه پیدا کړئ چې لومړۍ جمله یې {N1} او نسبت یې {N2} دی.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "د هغې هندسي لړۍ تر لایتناهي پورې مجموعه پیدا کړئ چې لومړۍ جمله یې 7301 او نسبت یې -7302/7303 دی.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "د هغې هندسي لړۍ تر لایتناهي پورې مجموعه پیدا کړئ چې لومړۍ جمله یې 7301 او نسبت یې 7302/7303 دی.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "د هغې هندسي لړۍ د لومړیو {N1} جملو مجموعه پیدا کړئ چې لومړۍ جمله یې {N2} او نسبت یې {N3} دی.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "د هغې هندسي لړۍ د لومړیو 7301 جملو مجموعه پیدا کړئ چې لومړۍ جمله یې 7302 او نسبت یې 7303/7304 دی.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "د هغې هندسي لړۍ د لومړیو 7301 جملو مجموعه پیدا کړئ چې لومړۍ جمله یې 7302 او نسبت یې -7303/7304 دی.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "د {F1} او {F2} نقطه یي ضرب پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "د (7301, -7302, 7303) او (-7304, -7305, -7306) نقطه یي ضرب پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "د (7301, -7302, 7303) او (-7304, -7305, 7306) نقطه یي ضرب پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "د (7301, 7302, 7303) او (7304, 7305, -7306) نقطه یي ضرب پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "د (7301, 7302, -7303) او (-7304, -7305, -7306) نقطه یي ضرب پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "د (-7301, 7302, 7303) او (7304, 7305, 7306) نقطه یي ضرب پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 28
+    }
+   },
+   "validated": true
+  },
+  "magnitude": {
+   "template": "د وکتور {F1} اندازه پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "د وکتور (7301, 7302) اندازه پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "disease": {
+   "template": "یوه ناروغي د خلکو {N1} اغېزمنوي.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "یوه ناروغي د خلکو 7301/7302 اغېزمنوي.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "یوه ازموینه یې د ناروغو خلکو په {N1} کې پیدا کوي او د روغو خلکو د {N2} لپاره په غلطۍ مثبته پایله ورکوي.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "یوه ازموینه یې د ناروغو خلکو په 7303/7304 کې پیدا کوي او د روغو خلکو د 7305/7306 لپاره په غلطۍ مثبته پایله ورکوي.",
+       true,
+       "LaBSE sentence 0.927 >= calibrated threshold 0.840"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "د {F1} لپاره، د مشخصه معادلې لویه ریښه پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "د y″ − 7301y = 7302 لپاره، د مشخصه معادلې لویه ریښه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "د y″ − 7301y′ + 7302y = 7303 لپاره، د مشخصه معادلې لویه ریښه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "د y″ + 7301y′ − 7302y = 7303 لپاره، د مشخصه معادلې لویه ریښه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "د y″ + 7301y′ + 7302y = 7303 لپاره، د مشخصه معادلې لویه ریښه پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "د y″ − 7301y′ − 7302y = 7303 لپاره، د مشخصه معادلې لویه ریښه پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "یو دوه حالته ځنځیر د {N1} احتمال سره له A څخه B ته او د {N2} احتمال سره له B څخه A ته ځي.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "یو دوه حالته ځنځیر د 7301/7302 احتمال سره له A څخه B ته او د 7303/7304 احتمال سره له B څخه A ته ځي.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "د لړۍ {F1} (n له {N1} څخه تر ∞ پورې) د تقارب شعاع پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "د لړۍ Σ n²·xⁿ / 7301ⁿ (n له 7302 څخه تر ∞ پورې) د تقارب شعاع پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "د لړۍ Σ n·xⁿ / 7301ⁿ (n له 7302 څخه تر ∞ پورې) د تقارب شعاع پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "د لړۍ Σ xⁿ / 7301ⁿ (n له 7302 څخه تر ∞ پورې) د تقارب شعاع پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "د {N1} شاوخوا د {F2} په ټیلر لړۍ کې د {F1} ضریب پیدا کړئ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "د 7305 شاوخوا د 7302/(7303 − 7304x) په ټیلر لړۍ کې د x^7301 ضریب پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "د 7305 شاوخوا د 7302/(7303 + 7304x) په ټیلر لړۍ کې د x^7301 ضریب پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "د 7303 شاوخوا د e^(-7302x) په ټیلر لړۍ کې د x^7301 ضریب پیدا کړئ.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "د 7303 شاوخوا د e^(7302x) په ټیلر لړۍ کې د x^7301 ضریب پیدا کړئ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "کال {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "کال 0",
+       true,
+       "round trip"
+      ],
+      [
+       "year 1",
+       "کال 1",
+       true,
+       "round trip"
+      ],
+      [
+       "year 2",
+       "کال 2",
+       true,
+       "round trip"
+      ],
+      [
+       "year 3",
+       "کال 3",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "کال 9000: 9001",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "pbt",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 73,
+ "sentences_code_built_total": 349,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+# Vidya Open: write BENCHMARKS.md from the result files in this repository. Nothing in the tables is typed by hand.
+# Author: KEYUR SHAILESHKUMAR PATEL, ORCID https://orcid.org/0009-0008-5261-043X
+# Affiliations: 1) MSc Artificial Intelligence student, Department of Computer Science,
+#   Brunel University London, UK; 2) KP26 Research Lab, London, UK
+# Note: Conducted independently; not an official Brunel University London project.
+# Usage: python3 scripts/benchmarks_table.py            (writes BENCHMARKS.md and runs/benchmarks/translation_audits.json)
+import collections, glob, json, os, re, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
+J = lambda p: json.load(open(p, encoding='utf-8'))
+LANG = {'guj': 'Gujarati', 'amh': 'Amharic', 'arb': 'Arabic', 'ben': 'Bengali', 'cmn': 'Chinese (Mandarin)', 'fra': 'French',
+        'hau': 'Hausa', 'hin': 'Hindi', 'ind': 'Indonesian', 'pbt': 'Pashto', 'por': 'Portuguese (Brazil)', 'prs': 'Dari',
+        'rus': 'Russian', 'spa': 'Spanish', 'swh': 'Swahili', 'urd': 'Urdu'}
+
+
+def audits():
+    """Every blind audit, from its grade files. A mini audit is stored in both audit folders and counted once."""
+    rows = collections.OrderedDict()
+    for part, d in (('lesson', 'runs/translate/audit/'), ('interface', 'runs/ui_translate/audit/')):
+        for f in sorted(glob.glob(d + '*grades*.json')):
+            n = os.path.basename(f)
+            m = re.match(r'([a-z]{3})-seed(\d+)(-ui)?(-[a-d])?-grades\.json$', n); m2 = re.match(r'guj-(ui\d?)-grades\.json$', n)
+            if m2: iso, seed, p = 'guj', 'early ' + m2.group(1), 'interface'
+            elif m: iso, seed, p = m.group(1), int(m.group(2)), 'interface' if m.group(3) else part
+            else: continue                                   # guj-easy-grades.json: easy-words check, listed separately
+            g = J(f); gs = g['grades'] if isinstance(g, dict) else g
+            c = rows.setdefault((iso, seed, p), collections.Counter())
+            for x in gs: c[x.get('grade', '?')] += 1
+    for (iso, seed, p) in list(rows):
+        if p == 'interface' and (iso, seed, 'lesson') in rows and rows[(iso, seed, 'lesson')] == rows[(iso, seed, p)]:
+            rows[(iso, seed, 'mini (lesson + interface)')] = rows.pop((iso, seed, 'lesson')); del rows[(iso, seed, p)]
+    sense = {os.path.basename(f).split('-seed')[0] + '-' + re.search(r'seed(\d+)', f).group(1) for f in glob.glob('runs/translate/audit/*-sense-key.json')}
+    out = []
+    for (iso, seed, p), c in sorted(rows.items(), key=lambda x: (x[0][0], str(x[0][1]).zfill(9))):
+        if f'{iso}-{seed}' in sense: p = 'word senses by course'
+        out.append({'language': iso, 'seed': seed, 'part': p, 'n': sum(c.values()), 'ok': c['ok'], 'minor': c['minor'], 'serious': c['serious'], 'pass': c['serious'] == 0})
+    return out
+
+
+def last_pass(iso):
+    ms = sorted(glob.glob(f'runs/translate/manifests/{iso}-pass*.json'), key=lambda p: int(re.search(r'pass(\d+)', p).group(1)))
+    for p in reversed(ms):
+        d = J(p)
+        if d.get('ended') and d.get('ledger_summary'): return int(re.search(r'pass(\d+)', p).group(1)), d
+    return None, {}
+
+
+def lessons(iso, n):
+    try: t = open(f'runs/logs/translate_{iso}_pass{n}.log', encoding='utf-8').read()
+    except OSError: return ''
+    m = re.findall(r'lessons offered (\d+)/(\d+)', t)
+    return f'{m[-1][0]} of {m[-1][1]}' if m else ''
+
+
+def main():
+    A = audits(); json.dump(A, open('runs/benchmarks/translation_audits.json', 'w'), indent=1)
+    L = []
+    w = L.append
+    w('# Vidya Open: every benchmark and every audit\n')
+    w('Author: KEYUR SHAILESHKUMAR PATEL · ORCID https://orcid.org/0009-0008-5261-043X · KP26 Research Lab, London  ')
+    w('Conducted independently; not an official Brunel University London project.\n')
+    w('*Made by `python3 scripts/benchmarks_table.py` from the result files in this repository; nothing is typed by hand. '
+      'Failed audits are listed in the same tables as passed ones.*\n')
+    w('> **In easy words:** the app teaches the same 161 lessons in 16 languages. A computer translated them, then an AI '
+      'reviewer checked and rewrote every sentence and every button text. Then other AI graders, who did not know which '
+      'texts had been changed, checked samples ("blind audits"). An audit **passes** only when it finds **0 serious '
+      'errors**. When an audit failed, every finding was fixed and a new audit with a new random sample was run. '
+      'No native speaker has checked any language yet (🟡 AI-graded). Other tests check maths answers, privacy, '
+      'accessibility and speed.\n')
+    # languages
+    w('## Languages: where each one stands\n')
+    w('| Language | Last full pass | Lessons offered | Lesson sentences passing all checks | Interface strings translated | Blind audits run | Failed | Last audit of each kind |')
+    w('|---|---|---|---|---|---|---|---|')
+    by = collections.defaultdict(list)
+    for a in A: by[a['language']].append(a)
+    for iso in LANG:
+        n, d = last_pass(iso); s = d.get('ledger_summary', {})
+        try: u = J(f'app/data/ui/{iso}.json'); ui = f"{u['translated']:,} of {u['strings_total']:,}" + (f" ({u['strings_total'] - u['translated']} identical to English)" if u['strings_total'] != u['translated'] else '')
+        except (OSError, KeyError): ui = 'see note'
+        last = {}
+        for a in by[iso]: last[a['part']] = a
+        lastt = '; '.join(f"{p}: seed {a['seed']} {'PASS' if a['pass'] else '**FAIL**'}" for p, a in last.items())
+        sent = f"{s.get('ready', 0):,} of {s.get('sentences', 0):,}" if s else 'Gujarati build (see D61)'
+        w(f"| {LANG[iso]} (`{iso}`) | {n or ''} | {lessons(iso, n) if n else ''} | {sent} | {ui} | {len(by[iso])} | {sum(not a['pass'] for a in by[iso])} | {lastt} |")
+    w('')
+    # all audits
+    w('## Every blind translation audit\n')
+    w('"Serious" means a wrong meaning, a wrong subject word, a wrong number, broken text, or English left where the language '
+      'has a word. "Minor" means right meaning but awkward wording. Graders are AI (Claude subagents), blind to which texts '
+      'were changed. Files: `runs/translate/audit/` and `runs/ui_translate/audit/` (sample, key and grades of each seed).\n')
+    w('| Language | Seed | What was checked | Items | OK | Minor | Serious | Result |')
+    w('|---|---|---|---|---|---|---|---|')
+    for a in A:
+        w(f"| {LANG.get(a['language'], a['language'])} | {a['seed']} | {a['part']} | {a['n']:,} | {a['ok']:,} | {a['minor']:,} | {a['serious']} | {'PASS' if a['pass'] else '**FAIL**'} |")
+    tot = len(A); fl = sum(not a['pass'] for a in A)
+    w(f'\nIn all: {tot} audits, {tot - fl} passed, **{fl} failed**; {sum(a["n"] for a in A):,} items graded.\n')
+    # other benchmarks
+    w('## Other benchmarks\n')
+    w('| Benchmark | Result | Date | File |')
+    w('|---|---|---|---|')
+    def row(name, res, date, f): w(f'| {name} | {res} | {date} | `{f}` |')
+    try:
+        m = J('runs/benchmarks/maths_second_solver.json')
+        row('Maths answers checked by a second, independent solver', f"{m['agree']:,} of {m['questions']:,} agree, {m['disagree']} disagree", m.get('date_utc', '')[:10], 'runs/benchmarks/maths_second_solver.json')
+    except (OSError, KeyError): pass
+    try:
+        p = J('runs/benchmarks/privacy_integrity.json'); c = p['checks']
+        row('Privacy and integrity (B1 to B4)', f"requests to other hosts: {p['B1_external_requests']}; tampered pack refused: {c['B2_tampered_refused']}; learner name in plain storage: {p['B4_name_found_in_plain_storage']}", p.get('date_utc', '')[:10], 'runs/benchmarks/privacy_integrity.json')
+    except (OSError, KeyError): pass
+    try:
+        a = J('runs/a11y_audit/results.json')
+        row(f"Accessibility ({a['tool']}, {a['rules']})", f"{a['screens']} screens, {a['violations_total_nodes']} violations", a.get('utc_time', '')[:10], 'runs/a11y_audit/results.json')
+    except (OSError, KeyError): pass
+    try:
+        r = J('runs/responsive/results.json')['summary']
+        row('Screen sizes (phone to desktop, 3 languages incl. right-to-left)', f"{r['screens_checked']} screens; no sideways scroll {r['no_sideways_scroll']}; buttons under 40 px {r['buttons_under_40px_total']}; passed {r['passed']}", '', 'runs/responsive/results.json')
+    except (OSError, KeyError): pass
+    try:
+        p = J('runs/perf/current.json'); s = p['slow_network_first_visit']
+        row(f"Speed ({p['device']}, slow network, first visit)", f"first screen {s['first_screen_ms']:,} ms, lesson {s['lesson_ms']} ms, {s['first_visit_bytes']:,} bytes", '', 'runs/perf/current.json')
+    except (OSError, KeyError): pass
+    try:
+        s = J('runs/search/dev_eval.json')['right_lesson_in_top_3']['all']
+        row('Search: right lesson in the top 3 (80 test queries)', f"{s['finder']} of {s['n']} (old search {s['old']})", '', 'runs/search/dev_eval.json')
+    except (OSError, KeyError): pass
+    w('\nSide-by-side facts with Kolibri and Kiwix (no ranking): `runs/benchmarks/offline_comparison.md`. What the infrastructure is and what was measured: `INFRASTRUCTURE.md`.\n')
+    w('## Known limits\n')
+    w('- All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.')
+    w('- Benchmarks with an older date were measured before all 16 languages were finished and are re-run before each release.')
+    w('- Open problems and their state: `ISSUES.md`.')
+    open('BENCHMARKS.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+    print('BENCHMARKS.md:', tot, 'audits,', fl, 'failed')
+
+
+if __name__ == '__main__':
+    main()

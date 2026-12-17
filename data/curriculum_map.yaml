@@ -1,0 +1,92 @@
+# Vidya Open: Curriculum map of ALL subjects (UNESCO ISCED-F 2013 detailed fields x sensible ISCED levels)
+# Author: KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X)
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science,
+#   Brunel University London, UK; (2) KP26 Research Lab, London, UK
+# Conducted independently; not an official Brunel University London project.
+# Licence: CC BY-SA 4.0
+#
+# Bands -> ISCED levels: early=0, primary=1, lower_sec=2, upper_sec=3, vocational=4-5, bachelor=6, master=7, doctoral=8
+# A field lists only the bands where it makes sense (e.g. no medicine for age 3). Topics are learning goals, not lessons;
+# lesson packs are built per topic and must pass the 3-source verification gate before learners see them.
+
+fields:
+  "0011": {name: "Basic programmes and qualifications", early: [Daily routines, Colours and shapes, Listening and speaking], primary: [Reading readiness, Number readiness, Learning how to learn], vocational: [Second-chance basic education, Study skills for adults]}
+  "0021": {name: "Literacy and numeracy", early: [Letter sounds, Rhymes and songs, Counting objects], primary: [Phonics and decoding, Reading fluency, Everyday numbers], vocational: [Adult reading, Forms and documents, Money and measures]}
+  "0031": {name: "Personal skills and development", early: [Feelings and friends, Taking turns, Self-care], primary: [Goal setting, Teamwork, Managing emotions], upper_sec: [Time management, Decision making, Public speaking], vocational: [Leadership, Career planning, Resilience]}
+  "0111": {name: "Education science", bachelor: [How people learn, Child development, Assessment and feedback, Curriculum design, Inclusive education], master: [Educational research methods, Learning analytics, Policy and equity], doctoral: [Advanced research design in education]}
+  "0112": {name: "Training for pre-school teachers", vocational: [Play-based learning, Early literacy and numeracy, Child safety and wellbeing], bachelor: [Early years pedagogy, Observation and assessment, Working with families]}
+  "0113": {name: "Teacher training without subject specialisation", bachelor: [Classroom management, Lesson planning, Differentiated instruction, Teaching multilingual classes]}
+  "0114": {name: "Teacher training with subject specialisation", bachelor: [Teaching mathematics, Teaching science, Teaching reading, Teaching languages], master: [Subject pedagogy research]}
+  "0211": {name: "Audio-visual techniques and media production", lower_sec: [Taking good photos, Making a short video], vocational: [Camera and lighting, Sound recording, Video editing], bachelor: [Film studies, Media production management]}
+  "0212": {name: "Fashion, interior and industrial design", lower_sec: [Design thinking, Sketching ideas], vocational: [Pattern making, Interior layout, Product prototyping], bachelor: [Design history, Materials and sustainability, Human-centred design]}
+  "0213": {name: "Fine arts", early: [Drawing and colouring, Painting with colours], primary: [Shapes and patterns in art, Famous artworks around the world], lower_sec: [Perspective drawing, Colour theory], bachelor: [Art history, Studio practice, Art criticism]}
+  "0214": {name: "Handicrafts", primary: [Paper crafts, Weaving basics], vocational: [Pottery, Woodcraft, Jewellery making, Textile crafts]}
+  "0215": {name: "Music and performing arts", early: [Rhythm and clapping, Singing together], primary: [Notes and rhythms, Instruments of the world], lower_sec: [Reading music, Scales and chords, Drama basics], bachelor: [Music theory, Performance practice, Dance studies]}
+  "0221": {name: "Religion and theology", lower_sec: [World religions overview, Religious festivals around the world], bachelor: [Comparative religion, History of religions, Ethics in religious traditions]}
+  "0222": {name: "History and archaeology", primary: [Then and now, Family history, Ancient civilisations], lower_sec: [Medieval world, Age of exploration, Industrial revolution], upper_sec: [World wars, Decolonisation, Cold war, Modern world], bachelor: [Historical methods, Archaeology methods, Regional histories], master: [Historiography]}
+  "0223": {name: "Philosophy and ethics", primary: [Fairness and kindness], upper_sec: [What is philosophy, Logic and arguments, Ethics basics], bachelor: [Ethics theories, Philosophy of mind, Political philosophy, Philosophy of science], master: [Applied ethics, AI ethics]}
+  "0231": {name: "Language acquisition", early: [First words, Listening games], primary: [Vocabulary building, Speaking in sentences], lower_sec: [Grammar, Writing paragraphs], upper_sec: [Essay writing, Formal and informal language], vocational: [Workplace communication, Learning a second language]}
+  "0232": {name: "Literature and linguistics", primary: [Stories and fables, Poems and rhythm], lower_sec: [Novels and plays, Figurative language], upper_sec: [Literary analysis, World literature], bachelor: [Linguistics basics, Phonetics, Sociolinguistics, Literary theory]}
+  "0311": {name: "Economics", primary: [Needs and wants, Saving and spending], lower_sec: [Supply and demand, Money and banks], upper_sec: [Markets and prices, Inflation and unemployment, Trade], bachelor: [Microeconomics, Macroeconomics, Econometrics, Development economics], master: [Advanced microeconomics, Economic policy]}
+  "0312": {name: "Political sciences and civics", primary: [Rules and laws, Rights and responsibilities], lower_sec: [How governments work, Voting and elections, Human rights], upper_sec: [Constitutions, International organisations], bachelor: [Comparative politics, International relations, Public policy]}
+  "0313": {name: "Psychology", upper_sec: [Memory and learning, Emotions, Development across life], bachelor: [Cognitive psychology, Social psychology, Research methods, Developmental psychology], master: [Clinical foundations, Psychometrics]}
+  "0314": {name: "Sociology and cultural studies", lower_sec: [Families and communities, Cultures of the world], upper_sec: [Social groups, Inequality], bachelor: [Sociological theory, Research methods, Migration studies, Gender studies]}
+  "0321": {name: "Journalism and reporting", lower_sec: [News and facts, Spotting misinformation], vocational: [Interviewing, News writing, Digital journalism], bachelor: [Media law and ethics, Investigative journalism]}
+  "0322": {name: "Library, information and archival studies", primary: [Using a library], lower_sec: [Finding reliable information], vocational: [Cataloguing, Digital archives], bachelor: [Information science, Records management]}
+  "0411": {name: "Accounting and taxation", upper_sec: [Bookkeeping basics, Balance sheet basics], vocational: [Payroll, Tax basics], bachelor: [Financial accounting, Management accounting, Auditing, Taxation]}
+  "0412": {name: "Finance, banking and insurance", primary: [Coins and notes, Saving money], lower_sec: [Budgets, Interest], upper_sec: [Loans and credit, Insurance basics], bachelor: [Corporate finance, Investments, Banking, Risk management]}
+  "0413": {name: "Management and administration", upper_sec: [What managers do], vocational: [Running a small business, Project management basics], bachelor: [Organisational behaviour, Strategy, Operations management, Human resources], master: [Leadership and change]}
+  "0414": {name: "Marketing and advertising", upper_sec: [What is marketing], vocational: [Selling and customer service, Social media marketing], bachelor: [Consumer behaviour, Marketing research, Brand management]}
+  "0415": {name: "Secretarial and office work", vocational: [Office software, Filing and records, Business letters, Scheduling]}
+  "0416": {name: "Wholesale and retail sales", vocational: [Stock control, Pricing, Customer service, Cash handling]}
+  "0417": {name: "Work skills", upper_sec: [Writing a CV, Job interviews], vocational: [Workplace safety, Professional behaviour, Digital work skills]}
+  "0421": {name: "Law", lower_sec: [Why we have laws, Courts and justice], upper_sec: [Contracts in daily life, Consumer rights], bachelor: [Constitutional law, Criminal law, Contract law, International law, Human rights law], master: [Legal research]}
+  "0511": {name: "Biology", early: [Living and non-living things, Animals and plants around us], primary: [Parts of a plant, Animal groups, The human body], lower_sec: [Cells, Food chains, Reproduction], upper_sec: [Genetics, Evolution, Human physiology, Ecology], bachelor: [Molecular biology, Cell biology, Physiology, Microbiology], master: [Genomics, Systems biology]}
+  "0512": {name: "Biochemistry", upper_sec: [Enzymes, Molecules of life], bachelor: [Metabolism, Protein structure, Molecular genetics], master: [Structural biology]}
+  "0521": {name: "Environmental sciences", primary: [Weather and seasons, Reduce reuse recycle], lower_sec: [Water cycle, Pollution, Climate basics], upper_sec: [Climate change, Biodiversity, Renewable energy], bachelor: [Environmental systems, Environmental impact assessment]}
+  "0522": {name: "Natural environments and wildlife", primary: [Habitats, Endangered animals], lower_sec: [Ecosystems], vocational: [Conservation practice, Park management]}
+  "0531": {name: "Chemistry", primary: [Solids liquids and gases, Mixing and separating], lower_sec: [Atoms and elements, The periodic table, Chemical reactions, Acids and bases], upper_sec: [Bonding, Moles and equations, Organic chemistry basics, Rates of reaction], bachelor: [Physical chemistry, Organic chemistry, Inorganic chemistry, Analytical chemistry]}
+  "0532": {name: "Earth sciences", primary: [Rocks and soil, Day and night], lower_sec: [Earth's layers, Volcanoes and earthquakes, The solar system], upper_sec: [Plate tectonics, Geological time, Oceans and atmosphere], bachelor: [Geology, Geophysics, Meteorology]}
+  "0533": {name: "Physics", primary: [Pushes and pulls, Light and shadows, Sound], lower_sec: [Forces and motion, Energy, Electricity basics, Magnets], upper_sec: [Newton's laws, Waves, Electric circuits, Thermal physics, Atomic physics], bachelor: [Classical mechanics, Electromagnetism, Quantum mechanics, Thermodynamics], master: [Quantum field theory, Condensed matter]}
+  "0541": {name: "Mathematics", early: [Counting, Shapes, More and fewer], primary: [Arithmetic, Fractions, Measurement, Time], lower_sec: [Algebra, Geometry, Ratio and percentages], upper_sec: [Functions, Trigonometry, Calculus], bachelor: [Linear algebra, Analysis, Differential equations], master: [Advanced probability, Series and approximation], doctoral: [Research mathematics]}
+  "0542": {name: "Statistics", primary: [Pictograms and bar charts], lower_sec: [Averages, Probability], upper_sec: [Spread, Distributions], bachelor: [Statistical inference, Regression], master: [Bayesian statistics, Stochastic processes]}
+  "0611": {name: "Computer use", primary: [Using a computer safely, Typing], lower_sec: [Files and folders, Internet safety, Documents and spreadsheets], vocational: [Office productivity, Digital citizenship]}
+  "0612": {name: "Database and network design and administration", upper_sec: [How the internet works], vocational: [Networking basics, Databases and SQL], bachelor: [Network administration, Database design, Cybersecurity basics]}
+  "0613": {name: "Software and applications development and analysis", primary: [Algorithms and instructions, Binary numbers], lower_sec: [Programming basics, Debugging], upper_sec: [Data structures, Web pages], bachelor: [Software engineering, Algorithms, Artificial intelligence, Machine learning], master: [Deep learning, Distributed systems]}
+  "0711": {name: "Chemical engineering and processes", bachelor: [Mass and energy balances, Transport phenomena, Reaction engineering, Process design]}
+  "0712": {name: "Environmental protection technology", vocational: [Water treatment, Waste management], bachelor: [Pollution control, Environmental engineering]}
+  "0713": {name: "Electricity and energy", lower_sec: [Saving energy at home], vocational: [Electrical installation, Electrical safety, Solar power systems], bachelor: [Power systems, Renewable energy engineering]}
+  "0714": {name: "Electronics and automation", upper_sec: [Simple circuits], vocational: [Electronic components, Soldering, Sensors], bachelor: [Digital electronics, Control systems, Robotics]}
+  "0715": {name: "Mechanics and metal trades", vocational: [Hand tools, Welding basics, Machining, Technical drawing], bachelor: [Mechanical design, Materials engineering]}
+  "0716": {name: "Motor vehicles, ships and aircraft", vocational: [How engines work, Vehicle maintenance, Electric vehicles], bachelor: [Automotive engineering, Aerospace engineering]}
+  "0721": {name: "Food processing", vocational: [Food hygiene, Food preservation, Baking science]}
+  "0722": {name: "Materials (glass, paper, plastic and wood)", vocational: [Properties of materials, Woodworking, Recycling materials]}
+  "0723": {name: "Textiles (clothes, footwear and leather)", vocational: [Sewing basics, Fabrics and fibres, Garment making]}
+  "0724": {name: "Mining and extraction", vocational: [Mine safety, Minerals and ores], bachelor: [Mining engineering]}
+  "0731": {name: "Architecture and town planning", lower_sec: [Famous buildings, Maps and plans], bachelor: [Architectural design, Urban planning, Sustainable buildings]}
+  "0732": {name: "Building and civil engineering", vocational: [Construction safety, Bricklaying, Plumbing basics], bachelor: [Structural engineering, Geotechnics, Transport engineering]}
+  "0811": {name: "Crop and livestock production", primary: [Where food comes from], vocational: [Soil and fertilisers, Crop care, Animal husbandry, Irrigation], bachelor: [Agronomy, Animal science]}
+  "0812": {name: "Horticulture", primary: [Growing seeds], vocational: [Vegetable gardening, Fruit trees, Greenhouses]}
+  "0821": {name: "Forestry", vocational: [Tree identification, Sustainable forestry], bachelor: [Forest ecology]}
+  "0831": {name: "Fisheries", vocational: [Fish farming, Sustainable fishing]}
+  "0841": {name: "Veterinary", vocational: [Animal care basics, Animal first aid], bachelor: [Veterinary anatomy, Animal diseases]}
+  "0911": {name: "Dental studies", primary: [Caring for teeth], vocational: [Dental assisting], bachelor: [Oral biology, Dental medicine]}
+  "0912": {name: "Medicine", upper_sec: [How the body fights disease], bachelor: [Anatomy, Physiology, Pathology, Pharmacology basics, Public health], master: [Epidemiology, Clinical research methods]}
+  "0913": {name: "Nursing and midwifery", vocational: [Patient care basics, Infection control, Vital signs], bachelor: [Nursing practice, Midwifery, Maternal and child health]}
+  "0914": {name: "Medical diagnostic and treatment technology", vocational: [Laboratory basics, Imaging basics], bachelor: [Medical imaging, Clinical laboratory science]}
+  "0915": {name: "Therapy and rehabilitation", vocational: [Movement and exercise, Assistive devices], bachelor: [Physiotherapy, Occupational therapy, Speech therapy]}
+  "0916": {name: "Pharmacy", vocational: [Medicine safety at home], bachelor: [Pharmaceutical chemistry, Pharmacology, Pharmacy practice]}
+  "0917": {name: "Traditional and complementary medicine and therapy", bachelor: [History of traditional medicine, Evidence and safety]}
+  "0921": {name: "Care of the elderly and of disabled adults", vocational: [Caring with dignity, Mobility support, Dementia awareness]}
+  "0922": {name: "Child care and youth services", vocational: [Child development basics, Safe play, Youth work]}
+  "0923": {name: "Social work and counselling", vocational: [Listening skills], bachelor: [Social work practice, Counselling theories, Community development]}
+  "1011": {name: "Domestic services", primary: [Helping at home], vocational: [Cleaning and hygiene, Household management]}
+  "1012": {name: "Hair and beauty services", vocational: [Hair care basics, Skin care basics, Salon hygiene]}
+  "1013": {name: "Hotel, restaurants and catering", primary: [Healthy cooking for kids], vocational: [Kitchen safety, Cooking techniques, Food service, Hotel operations]}
+  "1014": {name: "Sports", early: [Moving and playing], primary: [Games and teamwork, Fitness and health], lower_sec: [Rules of popular sports, Training basics], vocational: [Coaching, Sports first aid], bachelor: [Sports science, Exercise physiology]}
+  "1015": {name: "Travel, tourism and leisure", lower_sec: [World geography for travellers], vocational: [Tour guiding, Tourism business], bachelor: [Tourism management]}
+  "1021": {name: "Community sanitation", primary: [Clean water and handwashing], vocational: [Sanitation systems, Waste and hygiene in communities]}
+  "1022": {name: "Occupational health and safety", upper_sec: [Safety at work], vocational: [Risk assessment, Personal protective equipment, Fire safety]}
+  "1031": {name: "Military and defence", upper_sec: [History of conflicts and peace], bachelor: [International security studies, Laws of war and humanitarian law]}
+  "1032": {name: "Protection of persons and property", primary: [Staying safe], vocational: [Security basics, Emergency response]}
+  "1041": {name: "Transport services", primary: [Road safety], vocational: [Driving theory, Logistics basics, Public transport operations]}

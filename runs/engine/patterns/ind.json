@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} derajat",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 derajat",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} detik",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 detik",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "{N1} SM",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "3000 SM",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "{N1} M",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "1440 M",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "2000 CE",
+       "2000 M",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "Berhitung sampai {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "Berhitung sampai 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "Berhitung sampai 20",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "Penjumlahan sampai {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "Penjumlahan sampai 10",
+       true,
+       "LaBSE 0.750 >= calibrated threshold 0.623"
+      ],
+      [
+       "Adding within 100",
+       "Penjumlahan sampai 100",
+       true,
+       "LaBSE 0.781 >= calibrated threshold 0.623"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "start_with": {
+   "template": "Mulai dengan {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "Mulai dengan 2.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "Mulai dengan 7.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "Mulai dari {N1} dan hitung maju {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "Mulai dari 2 dan hitung maju 0.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "Mulai dari 8 dan hitung maju 1.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "Mulai dari 5 dan hitung maju 1.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "Mulai dari 8 dan hitung maju 2.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "Mulai dari 4 dan hitung maju 1.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "Mulai dari {N1} dan hitung mundur {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "Mulai dari 5 dan hitung mundur 0.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "Mulai dari 6 dan hitung mundur 0.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "Mulai dari 6 dan hitung mundur 3.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "Mulai dari 4 dan hitung mundur 4.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "Mulai dari 9 dan hitung mundur 8.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "Ada berapa puluhan dalam {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "Ada berapa puluhan dalam 63?",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "Ada berapa puluhan dalam 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} puluhan + {N2} satuan = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 puluhan + 7 satuan = 47",
+       true,
+       "round trip"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 puluhan + 8 satuan = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 puluhan + 6 satuan = 56",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "Jawaban {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "Jawaban 63.",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "Jawaban 35.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}: tulis {N1}, simpan {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13: tulis 3, simpan 1.",
+       true,
+       "round trip"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14: tulis 4, simpan 1.",
+       true,
+       "round trip"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13: tulis 3, simpan 1.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "Jadi {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "Jadi 20 ÷ 4 = 5.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "Jadi 156 ÷ 4 = 39.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "Jadi 1 + ½ + ¼ + … = 2.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "Bilangan berapa dikali {N1} hasilnya {N2}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "Bilangan berapa dikali 9 hasilnya 36?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "Bilangan berapa dikali 2 hasilnya 14?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "Bilangan berapa dikali 5 hasilnya 20?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "Bilangan berapa dikali 8 hasilnya 32?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "Bilangan berapa dikali 2 hasilnya 6?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "Tuliskan {F1} sebagai desimal.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "Tuliskan 7/10 sebagai desimal.",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "Tuliskan 7301/7302 sebagai desimal.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3} sisa {N4}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3 sisa 3.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "Sebuah segitiga memiliki sudut {N1}° dan {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "Sebuah segitiga memiliki sudut 50° dan 60°.",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "Sebuah segitiga memiliki sudut 7301° dan 7302°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "Selesaikan {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "Selesaikan 4x − 3 = 21.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "Selesaikan x² − 7x + 12 = 0.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "Selesaikan x² − 7301x + 7302 = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "Selesaikan x² + 7301x − 7302 = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "Selesaikan x² + 7301x + 7302 = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "Berapakah {N1}% dari {N2}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "Berapakah 15% dari 80?",
+       true,
+       "round trip"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "Berapakah 7301% dari 7302?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "Sebuah kantong berisi {N1} bola merah dan {N2} bola biru.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "Sebuah kantong berisi 3 bola merah dan 5 bola biru.",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "Sebuah kantong berisi 7301 bola merah dan 7302 bola biru.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "Bagilah {N1} menurut rasio {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "Bagilah 40 menurut rasio 2 : 3.",
+       true,
+       "LaBSE sentence 0.902 >= calibrated threshold 0.856"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "Bagilah 7301 menurut rasio 7302 : 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "Tentukan {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "Tentukan f(g(3)).",
+       true,
+       "LaBSE 0.895 >= calibrated threshold 0.623"
+      ],
+      [
+       "Find n.",
+       "Tentukan n.",
+       true,
+       "LaBSE 0.748 >= calibrated threshold 0.623"
+      ],
+      [
+       "Find f′(2).",
+       "Tentukan f′(2).",
+       true,
+       "LaBSE 0.880 >= calibrated threshold 0.623"
+      ],
+      [
+       "Find x.",
+       "Tentukan x.",
+       true,
+       "LaBSE 0.808 >= calibrated threshold 0.623"
+      ],
+      [
+       "Find f(g(7303)).",
+       "Tentukan f(g(7303)).",
+       true,
+       "LaBSE 0.877 >= calibrated threshold 0.623"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "Ada berapa satuan dalam {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "Ada berapa satuan dalam 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(tuliskan seperti {F1})",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(tuliskan seperti 7301/7302)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "Sederhanakan {F1} sepenuhnya.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "Sederhanakan 7301/7302 sepenuhnya.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "Sebuah persegi panjang memiliki panjang {N1} cm dan lebar {N2} cm.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "Sebuah persegi panjang memiliki panjang 7301 cm dan lebar 7302 cm.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "Berapa sentimeter dalam {N1} m?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "Berapa sentimeter dalam 7301 m?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "Berapa meter dalam {N1} km?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "Berapa meter dalam 7301 km?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "Tuliskan {N1} cm dalam meter.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "Tuliskan 7301 cm dalam meter.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "Berapa mililiter dalam {N1} liter?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "Berapa mililiter dalam 7301 liter?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "Berapa gram dalam {N1} kg?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "Berapa gram dalam 7301 kg?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "Salah satunya {N1}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "Salah satunya 7301°.",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "Tentukan rata-rata dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "Tentukan rata-rata dari 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Tentukan rata-rata dari 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "Tentukan rata-rata dari 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "Tentukan rata-rata dari 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "Tentukan median dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Tentukan median dari 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "Tentukan median dari 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "Tentukan median dari 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "Tentukan median dari 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "Tentukan median dari 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "Tentukan jangkauan dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Tentukan jangkauan dari 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "Tentukan jangkauan dari 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "Tentukan jangkauan dari 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "Tentukan jangkauan dari 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "Tentukan jangkauan dari 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "Tentukan {F1} ketika x = {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "Tentukan 7301x + 7302 ketika x = -7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "Tentukan 7301x + 7302 ketika x = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "Tentukan 7301x − 7302 ketika x = -7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "Tentukan 7301x − 7302 ketika x = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "Selesaikan {F1}. x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "Selesaikan 7301x − 7302 = 7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "Selesaikan 7301x − 7302 = -7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "Selesaikan 7301x + 7302 = 7303. x = ?",
+       true,
+       "LaBSE sentence 0.900 >= calibrated threshold 0.856"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "Selesaikan 7301x + 7302 = -7303. x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "Tentukan gradien garis yang melalui {F1} dan {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "Tentukan gradien garis yang melalui (7301, -7302) dan (7303, 7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "Tentukan gradien garis yang melalui (7301, -7302) dan (7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "Tentukan gradien garis yang melalui (7301, 7302) dan (7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "Tentukan gradien garis yang melalui (-7301, -7302) dan (-7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "Tentukan gradien garis yang melalui (-7301, 7302) dan (7303, 7304).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "Tentukan keliling lingkaran berjari-jari {N1}, sampai {N2} tempat desimal.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "Tentukan keliling lingkaran berjari-jari 7301, sampai 7302 tempat desimal.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "Tentukan luas lingkaran berjari-jari {N1}, sampai {N2} tempat desimal.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "Tentukan luas lingkaran berjari-jari 7301, sampai 7302 tempat desimal.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "Berapakah faktor prima terkecil dari {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "Berapakah faktor prima terkecil dari 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "(Jika {N1} prima, ketik {N2}.)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(Jika 7302 prima, ketik 7303.)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "Tentukan KPK dari {N1} dan {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "Tentukan KPK dari 7301 dan 7302.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "hcf": {
+   "template": "Tentukan FPB dari {N1} dan {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "Tentukan FPB dari 7301 dan 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "Sebuah segitiga siku-siku memiliki sisi siku-siku {N1} dan {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "Sebuah segitiga siku-siku memiliki sisi siku-siku 7301 dan 7302.",
+       true,
+       "LaBSE sentence 0.864 >= calibrated threshold 0.856"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_side": {
+   "template": "Sebuah segitiga siku-siku memiliki sisi miring {N1} dan salah satu sisi {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "Sebuah segitiga siku-siku memiliki sisi miring 7301 dan salah satu sisi 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "choose": {
+   "template": "Ada berapa cara memilih {N1} benda dari {N2} jika urutan tidak diperhatikan?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "Ada berapa cara memilih 7301 benda dari 7302 jika urutan tidak diperhatikan?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "Ada berapa cara menyusun {N1} dari {N2} benda berbeda dalam satu baris?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "Ada berapa cara menyusun 7301 dari 7302 benda berbeda dalam satu baris?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "Sebuah percobaan berhasil dengan peluang {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "Sebuah percobaan berhasil dengan peluang 7301/7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "Hitung integral {F1} dx dari {N1} sampai {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "Hitung integral 7301x^7302 dx dari 7303 sampai 7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "log basis {N1} dari {N2} = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "log basis 7301 dari 7302 = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "Tentukan suku ke‑{N1} dari barisan {F1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "Tentukan suku ke‑7301 dari barisan 7302, 7303, 7304, 7305, …",
+       true,
+       "LaBSE sentence 0.868 >= calibrated threshold 0.856"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "Tentukan suku ke‑7301 dari barisan 7302, 7303, 7304, -7305, …",
+       true,
+       "LaBSE sentence 0.865 >= calibrated threshold 0.856"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "Tentukan suku ke‑7301 dari barisan 7302, 7303, -7304, -7305, …",
+       true,
+       "LaBSE sentence 0.863 >= calibrated threshold 0.856"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "Tentukan suku ke‑7301 dari barisan -7302, -7303, -7304, -7305, …",
+       true,
+       "LaBSE sentence 0.866 >= calibrated threshold 0.856"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "Tentukan suku ke‑7301 dari barisan -7302, 7303, 7304, 7305, …",
+       true,
+       "LaBSE sentence 0.874 >= calibrated threshold 0.856"
+      ]
+     ],
+     "validated": true,
+     "uses": 8
+    }
+   },
+   "validated": true
+  },
+  "solve_sys": {
+   "template": "Selesaikan: {F1} dan {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "Selesaikan: 7301x + 7302y = -7303 dan 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "Selesaikan: x + 7301y = 7302 dan 7303x − 7304y = -7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "Selesaikan: 7301x + 7302y = 7303 dan 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "Selesaikan: x + 7301y = -7302 dan 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "Selesaikan: x + 7301y = 7302 dan 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "Tentukan varians populasi dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "Tentukan varians populasi dari 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "Tentukan varians populasi dari 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "Tentukan varians populasi dari 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_ang": {
+   "template": "Sebuah segitiga siku-siku memiliki sisi miring {N1} dan sudut {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "Sebuah segitiga siku-siku memiliki sisi miring 7301 dan sudut 7302°.",
+       true,
+       "LaBSE sentence 0.906 >= calibrated threshold 0.856"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "Tentukan sisi di depan sudut tersebut, sampai {N1} tempat desimal.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "Tentukan sisi di depan sudut tersebut, sampai 7303 tempat desimal.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "adj_side": {
+   "template": "Tentukan sisi samping sudut tersebut, sampai {N1} tempat desimal.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "Tentukan sisi samping sudut tersebut, sampai 7303 tempat desimal.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "imag": {
+   "template": "Tentukan bagian imajiner dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "Tentukan bagian imajiner dari (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "Tentukan bagian imajiner dari (7301 + 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "Tentukan bagian imajiner dari (-7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "Tentukan bagian imajiner dari (7301 + 7302i)(7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "Tentukan bagian imajiner dari (7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "Tentukan bagian real dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "Tentukan bagian real dari (-7301 − 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "Tentukan bagian real dari (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "Tentukan bagian real dari (-7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "Tentukan bagian real dari (-7301 + 7302i)(7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "Tentukan bagian real dari (7301 + 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "Tentukan limit ketika x → {N1} dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "Tentukan limit ketika x → -7301 dari (x² − 7302x − 7303) / (x + 7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "Tentukan limit ketika x → 7301 dari (x² − 7302x) / (x − 7303).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "Tentukan limit ketika x → 7301 dari (x² − 7302) / (x − 7303).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "Tentukan limit ketika x → 7301 dari (x² − 7302x + 7303) / (x − 7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "Tentukan limit ketika x → -7301 dari (x² + 7302x + 7303) / (x + 7304).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "Tentukan determinan dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "Tentukan determinan dari [[7301, 7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "Tentukan determinan dari [[7301, -7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "Tentukan determinan dari [[7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "Tentukan determinan dari [[-7301, 7302], [7303, -7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "Tentukan determinan dari [[-7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "Tentukan nilai eigen terbesar dari {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "Tentukan nilai eigen terbesar dari [[7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "Tentukan nilai eigen terbesar dari [[7301, 7302], [-7303, -7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "Tentukan nilai eigen terbesar dari [[7301, 7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "Tentukan nilai eigen terbesar dari [[7301, 7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "Tentukan nilai eigen terbesar dari [[-7301, 7302], [7303, -7304]].",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "Tentukan kemiringan kuadrat terkecil b untuk titik-titik {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "Tentukan kemiringan kuadrat terkecil b untuk titik-titik (7301, 7302), (7303, 7304), (7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "Tentukan kemiringan kuadrat terkecil b untuk titik-titik (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "Tentukan kemiringan kuadrat terkecil b untuk titik-titik (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "Tentukan jumlah tak hingga deret geometri dengan suku pertama {N1} dan rasio {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "Tentukan jumlah tak hingga deret geometri dengan suku pertama 7301 dan rasio -7302/7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "Tentukan jumlah tak hingga deret geometri dengan suku pertama 7301 dan rasio 7302/7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "Tentukan jumlah {N1} suku pertama deret geometri dengan suku pertama {N2} dan rasio {N3}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "Tentukan jumlah 7301 suku pertama deret geometri dengan suku pertama 7302 dan rasio 7303/7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "Tentukan jumlah 7301 suku pertama deret geometri dengan suku pertama 7302 dan rasio -7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "Tentukan hasil kali titik dari {F1} dan {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "Tentukan hasil kali titik dari (7301, -7302, 7303) dan (-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "Tentukan hasil kali titik dari (7301, -7302, 7303) dan (-7304, -7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "Tentukan hasil kali titik dari (7301, 7302, 7303) dan (7304, 7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "Tentukan hasil kali titik dari (7301, 7302, -7303) dan (-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "Tentukan hasil kali titik dari (-7301, 7302, 7303) dan (7304, 7305, 7306).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 28
+    }
+   },
+   "validated": true
+  },
+  "magnitude": {
+   "template": "Tentukan besar vektor {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "Tentukan besar vektor (7301, 7302).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "disease": {
+   "template": "Suatu penyakit menyerang {N1} dari semua orang.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "Suatu penyakit menyerang 7301/7302 dari semua orang.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "Sebuah tes mendeteksinya pada {N1} orang sakit dan keliru menyatakan positif pada {N2} orang sehat.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "Sebuah tes mendeteksinya pada 7303/7304 orang sakit dan keliru menyatakan positif pada 7305/7306 orang sehat.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "Untuk {F1}, tentukan akar terbesar dari persamaan karakteristik.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "Untuk y″ − 7301y = 7302, tentukan akar terbesar dari persamaan karakteristik.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "Untuk y″ − 7301y′ + 7302y = 7303, tentukan akar terbesar dari persamaan karakteristik.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "Untuk y″ + 7301y′ − 7302y = 7303, tentukan akar terbesar dari persamaan karakteristik.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "Untuk y″ + 7301y′ + 7302y = 7303, tentukan akar terbesar dari persamaan karakteristik.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "Untuk y″ − 7301y′ − 7302y = 7303, tentukan akar terbesar dari persamaan karakteristik.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "Sebuah rantai dua keadaan berpindah dari A ke B dengan peluang {N1} dan dari B ke A dengan peluang {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "Sebuah rantai dua keadaan berpindah dari A ke B dengan peluang 7301/7302 dan dari B ke A dengan peluang 7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "Tentukan jari-jari kekonvergenan deret {F1} (n dari {N1} sampai ∞).",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Tentukan jari-jari kekonvergenan deret Σ n²·xⁿ / 7301ⁿ (n dari 7302 sampai ∞).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Tentukan jari-jari kekonvergenan deret Σ n·xⁿ / 7301ⁿ (n dari 7302 sampai ∞).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Tentukan jari-jari kekonvergenan deret Σ xⁿ / 7301ⁿ (n dari 7302 sampai ∞).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "Tentukan koefisien {F1} dalam deret Taylor dari {F2} di sekitar {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "Tentukan koefisien x^7301 dalam deret Taylor dari 7302/(7303 − 7304x) di sekitar 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "Tentukan koefisien x^7301 dalam deret Taylor dari 7302/(7303 + 7304x) di sekitar 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "Tentukan koefisien x^7301 dalam deret Taylor dari e^(-7302x) di sekitar 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "Tentukan koefisien x^7301 dalam deret Taylor dari e^(7302x) di sekitar 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "tahun {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "tahun 0",
+       true,
+       "round trip"
+      ],
+      [
+       "year 1",
+       "tahun 1",
+       true,
+       "round trip"
+      ],
+      [
+       "year 2",
+       "tahun 2",
+       true,
+       "round trip"
+      ],
+      [
+       "year 3",
+       "tahun 3",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "tahun 9000: 9001",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} tahun",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1000 tahun",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "10 years",
+       "10 tahun",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100 tahun",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "ind",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 73,
+ "sentences_code_built_total": 358,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

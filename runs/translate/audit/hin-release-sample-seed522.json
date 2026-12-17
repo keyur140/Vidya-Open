@@ -1,0 +1,927 @@
+{
+ "language": "hin",
+ "seed": 522,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3695,
+  "reviewed-confirmed": 895,
+  "code-built": 359,
+  "reviewed-rewrite-gated": 370,
+  "frame": 980
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Find 7301x − 7302 when x = 7303.",
+    "tr": "जब x = 7303 हो, तब 7301x − 7302 ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "find_when"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+    "tr": "(-7301, 7302) और (7303, 7304) से होकर जाने वाली रेखा की प्रवणता ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+    "tr": "y″ + 7301y′ − 7302y = 7303 के लिए, अभिलक्षणिक समीकरण का बड़ा मूल ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "char_root"
+   },
+   {
+    "en": "Which number times 10 is 50?",
+    "tr": "किस संख्या को 10 से गुणा करने पर 50 मिलता है?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "3 tens + 8 ones = 38",
+    "tr": "3 दहाई + 8 इकाई = 38",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [-7304, -7305, 7306], [-7307, 7308, -7309]].",
+    "tr": "[[-7301, 7302, -7303], [-7304, -7305, 7306], [-7307, 7308, -7309]] का सारणिक ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find f′(7304).",
+    "tr": "f′(7304) ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Start at 3 and count on 6.",
+    "tr": "3 से शुरू करके 6 आगे गिनिए।",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 2 and count on 8.",
+    "tr": "2 से शुरू करके 8 आगे गिनिए।",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+    "tr": "(-7301, 7302, 7303) और (7304, 7305, 7306) का अदिश गुणनफल ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Which number times 8 is 80?",
+    "tr": "किस संख्या को 8 से गुणा करने पर 80 मिलता है?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "tr": "[[-7301, 7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]] का सारणिक ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "A right triangle has hypotenuse 7301 and angle 7302°.",
+    "tr": "एक समकोण त्रिभुज का कर्ण 7301 और एक कोण 7302° है।",
+    "check": null,
+    "pattern": "rt_hyp_ang"
+   },
+   {
+    "en": "Which number times 4 is 12?",
+    "tr": "किस संख्या को 4 से गुणा करने पर 12 मिलता है?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 4 and count back 2.",
+    "tr": "4 से शुरू करके 2 पीछे गिनिए।",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Solve x² − 7301x − 7302 = 7303.",
+    "tr": "x² − 7301x − 7302 = 7303 को हल कीजिए।",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Start at 7 and count on 0.",
+    "tr": "7 से शुरू करके 0 आगे गिनिए।",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 10 and count back 10.",
+    "tr": "10 से शुरू करके 10 पीछे गिनिए।",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "7301, 7302, 7303, 7304, 7305 का माध्य ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+    "tr": "7301, 7302, 7303, 7304, 7305, 7306, 7307 का माध्य ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 + 7302i)(7303 − 7304i).",
+    "tr": "(-7301 + 7302i)(7303 − 7304i) का काल्पनिक भाग ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "How many ways can you arrange 7301 of 7302 different items in a row?",
+    "tr": "7302 अलग-अलग वस्तुओं में से 7301 को एक पंक्ति में कितने तरीकों से व्यवस्थित किया जा सकता है?",
+    "check": null,
+    "pattern": "arrange"
+   },
+   {
+    "en": "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+    "tr": "हल कीजिए: x + 7301y = 7302 और 7303x − 7304y = 7305।",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, 7308, 7309]].",
+    "tr": "[[-7301, 7302, -7303], [7304, 7305, -7306], [7307, 7308, 7309]] का सारणिक ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "10 years",
+    "tr": "10 वर्ष",
+    "check": null,
+    "pattern": "n_years"
+   },
+   {
+    "en": "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+    "tr": "7301, 7302, 7303, 7304, 7305, 7306 का परिसर ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "range"
+   },
+   {
+    "en": "How many tens are in 7301?",
+    "tr": "7301 में कितनी दहाइयाँ हैं?",
+    "check": null,
+    "pattern": "tens_in"
+   },
+   {
+    "en": "Find 7301x + 7302 when x = 7303.",
+    "tr": "जब x = 7303 हो, तब 7301x + 7302 ज्ञात कीजिए।",
+    "check": null,
+    "pattern": "find_when"
+   },
+   {
+    "en": "Start at 8 and count back 0.",
+    "tr": "8 से शुरू करके 0 पीछे गिनिए।",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+    "tr": "हल कीजिए: x + 7301y = -7302 और 7303x − 7304y = 7305।",
+    "check": null,
+    "pattern": "solve_sys"
+   }
+  ],
+  "frame": [
+   {
+    "en": "Which word means: “A usual way of doing things in a group.”",
+    "tr": "किस शब्द का अर्थ है: “किसी समूह में काम करने का सामान्य तरीका।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “alarm” mean?",
+    "tr": "“अलार्म” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “power”.",
+    "tr": "यह “शक्ति” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The Sun is a _____.",
+    "tr": "रिक्त स्थान भरें: सूर्य एक _____ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “photosynthesis” mean?",
+    "tr": "“प्रकाश संश्लेषण” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “remedy”.",
+    "tr": "यह “उपचार” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “morning” mean?",
+    "tr": "“सुबह” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “transaction” mean?",
+    "tr": "“लेनदेन” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “variable”.",
+    "tr": "यह “चर” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “plot” mean?",
+    "tr": "“कथानक” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A colour you mix others from: red, yellow, blue.”",
+    "tr": "किस शब्द का अर्थ है: “वह रंग जिससे आप दूसरे रंग मिलाकर बनाते हैं: लाल, पीला, नीला।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “brand” mean?",
+    "tr": "“ब्रांड” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The method and practice of teaching.”",
+    "tr": "किस शब्द का अर्थ है: “शिक्षण की विधि और अभ्यास।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A tree that bears cones.”",
+    "tr": "किस शब्द का अर्थ है: “वह पेड़ जिस पर शंकु लगते हैं।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “planet”.",
+    "tr": "यह “ग्रह” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A very dry place.”",
+    "tr": "किस शब्द का अर्थ है: “एक बहुत सूखी जगह।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “counsellor” mean?",
+    "tr": "“परामर्शदाता” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “One loop of thread through fabric.”",
+    "tr": "किस शब्द का अर्थ है: “कपड़े में से गुज़रा धागे का एक फंदा।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A monitor is an _____ device.",
+    "tr": "रिक्त स्थान भरें: मॉनिटर एक _____ उपकरण है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “weather” mean?",
+    "tr": "“मौसम” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A thin pointed tool for sewing.”",
+    "tr": "किस शब्द का अर्थ है: “सिलाई के लिए एक पतला, नुकीला औज़ार।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “secondary colour”.",
+    "tr": "यह “द्वितीयक रंग” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “product” mean?",
+    "tr": "“उत्पाद” का क्या अर्थ है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “steam engine”.",
+    "tr": "यह “भाप इंजन” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “An official statement.”",
+    "tr": "किस शब्द का अर्थ है: “एक आधिकारिक घोषणा।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “farm”.",
+    "tr": "यह “खेत” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Something made skilfully by hand is a _____.",
+    "tr": "रिक्त स्थान भरें: हाथ से कुशलता से बनाई गई चीज़ _____ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “expense”.",
+    "tr": "यह “व्यय” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A way out.”",
+    "tr": "किस शब्द का अर्थ है: “बाहर निकलने का रास्ता।”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “goggles”.",
+    "tr": "यह “सुरक्षा चश्मा” का अर्थ है।",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "If a = 3 and b = 4, then c² = 9 + 16 = 25, so c = 5.",
+    "tr": "यदि a = 3 और b = 4, तो c² = 9 + 16 = 25, इसलिए c = 5.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A source of electrical energy.",
+    "tr": "विद्युत ऊर्जा का स्रोत।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Industrial Revolution began in Britain.",
+    "tr": "औद्योगिक क्रांति ब्रिटेन में शुरू हुई।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "alloy",
+    "tr": "मिश्र धातु",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "nuclear energy",
+    "tr": "परमाणु ऊर्जा",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "blue",
+    "tr": "नीला",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The heart has more than one chamber.",
+    "tr": "हृदय में एक से अधिक कक्ष होते हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a story",
+    "tr": "एक कहानी",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "+ acceptance",
+    "tr": "+ स्वीकृति",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Sun is a star.",
+    "tr": "सूर्य एक तारा है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Classroom management",
+    "tr": "कक्षा प्रबंधन",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Tree identification",
+    "tr": "पेड़ की पहचान",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "hammer",
+    "tr": "हथौड़ा",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "nutrient",
+    "tr": "पोषक तत्व",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "abstract",
+    "tr": "अमूर्त",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "fluoride toothpaste",
+    "tr": "फ़्लोराइड टूथपेस्ट",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "William Shakespeare",
+    "tr": "विलियम शेक्सपियर",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Arteries go away from the heart.",
+    "tr": "धमनियाँ हृदय से दूर जाती हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "shampoo",
+    "tr": "शैंपू",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Water treatment",
+    "tr": "जल उपचार",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a suggestion",
+    "tr": "एक सुझाव",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Symbols",
+    "tr": "प्रतीक",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The 2025 job",
+    "tr": "2025 की नौकरी",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "At what temperature does water boil at sea level?",
+    "tr": "समुद्र तल पर पानी किस तापमान पर उबलता है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is a contract?",
+    "tr": "अनुबंध क्या है?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a free gift",
+    "tr": "एक निःशुल्क उपहार",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "move_forward()",
+    "tr": "move_forward()",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "input",
+    "tr": "इनपुट",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "passwords",
+    "tr": "पासवर्ड",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "labelling",
+    "tr": "लेबलिंग",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "The Universal Declaration of Human Rights has 30 articles.",
+    "tr": "मानव अधिकारों की सार्वभौम घोषणा में 30 अनुच्छेद हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Attendance is being present.",
+    "tr": "उपस्थिति का अर्थ है मौजूद होना।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A binary digit is called a _____.",
+    "tr": "द्विआधारी अंक को _____ कहते हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Cross",
+    "tr": "पार करें",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A proportion states that two ratios are equal.",
+    "tr": "समानुपात बताता है कि दो अनुपात बराबर हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "designer",
+    "tr": "डिज़ाइनर",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain what architects do.",
+    "tr": "समझाएँ कि वास्तुकार क्या करते हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Five lines; a whole note is four beats in 4/4 time.",
+    "tr": "पाँच रेखाएँ; 4/4 ताल में पूर्ण नोट चार बीट का होता है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Look at a receipt at home.",
+    "tr": "घर पर कोई रसीद देखें।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A common guideline is to plan needs, wants and savings separately, and to keep an emergency fund for unexpected costs.",
+    "tr": "एक आम सलाह यह है कि ज़रूरतों, इच्छाओं और बचत की योजना अलग-अलग बनाएँ, और अचानक आने वाले खर्चों के लिए आपातकालीन कोष रखें।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Shops sell food that farmers grow and raise.",
+    "tr": "दुकानें वह भोजन बेचती हैं जो किसान उगाते और पालते हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Food and water",
+    "tr": "भोजन और पानी",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "five stars to count together",
+    "tr": "साथ गिनने के लिए पाँच तारे",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The numbers from 11 to 20 come after 10 when counting.",
+    "tr": "गिनती में 11 से 20 तक की संख्याएँ 10 के बाद आती हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A community is people who live or work together.",
+    "tr": "समुदाय वे लोग हैं जो साथ रहते या साथ काम करते हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Energy efficiency is useful output divided by total input; an LED turns far more of its electrical energy into light than a filament bulb.",
+    "tr": "ऊर्जा दक्षता उपयोगी आउटपुट को कुल इनपुट से भाग देने पर मिलती है; LED अपनी विद्युत ऊर्जा का बहुत अधिक भाग प्रकाश में बदलता है, फ़िलामेंट बल्ब की तुलना में।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Moving keeps our body strong.",
+    "tr": "हिलना-डुलना हमारे शरीर को मज़बूत रखता है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "borrow",
+    "tr": "उधार लेना",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Rules: log(ab) = log a + log b, log(a/b) = log a − log b, log(aⁿ) = n log a.",
+    "tr": "नियम: log(ab) = log a + log b, log(a/b) = log a − log b, log(aⁿ) = n log a.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Count real things together every day.",
+    "tr": "हर दिन असली चीज़ें साथ मिलकर गिनें।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Python is a _____.",
+    "tr": "पाइथन एक _____ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a loan",
+    "tr": "एक ऋण",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Washing hands with soap and clean water removes germs that can make us ill.",
+    "tr": "साबुन और साफ़ पानी से हाथ धोने पर वे कीटाणु निकल जाते हैं जो हमें बीमार कर सकते हैं।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plan the steps of a morning.",
+    "tr": "सुबह के कामों के चरणों की योजना बनाएँ।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A material that lets light pass through so that objects can be seen clearly is _____.",
+    "tr": "वह पदार्थ जो प्रकाश को आर-पार जाने देता है ताकि वस्तुएँ साफ़ दिखें, _____ है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Saturn is the second largest.",
+    "tr": "शनि दूसरा सबसे बड़ा ग्रह है।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A spreadsheet.",
+    "tr": "एक स्प्रेडशीट।",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "For a 2×2 matrix, solve det(A − λI) = 0: λ² − (trace)λ + det = 0.",
+    "tr": "2×2 आव्यूह के लिए det(A − λI) = 0 हल करें: λ² − (अनुरेख)λ + det = 0.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "warranty",
+    "tr": "वारंटी",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The branch of government that makes laws is the _____.",
+    "tr": "सरकार का वह अंग जो कानून बनाता है, _____ है।",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Screen",
+    "tr": "जाली से छानना",
+    "check": "deterministic checks pass; round trip logged (chrF 0.079, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Factorising and cancelling often removes a 0/0 problem.",
+    "tr": "गुणनखंडन करके काटने से अक्सर 0/0 की समस्या दूर हो जाती है।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.328, bi 0.141); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Use the concrete-pictorial-abstract approach.",
+    "tr": "मूर्त-चित्रात्मक-अमूर्त दृष्टिकोण का उपयोग करें।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.452, bi 0.4543); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Name one thing they like to do for themselves.",
+    "tr": "एक काम बताएँ जो वे खुद करना पसंद करते हैं।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.589, bi 0.0242); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The numerator is the top number of a fraction.",
+    "tr": "अंश भिन्न की ऊपर वाली संख्या है।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.503, bi 0.6265); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Mean, median and mode",
+    "tr": "माध्य, माध्यिका और बहुलक",
+    "check": "deterministic checks pass; round trip logged (chrF 0.356, bi 0.0333); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In 4/4 time, a quarter note lasts one beat.",
+    "tr": "4/4 ताल में चौथाई नोट एक बीट तक चलता है।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.36, bi 0.5); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Complex numbers",
+    "tr": "सम्मिश्र संख्याएँ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.543, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a decomposer",
+    "tr": "एक अपघटक",
+    "check": "deterministic checks pass; round trip logged (chrF 0.086, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The short hand shows the hour; the long hand shows the minutes.",
+    "tr": "छोटी सुई घंटा बताती है; बड़ी सुई मिनट बताती है।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.364, bi 0.0544); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Eigenvalues",
+    "tr": "आइगेन मान",
+    "check": "deterministic checks pass; round trip logged (chrF 0.432, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Use a transition matrix.",
+    "tr": "संक्रमण आव्यूह का उपयोग करें।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.242, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "chlorophyll",
+    "tr": "पर्णहरित",
+    "check": "deterministic checks pass; round trip logged (chrF 0.041, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "When powers with the same base are multiplied, the exponents are added.",
+    "tr": "समान आधार वाली घातों का गुणा करने पर घातांक जोड़े जाते हैं।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.471, bi 0.5161); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "opp",
+    "tr": "सम्मुख",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Hypotenuse?",
+    "tr": "कर्ण?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.11, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "aquaculture",
+    "tr": "जलकृषि",
+    "check": "deterministic checks pass; round trip logged (chrF 0.082, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tendon",
+    "tr": "कंडरा",
+    "check": "deterministic checks pass; round trip logged (chrF 0.111, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a 2 by 2 matrix",
+    "tr": "2 पंक्तियों और 2 स्तंभों वाला आव्यूह",
+    "check": "deterministic checks pass; round trip logged (chrF 0.179, bi 0.2052); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the modulus of a complex number.",
+    "tr": "किसी सम्मिश्र संख्या का मापांक ज्ञात करें।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.585, bi 0.0682); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Recognise a binomial situation.",
+    "tr": "द्विपद स्थिति को पहचानें।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.235, bi 0.6094); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Fold one corner across to the opposite edge.",
+    "tr": "एक कोने को मोड़कर सामने वाले किनारे तक ले जाएँ।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.425, bi 0.0058); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Magnitude by Pythagoras; dot product zero means perpendicular.",
+    "tr": "परिमाण पाइथागोरस से; अदिश गुणनफल शून्य हो तो सदिश लंबवत होते हैं।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.372, bi 0.004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "gills",
+    "tr": "गलफड़े",
+    "check": "deterministic checks pass; round trip logged (chrF 0.038, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count the sides: 3.",
+    "tr": "भुजाएँ गिनें: 3.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.598, bi 0.0873); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Plaster is a smooth coating for walls.",
+    "tr": "पलस्तर दीवारों पर चढ़ाई जाने वाली चिकनी परत है।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.497, bi 0.005); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Change simple decimals to fractions.",
+    "tr": "सरल दशमलव संख्याओं को भिन्नों में बदलें।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.493, bi 0.3977); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "This trick is called phishing.",
+    "tr": "इस चाल को फ़िशिंग कहते हैं।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.578, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Profit is income minus expenses.",
+    "tr": "लाभ आय में से व्यय घटाकर निकलता है।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.549, bi 0.271); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The hour hand is the shorter hand on a clock.",
+    "tr": "घंटे की सुई घड़ी की छोटी सुई है।",
+    "check": "deterministic checks pass; round trip logged (chrF 0.363, bi 0.2311); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} درجة",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 درجة",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} ثانية",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 ثانية",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "{N1} ق.م",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "3000 ق.م",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "{N1} م",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "1440 م",
+       true,
+       "LaBSE 0.751 >= calibrated threshold 0.659"
+      ],
+      [
+       "2000 CE",
+       "2000 م",
+       true,
+       "LaBSE 0.754 >= calibrated threshold 0.659"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} سنة",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1,000 سنة",
+       true,
+       "round trip"
+      ],
+      [
+       "10 years",
+       "10 سنة",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "100 years",
+       "100 سنة",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "العد حتى {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "العد حتى 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "العد حتى 20",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "الجمع حتى {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "الجمع حتى 10",
+       true,
+       "LaBSE 0.745 >= calibrated threshold 0.659"
+      ],
+      [
+       "Adding within 100",
+       "الجمع حتى 100",
+       true,
+       "LaBSE 0.786 >= calibrated threshold 0.659"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "start_with": {
+   "template": "ابدأ بـ {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "ابدأ بـ 2.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "ابدأ بـ 7.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "ابدأ من {N1} وعُدّ {N2} إلى الأمام.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "ابدأ من 2 وعُدّ 0 إلى الأمام.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "ابدأ من 8 وعُدّ 1 إلى الأمام.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "ابدأ من 5 وعُدّ 1 إلى الأمام.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "ابدأ من 8 وعُدّ 2 إلى الأمام.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "ابدأ من 4 وعُدّ 1 إلى الأمام.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "ابدأ من {N1} وعُدّ {N2} إلى الخلف.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "ابدأ من 5 وعُدّ 0 إلى الخلف.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "ابدأ من 6 وعُدّ 0 إلى الخلف.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "ابدأ من 6 وعُدّ 3 إلى الخلف.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "ابدأ من 4 وعُدّ 4 إلى الخلف.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "ابدأ من 9 وعُدّ 8 إلى الخلف.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "كم عشرة في {N1}؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "كم عشرة في 63؟",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "كم عشرة في 7301؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} عشرات + {N2} آحاد = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 عشرات + 7 آحاد = 47",
+       true,
+       "LaBSE sentence 0.966 >= calibrated threshold 0.839"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 عشرات + 8 آحاد = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 عشرات + 6 آحاد = 56",
+       true,
+       "LaBSE sentence 0.964 >= calibrated threshold 0.839"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "الإجابة {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "الإجابة 63.",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "الإجابة 35.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}: اكتب {N1} واحمل {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13: اكتب 3 واحمل 1.",
+       true,
+       "round trip"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14: اكتب 4 واحمل 1.",
+       true,
+       "round trip"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13: اكتب 3 واحمل 1.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "إذن {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "إذن 20 ÷ 4 = 5.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "إذن 156 ÷ 4 = 39.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "إذن 1 + ½ + ¼ + … = 2.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "ما العدد الذي إذا ضُرب في {N1} كان الناتج {N2}؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "ما العدد الذي إذا ضُرب في 9 كان الناتج 36؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "ما العدد الذي إذا ضُرب في 2 كان الناتج 14؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "ما العدد الذي إذا ضُرب في 5 كان الناتج 20؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "ما العدد الذي إذا ضُرب في 8 كان الناتج 32؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "ما العدد الذي إذا ضُرب في 2 كان الناتج 6؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "اكتب {F1} في صورة عدد عشري.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "اكتب 7/10 في صورة عدد عشري.",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "اكتب 7301/7302 في صورة عدد عشري.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3} والباقي {N4}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3 والباقي 3.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "زاويتا مثلث هما {N1}° و{N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "زاويتا مثلث هما 50° و60°.",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "زاويتا مثلث هما 7301° و7302°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "حل {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "حل 4x − 3 = 21.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "حل x² − 7x + 12 = 0.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "حل x² − 7301x + 7302 = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "حل x² + 7301x − 7302 = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "حل x² + 7301x + 7302 = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "كم يساوي {N1}% من {N2}؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "كم يساوي 15% من 80؟",
+       true,
+       "round trip"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "كم يساوي 7301% من 7302؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "في كيس {N1} كرات حمراء و{N2} كرات زرقاء.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "في كيس 3 كرات حمراء و5 كرات زرقاء.",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "في كيس 7301 كرات حمراء و7302 كرات زرقاء.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "قسّم {N1} بنسبة {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "قسّم 40 بنسبة 2 : 3.",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "قسّم 7301 بنسبة 7302 : 7303.",
+       true,
+       "LaBSE sentence 0.911 >= calibrated threshold 0.839"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "أوجد {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "أوجد f(g(3)).",
+       true,
+       "LaBSE 0.952 >= calibrated threshold 0.659"
+      ],
+      [
+       "Find n.",
+       "أوجد n.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "Find f′(2).",
+       "أوجد f′(2).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find x.",
+       "أوجد x.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "Find f(g(7303)).",
+       "أوجد f(g(7303)).",
+       true,
+       "LaBSE 0.941 >= calibrated threshold 0.659"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "كم وحدة في {N1}؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "كم وحدة في 7301؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(اكتبه مثل {F1})",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(اكتبه مثل 7301/7302)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "بسّط {F1} تبسيطًا كاملًا.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "بسّط 7301/7302 تبسيطًا كاملًا.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "مستطيل طوله {N1} سم وعرضه {N2} سم.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "مستطيل طوله 7301 سم وعرضه 7302 سم.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "كم سنتيمترًا في {N1} m؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "كم سنتيمترًا في 7301 m؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "كم مترًا في {N1} km؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "كم مترًا في 7301 km؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "اكتب {N1} سم بالأمتار.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "اكتب 7301 سم بالأمتار.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "كم مليلترًا في {N1} لتر؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "كم مليلترًا في 7301 لتر؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "كم غرامًا في {N1} kg؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "كم غرامًا في 7301 kg؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "إحداها {N1}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "إحداها 7301°.",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "أوجد الوسط الحسابي لـ {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "أوجد الوسط الحسابي لـ 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "أوجد الوسط الحسابي لـ 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "أوجد الوسط الحسابي لـ 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "أوجد الوسط الحسابي لـ 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "أوجد الوسيط لـ {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "أوجد الوسيط لـ 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "أوجد الوسيط لـ 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "أوجد الوسيط لـ 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "أوجد الوسيط لـ 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "أوجد الوسيط لـ 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "أوجد المدى لـ {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "أوجد المدى لـ 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "أوجد المدى لـ 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "أوجد المدى لـ 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "أوجد المدى لـ 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "أوجد المدى لـ 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "أوجد {F1} عندما x = {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "أوجد 7301x + 7302 عندما x = -7303.",
+       true,
+       "LaBSE sentence 0.969 >= calibrated threshold 0.839"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "أوجد 7301x + 7302 عندما x = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "أوجد 7301x − 7302 عندما x = -7303.",
+       true,
+       "LaBSE sentence 0.966 >= calibrated threshold 0.839"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "أوجد 7301x − 7302 عندما x = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "حل {F1}. x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "حل 7301x − 7302 = 7303. x = ?",
+       true,
+       "LaBSE sentence 0.976 >= calibrated threshold 0.839"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "حل 7301x − 7302 = -7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "حل 7301x + 7302 = 7303. x = ?",
+       true,
+       "LaBSE sentence 0.979 >= calibrated threshold 0.839"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "حل 7301x + 7302 = -7303. x = ?",
+       true,
+       "LaBSE sentence 0.978 >= calibrated threshold 0.839"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "أوجد ميل المستقيم المار بالنقطتين {F1} و{F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "أوجد ميل المستقيم المار بالنقطتين (7301, -7302) و(7303, 7304).",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "أوجد ميل المستقيم المار بالنقطتين (7301, -7302) و(7303, -7304).",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "أوجد ميل المستقيم المار بالنقطتين (7301, 7302) و(7303, -7304).",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "أوجد ميل المستقيم المار بالنقطتين (-7301, -7302) و(-7303, -7304).",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "أوجد ميل المستقيم المار بالنقطتين (-7301, 7302) و(7303, 7304).",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 11
+    }
+   },
+   "validated": false
+  },
+  "circ_circ": {
+   "template": "أوجد محيط دائرة نصف قطرها {N1}، مقرّبًا إلى {N2} منزلة عشرية.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "أوجد محيط دائرة نصف قطرها 7301، مقرّبًا إلى 7302 منزلة عشرية.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "أوجد مساحة دائرة نصف قطرها {N1}، مقرّبة إلى {N2} منزلة عشرية.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "أوجد مساحة دائرة نصف قطرها 7301، مقرّبة إلى 7302 منزلة عشرية.",
+       true,
+       "LaBSE sentence 0.847 >= calibrated threshold 0.839"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "ما أصغر عامل أولي للعدد {N1}؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "ما أصغر عامل أولي للعدد 7301؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "(إذا كان {N1} عددًا أوليًا، فاكتب {N2}.)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(إذا كان 7302 عددًا أوليًا، فاكتب 7303.)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "أوجد المضاعف المشترك الأصغر للعددين {N1} و{N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "أوجد المضاعف المشترك الأصغر للعددين 7301 و7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "أوجد القاسم المشترك الأكبر للعددين {N1} و{N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "أوجد القاسم المشترك الأكبر للعددين 7301 و7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "مثلث قائم الزاوية ضلعاه الأقصران {N1} و{N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "مثلث قائم الزاوية ضلعاه الأقصران 7301 و7302.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "rt_hyp_side": {
+   "template": "مثلث قائم الزاوية وتره {N1} وأحد ضلعيه الآخرين {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "مثلث قائم الزاوية وتره 7301 وأحد ضلعيه الآخرين 7302.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "choose": {
+   "template": "بكم طريقة يمكنك اختيار {N1} أشياء من {N2} إذا كان الترتيب غير مهم؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "بكم طريقة يمكنك اختيار 7301 أشياء من 7302 إذا كان الترتيب غير مهم؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "بكم طريقة يمكنك ترتيب {N1} من {N2} أشياء مختلفة في صف؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "بكم طريقة يمكنك ترتيب 7301 من 7302 أشياء مختلفة في صف؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "تنجح تجربة باحتمال {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "تنجح تجربة باحتمال 7301/7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "احسب تكامل {F1} dx من {N1} إلى {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "احسب تكامل 7301x^7302 dx من 7303 إلى 7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "log للأساس {N1} للعدد {N2} = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "log للأساس 7301 للعدد 7302 = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "أوجد الحد رقم {N1} من المتتالية {F1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "أوجد الحد رقم 7301 من المتتالية 7302, 7303, 7304, 7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "أوجد الحد رقم 7301 من المتتالية 7302, 7303, 7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "أوجد الحد رقم 7301 من المتتالية 7302, 7303, -7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "أوجد الحد رقم 7301 من المتتالية -7302, -7303, -7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "أوجد الحد رقم 7301 من المتتالية -7302, 7303, 7304, 7305, …",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 8
+    }
+   },
+   "validated": true
+  },
+  "solve_sys": {
+   "template": "حل: {F1} و{F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "حل: 7301x + 7302y = -7303 و7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "حل: x + 7301y = 7302 و7303x − 7304y = -7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "حل: 7301x + 7302y = 7303 و7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "حل: x + 7301y = -7302 و7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "حل: x + 7301y = 7302 و7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "أوجد تباين المجتمع لـ {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "أوجد تباين المجتمع لـ 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "أوجد تباين المجتمع لـ 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "أوجد تباين المجتمع لـ 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_ang": {
+   "template": "مثلث قائم الزاوية وتره {N1} وإحدى زواياه {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "مثلث قائم الزاوية وتره 7301 وإحدى زواياه 7302°.",
+       true,
+       "LaBSE sentence 0.894 >= calibrated threshold 0.839"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "أوجد الضلع المقابل للزاوية، مقرّبًا إلى {N1} منازل عشرية.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "أوجد الضلع المقابل للزاوية، مقرّبًا إلى 7303 منازل عشرية.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "adj_side": {
+   "template": "أوجد الضلع المجاور للزاوية، مقرّبًا إلى {N1} منازل عشرية.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "أوجد الضلع المجاور للزاوية، مقرّبًا إلى 7303 منازل عشرية.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "imag": {
+   "template": "أوجد الجزء التخيلي من {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "أوجد الجزء التخيلي من (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "أوجد الجزء التخيلي من (7301 + 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "أوجد الجزء التخيلي من (-7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "أوجد الجزء التخيلي من (7301 + 7302i)(7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "أوجد الجزء التخيلي من (7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "أوجد الجزء الحقيقي من {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "أوجد الجزء الحقيقي من (-7301 − 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "أوجد الجزء الحقيقي من (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "أوجد الجزء الحقيقي من (-7301 − 7302i)(7303 + 7304i).",
+       true,
+       "LaBSE sentence 0.936 >= calibrated threshold 0.839"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "أوجد الجزء الحقيقي من (-7301 + 7302i)(7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "أوجد الجزء الحقيقي من (7301 + 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "أوجد نهاية {F1} عندما x → {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "أوجد نهاية (x² − 7302x − 7303) / (x + 7304) عندما x → -7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "أوجد نهاية (x² − 7302x) / (x − 7303) عندما x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "أوجد نهاية (x² − 7302) / (x − 7303) عندما x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "أوجد نهاية (x² − 7302x + 7303) / (x − 7304) عندما x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "أوجد نهاية (x² + 7302x + 7303) / (x + 7304) عندما x → -7301.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "أوجد محدد {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "أوجد محدد [[7301, 7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "أوجد محدد [[7301, -7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "أوجد محدد [[7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "أوجد محدد [[-7301, 7302], [7303, -7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "أوجد محدد [[-7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "أوجد أكبر قيمة ذاتية للمصفوفة {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "أوجد أكبر قيمة ذاتية للمصفوفة [[7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "أوجد أكبر قيمة ذاتية للمصفوفة [[7301, 7302], [-7303, -7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "أوجد أكبر قيمة ذاتية للمصفوفة [[7301, 7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "أوجد أكبر قيمة ذاتية للمصفوفة [[7301, 7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "أوجد أكبر قيمة ذاتية للمصفوفة [[-7301, 7302], [7303, -7304]].",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "أوجد ميل المربعات الصغرى b للنقاط {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "أوجد ميل المربعات الصغرى b للنقاط (7301, 7302), (7303, 7304), (7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "أوجد ميل المربعات الصغرى b للنقاط (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "أوجد ميل المربعات الصغرى b للنقاط (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "أوجد مجموع المتسلسلة الهندسية إلى ما لا نهاية إذا كان حدها الأول {N1} وأساسها {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "أوجد مجموع المتسلسلة الهندسية إلى ما لا نهاية إذا كان حدها الأول 7301 وأساسها -7302/7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "أوجد مجموع المتسلسلة الهندسية إلى ما لا نهاية إذا كان حدها الأول 7301 وأساسها 7302/7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "أوجد مجموع أول {N1} حدود من المتسلسلة الهندسية التي حدها الأول {N2} وأساسها {N3}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "أوجد مجموع أول 7301 حدود من المتسلسلة الهندسية التي حدها الأول 7302 وأساسها 7303/7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "أوجد مجموع أول 7301 حدود من المتسلسلة الهندسية التي حدها الأول 7302 وأساسها -7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "أوجد الضرب القياسي للمتجهين {F1} و{F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "أوجد الضرب القياسي للمتجهين (7301, -7302, 7303) و(-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "أوجد الضرب القياسي للمتجهين (7301, -7302, 7303) و(-7304, -7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "أوجد الضرب القياسي للمتجهين (7301, 7302, 7303) و(7304, 7305, -7306).",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "أوجد الضرب القياسي للمتجهين (7301, 7302, -7303) و(-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "أوجد الضرب القياسي للمتجهين (-7301, 7302, 7303) و(7304, 7305, 7306).",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 28
+    }
+   },
+   "validated": false
+  },
+  "magnitude": {
+   "template": "أوجد طول المتجه {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "أوجد طول المتجه (7301, 7302).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "disease": {
+   "template": "يصيب مرض ما {N1} من الناس.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "يصيب مرض ما 7301/7302 من الناس.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "اختبار يكشفه لدى {N1} من المرضى ويعطي نتيجة إيجابية خاطئة لدى {N2} من الأصحاء.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "اختبار يكشفه لدى 7303/7304 من المرضى ويعطي نتيجة إيجابية خاطئة لدى 7305/7306 من الأصحاء.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "بالنسبة إلى {F1}، أوجد الجذر الأكبر للمعادلة المميزة.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "بالنسبة إلى y″ − 7301y = 7302، أوجد الجذر الأكبر للمعادلة المميزة.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "بالنسبة إلى y″ − 7301y′ + 7302y = 7303، أوجد الجذر الأكبر للمعادلة المميزة.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "بالنسبة إلى y″ + 7301y′ − 7302y = 7303، أوجد الجذر الأكبر للمعادلة المميزة.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "بالنسبة إلى y″ + 7301y′ + 7302y = 7303، أوجد الجذر الأكبر للمعادلة المميزة.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "بالنسبة إلى y″ − 7301y′ − 7302y = 7303، أوجد الجذر الأكبر للمعادلة المميزة.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "سلسلة ذات حالتين تنتقل من A إلى B باحتمال {N1} ومن B إلى A باحتمال {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "سلسلة ذات حالتين تنتقل من A إلى B باحتمال 7301/7302 ومن B إلى A باحتمال 7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "أوجد نصف قطر تقارب المتسلسلة {F1} (n من {N1} إلى ∞).",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "أوجد نصف قطر تقارب المتسلسلة Σ n²·xⁿ / 7301ⁿ (n من 7302 إلى ∞).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "أوجد نصف قطر تقارب المتسلسلة Σ n·xⁿ / 7301ⁿ (n من 7302 إلى ∞).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "أوجد نصف قطر تقارب المتسلسلة Σ xⁿ / 7301ⁿ (n من 7302 إلى ∞).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "أوجد معامل {F1} في متسلسلة تايلور للدالة {F2} حول {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "أوجد معامل x^7301 في متسلسلة تايلور للدالة 7302/(7303 − 7304x) حول 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "أوجد معامل x^7301 في متسلسلة تايلور للدالة 7302/(7303 + 7304x) حول 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "أوجد معامل x^7301 في متسلسلة تايلور للدالة e^(-7302x) حول 7303.",
+       true,
+       "LaBSE sentence 0.921 >= calibrated threshold 0.839"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "أوجد معامل x^7301 في متسلسلة تايلور للدالة e^(7302x) حول 7303.",
+       true,
+       "LaBSE sentence 0.917 >= calibrated threshold 0.839"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "السنة {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "السنة 0",
+       true,
+       "round trip"
+      ],
+      [
+       "year 1",
+       "السنة 1",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "year 2",
+       "السنة 2",
+       true,
+       "LaBSE 0.936 >= calibrated threshold 0.659"
+      ],
+      [
+       "year 3",
+       "السنة 3",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "السنة 9000: 9001",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "arb",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 72,
+ "sentences_code_built_total": 320,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

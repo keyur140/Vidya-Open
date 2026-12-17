@@ -1,0 +1,67 @@
+{
+ "author": {
+  "affiliations": [
+   "MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK",
+   "Independent researcher"
+  ],
+  "family_names": "PATEL",
+  "given_names": "KEYUR SHAILESHKUMAR",
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "note": "Conducted independently; not an official Brunel University London project.",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "environment": {
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "python": "3.13.18"
+ },
+ "inputs": {
+  "content": {
+   "path": "vidya/subjects/content.py",
+   "sha256": "268f5550aa26bcb59d3f2b053e9cd8fcc788e771987668d0c0cf04b374ee029f"
+  },
+  "verifier": {
+   "path": "vidya/verify3.py",
+   "sha256": "2552b25bee48d0567a0fa0daca44ba28d7f7a88e62fb01a49ea5cf6514a409af"
+  }
+ },
+ "notes": "Development run before OSF freeze. Source text cached locally, never bundled.",
+ "outputs": {
+  "results": {
+   "path": "runs/verify3/fact_verification.json",
+   "sha256": "e3e65b4ba007ec945ee736a72b909580c332353fc7e63eb57d6e902cf2a14fd0"
+  }
+ },
+ "parameters": {
+  "independence": "strict families (D14)",
+  "match_mode": "meaning",
+  "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "publishers_enabled": [
+   "simplewiki",
+   "wiktionary",
+   "wordnet",
+   "foldoc",
+   "mdn",
+   "mathsisfun",
+   "who_un",
+   "fao_ilo",
+   "uk_public",
+   "uk_more",
+   "usgov_seed",
+   "us_more",
+   "canada",
+   "esa",
+   "icrc",
+   "eu",
+   "tate",
+   "openstax",
+   "nasa",
+   "medlineplus"
+  ],
+  "rule": "S0-S8 verifier v5",
+  "wikipedia_all": false
+ },
+ "project": "Vidya Open",
+ "run": "verify3",
+ "utc_time": "2026-11-13T00:05:13Z",
+ "version": "0.1.0"
+}

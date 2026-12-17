@@ -1,0 +1,70 @@
+D={}
+D[0]="N'utilisez chaque outil que pour l'usage prévu."
+D[1]="Utilisez le bon outil pour chaque tâche, et restez en sécurité."
+D[4]="Avec un adulte, nommez cinq outils d'une boîte à outils et l'usage de chacun."
+D[5]="Clé de mauvaise taille"
+D[6]='la lime'; D[7]='le marteau'
+D[8]="bon outil, bonne taille, protection des yeux"
+D[10]="Un moteur à quatre temps répète quatre étapes : admission, compression, détente (temps moteur) et échappement."
+D[11]="Un brin long et fin utilisé pour coudre."
+D[12]="Une matière que l'on brûle pour produire de l'énergie."
+D[16]="Se casse facilement sans se plier."
+D[17]='Comprimer'
+D[18]="Décrivez le cycle à quatre temps."
+D[19]="Sentez l'air se réchauffer quand on le comprime, comme dans un moteur."
+D[21]='Admission'
+D[22]="Admission, compression, détente, échappement."
+D[23]="La plupart des voitures ont un moteur à combustion interne, qui brûle du carburant dans des cylindres."
+D[24]="Citez les principales pièces d'un moteur."
+D[25]='Détente (temps moteur)'
+D[26]="Appuyez sur une pompe à vélo en bouchant l'embout."
+D[27]="Certaines personnes pensent que le carburant explose d'un seul coup."
+D[28]="Comprimer, c'est la compression."
+D[29]="Le carburant qui brûle pousse un piston, qui fait tourner le vilebrequin."
+D[30]="Le temps de compression"
+D[31]="Le carburant brûle de façon contrôlée et pousse le piston."
+D[33]="Comment s'appelle la pièce qui monte et descend dans le cylindre d'un moteur ?"
+D[35]="Le rendement thermique d'un cycle d'Otto idéal dépend du taux de compression ; les moteurs électriques transforment l'énergie en mouvement bien plus efficacement."
+D[36]="Les gaz rejetés qui sortent d'un moteur."
+D[39]='le cylindre'; D[40]="l'échappement"; D[41]='le carburant'
+D[42]="admission, compression et détente (puis échappement)"
+D[44]='le radiateur'; D[45]='le pneu'
+D[46]="100 kg/h de matière à sécher entrent dans un séchoir et 30 kg/h d'eau en sortent sous forme de vapeur."
+D[48]='70 kg/h '.strip()
+D.pop(48)
+D[49]="Un outil fin et pointu pour coudre."
+D[50]="Tenez compte de chaque entrée et de chaque sortie."
+D[51]="Appliquez la conservation de l'énergie."
+D[52]="En régime permanent, entrée = sortie."
+D[53]="En régime permanent, ce qui entre est égal à ce qui sort."
+D[55]="Quelle quantité de produit séché sort ?"
+D[56]="La masse et l'énergie se conservent : ce qui entre est égal à ce qui sort plus ce qui s'accumule."
+D[57]="Bilans de matière et d'énergie"
+D[58]='Procédé'
+D[59]="Certaines personnes oublient des sorties comme les déchets ou la chaleur."
+D[61]="La différence est la masse d'eau qui est sortie."
+D[64]="La loi selon laquelle la masse n'est ni créée ni détruite est la loi de conservation de la masse."
+D[65]="La loi selon laquelle la masse n'est ni créée ni détruite est la loi de … de la masse ?"
+D[66]="Leur premier outil est le bilan : ce qui entre doit sortir ou s'accumuler."
+D[67]="Pesez une éponge mouillée, laissez-la sécher, puis pesez-la de nouveau."
+D[68]="Ce qui entre dans un procédé doit en sortir."
+D[70]="Quand il y a réaction, on utilise des bilans par élément et l'équation stœchiométrique ; les bilans d'énergie ajoutent des termes d'enthalpie pour le chauffage, le refroidissement et la réaction."
+D[71]="Écrivez un bilan de matière."
+D[72]="l'accélération"; D[73]="l'attraction"; D[75]="l'évaporation"; D[76]="l'alimentation (matière entrante)"
+D[77]="en régime permanent, l'entrée est égale à la sortie"
+D[79]='le rendement'
+D[81]="Comment s'appelle une roche dont on peut extraire du métal ?"
+D[82]="Portez toujours l'équipement de protection obligatoire."
+D[83]="Décrivez l'équipement de sécurité de base."
+D[84]='Air frais'
+D[88]="Elle peut être dangereuse ; les règles de sécurité passent donc en premier."
+D[89]="Faites la liste de cinq objets de la maison fabriqués à partir de matériaux extraits de mines, comme une cuillère en métal."
+D[90]="L'exploitation minière consiste à extraire du sol des minéraux comme le charbon, les minerais métalliques et la pierre."
+D[91]="L'exploitation minière extrait du sol des roches utiles."
+D[92]="Faire circuler de l'air frais dans un lieu."
+D[93]="Citez les principaux dangers dans les mines."
+D[94]="Qui ne se raye pas et ne se cabosse pas facilement."
+D[95]="L'évaluation des risques classe les dangers selon leur probabilité et leur gravité ; la hiérarchie des mesures de maîtrise préfère supprimer un danger plutôt que compter sur l'équipement de protection."
+D[96]='Les règles'
+D[97]="La sécurité passe avant tout."
+D[99]="Certaines personnes pensent que l'équipement de sécurité est facultatif pour les visites courtes."

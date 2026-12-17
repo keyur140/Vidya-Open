@@ -1,0 +1,927 @@
+{
+ "language": "swh",
+ "seed": 722,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3688,
+  "reviewed-rewrite-gated": 653,
+  "reviewed-confirmed": 625,
+  "code-built": 358,
+  "frame": 909
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Which number times 10 is 90?",
+    "tr": "Namba gani ikizidishwa na 10 ni 90?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "year 2",
+    "tr": "mwaka 2",
+    "check": null,
+    "pattern": "year_n"
+   },
+   {
+    "en": "Find the determinant of [[7301, -7302], [7303, 7304]].",
+    "tr": "Tafuta diterminanti ya [[7301, -7302], [7303, 7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (-7304, 7305, 7306).",
+    "tr": "Tafuta zao la nukta la (-7301, 7302, 7303) na (-7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+    "tr": "Tafuta kikomo cha (x² − 7302x) / (x − 7303) wakati x → 7301.",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Start at 4 and count back 2.",
+    "tr": "Anza kwa 4 na uhesabu nyuma 2.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Solve x² − 7301x + 7302 = 7303.",
+    "tr": "Tatua x² − 7301x + 7302 = 7303.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+    "tr": "Tafuta thamani eigen kubwa zaidi ya [[7301, 7302], [7303, 7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+    "tr": "Tafuta diterminanti ya [[7301, -7302], [-7303, 7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+    "tr": "Tafuta thamani eigen kubwa zaidi ya [[7301, 7302], [-7303, -7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, -7302) and (7303, 7304).",
+    "tr": "Tafuta mwinuko wa mstari unaopita (-7301, -7302) na (7303, 7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Which number times 12 is 144?",
+    "tr": "Namba gani ikizidishwa na 12 ni 144?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 6 is 18?",
+    "tr": "Namba gani ikizidishwa na 6 ni 18?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 5 and count back 5.",
+    "tr": "Anza kwa 5 na uhesabu nyuma 5.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+    "tr": "Tafuta sehemu ya kufikirika ya (7301 − 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, -7303) and (7304, 7305, -7306).",
+    "tr": "Tafuta zao la nukta la (-7301, 7302, -7303) na (7304, 7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, -7303) and (-7304, 7305, 7306).",
+    "tr": "Tafuta zao la nukta la (-7301, -7302, -7303) na (-7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the limit as x → -7301 of (x² + 7302x) / (x + 7303).",
+    "tr": "Tafuta kikomo cha (x² + 7302x) / (x + 7303) wakati x → -7301.",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+    "tr": "Tatua: x + 7301y = 7302 na 7303x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Which number times 4 is 28?",
+    "tr": "Namba gani ikizidishwa na 4 ni 28?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find term number 7301 of the sequence 7302, -7303, -7304, -7305, …",
+    "tr": "Tafuta kipengele namba 7301 cha mfuatano 7302, -7303, -7304, -7305, …",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Find f(g(-7303)).",
+    "tr": "Tafuta f(g(-7303)).",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "8 + 5 = 13: write 3, carry 1.",
+    "tr": "8 + 5 = 13: andika 3, beba 1.",
+    "check": null,
+    "pattern": "carry"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, -7303) and (7304, -7305, -7306).",
+    "tr": "Tafuta zao la nukta la (-7301, 7302, -7303) na (7304, -7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the real part of (7301 − 7302i)(-7303 + 7304i).",
+    "tr": "Tafuta sehemu halisi ya (7301 − 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+    "tr": "Tafuta masafa ya 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+    "check": null,
+    "pattern": "range"
+   },
+   {
+    "en": "How many tens are in 63?",
+    "tr": "Kuna makumi mangapi katika 63?",
+    "check": null,
+    "pattern": "tens_in"
+   },
+   {
+    "en": "Start at 9 and count back 9.",
+    "tr": "Anza kwa 9 na uhesabu nyuma 9.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Solve 7301x + 7302 = -7303. x = ?",
+    "tr": "Tatua 7301x + 7302 = -7303. x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Which number times 4 is 12?",
+    "tr": "Namba gani ikizidishwa na 4 ni 12?",
+    "check": null,
+    "pattern": "times_is"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “catalogue”.",
+    "tr": "Hiyo ndiyo maana ya “katalogi”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “use-by date” mean?",
+    "tr": "Neno “tarehe ya mwisho ya matumizi” lina maana gani?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “bacteria”.",
+    "tr": "Hiyo ndiyo maana ya “bakteria”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A tool used for turning nuts and bolts is a _____.",
+    "tr": "Jaza pengo: Zana inayotumika kuzungusha nati na bolti ni _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: In painting, the primary colours are red, yellow and _____.",
+    "tr": "Jaza pengo: Katika uchoraji, rangi za msingi ni nyekundu, njano na _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person or animal in a story.”",
+    "tr": "Neno lipi lina maana hii: “Mtu au mnyama aliye katika hadithi.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “choice”.",
+    "tr": "Hiyo ndiyo maana ya “uchaguzi”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A regular way of doing something.”",
+    "tr": "Neno lipi lina maana hii: “Njia ya kila mara ya kufanya jambo fulani.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person who gathers and reports news is a _____.",
+    "tr": "Jaza pengo: Mtu anayekusanya na kuripoti habari ni _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “packet” mean?",
+    "tr": "Neno “pakiti” lina maana gani?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “constitution”.",
+    "tr": "Hiyo ndiyo maana ya “katiba”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “packet”.",
+    "tr": "Hiyo ndiyo maana ya “pakiti”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “seed” mean?",
+    "tr": "Neno “mbegu” lina maana gani?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A global network that connects computers around the world is the _____.",
+    "tr": "Jaza pengo: Mtandao wa dunia nzima unaounganisha kompyuta kote ulimwenguni ni _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The place where building happens.”",
+    "tr": "Neno lipi lina maana hii: “Mahali ambapo ujenzi hufanyika.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Waste gases leaving an engine.”",
+    "tr": "Neno lipi lina maana hii: “Gesi taka zinazotoka kwenye injini.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The smallest unit of an element.”",
+    "tr": "Neno lipi lina maana hii: “Kipande kidogo kabisa cha elementi.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Repeating information to remember it.”",
+    "tr": "Neno lipi lina maana hii: “Kurudia taarifa ili kuikumbuka.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “key” mean?",
+    "tr": "Neno “ufunguo” lina maana gani?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Binary uses only the digits 0 and _____.",
+    "tr": "Jaza pengo: Binari hutumia tarakimu 0 na _____ tu.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The usual weather over many years.”",
+    "tr": "Neno lipi lina maana hii: “Hali ya hewa ya kawaida katika kipindi cha miaka mingi.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A huge body of salt water.”",
+    "tr": "Neno lipi lina maana hii: “Eneo kubwa mno la maji ya chumvi.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “ceasefire” mean?",
+    "tr": "Neno “usitishaji mapigano” lina maana gani?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A formal meeting where an employer asks a job applicant questions is an _____.",
+    "tr": "Jaza pengo: Mkutano rasmi ambapo mwajiri humuuliza mwombaji kazi maswali ni _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “promotion” mean?",
+    "tr": "Neno “utangazaji” lina maana gani?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “use-by date”.",
+    "tr": "Hiyo ndiyo maana ya “tarehe ya mwisho ya matumizi”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To put things in their place.”",
+    "tr": "Neno lipi lina maana hii: “Kuweka vitu mahali pake.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “planet”.",
+    "tr": "Hiyo ndiyo maana ya “sayari”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A group of players on the same side in a game is a _____.",
+    "tr": "Jaza pengo: Kundi la wachezaji walio upande mmoja katika mchezo ni _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “transaction” mean?",
+    "tr": "Neno “muamala” lina maana gani?",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "bacteria",
+    "tr": "bakteria",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "We learn by trying, practising and remembering.",
+    "tr": "Tunajifunza kwa kujaribu, kufanya mazoezi na kukumbuka.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Stories have a beginning, a middle and an end.",
+    "tr": "Hadithi zina mwanzo, katikati na mwisho.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "half: 2",
+    "tr": "nusu: 2",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "One part = 8.",
+    "tr": "Sehemu moja = 8.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Draw a food chain from your local area, starting with a plant.",
+    "tr": "Chora mnyororo wa chakula kutoka eneo lenu, ukianza na mmea.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a stone",
+    "tr": "jiwe",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Documents",
+    "tr": "Hati",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The United Nations",
+    "tr": "Umoja wa Mataifa",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Industrial Revolution began in Britain in the 18th century.",
+    "tr": "Mapinduzi ya Viwanda yalianza Uingereza katika karne ya 18.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The part of a map that explains its symbols is the _____.",
+    "tr": "Sehemu ya ramani inayoeleza alama zake ni _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Geography",
+    "tr": "Jiografia",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A dentist treats teeth.",
+    "tr": "Daktari wa meno hutibu meno.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "education",
+    "tr": "elimu",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Seeds need water, air and warmth.",
+    "tr": "Mbegu zinahitaji maji, hewa na joto.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person who gathers and reports news is a _____.",
+    "tr": "Mtu anayekusanya na kuripoti habari ni _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The lesson of a story.",
+    "tr": "Somo la hadithi.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "f(x) = 7301x + 7302 and g(x) = x².",
+    "tr": "f(x) = 7301x + 7302 na g(x) = x².",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "running water",
+    "tr": "maji yanayotiririka",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A budget plans income, spending and saving.",
+    "tr": "Bajeti hupanga mapato, matumizi na akiba.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a timeline",
+    "tr": "mstari wa wakati",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "six",
+    "tr": "sita",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Industrial Revolution began in the _____ century.",
+    "tr": "Mapinduzi ya Viwanda yalianza katika karne ya _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plants are called _____ in a food chain.",
+    "tr": "Mimea huitwa _____ katika mnyororo wa chakula.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Europe",
+    "tr": "Ulaya",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Count all the things together to find the total.",
+    "tr": "Hesabu vitu vyote pamoja ili upate jumla.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Shape",
+    "tr": "Umbo",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "conifer",
+    "tr": "koniferi",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A market is a place to buy and sell.",
+    "tr": "Soko ni mahali pa kununua na kuuza.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person who uses a service.",
+    "tr": "Mtu anayetumia huduma.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "(fraction if needed)",
+    "tr": "(sehemu ikihitajika)",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think fair always means everyone gets exactly the same.",
+    "tr": "Baadhi ya watu hufikiri kwamba haki kila mara inamaanisha kila mtu kupata kiasi kilekile kabisa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The steady pulse in music is called the _____.",
+    "tr": "Mdundo thabiti unaoendelea katika muziki huitwa _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Multiply: add indices.",
+    "tr": "Kuzidisha: jumlisha vipeo.",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Set clear routines.",
+    "tr": "Kuweka taratibu zilizo wazi.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Mean 4.",
+    "tr": "Wastani 4.",
+    "check": "LaBSE 0.837 >= calibrated threshold 0.746",
+    "pattern": null
+   },
+   {
+    "en": "Look in the subject section, or ask the librarian.",
+    "tr": "Tazama katika sehemu ya mada, au muulize mkutubi.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Add and subtract three-digit numbers in columns.",
+    "tr": "Kujumlisha na kutoa namba za tarakimu tatu kwa safu wima.",
+    "check": "LaBSE sentence 0.828 >= calibrated threshold 0.819",
+    "pattern": null
+   },
+   {
+    "en": "The natural home of a plant or animal is called its what?",
+    "tr": "Nyumbani pa asili pa mmea au mnyama huitwaje?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What happened?'",
+    "tr": "Nini kilitokea?”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "life",
+    "tr": "uhai",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "It starts with understanding the customer.",
+    "tr": "Huanza kwa kumwelewa mteja.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Good algorithms are correct, finish in a reasonable time and are clear.",
+    "tr": "Algorithimu nzuri ni sahihi, humalizika kwa muda unaofaa na ziko wazi.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think electrons are in the nucleus.",
+    "tr": "Baadhi ya watu hufikiri kwamba elektroni zimo ndani ya kiini.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Count both groups: the bigger number has more.",
+    "tr": "Hesabu makundi yote mawili: namba kubwa zaidi ina vingi zaidi.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A magnet attracts iron.",
+    "tr": "Sumaku huvuta chuma.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A limit is the value a function gets close to.",
+    "tr": "Kikomo ni thamani ambayo kitendakazi husogea karibu nayo.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a keyboard key",
+    "tr": "kitufe cha kibodi",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "customer",
+    "tr": "mteja",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Describe a target customer.",
+    "tr": "Kueleza mteja lengwa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Tell facts from opinions.",
+    "tr": "Kutofautisha mambo ya hakika na maoni.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a line with a hole",
+    "tr": "mstari wenye tundu",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "ocean",
+    "tr": "bahari kuu",
+    "check": "LaBSE 0.846 >= calibrated threshold 0.746",
+    "pattern": null
+   },
+   {
+    "en": "Animals that eat plants are herbivores; animals that eat other animals are carnivores.",
+    "tr": "Wanyama wanaokula mimea ni wala majani; wanyama wanaokula wanyama wengine ni wala nyama.",
+    "check": "LaBSE sentence 0.851 >= calibrated threshold 0.819",
+    "pattern": null
+   },
+   {
+    "en": "Help people do what they can for themselves.",
+    "tr": "Wasaidie watu wajifanyie wenyewe kile wanachoweza.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is its area in cm²?",
+    "tr": "Eneo lake ni cm² ngapi?",
+    "check": "LaBSE sentence 0.923 >= calibrated threshold 0.819",
+    "pattern": null
+   },
+   {
+    "en": "Brush two times a day.",
+    "tr": "Piga mswaki mara mbili kwa siku.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which branch makes laws?",
+    "tr": "Ni mhimili upi unaotunga sheria?",
+    "check": "LaBSE sentence 0.820 >= calibrated threshold 0.819",
+    "pattern": null
+   },
+   {
+    "en": "Name the seven continents and five oceans.",
+    "tr": "Kutaja mabara saba na bahari kuu tano.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Split into tens and ones, multiply each, then add.",
+    "tr": "Tenganisha katika makumi na mamoja, zidisha kila sehemu, kisha jumlisha.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "exhaust",
+    "tr": "moshi wa injini",
+    "check": "deterministic checks pass; round trip logged (chrF 0.042, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find limits by substitution and by factorising.",
+    "tr": "Kutafuta vikomo kwa kuweka thamani na kwa kuchanganua katika vigawo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.423, bi 0.4495); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Design",
+    "tr": "Buni",
+    "check": "deterministic checks pass; round trip logged (chrF 0.049, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Name common site hazards.",
+    "tr": "Kutaja hatari za kawaida katika eneo la ujenzi.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.554, bi 0.0021); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "legend",
+    "tr": "ufunguo wa ramani",
+    "check": "deterministic checks pass; round trip logged (chrF 0.048, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Force is measured in newtons.",
+    "tr": "Kani hupimwa kwa nyutoni.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.447, bi 0.009); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "points and a best-fit line",
+    "tr": "nukta na mstari unaozifaa zaidi",
+    "check": "deterministic checks pass; round trip logged (chrF 0.345, bi 0.6699); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Some people take antibiotics for a cold.",
+    "tr": "Baadhi ya watu hutumia viuavijasumu kutibu mafua.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.588, bi 0.0029); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a bug",
+    "tr": "hitilafu",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "ore",
+    "tr": "mbale",
+    "check": "deterministic checks pass; round trip logged (chrF 0.263, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In counting, each object is matched with exactly one number word.",
+    "tr": "Katika kuhesabu, kila kitu hulinganishwa na neno moja tu la namba.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.332, bi 0.082); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Compress",
+    "tr": "Gandamiza",
+    "check": "deterministic checks pass; round trip logged (chrF 0.346, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Start low, focus, then increase magnification.",
+    "tr": "Anza na ukuzaji mdogo, lenga, kisha ongeza ukuzaji.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.415, bi 0.0165); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Order does not matter: combinations.",
+    "tr": "Mfuatano haujalishi: michanganyiko.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.212, bi 0.3394); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Arteries",
+    "tr": "Ateri",
+    "check": "deterministic checks pass; round trip logged (chrF 0.139, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The imaginary unit i is defined so that i squared equals minus one.",
+    "tr": "Kizio cha kufikirika i kimefafanuliwa hivi kwamba i kipeo cha pili ni sawa na hasi moja.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.461, bi 0.6973); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Organise",
+    "tr": "Panga",
+    "check": "deterministic checks pass; round trip logged (chrF 0.104, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Equivalent fractions",
+    "tr": "Sehemu zinazolingana",
+    "check": "deterministic checks pass; round trip logged (chrF 0.098, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Fractions must have a common denominator before they are added or subtracted.",
+    "tr": "Sehemu ni lazima ziwe na asili ya shirika kabla ya kujumlishwa au kutolewa.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.414, bi 0.0241); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In column addition, the ones are added first.",
+    "tr": "Katika kujumlisha kwa safu wima, mamoja hujumlishwa kwanza.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.363, bi 0.0786); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A board for mixing paints.",
+    "tr": "Kibao cha kuchanganyia rangi.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.221, bi 0.4346); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Design thinking",
+    "tr": "Fikra za kibunifu",
+    "check": "deterministic checks pass; round trip logged (chrF 0.111, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Name changes of state and their temperatures for water.",
+    "tr": "Kutaja mabadiliko ya hali na halijoto zake kwa maji.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.547, bi 0.312); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Heat or the wrong pH can change an enzyme's shape so it stops working.",
+    "tr": "Joto au pH isiyofaa inaweza kubadilisha umbo la kimeng'enya hata kikaacha kufanya kazi.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.539, bi 0.2615); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "halves filling a bar",
+    "tr": "nusu zikijaza pau",
+    "check": "deterministic checks pass; round trip logged (chrF 0.228, bi 0.0007); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "If the dot product is 0, the vectors are perpendicular.",
+    "tr": "Zao la nukta likiwa 0, vekta hizo hukutana kwa pembe mraba.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.394, bi 0.0074); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "fossil",
+    "tr": "kisukuku",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Some people always put the subject in the exact centre.",
+    "tr": "Baadhi ya watu kila mara humweka mlengwa katikati kabisa.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.37, bi 0.001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Same denominator: add the numerators, keep the denominator.",
+    "tr": "Asili sawa: jumlisha viasi, asili ibaki ileile.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.336, bi 0.0126); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a ruler",
+    "tr": "rula",
+    "check": "deterministic checks pass; round trip logged (chrF 0.094, bi None); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

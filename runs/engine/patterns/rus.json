@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} градусов",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 градусов",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} секунд",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 секунд",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "{N1} до н. э.",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "3000 до н. э.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "{N1} н. э.",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "1440 н. э.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "2000 CE",
+       "2000 н. э.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} лет",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1,000 лет",
+       true,
+       "round trip"
+      ],
+      [
+       "10 years",
+       "10 лет",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100 лет",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "Счёт до {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "Счёт до 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "Счёт до 20",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "Сложение в пределах {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "Сложение в пределах 10",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "Adding within 100",
+       "Сложение в пределах 100",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "start_with": {
+   "template": "Начните с {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "Начните с 2.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "Начните с 7.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "Начните с {N1} и отсчитайте {N2} вперёд.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "Начните с 2 и отсчитайте 0 вперёд.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "Начните с 8 и отсчитайте 1 вперёд.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "Начните с 5 и отсчитайте 1 вперёд.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "Начните с 8 и отсчитайте 2 вперёд.",
+       true,
+       "LaBSE sentence 0.905 >= calibrated threshold 0.851"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "Начните с 4 и отсчитайте 1 вперёд.",
+       true,
+       "LaBSE sentence 0.904 >= calibrated threshold 0.851"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "Начните с {N1} и отсчитайте {N2} назад.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "Начните с 5 и отсчитайте 0 назад.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "Начните с 6 и отсчитайте 0 назад.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "Начните с 6 и отсчитайте 3 назад.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "Начните с 4 и отсчитайте 4 назад.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "Начните с 9 и отсчитайте 8 назад.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "Сколько десятков в числе {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "Сколько десятков в числе 63?",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "Сколько десятков в числе 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} десятков + {N2} единиц = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 десятков + 7 единиц = 47",
+       true,
+       "round trip"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 десятков + 8 единиц = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 десятков + 6 единиц = 56",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "Ответ: {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "Ответ: 63.",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "Ответ: 35.",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}: пишем {N1}, {N2} переносим.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13: пишем 3, 1 переносим.",
+       true,
+       "round trip"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14: пишем 4, 1 переносим.",
+       true,
+       "round trip"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13: пишем 3, 1 переносим.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "Итак, {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "Итак, 20 ÷ 4 = 5.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "Итак, 156 ÷ 4 = 39.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "Итак, 1 + ½ + ¼ + … = 2.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "Какое число при умножении на {N1} даёт {N2}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "Какое число при умножении на 9 даёт 36?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "Какое число при умножении на 2 даёт 14?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "Какое число при умножении на 5 даёт 20?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "Какое число при умножении на 8 даёт 32?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "Какое число при умножении на 2 даёт 6?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "Запишите {F1} в виде десятичной дроби.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "Запишите 7/10 в виде десятичной дроби.",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "Запишите 7301/7302 в виде десятичной дроби.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3}, остаток {N4}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3, остаток 3.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "Углы треугольника равны {N1}° и {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "Углы треугольника равны 50° и 60°.",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "Углы треугольника равны 7301° и 7302°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "Решите {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "Решите 4x − 3 = 21.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "Решите x² − 7x + 12 = 0.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "Решите x² − 7301x + 7302 = 7303.",
+       true,
+       "LaBSE sentence 0.976 >= calibrated threshold 0.851"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "Решите x² + 7301x − 7302 = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "Решите x² + 7301x + 7302 = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "Сколько составляет {N1}% от {N2}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "Сколько составляет 15% от 80?",
+       true,
+       "round trip"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "Сколько составляет 7301% от 7302?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "В мешке {N1} красных и {N2} синих шаров.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "В мешке 3 красных и 5 синих шаров.",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "В мешке 7301 красных и 7302 синих шаров.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "Разделите {N1} в отношении {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "Разделите 40 в отношении 2 : 3.",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "Разделите 7301 в отношении 7302 : 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "Найдите {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "Найдите f(g(3)).",
+       true,
+       "LaBSE 0.976 >= calibrated threshold 0.780"
+      ],
+      [
+       "Find n.",
+       "Найдите n.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "Find f′(2).",
+       "Найдите f′(2).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find x.",
+       "Найдите x.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "Find f(g(7303)).",
+       "Найдите f(g(7303)).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "Сколько единиц в числе {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "Сколько единиц в числе 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(запишите в виде {F1})",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(запишите в виде 7301/7302)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "Полностью упростите {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "Полностью упростите 7301/7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "Длина прямоугольника {N1} см, ширина {N2} см.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "Длина прямоугольника 7301 см, ширина 7302 см.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "Сколько сантиметров в {N1} м?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "Сколько сантиметров в 7301 м?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "Сколько метров в {N1} км?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "Сколько метров в 7301 км?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "Запишите {N1} см в метрах.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "Запишите 7301 см в метрах.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "Сколько миллилитров в {N1} литрах?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "Сколько миллилитров в 7301 литрах?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "Сколько граммов в {N1} кг?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "Сколько граммов в 7301 кг?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "Один из них равен {N1}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "Один из них равен 7301°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "Найдите среднее значение {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "Найдите среднее значение 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Найдите среднее значение 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "Найдите среднее значение 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "Найдите среднее значение 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "Найдите медиану {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Найдите медиану 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "Найдите медиану 7301, 7302, 7303.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "Найдите медиану 7301, 7302, 7303, 7304, 7305, 7306.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "Найдите медиану 7301, 7302, 7303, 7304.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "Найдите медиану 7301, 7302, 7303, 7304, 7305.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 5
+    }
+   },
+   "validated": false
+  },
+  "range": {
+   "template": "Найдите размах {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Найдите размах 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "Найдите размах 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "Найдите размах 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "Найдите размах 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "Найдите размах 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "Найдите {F1} при x = {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "Найдите 7301x + 7302 при x = -7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "Найдите 7301x + 7302 при x = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "Найдите 7301x − 7302 при x = -7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "Найдите 7301x − 7302 при x = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "Решите {F1}. x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "Решите 7301x − 7302 = 7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "Решите 7301x − 7302 = -7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "Решите 7301x + 7302 = 7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "Решите 7301x + 7302 = -7303. x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "Найдите угловой коэффициент прямой, проходящей через {F1} и {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "Найдите угловой коэффициент прямой, проходящей через (7301, -7302) и (7303, 7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "Найдите угловой коэффициент прямой, проходящей через (7301, -7302) и (7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "Найдите угловой коэффициент прямой, проходящей через (7301, 7302) и (7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "Найдите угловой коэффициент прямой, проходящей через (-7301, -7302) и (-7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "Найдите угловой коэффициент прямой, проходящей через (-7301, 7302) и (7303, 7304).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "Найдите длину окружности радиуса {N1} с точностью до {N2} знака после запятой.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "Найдите длину окружности радиуса 7301 с точностью до 7302 знака после запятой.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "circ_area": {
+   "template": "Найдите площадь круга радиуса {N1} с точностью до {N2} знака после запятой.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "Найдите площадь круга радиуса 7301 с точностью до 7302 знака после запятой.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "smallest_pf": {
+   "template": "Каков наименьший простой делитель числа {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "Каков наименьший простой делитель числа 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "(Если {N1} — простое число, введите {N2}.)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(Если 7302 — простое число, введите 7303.)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "Найдите НОК чисел {N1} и {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "Найдите НОК чисел 7301 и 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "Найдите НОД чисел {N1} и {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "Найдите НОД чисел 7301 и 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "Катеты прямоугольного треугольника равны {N1} и {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "Катеты прямоугольного треугольника равны 7301 и 7302.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "rt_hyp_side": {
+   "template": "В прямоугольном треугольнике гипотенуза равна {N1}, а один из катетов равен {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "В прямоугольном треугольнике гипотенуза равна 7301, а один из катетов равен 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "choose": {
+   "template": "Сколькими способами можно выбрать {N1} предметов из {N2}, если порядок не важен?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "Сколькими способами можно выбрать 7301 предметов из 7302, если порядок не важен?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "Сколькими способами можно расставить в ряд {N1} из {N2} различных предметов?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "Сколькими способами можно расставить в ряд 7301 из 7302 различных предметов?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "Испытание заканчивается успехом с вероятностью {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "Испытание заканчивается успехом с вероятностью 7301/7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "Вычислите интеграл от {F1} dx от {N1} до {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "Вычислите интеграл от 7301x^7302 dx от 7303 до 7304.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "log_base": {
+   "template": "log {N2} по основанию {N1} = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "log 7302 по основанию 7301 = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "Найдите член номер {N1} последовательности {F1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "Найдите член номер 7301 последовательности 7302, 7303, 7304, 7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "Найдите член номер 7301 последовательности 7302, 7303, 7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "Найдите член номер 7301 последовательности 7302, 7303, -7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "Найдите член номер 7301 последовательности -7302, -7303, -7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "Найдите член номер 7301 последовательности -7302, 7303, 7304, 7305, …",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 8
+    }
+   },
+   "validated": true
+  },
+  "solve_sys": {
+   "template": "Решите: {F1} и {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "Решите: 7301x + 7302y = -7303 и 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "Решите: x + 7301y = 7302 и 7303x − 7304y = -7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "Решите: 7301x + 7302y = 7303 и 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "Решите: x + 7301y = -7302 и 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "Решите: x + 7301y = 7302 и 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "Найдите дисперсию генеральной совокупности {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "Найдите дисперсию генеральной совокупности 7301, 7302, 7303.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "Найдите дисперсию генеральной совокупности 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "Найдите дисперсию генеральной совокупности 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": false,
+     "uses": 3
+    }
+   },
+   "validated": false
+  },
+  "rt_hyp_ang": {
+   "template": "В прямоугольном треугольнике гипотенуза равна {N1}, а один из углов равен {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "В прямоугольном треугольнике гипотенуза равна 7301, а один из углов равен 7302°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "Найдите противолежащий углу катет с точностью до {N1} знаков после запятой.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "Найдите противолежащий углу катет с точностью до 7303 знаков после запятой.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "adj_side": {
+   "template": "Найдите прилежащий к углу катет с точностью до {N1} знаков после запятой.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "Найдите прилежащий к углу катет с точностью до 7303 знаков после запятой.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "imag": {
+   "template": "Найдите мнимую часть {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "Найдите мнимую часть (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "Найдите мнимую часть (7301 + 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "Найдите мнимую часть (-7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "LaBSE sentence 0.944 >= calibrated threshold 0.851"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "Найдите мнимую часть (7301 + 7302i)(7303 − 7304i).",
+       true,
+       "LaBSE sentence 0.946 >= calibrated threshold 0.851"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "Найдите мнимую часть (7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "Найдите действительную часть {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "Найдите действительную часть (-7301 − 7302i)(-7303 − 7304i).",
+       true,
+       "LaBSE sentence 0.929 >= calibrated threshold 0.851"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "Найдите действительную часть (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "Найдите действительную часть (-7301 − 7302i)(7303 + 7304i).",
+       true,
+       "LaBSE sentence 0.944 >= calibrated threshold 0.851"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "Найдите действительную часть (-7301 + 7302i)(7303 − 7304i).",
+       true,
+       "LaBSE sentence 0.942 >= calibrated threshold 0.851"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "Найдите действительную часть (7301 + 7302i)(7303 + 7304i).",
+       true,
+       "LaBSE sentence 0.928 >= calibrated threshold 0.851"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "Найдите предел {F1} при x → {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "Найдите предел (x² − 7302x − 7303) / (x + 7304) при x → -7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "Найдите предел (x² − 7302x) / (x − 7303) при x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "Найдите предел (x² − 7302) / (x − 7303) при x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "Найдите предел (x² − 7302x + 7303) / (x − 7304) при x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "Найдите предел (x² + 7302x + 7303) / (x + 7304) при x → -7301.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "Найдите определитель {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "Найдите определитель [[7301, 7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "Найдите определитель [[7301, -7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "Найдите определитель [[7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "Найдите определитель [[-7301, 7302], [7303, -7304]].",
+       true,
+       "LaBSE sentence 0.938 >= calibrated threshold 0.851"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "Найдите определитель [[-7301, -7302], [7303, 7304]].",
+       true,
+       "LaBSE sentence 0.940 >= calibrated threshold 0.851"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "Найдите наибольшее собственное значение {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "Найдите наибольшее собственное значение [[7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "Найдите наибольшее собственное значение [[7301, 7302], [-7303, -7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "Найдите наибольшее собственное значение [[7301, 7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "Найдите наибольшее собственное значение [[7301, 7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "Найдите наибольшее собственное значение [[-7301, 7302], [7303, -7304]].",
+       true,
+       "LaBSE sentence 0.902 >= calibrated threshold 0.851"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "Найдите наклон b по методу наименьших квадратов для точек {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "Найдите наклон b по методу наименьших квадратов для точек (7301, 7302), (7303, 7304), (7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "Найдите наклон b по методу наименьших квадратов для точек (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "Найдите наклон b по методу наименьших квадратов для точек (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "Найдите сумму бесконечной геометрической прогрессии с первым членом {N1} и знаменателем {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "Найдите сумму бесконечной геометрической прогрессии с первым членом 7301 и знаменателем -7302/7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "Найдите сумму бесконечной геометрической прогрессии с первым членом 7301 и знаменателем 7302/7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "Найдите сумму первых {N1} членов геометрической прогрессии с первым членом {N2} и знаменателем {N3}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "Найдите сумму первых 7301 членов геометрической прогрессии с первым членом 7302 и знаменателем 7303/7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "Найдите сумму первых 7301 членов геометрической прогрессии с первым членом 7302 и знаменателем -7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "Найдите скалярное произведение {F1} и {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "Найдите скалярное произведение (7301, -7302, 7303) и (-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "Найдите скалярное произведение (7301, -7302, 7303) и (-7304, -7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "Найдите скалярное произведение (7301, 7302, 7303) и (7304, 7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "Найдите скалярное произведение (7301, 7302, -7303) и (-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "Найдите скалярное произведение (-7301, 7302, 7303) и (7304, 7305, 7306).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 28
+    }
+   },
+   "validated": true
+  },
+  "magnitude": {
+   "template": "Найдите длину вектора {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "Найдите длину вектора (7301, 7302).",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "disease": {
+   "template": "Болезнь поражает {N1} людей.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "Болезнь поражает 7301/7302 людей.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "Тест выявляет болезнь у {N1} больных и ошибочно даёт положительный результат у {N2} здоровых людей.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "Тест выявляет болезнь у 7303/7304 больных и ошибочно даёт положительный результат у 7305/7306 здоровых людей.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "char_root": {
+   "template": "Для {F1} найдите больший корень характеристического уравнения.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "Для y″ − 7301y = 7302 найдите больший корень характеристического уравнения.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "Для y″ − 7301y′ + 7302y = 7303 найдите больший корень характеристического уравнения.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "Для y″ + 7301y′ − 7302y = 7303 найдите больший корень характеристического уравнения.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "Для y″ + 7301y′ + 7302y = 7303 найдите больший корень характеристического уравнения.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "Для y″ − 7301y′ − 7302y = 7303 найдите больший корень характеристического уравнения.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "Цепь с двумя состояниями переходит из A в B с вероятностью {N1} и из B в A с вероятностью {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "Цепь с двумя состояниями переходит из A в B с вероятностью 7301/7302 и из B в A с вероятностью 7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "Найдите радиус сходимости ряда {F1} (n от {N1} до ∞).",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Найдите радиус сходимости ряда Σ n²·xⁿ / 7301ⁿ (n от 7302 до ∞).",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Найдите радиус сходимости ряда Σ n·xⁿ / 7301ⁿ (n от 7302 до ∞).",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Найдите радиус сходимости ряда Σ xⁿ / 7301ⁿ (n от 7302 до ∞).",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 3
+    }
+   },
+   "validated": false
+  },
+  "taylor": {
+   "template": "Найдите коэффициент при {F1} в ряде Тейлора функции {F2} в окрестности {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "Найдите коэффициент при x^7301 в ряде Тейлора функции 7302/(7303 − 7304x) в окрестности 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "Найдите коэффициент при x^7301 в ряде Тейлора функции 7302/(7303 + 7304x) в окрестности 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "Найдите коэффициент при x^7301 в ряде Тейлора функции e^(-7302x) в окрестности 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "Найдите коэффициент при x^7301 в ряде Тейлора функции e^(7302x) в окрестности 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "год {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "год 0",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "year 1",
+       "год 1",
+       true,
+       "LaBSE 0.977 >= calibrated threshold 0.780"
+      ],
+      [
+       "year 2",
+       "год 2",
+       true,
+       "round trip"
+      ],
+      [
+       "year 3",
+       "год 3",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "год 9000: 9001",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "rus",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 65,
+ "sentences_code_built_total": 342,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

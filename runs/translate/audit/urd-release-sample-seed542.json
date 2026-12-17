@@ -1,0 +1,927 @@
+{
+ "language": "urd",
+ "seed": 542,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3783,
+  "reviewed-confirmed": 697,
+  "code-built": 355,
+  "reviewed-rewrite-gated": 489,
+  "frame": 935
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Start at 1 and count back 1.",
+    "tr": "1 سے شروع کریں اور 1 پیچھے گنیں۔",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+    "tr": "7305 کے گرد 7302/(7303 + 7304x) کے ٹیلر سلسلے میں x^7301 کا سر معلوم کریں۔",
+    "check": null,
+    "pattern": "taylor"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, 7303) and (-7304, 7305, 7306).",
+    "tr": "(-7301, -7302, 7303) اور (-7304, 7305, 7306) کی نقطی ضرب معلوم کریں۔",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Solve 7301x + 7302 = 7303. x = ?",
+    "tr": "7301x + 7302 = 7303 کو حل کریں۔ x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+    "tr": "(7301, -7302, 7303) اور (-7304, -7305, 7306) کی نقطی ضرب معلوم کریں۔",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, 7303) and (7304, 7305, 7306).",
+    "tr": "(-7301, -7302, 7303) اور (7304, 7305, 7306) کی نقطی ضرب معلوم کریں۔",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − 7304y = 7305.",
+    "tr": "حل کریں: 7301x + 7302y = 7303 اور x − 7304y = 7305۔",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Which number times 2 is 14?",
+    "tr": "کس عدد کو 2 سے ضرب دینے پر 14 آتا ہے؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the side adjacent to the angle, to 7303 d.p.",
+    "tr": "زاویے کا متصل ضلع 7303 اعشاریہ مقامات تک معلوم کریں۔",
+    "check": null,
+    "pattern": "adj_side"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, 7308, 7309]].",
+    "tr": "[[-7301, 7302, -7303], [7304, 7305, -7306], [7307, 7308, 7309]] کا مقطع معلوم کریں۔",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "tr": "نقاط (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308) کے لیے کم از کم مربعات کی ڈھلوان b معلوم کریں۔",
+    "check": null,
+    "pattern": "lsq"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, -7303) and (-7304, 7305, -7306).",
+    "tr": "(7301, 7302, -7303) اور (-7304, 7305, -7306) کی نقطی ضرب معلوم کریں۔",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "0 degrees",
+    "tr": "0 ڈگری",
+    "check": null,
+    "pattern": "n_degrees"
+   },
+   {
+    "en": "Which number times 9 is 36?",
+    "tr": "کس عدد کو 9 سے ضرب دینے پر 36 آتا ہے؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, -7303) and (7304, -7305, 7306).",
+    "tr": "(7301, -7302, -7303) اور (7304, -7305, 7306) کی نقطی ضرب معلوم کریں۔",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "1440 CE",
+    "tr": "1440 عیسوی",
+    "check": null,
+    "pattern": "n_ce"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (-7304, 7305, 7306).",
+    "tr": "(-7301, 7302, 7303) اور (-7304, 7305, 7306) کی نقطی ضرب معلوم کریں۔",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the HCF of 7301 and 7302.",
+    "tr": "7301 اور 7302 کا عادِ اعظم معلوم کریں۔",
+    "check": null,
+    "pattern": "hcf"
+   },
+   {
+    "en": "5 tens + 6 ones = 56",
+    "tr": "5 دہائیاں + 6 اکائیاں = 56",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+    "tr": "پہلا رکن 7301 اور نسبت -7302/7303 والے ہندسی سلسلے کا لامتناہی تک مجموعہ معلوم کریں۔",
+    "check": null,
+    "pattern": "geo_inf"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = 7306.",
+    "tr": "حل کریں: 7301x + 7302y = -7303 اور 7304x − 7305y = 7306۔",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Solve: 7301x + y = -7302 and x − 7303y = 7304.",
+    "tr": "حل کریں: 7301x + y = -7302 اور x − 7303y = 7304۔",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Share 40 in the ratio 2 : 3.",
+    "tr": "40 کو 2 : 3 کی نسبت میں تقسیم کریں۔",
+    "check": null,
+    "pattern": "share"
+   },
+   {
+    "en": "How many millilitres are in 7301 litres?",
+    "tr": "7301 لیٹر میں کتنے ملی لیٹر ہوتے ہیں؟",
+    "check": null,
+    "pattern": "ml_in_l"
+   },
+   {
+    "en": "Start at 6 and count on 4.",
+    "tr": "6 سے شروع کریں اور 4 آگے گنیں۔",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "How many ones are in 7301?",
+    "tr": "7301 میں کتنی اکائیاں ہیں؟",
+    "check": null,
+    "pattern": "ones_in"
+   },
+   {
+    "en": "year 1",
+    "tr": "سال 1",
+    "check": null,
+    "pattern": "year_n"
+   },
+   {
+    "en": "Find f(g(3)).",
+    "tr": "f(g(3)) معلوم کریں۔",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Find term number 7301 of the sequence -7302, -7303, 7304, 7305, …",
+    "tr": "متوالیہ -7302, -7303, 7304, 7305, … کا 7301واں رکن معلوم کریں",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Write 7301/7302 as a decimal.",
+    "tr": "7301/7302 کو اعشاری عدد کی صورت میں لکھیں۔",
+    "check": null,
+    "pattern": "as_decimal"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “supplier”.",
+    "tr": "یہ “سپلائر (فراہم کنندہ)” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A line of stitches joining two pieces of fabric is a _____.",
+    "tr": "خالی جگہ پُر کریں: دو کپڑوں کو جوڑنے والی ٹانکوں کی قطار _____ کہلاتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “germs”.",
+    "tr": "یہ “جراثیم” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “prototype”.",
+    "tr": "یہ “پروٹو ٹائپ” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “pedagogy”.",
+    "tr": "یہ “علمِ تدریس” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “cell”.",
+    "tr": "یہ “خانہ (سیل)” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “binary”.",
+    "tr": "یہ “ثنائی” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “force”.",
+    "tr": "یہ “قوت” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The Second World War began in _____.",
+    "tr": "خالی جگہ پُر کریں: دوسری جنگِ عظیم _____ میں شروع ہوئی۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The time by which work must be done.”",
+    "tr": "کس لفظ کا مطلب ہے: “وہ وقت جس تک کام ہر حال میں مکمل ہونا چاہیے۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The ability to store and recall information is _____.",
+    "tr": "خالی جگہ پُر کریں: معلومات کو محفوظ رکھنے اور یاد کرنے کی صلاحیت _____ کہلاتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “chlorophyll”.",
+    "tr": "یہ “کلوروفل” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A set of things done in the same order every day is called a _____.",
+    "tr": "خالی جگہ پُر کریں: روزانہ ایک ہی ترتیب سے کیے جانے والے کاموں کا مجموعہ _____ کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To give a task to someone else.”",
+    "tr": "کس لفظ کا مطلب ہے: “کوئی کام کسی اور کو سونپنا۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The unit of power is the _____.",
+    "tr": "خالی جگہ پُر کریں: طاقت کی اکائی _____ ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “emergency” mean?",
+    "tr": "“ہنگامی صورتِ حال” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “choice” mean?",
+    "tr": "“انتخاب” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Understanding how another person feels is called _____.",
+    "tr": "خالی جگہ پُر کریں: یہ سمجھنا کہ دوسرا شخص کیا محسوس کر رہا ہے _____ کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A binary digit is called a _____.",
+    "tr": "خالی جگہ پُر کریں: ایک ثنائی ہندسے کو _____ کہا جاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “compound interest”.",
+    "tr": "یہ “مرکب سود” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “ocean”.",
+    "tr": "یہ “سمندر” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “program”.",
+    "tr": "یہ “پروگرام” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “vein”.",
+    "tr": "یہ “رگ” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: In painting, the primary colours are red, yellow and _____.",
+    "tr": "خالی جگہ پُر کریں: رنگ سازی میں بنیادی رنگ سرخ، پیلا اور _____ ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “substrate” mean?",
+    "tr": "“سبسٹریٹ” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Water boils at _____ degrees Celsius at sea level.",
+    "tr": "خالی جگہ پُر کریں: سطحِ سمندر پر پانی _____ درجے سیلسیس پر ابلتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Plants grown by farmers for food are called _____.",
+    "tr": "خالی جگہ پُر کریں: کسانوں کے خوراک کے لیے اگائے گئے پودے _____ کہلاتے ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A decade is a period of _____ years.",
+    "tr": "خالی جگہ پُر کریں: ایک دہائی _____ سال کا عرصہ ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A material burned to give energy.”",
+    "tr": "کس لفظ کا مطلب ہے: “وہ مواد جسے توانائی حاصل کرنے کے لیے جلایا جاتا ہے۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “bedtime”.",
+    "tr": "یہ “سونے کا وقت” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "psychology",
+    "tr": "نفسیات",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "designer",
+    "tr": "ڈیزائنر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Animal care basics",
+    "tr": "جانوروں کی دیکھ بھال کے بنیادی اصول",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Sun is a _____.",
+    "tr": "سورج ایک _____ ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Remember",
+    "tr": "یاد رکھیں",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Foundation",
+    "tr": "بنیاد",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "attraction",
+    "tr": "کشش",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "loop",
+    "tr": "لوپ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How people learn",
+    "tr": "لوگ کیسے سیکھتے ہیں",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "confidentiality",
+    "tr": "رازداری",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Parts of a computer",
+    "tr": "کمپیوٹر کے حصے",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Mars is smaller than Earth.",
+    "tr": "مریخ زمین سے چھوٹا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "scale",
+    "tr": "پیمانہ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "rice",
+    "tr": "چاول",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a new toy",
+    "tr": "ایک نیا کھلونا",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is the first step?",
+    "tr": "پہلا قدم کیا ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Stock control",
+    "tr": "اسٹاک کنٹرول",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "greenhouse",
+    "tr": "گرین ہاؤس",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "note",
+    "tr": "نوٹ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "13 fish",
+    "tr": "13 مچھلیاں",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Melting turns ice into water.",
+    "tr": "پگھلنے سے برف پانی میں بدل جاتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Every person has rights, like the right to learn.",
+    "tr": "ہر شخص کے حقوق ہیں، جیسے سیکھنے کا حق۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "six",
+    "tr": "چھ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Computers use only 0 and 1.",
+    "tr": "کمپیوٹرز صرف 0 اور 1 کا استعمال کرتے ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "router",
+    "tr": "روٹر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Jupiter is the largest.",
+    "tr": "مشتری سب سے بڑا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "+ acceptance",
+    "tr": "+ قبولیت",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A haiku is a short Japanese poem.",
+    "tr": "ہائیکو ایک مختصر جاپانی نظم ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "soap",
+    "tr": "صابن",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Our bodies love to move.",
+    "tr": "ہمارے جسم حرکت کرنا پسند کرتے ہیں۔",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Regular routines give young children a sense of security and help them learn to manage time.",
+    "tr": "باقاعدہ معمولات چھوٹے بچوں کو تحفظ کا احساس دیتے ہیں اور انہیں وقت کا انتظام سیکھنے میں مدد دیتے ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sort them by shape and edge.",
+    "tr": "انہیں شکل اور کنارے کے لحاظ سے الگ الگ کریں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The monitor is an output device; processing happens in the CPU.",
+    "tr": "مانیٹر ایک آؤٹ پٹ آلہ ہے؛ پروسیسنگ CPU میں ہوتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Precipitation is water falling from clouds.",
+    "tr": "ترسیب بادلوں سے گرنے والا پانی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A formal agreement between countries is a _____.",
+    "tr": "ملکوں کے درمیان باضابطہ معاہدہ _____ کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Touch one thing for each number word.",
+    "tr": "گنتی کے ہر لفظ کے لیے ایک چیز کو چھوئیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Help given before a doctor arrives.",
+    "tr": "ڈاکٹر کے آنے سے پہلے دی جانے والی مدد۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A substance changing from solid to liquid is _____.",
+    "tr": "کسی مادے کا ٹھوس سے مائع میں بدلنا _____ کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plants and animals are living things.",
+    "tr": "پودے اور جانور جاندار ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person receiving health care.",
+    "tr": "وہ شخص جسے طبی دیکھ بھال مل رہی ہو۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Thread a needle and tie a knot.",
+    "tr": "سوئی میں دھاگا ڈالیں اور گرہ لگائیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "interest",
+    "tr": "سود",
+    "check": "LaBSE 0.778 >= calibrated threshold 0.776",
+    "pattern": null
+   },
+   {
+    "en": "Newton's second law says force equals mass times acceleration (F = ma).",
+    "tr": "نیوٹن کا دوسرا قانون کہتا ہے کہ قوت کمیت ضرب اسراع کے برابر ہے (F = ma)۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Should the carer do it for him to save time?",
+    "tr": "کیا نگہداشت کار کو وقت بچانے کے لیے یہ کام ان کے لیے خود کر دینا چاہیے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Expenses",
+    "tr": "اخراجات",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Stock, or inventory, is the goods a business keeps to sell.",
+    "tr": "اسٹاک، یا انوینٹری، وہ سامان ہے جو کاروبار بیچنے کے لیے رکھتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Compare two groups by counting.",
+    "tr": "گن کر دو گروہوں کا موازنہ کریں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A quadratic equation has an x² term, like x² − 5x + 6 = 0.",
+    "tr": "دو درجی مساوات میں x² والا رکن ہوتا ہے، جیسے x² − 5x + 6 = 0۔",
+    "check": "LaBSE sentence 0.862 >= calibrated threshold 0.844",
+    "pattern": null
+   },
+   {
+    "en": "Then look up whether it has been tested.",
+    "tr": "پھر معلوم کریں کہ کیا اس کی جانچ ہو چکی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Books about real facts and information are called _____.",
+    "tr": "حقیقی واقعات اور معلومات پر مبنی کتابیں _____ کہلاتی ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Animals that eat plants are herbivores; animals that eat other animals are carnivores.",
+    "tr": "پودے کھانے والے جانور سبزی خور ہیں؛ دوسرے جانوروں کو کھانے والے جانور گوشت خور ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The librarian helps you.",
+    "tr": "لائبریرین آپ کی مدد کرتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Japanese art of folding paper is called what?",
+    "tr": "کاغذ تہ کرنے کا جاپانی فن کیا کہلاتا ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Find a percentage of an amount.",
+    "tr": "کسی مقدار کا فیصد معلوم کریں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some steps need repeating.",
+    "tr": "کچھ اقدامات کو دہرانا پڑتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Why is water disinfected after filtering?",
+    "tr": "چھاننے کے بعد پانی کی جراثیم کشی کیوں کی جاتی ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "concrete",
+    "tr": "ٹھوس",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "People moving from villages to cities.",
+    "tr": "لوگوں کا دیہات سے شہروں میں منتقل ہونا۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A plan for spending and saving money is called a _____.",
+    "tr": "پیسہ خرچ کرنے اور بچانے کا منصوبہ _____ کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The ratio test gives R = lim |cₙ / cₙ₊₁| when this limit exists.",
+    "tr": "نسبت ٹیسٹ سے R = lim |cₙ / cₙ₊₁| ملتا ہے جب یہ حد موجود ہو۔",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Melting is solid to liquid by heating; dissolving is mixing into a liquid.",
+    "tr": "پگھلنا گرم کرنے سے ٹھوس کا مائع بننا ہے؛ حل ہونا کسی مائع میں گھل مل جانا ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.553, bi 0.0772); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "movable type",
+    "tr": "متحرک حروف",
+    "check": "deterministic checks pass; round trip logged (chrF 0.075, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "2 is the only even prime number.",
+    "tr": "2 واحد جفت مفرد عدد ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.464, bi 0.0003); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In a binomial distribution, each trial has only two possible outcomes.",
+    "tr": "دو رقمی تقسیم میں ہر تجربے کے صرف دو ممکنہ نتائج ہوتے ہیں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.557, bi 0.2019); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The long hand moves 5 minutes for each number.",
+    "tr": "بڑی سوئی ہر عدد کے لیے 5 منٹ آگے بڑھتی ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.593, bi 0.024); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Add fractions with the same denominator.",
+    "tr": "ایک ہی نسب نما والی کسریں جمع کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.283, bi 0.0057); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Tidy",
+    "tr": "چیزیں سمیٹنا",
+    "check": "deterministic checks pass; round trip logged (chrF 0.078, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Set the table",
+    "tr": "کھانے کی میز لگائیں",
+    "check": "deterministic checks pass; round trip logged (chrF 0.398, bi 0.0008); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the determinant of a 2 by 2 matrix.",
+    "tr": "2 بائی 2 قالب کا مقطع معلوم کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.38, bi 0.01); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A ratio compares amounts.",
+    "tr": "نسبت مقداروں کا موازنہ کرتی ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.254, bi 0.5308); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Soap molecules have one end that sticks to water and one that sticks to oils, so they lift dirt and germs off the skin to be rinsed away.",
+    "tr": "صابن کے سالمات کا ایک سرا پانی سے اور دوسرا تیل سے چپکتا ہے، اس لیے وہ میل اور جراثیم کو جلد سے اٹھا دیتے ہیں تاکہ وہ دھل جائیں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.509, bi 0.0404); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Place value is the value of a digit based on its position in a number.",
+    "tr": "مقامی قدر کسی ہندسے کی وہ قدر ہے جو عدد میں اس کے مقام سے طے ہوتی ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.593, bi 0.0496); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Line up hundreds, tens and ones.",
+    "tr": "سینکڑے، دہائیاں اور اکائیاں سیدھ میں لکھیں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.462, bi 0.5557); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Use the concrete-pictorial-abstract approach.",
+    "tr": "ٹھوس-تصویری-مجرد طریقہ استعمال کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.157, bi 0.3738); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "How many more Oranges than Mangoes?",
+    "tr": "آموں سے کتنے مالٹے زیادہ ہیں؟",
+    "check": "deterministic checks pass; round trip logged (chrF 0.52, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Larger characteristic root?",
+    "tr": "بڑا خاصہ جذر؟",
+    "check": "deterministic checks pass; round trip logged (chrF 0.08, bi 0.2698); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "thermodynamics",
+    "tr": "حرحرکیات",
+    "check": "deterministic checks pass; round trip logged (chrF 0.189, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "feed",
+    "tr": "خام مال (فیڈ)",
+    "check": "deterministic checks pass; round trip logged (chrF 0.416, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The Prime Meridian is at 0 degrees longitude.",
+    "tr": "خطِ نصف النہارِ اول 0 ڈگری طول بلد پر ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.423, bi 0.0471); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Why is ventilation vital underground?",
+    "tr": "زیرِ زمین ہوا کی آمد و رفت کیوں نہایت ضروری ہے؟",
+    "check": "deterministic checks pass; round trip logged (chrF 0.45, bi 0.1763); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "rhythm",
+    "tr": "ردھم",
+    "check": "deterministic checks pass; round trip logged (chrF 0.109, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The fraction keeps its size.",
+    "tr": "کسر کی قدر وہی رہتی ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.437, bi 0.0262); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "precipitation",
+    "tr": "ترسیب",
+    "check": "deterministic checks pass; round trip logged (chrF 0.042, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The vapour cools and condenses into clouds.",
+    "tr": "بخارات ٹھنڈے ہو کر تکثیف کے ذریعے بادل بناتے ہیں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.481, bi 0.4983); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the perimeter of a rectangle.",
+    "tr": "مستطیل کا احاطہ معلوم کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.492, bi 0.053); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "neutral",
+    "tr": "معتدل (بے چارج)",
+    "check": "deterministic checks pass; round trip logged (chrF 0.08, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Support independence.",
+    "tr": "خود انحصاری میں مدد دیں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.102, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "List the tasks, who does each, and by when.",
+    "tr": "کاموں کی فہرست بنائیں: ہر کام کون کرے گا اور کب تک۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.357, bi 0.4802); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Latitude is north–south from the equator; longitude is east–west from the Prime Meridian.",
+    "tr": "عرض بلد خطِ استوا سے شمال–جنوب فاصلہ ہے؛ طول بلد خطِ نصف النہارِ اول سے مشرق–مغرب فاصلہ ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.587, bi 0.163); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Cloth made by crossing threads over and under each other is woven.",
+    "tr": "دھاگوں کو ایک دوسرے کے اوپر نیچے سے گزار کر بنایا گیا کپڑا بُنا ہوا کہلاتا ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.298, bi 0.4446); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

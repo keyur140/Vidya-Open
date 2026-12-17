@@ -1,0 +1,471 @@
+{
+ "what": "Audit of accepted Easy rewrites: random sample of 50 (seed 20261122) from all rows with status 'rewritten'.",
+ "rule": "Does the simpler sentence state exactly the same facts as the original, with nothing lost, added, narrowed or distorted?",
+ "labelled_by": "the AI build assistant (Claude), applying the rule above; NOT reviewed by the author, a teacher or a subject expert",
+ "counts": {
+  "same facts": 31,
+  "small loss or shift": 13,
+  "clear change": 6
+ },
+ "clear_change_rate": {
+  "k": 6,
+  "n": 50,
+  "ci95_clopper_pearson": [
+   0.0453,
+   0.2431
+  ]
+ },
+ "conclusion": "The three NLI judges do not separate these cases (their scores are about 0.98-0.99 for good and drifted rewrites alike), so the gate alone cannot support a promise that easier words never change a fact.",
+ "rows": [
+  {
+   "pack": "oak-history-ks4",
+   "lesson": "oak-6897cec0a5",
+   "i": 1,
+   "k": 0,
+   "orig": "Durham Cathedral incorporated some Anglo-Saxon traditions of church design and was used as a shrine to St Cuthbert.",
+   "easy": "Durham Cathedral had old church designs like those in England. It also became a place to honor St Cuthbert.",
+   "label": "clear change"
+  },
+  {
+   "pack": "oak-history-ks1",
+   "lesson": "oak-e5de485fb1",
+   "i": 2,
+   "k": 0,
+   "orig": "Aged 16, he was captured by Irish raiders and taken as an enslaved person to Ireland for 6 years.",
+   "easy": "He was captured by Irish raiders when he was 16 and made into a slave in Ireland for six years.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks2",
+   "lesson": "oak-bd8f11f8b3",
+   "i": 1,
+   "k": 0,
+   "orig": "Actors, directors and a stage crew work together to prepare and rehearse a play ready for performance.",
+   "easy": "Actors, directors, and a stage crew help prepare and practice a play before it's shown.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-maths-ks2",
+   "lesson": "oak-a85c1b7c9f",
+   "i": 1,
+   "k": 0,
+   "orig": "Divide the perimeter by the number of sides to calculate the length of one side.",
+   "easy": "Divide the perimeter by the number of sides to find the length of one side.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks4",
+   "lesson": "oak-b63c8c4aca",
+   "i": 4,
+   "k": 0,
+   "orig": "Barrett Browning’s use of imagery conveys her admiration for, and adoration of her future husband.",
+   "easy": "Barrett Browning used images to show she liked and loved her future husband.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-maths-ks4",
+   "lesson": "oak-d1de17662d",
+   "i": 3,
+   "k": 0,
+   "orig": "A calculator can perform these calculations efficiently",
+   "easy": "A calculator does these calculations well.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-maths-ks2",
+   "lesson": "oak-66751e4c98",
+   "i": 0,
+   "k": 0,
+   "orig": "If you can halve a number then it must be a multiple of 2 and divisible by 2",
+   "easy": "If you can cut a number in half, it's a multiple of 2 and can be divided by 2.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-art-ks3",
+   "lesson": "oak-d1005e88be",
+   "i": 0,
+   "k": 0,
+   "orig": "Colours can carry different meanings, and these can vary across people, places and cultures.",
+   "easy": "Colours have different meanings. These meanings change by place and culture.",
+   "label": "clear change"
+  },
+  {
+   "pack": "oak-citizenship-ks3",
+   "lesson": "oak-7f04277723",
+   "i": 1,
+   "k": 0,
+   "orig": "Engaging in democracy and contributing to lasting change are essential aspects of being an active citizen.",
+   "easy": "Being an active citizen means participating in democracy and making changes that last.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-maths-ks2",
+   "lesson": "oak-549727b47a",
+   "i": 0,
+   "k": 0,
+   "orig": "Factors can either represent the number of groups or the size of each group.",
+   "easy": "Factors can be the number of groups or how big each group is.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks4",
+   "lesson": "oak-fc55ec2e0e",
+   "i": 1,
+   "k": 0,
+   "orig": "Comparative connectives can be used to link ideas together and explore connections between poems.",
+   "easy": "Comparative connectives help join ideas and show how poems relate.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-science-ks2",
+   "lesson": "oak-270abaa418",
+   "i": 0,
+   "k": 0,
+   "orig": "Scientists can use graphs to represent data visually and make it easier to understand.",
+   "easy": "Scientists use graphs to show data and make it clearer.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-art-ks2",
+   "lesson": "oak-ab7156e0f7",
+   "i": 3,
+   "k": 0,
+   "orig": "Motifs vary across cultures, reflecting unique styles, meanings, and traditions.",
+   "easy": "Motifs differ in different cultures, showing special ways, ideas, and customs.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-design-technology-ks2",
+   "lesson": "oak-d365f01279",
+   "i": 3,
+   "k": 0,
+   "orig": "Design decisions have to be made to decide which joining techniques to use.",
+   "easy": "Design choices need to pick joining methods.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-geography-ks2",
+   "lesson": "oak-5beb510108",
+   "i": 2,
+   "k": 0,
+   "orig": "Scoring different options helps us to make a decision on where to plant trees.",
+   "easy": "Choosing different choices lets us pick where to put trees.",
+   "label": "clear change"
+  },
+  {
+   "pack": "oak-geography-ks4",
+   "lesson": "oak-08cde5d1b0",
+   "i": 1,
+   "k": 0,
+   "orig": "Urban land uses (commercial, industrial and residential) have different characteristics.",
+   "easy": "Commercial, industrial, and residential areas have different features in cities.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-music-ks4",
+   "lesson": "oak-d4d53f85bd",
+   "i": 3,
+   "k": 0,
+   "orig": "Some common effects are delay, reverb, chorus, auto-tune, distortion, panning and equalisation.",
+   "easy": "Some common effects are delay, reverb, chorus, auto-tune, distortion, panning, and EQ.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-geography-ks4",
+   "lesson": "oak-323c505510",
+   "i": 1,
+   "k": 0,
+   "orig": "Uneven development can result in disparities in wealth, health and education.",
+   "easy": "Uneven growth leads to differences in money, health, and schooling.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-english-ks1",
+   "lesson": "oak-f611b8e643",
+   "i": 2,
+   "k": 0,
+   "orig": "An introduction may contain some general facts and information to gain the reader’s interest.",
+   "easy": "An introduction can have basic facts and info to get readers interested.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-maths-ks2",
+   "lesson": "oak-4400c4c727",
+   "i": 1,
+   "k": 0,
+   "orig": "1 pound (lb) is approximately 0.5kg.",
+   "easy": "1 lb is about 0.5 kg.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks4",
+   "lesson": "oak-037974ee3d",
+   "i": 3,
+   "k": 0,
+   "orig": "Revising and editing your essays is an important part of the writing process.",
+   "easy": "Revise and edit your essays. It's very important in writing.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks2",
+   "lesson": "oak-24eb20839c",
+   "i": 0,
+   "k": 0,
+   "orig": "Reader identity is the process of reflecting on what you enjoy or do not enjoy reading",
+   "easy": "Reader identity means thinking about what you like or don't like when you read.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks4",
+   "lesson": "oak-24151d1843",
+   "i": 0,
+   "k": 0,
+   "orig": "One interpretation might suggest that Orwell is using the narrator to say that truth is spoken in ordinary language.",
+   "easy": "One idea is that Orwell uses the narrator to show truth is in normal speech.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-history-ks2",
+   "lesson": "oak-be274478cb",
+   "i": 0,
+   "k": 0,
+   "orig": "Most of our sources for Anglo-Saxon Britain are artefacts, supplemented by some writing.",
+   "easy": "Most of what we know about Anglo-Saxon Britain comes from things like old objects and some writings.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks2",
+   "lesson": "oak-e7b39eccb1",
+   "i": 1,
+   "k": 0,
+   "orig": "Tankas consist of five lines with a syllable pattern of 5-7-5-7-7, totalling 31 syllables.",
+   "easy": "Tanka has five lines with 5-7-5-7-7 syllables, making 31 total.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-music-ks2",
+   "lesson": "oak-dca080839f",
+   "i": 1,
+   "k": 1,
+   "orig": "It improves our lung capacity and helps improve our memory.",
+   "easy": "It makes our lungs stronger and helps us remember things better.",
+   "label": "clear change"
+  },
+  {
+   "pack": "oak-music-ks3",
+   "lesson": "oak-a967d4c9e6",
+   "i": 0,
+   "k": 0,
+   "orig": "Mickey-mousing is a common technique in early movies.",
+   "easy": "Mickey-mousing is a usual way in old movies.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-science-ks2",
+   "lesson": "oak-b4f8322e98",
+   "i": 0,
+   "k": 0,
+   "orig": "A fuel is something that can be used to produce heat or light.",
+   "easy": "A fuel makes heat or light.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-history-ks2",
+   "lesson": "oak-1d98991ca4",
+   "i": 4,
+   "k": 0,
+   "orig": "Archaeologists have worked out that it was too thin for protection, and so was probably an offering to the gods.",
+   "easy": "Archaeologists found something thin wasn't good for protection, so they thought it might be for gods.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-geography-ks3",
+   "lesson": "oak-47078c051b",
+   "i": 0,
+   "k": 0,
+   "orig": "The Middle East is a region of the world that spans parts of western Asia, north Africa and southeastern Europe.",
+   "easy": "The Middle East is in western Asia, north Africa, and southeast Europe.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-science-ks4",
+   "lesson": "oak-003c3f57ea",
+   "i": 4,
+   "k": 0,
+   "orig": "Each planet in the solar system orbits the Sun because of the gravitational attraction between it and the Sun.",
+   "easy": "Each planet in the solar system goes around the Sun because of gravity.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks2",
+   "lesson": "oak-d0c1df3c70",
+   "i": 3,
+   "k": 0,
+   "orig": "Dialogue can be used to convey character and advance the action.",
+   "easy": "Dialogue helps show who people are and move the story along.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks3",
+   "lesson": "oak-c059eefa03",
+   "i": 3,
+   "k": 0,
+   "orig": "Angelou performed 'Phenomenal Woman' many times in her lifetime.",
+   "easy": "Angelou sang 'Phenomenal Woman' often during her life.",
+   "label": "clear change"
+  },
+  {
+   "pack": "oak-computing-ks4",
+   "lesson": "oak-4f5967c910",
+   "i": 2,
+   "k": 0,
+   "orig": "Ad hoc networks are generally less secure than more traditional networks.",
+   "easy": "Ad hoc networks aren't as safe as other networks.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-science-ks4",
+   "lesson": "oak-347a9957b9",
+   "i": 1,
+   "k": 0,
+   "orig": "Inks are a mixture of substances that can be separated using distillation.",
+   "easy": "Inks are made by mixing things that can be separated with distillation.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-science-ks4",
+   "lesson": "oak-0346dd5835",
+   "i": 1,
+   "k": 0,
+   "orig": "Hormones are transported around the body in the blood plasma, and detected by receptors on cells and tissues.",
+   "easy": "Hormones travel through blood, found in plasma, and picked up by cell and tissue receptors.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-english-ks4",
+   "lesson": "oak-0e9a2cb860",
+   "i": 1,
+   "k": 0,
+   "orig": "To avoid clichés, you might think about how you can add extra detail and sensory aspects to similes.",
+   "easy": "To avoid clichés, try adding more details and senses in your similes.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-rshe-ks3",
+   "lesson": "oak-8e4b3f96e9",
+   "i": 2,
+   "k": 0,
+   "orig": "Marriage laws in the UK provide legal protections and rights to married couples.",
+   "easy": "UK marriage laws give married people legal help and rights.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-history-ks2",
+   "lesson": "oak-b90510eef9",
+   "i": 2,
+   "k": 0,
+   "orig": "All of these civilisations produced writing about trade, religion, laws and rulers.",
+   "easy": "All these civilizations wrote about trade, religion, laws, and rulers.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks4",
+   "lesson": "oak-2a646b0b29",
+   "i": 2,
+   "k": 0,
+   "orig": "Rhetorical questions can be effective as long as they are not overused.",
+   "easy": "Rhetorical questions work well if you don't say them too much.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-history-ks4",
+   "lesson": "oak-c1d9fe8e83",
+   "i": 1,
+   "k": 0,
+   "orig": "Malcolm X did not agree with the involvement of white Americans in the civil rights movement.",
+   "easy": "Malcolm X didn't like white people being part of the civil rights group.",
+   "label": "clear change"
+  },
+  {
+   "pack": "oak-geography-ks2",
+   "lesson": "oak-ec9374c2eb",
+   "i": 0,
+   "k": 0,
+   "orig": "Without the influence of humans the UK would mainly be woodland and forest.",
+   "easy": "Without people, most of the UK would be woods and forests.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-history-ks4",
+   "lesson": "oak-96823c7feb",
+   "i": 3,
+   "k": 0,
+   "orig": "African Americans gained new opportunities for employment during the war.",
+   "easy": "African Americans got more jobs during the war.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-english-ks1",
+   "lesson": "oak-9f1f14ad98",
+   "i": 2,
+   "k": 0,
+   "orig": "Successful listening includes looking at the person speaking and paying close attention.",
+   "easy": "Good listening means watching the speaker and paying carefully.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-science-ks1",
+   "lesson": "oak-73c45d5b91",
+   "i": 3,
+   "k": 0,
+   "orig": "The first signs of spring are more birdsong, buds on trees, and early flowers such as tulips and daffodils.",
+   "easy": "Spring starts with bird songs, tree buds, and early flowers like tulips and daffodils.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-maths-ks2",
+   "lesson": "oak-b6ee0f69d9",
+   "i": 1,
+   "k": 0,
+   "orig": "There are similarities between the representations of multiplication.",
+   "easy": "Multiplication has similar ways of showing it.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-history-ks3",
+   "lesson": "oak-4907b158b5",
+   "i": 2,
+   "k": 0,
+   "orig": "A new taxation system, the dahsala, was introduced during Akbar's reign.",
+   "easy": "A new tax called Dahsala was started by Akbar.",
+   "label": "small loss or shift"
+  },
+  {
+   "pack": "oak-english-ks2",
+   "lesson": "oak-15c1352736",
+   "i": 2,
+   "k": 0,
+   "orig": "We can use a range of strategies to practise spellings and help embed them in our memory.",
+   "easy": "We can try different ways to practice spelling so they stay in our mind better.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-history-ks4",
+   "lesson": "oak-49a5fbcbc4",
+   "i": 3,
+   "k": 0,
+   "orig": "Vesalius' challenge to Galen's ideas faced considerable opposition.",
+   "easy": "Vesalius challenged Galen's ideas, which caused much resistance.",
+   "label": "same facts"
+  },
+  {
+   "pack": "oak-english-ks1",
+   "lesson": "oak-875a827e39",
+   "i": 3,
+   "k": 0,
+   "orig": "Word choices must be precise in writing and speaking.",
+   "easy": "Words need to be clear when you write and talk.",
+   "label": "small loss or shift"
+  }
+ ]
+}

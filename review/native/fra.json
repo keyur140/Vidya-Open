@@ -1,0 +1,219 @@
+{
+ "language": "fra",
+ "note": "AI-chosen terms that a native speaker should confirm (🟡→🔵 handoff). Each: term, options, chosen, why. Standard French as used in France.",
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)",
+ "items": [
+  {
+   "en": "decimal numbers in lessons and interface",
+   "options": [
+    "0.25 (point)",
+    "0,25 (comma)"
+   ],
+   "chosen": "0.25 (point kept)",
+   "why": "the number check copies digits exactly, so the English decimal point stays; French normally writes a comma"
+  },
+  {
+   "en": "large numbers",
+   "options": [
+    "12000",
+    "12 000"
+   ],
+   "chosen": "12000 (no separator)",
+   "why": "same exact-digit rule; French normally writes 12 000"
+  },
+  {
+   "en": "addressing the learner (children too)",
+   "options": [
+    "vous",
+    "tu"
+   ],
+   "chosen": "vous everywhere (lessons and interface)",
+   "why": "one consistent register; many French children's apps use tu"
+  },
+  {
+   "en": "quiz frame 'That is the meaning of “X”.'",
+   "options": [
+    "Voilà ce que signifie « X ».",
+    "C'est le sens de « X »."
+   ],
+   "chosen": "Voilà ce que signifie « X ».",
+   "why": "changed after lesson audit 641; graded ok in mini audits 643 and 644"
+  },
+  {
+   "en": "single words on word cards",
+   "options": [
+    "un neutron / la longitude",
+    "neutron / longitude"
+   ],
+   "chosen": "with an article",
+   "why": "a bare copy of an English-looking word fails the script-purity check; articles also show gender"
+  },
+  {
+   "en": "words spelled the same in French and English (mt_terms same_spelling)",
+   "options": [
+    "keep the same spelling",
+    "add an article or a gloss"
+   ],
+   "chosen": "Jupiter, Mars, Neptune, Uranus, code (in, for, print, move_forward(), turn_right()), unique, language names (Hindi, Swahili, Bengali, Dari, Gujarati), subject labels (Sports, Services, Fractions, Enzymes, Habitats, Agriculture, Pollution, …)",
+   "why": "D62 engine change: a reviewed same-spelling list lets these pass; UI audit 642 asked for bare subject labels"
+  },
+  {
+   "en": "GCSE tiers",
+   "options": [
+    "Niveau supérieur (Higher) / Niveau de base (Foundation)",
+    "Supérieur / Fondamental"
+   ],
+   "chosen": "Niveau supérieur (Higher), Niveau de base (Foundation); short labels Supérieur / Base",
+   "why": "no French equivalent of English exam tiers"
+  },
+  {
+   "en": "England school stages",
+   "options": [
+    "Étape clé {0}, Année {0}",
+    "Key Stage {0}, Year {0}"
+   ],
+   "chosen": "Étape clé {0}; Année {0}; abbreviation KS kept",
+   "why": "explains English terms; a French reader may prefer the English names"
+  },
+  {
+   "en": "fingerprint (SHA-256 file hash)",
+   "options": [
+    "empreinte numérique",
+    "empreinte digitale",
+    "condensat"
+   ],
+   "chosen": "empreinte numérique",
+   "why": "digitale means a finger print"
+  },
+  {
+   "en": "Go deeper (lesson view)",
+   "options": [
+    "Approfondir",
+    "Aller plus loin"
+   ],
+   "chosen": "Approfondir; 'Lesson, go deeper' = Leçon, vue « Approfondir »",
+   "why": "UI audit 642 asked for one name everywhere"
+  },
+  {
+   "en": "review: spaced revision vs teacher fact review",
+   "options": [
+    "révision / relecture",
+    "révision / examen"
+   ],
+   "chosen": "révision (spaced); relecture, Relire les leçons, Mode relecteur (teacher)",
+   "why": "keeps the two ideas apart"
+  },
+  {
+   "en": "check (noun)",
+   "options": [
+    "vérification",
+    "contrôle"
+   ],
+   "chosen": "vérification",
+   "why": "house word; contrôle remains in a few lesson labels (e.g. news process 'Check')"
+  },
+  {
+   "en": "AI tutor / AI teacher",
+   "options": [
+    "tuteur IA / professeur IA",
+    "tuteur d'IA"
+   ],
+   "chosen": "tuteur IA, professeur IA",
+   "why": "short forms used in French software"
+  },
+  {
+   "en": "Report (news-process diagram label: Gather facts, Check, Report)",
+   "options": [
+    "Rendre compte",
+    "Faire le reportage",
+    "Informer le public"
+   ],
+   "chosen": "Rendre compte",
+   "why": "audit 641 and mini 643 graders suggested different words"
+  },
+  {
+   "en": "feed",
+   "options": [
+    "l'alimentation (engineering)",
+    "les aliments pour animaux (farming)"
+   ],
+   "chosen": "course-scoped: feed@farming = les aliments pour animaux",
+   "why": "same English word in two courses"
+  },
+  {
+   "en": "Take in (memory diagram: Take in, Store, Recall)",
+   "options": [
+    "Faire entrer",
+    "Recevoir l'information",
+    "Encoder"
+   ],
+   "chosen": "Faire entrer",
+   "why": "not flagged by graders but may sound odd"
+  },
+  {
+   "en": "How many tens are in N? (place value, N from 10 to 99)",
+   "options": [
+    "Quel est le chiffre des dizaines de N ?",
+    "Combien y a-t-il de dizaines dans N ?"
+   ],
+   "chosen": "chiffre des dizaines",
+   "why": "the generator only uses two-digit N, where the digit equals the number of tens; mini 644 grader asked about larger N"
+  },
+  {
+   "en": "Midwifery (subject)",
+   "options": [
+    "Maïeutique (études de sage-femme)",
+    "Profession de sage-femme"
+   ],
+   "chosen": "Maïeutique (études de sage-femme)",
+   "why": "UI audit 642 asked for the subject name"
+  },
+  {
+   "en": "Binary flipper (interactive tool)",
+   "options": [
+    "Basculeur de bits",
+    "Interrupteurs binaires"
+   ],
+   "chosen": "Basculeur de bits",
+   "why": "no fixed French name"
+  },
+  {
+   "en": "pass mark",
+   "options": [
+    "Seuil de réussite",
+    "Note de réussite",
+    "Note minimale"
+   ],
+   "chosen": "Seuil de réussite",
+   "why": "UI audit 642"
+  },
+  {
+   "en": "search stop-word list",
+   "options": [
+    "French function words",
+    "word-for-word translation"
+   ],
+   "chosen": "a list of common French words (le la les l un une des et ou de du d à …)",
+   "why": "used to ignore common words in search"
+  },
+  {
+   "en": "Correct! / Right!",
+   "options": [
+    "Bonne réponse !",
+    "Juste !",
+    "Exact !"
+   ],
+   "chosen": "Bonne réponse ! for 'Correct', Juste ! for 'Right'",
+   "why": "UI audit 642 asked for natural feedback"
+  },
+  {
+   "en": "two last minor suggestions (mini audit 644)",
+   "options": [
+    "as audited",
+    "as suggested"
+   ],
+   "chosen": "kept as audited; queued in review/fra_minor_queue_644.json",
+   "why": "entitled to (a droit), substitute back (l'une des équations de départ)"
+  }
+ ]
+}

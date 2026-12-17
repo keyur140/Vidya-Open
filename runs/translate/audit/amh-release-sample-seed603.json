@@ -1,0 +1,927 @@
+{
+ "language": "amh",
+ "seed": 603,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-confirmed": 1803,
+  "reviewed-rewrite": 2542,
+  "code-built": 360,
+  "reviewed-rewrite-gated": 618,
+  "frame": 949
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Find the determinant of [[7301, 7302], [7303, 7304]].",
+    "tr": "የ[[7301, 7302], [7303, 7304]] ዲተርሚናንትን ፈልግ።",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 5 and count on 2.",
+    "tr": "ከ5 ጀምረህ 2 ወደ ፊት ቁጠር።",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 6 and count on 4.",
+    "tr": "ከ6 ጀምረህ 4 ወደ ፊት ቁጠር።",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the median of 7301, 7302, 7303.",
+    "tr": "የ7301, 7302, 7303 መካከለኛ እሴቱን (median) ፈልግ።",
+    "check": null,
+    "pattern": "median"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+    "tr": "ፍታ፦ 7301x + 7302y = -7303 እና 7304x − 7305y = -7306።",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "10 years",
+    "tr": "10 ዓመታት",
+    "check": null,
+    "pattern": "n_years"
+   },
+   {
+    "en": "Start at 7 and count on 2.",
+    "tr": "ከ7 ጀምረህ 2 ወደ ፊት ቁጠር።",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Which number times 7 is 35?",
+    "tr": "በ7 ሲባዛ 35 የሚሆነው ቁጥር የትኛው ነው?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 2 and count on 8.",
+    "tr": "ከ2 ጀምረህ 8 ወደ ፊት ቁጠር።",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+    "tr": "አንድ ምርመራ ከታመሙ ሰዎች ውስጥ 7303/7304 በሚሆኑት ላይ በሽታውን ያገኘዋል፤ ከጤናማ ሰዎች ውስጥ ደግሞ 7305/7306 ለሚሆኑት በስህተት አዎንታዊ ውጤት ይሰጣል።",
+    "check": null,
+    "pattern": "test"
+   },
+   {
+    "en": "Find 7301x − 7302 when x = 7303.",
+    "tr": "x = 7303 ሲሆን የ7301x − 7302ን ዋጋ ፈልግ።",
+    "check": null,
+    "pattern": "find_when"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and 7304x − y = 7305.",
+    "tr": "ፍታ፦ 7301x + 7302y = 7303 እና 7304x − y = 7305።",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Answer 35.",
+    "tr": "መልስ፦ 35።",
+    "check": null,
+    "pattern": "answer_n"
+   },
+   {
+    "en": "Start at 3 and count on 1.",
+    "tr": "ከ3 ጀምረህ 1 ወደ ፊት ቁጠር።",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Which number times 8 is 88?",
+    "tr": "በ8 ሲባዛ 88 የሚሆነው ቁጥር የትኛው ነው?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 3 is 9?",
+    "tr": "በ3 ሲባዛ 9 የሚሆነው ቁጥር የትኛው ነው?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Solve: 7301x + y = 7302 and 7303x − 7304y = -7305.",
+    "tr": "ፍታ፦ 7301x + y = 7302 እና 7303x − 7304y = -7305።",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Which number times 7 is 77?",
+    "tr": "በ7 ሲባዛ 77 የሚሆነው ቁጥር የትኛው ነው?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, 7308, 7309]].",
+    "tr": "የ[[-7301, 7302, -7303], [7304, 7305, -7306], [7307, 7308, 7309]] ዲተርሚናንትን ፈልግ።",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "How many ways can you arrange 7301 of 7302 different items in a row?",
+    "tr": "ከ7302 የተለያዩ ነገሮች ውስጥ 7301 ነገሮችን በአንድ ረድፍ በስንት መንገድ መደርደር ይቻላል?",
+    "check": null,
+    "pattern": "arrange"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (-7304, 7305, 7306).",
+    "tr": "የ(-7301, 7302, 7303) እና የ(-7304, 7305, 7306) የነጥብ ብዜቱን (dot product) ፈልግ።",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304.",
+    "tr": "የ7301, 7302, 7303, 7304 አማካይ ፈልግ።",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "Find f′(7304).",
+    "tr": "f′(7304)ን ፈልግ።",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+    "tr": "የ(-7301 − 7302i)(-7303 + 7304i) ምናባዊ ክፍልን ፈልግ።",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, -7303) and (7304, -7305, -7306).",
+    "tr": "የ(-7301, 7302, -7303) እና የ(7304, -7305, -7306) የነጥብ ብዜቱን (dot product) ፈልግ።",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Solve: x + y = 7301 and 7302x − y = 7303.",
+    "tr": "ፍታ፦ x + y = 7301 እና 7302x − y = 7303።",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find term number 7301 of the sequence -7302, -7303, 7304, 7305, …",
+    "tr": "የቅደም ተከተሉን -7302, -7303, 7304, 7305, … 7301ኛ አባል ፈልግ።",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Which number times 9 is 81?",
+    "tr": "በ9 ሲባዛ 81 የሚሆነው ቁጥር የትኛው ነው?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 5 and count back 5.",
+    "tr": "ከ5 ጀምረህ 5 ወደ ኋላ ቁጠር።",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "1440 CE",
+    "tr": "እ.ኤ.አ. 1440",
+    "check": null,
+    "pattern": "n_ce"
+   }
+  ],
+  "frame": [
+   {
+    "en": "Fill the gap: A child in the first year of life is called an _____.",
+    "tr": "ክፍተቱን ሙላ፦ በሕይወቱ የመጀመሪያ ዓመት ውስጥ ያለ ልጅ _____ ይባላል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Article 26 of the Universal Declaration of Human Rights says everyone has the right to _____.",
+    "tr": "ክፍተቱን ሙላ፦ የሰብዓዊ መብቶች ዓለም አቀፍ መግለጫ አንቀጽ 26 ሁሉም ሰው የ_____ መብት እንዳለው ይገልጻል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The tube in which a piston moves.”",
+    "tr": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “ፒስተን የሚንቀሳቀስበት ቱቦ።”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To divide work fairly.”",
+    "tr": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “ሥራን በፍትሐዊነት ለመከፋፈል።”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The study of the basic questions about knowledge, truth and how to live is _____.",
+    "tr": "ክፍተቱን ሙላ፦ ስለ ዕውቀት፣ ስለ እውነትና እንዴት መኖር እንዳለብን የሚጠይቁ መሠረታዊ ጥያቄዎች ጥናት _____ ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The study of human society is called _____.",
+    "tr": "ክፍተቱን ሙላ፦ የሰው ልጅ ማኅበረሰብ ጥናት _____ ይባላል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “germs”.",
+    "tr": "ይህ “ጀርሞች” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “author” mean?",
+    "tr": "“ደራሲ” ምን ማለት ነው?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Body tissue that pulls to make movement.”",
+    "tr": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “እንቅስቃሴ ለመፍጠር የሚጎትት የሰውነት ሕብረ ሕዋስ።”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “weather” mean?",
+    "tr": "“የአየር ሁኔታ” ምን ማለት ነው?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “kilowatt-hour”.",
+    "tr": "ይህ “ኪሎ ዋት ሰዓት” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “greenhouse gas”.",
+    "tr": "ይህ “የግሪንሃውስ ጋዝ” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person who designs buildings is an _____.",
+    "tr": "ክፍተቱን ሙላ፦ ሕንፃዎችን የሚነድፍ ሰው _____ ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A place that protects from weather.”",
+    "tr": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “ከአየር ሁኔታ የሚከላከል ቦታ።”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A binary digit is called a _____.",
+    "tr": "ክፍተቱን ሙላ፦ ሁለትዮሽ አሃዝ _____ ይባላል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “patient”.",
+    "tr": "ይህ “ታካሚ” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Interest earned on interest.”",
+    "tr": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “በወለድ ላይ የሚገኝ ወለድ።”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “bit”.",
+    "tr": "ይህ “ቢት” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A small body of still water.”",
+    "tr": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “ትንሽ የረጋ ውሃ ክምችት።”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “dignity”.",
+    "tr": "ይህ “ክብር” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “compass”.",
+    "tr": "ይህ “ኮምፓስ” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Food, water and shelter are _____.",
+    "tr": "ክፍተቱን ሙላ፦ ምግብ፣ ውሃና መጠለያ _____ ናቸው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “consumer” mean?",
+    "tr": "“ሸማች” ምን ማለት ነው?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “ocean” mean?",
+    "tr": "“ውቅያኖስ” ምን ማለት ነው?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “bedtime”.",
+    "tr": "ይህ “የመኝታ ሰዓት” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “clinical trial” mean?",
+    "tr": "“ክሊኒካዊ ሙከራ” ምን ማለት ነው?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Repeating information to remember it.”",
+    "tr": "የትኛው ቃል ይህን ትርጉም ይይዛል፦ “መረጃውን ለማስታወስ መደጋገም።”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “borrow”.",
+    "tr": "ይህ “መዋስ” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “factory”.",
+    "tr": "ይህ “ፋብሪካ” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “language”.",
+    "tr": "ይህ “ቋንቋ” የሚለው ቃል ትርጉም ነው።",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "Newton's third law says every action has an equal and opposite reaction.",
+    "tr": "የኒውተን ሦስተኛ ሕግ እያንዳንዱ ድርጊት እኩልና ተቃራኒ የሆነ ምላሽ አለው ይላል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think peace means only the end of fighting.",
+    "tr": "አንዳንዶች ሰላም ማለት የጦርነት ፍጻሜ ብቻ ነው ብለው ያስባሉ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Ask",
+    "tr": "ጠይቅ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A living thing that makes its own food.",
+    "tr": "የራሱን ምግብ የሚያዘጋጅ ሕያው ፍጡር።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Laws are rules made by a government and upheld by courts.",
+    "tr": "ሕጎች በመንግስት የተዘጋጁና በፍርድ ቤቶች የሚደገፉ ደንቦች ናቸው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Paper crafts",
+    "tr": "የወረቀት የእጅ ሥራ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "brighter",
+    "tr": "ይበልጥ ደማቅ",
+    "check": "LaBSE 0.896 >= calibrated threshold 0.787",
+    "pattern": null
+   },
+   {
+    "en": "Pythagoras' theorem",
+    "tr": "የፒታጎራስ ንድፈ ሐሳብ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Give the larger root.",
+    "tr": "ትልቁን ሥር ስጥ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people use the same CV for every job.",
+    "tr": "አንዳንድ ሰዎች ለእያንዳንዱ ሥራ ተመሳሳይ ሲቪ ይጠቀማሉ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A sticky film of bacteria on teeth is called _____.",
+    "tr": "በጥርሶች ላይ ያለ የሚጣበቅ የባክቴሪያ ንብርብር _____ ይባላል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Rules help people live and work together safely and fairly.",
+    "tr": "ደንቦች ሰዎች በደህናና በፍትሃዊነት አብረው እንዲኖሩና አብረው እንዲሠሩ ይረዷቸዋል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "All feelings are normal; what matters is how we act.",
+    "tr": "ሁሉም ስሜቶች የተለመዱ ናቸው፤ አስፈላጊው ነገር ድርጊታችን ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The branch of government that interprets laws is the judiciary.",
+    "tr": "ሕጎችን የሚተረጉመው የመንግሥት ቅርንጫፍ የፍትሕ አካሉ ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What comes after waking up and washing?",
+    "tr": "ከእንቅልፍ ከመነሳትና ከመታጠብ በኋላ ምን ይመጣል?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Money skills",
+    "tr": "የገንዘብ ክህሎቶች",
+    "check": "LaBSE 0.876 >= calibrated threshold 0.787",
+    "pattern": null
+   },
+   {
+    "en": "We can fold and cut paper to make things.",
+    "tr": "ነገሮችን ለመሥራት ወረቀት ማጠፍ እና መቁረጥ እንችላለን።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Light",
+    "tr": "ብርሃን",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Write a short program.",
+    "tr": "አጭር ፕሮግራም ጻፍ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "root",
+    "tr": "ሥር",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "grain",
+    "tr": "እህል",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Laws are rules made by a government.",
+    "tr": "ሕጎች በመንግስት የተዘጋጁ ደንቦች ናቸው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fair laws apply equally to everyone.",
+    "tr": "ፍትሐዊ ሕጎች ለሁሉም እኩል ይተገበራሉ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Venus",
+    "tr": "ቬነስ",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Search",
+    "tr": "መፈለግ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "an agreement enforceable by law",
+    "tr": "በሕግ ሊተገበር የሚችል ስምምነት",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Materials",
+    "tr": "ቁሳቁሶች",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "larger",
+    "tr": "ይበልጥ ትልቅ",
+    "check": "WordNet: a back-translation shares a meaning with the English word",
+    "pattern": null
+   },
+   {
+    "en": "pour",
+    "tr": "ማፍሰስ",
+    "check": "LaBSE 0.917 >= calibrated threshold 0.787",
+    "pattern": null
+   },
+   {
+    "en": "climate",
+    "tr": "የአየር ንብረት",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Plants and photosynthesis",
+    "tr": "ተክሎች እና ፎቶሲንተሲስ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Whatever you do to one side, do to the other.",
+    "tr": "በአንድ ወገን ላይ የምታደርገውን ሁሉ በሌላውም ላይ አድርግ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "You should scrub your hands for at least _____ seconds.",
+    "tr": "እጅህን ቢያንስ ለ_____ ሰከንድ መፈተግ አለብህ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A library is a place for books.",
+    "tr": "ቤተ መጻሕፍት የመጻሕፍት ቦታ ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Exposure is controlled by three settings: aperture, shutter speed and sensor sensitivity (ISO).",
+    "tr": "የብርሃን መጋለጥ በሦስት ማስተካከያዎች ይወሰናል፦ የሌንስ ክፍተት፣ የመዝጊያ ፍጥነት እና የዳሳሽ ትብነት (ISO)።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Choosing leaders by voting.",
+    "tr": "በድምፅ መሪዎችን መምረጥ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Stocking density, feed conversion ratio and water quality (oxygen, ammonia, pH) determine the yield of a fish farm.",
+    "tr": "የዓሣ እርሻ ምርት የሚወሰነው በክምችት ጥግግት፣ በመኖ ልወጣ ጥምርታ እና በውሃ ጥራት (ኦክስጅን፣ አሞኒያ፣ pH) ነው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A museum shows objects of history or art.",
+    "tr": "ሙዚየም የታሪክ ወይም የጥበብ ዕቃዎችን ያሳያል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Food travels from farm to market to our plate.",
+    "tr": "ምግብ ከእርሻ ወደ ገበያ፣ ከዚያም ወደ ሳህናችን ይጓዛል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The right side of the heart pumps blood to the lungs to collect oxygen; the left side pumps oxygen-rich blood to the rest of the body.",
+    "tr": "የልብ ቀኝ ክፍል ኦክስጅን እንዲሰበስብ ደምን ወደ ሳንባዎች ይገፋል፤ ግራው ክፍል ደግሞ ኦክስጅን የበዛበትን ደም ወደ ቀሪው ሰውነት ይገፋል።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Families, schools and neighbourhoods are communities.",
+    "tr": "ቤተሰቦች፣ ትምህርት ቤቶች እና ሰፈሮች ማህበረሰቦች ናቸው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "To try something to see if it works.",
+    "tr": "አንድ ነገር እንደሚሠራ ለማየት መሞከር።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is fair?",
+    "tr": "ፍትሐዊ የሆነው ምንድን ነው?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is the larger share?",
+    "tr": "ትልቁ ድርሻ ስንት ነው?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Needles and cones.",
+    "tr": "መርፌ መሰል ቅጠሎችና ኮኖች።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Tell rules from laws.",
+    "tr": "ደንቦችን ከሕጎች ለይ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sound is a form of energy but not an energy source for homes.",
+    "tr": "ድምፅ የጉልበት ዓይነት ነው፤ ግን ለቤቶች የጉልበት ምንጭ አይደለም።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a steam-powered factory",
+    "tr": "በእንፋሎት ኃይል የሚሠራ ፋብሪካ",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Places are worth 4, 2, 1.",
+    "tr": "ቦታዎች 4, 2, 1 ዋጋ አላቸው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Multiply first: 2 + 3 × 4 = 2 + 12 = 14.",
+    "tr": "መጀመሪያ አባዛ፦ 2 + 3 × 4 = 2 + 12 = 14።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Rules: log(ab) = log a + log b, log(a/b) = log a − log b, log(aⁿ) = n log a.",
+    "tr": "ደንቦች፦ log(ab) = log a + log b፣ log(a/b) = log a − log b፣ log(aⁿ) = n log a።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "From (1, 2) to (3, 8): gradient = (8 − 2) / (3 − 1) = 6 / 2 = 3.",
+    "tr": "ከ(1, 2) እስከ (3, 8)፦ ተዳፋት = (8 − 2) / (3 − 1) = 6 / 2 = 3።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A tiny negatively charged particle around the nucleus.",
+    "tr": "በኒውክሊየስ ዙሪያ ያለ አሉታዊ ቻርጅ ያለው ጥቃቅን ቅንጣት።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A shape used as a guide for cutting.",
+    "tr": "ለመቁረጥ እንደ መመሪያ ጥቅም ላይ የሚውል ቅርጽ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Vectors",
+    "tr": "ቬክተሮች",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Harmful bacteria on food can cause food poisoning.",
+    "tr": "በምግብ ላይ ያሉ ጎጂ ባክቴሪያዎች የምግብ መመረዝ ሊያስከትሉ ይችላሉ።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Two-factor authentication adds a second check, such as a code on your phone, so a stolen password alone is not enough to enter an account.",
+    "tr": "ባለ ሁለት ደረጃ ማረጋገጫ እንደ ስልክህ ላይ የሚመጣ ኮድ ያለ ሁለተኛ ፍተሻ ይጨምራል፤ ስለዚህ የተሰረቀ የይለፍ ቃል ብቻውን ወደ መለያ ለመግባት በቂ አይሆንም።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A quadratic equation has an x² term, like x² − 5x + 6 = 0.",
+    "tr": "ኳድራቲክ እኩልታ x² ክፍል አለው፤ ለምሳሌ x² − 5x + 6 = 0።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Most cars have internal combustion engines, which burn fuel inside cylinders.",
+    "tr": "አብዛኛዎቹ መኪኖች በሲሊንደሮች ውስጥ ነዳጅ የሚያቃጥሉ የውስጥ ማቃጠል ሞተሮች አሏቸው።",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Opposite and adjacent depend on which angle you are using.",
+    "tr": "ተቃራኒና አጠገብ ጎኖች በየትኛው ማዕዘን እንደምትጠቀም ይወሰናሉ።",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "It condenses into droplets that form clouds.",
+    "tr": "ጤዛ ሆኖ ደመና የሚሠሩ ጠብታዎች ይሆናል።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.332, bi 0.0058); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "horizon line",
+    "tr": "የአድማስ መስመር",
+    "check": "deterministic checks pass; round trip logged (chrF 0.255, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the perimeter of a rectangle.",
+    "tr": "የአራት ማዕዘንን ዙሪያ ፈልግ።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.226, bi 0.0869); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "When the long hand points to 12, it is exactly o'clock.",
+    "tr": "ረጅሙ አመልካች 12ን ሲያመለክት ሰዓቱ ሙሉ ሰዓት ላይ ነው።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.329, bi 0.1129); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "timber",
+    "tr": "ጣውላ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.078, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Division facts",
+    "tr": "የማካፈል እውነታዎች",
+    "check": "deterministic checks pass; round trip logged (chrF 0.297, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A power is repeated multiplication; a square root undoes a square.",
+    "tr": "ኃይል ተደጋጋሚ ማባዛት ነው፤ ካሬ ሥር ካሬን ይቀለብሳል።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.518, bi 0.085); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Torque is turning force: force multiplied by the distance from the pivot, which is why a longer spanner turns a tight nut more easily.",
+    "tr": "ቶርክ የማዞር ኃይል ነው፦ ኃይል ከምሰሶው ባለው ርቀት ሲባዛ ማለት ነው፤ ለዚህም ነው ረጅም ስፓነር የጠበቀ ሴት ብሎንን በቀላሉ የሚያዞረው።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.529, bi 0.0008); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "How much dried product leaves?",
+    "tr": "ምን ያህል የደረቀ ምርት ይወጣል?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.446, bi 0.4534); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A tool used for turning nuts and bolts is a spanner.",
+    "tr": "ብሎኖችንና ዳዶዎችን ለማጥበቅና ለማላላት የሚያገለግል መሣሪያ መፍቻ ነው።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.317, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the radius of convergence with the ratio test.",
+    "tr": "የመጠጋት ራዲየስን በሬሾ ፈተና ፈልግ።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.439, bi 0.0212); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "How many more Pears than Apples?",
+    "tr": "ፒር ከፖም በስንት ይበልጣል?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.551, bi 0.1523); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "staff",
+    "tr": "የኖታ መጻፊያ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.031, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "file",
+    "tr": "ሞረድ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.104, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Reflect: 'You sound disappointed.",
+    "tr": "የተሰማውን መልሰህ ግለጽ፦ 'ቅር የተሰኘህ ትመስላለህ።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.256, bi 0.0008); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In a liquid they slide past each other.",
+    "tr": "በፈሳሽ ውስጥ እርስ በርሳቸው እየተንሸራተቱ ይተላለፋሉ።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.252, bi 0.0306); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "How many more Grapes than Apples?",
+    "tr": "ወይን ከፖም በስንት ይበልጣል?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.529, bi 0.0127); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A bar chart shows amounts as bars.",
+    "tr": "የአሞሌ ገበታ መጠኖችን በአሞሌዎች ያሳያል።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.6, bi 0.0496); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "friction",
+    "tr": "ሰበቃ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.095, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Ask an adult which vaccines you had as a child and what they protect against.",
+    "tr": "በልጅነትህ የትኞቹን ክትባቶች እንደወሰድክና ከምን እንደሚከላከሉ አዋቂ ሰው ጠይቅ።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.592, bi 0.004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Integration is the reverse process of differentiation.",
+    "tr": "ኢንቲግሬሽን የተዋጽኦ አወሳሰድ ተገላቢጦሽ ሂደት ነው።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.529, bi 0.0117); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "herb",
+    "tr": "ቅመማ ቅጠል",
+    "check": "deterministic checks pass; round trip logged (chrF 0.107, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Johannes Gutenberg developed a printing press with movable type in Europe.",
+    "tr": "ዮሐንስ ጉተንበርግ በአውሮፓ ተንቀሳቃሽ ፊደሎች ያሉት ማተሚያ መሣሪያ አዘጋጀ።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.427, bi 0.0112); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "When it melts it flows.",
+    "tr": "ሲቀልጥ ይፈሳል።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.321, bi 0.0184); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Draw a food chain from your local area, starting with a plant.",
+    "tr": "ከአካባቢህ የምግብ ሰንሰለት ሣል፤ በአንድ ተክል ጀምር።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.264, bi 0.0057); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The periodic table lists the elements.",
+    "tr": "የንጥረ ነገሮች ሰንጠረዥ ንጥረ ነገሮችን ይዘረዝራል።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.439, bi 0.0183); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "To change to a bigger unit, divide.",
+    "tr": "ወደ ትልቅ አሃድ ለመቀየር አካፍል።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.342, bi 0.0061); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Fold one corner across to the opposite edge.",
+    "tr": "አንዱን ማዕዘን አጥፈህ ወደ ተቃራኒው ጠርዝ አድርስ።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.458, bi 0.6851); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Use the dot product to test for perpendicular vectors.",
+    "tr": "ቬክተሮች ቀጤ ነክ መሆናቸውን ለመፈተሽ የስካላር ብዜትን ተጠቀም።",
+    "check": "deterministic checks pass; round trip logged (chrF 0.294, bi 0.0006); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "income minus expenses equals profit",
+    "tr": "ገቢ ሲቀነስ ወጪ ትርፍ ይሆናል",
+    "check": "deterministic checks pass; round trip logged (chrF 0.492, bi 0.1946); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

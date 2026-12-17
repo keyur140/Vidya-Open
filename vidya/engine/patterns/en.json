@@ -1,0 +1,317 @@
+{
+ "about": "D61 sentence patterns (language-neutral list). Slots: N* = a number, fraction or ratio; F* = a maths expression (copied exactly, never translated). Order matters: the first full match wins, so specific patterns come before general ones.",
+ "author": {
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "patterns": [
+  {
+   "id": "bag",
+   "en": "A bag has {N1} red and {N2} blue balls."
+  },
+  {
+   "id": "disease",
+   "en": "A disease affects {N1} of people."
+  },
+  {
+   "id": "rect",
+   "en": "A rectangle is {N1} cm long and {N2} cm wide."
+  },
+  {
+   "id": "rt_hyp_ang",
+   "en": "A right triangle has hypotenuse {N1} and angle {N2}°."
+  },
+  {
+   "id": "rt_hyp_side",
+   "en": "A right-angled triangle has hypotenuse {N1} and one side {N2}."
+  },
+  {
+   "id": "rt_short",
+   "en": "A right-angled triangle has shorter sides {N1} and {N2}."
+  },
+  {
+   "id": "test",
+   "en": "A test detects it in {N1} of sick people and wrongly says positive for {N2} of healthy people."
+  },
+  {
+   "id": "trial",
+   "en": "A trial succeeds with probability {N1}."
+  },
+  {
+   "id": "tri_angles",
+   "en": "A triangle has angles {N1}° and {N2}°."
+  },
+  {
+   "id": "chain",
+   "en": "A two-state chain moves from A to B with probability {N1} and from B to A with probability {N2}."
+  },
+  {
+   "id": "integral",
+   "en": "Evaluate the integral of {F1} dx from {N1} to {N2}."
+  },
+  {
+   "id": "find_when",
+   "en": "Find {F1} when x = {N1}."
+  },
+  {
+   "id": "term_seq",
+   "en": "Find term number {N1} of the sequence {F1}"
+  },
+  {
+   "id": "hcf",
+   "en": "Find the HCF of {N1} and {N2}."
+  },
+  {
+   "id": "lcm",
+   "en": "Find the LCM of {N1} and {N2}."
+  },
+  {
+   "id": "circ_area",
+   "en": "Find the area of a circle of radius {N1}, to {N2} decimal place."
+  },
+  {
+   "id": "circ_circ",
+   "en": "Find the circumference of a circle of radius {N1}, to {N2} decimal place."
+  },
+  {
+   "id": "taylor",
+   "en": "Find the coefficient of {F1} in the Taylor series of {F2} about {N1}."
+  },
+  {
+   "id": "det",
+   "en": "Find the determinant of {F1}."
+  },
+  {
+   "id": "dot",
+   "en": "Find the dot product of {F1} and {F2}."
+  },
+  {
+   "id": "gradient",
+   "en": "Find the gradient of the line through {F1} and {F2}."
+  },
+  {
+   "id": "imag",
+   "en": "Find the imaginary part of {F1}."
+  },
+  {
+   "id": "real",
+   "en": "Find the real part of {F1}."
+  },
+  {
+   "id": "eigen",
+   "en": "Find the largest eigenvalue of {F1}."
+  },
+  {
+   "id": "lsq",
+   "en": "Find the least-squares slope b for the points {F1}."
+  },
+  {
+   "id": "limit",
+   "en": "Find the limit as x → {N1} of {F1}."
+  },
+  {
+   "id": "magnitude",
+   "en": "Find the magnitude of the vector {F1}."
+  },
+  {
+   "id": "mean",
+   "en": "Find the mean of {F1}."
+  },
+  {
+   "id": "median",
+   "en": "Find the median of {F1}."
+  },
+  {
+   "id": "popvar",
+   "en": "Find the population variance of {F1}."
+  },
+  {
+   "id": "radconv",
+   "en": "Find the radius of convergence of the series {F1} (n from {N1} to ∞)."
+  },
+  {
+   "id": "range",
+   "en": "Find the range of {F1}."
+  },
+  {
+   "id": "adj_side",
+   "en": "Find the side adjacent to the angle, to {N1} d.p."
+  },
+  {
+   "id": "opp_side",
+   "en": "Find the side opposite the angle, to {N1} d.p."
+  },
+  {
+   "id": "geo_sum",
+   "en": "Find the sum of the first {N1} terms of the geometric series with first term {N2} and ratio {N3}."
+  },
+  {
+   "id": "geo_inf",
+   "en": "Find the sum to infinity of the geometric series with first term {N1} and ratio {N2}."
+  },
+  {
+   "id": "char_root",
+   "en": "For {F1}, find the larger root of the characteristic equation."
+  },
+  {
+   "id": "cm_in_m",
+   "en": "How many centimetres are in {N1} m?"
+  },
+  {
+   "id": "g_in_kg",
+   "en": "How many grams are in {N1} kg?"
+  },
+  {
+   "id": "m_in_km",
+   "en": "How many metres are in {N1} km?"
+  },
+  {
+   "id": "ml_in_l",
+   "en": "How many millilitres are in {N1} litres?"
+  },
+  {
+   "id": "ones_in",
+   "en": "How many ones are in {N1}?"
+  },
+  {
+   "id": "tens_in",
+   "en": "How many tens are in {N1}?"
+  },
+  {
+   "id": "arrange",
+   "en": "How many ways can you arrange {N1} of {N2} different items in a row?"
+  },
+  {
+   "id": "choose",
+   "en": "How many ways can you choose {N1} items from {N2} if order does not matter?"
+  },
+  {
+   "id": "trials_p",
+   "en": "In {N1} independent trials, what is {F1}?"
+  },
+  {
+   "id": "one_is",
+   "en": "One is {N1}°."
+  },
+  {
+   "id": "share",
+   "en": "Share {N1} in the ratio {N2}."
+  },
+  {
+   "id": "simplify",
+   "en": "Simplify {F1} fully."
+  },
+  {
+   "id": "solve_x",
+   "en": "Solve {F1}. x = ?"
+  },
+  {
+   "id": "solve_sys",
+   "en": "Solve: {F1} and {F2}."
+  },
+  {
+   "id": "solve",
+   "en": "Solve {F1}."
+  },
+  {
+   "id": "smallest_pf",
+   "en": "What is the smallest prime factor of {N1}?"
+  },
+  {
+   "id": "percent_of",
+   "en": "What is {N1}% of {N2}?"
+  },
+  {
+   "id": "cm_to_m",
+   "en": "Write {N1} cm in metres."
+  },
+  {
+   "id": "as_decimal",
+   "en": "Write {F1} as a decimal."
+  },
+  {
+   "id": "log_base",
+   "en": "log base {N1} of {N2} = ?"
+  },
+  {
+   "id": "if_prime",
+   "en": "(If {N1} is prime, type {N2}.)"
+  },
+  {
+   "id": "write_like",
+   "en": "(write it like {F1})"
+  },
+  {
+   "id": "times_is",
+   "en": "Which number times {N1} is {N2}?"
+  },
+  {
+   "id": "count_on",
+   "en": "Start at {N1} and count on {N2}."
+  },
+  {
+   "id": "count_back",
+   "en": "Start at {N1} and count back {N2}."
+  },
+  {
+   "id": "tens_ones",
+   "en": "{N1} tens + {N2} ones = {N3}"
+  },
+  {
+   "id": "carry",
+   "en": "{F1}: write {N1}, carry {N2}."
+  },
+  {
+   "id": "so_eq",
+   "en": "So {F1}."
+  },
+  {
+   "id": "answer_n",
+   "en": "Answer {N1}."
+  },
+  {
+   "id": "start_with",
+   "en": "Start with {N1}."
+  },
+  {
+   "id": "remainder",
+   "en": "{N1} ÷ {N2} = {N3} remainder {N4}."
+  },
+  {
+   "id": "year_n",
+   "en": "year {N1}"
+  },
+  {
+   "id": "n_years",
+   "en": "{N1} years"
+  },
+  {
+   "id": "n_ce",
+   "en": "{N1} CE"
+  },
+  {
+   "id": "n_bce",
+   "en": "{N1} BCE"
+  },
+  {
+   "id": "adding_within",
+   "en": "Adding within {N1}"
+  },
+  {
+   "id": "counting_to",
+   "en": "Counting to {N1}"
+  },
+  {
+   "id": "n_degrees",
+   "en": "{N1} degrees"
+  },
+  {
+   "id": "n_seconds",
+   "en": "{N1} seconds"
+  },
+  {
+   "id": "find_math",
+   "en": "Find {F1}."
+  }
+ ]
+}

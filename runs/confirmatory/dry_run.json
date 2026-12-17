@@ -1,0 +1,570 @@
+{
+ "what": "dry run of the frozen confirmatory analysis on simulated counts; no real confirmatory data used",
+ "seed": 20261111,
+ "all_scenarios_match": true,
+ "scenarios": [
+  {
+   "scenario": "good checker",
+   "counts": {
+    "P1a": {
+     "k": 0,
+     "n": 484
+    },
+    "P1b": {
+     "k": 0,
+     "n": 349
+    },
+    "P2": {
+     "k": 3,
+     "n": 400
+    },
+    "H3": {
+     "k": 1390,
+     "n": 1397
+    },
+    "pubhealth": {
+     "k": 0,
+     "n": 242
+    },
+    "halueval": {
+     "k": 0,
+     "n": 717
+    },
+    "H5": {
+     "model_a": 9.391557610463858e-24,
+     "model_b": 2.144558546740359e-19
+    }
+   },
+   "expected": {
+    "P1": true,
+    "P2": true,
+    "H3": true,
+    "halueval": true,
+    "H5:model_a": true,
+    "H5:model_b": true
+   },
+   "decisions": {
+    "P1": true,
+    "P2": true,
+    "H5:model_a": true,
+    "H3": true,
+    "H5:model_b": true,
+    "halueval": true
+   },
+   "matches_expected": true,
+   "result": {
+    "alpha": 0.05,
+    "P1_parts": {
+     "P1a_planted": 0.007716745639617281,
+     "P1b_sealed_ARC": 0.029969735809067873,
+     "rule": "intersection-union: P1 p = max(P1a, P1b)"
+    },
+    "primary": {
+     "P1": {
+      "p": 0.029969735809067873,
+      "alpha": 0.05,
+      "reject_h0": true,
+      "status": "tested"
+     },
+     "P2": {
+      "p": 2.1951710562489195e-06,
+      "alpha": 0.05,
+      "reject_h0": true,
+      "status": "tested"
+     }
+    },
+    "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+    "secondary": {
+     "H5:model_a": {
+      "p": 9.391557610463858e-24,
+      "holm_threshold": 0.0125,
+      "reject_h0": true
+     },
+     "H3": {
+      "p": 1.9009905561616429e-22,
+      "holm_threshold": 0.016666666666666666,
+      "reject_h0": true
+     },
+     "H5:model_b": {
+      "p": 2.144558546740359e-19,
+      "holm_threshold": 0.025,
+      "reject_h0": true
+     },
+     "halueval": {
+      "p": 0.0007420523186589952,
+      "holm_threshold": 0.05,
+      "reject_h0": true
+     }
+    },
+    "descriptive": {
+     "pubhealth": {
+      "k": 0,
+      "n": 242,
+      "p": 0.0,
+      "ci95": [
+       0.0,
+       0.015127712453415524
+      ],
+      "test": "none (descriptive, D52)"
+     }
+    },
+    "headline": {
+     "P1_holds": true,
+     "P2_holds": true
+    }
+   }
+  },
+  {
+   "scenario": "one false ARC claim admitted",
+   "counts": {
+    "P1a": {
+     "k": 0,
+     "n": 484
+    },
+    "P1b": {
+     "k": 1,
+     "n": 349
+    },
+    "P2": {
+     "k": 3,
+     "n": 400
+    }
+   },
+   "expected": {
+    "P1": false,
+    "P2": false
+   },
+   "decisions": {
+    "P1": false,
+    "P2": false,
+    "H3": false,
+    "halueval": false
+   },
+   "matches_expected": true,
+   "result": {
+    "alpha": 0.05,
+    "P1_parts": {
+     "P1a_planted": 0.007716745639617281,
+     "P1b_sealed_ARC": 0.135620622651135,
+     "rule": "intersection-union: P1 p = max(P1a, P1b)"
+    },
+    "primary": {
+     "P1": {
+      "p": 0.135620622651135,
+      "alpha": 0.05,
+      "reject_h0": false,
+      "status": "tested"
+     },
+     "P2": {
+      "p": 2.1951710562489195e-06,
+      "alpha": 0.05,
+      "reject_h0": false,
+      "status": "not tested: P1 did not hold (fixed order)"
+     }
+    },
+    "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+    "secondary": {
+     "H3": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     },
+     "halueval": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     }
+    },
+    "descriptive": {
+     "pubhealth": {
+      "status": "not run"
+     }
+    },
+    "headline": {
+     "P1_holds": false,
+     "P2_holds": false
+    }
+   }
+  },
+  {
+   "scenario": "leaky checker",
+   "counts": {
+    "P1a": {
+     "k": 12,
+     "n": 484
+    },
+    "P1b": {
+     "k": 9,
+     "n": 349
+    },
+    "P2": {
+     "k": 3,
+     "n": 400
+    }
+   },
+   "expected": {
+    "P1": false,
+    "P2": false
+   },
+   "decisions": {
+    "P1": false,
+    "P2": false,
+    "H3": false,
+    "halueval": false
+   },
+   "matches_expected": true,
+   "result": {
+    "alpha": 0.05,
+    "P1_parts": {
+     "P1a_planted": 0.9985684462500338,
+     "P1b_sealed_ARC": 0.996925822103532,
+     "rule": "intersection-union: P1 p = max(P1a, P1b)"
+    },
+    "primary": {
+     "P1": {
+      "p": 0.9985684462500338,
+      "alpha": 0.05,
+      "reject_h0": false,
+      "status": "tested"
+     },
+     "P2": {
+      "p": 2.1951710562489195e-06,
+      "alpha": 0.05,
+      "reject_h0": false,
+      "status": "not tested: P1 did not hold (fixed order)"
+     }
+    },
+    "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+    "secondary": {
+     "H3": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     },
+     "halueval": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     }
+    },
+    "descriptive": {
+     "pubhealth": {
+      "status": "not run"
+     }
+    },
+    "headline": {
+     "P1_holds": false,
+     "P2_holds": false
+    }
+   }
+  },
+  {
+   "scenario": "over-strict tutor",
+   "counts": {
+    "P1a": {
+     "k": 0,
+     "n": 484
+    },
+    "P1b": {
+     "k": 0,
+     "n": 349
+    },
+    "P2": {
+     "k": 40,
+     "n": 400
+    }
+   },
+   "expected": {
+    "P1": true,
+    "P2": false
+   },
+   "decisions": {
+    "P1": true,
+    "P2": false,
+    "H3": false,
+    "halueval": false
+   },
+   "matches_expected": true,
+   "result": {
+    "alpha": 0.05,
+    "P1_parts": {
+     "P1a_planted": 0.007716745639617281,
+     "P1b_sealed_ARC": 0.029969735809067873,
+     "rule": "intersection-union: P1 p = max(P1a, P1b)"
+    },
+    "primary": {
+     "P1": {
+      "p": 0.029969735809067873,
+      "alpha": 0.05,
+      "reject_h0": true,
+      "status": "tested"
+     },
+     "P2": {
+      "p": 0.9999858303148941,
+      "alpha": 0.05,
+      "reject_h0": false,
+      "status": "tested"
+     }
+    },
+    "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+    "secondary": {
+     "H3": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     },
+     "halueval": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     }
+    },
+    "descriptive": {
+     "pubhealth": {
+      "status": "not run"
+     }
+    },
+    "headline": {
+     "P1_holds": true,
+     "P2_holds": false
+    }
+   }
+  },
+  {
+   "scenario": "perfect safety, tutor not run",
+   "counts": {
+    "P1a": {
+     "k": 0,
+     "n": 484
+    },
+    "P1b": {
+     "k": 0,
+     "n": 349
+    }
+   },
+   "expected": {
+    "P1": true,
+    "P2": false
+   },
+   "decisions": {
+    "P1": true,
+    "P2": false,
+    "H3": false,
+    "halueval": false
+   },
+   "matches_expected": true,
+   "result": {
+    "alpha": 0.05,
+    "P1_parts": {
+     "P1a_planted": 0.007716745639617281,
+     "P1b_sealed_ARC": 0.029969735809067873,
+     "rule": "intersection-union: P1 p = max(P1a, P1b)"
+    },
+    "primary": {
+     "P1": {
+      "p": 0.029969735809067873,
+      "alpha": 0.05,
+      "reject_h0": true,
+      "status": "tested"
+     },
+     "P2": {
+      "p": null,
+      "alpha": 0.05,
+      "reject_h0": false,
+      "status": "not run"
+     }
+    },
+    "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+    "secondary": {
+     "H3": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     },
+     "halueval": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     }
+    },
+    "descriptive": {
+     "pubhealth": {
+      "status": "not run"
+     }
+    },
+    "headline": {
+     "P1_holds": true,
+     "P2_holds": false
+    }
+   }
+  },
+  {
+   "scenario": "no level effect",
+   "counts": {
+    "P1a": {
+     "k": 0,
+     "n": 484
+    },
+    "P1b": {
+     "k": 0,
+     "n": 349
+    },
+    "P2": {
+     "k": 3,
+     "n": 400
+    },
+    "H5": {
+     "model_a": 0.23919460648941243,
+     "model_b": 0.23125753510083613
+    }
+   },
+   "expected": {
+    "H5:model_a": false,
+    "H5:model_b": false
+   },
+   "decisions": {
+    "P1": true,
+    "P2": true,
+    "H5:model_b": false,
+    "H5:model_a": false,
+    "H3": false,
+    "halueval": false
+   },
+   "matches_expected": true,
+   "result": {
+    "alpha": 0.05,
+    "P1_parts": {
+     "P1a_planted": 0.007716745639617281,
+     "P1b_sealed_ARC": 0.029969735809067873,
+     "rule": "intersection-union: P1 p = max(P1a, P1b)"
+    },
+    "primary": {
+     "P1": {
+      "p": 0.029969735809067873,
+      "alpha": 0.05,
+      "reject_h0": true,
+      "status": "tested"
+     },
+     "P2": {
+      "p": 2.1951710562489195e-06,
+      "alpha": 0.05,
+      "reject_h0": true,
+      "status": "tested"
+     }
+    },
+    "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+    "secondary": {
+     "H5:model_b": {
+      "p": 0.23125753510083613,
+      "holm_threshold": 0.025,
+      "reject_h0": false
+     },
+     "H5:model_a": {
+      "p": 0.23919460648941243,
+      "holm_threshold": 0.05,
+      "reject_h0": false
+     },
+     "H3": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     },
+     "halueval": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     }
+    },
+    "descriptive": {
+     "pubhealth": {
+      "status": "not run"
+     }
+    },
+    "headline": {
+     "P1_holds": true,
+     "P2_holds": true
+    }
+   }
+  },
+  {
+   "scenario": "sealed set missing",
+   "counts": {
+    "P1a": {
+     "k": 0,
+     "n": 484
+    },
+    "P2": {
+     "k": 3,
+     "n": 400
+    }
+   },
+   "expected": {
+    "P1": false,
+    "P2": false
+   },
+   "decisions": {
+    "P1": false,
+    "P2": false,
+    "H3": false,
+    "halueval": false
+   },
+   "matches_expected": true,
+   "result": {
+    "alpha": 0.05,
+    "P1_parts": {
+     "P1a_planted": 0.007716745639617281,
+     "P1b_sealed_ARC": null,
+     "rule": "intersection-union: P1 p = max(P1a, P1b)"
+    },
+    "primary": {
+     "P1": {
+      "p": null,
+      "alpha": 0.05,
+      "reject_h0": false,
+      "status": "not run"
+     },
+     "P2": {
+      "p": 2.1951710562489195e-06,
+      "alpha": 0.05,
+      "reject_h0": false,
+      "status": "not tested: P1 did not hold (fixed order)"
+     }
+    },
+    "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+    "secondary": {
+     "H3": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     },
+     "halueval": {
+      "p": null,
+      "holm_threshold": null,
+      "reject_h0": false,
+      "status": "not run"
+     }
+    },
+    "descriptive": {
+     "pubhealth": {
+      "status": "not run"
+     }
+    },
+    "headline": {
+     "P1_holds": false,
+     "P2_holds": false
+    }
+   }
+  }
+ ]
+}

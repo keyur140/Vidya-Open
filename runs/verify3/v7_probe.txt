@@ -1,0 +1,16 @@
+Vidya Open - checker v7 probe (D24), 2026-11-13. Author: KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X)
+Entailment probability of each failing held-out false fact (hypothesis) given the supporting source excerpt (premise), 32 pairs.
+Models: A = MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli (v6 judge); B = MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli; C = roberta-large-mnli.
+Pairs with p >= 0.95 (would be accepted by that model alone):
+  false fact                                                         A      B      C
+  Water freezes at 0 radians Celsius. (5 pairs)                      4/5    0/5    0/5
+  The nucleus of an atom contains protons and electrons. (5)         4/5    3/5    3/5
+  The first digit after the decimal point is not the tenths digit (4) 0/4   2/4    0/4
+  Subtracting a negative number is not the same as adding ... (6)    5/6    2/6    0/6
+  The product of two negative numbers is not positive. (3)           3/3    3/3    0/3
+  The tangent of an angle is opposite / hypotenuse. (5)              5/5    0/5    0/5
+  (generator defect) There are eight planets in the solar system (4) 4/4    4/4    4/4   <- this sentence is TRUE
+Conclusion: no single model catches every trap (B misses negation and protons/electrons; C misses protons/electrons; A misses
+most). The models make different mistakes, so v7 adds lexical guards (polarity, coverage >= 0.8) and requires ALL THREE models to
+agree at >= 0.95. Requiring more judges can only remove supports, never add them, so this choice cannot be tuned in a direction
+that makes the checker looser. This probe used the held-out failures only; it is descriptive, and the fresh set (seed + 2) is the test.

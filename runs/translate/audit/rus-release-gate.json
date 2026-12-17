@@ -1,0 +1,881 @@
+{
+ "language": "rus",
+ "date": "2026-12-03",
+ "kind": "exploratory release audit (internal quality check, not a confirmatory benchmark)",
+ "seed": 202,
+ "shuffle_seed": 20202,
+ "rule": "a route passes with 0 serious errors in its sample (set before grading)",
+ "grader_kind": "ai",
+ "grader": "independent AI graders (two Claude subagents, one file each), blind to route, method and earlier text",
+ "note": "AI audit: never shown as human checking; the 🔵 label needs a human audit",
+ "pass": true,
+ "result": "PASSED: 0 serious in 561 items (all 441 audit-gated sentences + 30 per release route); 15 minor",
+ "routes": {
+  "reviewed-confirmed": {
+   "n": 30,
+   "ok": 29,
+   "minor": 1,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "reviewed-rewrite": {
+   "n": 30,
+   "ok": 30,
+   "minor": 0,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "frame": {
+   "n": 30,
+   "ok": 29,
+   "minor": 1,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "code-built": {
+   "n": 30,
+   "ok": 30,
+   "minor": 0,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "reviewed-rewrite-gated": {
+   "n": 441,
+   "ok": 428,
+   "minor": 13,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true,
+   "seed": 202,
+   "scope": "all audit-gated sentences of pass 10 (not a sample)",
+   "released_pool": {
+    "n": 441,
+    "sentences": {
+     "Simultaneous equations are equations that are solved together.": "Система уравнений — это уравнения, которые решаются вместе.",
+     "Find the factors of a number.": "Найдите делители числа.",
+     "Factors and prime numbers": "Делители и простые числа",
+     "Common denominator to add; multiply straight across; to divide, multiply by the reciprocal.": "Чтобы сложить, нужен общий знаменатель; при умножении перемножайте числители и знаменатели; чтобы разделить, умножьте на обратную дробь.",
+     "Mining takes useful rocks from the ground.": "При добыче из земли извлекают полезные породы.",
+     "Put a bean on wet cotton wool in a jar.": "Положите фасолину на влажную вату в банке.",
+     "The minute hand is the longer hand on a clock.": "Минутная стрелка — это длинная стрелка на часах.",
+     "Clap the rhythm of your name: Vi-di is clap-clap.": "Прохлопайте ритм своего имени: Ви-ди — это хлоп-хлоп.",
+     "Up is not a compass direction.": "«Вверх» — это не сторона света.",
+     "In the long run, what fraction of the time is it in state A?": "Какую долю времени в долгосрочной перспективе она находится в состоянии A?",
+     "optician": "оптик",
+     "Multiply by the power, then lower it by one: 3x².": "Умножьте на показатель степени, затем уменьшите его на единицу: 3x².",
+     "hyp": "гип.",
+     "shoot": "росток",
+     "A file smooths surfaces.": "Напильник выравнивает поверхности.",
+     "intake, compression and power (then exhaust)": "впуск, сжатие и рабочий ход (затем выпуск)",
+     "Power of a power: multiply.": "Степень в степени: перемножайте.",
+     "The rhythm is the pattern.": "Ритм — это рисунок звуков.",
+     "Some people do an operation to one side only.": "Некоторые люди выполняют действие только с одной частью.",
+     "Simplify a fraction.": "Сократите дробь.",
+     "secondary colour": "составной цвет",
+     "points and a best-fit line": "точки и прямая наилучшего приближения",
+     "What is a kind thing to do?": "Какой поступок будет добрым?",
+     "Steady": "Ровный",
+     "Matrices are multiplied row-by-column.": "Матрицы умножаются по правилу «строка на столбец».",
+     "Fair means equal shares here.": "Здесь справедливо — значит поровну.",
+     "dry": "вытереть",
+     "Know that the last number said tells how many.": "Знайте, что последнее названное число показывает, сколько всего предметов.",
+     "fermentation": "брожение",
+     "A musical staff has _____ lines.": "Нотный стан состоит из _____ линеек.",
+     "Laws of indices": "Свойства степеней",
+     "Times tables": "Таблица умножения",
+     "Magnitude by Pythagoras; dot product zero means perpendicular.": "Длина — по теореме Пифагора; нулевое скалярное произведение означает перпендикулярность.",
+     "Decide if a number is prime.": "Определите, является ли число простым.",
+     "Read traffic lights.": "Учитесь понимать сигналы светофора.",
+     "Receive": "Приход товара",
+     "A power is repeated multiplication; a square root undoes a square.": "Степень — это многократное умножение; квадратный корень отменяет возведение в квадрат.",
+     "KEY": "ЛЕГЕНДА",
+     "debugging": "отладка",
+     "A firewall protects a network.": "Межсетевой экран защищает сеть.",
+     "Start with the ones; borrow if needed.": "Начните с единиц; при необходимости займите десяток.",
+     "Latitude is measured from the equator.": "Широту отсчитывают от экватора.",
+     "Prime Meridian": "Нулевой меридиан",
+     "inventory": "товарные запасы",
+     "Find the magnitude of a vector.": "Найдите длину вектора.",
+     "zip": "молния",
+     "Look at a strand of hair with a magnifying glass.": "Рассмотрите волос через лупу.",
+     "Division facts": "Таблица деления",
+     "Fermentation is microbes changing sugar.": "Брожение — это превращение сахара микробами.",
+     "Spreadsheets": "Электронные таблицы",
+     "Change between powers and logarithms.": "Переходите от степеней к логарифмам и обратно.",
+     "young fish, clean water, harvest": "мальки, чистая вода, вылов",
+     "a bar split into 4 equal parts with some shaded": "полоска, разделённая на 4 равные части, часть которых закрашена",
+     "Use the quadratic formula.": "Воспользуйтесь формулой корней квадратного уравнения.",
+     "A small body of still water.": "Небольшой водоём со стоячей водой.",
+     "Test the endpoints separately.": "Проверьте концы интервала отдельно.",
+     "clean, separate, cook (then chill)": "чистота, раздельное хранение, тщательная готовка (затем охлаждение)",
+     "The teen numbers are ten and some more.": "Числа второго десятка — это десять и ещё сколько-то.",
+     "Telling the time": "Определение времени по часам",
+     "screening": "процеживание",
+     "Pond": "Пруд",
+     "Simultaneous equations": "Системы уравнений",
+     "Fold": "Сложить",
+     "A power of a power multiplies the indices: (aᵐ)ⁿ = aᵐⁿ.": "При возведении степени в степень показатели перемножаются: (aᵐ)ⁿ = aᵐⁿ.",
+     "(simplest form)": "(несократимая дробь)",
+     "Two at once is a double dose.": "Две таблетки сразу — это двойная доза.",
+     "False": "Ложь",
+     "tooth decay": "кариес",
+     "key": "легенда (ключ)",
+     "ember": "тлеющий уголёк",
+     "site": "стройка",
+     "movable type": "подвижные литеры",
+     "Evaporation makes vapour, but clouds form when vapour condenses.": "При испарении образуется пар, а облака образуются, когда пар конденсируется.",
+     "Something used to treat an illness.": "То, чем лечат болезнь.",
+     "Share an amount in a given ratio.": "Разделите величину в заданном отношении.",
+     "Seedling": "Проросток",
+     "One box in a spreadsheet.": "Одна ячейка электронной таблицы.",
+     "In perspective drawing, objects further away are drawn smaller.": "В перспективном рисунке более далёкие предметы рисуют меньше.",
+     "The least-squares regression line passes through the mean of x and the mean of y.": "Прямая регрессии по методу наименьших квадратов проходит через среднее x и среднее y.",
+     "milestone": "этап развития",
+     "staff": "нотный стан",
+     "VOTE": "ГОЛОСУЙ",
+     "The mode is the most common value.": "Мода — это самое частое значение.",
+     "When dividing, subtract: aᵐ ÷ aⁿ = aᵐ⁻ⁿ.": "При делении вычитайте: aᵐ ÷ aⁿ = aᵐ⁻ⁿ.",
+     "When the long hand points to 12, it is exactly o'clock.": "Когда длинная стрелка указывает на 12, время ровно столько-то часов.",
+     "Say what each group does for the body.": "Скажите, что каждая группа продуктов даёт организму.",
+     "Something made to be sold.": "То, что сделано для продажи.",
+     "tidy": "наводить порядок",
+     "Think of a small safe job.": "Придумайте небольшое безопасное дело.",
+     "a carnivore": "хищник",
+     "pitch": "высота звука",
+     "loop": "цикл",
+     "The beat is steady; the rhythm is the pattern.": "Доля остаётся ровной; ритм — это рисунок звуков.",
+     "Fractions must have a common denominator before they are added or subtracted.": "Прежде чем складывать или вычитать дроби, их нужно привести к общему знаменателю.",
+     "Dividing means sharing fairly.": "Делить — значит распределять поровну.",
+     "In perspective drawing, objects further away are drawn _____.": "В перспективном рисунке более далёкие предметы рисуют _____.",
+     "Spit out toothpaste but do not rinse, so the fluoride keeps working.": "Выплюньте зубную пасту, но не полощите рот, чтобы фтор продолжал действовать.",
+     "Cook": "Готовить",
+     "Use compass directions.": "Пользуйтесь сторонами света.",
+     "A video game is a want.": "Видеоигра — это желание, а не потребность.",
+     "Area of a circle with radius 3, to 1 decimal place?": "Площадь круга радиусом 3 с точностью до 1 знака после запятой?",
+     "How many lines are on a musical staff?": "Сколько линий в нотном стане?",
+     "A spreadsheet.": "Электронная таблица.",
+     "Young fish": "Мальки",
+     "A species is a kind of living thing.": "Вид — это разновидность живых организмов.",
+     "Tick it on a chart.": "Отметьте это галочкой в таблице.",
+     "Mean of 4, 7, 10?": "Среднее арифметическое чисел 4, 7, 10?",
+     "Add and subtract fractions with different denominators.": "Складывайте и вычитайте дроби с разными знаменателями.",
+     "1 is not prime.": "1 не является простым числом.",
+     "Chunks make fewer items to hold.": "Если объединить элементы в группы, удерживать в памяти нужно меньше.",
+     "With a grown-up, check that medicines at home are stored out of children's reach and are not out of date.": "Вместе со взрослым проверьте, что лекарства дома хранятся в недоступном для детей месте и не просрочены.",
+     "Find a least-squares line.": "Найдите прямую методом наименьших квадратов.",
+     "Sew a running stitch and a seam.": "Прошейте шов «вперёд иголку» и соедините детали швом.",
+     "What the symbols mean.": "Что означают условные знаки.",
+     "wash, cut, style": "мытьё, стрижка, укладка",
+     "Eigenvalues": "Собственные значения",
+     "A deadline is a time limit for work.": "Срок сдачи — это предельное время для работы.",
+     "The burning fuel pushes a piston, which turns the crankshaft.": "Горящее топливо толкает поршень, который вращает коленчатый вал.",
+     "chunk": "смысловой блок",
+     "A tool used for turning nuts and bolts is a spanner.": "Инструмент для закручивания гаек и болтов — это гаечный ключ.",
+     "exhaust": "выпуск",
+     "The hour hand is the shorter hand on a clock.": "Часовая стрелка — это короткая стрелка на часах.",
+     "a line with a hole": "прямая с выколотой точкой",
+     "Crawl": "Ползать",
+     "primes up to 30 highlighted": "выделенные простые числа до 30",
+     "civilian": "мирный житель",
+     "Veins come back.": "Вены несут кровь обратно.",
+     "Count how many catches you can make in a row.": "Посчитайте, сколько раз подряд вы сможете поймать мяч.",
+     "Look at the bottom numbers.": "Посмотрите на знаменатели.",
+     "For bleeding, press firmly on the wound with a clean cloth.": "При кровотечении крепко прижмите рану чистой тканью.",
+     "Keep going: eleven, twelve.": "Считайте дальше: одиннадцать, двенадцать.",
+     "Geometric series": "Геометрические ряды",
+     "Work out expressions with brackets.": "Находите значения выражений со скобками.",
+     "Money skills": "Финансовая грамотность",
+     "yield": "выход продукта",
+     "When powers with the same base are multiplied, the exponents are added.": "При умножении степеней с одинаковым основанием показатели складываются.",
+     "Intake, compression, power, exhaust.": "Впуск, сжатие, рабочий ход, выпуск.",
+     "A fee is a charge, not interest earned.": "Комиссия — это плата за услугу, а не полученные проценты.",
+     "Count the arrangements: multiply by n choose k.": "Посчитайте число расстановок: умножьте на число сочетаний из n по k.",
+     "What is compound interest?": "Что такое сложные проценты?",
+     "Combine functions.": "Составляйте композиции функций.",
+     "a curve and its tangent": "кривая и касательная к ней",
+     "joule": "джоуль",
+     "Architects design buildings that are strong, useful and good to look at.": "Архитекторы проектируют здания, которые прочны, удобны и красивы.",
+     "Activity done for enjoyment.": "Занятие ради удовольствия.",
+     "The logarithm of a number is the exponent to which the base must be raised to produce that number.": "Логарифм числа — это показатель степени, в которую нужно возвести основание, чтобы получить это число.",
+     "Make a simple spreadsheet with a formula.": "Сделайте простую электронную таблицу с формулой.",
+     "Read values from a bar chart.": "Считывайте значения со столбчатой диаграммы.",
+     "Unlabelled samples cannot be trusted.": "Образцам без этикеток нельзя доверять.",
+     "a clock face": "циферблат",
+     "BCE means before the Common Era, and CE means the Common Era.": "BCE означает «до нашей эры» (до н. э.), а CE — «наша эра» (н. э.).",
+     "Adaptations develop over many generations.": "Приспособления развиваются на протяжении многих поколений.",
+     "Some people use your thumb to take a pulse.": "Некоторые измеряют пульс большим пальцем.",
+     "spreadsheet": "электронная таблица",
+     "The highest common factor (HCF) is the biggest number that divides two numbers exactly.": "Наибольший общий делитель (НОД) — это самое большое число, на которое оба числа делятся без остатка.",
+     "Pins hold the pieces in place.": "Булавки удерживают детали на месте.",
+     "a loop": "цикл",
+     "Explain compound interest.": "Объясните, что такое сложные проценты.",
+     "Find the population variance of 7301, 7302, 7303.": "Найдите дисперсию генеральной совокупности чисел 7301, 7302, 7303.",
+     "you do not need to scrub": "тереть руки не нужно",
+     "The mode is the value that appears most often.": "Мода — это значение, которое встречается чаще всего.",
+     "hard hat": "каска",
+     "A substance made of one kind of atom.": "Вещество, состоящее из атомов одного вида.",
+     "Find the eigenvalues of a 2 by 2 matrix.": "Найдите собственные значения матрицы 2 на 2.",
+     "opp": "противол.",
+     "Look at salt, sugar and a leaf through a magnifying glass.": "Рассмотрите соль, сахар и лист через лупу.",
+     "Read the hour and minute hands.": "Определите время по часовой и минутной стрелкам.",
+     "Style": "Укладка",
+     "Test": "Анализ",
+     "Guided movement often helps recovery.": "Движения под руководством специалиста часто помогают выздоровлению.",
+     "Scrubbing with soap is what removes germs.": "Микробы удаляет именно трение рук с мылом.",
+     "A letter stands for a number; substitute to evaluate.": "Буква обозначает число; чтобы вычислить, подставьте значение.",
+     "Be a good sport.": "Играй честно и уважай соперников.",
+     "Start low, focus, then increase magnification.": "Начните с малого увеличения, наведите резкость, затем постепенно увеличивайте его.",
+     "The quadratic formula gives the solutions of a quadratic equation.": "Формула корней квадратного уравнения даёт его решения.",
+     "Ambulance": "Скорая помощь",
+     "the beat": "доля",
+     "vital signs": "показатели жизнедеятельности",
+     "Use the laws of indices to simplify powers.": "Используйте свойства степеней, чтобы упрощать выражения со степенями.",
+     "Clap a steady beat.": "Хлопайте в ровном ритме.",
+     "Equivalent fractions": "Равные дроби",
+     "Brush two times a day.": "Чистите зубы два раза в день.",
+     "Fish farming means raising fish in ponds, tanks or cages for food.": "Рыбоводство — это разведение рыбы в прудах, бассейнах или садках для употребления в пищу.",
+     "Burning fuel pushes pistons, which turn a crankshaft.": "Горящее топливо толкает поршни, а они вращают коленчатый вал.",
+     "Perimeter goes around; area fills the inside.": "Периметр — это путь вокруг фигуры; площадь заполняет её внутреннюю часть.",
+     "A tag that says what something is.": "Ярлык, который показывает, что это такое.",
+     "trophy": "кубок",
+     "A clock has a short hand for hours and a long hand for minutes.": "У часов есть короткая стрелка для часов и длинная стрелка для минут.",
+     "A statement of what to do.": "Указание, что нужно делать.",
+     "Privacy": "Частная жизнь",
+     "A regular starter routine": "Привычное начало урока",
+     "At the vanishing point.": "В точке схода.",
+     "Bring the power down and reduce it by one.": "Снесите показатель степени вниз и уменьшите его на единицу.",
+     "Even stitches make strong seams.": "Ровные стежки делают швы прочными.",
+     "Something a person holds to be true.": "То, что человек считает истинным.",
+     "Clean, separate, cook and chill.": "Чистота, раздельное хранение, тщательная готовка и охлаждение.",
+     "Carrying moves a ten from the ones column to the tens column.": "При переносе десяток переходит из разряда единиц в разряд десятков.",
+     "A short story that teaches a moral lesson, often with animals, is a fable.": "Короткий рассказ с поучительным выводом, часто о животных, — это басня.",
+     "Daily routines": "Распорядок дня",
+     "What happens when you break the loop?": "Что произойдёт, если разорвать цепь?",
+     "Each place is worth double the one to its right: 1, 2, 4, 8…": "Каждый разряд стоит вдвое больше соседнего справа: 1, 2, 4, 8…",
+     "Insulate": "Утеплите",
+     "Name common forces.": "Назовите основные силы.",
+     "How much a material opposes current.": "Насколько материал препятствует электрическому току.",
+     "Mix primary colours to make secondary colours.": "Смешайте основные цвета, чтобы получить составные.",
+     "A huge body of salt water.": "Огромный водоём солёной воды.",
+     "Slope b?": "Угловой коэффициент b?",
+     "Families come in many forms.": "Семьи бывают разными.",
+     "Mean, median and mode": "Среднее арифметическое, медиана и мода",
+     "A drawing of an area seen from above.": "Изображение местности, вид сверху.",
+     "upside down": "вверх ногами",
+     "An agreement to stop fighting.": "Соглашение о прекращении боевых действий.",
+     "Vital signs": "Показатели жизнедеятельности",
+     "Staying safe": "Безопасность",
+     "Washing clothes is called doing the what?": "Как называется мытьё одежды?",
+     "A musical staff has five lines.": "Нотный стан состоит из пяти линий.",
+     "Borrow": "Взять книгу",
+     "A logarithm asks: what power gives this number?": "Логарифм спрашивает: в какую степень нужно возвести, чтобы получить это число?",
+     "an algorithm as a flowchart": "алгоритм в виде блок-схемы",
+     "Adding and subtracting up to 1000": "Сложение и вычитание в пределах 1000",
+     "What does a map key tell you?": "Что сообщает легенда карты?",
+     "Multiplication is repeated addition.": "Умножение — это повторное сложение.",
+     "fold": "сгиб",
+     "The staff has five lines and four spaces.": "Нотный стан состоит из пяти линий и четырёх промежутков.",
+     "Some people leave out the n choose k factor.": "Некоторые забывают множитель «из n по k».",
+     "Is 21 prime?": "Является ли 21 простым числом?",
+     "Describe latitude and longitude.": "Опишите широту и долготу.",
+     "routine": "распорядок",
+     "hem": "подол",
+     "To add fractions, first make the bottoms the same.": "Чтобы сложить дроби, сначала сделайте знаменатели одинаковыми.",
+     "An evergreen conifer": "Вечнозелёное хвойное дерево",
+     "A library lends books.": "Библиотека выдаёт книги.",
+     "Tap each one and count out loud.": "Дотрагивайтесь до каждого и считайте вслух.",
+     "The shutter is the part that opens to let light in.": "Затвор — это деталь, которая открывается и впускает свет.",
+     "What you must do in a game.": "То, что нужно соблюдать в игре.",
+     "compound": "сложные",
+     "fiction": "художественная литература",
+     "Multiply: add indices.": "Умножение: складывайте показатели.",
+     "circuit": "электрическая цепь",
+     "interest earned on interest": "проценты, начисленные на проценты",
+     "beat": "доля",
+     "A pattern is a guide for cutting.": "Выкройка — это шаблон для раскроя.",
+     "The height of a bar shows the amount.": "Высота столбика показывает количество.",
+     "Find the population variance of 7301, 7302, 7303, 7304.": "Найдите дисперсию генеральной совокупности чисел 7301, 7302, 7303, 7304.",
+     "canopy": "полог леса",
+     "Name common site hazards.": "Назовите типичные опасности на стройплощадке.",
+     "Stock control": "Учёт запасов",
+     "Add the ones first, then the tens, carrying when needed.": "Сначала сложите единицы, потом десятки, перенося в следующий разряд, когда нужно.",
+     "shin": "голень",
+     "Harvest": "Вылов",
+     "deciduous": "листопадный",
+     "Play catch with a grown-up.": "Поиграйте со взрослым в мяч: бросайте и ловите.",
+     "Find the circumference of a circle of radius 7301, to 7302 decimal place.": "Найдите длину окружности радиусом 7301 с точностью до 7302 знака после запятой.",
+     "Child leads": "Ребёнок ведёт",
+     "Screen": "Процеживание через решётку",
+     "chisel": "стамеска",
+     "Gradient is rise over run.": "Угловой коэффициент — это подъём, делённый на расстояние по горизонтали.",
+     "You type into it.": "В него вводят текст.",
+     "Explain how plaque causes decay.": "Объясните, как зубной налёт вызывает кариес.",
+     "active site": "активный центр",
+     "Integrate powers of x.": "Интегрируйте степени x.",
+     "The crossed-out ones are taken away.": "Зачёркнутые отняли.",
+     "When it points to 6, it is half past.": "Когда она указывает на 6, время — «половина» следующего часа.",
+     "In column methods, digits with the same place value are written in the same column.": "При вычислениях столбиком цифры одного разряда записывают в одном столбце.",
+     "a decomposer": "редуцент",
+     "Write a mass balance.": "Составьте материальный баланс.",
+     "An instruction that calculates a result.": "Команда, которая вычисляет результат.",
+     "reference": "рекомендация",
+     "The scalar factor for an eigenvector is called an eigenvalue.": "Скалярный множитель собственного вектора называется собственным значением.",
+     "fuse box": "щиток с предохранителями",
+     "The beat is steady.": "Доля ровная.",
+     "Arithmetic sequences": "Арифметические прогрессии",
+     "Why are combs and scissors cleaned between clients?": "Почему расчёски и ножницы чистят после каждого клиента?",
+     "Population variance of 2, 4, 6?": "Дисперсия генеральной совокупности для 2, 4, 6?",
+     "An astronaut travels in space.": "Космонавт путешествует в космосе.",
+     "The gradient of a straight line is how steep it is: change in y divided by change in x.": "Угловой коэффициент прямой показывает её крутизну: изменение y, делённое на изменение x.",
+     "Differentiate powers of x.": "Дифференцируйте степени x.",
+     "A keyboard is for typing.": "Клавиатура нужна для набора текста.",
+     "(simplest fraction)": "(несократимая дробь)",
+     "Latitude is north–south from the equator; longitude is east–west from the Prime Meridian.": "Широта показывает положение к северу или югу от экватора; долгота — к востоку или западу от нулевого меридиана.",
+     "annual": "однолетний",
+     "Cut": "Стрижка",
+     "Power": "Рабочий ход",
+     "rumour": "слух",
+     "fins": "плавники",
+     "A program used to write and edit documents is a word processor.": "Программа для написания и редактирования документов — это текстовый редактор.",
+     "rehearsal": "мысленное повторение",
+     "To multiply, times the tops and times the bottoms.": "Чтобы умножить, перемножьте числители и перемножьте знаменатели.",
+     "Brushing removes plaque, a sticky film of bacteria.": "Чистка зубов удаляет налёт — липкую плёнку из бактерий.",
+     "Slow and steady wins the race": "Тише едешь — дальше будешь",
+     "The title of a news story.": "Заголовок новости.",
+     "Tens and ones (place value)": "Десятки и единицы (разряды)",
+     "Fins are for swimming and steering.": "Плавники нужны, чтобы плавать и поворачивать.",
+     "A fable is a short story with a moral.": "Басня — это короткий рассказ с моралью.",
+     "The tube in which a piston moves.": "Полость, в которой движется поршень.",
+     "The number 1 is not a prime number.": "Число 1 не является простым.",
+     "screwdriver": "отвёртка",
+     "ice directly": "лёд прямо на кожу",
+     "Fair": "Справедливый",
+     "a routine": "распорядок дня",
+     "substitution": "подстановка",
+     "One is picked at random.": "Один из них выбирают наугад.",
+     "Some people accept the zero vector as an eigenvector.": "Некоторые считают нулевой вектор собственным вектором.",
+     "Fabric slips.": "Ткань соскальзывает.",
+     "Latitude, longitude and the equator": "Широта, долгота и экватор",
+     "To gently lengthen a muscle.": "Мягко растянуть мышцу.",
+     "Some people read the hands the wrong way round.": "Некоторые путают стрелки местами.",
+     "Start concrete.": "Начинайте с конкретного.",
+     "A tree that bears cones.": "Дерево, на котором растут шишки.",
+     "Some people assume convergence on the boundary.": "Некоторые люди считают, что ряд сходится и на границе.",
+     "decomposer": "редуцент",
+     "Forces can change how fast something moves, its direction or its shape.": "Силы могут изменить скорость движения тела, его направление или форму.",
+     "sole": "подошва",
+     "conifer": "хвойное дерево",
+     "A factor of a number divides it exactly.": "Делитель числа делит его без остатка.",
+     "Lens": "Объектив",
+     "Keep stitches even so the fabric lies flat.": "Делайте стежки одинаковыми, чтобы ткань лежала ровно.",
+     "mining": "добыча полезных ископаемых",
+     "Opposite side?": "Противолежащий катет?",
+     "Count both groups: the bigger number has more.": "Пересчитайте обе группы: где число больше, там и предметов больше.",
+     "Compare amounts using bar heights.": "Сравнивайте количества по высоте столбиков.",
+     "Same denominator: add the numerators, keep the denominator.": "Знаменатели одинаковые: сложите числители, знаменатель оставьте прежним.",
+     "Describe a daily routine.": "Опишите распорядок дня.",
+     "Pin": "Сколите булавками",
+     "subject": "объект съёмки",
+     "Find the expected value of a random variable.": "Найдите математическое ожидание случайной величины.",
+     "A spreadsheet": "Электронная таблица",
+     "Add and subtract three-digit numbers in columns.": "Складывайте и вычитайте трёхзначные числа столбиком.",
+     "privacy": "частная жизнь",
+     "Add it up.": "Сложите.",
+     "Some people add the components to find the magnitude.": "Некоторые складывают координаты, чтобы найти длину вектора.",
+     "Use times tables to divide.": "Используйте таблицу умножения для деления.",
+     "beat beat beat beat": "доля доля доля доля",
+     "Fiction is made-up stories.": "Художественная литература — это выдуманные истории.",
+     "reorder": "дозаказ",
+     "Cross": "Переходи",
+     "play-based": "игровой",
+     "The key explains them.": "Их объясняет легенда.",
+     "In a solid, particles vibrate in fixed places.": "В твёрдом теле частицы колеблются около своих мест.",
+     "Exposure is controlled by three settings: aperture, shutter speed and sensor sensitivity (ISO).": "Экспозицию определяют три параметра: диафрагма, выдержка и светочувствительность матрицы (ISO).",
+     "Separate whites and dark colours.": "Отделяйте белое бельё от тёмного.",
+     "Saving a little regularly builds up over time.": "Если регулярно откладывать понемногу, со временем накопится сумма.",
+     "If nothing works, the number is prime.": "Если ни на что не делится, число простое.",
+     "Workers wear hard hats, boots and high-visibility clothing.": "Рабочие носят каски, ботинки и сигнальную одежду.",
+     "List every row: T/F for each letter, then work out the statement.": "Перечислите все строки: T/F для каждой буквы, затем найдите значение высказывания.",
+     "Square, add, then take the square root.": "Возведите в квадрат, сложите, затем извлеките квадратный корень.",
+     "Study sessions spread out over time.": "Занятия, распределённые во времени.",
+     "Read notes on a staff.": "Читайте ноты на нотном стане.",
+     "Splash!": "Плюх!",
+     "saw": "пила",
+     "Ask if they are okay and stay with them.": "Спросите, всё ли у него в порядке, и побудьте рядом.",
+     "Free from dirt.": "Без грязи.",
+     "Shelter": "Укрытие",
+     "A bar chart shows amounts as bars.": "Столбчатая диаграмма показывает количества в виде столбиков.",
+     "plaque": "зубной налёт",
+     "Antiderivative x².": "Первообразная x².",
+     "The mean is the total divided by how many values.": "Среднее арифметическое — это сумма, делённая на количество значений.",
+     "Spaced practice beats cramming.": "Распределённая практика лучше зубрёжки.",
+     "Change between percentages, fractions and decimals.": "Переходите от процентов к обыкновенным и десятичным дробям и обратно.",
+     "Living and non-living things": "Живое и неживое",
+     "A child stacks blocks and they fall.": "Ребёнок ставит кубики друг на друга, и они падают.",
+     "The line made by a fold.": "Линия, которая остаётся от сгиба.",
+     "scales": "чешуя",
+     "Attend": "Уделить внимание",
+     "file": "напильник",
+     "carer": "помощник по уходу",
+     "Attendance is being present.": "Посещаемость — это присутствие на занятиях.",
+     "A switch opens or closes the path.": "Выключатель замыкает или размыкает цепь.",
+     "Sweets are a want.": "Сладости — это желание, а не потребность.",
+     "palm": "ладонь",
+     "Expected value": "Математическое ожидание",
+     "a bar split into 2 equal parts with some shaded": "полоска, разделённая на 2 равные части, часть которых закрашена",
+     "toddler": "ребёнок, который только начал ходить",
+     "Explain what each digit is worth.": "Объясните, что означает каждая цифра.",
+     "Counting: permutations and combinations": "Комбинаторика: перестановки и сочетания",
+     "A right-angled triangle has shorter sides 7301 and 7302.": "У прямоугольного треугольника катеты равны 7301 и 7302.",
+     "The steady pulse in music.": "Ровная пульсация в музыке.",
+     "Division undoes times.": "Деление отменяет умножение.",
+     "Word processors handle text; spreadsheets handle data and calculations.": "Текстовые редакторы работают с текстом, а электронные таблицы — с данными и расчётами.",
+     "Slow and steady wins the race.": "Тише едешь — дальше будешь.",
+     "If one is lost, only that piece is sent again.": "Если один пакет потерялся, повторно отправляется только он.",
+     "Divide a larger number by a one-digit number.": "Разделите многозначное число на однозначное.",
+     "Health care": "Ветеринарная помощь",
+     "A machine powered by steam.": "Машина, работающая на пару.",
+     "adj": "прил.",
+     "Use the series for e to the x.": "Используйте ряд для e в степени x.",
+     "Solve quadratic equations by factorising.": "Решайте квадратные уравнения разложением на множители.",
+     "species": "вид",
+     "Write 0 in the answer for that place and carry on.": "Запишите 0 в этом разряде ответа и продолжайте.",
+     "Some people use permutations when order does not matter.": "Некоторые люди используют перестановки, когда порядок не важен.",
+     "Body tissue that pulls to make movement.": "Ткань тела, которая сокращается и тянет, создавая движение.",
+     "A key explains the map signs.": "Легенда объясняет условные знаки карты.",
+     "Bark": "Кора",
+     "A routine is doing things in the same order each day.": "Распорядок — это когда мы делаем дела каждый день в одном и том же порядке.",
+     "Which state does it change to?": "В какое состояние он переходит?",
+     "kind": "вид",
+     "Sort laundry.": "Рассортируйте бельё для стирки.",
+     "Routines": "Распорядок",
+     "stitch": "стежок",
+     "tens rods and ones cubes": "палочки-десятки и кубики-единицы",
+     "use-by date": "срок годности",
+     "the Prime Meridian": "нулевой меридиан",
+     "a ruler": "линейка",
+     "Find limits by substitution and by factorising.": "Находите пределы подстановкой и разложением на множители.",
+     "A bar chart uses bars of different heights to show amounts.": "В столбчатой диаграмме столбики разной высоты показывают количества.",
+     "Which one is living?": "Что из этого живое?",
+     "A toy is a want.": "Игрушка — это желание, а не потребность.",
+     "A zip is a fastener.": "Молния — это застёжка.",
+     "Use the dot product to test for perpendicular vectors.": "Используйте скалярное произведение, чтобы проверить, перпендикулярны ли векторы.",
+     "A time signature such as 4/4 tells you there are four beats in each bar and that a quarter note gets one beat.": "Размер, например 4/4, показывает, что в каждом такте четыре доли и что четвертная нота длится одну долю.",
+     "crease": "сгиб",
+     "a bug": "ошибка в программе",
+     "Find the common difference of an arithmetic sequence.": "Найдите разность арифметической прогрессии.",
+     "Multiplying is repeated adding.": "Умножать — значит многократно складывать.",
+     "A ballot is a vote.": "Бюллетень — это голос.",
+     "Some people rinse straight after brushing.": "Некоторые люди полощут рот сразу после чистки зубов.",
+     "A nut is rounded off because the spanner was too big.": "Грани гайки сорваны, потому что гаечный ключ был слишком большим.",
+     "Gradient = change in y ÷ change in x (rise over run).": "Угловой коэффициент = изменение y ÷ изменение x (подъём, делённый на расстояние по горизонтали).",
+     "Tenths are the first place after the point.": "Десятые — это первый разряд после запятой.",
+     "Ask if they are okay": "Спросите, всё ли у него в порядке",
+     "A referee makes sure the rules are followed.": "Судья следит за соблюдением правил.",
+     "compound interest": "сложные проценты",
+     "Kind": "Добрый",
+     "Store": "Хранить",
+     "legend": "легенда (условные обозначения)",
+     "A larger number is greater than a smaller number.": "Большее число больше меньшего.",
+     "scaffold": "строительные леса",
+     "Simplify and evaluate expressions.": "Упрощайте выражения и находите их значения.",
+     "Split a number into tens and ones to multiply.": "Чтобы умножить, разложите число на десятки и единицы.",
+     "Use a map key.": "Пользуйтесь легендой карты.",
+     "Spreadsheet formulas use cell references, so changing one input recalculates every dependent cell.": "Формулы в электронной таблице используют ссылки на ячейки, поэтому при изменении одного входного значения пересчитываются все зависимые ячейки.",
+     "Keep the bottom number.": "Знаменатель оставьте прежним.",
+     "Count the first row of ten, then keep going.": "Пересчитайте первый ряд из десяти, а потом считайте дальше.",
+     "adaptation": "приспособление",
+     "A staff has five lines.": "Нотный стан состоит из пяти линеек.",
+     "Tidy": "Наведите порядок",
+     "fable": "басня",
+     "Touch one thing for each number word.": "Дотрагивайтесь до одного предмета на каждое числительное.",
+     "A short story that teaches a moral lesson, often with animals, is a _____.": "Короткий рассказ с поучительным выводом, часто о животных, — это _____.",
+     "You want to design a better school bag.": "Вы хотите придумать более удобный школьный рюкзак.",
+     "The derivative tells the rate of change (the gradient of the curve).": "Производная показывает скорость изменения (угловой коэффициент касательной к кривой)."
+    }
+   },
+   "later_audits": [
+    {
+     "seed": 203,
+     "shuffle_seed": 20303,
+     "date": "2026-12-03",
+     "kind": "mini audit: the 12 texts changed after audit 202, plus 28 random decoys",
+     "n": 40,
+     "per_route": {
+      "changed-after-202": {
+       "ok": 8,
+       "minor": 4
+      },
+      "decoy-frame": {
+       "minor": 2,
+       "ok": 2
+      },
+      "decoy-first-pass": {
+       "ok": 5
+      },
+      "decoy-reviewed-rewrite": {
+       "ok": 12,
+       "minor": 2
+      },
+      "decoy-code-built": {
+       "ok": 3
+      },
+      "decoy-n-best": {
+       "minor": 1
+      },
+      "decoy-reviewed-rewrite-gated": {
+       "ok": 1
+      }
+     },
+     "serious": 0,
+     "minor": 9,
+     "pass": true,
+     "rule": "0 serious; blind AI grader reading one file; fresh seed",
+     "grader_kind": "ai",
+     "after_audit": {
+      "fixed": [
+       "When the long hand points to 12, it is exactly o'clock.",
+       "Clap a steady beat."
+      ],
+      "kept": {
+       "exhaust": "выпуск is the engine term (такт выпуска) in the four-stroke lesson",
+       "play": "glossary noun 'activity done for enjoyment' = игра",
+       "want": "money course needs and wants: желание is the noun",
+       "Plate": "label on a food-plate picture in farming, not a tectonic plate",
+       "At 10% for 3 years, 100 becomes 100 × 1.1³ = 133.1.": "numbers are kept exactly as in the English across all languages (number check)",
+       "screening": "water-treatment lesson",
+       "Screen": "water-treatment lesson"
+      }
+     },
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "Cross": "Переходите",
+       "When the long hand points to 12, it is exactly o'clock.": "Когда длинная стрелка указывает на 12, время — ровно столько-то часов (целый час).",
+       "Be a good sport.": "Играйте честно и уважайте соперников.",
+       "screening": "процеживание через решётку",
+       "Clap a steady beat.": "Отхлопывайте ровную долю.",
+       "List every row: T/F for each letter, then work out the statement.": "Перечислите все строки: И/Л для каждой буквы, затем найдите значение высказывания.",
+       "Screen": "Решётка",
+       "Bring the power down and reduce it by one.": "Перенесите показатель степени вперёд как множитель и уменьшите его на единицу.",
+       "A file smooths surfaces.": "Напильник выравнивает поверхности."
+      }
+     },
+     "files": {
+      "rus-seed203-blind.json": "be05b3d9a7386a62d0abd1971efcacb7cd47fc215a567c8deb2dc0fadbe7523d",
+      "rus-seed203-grades.json": "b5da33d007c863ba656f0a01a545830b2cf8b8cf3357a5c3ae08fafc1f523cc5",
+      "rus-seed203-key.json": "b6e42c2279561bb3f292a138ef277c82e51b7b53a93d1c013bd7de5e0057a756"
+     }
+    },
+    {
+     "seed": 205,
+     "date": "2026-12-03",
+     "kind": "mini audit of the last fixes (lesson + interface) with decoys",
+     "n": 37,
+     "per_route": {
+      "decoy-lesson": {
+       "ok": 13,
+       "minor": 2
+      },
+      "decoy-ui": {
+       "ok": 10
+      },
+      "ui-held": {
+       "minor": 6,
+       "ok": 4
+      },
+      "lesson-gated-new": {
+       "minor": 1,
+       "ok": 1
+      }
+     },
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "rus-seed205-blind.json": "a2b6f400913d07dac0e7eae0996c9d6f04570166fe1754b9309ece7fc17629b0",
+      "rus-seed205-grades.json": "3a93a4174d192de764a89b3da3b328d029dc43632a15af4fac0ccb19dc1b3b81",
+      "rus-seed205-mini-key.json": "21330a21d78d96801f9c63703afaa5da910deed1fcad9a1e2c7e627d5a7f5562"
+     },
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "When the long hand points to 12, it is exactly o'clock.": "Когда длинная стрелка указывает на 12, время — ровно столько-то часов, без минут.",
+       "Clap a steady beat.": "Отхлопывайте ровный пульс."
+      }
+     },
+     "after_audit": {
+      "fixed": [
+       "Taking minerals such as coal and ores out of the ground is called mining."
+      ],
+      "kept": [
+       "{0} sentences of {1} are in simpler words.",
+       "Technology inside",
+       "Taking turns",
+       "Topics mapped · packs coming",
+       "keeping anyone from learning ...",
+       "Keyboard and screen-reader friendly ...",
+       "When the long hand points to 12, it is exactly o'clock.",
+       "That is the meaning of “steam engine”. (frame: 'значение слова' is the fixed frame wording)"
+      ],
+      "note": "Kept: these texts passed this audit with no serious finding. The suggestions are style preferences, and several reverse a fix made after the previous audit (for example 'Technology inside', 'identity'), so changing them again would only restart the gate. Listed for the native-speaker review."
+     }
+    },
+    {
+     "seed": 770,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 42,
+     "per_route": {
+      "sense": {
+       "serious": 6,
+       "ok": 20,
+       "minor": 2
+      },
+      "fix": {
+       "ok": 2,
+       "minor": 2
+      },
+      "decoy": {
+       "ok": 8,
+       "serious": 1,
+       "minor": 1
+      }
+     },
+     "serious": 7,
+     "pass": false,
+     "grader_kind": "ai",
+     "files": {
+      "rus-seed770-blind.json": "02151702b4ce5708914e6f2afb8f2094047ae8b71dcaa53d634ee611f19e1cd0",
+      "rus-seed770-grades.json": "59baaa6ac2e67e49747b1b0cfda45d19bf7d9bc74c1686c56e1191847a07a8d5",
+      "rus-seed770-sense-key.json": "b4b8102f85f67de11ae5f86bf4214fdaa887b8f3dae2886b23b25dad88833261"
+     }
+    },
+    {
+     "seed": 780,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 46,
+     "per_route": {
+      "sense": {
+       "ok": 22,
+       "minor": 6
+      },
+      "decoy": {
+       "minor": 1,
+       "ok": 9
+      },
+      "fix": {
+       "ok": 6,
+       "minor": 2
+      }
+     },
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "rus-seed780-blind.json": "1314c11ecfcb66e2b4cc4852c71bc5def9c1a8511bb26dfad05915dc11151098",
+      "rus-seed780-grades.json": "f10a95641ac4db65ae9483a2abf3fa66ef4a006935c4d7f798f71ec5a3836641",
+      "rus-seed780-sense-key.json": "aabad8e231b0c71d911553c01a968623c49e5cf5fcac23383651af9b482fea29"
+     }
+    },
+    {
+     "seed": 780,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "fold",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "fold": "складывать"
+      }
+     }
+    },
+    {
+     "seed": 780,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "feed@engineering",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "feed": "сырьё"
+      }
+     }
+    },
+    {
+     "seed": 780,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "concrete@teaching",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "concrete": "предметный"
+      }
+     }
+    },
+    {
+     "seed": 780,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "battery",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "battery": "батарея"
+      }
+     }
+    },
+    {
+     "seed": 780,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "harvest",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "harvest": "сбор урожая или улова"
+      }
+     }
+    },
+    {
+     "seed": 780,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "Food given to animals.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "Food given to animals.": "Пища, которую дают животным."
+      }
+     }
+    },
+    {
+     "seed": 780,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "plan@business",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "plan": "планировать"
+      }
+     }
+    },
+    {
+     "seed": 780,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "A plan for what will be taught in one lesson is called a lesson what?",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "A plan for what will be taught in one lesson is called a lesson what?": "План того, чему будут учить на одном уроке, называется «… урока». Какого слова не хватает?"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "files": {
+  "rus-release-sample-seed202.json": "75d3bc2bc4806839af26704d16964ff3df927cf7a24ad31a9a05901129bce4f2",
+  "rus-seed202-a-blind.json": "3b429a45cc1f2a3b1f9ba76d528ca5dfb7d26faf06cf46cda79033ceda0a348a",
+  "rus-seed202-b-blind.json": "93dba3422fed9951cbacf727b4b403410ac65fb06b64924ceb354dfd876c0349",
+  "rus-seed202-a-grades.json": "3460319afe82a25abbc0c4048b13e8f86929a3def23f88e726c10bcbd07bb357",
+  "rus-seed202-b-grades.json": "f4652a5f690f681a744e16e64965bc9d39a84ece9211bc2612d8da4f7e506e67",
+  "rus-seed202-key.json": "75fbf671e6d889abb17e60c9e325825631346762c4c0bfa8d22f3163749d2296"
+ },
+ "author": {
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "orcid": "https://orcid.org/0009-0008-5261-043X",
+  "note": "Conducted independently; not an official Brunel University London project."
+ },
+ "after_audit": {
+  "note": "minor findings are fixed next; a changed text leaves the released pool and needs a later audit (later_audits)"
+ },
+ "history": [
+  {
+   "seed": 201,
+   "date": "2026-11-29",
+   "pass": false,
+   "result": "FAILED: 3 serious (ra207 'half past' as a duration, ra231 'feed' as raw material in the farming course, rb228 'carer' as legal guardian). The fail is kept; nothing was re-graded.",
+   "routes": {
+    "frame": {
+     "n": 30,
+     "ok": 17,
+     "minor": 13,
+     "serious": 0,
+     "serious_ids": [],
+     "pass": true
+    },
+    "gated-all": {
+     "n": 419,
+     "ok": 399,
+     "minor": 17,
+     "serious": 3,
+     "serious_ids": [
+      "ra207",
+      "ra231",
+      "rb228"
+     ],
+     "pass": false
+    },
+    "reviewed-rewrite": {
+     "n": 30,
+     "ok": 30,
+     "minor": 0,
+     "serious": 0,
+     "serious_ids": [],
+     "pass": true
+    },
+    "reviewed-confirmed": {
+     "n": 30,
+     "ok": 27,
+     "minor": 3,
+     "serious": 0,
+     "serious_ids": [],
+     "pass": true
+    },
+    "reviewed-rewrite-gated": {
+     "n": 30,
+     "ok": 30,
+     "minor": 0,
+     "serious": 0,
+     "serious_ids": [],
+     "pass": true
+    },
+    "code-built": {
+     "n": 30,
+     "ok": 30,
+     "minor": 0,
+     "serious": 0,
+     "serious_ids": [],
+     "pass": true
+    }
+   },
+   "files": {
+    "rus-release-sample-seed201.json": "67cbb12b7fee4fbda2f092aacaeb255f79d2139c5708ca804347565c9a549ecd",
+    "rus-seed201-a-blind.json": "c17d09bd271762429f9a94e2ad4241ff1b430c246ea095a818e29228d284357b",
+    "rus-seed201-b-blind.json": "26acfced1a7d2296742c3a8cde5c0409bbd390fcd94ef47aea4dc8ae5a95df7c",
+    "rus-seed201-a-grades.json": "f75c704feb6ee568f48c715094f88588e4c38d7764bae4fbf4f739b88e003c7c",
+    "rus-seed201-b-grades.json": "c146b77a7564aa2abd370db2a06a136e0d381253c4137f707656d4c53406c31a",
+    "rus-seed201-key.json": "7f42eab403e0213490a90c51e2a7a776d7f1d70e8e2bf870233cb10392f45c9b"
+   },
+   "after_audit": {
+    "decisions": "review/decisions/rus_after_audit201.json (79: 3 serious, all minor findings, and the same errors store-wide: beat, non-fiction, quotes, ё, dash, вы-form)",
+    "engine": [
+     "course-only review decisions '<English>@<course>' (feed@farming = корм, feed in engineering = сырьё)",
+     "Russian frames use «» quotes",
+     "transliteration check treats «» „ as quote marks"
+    ],
+    "next": "new pass, then a fresh-seed audit of all gated items plus a new release sample"
+   },
+   "shuffle_seed": 20101
+  }
+ ]
+}

@@ -1,0 +1,927 @@
+{
+ "language": "rus",
+ "seed": 201,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3487,
+  "reviewed-confirmed": 1047,
+  "code-built": 341,
+  "reviewed-rewrite-gated": 449,
+  "frame": 949
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Find 7301x + 7302 when x = 7303.",
+    "tr": "Найдите 7301x + 7302 при x = 7303.",
+    "check": null,
+    "pattern": "find_when"
+   },
+   {
+    "en": "Find the real part of (-7301 − 7302i)(7303 − 7304i).",
+    "tr": "Найдите действительную часть (-7301 − 7302i)(7303 − 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − 7304y = -7305.",
+    "tr": "Решите: 7301x + 7302y = 7303 и x − 7304y = -7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "(write it like 7301/7302)",
+    "tr": "(запишите в виде 7301/7302)",
+    "check": null,
+    "pattern": "write_like"
+   },
+   {
+    "en": "Find the limit as x → -7301 of (x² + 7302x) / (x + 7303).",
+    "tr": "Найдите предел (x² + 7302x) / (x + 7303) при x → -7301.",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Find the real part of (7301 + 7302i)(-7303 + 7304i).",
+    "tr": "Найдите действительную часть (7301 + 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Start at 10 and count back 10.",
+    "tr": "Начните с 10 и отсчитайте 10 назад.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Which number times 7 is 35?",
+    "tr": "Какое число при умножении на 7 даёт 35?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+    "tr": "Найдите наибольшее собственное значение [[7301, 7302], [7303, 7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Start at 0 and count on 9.",
+    "tr": "Начните с 0 и отсчитайте 9 вперёд.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 2 and count on 0.",
+    "tr": "Начните с 2 и отсчитайте 0 вперёд.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 9 and count on 0.",
+    "tr": "Начните с 9 и отсчитайте 0 вперёд.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Which number times 6 is 42?",
+    "tr": "Какое число при умножении на 6 даёт 42?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 10 and count back 4.",
+    "tr": "Начните с 10 и отсчитайте 4 назад.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+    "tr": "Найдите определитель [[7301, -7302], [-7303, 7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "What is 7301% of 7302?",
+    "tr": "Сколько составляет 7301% от 7302?",
+    "check": null,
+    "pattern": "percent_of"
+   },
+   {
+    "en": "Start at 2 and count back 1.",
+    "tr": "Начните с 2 и отсчитайте 1 назад.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Counting to 10",
+    "tr": "Счёт до 10",
+    "check": null,
+    "pattern": "counting_to"
+   },
+   {
+    "en": "Start at 7 and count on 0.",
+    "tr": "Начните с 7 и отсчитайте 0 вперёд.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+    "tr": "Найдите угловой коэффициент прямой, проходящей через (7301, 7302) и (7303, -7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, -7302) and (7303, 7304).",
+    "tr": "Найдите угловой коэффициент прямой, проходящей через (-7301, -7302) и (7303, 7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, 7303) and (-7304, 7305, 7306).",
+    "tr": "Найдите скалярное произведение (7301, -7302, 7303) и (-7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "15 ÷ 4 = 3 remainder 3.",
+    "tr": "15 ÷ 4 = 3, остаток 3.",
+    "check": null,
+    "pattern": "remainder"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "Найдите среднее значение 7301, 7302, 7303, 7304, 7305.",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "Find the LCM of 7301 and 7302.",
+    "tr": "Найдите НОК чисел 7301 и 7302.",
+    "check": null,
+    "pattern": "lcm"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(-7303 − 7304i).",
+    "tr": "Найдите мнимую часть (-7301 − 7302i)(-7303 − 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Start at 9 and count back 9.",
+    "tr": "Начните с 9 и отсчитайте 9 назад.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+    "tr": "Найдите наибольшее собственное значение [[7301, 7302], [-7303, 7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, -7303) and (-7304, -7305, -7306).",
+    "tr": "Найдите скалярное произведение (7301, -7302, -7303) и (-7304, -7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Write 7301/7302 as a decimal.",
+    "tr": "Запишите 7301/7302 в виде десятичной дроби.",
+    "check": null,
+    "pattern": "as_decimal"
+   }
+  ],
+  "frame": [
+   {
+    "en": "Which word means: “A written file.”",
+    "tr": "Какое слово означает: “Письменный документ.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “compass” mean?",
+    "tr": "Что означает “компас”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “want” mean?",
+    "tr": "Что означает “желание”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person who uses a service.”",
+    "tr": "Какое слово означает: “Человек, который использует услугу.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person in charge of a team or organisation is a _____.",
+    "tr": "Заполните пропуск: Человек, который руководит командой или организацией, — это _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To keep cold.”",
+    "tr": "Какое слово означает: “Чтобы сохранять холод.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “non-living” mean?",
+    "tr": "Что означает “неживой”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The usual weather over many years.”",
+    "tr": "Какое слово означает: “Обычная погода в течение многих лет.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Checking learning during teaching in order to adjust it is _____ assessment.",
+    "tr": "Заполните пропуск: Проверка усвоения во время обучения, чтобы скорректировать его, — это _____ оценивание.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “An international organisation founded in 1945.”",
+    "tr": "Какое слово означает: “Международная организация, основанная в 1945 году.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “stretch” mean?",
+    "tr": "Что означает “растяжка”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A plan for money.”",
+    "tr": "Какое слово означает: “План для денег.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “solid”.",
+    "tr": "Это значение слова “твёрдое тело”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “democracy” mean?",
+    "tr": "Что означает “демократия”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hard” mean?",
+    "tr": "Что означает “твёрдый”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Repeats steps.”",
+    "tr": "Какое слово означает: “Повторяет шаги.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “An official statement.”",
+    "tr": "Какое слово означает: “Официальное заявление.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Egyptian picture writing.”",
+    "tr": "Какое слово означает: “Египетское рисуночное письмо.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “latitude” mean?",
+    "tr": "Что означает “широта”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A gas in the air that plants use.”",
+    "tr": "Какое слово означает: “Газ в воздухе, который используют растения.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A tiny negatively charged particle around the nucleus.”",
+    "tr": "Какое слово означает: “Крошечная отрицательно заряженная частица, движущаяся вокруг ядра.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “fluoride”.",
+    "tr": "Это значение слова “фторид”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “condition” mean?",
+    "tr": "Что означает “условие”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Hair is made mostly of a protein called _____.",
+    "tr": "Заполните пропуск: Волосы в основном состоят из белка, который называется _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “An unwanted effect of a medicine.”",
+    "tr": "Какое слово означает: “Нежелательное воздействие лекарства.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “packet” mean?",
+    "tr": "Что означает “пакет”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “headline”.",
+    "tr": "Это значение слова “заголовок”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “grain” mean?",
+    "tr": "Что означает “зерно”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “note”.",
+    "tr": "Это значение слова “нота”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Things you do in the same order every day.”",
+    "tr": "Какое слово означает: “Дела, которые мы каждый день делаем в одном и том же порядке.”",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "an atom with a nucleus and electrons",
+    "tr": "атом с ядром и электронами",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Machines and factories changed how goods were made.",
+    "tr": "Машины и фабрики изменили способы производства товаров.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person trained to prepare and give out medicines is a pharmacist.",
+    "tr": "Человек, обученный приготовлению и выдаче лекарств, является фармацевтом.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "eight",
+    "tr": "восемь",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "magma",
+    "tr": "магма",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A tiny germ that reproduces inside cells.",
+    "tr": "Крошечный микроб, который размножается внутри клеток.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "fair, kind and honest",
+    "tr": "справедливый, добрый и честный",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sxy = 3, Sxx = 2.",
+    "tr": "Sxy = 3, Sxx = 2.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "7 apples",
+    "tr": "7 яблок",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Multiplying bigger numbers",
+    "tr": "Умножение больших чисел",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "emotions",
+    "tr": "эмоции",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Good photos depend on composition and light.",
+    "tr": "Хорошие фотографии зависят от композиции и света.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sociologists study how norms, roles and institutions shape people's lives and how societies change.",
+    "tr": "Социологи изучают, как нормы, роли и институты формируют жизнь людей и как меняются общества.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "wholesale",
+    "tr": "оптовая торговля",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "50% means half: 50% of 30 = 15.",
+    "tr": "50% означает половину: 50% от 30 = 15.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people count all money received as profit.",
+    "tr": "Некоторые считают все полученные деньги прибылью.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Vaccination protects animals from some diseases.",
+    "tr": "Вакцинация защищает животных от некоторых заболеваний.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "End",
+    "tr": "Конец",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sugar helps bacteria make acid that harms teeth.",
+    "tr": "Сахар помогает бактериям вырабатывать кислоту, которая вредит зубам.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which gas do plants release during photosynthesis?",
+    "tr": "Какой газ выделяют растения во время фотосинтеза?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Marketing is the activity of finding out what customers need and promoting and selling products to them.",
+    "tr": "Маркетинг - это деятельность по выявлению потребностей клиентов, продвижению и продаже им продуктов.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The study of what is morally right and wrong is called ethics.",
+    "tr": "Изучение того, что морально правильно и неправильно, называется этикой.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A question with many possible answers.",
+    "tr": "Вопрос с множеством возможных ответов.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Largest eigenvalue of [[2, 1], [1, 2]]?",
+    "tr": "Самое большое собственное значение [[2, 1], [1, 2]]?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "tax",
+    "tr": "налог",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "income",
+    "tr": "доходы",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The marketing mix has four parts, called the four Ps: product, price, place and promotion.",
+    "tr": "Маркетинговый микс состоит из четырех частей, называемых четырьмя П: продукт, цена, место и продвижение.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "13 fish",
+    "tr": "13 рыб",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Breaks easily without bending.",
+    "tr": "Легко ломается, не сгибаясь.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "alarm",
+    "tr": "тревога",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Some people think architecture is only about looks.",
+    "tr": "Некоторые думают, что архитектура — это только внешний вид.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think interest is only paid on the original amount.",
+    "tr": "Некоторые думают, что проценты начисляются только на первоначальную сумму.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Choose a material for a job.",
+    "tr": "Выберите материал для задачи.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "half: 2",
+    "tr": "половинная: 2",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "A pilot flies aircraft.",
+    "tr": "Пилот управляет самолётом.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Countries agreeing to support each other.",
+    "tr": "Страны, которые договорились поддерживать друг друга.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A fact can be checked.",
+    "tr": "Факт можно проверить.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Strong, useful and beautiful",
+    "tr": "Прочность, польза и красота",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "You should scrub your hands for at least 20 seconds.",
+    "tr": "Тереть руки нужно не менее 20 секунд.",
+    "check": "LaBSE sentence 0.929 >= calibrated threshold 0.851",
+    "pattern": null
+   },
+   {
+    "en": "Lines go into the distance.",
+    "tr": "Линии уходят вдаль.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some evergreens, like holly, have broad leaves.",
+    "tr": "У некоторых вечнозелёных деревьев, например у падуба, широкие листья.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Radiotherapy uses radiation to treat disease.",
+    "tr": "Лучевая терапия использует излучение для лечения болезней.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "(exact)",
+    "tr": "(точно)",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "A decade is a period of _____ years.",
+    "tr": "Десятилетие — это период в _____ лет.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Do not jump to advice.",
+    "tr": "Не спешите с советами.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a producer",
+    "tr": "продуцент",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people call the Sun a planet.",
+    "tr": "Некоторые называют Солнце планетой.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "feelings and friends",
+    "tr": "чувства и друзья",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Red and yellow make orange.",
+    "tr": "Красный и жёлтый дают оранжевый.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The heart has more than one chamber.",
+    "tr": "В сердце больше одной камеры.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think school rules are laws.",
+    "tr": "Некоторые люди думают, что школьные правила — это законы.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Large objects are screened out, small particles settle or are filtered out, and then the water is disinfected, often with chlorine, to kill germs.",
+    "tr": "Крупные предметы задерживаются решётками, мелкие частицы оседают или отфильтровываются, а затем воду обеззараживают, часто хлором, чтобы убить микробы.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Johannes _____ developed a printing press with movable type in Europe.",
+    "tr": "Иоганн _____ создал в Европе печатный станок с подвижными литерами.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "income minus expenses equals profit",
+    "tr": "доходы минус расходы равны прибыли",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "non-living",
+    "tr": "неживой",
+    "check": "LaBSE 0.907 >= calibrated threshold 0.780",
+    "pattern": null
+   },
+   {
+    "en": "No, they must be taken again",
+    "tr": "Нет, их нужно взять снова",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Carl Rogers' person-centred approach rests on empathy, genuineness and unconditional positive regard.",
+    "tr": "Клиентоцентрированный подход Карла Роджерса основан на эмпатии, искренности и безусловном положительном принятии.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A line of stitches joining two pieces of fabric is a _____.",
+    "tr": "Строчка, соединяющая два куска ткани, — это _____.",
+    "check": "LaBSE sentence 0.887 >= calibrated threshold 0.851",
+    "pattern": null
+   },
+   {
+    "en": "Breathe on a cold mirror.",
+    "tr": "Подышите на холодное зеркало.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Read the top of the bar on the scale.",
+    "tr": "Прочитайте по шкале, где находится верх столбика.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "saw",
+    "tr": "пила",
+    "check": "deterministic checks pass; round trip logged (chrF 0.179, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A factor of a number divides it exactly.",
+    "tr": "Делитель числа делит его без остатка.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.482, bi 0.0141); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Add it up.",
+    "tr": "Сложите.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.244, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Dividing means sharing fairly.",
+    "tr": "Делить — значит распределять поровну.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.317, bi 0.6479); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Know that the last number said tells how many.",
+    "tr": "Знайте, что последнее названное число показывает, сколько всего предметов.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.56, bi 0.0023); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "(simplest fraction)",
+    "tr": "(несократимая дробь)",
+    "check": "deterministic checks pass; round trip logged (chrF 0.456, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Magnitude by Pythagoras; dot product zero means perpendicular.",
+    "tr": "Длина — по теореме Пифагора; нулевое скалярное произведение означает перпендикулярность.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.59, bi 0.6709); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Scrubbing with soap is what removes germs.",
+    "tr": "Микробы удаляет именно трение рук с мылом.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.496, bi 0.0052); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "canopy",
+    "tr": "полог леса",
+    "check": "deterministic checks pass; round trip logged (chrF 0.025, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A fable is a short story with a moral.",
+    "tr": "Басня — это короткий рассказ с моралью.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.513, bi 0.0115); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "loop",
+    "tr": "цикл",
+    "check": "deterministic checks pass; round trip logged (chrF 0.05, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "1 is not prime.",
+    "tr": "1 не является простым числом.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.51, bi 0.1209); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Vital signs",
+    "tr": "Показатели жизнедеятельности",
+    "check": "deterministic checks pass; round trip logged (chrF 0.145, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tooth decay",
+    "tr": "кариес",
+    "check": "deterministic checks pass; round trip logged (chrF 0.124, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "plaque",
+    "tr": "зубной налёт",
+    "check": "deterministic checks pass; round trip logged (chrF 0.048, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Latitude, longitude and the equator",
+    "tr": "Широта, долгота и экватор",
+    "check": "deterministic checks pass; round trip logged (chrF 0.334, bi 0.2219); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Describe a daily routine.",
+    "tr": "Опишите распорядок дня.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.375, bi 0.0445); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "If one is lost, only that piece is sent again.",
+    "tr": "Если один пакет потерялся, повторно отправляется только он.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.553, bi 0.0301); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Staying safe",
+    "tr": "Безопасность",
+    "check": "deterministic checks pass; round trip logged (chrF 0.074, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a curve and its tangent",
+    "tr": "кривая и касательная к ней",
+    "check": "deterministic checks pass; round trip logged (chrF 0.286, bi 0.2849); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A nut is rounded off because the spanner was too big.",
+    "tr": "Грани гайки сорваны, потому что гаечный ключ был слишком большим.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.456, bi 0.001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Routines",
+    "tr": "Распорядок",
+    "check": "deterministic checks pass; round trip logged (chrF 0.078, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "To gently lengthen a muscle.",
+    "tr": "Мягко растянуть мышцу.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.37, bi 0.0193); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Borrow",
+    "tr": "Взять книгу",
+    "check": "deterministic checks pass; round trip logged (chrF 0.094, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "screening",
+    "tr": "процеживание",
+    "check": "deterministic checks pass; round trip logged (chrF 0.091, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count both groups: the bigger number has more.",
+    "tr": "Пересчитайте обе группы: где число больше, там и предметов больше.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.585, bi 0.1049); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Population variance of 2, 4, 6?",
+    "tr": "Дисперсия генеральной совокупности для 2, 4, 6?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.328, bi 0.0865); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "fuse box",
+    "tr": "щиток с предохранителями",
+    "check": "deterministic checks pass; round trip logged (chrF 0.068, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Slow and steady wins the race",
+    "tr": "Тише едешь — дальше будешь",
+    "check": "deterministic checks pass; round trip logged (chrF 0.073, bi 0.0325); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Exposure is controlled by three settings: aperture, shutter speed and sensor sensitivity (ISO).",
+    "tr": "Экспозицию определяют три параметра: диафрагма, выдержка и светочувствительность матрицы (ISO).",
+    "check": "deterministic checks pass; round trip logged (chrF 0.469, bi 0.0256); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

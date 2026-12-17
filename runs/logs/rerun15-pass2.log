@@ -1,0 +1,64 @@
+runs/translate/manifests/hin-pass2.json inputs_unchanged=n/a
+FAILED hin_Deva
+runs/translate/manifests/ben-pass2.json inputs_unchanged=n/a
+FAILED ben_Beng
+runs/translate/manifests/urd-pass2.json inputs_unchanged=n/a
+FAILED urd_Arab
+runs/translate/manifests/arb-pass2.json inputs_unchanged=n/a
+FAILED arb_Arab
+runs/translate/manifests/spa-pass2.json inputs_unchanged=n/a
+# 2026-11-28T11:42:00Z restart: first attempt failed for hin/ben/urd/arb (ModuleNotFoundError: unidecode, missing from requirements.txt) and the job stopped during spa; unidecode installed, all 15 restarted
+runs/translate/manifests/hin-pass2.json inputs_unchanged=n/a
+# 2026-11-28T11:59:37Z restart 2: machine was suspended while idle (hin stopped after 4 packs at 11:47); now run as a tracked background task
+runs/translate/manifests/hin-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/hin-pass2.json inputs_unchanged=True
+hin done 12:25:40
+runs/translate/manifests/ben-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/ben-pass2.json inputs_unchanged=True
+ben done 13:02:57
+runs/translate/manifests/urd-pass2.json inputs_unchanged=n/a
+# 2026-11-28T13:28:51Z restart 3: container restarted during urd (hin, ben finished and valid); urd restarted from scratch
+runs/translate/manifests/urd-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/urd-pass2.json inputs_unchanged=True
+urd done 13:36:56
+runs/translate/manifests/arb-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/arb-pass2.json inputs_unchanged=True
+arb done 14:05:38
+runs/translate/manifests/spa-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/spa-pass2.json inputs_unchanged=True
+spa done 14:25:37
+runs/translate/manifests/fra-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/fra-pass2.json inputs_unchanged=True
+fra done 14:45:47
+runs/translate/manifests/swh-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/swh-pass2.json inputs_unchanged=True
+swh done 15:12:59
+runs/translate/manifests/cmn-pass2.json inputs_unchanged=n/a
+# 2026-11-28T15:29:01Z restart 4: background task hit its 2-hour limit during cmn (hin..swh finished); cmn restarted from scratch
+runs/translate/manifests/cmn-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/cmn-pass2.json inputs_unchanged=True
+cmn done 15:47:08
+runs/translate/manifests/por-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/por-pass2.json inputs_unchanged=True
+por done 16:06:48
+runs/translate/manifests/rus-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/rus-pass2.json inputs_unchanged=True
+rus done 16:40:53
+runs/translate/manifests/ind-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/ind-pass2.json inputs_unchanged=True
+ind done 16:58:33
+runs/translate/manifests/hau-pass2.json inputs_unchanged=n/a
+# 2026-11-28T18:42:31Z restart 5: background task hit its 2-hour limit at ~17:29 during hau, then the machine restarted; hau restarted from scratch (hin..ind finished)
+runs/translate/manifests/hau-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/hau-pass2.json inputs_unchanged=True
+hau done 18:45:08
+runs/translate/manifests/amh-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/amh-pass2.json inputs_unchanged=True
+amh done 19:25:18
+runs/translate/manifests/pbt-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/pbt-pass2.json inputs_unchanged=True
+pbt done 19:56:00
+runs/translate/manifests/prs-pass2.json inputs_unchanged=n/a
+runs/translate/manifests/prs-pass2.json inputs_unchanged=True
+prs done 20:19:50
+ALLDONE

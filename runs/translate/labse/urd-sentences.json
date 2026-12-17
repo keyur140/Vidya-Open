@@ -1,0 +1,12 @@
+{
+ "correct_accepted": 0.8507,
+ "correct_pairs": 2867,
+ "hard_wrong_accepted": 0.006,
+ "hard_wrong_pairs": 834,
+ "kind": "sentence",
+ "model": "sentence-transformers/LaBSE (Apache-2.0)",
+ "random_wrong_accepted": 0.001,
+ "random_wrong_pairs": 2867,
+ "rule": "AI drafts of sentences of 4+ words; hard wrong pairs = another sentence of the same lesson that already passed the numbers, signs and script checks; threshold = larger 99.5th percentile of the hard and random wrong-pair scores",
+ "threshold": 0.8435
+}

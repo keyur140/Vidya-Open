@@ -1,0 +1,927 @@
+{
+ "language": "por",
+ "seed": 682,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3364,
+  "reviewed-confirmed": 1410,
+  "code-built": 358,
+  "reviewed-rewrite-gated": 192,
+  "frame": 1005
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Start at 3 and count on 4.",
+    "tr": "Comece em 3 e conte 4 para a frente.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+    "tr": "Encontre a inclinação da reta que passa por (-7301, 7302) e (7303, 7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+    "tr": "Encontre o produto escalar de (7301, 7302, -7303) e (-7304, -7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Start at 8 and count on 1.",
+    "tr": "Comece em 8 e conte 1 para a frente.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "A triangle has angles 50° and 60°.",
+    "tr": "Um triângulo tem ângulos de 50° e 60°.",
+    "check": null,
+    "pattern": "tri_angles"
+   },
+   {
+    "en": "How many metres are in 7301 km?",
+    "tr": "Quantos metros há em 7301 km?",
+    "check": null,
+    "pattern": "m_in_km"
+   },
+   {
+    "en": "Which number times 8 is 48?",
+    "tr": "Qual número vezes 8 dá 48?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − y = -7304.",
+    "tr": "Resolva: 7301x + 7302y = 7303 e x − y = -7304.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "So 1 + ½ + ¼ + … = 2.",
+    "tr": "Então 1 + ½ + ¼ + … = 2.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Find the limit as x → -7301 of (x² + 7302x − 7303) / (x + 7304).",
+    "tr": "Encontre o limite quando x → -7301 de (x² + 7302x − 7303) / (x + 7304).",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, 7303) and (-7304, 7305, 7306).",
+    "tr": "Encontre o produto escalar de (7301, -7302, 7303) e (-7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Simplify 7301/7302 fully.",
+    "tr": "Simplifique 7301/7302 completamente.",
+    "check": null,
+    "pattern": "simplify"
+   },
+   {
+    "en": "Which number times 12 is 120?",
+    "tr": "Qual número vezes 12 dá 120?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, -7303) and (-7304, 7305, -7306).",
+    "tr": "Encontre o produto escalar de (-7301, -7302, -7303) e (-7304, 7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(7303 + 7304i).",
+    "tr": "Encontre a parte imaginária de (-7301 − 7302i)(7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Which number times 11 is 55?",
+    "tr": "Qual número vezes 11 dá 55?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "A rectangle is 7301 cm long and 7302 cm wide.",
+    "tr": "Um retângulo tem 7301 cm de comprimento e 7302 cm de largura.",
+    "check": null,
+    "pattern": "rect"
+   },
+   {
+    "en": "Find f(g(-7303)).",
+    "tr": "Encontre f(g(-7303)).",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Find the median of 7301, 7302, 7303, 7304.",
+    "tr": "Encontre a mediana de 7301, 7302, 7303, 7304.",
+    "check": null,
+    "pattern": "median"
+   },
+   {
+    "en": "1440 CE",
+    "tr": "1440 EC",
+    "check": null,
+    "pattern": "n_ce"
+   },
+   {
+    "en": "Which number times 7 is 28?",
+    "tr": "Qual número vezes 7 dá 28?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "10 years",
+    "tr": "10 anos",
+    "check": null,
+    "pattern": "n_years"
+   },
+   {
+    "en": "Counting to 10",
+    "tr": "Contar até 10",
+    "check": null,
+    "pattern": "counting_to"
+   },
+   {
+    "en": "Which number times 8 is 88?",
+    "tr": "Qual número vezes 8 dá 88?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the imaginary part of (7301 − 7302i)(7303 − 7304i).",
+    "tr": "Encontre a parte imaginária de (7301 − 7302i)(7303 − 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Start at 9 and count on 0.",
+    "tr": "Comece em 9 e conte 0 para a frente.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "5 tens + 6 ones = 56",
+    "tr": "5 dezenas + 6 unidades = 56",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "Start at 6 and count on 0.",
+    "tr": "Comece em 6 e conte 0 para a frente.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Solve x² − 7301x + 7302 = 7303.",
+    "tr": "Resolva x² − 7301x + 7302 = 7303.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Which number times 2 is 6?",
+    "tr": "Qual número vezes 2 dá 6?",
+    "check": null,
+    "pattern": "times_is"
+   }
+  ],
+  "frame": [
+   {
+    "en": "What does “contaminant” mean?",
+    "tr": "O que significa “contaminante”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “What you must do in a game.”",
+    "tr": "Qual palavra significa: “O que você deve fazer em um jogo.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “kind”.",
+    "tr": "Esse é o significado de “gentil”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “vein”.",
+    "tr": "Esse é o significado de “veia”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “electron” mean?",
+    "tr": "O que significa “elétron”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “vanishing point”.",
+    "tr": "Esse é o significado de “ponto de fuga”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “power”.",
+    "tr": "Esse é o significado de “potência”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “emergency”.",
+    "tr": "Esse é o significado de “emergência”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “court”.",
+    "tr": "Esse é o significado de “tribunal”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A curved structure over an opening.”",
+    "tr": "Qual palavra significa: “Uma estrutura curva sobre uma abertura.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “client”.",
+    "tr": "Esse é o significado de “cliente”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “helmet” mean?",
+    "tr": "O que significa “capacete”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “carbon dioxide” mean?",
+    "tr": "O que significa “dióxido de carbono”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “income”.",
+    "tr": "Esse é o significado de “renda”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A material that does not let heat or electricity pass through easily is an _____.",
+    "tr": "Complete a lacuna: Um material que não deixa o calor nem a eletricidade passarem facilmente é um _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “raw” mean?",
+    "tr": "O que significa “cru”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “cell” mean?",
+    "tr": "O que significa “célula”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Carries blood back to the heart.”",
+    "tr": "Qual palavra significa: “Leva sangue de volta ao coração.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “heart” mean?",
+    "tr": "O que significa “coração”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “belief”.",
+    "tr": "Esse é o significado de “crença”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Laws are rules made by a _____.",
+    "tr": "Complete a lacuna: As leis são regras feitas por um _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A young child who has just learned to walk.”",
+    "tr": "Qual palavra significa: “Alguém muito novo que acabou de aprender a andar.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “user”.",
+    "tr": "Esse é o significado de “usuário”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “user” mean?",
+    "tr": "O que significa “usuário”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Something harmful in water.”",
+    "tr": "Qual palavra significa: “Algo prejudicial na água.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “map”.",
+    "tr": "Esse é o significado de “mapa”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Giving a speaker your full attention and showing that you understand is _____ listening.",
+    "tr": "Complete a lacuna: Dar toda a sua atenção a quem fala e mostrar que você entende é a escuta _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “CPU”.",
+    "tr": "Esse é o significado de “CPU”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The Industrial Revolution began in _____.",
+    "tr": "Complete a lacuna: A Revolução Industrial começou na _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Passing water through sand or another material to remove particles is _____.",
+    "tr": "Complete a lacuna: Fazer a água passar pela areia ou por outro material para remover partículas é _____.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "There are _____ continents.",
+    "tr": "Há _____ continentes.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A goat stops eating and stands alone.",
+    "tr": "Uma cabra deixa de comer e fica sozinha.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fresh air",
+    "tr": "Ar fresco",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "If |r| < 1, the infinite sum is a/(1 − r).",
+    "tr": "Se |r| < 1, a soma infinita é a/(1 − r).",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Adapt your CV to each job.",
+    "tr": "Adapte o seu currículo a cada emprego.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The scientific study of the mind and behaviour is called what?",
+    "tr": "Como se chama o estudo científico da mente e do comportamento?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "transaction",
+    "tr": "transação",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A compass shows north.",
+    "tr": "Uma bússola aponta para o norte.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The first part of the day.",
+    "tr": "A primeira parte do dia.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Rain, snow and hail are forms of _____.",
+    "tr": "Chuva, neve e granizo são formas de _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Dividing bigger numbers",
+    "tr": "Divisão de números maiores",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Mass and energy balances",
+    "tr": "Balanços de massa e energia",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "rhythm",
+    "tr": "ritmo",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Circles",
+    "tr": "Círculos",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "It is short and common.",
+    "tr": "É curta e comum.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "We can fold and cut paper to make things.",
+    "tr": "Podemos dobrar e cortar papel para fazer coisas.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "People around the world have different beliefs.",
+    "tr": "As pessoas em todo o mundo têm crenças diferentes.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "climate",
+    "tr": "clima",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "wood, glass and metal have different properties",
+    "tr": "madeira, vidro e metal têm propriedades diferentes",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Curiosity is wanting to know.",
+    "tr": "A curiosidade é querer saber.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A patent is a legal right to an invention.",
+    "tr": "Uma patente é um direito legal a uma invenção.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a circle with its radius",
+    "tr": "um círculo com seu raio",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Vaccination uses a vaccine to prevent disease.",
+    "tr": "A vacinação usa uma vacina para prevenir doenças.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "foundation",
+    "tr": "fundação",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Force is measured in _____.",
+    "tr": "A força é medida em _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people use the same password everywhere.",
+    "tr": "Algumas pessoas usam a mesma senha em todos os lugares.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Eat many kinds of food.",
+    "tr": "Coma muitos tipos de alimentos.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Vaccines train the immune system; antibiotics treat bacteria, not viruses.",
+    "tr": "As vacinas treinam o sistema imunológico; os antibióticos tratam bactérias, não vírus.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Jupiter is the largest.",
+    "tr": "Júpiter é o maior.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Tens of millions of people died.",
+    "tr": "Dezenas de milhões de pessoas morreram.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Test the endpoints separately.",
+    "tr": "Estude os extremos separadamente.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Tricking people into giving personal information through fake messages is called _____.",
+    "tr": "Enganar as pessoas para que deem informações pessoais por meio de mensagens falsas se chama _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Selling goods directly to the public is called what?",
+    "tr": "Como se chama vender mercadorias diretamente ao público?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Does it grow?",
+    "tr": "Ele cresce?",
+    "check": "LaBSE 0.916 >= calibrated threshold 0.744",
+    "pattern": null
+   },
+   {
+    "en": "Devices called routers pass packets along until they reach the right address.",
+    "tr": "Dispositivos chamados roteadores passam os pacotes adiante até que cheguem ao endereço certo.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "photosynthesis: sunlight, water and carbon dioxide in, oxygen out",
+    "tr": "fotossíntese: entram luz solar, água e dióxido de carbono; sai oxigênio",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Yes, a tree is living.",
+    "tr": "Sim, uma árvore é um ser vivo.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The tube in which a piston moves.",
+    "tr": "O tubo dentro do qual um pistão se move.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A group of items remembered as one.",
+    "tr": "Um grupo de itens lembrados como um só.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "One byte is made of 8 bits.",
+    "tr": "Um byte é formado por 8 bits.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "pharmacist",
+    "tr": "farmacêutico",
+    "check": "LaBSE 0.914 >= calibrated threshold 0.744",
+    "pattern": null
+   },
+   {
+    "en": "What fraction of the bar is shaded?",
+    "tr": "Que fração da barra está sombreada?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "If the top ones digit is smaller, borrow one ten: it becomes 10 ones.",
+    "tr": "Se o algarismo das unidades de cima for menor, peça emprestada uma dezena: ela vira 10 unidades.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A formal agreement between countries is called a what?",
+    "tr": "Como se chama um acordo formal entre países?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "season",
+    "tr": "estação",
+    "check": "in-context round trip: A season is a part of the year.",
+    "pattern": null
+   },
+   {
+    "en": "Some people take the smaller digit from the bigger in every column.",
+    "tr": "Algumas pessoas subtraem, em cada coluna, o algarismo menor do maior.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Say: one, two, three, four.",
+    "tr": "Diga: um, dois, três, quatro.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Decomposers break down dead matter.",
+    "tr": "Os decompositores decompõem a matéria morta.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Newton's third law says every action has an equal and opposite reaction.",
+    "tr": "A terceira lei de Newton diz que toda ação tem uma reação igual e oposta.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "manufacturing",
+    "tr": "fabricação",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The steady pulse in music is called the beat.",
+    "tr": "A batida constante da música se chama pulsação.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The lowest common multiple (LCM) is the smallest number both divide into.",
+    "tr": "O mínimo múltiplo comum (MMC) é o menor número que é divisível pelos dois.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Make choices when money is limited.",
+    "tr": "Fazer escolhas quando o dinheiro é limitado.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The usual weather over many years.",
+    "tr": "As condições do tempo habituais ao longo de muitos anos.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Squeezing is compression.",
+    "tr": "Apertar o gás se chama compressão.",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Use the laws of logarithms.",
+    "tr": "Usar as propriedades dos logaritmos.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "dialysis",
+    "tr": "diálise",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "receipt",
+    "tr": "recibo",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "an agreement enforceable by law",
+    "tr": "um acordo exigível por lei",
+    "check": "LaBSE sentence 0.935 >= calibrated threshold 0.843",
+    "pattern": null
+   },
+   {
+    "en": "cooking oil",
+    "tr": "óleo de cozinha",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "A tool used for turning nuts and bolts is a what?",
+    "tr": "Como se chama uma ferramenta usada para girar porcas e parafusos?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.391, bi 0.291); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Where lines into the distance meet.",
+    "tr": "Onde se encontram as linhas que se afastam ao longe.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.415, bi 0.6875); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "staff",
+    "tr": "pauta",
+    "check": "deterministic checks pass; round trip logged (chrF 0.065, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Chunks make fewer items to hold.",
+    "tr": "Com os blocos, há menos itens para reter.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.343, bi 0.2397); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A time signature such as 4/4 tells you there are four beats in each bar and that a quarter note gets one beat.",
+    "tr": "Uma fórmula de compasso como 4/4 indica que há quatro tempos em cada compasso e que uma semínima vale um tempo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.425, bi 0.0436); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Divide from the left, then check by multiplying back.",
+    "tr": "Divida começando pela esquerda e depois verifique multiplicando.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.427, bi 0.177); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Friction slows it down.",
+    "tr": "O atrito a freia.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.351, bi 0.5928); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Split a two-digit number into tens and ones.",
+    "tr": "Decompor um número de dois algarismos em dezenas e unidades.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.503, bi 0.4871); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A file smooths surfaces.",
+    "tr": "Uma lima alisa superfícies.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.477, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In 4/4 time, a quarter note lasts one beat.",
+    "tr": "No compasso 4/4, a semínima dura um tempo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.295, bi 0.0263); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "barter",
+    "tr": "escambo",
+    "check": "deterministic checks pass; round trip logged (chrF 0.099, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "fins",
+    "tr": "nadadeiras",
+    "check": "deterministic checks pass; round trip logged (chrF 0.204, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "spanner",
+    "tr": "chave de boca",
+    "check": "deterministic checks pass; round trip logged (chrF 0.02, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Sun→Rain 1/5, Rain→Sun 2/5.",
+    "tr": "Sol→Chuva 1/5, Chuva→Sol 2/5.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.288, bi 0.0014); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "gills",
+    "tr": "brânquias",
+    "check": "deterministic checks pass; round trip logged (chrF 0.043, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Kind",
+    "tr": "Gentil",
+    "check": "deterministic checks pass; round trip logged (chrF 0.089, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The place of a digit gives its value.",
+    "tr": "A posição de um algarismo dá o seu valor.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.572, bi 0.0099); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Telling the time",
+    "tr": "Ler as horas",
+    "check": "deterministic checks pass; round trip logged (chrF 0.402, bi 0.0219); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count real things together every day.",
+    "tr": "Conte coisas reais junto com a criança todos os dias.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.581, bi 0.0011); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A hand tool with a heavy head, used for driving nails, is a hammer.",
+    "tr": "Uma ferramenta manual de cabeça pesada, usada para pregar pregos, é um martelo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.468, bi 0.176); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "crossing",
+    "tr": "faixa de pedestres",
+    "check": "deterministic checks pass; round trip logged (chrF 0.071, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Tidy",
+    "tr": "Arrumar",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Hand tools are powered by the user: hammers drive nails, screwdrivers turn screws, spanners turn nuts and bolts.",
+    "tr": "As ferramentas manuais são movidas pela força de quem as usa: os martelos pregam pregos, as chaves de fenda giram parafusos e as chaves de boca giram porcas e parafusos.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.551, bi 0.1036); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Gradient is rise over run.",
+    "tr": "A inclinação é o quanto sobe dividido pelo quanto avança.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.156, bi 0.2074); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Bark",
+    "tr": "Casca",
+    "check": "deterministic checks pass; round trip logged (chrF 0.087, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Test",
+    "tr": "Análise",
+    "check": "deterministic checks pass; round trip logged (chrF 0.096, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "the Prime Meridian",
+    "tr": "o meridiano de Greenwich",
+    "check": "deterministic checks pass; round trip logged (chrF 0.513, bi 0.0236); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Spaced practice beats cramming.",
+    "tr": "A prática espaçada funciona melhor do que estudar tudo na véspera.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.382, bi 0.209); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Times tables",
+    "tr": "Tabuada",
+    "check": "deterministic checks pass; round trip logged (chrF 0.122, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "deciduous",
+    "tr": "caducifólia",
+    "check": "deterministic checks pass; round trip logged (chrF 0.097, bi None); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

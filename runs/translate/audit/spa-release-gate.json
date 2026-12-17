@@ -1,0 +1,332 @@
+{
+ "language": "spa",
+ "rule": "a route passes when its audit has 0 serious errors; failed audits are kept; fixes are re-audited with a fresh seed",
+ "grader_kind": "ai",
+ "author": {
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "history": [
+  {
+   "seed": 661,
+   "date": "2026-12-15",
+   "kind": "release audit: stratified sample + all gated",
+   "n": 260,
+   "per_route": {
+    "reviewed-rewrite": 0,
+    "reviewed-confirmed": 0,
+    "gated-all": 0,
+    "frame": 0,
+    "code-built": 0
+   },
+   "serious": 0,
+   "serious_ids": [],
+   "minor": 8,
+   "pass": true,
+   "grader_kind": "ai",
+   "files": {
+    "runs/translate/audit/spa-seed661-a-blind.json": "d2e2dcb3a7e9daf0b37ef455cf9b9a0b10e054cf5da831031f3bcd30652139ce",
+    "runs/translate/audit/spa-seed661-a-grades.json": "147b431f132faef2b2614ef5fb65cec1d684c39144da4f6e8dedf735ea3dadd5",
+    "runs/translate/audit/spa-seed661-b-blind.json": "8e374e63c9f7c13ea13068713429978221ae2dfda87b360025867e14eb082fec",
+    "runs/translate/audit/spa-seed661-b-grades.json": "2524ae7177ab60eb2a9b806e7c20445a1ab6e2d138fe18a2f641ba254ca223c8",
+    "runs/translate/audit/spa-seed661-c-blind.json": "72c389a314d7c22e2036bac727718d2f4c6d45ccfc74a8c01821a32cb92464be",
+    "runs/translate/audit/spa-seed661-c-grades.json": "3afd31bada3296b098dd6546df337e83e3b44b2fc6c45a03d1f8618193ae017f",
+    "runs/translate/audit/spa-seed661-d-blind.json": "d48cf937aa29fe066ebdcd5a6c6e02fdf83cdaeb77358edf12fdce34e28bab1e",
+    "runs/translate/audit/spa-seed661-d-grades.json": "59e70f5c0a2f3f926b7f49a5b13b4fa2a5885ea7135dc96507de13c403d4e294",
+    "runs/translate/audit/spa-seed661-key.json": "003a44f7d061b17aeea0fe6930e61388ef286c83afcdbd9e90e803edfc693a32"
+   }
+  }
+ ],
+ "routes": {
+  "reviewed-rewrite-gated": {
+   "n": 140,
+   "ok": 133,
+   "minor": 7,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true,
+   "seed": 661,
+   "scope": "all audit-gated sentences (not a sample)",
+   "released_pool": {
+    "n": 140,
+    "sentences": {
+     "Music is written on a staff of five lines.": "La música se escribe en un pentagrama de cinco líneas.",
+     "Parallel lines meet at the vanishing point.": "Las líneas paralelas se encuentran en el punto de fuga.",
+     "Kind": "Amable",
+     "Test": "Análisis",
+     "Look at a building site from a safe distance.": "Mira una obra desde una distancia segura.",
+     "Count it and order more in time.": "Cuéntalo y pide más a tiempo.",
+     "In one-point perspective, parallel lines meet at a vanishing point.": "En la perspectiva con un punto de fuga, las líneas paralelas se encuentran en un punto de fuga.",
+     "Gradient is rise over run.": "La pendiente es lo que sube entre lo que avanza.",
+     "Plants and animals are living things.": "Toda planta y todo animal es un ser vivo.",
+     "It flooded every year.": "Se desbordaba todos los años.",
+     "The mode is the most common value.": "La moda es el valor más frecuente.",
+     "It spreads the building's weight into the ground.": "Reparte el peso del edificio en el suelo.",
+     "Times tables": "Tablas de multiplicar",
+     "A tool used for turning nuts and bolts is a what?": "¿Cómo se llama una herramienta que se usa para girar tuercas y pernos?",
+     "At the vanishing point.": "En el punto de fuga.",
+     "Beginning": "Principio",
+     "Bark": "Corteza",
+     "In 4/4 time, a quarter note lasts _____ beat.": "En compás de 4/4, una negra dura _____ pulso.",
+     "Read notes on a staff.": "Leer notas en un pentagrama.",
+     "Use a map key.": "Usar la leyenda de un mapa.",
+     "How high or low a sound is.": "Lo agudo o grave que es un sonido.",
+     "With a grown-up, make a torch bulb light using one battery and two wires.": "Con un adulto, enciende la bombilla de una linterna usando una pila y dos cables.",
+     "chunk": "bloque",
+     "In 4/4 time, a quarter note lasts one beat.": "En compás de 4/4, la negra dura un solo pulso.",
+     "key": "leyenda",
+     "Fair means equal shares here.": "Aquí, justo significa partes iguales.",
+     "ballot": "papeleta",
+     "A whole note is 4 beats.": "Una redonda vale 4 pulsos.",
+     "Sample": "Muestra",
+     "staff": "pentagrama",
+     "Mean, median and mode": "Media, mediana y moda",
+     "ceasefire": "alto el fuego",
+     "Subtracting means taking some away.": "Restar significa quitar una parte.",
+     "Name common site hazards.": "Nombrar peligros comunes en una obra.",
+     "Use sine, cosine and tangent in right-angled triangles.": "Usar el seno, el coseno y la tangente en triángulos rectángulos.",
+     "Antiderivative x².": "Primitiva: x².",
+     "Division facts": "Operaciones básicas de división",
+     "Careful, sharp folds make neat crafts.": "Los pliegues cuidadosos y bien marcados hacen que las manualidades queden bonitas.",
+     "Where do lines meet in one-point perspective?": "¿Dónde se encuentran las líneas en la perspectiva con un punto de fuga?",
+     "Raise the power by one and divide by the new power; add C.": "Suma uno al exponente y divide entre el nuevo exponente; añade C.",
+     "What is the steady pulse of music?": "¿Cómo se llama la pulsación constante de la música?",
+     "Account for every input and output.": "Ten en cuenta todas las entradas y salidas.",
+     "tooth decay": "caries",
+     "Differentiation": "Derivación",
+     "They meet at one point.": "Se encuentran en un punto.",
+     "tens rods and ones cubes": "barras de decenas y cubos de unidades",
+     "Prime Meridian": "Meridiano de Greenwich",
+     "Perimeter goes around; area fills the inside.": "El perímetro rodea la figura; el área llena el interior.",
+     "Ask if they are okay and stay with them.": "Pregúntale si está bien y quédate a su lado.",
+     "Taking away within 10": "Restar hasta 10",
+     "A musical staff has _____ lines.": "El pentagrama tiene _____ líneas.",
+     "Friction slows it down.": "La fricción la frena.",
+     "firewall": "cortafuegos",
+     "The equator goes around the middle of the Earth.": "El ecuador rodea la Tierra por la mitad.",
+     "Which one is living?": "¿Cuál es un ser vivo?",
+     "karate": "kárate",
+     "Separate whites and dark colours.": "Separa la ropa blanca de la oscura.",
+     "KEY": "LEYENDA",
+     "Add it up.": "Súmalo.",
+     "Use the series for e to the x.": "Usar la serie de e elevado a x.",
+     "intake, compression and power (then exhaust)": "admisión, compresión y expansión (y después escape)",
+     "Find the side opposite the angle, to 7303 d.p.": "Halla el cateto opuesto al ángulo, con 7303 cifras decimales.",
+     "Count how many catches you can make in a row.": "Cuenta cuántas veces seguidas puedes atrapar la pelota.",
+     "Note what they try.": "Anota lo que intenta.",
+     "Eigenvectors must be non-zero.": "Los vectores propios deben ser distintos de cero.",
+     "The flood left rich soil.": "La crecida dejaba un suelo fértil.",
+     "ore": "mena",
+     "Crawl": "Gatear",
+     "the Prime Meridian": "el meridiano de Greenwich",
+     "When it points to 6, it is half past.": "Cuando señala el 6, son y media.",
+     "List every row: T/F for each letter, then work out the statement.": "Enumera todas las filas: V/F para cada letra y luego evalúa el enunciado.",
+     "laundry": "colada",
+     "In one-point perspective, lines going into the distance meet at a single vanishing point on the horizon line.": "En la perspectiva con un punto de fuga, las líneas que se alejan en la distancia se encuentran en un único punto de fuga sobre la línea del horizonte.",
+     "So it is weather.": "Por lo tanto, es tiempo.",
+     "ember": "brasa",
+     "Its yearly floods left rich soil for crops.": "Sus crecidas anuales dejaban un suelo fértil para los cultivos.",
+     "Notes show high or low and long or short.": "Las notas indican si un sonido es agudo o grave y si es largo o corto.",
+     "An invoice is a bill.": "Una factura es un documento que pide un pago.",
+     "Subtraction is taking one number away from another.": "Restar es quitar un número de otro.",
+     "In 4/4 time, a whole note lasts four beats, a half note two beats and a quarter note one beat.": "En compás de 4/4, una redonda dura cuatro pulsos, una blanca dos pulsos y una negra un pulso.",
+     "a staff with whole, half and quarter notes": "un pentagrama con redondas, blancas y negras",
+     "Five lines; a whole note is four beats in 4/4 time.": "Cinco líneas; una redonda vale cuatro pulsos en compás de 4/4.",
+     "Measure twice, pin the pieces, then sew with small, even stitches.": "Mide dos veces, sujeta las piezas con alfileres y luego cose con puntadas pequeñas y regulares.",
+     "shoot": "brote",
+     "file": "lima",
+     "hem": "dobladillo",
+     "Screen": "Cribar",
+     "pitch": "altura",
+     "Power": "Expansión",
+     "Share an amount in a given ratio.": "Repartir una cantidad en una razón dada.",
+     "The line made by a fold.": "La línea que deja un pliegue.",
+     "Long division works from the leftmost digit of the dividend.": "La división larga empieza por la cifra de más a la izquierda del dividendo.",
+     "a parabola crossing at 2 and 3": "una parábola que corta el eje en 2 y 3",
+     "Clap the rhythm of your name: Vi-di is clap-clap.": "Marca con palmadas el ritmo de tu nombre: Vi-di es palmada-palmada.",
+     "evergreen": "de hoja perenne",
+     "Intake, compression, power, exhaust.": "Admisión, compresión, expansión, escape.",
+     "site": "obra",
+     "A plan for what will be taught in one lesson is called a lesson what?": "Un plan de lo que se va a enseñar en una clase se llama «… de clase». ¿Qué palabra falta?",
+     "To divide work fairly.": "Repartir el trabajo de forma justa.",
+     "Tidy": "Ordenar",
+     "Write a mass balance.": "Escribir un balance de materia.",
+     "An archivist looks after records.": "Un archivista se ocupa de los documentos.",
+     "Seedling": "Plántula",
+     "Some people mix up HCF and LCM.": "Algunas personas confunden el MCD y el mcm.",
+     "shin": "espinilla",
+     "Line up ones under ones, tens under tens, hundreds under hundreds.": "Alinea unidades debajo de unidades, decenas debajo de decenas y centenas debajo de centenas.",
+     "How many beats does a half note last in 4/4 time?": "¿Cuántos pulsos dura una blanca en compás de 4/4?",
+     "Attend": "Prestar atención",
+     "Sew a running stitch and a seam.": "Coser un hilván y una costura.",
+     "A tree that bears cones.": "Un árbol que produce piñas.",
+     "Plants and animals are _____ things.": "Toda planta y todo animal es un ser _____.",
+     "sole": "planta del pie",
+     "Where lines into the distance meet.": "Donde se encuentran las líneas que se alejan en la distancia.",
+     "stitch": "puntada",
+     "The hour hand is the shorter hand on a clock.": "La manecilla de las horas es la manecilla más corta del reloj.",
+     "Tens and ones (place value)": "Decenas y unidades (valor posicional)",
+     "deciduous": "de hoja caduca",
+     "Who or what the sentence is about.": "De quién o de qué trata la oración.",
+     "two lines meeting at one point": "dos rectas que se cortan en un punto",
+     "A musical staff has five lines.": "El pentagrama tiene cinco líneas.",
+     "Pond": "Estanque",
+     "pliers": "alicates",
+     "Write 0 in the answer for that place and carry on.": "Escribe 0 en esa posición del cociente y continúa.",
+     "It began in the 1700s.": "Comenzó en los años 1700, es decir, en el siglo XVIII.",
+     "A file smooths surfaces.": "Una lima alisa las superficies.",
+     "How many lines are on a musical staff?": "¿Cuántas líneas tiene un pentagrama?",
+     "Start low, focus, then increase magnification.": "Empieza con el aumento más bajo, enfoca y después sube el aumento.",
+     "LCM: smallest number both divide into.": "mcm: el menor número que es divisible entre los dos.",
+     "Multiply by the power, then lower it by one: 3x².": "Multiplica por el exponente y luego réstale uno: 3x².",
+     "A hard hat that protects the head.": "Un casco que protege la cabeza.",
+     "Subtract the ones first.": "Resta primero las unidades.",
+     "A zip is a fastener.": "Una cremallera es un tipo de cierre.",
+     "Prime Meridian:": "Meridiano de Greenwich:",
+     "Chunks make fewer items to hold.": "Los bloques hacen que haya menos elementos que retener.",
+     "a food chain from grass to rabbit to fox": "una cadena alimentaria de la hierba al conejo y al zorro",
+     "canopy": "dosel",
+     "Pin": "Poner alfileres",
+     "Fabric slips.": "La tela se resbala.",
+     "joule": "julio",
+     "Battery": "Pila"
+    }
+   },
+   "later_audits": [
+    {
+     "seed": 663,
+     "date": "2026-12-15",
+     "kind": "mini audit of the last fixes (lesson + interface) with decoys",
+     "n": 148,
+     "per_route": {
+      "decoy-ui": {
+       "ok": 10
+      },
+      "lesson-gated-new": {
+       "ok": 7
+      },
+      "ui-changed": {
+       "ok": 51,
+       "minor": 2
+      },
+      "lesson-changed": {
+       "ok": 62
+      },
+      "decoy-lesson": {
+       "ok": 10
+      },
+      "ui-held": {
+       "ok": 5
+      },
+      "lesson-gap": {
+       "ok": 1
+      }
+     },
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "spa-seed663-blind.json": "b2a51436cb9c8959d9ed2120324b6dc684b3c23a6efd3586f01841ed72085958",
+      "spa-seed663-grades.json": "3457c771c1101e2ccea64038e14f325af6e3f2153d11c1333740e32bb016e102",
+      "spa-seed663-mini-key.json": "ad52c4553430c8d85e921ba737bc37e4489b0fb1b7929e09764c695fc9e1cc0e"
+     },
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "A hard hat that protects the head.": "Una protección rígida para la cabeza.",
+       "A helmet worn on building sites.": "Protección para la cabeza que se usa en las obras.",
+       "A plan for what will be taught in one lesson is called a lesson what?": "Un plan de lo que se va a enseñar en una clase se llama “… de clase”. ¿Qué palabra falta?",
+       "A strap that holds you safely in a seat.": "Una correa que te sujeta al asiento para protegerte.",
+       "The line made by a fold.": "La línea que deja un doblez.",
+       "Money that is borrowed and must be paid back.": "Dinero que recibes y que debes devolver.",
+       "In one-point perspective, parallel lines meet at a vanishing point.": "En la perspectiva de un punto, las líneas paralelas se encuentran en un punto de fuga."
+      }
+     }
+    },
+    {
+     "seed": 771,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 45,
+     "per_route": {
+      "sense": {
+       "ok": 27,
+       "minor": 6
+      },
+      "decoy": {
+       "minor": 1,
+       "ok": 9
+      },
+      "fix": {
+       "ok": 2
+      }
+     },
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "spa-seed771-blind.json": "49fb31b5551ebb3669f9cca38f2aa9de7595512e939f4c9291afcf63e6e179ae",
+      "spa-seed771-grades.json": "6c58c2cc3c8bbc4601a2f37c6a6a77f2a80c4220b7ba0729bbb9aa8ad532b14f",
+      "spa-seed771-sense-key.json": "aa0d03b7d7cff4c478b8b8c77e1310ca7dc96668cfe9124fba689a785cec044f"
+     }
+    },
+    {
+     "seed": 771,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "concrete@teaching",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "concrete": "lo concreto"
+      }
+     }
+    },
+    {
+     "seed": 771,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "plan@engineering",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "plan": "el plano"
+      }
+     }
+    }
+   ]
+  },
+  "reviewed-rewrite": {
+   "n": 30,
+   "ok": 30,
+   "minor": 0,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "reviewed-confirmed": {
+   "n": 30,
+   "ok": 30,
+   "minor": 0,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "frame": {
+   "n": 30,
+   "ok": 29,
+   "minor": 1,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "code-built": {
+   "n": 30,
+   "ok": 30,
+   "minor": 0,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  }
+ }
+}

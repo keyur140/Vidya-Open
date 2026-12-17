@@ -1,0 +1,74 @@
+{
+ "author": {
+  "affiliations": [
+   "MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK",
+   "Independent researcher"
+  ],
+  "family_names": "PATEL",
+  "given_names": "KEYUR SHAILESHKUMAR",
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "note": "Conducted independently; not an official Brunel University London project.",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "environment": {
+  "platform": "Linux-6.18.44-fc-v445-x86_64-with-glibc2.39",
+  "python": "3.13.18"
+ },
+ "inputs": {
+  "content": {
+   "path": "vidya/subjects/content.py",
+   "sha256": "268f5550aa26bcb59d3f2b053e9cd8fcc788e771987668d0c0cf04b374ee029f"
+  },
+  "verifier": {
+   "path": "vidya/verify3.py",
+   "sha256": "50e6f29fb3ffa98dff39ecc826b5d09a1bace058f4028d149beddde6ab199598"
+  }
+ },
+ "notes": "Development run before OSF freeze. Source text cached locally, never bundled.",
+ "outputs": {
+  "results": {
+   "path": "runs/verify3/fact_verification.json",
+   "sha256": "b10cf0fb1c1a8e68a3a61ca08dd4550744f9b62971510eabce89f7864fc9020c"
+  }
+ },
+ "parameters": {
+  "independence": "strict families (D14)",
+  "match_mode": "meaning",
+  "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "nli_model_2": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+  "nli_model_3": "roberta-large-mnli",
+  "publishers_enabled": [
+   "simplewiki",
+   "wiktionary",
+   "wordnet",
+   "foldoc",
+   "mdn",
+   "mathsisfun",
+   "who_un",
+   "fao_ilo",
+   "uk_public",
+   "uk_more",
+   "usgov_seed",
+   "us_more",
+   "canada",
+   "esa",
+   "icrc",
+   "eu",
+   "tate",
+   "openstax",
+   "nasa",
+   "medlineplus"
+  ],
+  "rule": "verifier v7 (D24): lexical guards S0-S8 + polarity + coverage 0.8 + three NLI judges (all must agree)",
+  "wikipedia_all": false
+ },
+ "project": "Vidya Open",
+ "run": "verify3",
+ "utc_time": "2026-11-13T01:16:13Z",
+ "version": "0.1.0",
+ "post_processing": {
+  "date": "2026-11-13",
+  "what": "one third-party e-mail address inside a FOLDOC source excerpt replaced by '[email address removed]' (project rule: no e-mail anywhere); no statuses changed",
+  "results_sha256_after": "28c2d535da9d5c9e2d39dea35a239ce95f760d4d57dc810b4616a2ea60a2a0b4"
+ }
+}

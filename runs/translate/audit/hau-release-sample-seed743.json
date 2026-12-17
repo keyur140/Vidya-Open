@@ -1,0 +1,927 @@
+{
+ "language": "hau",
+ "seed": 743,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3932,
+  "code-built": 360,
+  "reviewed-rewrite-gated": 856,
+  "reviewed-confirmed": 176,
+  "frame": 840
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "year 2",
+    "tr": "shekara 2",
+    "check": null,
+    "pattern": "year_n"
+   },
+   {
+    "en": "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "tr": "Nemo gangaren least-squares b don maki (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "check": null,
+    "pattern": "lsq"
+   },
+   {
+    "en": "Start at 8 and count back 8.",
+    "tr": "Fara daga 8 sannan ƙirga baya 8.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "A rectangle is 7301 cm long and 7302 cm wide.",
+    "tr": "Murabba'i mai tsawo yana da tsawon 7301 cm da faɗin 7302 cm.",
+    "check": null,
+    "pattern": "rect"
+   },
+   {
+    "en": "4 tens + 7 ones = 47",
+    "tr": "goma-goma 4 + ɗaya-ɗaya 7 = 47",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+    "tr": "Don y″ − 7301y′ − 7302y = 7303, nemo tushen characteristic equation da ya fi girma.",
+    "check": null,
+    "pattern": "char_root"
+   },
+   {
+    "en": "So 20 ÷ 4 = 5.",
+    "tr": "Don haka 20 ÷ 4 = 5.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Find the range of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "Nemo tazarar 7301, 7302, 7303, 7304, 7305.",
+    "check": null,
+    "pattern": "range"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 + 7302i)(7303 + 7304i).",
+    "tr": "Nemo ɓangaren hasashe na (-7301 + 7302i)(7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "Nemo matsakaicin 7301, 7302, 7303, 7304, 7305.",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "Start at 5 and count back 5.",
+    "tr": "Fara daga 5 sannan ƙirga baya 5.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+    "tr": "Nemo ɓangaren hasashe na (7301 + 7302i)(7303 − 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Which number times 9 is 72?",
+    "tr": "Wace lamba idan an ninka ta da 9 za ta zama 72?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+    "tr": "Nemo mafi girman eigenvalue na [[7301, -7302], [7303, 7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "What is the smallest prime factor of 7301?",
+    "tr": "Mene ne mafi ƙanƙantar mai raba na prime na 7301?",
+    "check": null,
+    "pattern": "smallest_pf"
+   },
+   {
+    "en": "Find k.",
+    "tr": "Nemo k.",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Find 7301x − 7302 when x = -7303.",
+    "tr": "Nemo 7301x − 7302 idan x = -7303.",
+    "check": null,
+    "pattern": "find_when"
+   },
+   {
+    "en": "Which number times 9 is 81?",
+    "tr": "Wace lamba idan an ninka ta da 9 za ta zama 81?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 11 is 55?",
+    "tr": "Wace lamba idan an ninka ta da 11 za ta zama 55?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 6 is 18?",
+    "tr": "Wace lamba idan an ninka ta da 6 za ta zama 18?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 3 and count on 1.",
+    "tr": "Fara daga 3 sannan ƙirga gaba 1.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the determinant of [[-7301, -7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "tr": "Nemo determinant na [[-7301, -7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the limit as x → -7301 of (x² + 7302x − 7303) / (x + 7304).",
+    "tr": "Nemo iyaka yayin da x → -7301 na (x² + 7302x − 7303) / (x + 7304).",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+    "tr": "Lissafa integral na 7301x^7302 dx daga 7303 zuwa 7304.",
+    "check": null,
+    "pattern": "integral"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+    "tr": "Warware: 7301x + 7302y = -7303 da 7304x − 7305y = -7306.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+    "tr": "Warware: x + 7301y = -7302 da 7303x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, 7302) and (-7303, 7304).",
+    "tr": "Nemo gangaren layin da ya ratsa (-7301, 7302) da (-7303, 7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Counting to 10",
+    "tr": "Ƙirga har zuwa 10",
+    "check": null,
+    "pattern": "counting_to"
+   },
+   {
+    "en": "Which number times 8 is 56?",
+    "tr": "Wace lamba idan an ninka ta da 8 za ta zama 56?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (-7304, 7305, -7306).",
+    "tr": "Nemo dot product na (-7301, 7302, 7303) da (-7304, 7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   }
+  ],
+  "frame": [
+   {
+    "en": "What does “consistent” mean?",
+    "tr": "Me “tsayayye” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “vital signs” mean?",
+    "tr": "Me “alamomin rayuwa” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “heart”.",
+    "tr": "Wannan ita ce ma'anar “zuciya”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person who can describe your work.”",
+    "tr": "Wace kalma ce ke nufin: “Mutumin da zai iya bayyana aikinku.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A tool for gripping and bending.”",
+    "tr": "Wace kalma ce ke nufin: “Kayan aikin kamawa da lanƙwasawa.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “server”.",
+    "tr": "Wannan ita ce ma'anar “sabar”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A complete path around which electric current can flow is a _____.",
+    "tr": "Cike gurbin: Cikakkiyar hanyar da gudun lantarki zai iya zagayawa a cikinta _____ ce.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “prescription” mean?",
+    "tr": "Me “takardar magani” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “gravity” mean?",
+    "tr": "Me “ƙarfin nauyi” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “contaminant” mean?",
+    "tr": "Me “abin gurɓatawa” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Selling goods directly to the public is called _____.",
+    "tr": "Cike gurbin: Sayar da kaya kai tsaye ga jama'a ana kiransa _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The lesson of a story.”",
+    "tr": "Wace kalma ce ke nufin: “Abin da labari yake koyarwa.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The lesson that a story teaches is called its _____.",
+    "tr": "Cike gurbin: Darasin da labari yake koyarwa ana kiransa _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A plan for money.”",
+    "tr": "Wace kalma ce ke nufin: “Shirin kuɗi.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Government by the people.”",
+    "tr": "Wace kalma ce ke nufin: “Mulkin jama'a.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “client” mean?",
+    "tr": "Me “abokin hulɗa” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “reorder” mean?",
+    "tr": "Me “sake oda” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “plan” mean?",
+    "tr": "Me “taswirar gini” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A first model of a product, made to test an idea, is a _____.",
+    "tr": "Cike gurbin: Ƙirar farko ta wata haja, da aka yi don gwada wani tunani, ita ce _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The first stem and leaves.”",
+    "tr": "Wace kalma ce ke nufin: “Karan farko da ganyen farko.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “packet” mean?",
+    "tr": "Me “fakiti” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To order more goods.”",
+    "tr": "Wace kalma ce ke nufin: “A yi odar ƙarin kaya.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Deciding between options.”",
+    "tr": "Wace kalma ce ke nufin: “Yanke shawara tsakanin abubuwa da dama.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Molten rock that reaches the Earth's surface is called _____.",
+    "tr": "Cike gurbin: Narkakken dutse da ya iso doron Duniya ana kiransa _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “input” mean?",
+    "tr": "Me “shigarwa” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person who buys goods or services.”",
+    "tr": "Wace kalma ce ke nufin: “Mutumin da yake sayen kaya ko hidimomi.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A way to show depth in a drawing.”",
+    "tr": "Wace kalma ce ke nufin: “Hanyar nuna zurfi a cikin zane.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person trained to care for the sick or injured is a _____.",
+    "tr": "Cike gurbin: Mutumin da aka horar don kula da marasa lafiya ko waɗanda suka ji rauni _____ ne.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “promotion” mean?",
+    "tr": "Me “tallatawa” ke nufi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “respect”.",
+    "tr": "Wannan ita ce ma'anar “girmamawa”.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "crops",
+    "tr": "amfanin gona",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Famous buildings",
+    "tr": "Shahararrun gine-gine",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Clean water",
+    "tr": "Ruwa mai tsabta",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "butter",
+    "tr": "man shanu",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "6 ÷ 2 = 3 and 8 ÷ 2 = 4.",
+    "tr": "6 ÷ 2 = 3 da kuma 8 ÷ 2 = 4.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "zero",
+    "tr": "sifili",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Movement and exercise",
+    "tr": "Motsi da motsa jiki",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "veterinarian",
+    "tr": "likitan dabbobi",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "weather",
+    "tr": "yanayi",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What managers do",
+    "tr": "Abin da manajoji suke yi",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "one hundred",
+    "tr": "ɗari",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "cool running water",
+    "tr": "ruwan sanyi mai gudana",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "friend",
+    "tr": "aboki",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think managers only give orders.",
+    "tr": "Wasu mutane suna ganin manajoji suna ba da umarni ne kawai.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "ten",
+    "tr": "goma",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "breakfast",
+    "tr": "karin kumallo",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "History of traditional medicine",
+    "tr": "Tarihin maganin gargajiya",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "lawyer",
+    "tr": "lauya",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "the Thames",
+    "tr": "Kogin Thames",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Weather",
+    "tr": "Yanayi",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "camera",
+    "tr": "kyamara",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "soap",
+    "tr": "sabulu",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "wind speed",
+    "tr": "saurin iska",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "surgery",
+    "tr": "tiyata",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "running water",
+    "tr": "ruwa mai gudana",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A number system using only 0 and 1.",
+    "tr": "Tsarin lambobi wanda ke amfani da 0 da 1 kawai.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "pour",
+    "tr": "zuba",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "rain",
+    "tr": "ruwan sama",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "court",
+    "tr": "kotu",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "start",
+    "tr": "fara",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "The equator divides the Earth into the Northern and Southern Hemispheres.",
+    "tr": "Ikwaita ya raba Duniya zuwa ɓarin Duniya na Arewa da na Kudu.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think an animal chooses to adapt during its life.",
+    "tr": "Wasu mutane suna ganin dabba tana zaɓar ta dace da muhalli a lokacin rayuwarta.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fermentation is microbes changing sugar.",
+    "tr": "Tsimawa ita ce lokacin da ƙananan halittu suke sauya sukari.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "an agreement enforceable by law",
+    "tr": "yarjejeniyar da doka take tilasta bin ta",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "immune",
+    "tr": "garkuwa",
+    "check": "in-context round trip: Vaccines show the immune system a harmless version or part of a germ, so it can respond faster later.",
+    "pattern": null
+   },
+   {
+    "en": "Name common forces.",
+    "tr": "Faɗi nau'o'in ƙarfi da aka saba.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The variance is the mean of the squared distances from the mean.",
+    "tr": "Variance shi ne matsakaicin murabba'an nisa daga matsakaici.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "+ acceptance",
+    "tr": "+ karɓa",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "100 saved at 10% simple interest for 1 year earns how much?",
+    "tr": "100 da aka ajiye a kuɗin ruwa mai sauƙi na 10% na shekara 1 za su samar da nawa?",
+    "check": "LaBSE sentence 0.869 >= calibrated threshold 0.849",
+    "pattern": null
+   },
+   {
+    "en": "Do antibiotics work against viruses?",
+    "tr": "Shin antibiotics suna aiki a kan virus?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain magma and lava.",
+    "tr": "Bayyana magma da lava.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Current only flows in a complete loop.",
+    "tr": "Gudun lantarki yana gudana ne kawai a cikakken zagaye.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Safety rules and equipment protect miners.",
+    "tr": "Ƙa'idojin tsaro da kayan kariya suna kare masu haƙar ma'adinai.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "gravity",
+    "tr": "ƙarfin nauyi",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "The angles of a triangle add up to 180 degrees.",
+    "tr": "Kusurwoyin alwatika jimillarsu digiri 180 ne.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "designer",
+    "tr": "mai ƙira",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How many devices in your home connect to it?",
+    "tr": "Na'urori nawa ne a gidanku suke haɗuwa da shi?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "On the number line −3 is further left, so it is smaller.",
+    "tr": "A kan layin lambobi, −3 ya fi nisa a hagu, don haka ya fi ƙanƙanta.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How many are LED?",
+    "tr": "Nawa ne LED?",
+    "check": "LaBSE sentence 0.936 >= calibrated threshold 0.849",
+    "pattern": null
+   },
+   {
+    "en": "Describe different families and communities.",
+    "tr": "Bayyana iyalai da al'ummomi daban-daban.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "If the hypotenuse is 10 and θ = 30°, the opposite side is 10 × sin 30° = 5.",
+    "tr": "Idan hypotenuse 10 ne kuma θ = 30°, gefen kishiya shi ne 10 × sin 30° = 5.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people do everything for a person.",
+    "tr": "Wasu mutane suna yi wa mutum komai.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A very dry place.",
+    "tr": "Wuri mai tsananin bushewa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "income 500",
+    "tr": "kuɗin shiga 500",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Describe the stages of the water cycle.",
+    "tr": "Bayyana matakan zagayen ruwa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "plaque",
+    "tr": "plaque",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A cyclist rides a bicycle.",
+    "tr": "Mai hawan keke yana hawan keke.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The war was fought between the Allies and the Axis powers.",
+    "tr": "An gwabza yaƙin tsakanin ƙasashen Ƙawance (Allies) da ƙasashen Axis.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "conductor",
+    "tr": "conductor",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A sick animal may stop eating or behave differently.",
+    "tr": "Dabbar da ba ta da lafiya na iya daina cin abinci ko ta sauya hali.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "chef",
+    "tr": "babban mai girki",
+    "check": "deterministic checks pass; round trip logged (chrF 0.089, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Giving a speaker your full attention and showing that you understand is active listening.",
+    "tr": "Ba mai magana cikakkiyar kulawa da nuna cewa an fahimce shi shi ne sauraro da kulawa.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.506, bi 0.604); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "How many more Oranges than Grapes?",
+    "tr": "Da nawa Lemu suka fi Inabi yawa?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.531, bi 0.0006); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The pull between masses, like Earth pulling you down.",
+    "tr": "Jan da ke tsakanin abubuwa masu mass, kamar yadda Duniya take jan ku ƙasa.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.443, bi 0.0027); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Asphalt is a dark material for road surfaces.",
+    "tr": "Kwalta baƙin kayan ƙira ne na shimfiɗa hanyoyi.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.251, bi 0.0013); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "What does a thermometer measure?",
+    "tr": "Me ma'aunin zafi yake aunawa?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.26, bi 0.4092); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "formula",
+    "tr": "dabara",
+    "check": "deterministic checks pass; round trip logged (chrF 0.022, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Carry your plate to the sink.",
+    "tr": "Kai farantinku wurin wanke-wanke.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.385, bi 0.0019); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "armistice",
+    "tr": "yarjejeniyar tsagaita wuta",
+    "check": "deterministic checks pass; round trip logged (chrF 0.128, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Compress",
+    "tr": "Matse",
+    "check": "deterministic checks pass; round trip logged (chrF 0.391, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "It is short and common.",
+    "tr": "Gajeriya ce kuma kowa ya san ta.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.12, bi 0.0686); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Split into tens and ones.",
+    "tr": "Raba zuwa goma-goma da ɗaya-ɗaya.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.417, bi 0.0251); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "stitch",
+    "tr": "ɗinki",
+    "check": "deterministic checks pass; round trip logged (chrF 0.051, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Plates can move apart, push together or slide past each other.",
+    "tr": "Farantan tectonic na iya rabuwa da juna, su matse juna ko su zame ta gefen juna.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.518, bi 0.025); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count how many catches you can make in a row.",
+    "tr": "Ƙirga sau nawa za ku iya cafewa a jere.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.593, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Soap molecules have one end that sticks to water and one that sticks to oils, so they lift dirt and germs off the skin to be rinsed away.",
+    "tr": "Molecule na sabulu suna da gefe ɗaya da yake manne wa ruwa da ɗaya da yake manne wa mai, don haka suna ɗaga datti da ƙwayoyin cuta daga fata a ɗauraye su.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.58, bi 0.0065); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A headline is a news title.",
+    "tr": "Kanun labari shi ne taken labarin jarida.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.567, bi 0.2346); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Fins are for swimming and steering.",
+    "tr": "Ƙegen kifi na iyo ne da juya alƙibla.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.257, bi 0.0363); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Subtraction is taking one number away from another.",
+    "tr": "Ragi shi ne cire lamba ɗaya daga wata.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.383, bi 0.0019); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "pyramids by the Nile",
+    "tr": "daloli a gefen Nilu",
+    "check": "deterministic checks pass; round trip logged (chrF 0.382, bi 0.0007); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Filter",
+    "tr": "Tace",
+    "check": "deterministic checks pass; round trip logged (chrF 0.076, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A larger number is greater than a smaller number.",
+    "tr": "Babbar lamba ta fi ƙaramar lamba.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.537, bi 0.2451); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A board for mixing paints.",
+    "tr": "Allon da ake gauraya fenti a kai.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.398, bi 0.1652); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Put a bean on wet cotton wool in a jar.",
+    "tr": "Ɗora ƙwayar wake a kan auduga jiƙaƙƙiya a cikin kwalba.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.477, bi 0.1161); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Gradient = change in y ÷ change in x (rise over run).",
+    "tr": "Gangare = sauyin y ÷ sauyin x (hawa a raba da tafiya a kwance).",
+    "check": "deterministic checks pass; round trip logged (chrF 0.424, bi 0.001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find your pulse on your wrist.",
+    "tr": "Nemo bugun jininku a wuyan hannu.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.532, bi 0.0016); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Play catch with a grown-up.",
+    "tr": "Yi wasan cafe ƙwallo tare da wani babba.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.342, bi 0.0798); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Raw chicken was cut on a board.",
+    "tr": "An yanka ɗanyen naman kaza a kan allo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.445, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "alliance",
+    "tr": "ƙawance",
+    "check": "deterministic checks pass; round trip logged (chrF 0.095, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Adding means putting groups together.",
+    "tr": "Ƙari yana nufin haɗa rukunoni wuri ɗaya.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.428, bi 0.0551); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

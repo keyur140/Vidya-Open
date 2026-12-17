@@ -1,0 +1,997 @@
+{
+ "grader_kind": "ai",
+ "grader": "independent AI grader (Claude subagent), blind to route, method and earlier text",
+ "rule": "serious = changes the meaning, uses a wrong term (judge multi-meaning English words by the likely app/UI context; subject names should be the field), changes/drops/adds a number, a {placeholder}, or a symbol/emoji/bracket, or is ungrammatical enough to mislead. minor = meaning correct but wording unnatural or awkward, a small spelling or inflection slip, or a less common synonym. ok = correct and natural. House conventions (not errors): ASCII digits; polite আপনি; product/licence/standard/file names may stay Latin; unit = অধ্যায়; fragments may look incomplete.",
+ "grades": [
+  {
+   "id": "bw001",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw003",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw005",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw007",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw009",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw011",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw013",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw015",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw017",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw019",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw021",
+   "grade": "minor",
+   "reason": "'কি' is the question particle; Key should be spelled কী",
+   "suggested": "কী স্টেজ (ইংল্যান্ড)"
+  },
+  {
+   "id": "bw023",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw025",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw027",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw029",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw031",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw033",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw035",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw037",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw039",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw041",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw043",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw045",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw047",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw049",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw051",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw053",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw055",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw057",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw059",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw061",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw063",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw065",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw067",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw069",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw071",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw073",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw075",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw077",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw079",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw081",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw083",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw085",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw087",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw089",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw091",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw093",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw095",
+   "grade": "minor",
+   "reason": "adds 'game' not in source; slightly free",
+   "suggested": "বাইনারি উল্টানো"
+  },
+  {
+   "id": "bw097",
+   "grade": "minor",
+   "reason": "fragment reads slightly unnatural as a count label",
+   "suggested": "পরীক্ষায় উত্তীর্ণ"
+  },
+  {
+   "id": "bw099",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw101",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw103",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw105",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw107",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw109",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw111",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw113",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw115",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw117",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw119",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw121",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw123",
+   "grade": "minor",
+   "reason": "'যার জন্য' is awkward for a label prefix",
+   "suggested": "পাঠ দেখানো হচ্ছে:"
+  },
+  {
+   "id": "bw125",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw127",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw129",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw131",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw133",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw135",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw137",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw139",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw141",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw143",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw145",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw147",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw149",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw151",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw153",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw155",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw157",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw159",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw161",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw163",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw165",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw167",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw169",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw171",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw173",
+   "grade": "minor",
+   "reason": "less standard term for the engineering field",
+   "suggested": "পরিবহন ঘটনাবলি"
+  },
+  {
+   "id": "bw175",
+   "grade": "minor",
+   "reason": "redundant parenthetical added",
+   "suggested": "বণ্টন"
+  },
+  {
+   "id": "bw177",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw179",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw181",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw183",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw185",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw187",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw189",
+   "grade": "minor",
+   "reason": "wordy, parenthetical gloss",
+   "suggested": "জীবনী লক্ষণ (ভাইটাল সাইন)"
+  },
+  {
+   "id": "bw191",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw193",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw195",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw197",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw199",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw201",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw203",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw205",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw207",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw209",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw211",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw213",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw215",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw217",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw219",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw221",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw223",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw225",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw227",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw229",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw231",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw233",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw235",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw237",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw239",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw241",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw243",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw245",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw247",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw249",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw251",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw253",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw255",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw257",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw259",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw261",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw263",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw265",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw267",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw269",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw271",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw273",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw275",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw277",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw279",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw281",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw283",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw285",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw287",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw289",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw291",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw293",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw295",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw297",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw299",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw301",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw303",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw305",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw307",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw309",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw311",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw313",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw315",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw317",
+   "grade": "minor",
+   "reason": "ঝালাই is also used for 'review' elsewhere in the app; ambiguous",
+   "suggested": "ওয়েল্ডিংয়ের মৌলিক বিষয়"
+  },
+  {
+   "id": "bw319",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw321",
+   "grade": "minor",
+   "reason": "'কাজ-করা ক্যালকুলেটর' awkward",
+   "suggested": "চালু থাকলে Vidya Open একটি সত্যিকারের কার্যকর ক্যালকুলেটর হিসেবে খোলে। খুলতে আপনার PIN লিখে “=” চাপুন। অগ্রগতি আপনার PIN দিয়ে তালাবদ্ধ থাকে। সঙ্গে সঙ্গে লুকাতে 🙈 বা দুবার Esc চাপুন।"
+  },
+  {
+   "id": "bw323",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw325",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw327",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "bw329",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  }
+ ]
+}

@@ -1,0 +1,927 @@
+{
+ "language": "guj",
+ "seed": 78,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-confirmed": 1677,
+  "reviewed-rewrite": 2342,
+  "code-built": 349,
+  "reviewed-rewrite-gated": 442,
+  "frame": 837
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Find the dot product of (7301, 7302, 7303) and (-7304, -7305, -7306).",
+    "tr": "(7301, 7302, 7303) અને (-7304, -7305, -7306) નો અદિશ ગુણાકાર શોધો.",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the area of a circle of radius 7301, to 7302 decimal place.",
+    "tr": "7301 ત્રિજ્યાવાળા વર્તુળનું ક્ષેત્રફળ 7302 દશાંશ સ્થાન સુધી શોધો.",
+    "check": null,
+    "pattern": "circ_area"
+   },
+   {
+    "en": "Find the median of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "7301, 7302, 7303, 7304, 7305 નો મધ્યસ્થ શોધો.",
+    "check": null,
+    "pattern": "median"
+   },
+   {
+    "en": "Which number times 9 is 90?",
+    "tr": "કઈ સંખ્યાને 9 વડે ગુણતાં 90 મળે?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+    "tr": "[[7301, 7302], [-7303, 7304]] નું સૌથી મોટું લાક્ષણિક મૂલ્ય (eigenvalue) શોધો.",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = 7306.",
+    "tr": "ઉકેલો: 7301x + 7302y = -7303 અને 7304x − 7305y = 7306.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "A bag has 3 red and 5 blue balls.",
+    "tr": "એક થેલીમાં 3 લાલ અને 5 વાદળી દડા છે.",
+    "check": null,
+    "pattern": "bag"
+   },
+   {
+    "en": "Which number times 9 is 108?",
+    "tr": "કઈ સંખ્યાને 9 વડે ગુણતાં 108 મળે?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, -7303) and (-7304, 7305, -7306).",
+    "tr": "(-7301, -7302, -7303) અને (-7304, 7305, -7306) નો અદિશ ગુણાકાર શોધો.",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Which number times 8 is 88?",
+    "tr": "કઈ સંખ્યાને 8 વડે ગુણતાં 88 મળે?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "So 156 ÷ 4 = 39.",
+    "tr": "તેથી 156 ÷ 4 = 39.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Which number times 9 is 81?",
+    "tr": "કઈ સંખ્યાને 9 વડે ગુણતાં 81 મળે?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 1 and count on 1.",
+    "tr": "1 થી શરૂ કરીને 1 આગળ ગણો.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "How many metres are in 7301 km?",
+    "tr": "7301 કિલોમીટરમાં કેટલા મીટર હોય?",
+    "check": null,
+    "pattern": "m_in_km"
+   },
+   {
+    "en": "Start at 6 and count on 3.",
+    "tr": "6 થી શરૂ કરીને 3 આગળ ગણો.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "10 years",
+    "tr": "10 વર્ષ",
+    "check": null,
+    "pattern": "n_years"
+   },
+   {
+    "en": "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+    "tr": "(7301 + 7302i)(-7303 − 7304i) નો કાલ્પનિક ભાગ શોધો.",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+    "tr": "(7301, -7302, 7303) અને (-7304, -7305, -7306) નો અદિશ ગુણાકાર શોધો.",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+    "tr": "(7301 − 7302i)(7303 + 7304i) નો વાસ્તવિક ભાગ શોધો.",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+    "tr": "ઉકેલો: 7301x + 7302y = -7303 અને 7304x − 7305y = -7306.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the real part of (-7301 − 7302i)(7303 − 7304i).",
+    "tr": "(-7301 − 7302i)(7303 − 7304i) નો વાસ્તવિક ભાગ શોધો.",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Which number times 7 is 21?",
+    "tr": "કઈ સંખ્યાને 7 વડે ગુણતાં 21 મળે?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Solve 7301x + 7302 = -7303. x = ?",
+    "tr": "7301x + 7302 = -7303 ઉકેલો. x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, -7303) and (7304, 7305, 7306).",
+    "tr": "(7301, 7302, -7303) અને (7304, 7305, 7306) નો અદિશ ગુણાકાર શોધો.",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+    "tr": "પ્રથમ પદ 7301 અને ગુણોત્તર 7302/7303 વાળી સમગુણોત્તર શ્રેણીનો અનંત સુધીનો સરવાળો શોધો.",
+    "check": null,
+    "pattern": "geo_inf"
+   },
+   {
+    "en": "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+    "tr": "y″ + 7301y′ + 7302y = 7303 માટે લાક્ષણિક સમીકરણનું મોટું બીજ શોધો.",
+    "check": null,
+    "pattern": "char_root"
+   },
+   {
+    "en": "A triangle has angles 7301° and 7302°.",
+    "tr": "એક ત્રિકોણના બે ખૂણા 7301° અને 7302° છે.",
+    "check": null,
+    "pattern": "tri_angles"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, -7302) and (7303, 7304).",
+    "tr": "(-7301, -7302) અને (7303, 7304) માંથી પસાર થતી રેખાનો ઢાળ શોધો.",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+    "tr": "7305 આસપાસ 7302/(7303 + 7304x) ની ટેલર શ્રેણીમાં x^7301 નો સહગુણક શોધો.",
+    "check": null,
+    "pattern": "taylor"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, 7303) and (7304, -7305, -7306).",
+    "tr": "(7301, 7302, 7303) અને (7304, -7305, -7306) નો અદિશ ગુણાકાર શોધો.",
+    "check": null,
+    "pattern": "dot"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “loan”.",
+    "tr": "એ “લોન” નો અર્થ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “rehabilitation” mean?",
+    "tr": "“પુનર્વસન” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “belief” mean?",
+    "tr": "“માન્યતા” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “loop”.",
+    "tr": "એ “લૂપ” નો અર્થ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A rule made by a government.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “સરકાર દ્વારા બનાવવામાં આવેલ નિયમ.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Being free from being watched or disturbed.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “નિરીક્ષણ અથવા વિક્ષેપથી મુક્ત રહેવું.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “user” mean?",
+    "tr": "“વપરાશકર્તા” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “use-by date”.",
+    "tr": "એ “ઉપયોગની છેલ્લી તારીખ (use-by date)” નો અર્થ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Proof that you paid for something.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “તમે કોઈ વસ્તુ માટે ચૂકવણી કરી હતી તેનો પુરાવો.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “patient”.",
+    "tr": "એ “દર્દી” નો અર્થ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A usual way of doing things in a group.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “જૂથમાં કામ કરવાની સામાન્ય રીત.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “staff” mean?",
+    "tr": "“સ્વરલિપિની પાંચ રેખાઓ (staff)” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Glasses that protect the eyes.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “ચશ્મા જે આંખોને સુરક્ષિત કરે છે.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The date after which food may be unsafe.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “જે તારીખ પછી ખોરાક અસુરક્ષિત હોઈ શકે તે તારીખ.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Melted rock underground.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “જમીનની અંદરનો પીગળેલો પથ્થર.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hieroglyphs” mean?",
+    "tr": "“હાયરોગ્લિફ્સ” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Someone you like and trust.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “તમને ગમતી અને જેના પર તમે વિશ્વાસ કરો તે વ્યક્તિ.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “element”.",
+    "tr": "એ “તત્ત્વ” નો અર્થ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “subject” mean?",
+    "tr": "“વિષય” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person trained to care for the sick or injured is a _____.",
+    "tr": "ખાલી જગ્યા ભરો: બીમાર અથવા ઈજાગ્રસ્તની સંભાળ રાખવા માટે પ્રશિક્ષિત વ્યક્તિ _____ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “grain”.",
+    "tr": "એ “અનાજ” નો અર્થ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “promotion” mean?",
+    "tr": "“પ્રમોશન” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “How fast the music is.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “સંગીત કેટલું ઝડપી છે.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “fluoride” mean?",
+    "tr": "“ફ્લોરાઇડ” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “soap”.",
+    "tr": "એ “સાબુ” નો અર્થ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “palette” mean?",
+    "tr": "“રંગપટ્ટી (palette)” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To gently lengthen a muscle.”",
+    "tr": "કયા શબ્દનો અર્થ છે: “સ્નાયુને ધીમેથી લંબાવવા માટે.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “employer”.",
+    "tr": "એ “નોકરીદાતા” નો અર્થ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “longitude” mean?",
+    "tr": "“રેખાંશ (longitude)” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “literacy” mean?",
+    "tr": "“સાક્ષરતા” નો અર્થ શું છે?",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "Find",
+    "tr": "શોધો",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "hieroglyphs",
+    "tr": "હાયરોગ્લિફ્સ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "goggles",
+    "tr": "રક્ષણાત્મક ચશ્મા",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Communities",
+    "tr": "સમુદાયો",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "1 + ½ + ¼ + … = 2 (the whole bar is 2)",
+    "tr": "1 + ½ + ¼ + … = 2 (આખી પટ્ટી 2 છે)",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a variable",
+    "tr": "એક ચલ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "tractor",
+    "tr": "ટ્રેક્ટર",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Right and equal for everyone.",
+    "tr": "બધા માટે યોગ્ય અને સમાન.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Mixing two primary colours makes a secondary colour.",
+    "tr": "બે પ્રાથમિક રંગોને મિશ્રિત કરવાથી એક ગૌણ રંગ બને છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "variable",
+    "tr": "ચલ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What you feel inside, like happy or sad.",
+    "tr": "જે તમે અંદરથી અનુભવો છો, જેમ કે ખુશ અથવા ઉદાસ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Why are combs and scissors cleaned between clients?",
+    "tr": "ગ્રાહકો વચ્ચે કાંસકા અને કાતર કેમ સાફ કરવામાં આવે છે?",
+    "check": "LaBSE sentence 0.916 >= calibrated threshold 0.841",
+    "pattern": null
+   },
+   {
+    "en": "Many people moved from the countryside to cities to work in factories.",
+    "tr": "ઘણા લોકો ફેક્ટરીઓમાં કામ કરવા માટે ગામડામાંથી શહેરોમાં ગયા હતા.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Child development basics",
+    "tr": "બાળ વિકાસની મૂળભૂત બાબતો",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "granite",
+    "tr": "ગ્રેનાઇટ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Why is the foundation built first?",
+    "tr": "શા માટે પાયો પ્રથમ બાંધવામાં આવે છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Together they give any place an exact address.",
+    "tr": "એકસાથે તેઓ કોઈ પણ સ્થાનને ચોક્કસ સરનામું આપે છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "vegetables & fruit",
+    "tr": "ફળો અને શાકભાજી",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "emergency",
+    "tr": "કટોકટી",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A safe place to live.",
+    "tr": "રહેવા માટે સલામત સ્થળ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fresh air",
+    "tr": "તાજી હવા",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sing 'Happy Birthday' twice while you wash your hands.",
+    "tr": "તમારા હાથ ધોતી વખતે બે વાર 'હેપી બર્થડે' ગાઓ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Do simple chores.",
+    "tr": "સરળ ઘરકામ કરો.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "'What could we try to make it stand?'",
+    "tr": "'તેને ઊભું રાખવા આપણે શું અજમાવી શકીએ?'",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A child in the first year of life is called an infant.",
+    "tr": "જીવનના પ્રથમ વર્ષમાં બાળકને શિશુ કહેવામાં આવે છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Blood vessels that carry blood away from the heart are arteries.",
+    "tr": "રક્તવાહિનીઓ કે જે હૃદયમાંથી લોહી લઈ જાય છે તે ધમનીઓ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Switch off any that are not needed.",
+    "tr": "જેની જરૂર ન હોય તેની સ્વિચ બંધ કરો.",
+    "check": "LaBSE sentence 0.886 >= calibrated threshold 0.841",
+    "pattern": null
+   },
+   {
+    "en": "palette",
+    "tr": "રંગપટ્ટી (palette)",
+    "check": "term shown with its English original in brackets",
+    "pattern": null
+   },
+   {
+    "en": "Some people think 3² = 6.",
+    "tr": "કેટલાક લોકો માને છે કે 3² = 6.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Computers linked to share information.",
+    "tr": "માહિતી શેર કરવા માટે જોડાયેલા કમ્પ્યુટર્સ.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Ask if they are okay",
+    "tr": "પૂછો કે તેઓ ઠીક છે કે નહીં",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Radiation used to picture bones.",
+    "tr": "હાડકાંના ફોટા લેવા માટે વપરાતો કિરણોત્સર્ગ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Habitats",
+    "tr": "નિવાસસ્થાનો",
+    "check": "LaBSE 0.862 >= calibrated threshold 0.801",
+    "pattern": null
+   },
+   {
+    "en": "Use formative assessment.",
+    "tr": "રચનાત્મક મૂલ્યાંકન વાપરો.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "We run, jump and play to be strong and happy.",
+    "tr": "મજબૂત અને ખુશ રહેવા આપણે દોડીએ છીએ, કૂદીએ છીએ અને રમીએ છીએ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a morning routine in order",
+    "tr": "ક્રમમાં સવારનું રૂટિન",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The last number you say tells you how many there are.",
+    "tr": "તમે છેલ્લે જે સંખ્યા બોલો તે કહે છે કે કેટલાં છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Think of an older person you know.",
+    "tr": "તમે ઓળખો છો એવી કોઈ વૃદ્ધ વ્યક્તિ વિશે વિચારો.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Count the sides and corners to name a shape.",
+    "tr": "આકારનું નામ આપવા માટે તેની બાજુઓ અને ખૂણા ગણો.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Add the ones first, then the tens.",
+    "tr": "પહેલાં એકમ ઉમેરો, પછી દશક.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Cut off the extra strip.",
+    "tr": "વધારાની પટ્ટી કાપી નાખો.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How sharp the picture is.",
+    "tr": "ચિત્ર કેટલું સ્પષ્ટ છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "There are seven continents; Asia is the largest and the Pacific is the largest ocean.",
+    "tr": "સાત ખંડો છે; એશિયા સૌથી મોટો ખંડ છે અને પ્રશાંત સૌથી મોટો મહાસાગર છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Where information comes from.",
+    "tr": "માહિતી ક્યાંથી આવે છે તે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Logic and truth tables",
+    "tr": "તર્ક અને સત્યાર્થતા કોષ્ટકો",
+    "check": "LaBSE sentence 0.861 >= calibrated threshold 0.841",
+    "pattern": null
+   },
+   {
+    "en": "Which food is rich in vitamin C?",
+    "tr": "કયા ખોરાકમાં વિટામિન સી ભરપૂર હોય છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Clap the rhythm of your name: Vi-di is clap-clap.",
+    "tr": "તમારા નામની લય પર તાળી પાડો: વિ-દિ એટલે તાળી-તાળી.",
+    "check": "LaBSE sentence 0.843 >= calibrated threshold 0.841",
+    "pattern": null
+   },
+   {
+    "en": "Before bed.",
+    "tr": "સૂતાં પહેલાં.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In a binomial distribution, each trial has only two possible outcomes.",
+    "tr": "દ્વિપદી વિતરણમાં દરેક પ્રયોગનાં ફક્ત બે શક્ય પરિણામો હોય છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A friend is someone we like and trust.",
+    "tr": "મિત્ર એવી વ્યક્તિ છે જે આપણને ગમે છે અને જેના પર આપણે વિશ્વાસ કરીએ છીએ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "See that 11 to 19 are ten and some more.",
+    "tr": "જુઓ કે 11 થી 19 એટલે દસ અને થોડા વધુ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people apply f first in f(g(x)).",
+    "tr": "કેટલાક લોકો f(g(x)) માં પહેલાં f લાગુ કરે છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Is a keyboard an input or output device?",
+    "tr": "કીબોર્ડ ઇનપુટ ઉપકરણ છે કે આઉટપુટ?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Enzymes help the body's chemistry go faster.",
+    "tr": "ઉત્સેચકો શરીરની રાસાયણિક પ્રક્રિયાઓને ઝડપી બનાવવામાં મદદ કરે છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sew a running stitch and a seam.",
+    "tr": "કાચા ટાંકા અને એક સીમ સીવો.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Protons have a positive electric charge.",
+    "tr": "પ્રોટોન પર ધન વીજભાર હોય છે.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Is two tablets at once the same?",
+    "tr": "શું એકસાથે બે ગોળી લેવી એ સરખું જ છે?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Choose a suitable average.",
+    "tr": "યોગ્ય સરેરાશ પસંદ કરો.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What three things does a plant need to make food?",
+    "tr": "વનસ્પતિને ખોરાક બનાવવા કઈ ત્રણ વસ્તુઓ જોઈએ?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain what each digit is worth.",
+    "tr": "દરેક અંકની કિંમત કેટલી છે તે સમજાવો.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Antiderivative x².",
+    "tr": "પ્રતિવિકલિત x².",
+    "check": "deterministic checks pass; round trip logged (chrF 0.211, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The radius of convergence of a power series is the radius of the largest disk in which the series converges.",
+    "tr": "ઘાત શ્રેણીની અભિસરણ ત્રિજ્યા એટલે જેમાં શ્રેણી અભિસારી હોય તેવી સૌથી મોટી તકતીની ત્રિજ્યા.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.582, bi 0.0003); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Wash",
+    "tr": "ધુઓ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.1, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A library lends books.",
+    "tr": "પુસ્તકાલય પુસ્તકો વાંચવા આપે છે.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.539, bi 0.5); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "catalyst",
+    "tr": "ઉદ્દીપક",
+    "check": "deterministic checks pass; round trip logged (chrF 0.039, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Point to each thing as you say its number.",
+    "tr": "દરેક વસ્તુની સંખ્યા બોલો ત્યારે તેના તરફ આંગળી ચીંધો.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.491, bi 0.0122); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A board for mixing paints.",
+    "tr": "રંગો ભેળવવા માટેનું પાટિયું.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.479, bi 0.5898); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Style",
+    "tr": "સજાવટ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.097, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A negative times a negative is positive.",
+    "tr": "ઋણ ગુણ્યા ઋણ ધન થાય છે.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.148, bi 0.2238); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Laws of indices",
+    "tr": "ઘાતાંકના નિયમો",
+    "check": "deterministic checks pass; round trip logged (chrF 0.2, bi 0.002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "laundry",
+    "tr": "કપડાંની ધુલાઈ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.078, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "One box in a spreadsheet.",
+    "tr": "સ્પ્રેડશીટનું એક ખાનું.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.516, bi 0.0005); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the common difference of an arithmetic sequence.",
+    "tr": "સમાંતર શ્રેણીનો સામાન્ય તફાવત શોધો.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.458, bi 0.028); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Negative numbers",
+    "tr": "ઋણ સંખ્યાઓ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.444, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A fair dice gives P(6) = 1/6.",
+    "tr": "ન્યાયી પાસા માટે P(6) = 1/6.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.376, bi 0.0056); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Order does not matter: combinations.",
+    "tr": "ક્રમ મહત્ત્વનો નથી: સંચય.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.336, bi 0.3467); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Algebraic expressions",
+    "tr": "બૈજિક પદાવલિઓ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.113, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Split into tens and ones, multiply each, then add.",
+    "tr": "દશક અને એકમમાં વહેંચો, દરેકને ગુણો, પછી ઉમેરો.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.51, bi 0.027); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "pour",
+    "tr": "રેડો",
+    "check": "deterministic checks pass; round trip logged (chrF 0.125, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Describe pharaohs and hieroglyphs.",
+    "tr": "ફારુનો અને ચિત્રલિપિનું વર્ણન કરો.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.536, bi 0.0152); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The least-squares regression line passes through the mean of x and the mean of y.",
+    "tr": "ન્યૂનતમ વર્ગ નિયતસંબંધ રેખા x ના મધ્યક અને y ના મધ્યકમાંથી પસાર થાય છે.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.579, bi 0.0013); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Hypotenuse?",
+    "tr": "કર્ણ?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.11, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Separate",
+    "tr": "અલગ રાખો",
+    "check": "deterministic checks pass; round trip logged (chrF 0.577, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "halves filling a bar",
+    "tr": "પટ્ટીને ભરતા અડધા ભાગ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.441, bi 0.0273); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A tiny germ that reproduces inside cells.",
+    "tr": "કોષોની અંદર પ્રજનન કરતું ખૂબ નાનું જંતુ.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.484, bi 0.008); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Spread tells how far data are from the middle.",
+    "tr": "પ્રસાર બતાવે છે કે માહિતી વચ્ચેથી કેટલી દૂર છે.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.379, bi 0.1024); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The variance is the mean of the squared distances from the mean.",
+    "tr": "વિચરણ એટલે મધ્યકથી અંતરના વર્ગોનો મધ્યક.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.506, bi 0.0024); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Living and non-living things",
+    "tr": "સજીવ અને નિર્જીવ વસ્તુઓ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.353, bi 0.0024); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Matrices and determinants",
+    "tr": "શ્રેણિક અને નિશ્ચાયક",
+    "check": "deterministic checks pass; round trip logged (chrF 0.211, bi 0.0265); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Line up ones under ones, tens under tens, hundreds under hundreds.",
+    "tr": "એકમ નીચે એકમ, દશક નીચે દશક, સેંકડા નીચે સેંકડા ગોઠવો.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.242, bi 0.1086); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

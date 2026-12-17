@@ -1,0 +1,907 @@
+{
+ "grader_kind": "ai",
+ "grader": "independent AI grader (Claude subagent), blind to route and method",
+ "rule": "serious = changes meaning, wrong term, changed/dropped/added number, broken formula/symbol, or ungrammatical enough to mislead (standard Gujarati school terms like બીજ, દશક/એકમ, છેદ/અંશ, વદી, મધ્યક are correct; Latin term in brackets allowed); minor = correct meaning but unnatural/awkward wording, small spelling/inflection slip, or less common synonym; ok = correct and natural.",
+ "grades": [
+  {
+   "id": "g000",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g001",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g002",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g003",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g004",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g005",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g006",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g007",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g008",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g009",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g010",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g011",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g012",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g013",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g014",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g015",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g016",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g017",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g018",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g019",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g020",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g021",
+   "grade": "minor",
+   "reason": "'નાગરિક' means citizen; 'civilian' specifically means a non-military person, so the vocabulary meaning is blurred.",
+   "suggested": "“બિન-લશ્કરી નાગરિક” નો અર્થ શું છે?"
+  },
+  {
+   "id": "g022",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g023",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g024",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g025",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g026",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g027",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g028",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g029",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g030",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g031",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g032",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g033",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g034",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g035",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g036",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g037",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g038",
+   "grade": "minor",
+   "reason": "'ગાળણ' normally means filtration; screening/sieving is usually 'ચાળવું/ચાળણ'.",
+   "suggested": "ચાળણી વડે ચાળવું"
+  },
+  {
+   "id": "g039",
+   "grade": "minor",
+   "reason": "Calque 'કંઈક કે જે...' is unnatural Gujarati.",
+   "suggested": "કયા શબ્દનો અર્થ છે: “નુકસાન પહોંચાડી શકે તેવી વસ્તુ.”"
+  },
+  {
+   "id": "g040",
+   "grade": "minor",
+   "reason": "'દસ્તાવેજ' is masculine: should be 'ટૂંકો', not 'ટૂંકું'.",
+   "suggested": "સીવી, જેને રેઝ્યૂમે પણ કહેવામાં આવે છે, તે એક ટૂંકો દસ્તાવેજ છે જે તમારા શિક્ષણ, કૌશલ્ય અને કાર્ય અનુભવની સૂચિ આપે છે."
+  },
+  {
+   "id": "g041",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g042",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g043",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g044",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g045",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g046",
+   "grade": "minor",
+   "reason": "Rendered as an imperative verb ('pin it'); if 'Pin' is a noun (the object) this should be the noun.",
+   "suggested": "પિન"
+  },
+  {
+   "id": "g047",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g048",
+   "grade": "minor",
+   "reason": "'સખત ટોપી' is a literal calque; the item is a safety helmet.",
+   "suggested": "એ “સલામતી હેલ્મેટ (hard hat)” નો અર્થ છે."
+  },
+  {
+   "id": "g049",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g050",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g051",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g052",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g053",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g054",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g055",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g056",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g057",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g058",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g059",
+   "grade": "minor",
+   "reason": "'સુધીમાં' reads as 'by (the time of) 10'; 'within 10' is 'સુધીની'.",
+   "suggested": "10 સુધીની બાદબાકી"
+  },
+  {
+   "id": "g060",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g061",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g062",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g063",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g064",
+   "grade": "minor",
+   "reason": "'ખુલ્લો પ્રશ્ન' is literal; an open(-ended) question is usually 'મુક્ત જવાબવાળો પ્રશ્ન'.",
+   "suggested": "એ “મુક્ત જવાબવાળો પ્રશ્ન (open question)” નો અર્થ છે."
+  },
+  {
+   "id": "g065",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g066",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g067",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g068",
+   "grade": "minor",
+   "reason": "'note' is ambiguous; 'સૂર' fits only a musical note (standard term 'સ્વર'); a written note would be 'નોંધ'.",
+   "suggested": "“સ્વર (note)” નો અર્થ શું છે?"
+  },
+  {
+   "id": "g069",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g070",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g071",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g072",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g073",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g074",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g075",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g076",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g077",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g078",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g079",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g080",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g081",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g082",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g083",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g084",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g085",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g086",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g087",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g088",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g089",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g090",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g091",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g092",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g093",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g094",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g095",
+   "grade": "minor",
+   "reason": "'ભોજન ગણતરી કરો' is ungrammatical (needs 'ગણો' / 'ની ગણતરી કરો'); 'ભોજન' means a meal rather than a food item.",
+   "suggested": "આજે તમારા રસોડામાં એક પ્રકારના ખાદ્યપદાર્થને ગણો અને એક અઠવાડિયા પછી ફરીથી ગણો."
+  },
+  {
+   "id": "g096",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g097",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g098",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g099",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g100",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g101",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g102",
+   "grade": "minor",
+   "reason": "'જીવન-સંકેતો' is an uncommon coinage; usual is 'જીવનનાં ચિહ્નો' or 'વાઇટલ સાઇન્સ'.",
+   "suggested": "જીવનનાં મુખ્ય ચિહ્નો (vital signs)"
+  },
+  {
+   "id": "g103",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g104",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g105",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g106",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g107",
+   "grade": "minor",
+   "reason": "'સાડા થાય છે' is incomplete; Gujarati says 'સાડા ___ વાગ્યા'.",
+   "suggested": "જ્યારે તે 6 પર હોય, ત્યારે સાડા ___ વાગ્યા હોય છે (અડધો કલાક વીત્યો હોય છે)."
+  },
+  {
+   "id": "g108",
+   "grade": "minor",
+   "reason": "'ટૂથપેસ્ટ સાથે' is a calque of 'with'; instrumental 'થી' is natural.",
+   "suggested": "ફ્લોરાઇડવાળી ટૂથપેસ્ટથી દિવસમાં બે વાર બ્રશ કરો."
+  },
+  {
+   "id": "g109",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g110",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g111",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g112",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g113",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g114",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g115",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g116",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g117",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g118",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g119",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g120",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g121",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g122",
+   "grade": "minor",
+   "reason": "Spelling: 'જીવનરીત' should be 'જીવનરીતિ' (or 'જીવનશૈલી').",
+   "suggested": "લોકોના જૂથના સહિયારા વિચારો, રિવાજો અને જીવનરીતિ તેની સંસ્કૃતિ છે."
+  },
+  {
+   "id": "g123",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g124",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g125",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g126",
+   "grade": "minor",
+   "reason": "English word order calque and missing plural agreement (લીલાં પાંદડાં).",
+   "suggested": "જે વૃક્ષો આખું વર્ષ લીલાં પાંદડાં રાખે છે તે સદાબહાર કહેવાય છે."
+  },
+  {
+   "id": "g127",
+   "grade": "minor",
+   "reason": "'એક ફોટોમાં' is a calque of the article; unnatural.",
+   "suggested": "ફોટામાંની મુખ્ય વસ્તુ."
+  },
+  {
+   "id": "g128",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g129",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g130",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g131",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g132",
+   "grade": "minor",
+   "reason": "'વપરાયેલી' (used, past) should be habitual 'વપરાતી'.",
+   "suggested": "કયા શબ્દનો અર્થ છે: “પાક ઉગાડવા અથવા પ્રાણીઓ ઉછેરવા માટે વપરાતી જમીન.”"
+  },
+  {
+   "id": "g133",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g134",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g135",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g136",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g137",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g138",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g139",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g140",
+   "grade": "serious",
+   "reason": "'તડકો' means sunshine/sunlight, not the Sun itself ('સૂર્ય'); wrong term unless context is explicitly weather/sunlight.",
+   "suggested": "સૂર્ય"
+  },
+  {
+   "id": "g141",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g142",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g143",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g144",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g145",
+   "grade": "minor",
+   "reason": "Inconsistent spelling: 'મિલિલીટર' vs 'લિટર'; standard 'મિલિલિટર'.",
+   "suggested": "એક લિટર 1000 મિલિલિટર બરાબર છે."
+  },
+  {
+   "id": "g146",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g147",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g148",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  },
+  {
+   "id": "g149",
+   "grade": "ok",
+   "reason": "",
+   "suggested": ""
+  }
+ ]
+}

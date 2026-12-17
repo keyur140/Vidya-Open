@@ -1,0 +1,927 @@
+{
+ "language": "arb",
+ "seed": 501,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 4074,
+  "code-built": 319,
+  "reviewed-rewrite-gated": 543,
+  "reviewed-confirmed": 388,
+  "frame": 935
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+    "tr": "أوجد الجزء الحقيقي من (7301 + 7302i)(7303 + 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Solve 7301x − 7302 = 7303. x = ?",
+    "tr": "حل 7301x − 7302 = 7303. x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Find the median of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "أوجد الوسيط لـ 7301, 7302, 7303, 7304, 7305.",
+    "check": null,
+    "pattern": "median"
+   },
+   {
+    "en": "How many tens are in 7301?",
+    "tr": "كم عشرة في 7301؟",
+    "check": null,
+    "pattern": "tens_in"
+   },
+   {
+    "en": "Share 7301 in the ratio 7302 : 7303.",
+    "tr": "قسّم 7301 بنسبة 7302 : 7303.",
+    "check": null,
+    "pattern": "share"
+   },
+   {
+    "en": "Which number times 10 is 40?",
+    "tr": "ما العدد الذي إذا ضُرب في 10 كان الناتج 40؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Solve x² − 7x + 12 = 0.",
+    "tr": "حل x² − 7x + 12 = 0.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(7303 + 7304i).",
+    "tr": "أوجد الجزء التخيلي من (-7301 − 7302i)(7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "So 1 + ½ + ¼ + … = 2.",
+    "tr": "إذن 1 + ½ + ¼ + … = 2.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Solve 7301x − 7302 = -7303. x = ?",
+    "tr": "حل 7301x − 7302 = -7303. x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Start at 3 and count on 1.",
+    "tr": "ابدأ من 3 وعُدّ 1 إلى الأمام.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 4 and count on 1.",
+    "tr": "ابدأ من 4 وعُدّ 1 إلى الأمام.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "100 years",
+    "tr": "100 سنة",
+    "check": null,
+    "pattern": "n_years"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+    "tr": "حل: 7301x + 7302y = 7303 و7304x − 7305y = -7306.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Start at 4 and count on 6.",
+    "tr": "ابدأ من 4 وعُدّ 6 إلى الأمام.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "3 tens + 8 ones = 38",
+    "tr": "3 عشرات + 8 آحاد = 38",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and x − 7304y = 7305.",
+    "tr": "حل: 7301x + 7302y = -7303 وx − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the limit as x → -7301 of (x² − 7302) / (x + 7303).",
+    "tr": "أوجد نهاية (x² − 7302) / (x + 7303) عندما x → -7301.",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, 7308, 7309]].",
+    "tr": "أوجد محدد [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, 7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 4 and count back 2.",
+    "tr": "ابدأ من 4 وعُدّ 2 إلى الخلف.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "(If 7302 is prime, type 7303.)",
+    "tr": "(إذا كان 7302 عددًا أوليًا، فاكتب 7303.)",
+    "check": null,
+    "pattern": "if_prime"
+   },
+   {
+    "en": "Start at 5 and count back 2.",
+    "tr": "ابدأ من 5 وعُدّ 2 إلى الخلف.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "tr": "أوجد محدد [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, -7302], [7303, -7304]].",
+    "tr": "أوجد أكبر قيمة ذاتية للمصفوفة [[7301, -7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+    "tr": "حل: x + 7301y = 7302 و7303x − 7304y = -7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Solve x² + 7301x − 7302 = 7303.",
+    "tr": "حل x² + 7301x − 7302 = 7303.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+    "tr": "أوجد الحد رقم 7301 من المتتالية 7302, 7303, -7304, -7305, …",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "5 tens + 6 ones = 56",
+    "tr": "5 عشرات + 6 آحاد = 56",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+    "tr": "أوجد معامل x^7301 في متسلسلة تايلور للدالة 7302/(7303 − 7304x) حول 7305.",
+    "check": null,
+    "pattern": "taylor"
+   },
+   {
+    "en": "Find the limit as x → 7301 of (x² + 7302x − 7303) / (x − 7304).",
+    "tr": "أوجد نهاية (x² + 7302x − 7303) / (x − 7304) عندما x → 7301.",
+    "check": null,
+    "pattern": "limit"
+   }
+  ],
+  "frame": [
+   {
+    "en": "What does “palette” mean?",
+    "tr": "ما معنى “لوحة الألوان”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Helps lift dirt and germs off skin.”",
+    "tr": "أي كلمة تعني: “يساعد على إزالة الأوساخ والجراثيم عن الجلد.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: On a traffic light, the colour that means stop is _____.",
+    "tr": "املأ الفراغ: في إشارة المرور، اللون الذي يعني توقف هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The branch of government that makes laws is the _____.",
+    "tr": "املأ الفراغ: فرع الحكم الذي يضع القوانين هو السلطة _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “evaporation” mean?",
+    "tr": "ما معنى “التبخّر”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “employer”.",
+    "tr": "هذا هو معنى “صاحب العمل”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The art and science of designing buildings is _____.",
+    "tr": "املأ الفراغ: فن تصميم المباني وعلمه هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “power” mean?",
+    "tr": "ما معنى “القدرة”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Made by mixing two primaries.”",
+    "tr": "أي كلمة تعني: “يُصنع بخلط لونين أساسيين.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “An injury where the skin is broken.”",
+    "tr": "أي كلمة تعني: “إصابة يتمزق فيها الجلد.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person who is walking on or beside a road is a _____.",
+    "tr": "املأ الفراغ: الشخص الذي يمشي على الطريق أو بجانبه هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The study of the basic questions about knowledge, truth and how to live is _____.",
+    "tr": "املأ الفراغ: دراسة الأسئلة الأساسية عن المعرفة والحقيقة وكيف نعيش هي _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Help given before a doctor arrives.”",
+    "tr": "أي كلمة تعني: “مساعدة تُقدَّم قبل وصول الطبيب.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A part of a program that repeats instructions is a _____.",
+    "tr": "املأ الفراغ: الجزء من البرنامج الذي يكرر التعليمات هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “needle”.",
+    "tr": "هذا هو معنى “الإبرة”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “remedy”.",
+    "tr": "هذا هو معنى “العلاج”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “client” mean?",
+    "tr": "ما معنى “الزبون”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “One hundred years.”",
+    "tr": "أي كلمة تعني: “مائة سنة.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “remedy” mean?",
+    "tr": "ما معنى “العلاج”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The natural home of a plant or animal is its _____.",
+    "tr": "املأ الفراغ: المنزل الطبيعي لنبات أو حيوان هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “transaction”.",
+    "tr": "هذا هو معنى “معاملة”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “skill”.",
+    "tr": "هذا هو معنى “المهارة”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The list of everything in a library.”",
+    "tr": "أي كلمة تعني: “قائمة بكل ما في المكتبة.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A substance in food the body needs.”",
+    "tr": "أي كلمة تعني: “مادة في الطعام يحتاجها الجسم.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Checking learning during teaching in order to adjust it is _____ assessment.",
+    "tr": "املأ الفراغ: التحقق من التعلّم في أثناء التدريس من أجل تعديله هو تقويم _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “steam engine” mean?",
+    "tr": "ما معنى “المحرك البخاري”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “counsellor” mean?",
+    "tr": "ما معنى “مرشد”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “law” mean?",
+    "tr": "ما معنى “القانون”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “seat belt”.",
+    "tr": "هذا هو معنى “حزام الأمان”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The rulers of ancient Egypt were called _____.",
+    "tr": "املأ الفراغ: كان حكام مصر القديمة يُسمَّون _____.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "Communities",
+    "tr": "المجتمعات",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Picture",
+    "tr": "الصورة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "haiku",
+    "tr": "الهايكو",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Right dose",
+    "tr": "الجرعة الصحيحة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "character",
+    "tr": "شخصية",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "bacteria",
+    "tr": "البكتيريا",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "breakfast",
+    "tr": "الإفطار",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "two",
+    "tr": "اثنان",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "bread",
+    "tr": "الخبز",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a timeline",
+    "tr": "خط زمني",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person trained to care for the sick or injured is a _____.",
+    "tr": "الشخص المدرب لرعاية المرضى أو الجرحى هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Universal Declaration of Human Rights was adopted by the United Nations General Assembly.",
+    "tr": "الإعلان العالمي لحقوق الإنسان اعتمدته الجمعية العامة للأمم المتحدة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "CONTRACT",
+    "tr": "العقد",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "arteries",
+    "tr": "الشرايين",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "acceptance",
+    "tr": "القبول",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "declaration",
+    "tr": "إعلان",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think 0.5 is smaller than 0.25 because 5 is less than 25.",
+    "tr": "بعض الناس يعتقدون أن 0.5 أقل من 0.25 لأن 5 أقل من 25.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The arrangement of the parts of a picture is called composition.",
+    "tr": "ترتيب أجزاء الصورة يسمى التكوين.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "rhythm",
+    "tr": "الإيقاع",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "An animal that eats only plants is a _____.",
+    "tr": "الحيوان الذي يأكل النباتات فقط هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person who buys goods or services is a _____.",
+    "tr": "الشخص الذي يشتري السلع أو الخدمات هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "ac − bd = 2 − 12.",
+    "tr": "ac − bd = 2 − 12.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "deadline",
+    "tr": "الموعد النهائي",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "feeling",
+    "tr": "الشعور",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Ask a veterinarian",
+    "tr": "اسأل الطبيب البيطري",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plants grown by farmers for food are called crops.",
+    "tr": "النباتات التي يزرعها المزارعون كغذاء تسمى المحاصيل.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "church",
+    "tr": "الكنيسة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Democracy also needs fair laws, free speech and independent courts.",
+    "tr": "الديمقراطية تحتاج أيضاً إلى قوانين عادلة وحرية التعبير ومحاكم مستقلة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "the Thames",
+    "tr": "نهر التايمز",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "heart",
+    "tr": "القلب",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Egyptian picture writing.",
+    "tr": "الكتابة المصرية بالصور.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A formal agreement between countries is a _____.",
+    "tr": "الاتفاق الرسمي بين الدول هو _____.",
+    "check": "LaBSE sentence 0.927 >= calibrated threshold 0.839",
+    "pattern": null
+   },
+   {
+    "en": "Find the magnitude of a vector.",
+    "tr": "أوجد مقدار المتجه.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Clean hands every time.",
+    "tr": "نظّف يديك في كل مرة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The angles of a triangle add up to 180 degrees.",
+    "tr": "مجموع زوايا المثلث 180 درجة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Rice is mainly carbohydrate.",
+    "tr": "الأرز في معظمه كربوهيدرات.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plants and photosynthesis",
+    "tr": "النباتات والبناء الضوئي",
+    "check": "LaBSE 0.784 >= calibrated threshold 0.659",
+    "pattern": null
+   },
+   {
+    "en": "The truth table for 'NOT p AND q' has 7301 rows (all true/false choices of p and q).",
+    "tr": "جدول الصواب للعبارة 'NOT p AND q' فيه 7301 صفًّا (كل اختيارات الصواب/الخطأ لـ p وq).",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A routine is doing things in the same order each day.",
+    "tr": "الروتين هو فعل الأشياء بالترتيب نفسه كل يوم.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A tiny germ that reproduces inside cells.",
+    "tr": "جرثومة دقيقة تتكاثر داخل الخلايا.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "wash, cut, style",
+    "tr": "غسل، قص، تصفيف",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "4 × 3 means four groups of three: 3 + 3 + 3 + 3 = 12.",
+    "tr": "4 × 3 تعني أربع مجموعات في كل منها ثلاثة: 3 + 3 + 3 + 3 = 12.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "wants",
+    "tr": "الرغبات",
+    "check": "WordNet: a back-translation shares a meaning with the English word",
+    "pattern": null
+   },
+   {
+    "en": "Banks may pay you a little extra for saving.",
+    "tr": "قد تدفع لك المصارف مالًا إضافيًّا قليلًا مقابل الادخار.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people use n × d for the nth term.",
+    "tr": "يستخدم بعض الناس n × d للحد النوني.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Hair care basics",
+    "tr": "أساسيات العناية بالشعر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "headline",
+    "tr": "العنوان الرئيسي",
+    "check": "LaBSE 0.685 >= calibrated threshold 0.659",
+    "pattern": null
+   },
+   {
+    "en": "The place where building happens.",
+    "tr": "المكان الذي يجري فيه البناء.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Give probabilities from 0 to 1.",
+    "tr": "اكتب الاحتمالات بقيم من 0 إلى 1.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Families and communities",
+    "tr": "الأسر والمجتمعات المحلية",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Lines of longitude run from the North Pole to the South Pole.",
+    "tr": "خطوط الطول تمتد من القطب الشمالي إلى القطب الجنوبي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Read the number where the top of the bar meets the scale.",
+    "tr": "اقرأ العدد حيث تلتقي قمة العمود بالمقياس.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Subtraction is taking one number away from another.",
+    "tr": "الطرح هو أخذ عدد من عدد آخر.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What can the adult ask?",
+    "tr": "ماذا يمكن أن يسأل الشخص البالغ؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A microphone sends sound into the computer.",
+    "tr": "الميكروفون يرسل الصوت إلى الحاسوب.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A warranty is a promise to repair a product.",
+    "tr": "الضمان وعد بإصلاح المنتج.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A driver controls a vehicle.",
+    "tr": "السائق يتحكم في المركبة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "clean, separate, cook (then chill)",
+    "tr": "نظّف، وافصل، واطبخ (ثم برّد)",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plan the steps of a morning.",
+    "tr": "خطّط لخطوات الصباح.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plants make food from light, water and carbon dioxide; soil gives water and minerals.",
+    "tr": "تصنع النباتات غذاءها من الضوء والماء وثاني أكسيد الكربون؛ وتعطيها التربة الماء والأملاح المعدنية.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "In how many rows is it true?",
+    "tr": "في كم صفًّا تكون صائبة؟",
+    "check": "deterministic checks pass; round trip logged (chrF 0.341, bi 0.0007); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Testing yourself (retrieval) works better than re-reading.",
+    "tr": "اختبار نفسك (الاسترجاع) أنفع من إعادة القراءة.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.476, bi 0.0013); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A fraction is equal parts of a whole: top is parts taken, bottom is parts in all.",
+    "tr": "الكسر أجزاء متساوية من كلّ: البسط هو الأجزاء المأخوذة، والمقام هو عدد الأجزاء كلها.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.511, bi 0.3938); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a volcano with lava and magma",
+    "tr": "بركان فيه حمم وصهارة",
+    "check": "deterministic checks pass; round trip logged (chrF 0.568, bi 0.0038); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Chunks make fewer items to hold.",
+    "tr": "الوحدات المجمّعة تقلل عدد العناصر التي يجب الاحتفاظ بها.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.329, bi 0.2461); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "receive stock, count it, sell it",
+    "tr": "استلم المخزون، وعُدّه، وبِعه",
+    "check": "deterministic checks pass; round trip logged (chrF 0.476, bi 0.6118); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Mean: share out.",
+    "tr": "الوسط الحسابي: التوزيع بالتساوي.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.212, bi 0.0007); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Faraway objects often look paler, not brighter.",
+    "tr": "الأشياء البعيدة تبدو غالبًا أبهت لونًا، لا أكثر سطوعًا.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.591, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tens rods and ones cubes",
+    "tr": "أعواد العشرات ومكعبات الآحاد",
+    "check": "deterministic checks pass; round trip logged (chrF 0.338, bi 0.3979); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Least-squares regression",
+    "tr": "انحدار المربعات الصغرى",
+    "check": "deterministic checks pass; round trip logged (chrF 0.301, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "(exact)",
+    "tr": "(قيمة دقيقة)",
+    "check": "deterministic checks pass; round trip logged (chrF 0.089, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find and fix a bug.",
+    "tr": "جِد علّة في برنامج وأصلحها.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.505, bi 0.0046); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "the Prime Meridian",
+    "tr": "خط الطول الرئيسي",
+    "check": "deterministic checks pass; round trip logged (chrF 0.118, bi 0.2432); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Be a good sport.",
+    "tr": "تحلَّ بالروح الرياضية.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.355, bi 0.4795); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Legs 6 and 8.",
+    "tr": "الضلعان القائمان 6 و8.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.501, bi 0.0211); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The dot product of (a₁, a₂) and (b₁, b₂) is a₁b₁ + a₂b₂.",
+    "tr": "الضرب القياسي للمتجهين (a₁, a₂) و(b₁, b₂) هو a₁b₁ + a₂b₂.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.599, bi 0.5972); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a parabola crossing at 2 and 3",
+    "tr": "قطع مكافئ يقطع المحور عند 2 و3",
+    "check": "deterministic checks pass; round trip logged (chrF 0.376, bi 0.0448); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Recognise a binomial situation.",
+    "tr": "تعرّف على موقف يتبع توزيع ذي الحدين.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.197, bi 0.0079); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Explain magma and lava.",
+    "tr": "اشرح الصهارة والحمم.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.373, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a contract with two signatures",
+    "tr": "عقد عليه توقيعان",
+    "check": "deterministic checks pass; round trip logged (chrF 0.218, bi 0.0819); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Plaster is a smooth coating for walls.",
+    "tr": "الجص طبقة ملساء تغطي الجدران.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.547, bi 0.0018); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "On the surface it is lava.",
+    "tr": "على السطح تسمى حممًا.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.317, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "chisel",
+    "tr": "الإزميل",
+    "check": "deterministic checks pass; round trip logged (chrF 0.069, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A tree that bears cones.",
+    "tr": "شجرة تحمل أكوازًا (مخاريط).",
+    "check": "deterministic checks pass; round trip logged (chrF 0.277, bi 0.0082); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Food colouring is a dye.",
+    "tr": "ملوّن الطعام صبغة.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.394, bi 0.0078); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Divide top and bottom by the same number.",
+    "tr": "اقسم البسط والمقام على العدد نفسه.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.477, bi 0.002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "concrete, pictorial, abstract",
+    "tr": "محسوس، مصوَّر، مجرد",
+    "check": "deterministic checks pass; round trip logged (chrF 0.162, bi 0.0158); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A solvent dissolves things.",
+    "tr": "المذيب يذيب الأشياء.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.545, bi 0.0023); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A line of stitches joining two pieces of fabric is a seam.",
+    "tr": "خط الغرز الذي يصل قطعتين من القماش هو الدرز.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.457, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a staff with whole, half and quarter notes",
+    "tr": "مدرج موسيقي عليه نوتات كاملة وأنصاف نوتات وأرباع نوتات",
+    "check": "deterministic checks pass; round trip logged (chrF 0.385, bi 0.1176); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} અંશ",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 અંશ",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} સેકન્ડ",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 સેકન્ડ",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "ઈ.સ. પૂર્વે {N1}",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "ઈ.સ. પૂર્વે 3000",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "ઈ.સ. {N1}",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "ઈ.સ. 1440",
+       true,
+       "round trip"
+      ],
+      [
+       "2000 CE",
+       "ઈ.સ. 2000",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} વર્ષ",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1,000 વર્ષ",
+       true,
+       "round trip"
+      ],
+      [
+       "10 years",
+       "10 વર્ષ",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100 વર્ષ",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "{N1} સુધી ગણતરી",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "10 સુધી ગણતરી",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "20 સુધી ગણતરી",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "{N1} સુધીમાં સરવાળો કરવો",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "10 સુધીમાં સરવાળો કરવો",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Adding within 100",
+       "100 સુધીમાં સરવાળો કરવો",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 2
+    }
+   },
+   "validated": false
+  },
+  "start_with": {
+   "template": "{N1} થી શરૂ કરો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "2 થી શરૂ કરો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "7 થી શરૂ કરો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "{N1} થી શરૂ કરીને {N2} આગળ ગણો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "2 થી શરૂ કરીને 0 આગળ ગણો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "8 થી શરૂ કરીને 1 આગળ ગણો.",
+       true,
+       "LaBSE sentence 0.865 >= calibrated threshold 0.841"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "5 થી શરૂ કરીને 1 આગળ ગણો.",
+       true,
+       "LaBSE sentence 0.868 >= calibrated threshold 0.841"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "8 થી શરૂ કરીને 2 આગળ ગણો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "4 થી શરૂ કરીને 1 આગળ ગણો.",
+       true,
+       "LaBSE sentence 0.871 >= calibrated threshold 0.841"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "{N1} થી શરૂ કરીને {N2} પાછળ ગણો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "5 થી શરૂ કરીને 0 પાછળ ગણો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "6 થી શરૂ કરીને 0 પાછળ ગણો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "6 થી શરૂ કરીને 3 પાછળ ગણો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "4 થી શરૂ કરીને 4 પાછળ ગણો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "9 થી શરૂ કરીને 8 પાછળ ગણો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "{N1} માં કેટલા દશક છે?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "63 માં કેટલા દશક છે?",
+       true,
+       "LaBSE sentence 0.885 >= calibrated threshold 0.841"
+      ],
+      [
+       "How many tens are in 7301?",
+       "7301 માં કેટલા દશક છે?",
+       true,
+       "LaBSE sentence 0.888 >= calibrated threshold 0.841"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} દશક + {N2} એકમ = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 દશક + 7 એકમ = 47",
+       true,
+       "round trip"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 દશક + 8 એકમ = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 દશક + 6 એકમ = 56",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "જવાબ {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "જવાબ 63.",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "જવાબ 35.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}: {N1} લખો, {N2} વદી લઈ જાઓ.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13: 3 લખો, 1 વદી લઈ જાઓ.",
+       true,
+       "LaBSE sentence 0.915 >= calibrated threshold 0.841"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14: 4 લખો, 1 વદી લઈ જાઓ.",
+       true,
+       "LaBSE sentence 0.922 >= calibrated threshold 0.841"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13: 3 લખો, 1 વદી લઈ જાઓ.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "તેથી {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "તેથી 20 ÷ 4 = 5.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "તેથી 156 ÷ 4 = 39.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "તેથી 1 + ½ + ¼ + … = 2.",
+       true,
+       "LaBSE sentence 0.959 >= calibrated threshold 0.841"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "કઈ સંખ્યાને {N1} વડે ગુણતાં {N2} મળે?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "કઈ સંખ્યાને 9 વડે ગુણતાં 36 મળે?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "કઈ સંખ્યાને 2 વડે ગુણતાં 14 મળે?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "કઈ સંખ્યાને 5 વડે ગુણતાં 20 મળે?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "કઈ સંખ્યાને 8 વડે ગુણતાં 32 મળે?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "કઈ સંખ્યાને 2 વડે ગુણતાં 6 મળે?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "{F1} ને દશાંશ સ્વરૂપે લખો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "7/10 ને દશાંશ સ્વરૂપે લખો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "7301/7302 ને દશાંશ સ્વરૂપે લખો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3}, શેષ {N4}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3, શેષ 3.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "એક ત્રિકોણના બે ખૂણા {N1}° અને {N2}° છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "એક ત્રિકોણના બે ખૂણા 50° અને 60° છે.",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "એક ત્રિકોણના બે ખૂણા 7301° અને 7302° છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "{F1} ઉકેલો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "4x − 3 = 21 ઉકેલો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "x² − 7x + 12 = 0 ઉકેલો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "x² − 7301x + 7302 = 7303 ઉકેલો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "x² + 7301x − 7302 = 7303 ઉકેલો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "x² + 7301x + 7302 = 7303 ઉકેલો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "{N2} ના {N1}% કેટલા થાય?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "80 ના 15% કેટલા થાય?",
+       true,
+       "LaBSE sentence 0.950 >= calibrated threshold 0.841"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "7302 ના 7301% કેટલા થાય?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "એક થેલીમાં {N1} લાલ અને {N2} વાદળી દડા છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "એક થેલીમાં 3 લાલ અને 5 વાદળી દડા છે.",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "એક થેલીમાં 7301 લાલ અને 7302 વાદળી દડા છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "{N1} ને {N2} ના ગુણોત્તરમાં વહેંચો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "40 ને 2 : 3 ના ગુણોત્તરમાં વહેંચો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "7301 ને 7302 : 7303 ના ગુણોત્તરમાં વહેંચો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "{F1} શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "f(g(3)) શોધો.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "Find n.",
+       "n શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find f′(2).",
+       "f′(2) શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find x.",
+       "x શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find f(g(7303)).",
+       "f(g(7303)) શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "{N1} માં કેટલા એકમ છે?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "7301 માં કેટલા એકમ છે?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(તેને {F1} ની જેમ લખો)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(તેને 7301/7302 ની જેમ લખો)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "{F1} ને સંપૂર્ણ સાદું રૂપ આપો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "7301/7302 ને સંપૂર્ણ સાદું રૂપ આપો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "એક લંબચોરસ {N1} સેમી લાંબો અને {N2} સેમી પહોળો છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "એક લંબચોરસ 7301 સેમી લાંબો અને 7302 સેમી પહોળો છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "{N1} મીટરમાં કેટલા સેન્ટિમીટર હોય?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "7301 મીટરમાં કેટલા સેન્ટિમીટર હોય?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "{N1} કિલોમીટરમાં કેટલા મીટર હોય?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "7301 કિલોમીટરમાં કેટલા મીટર હોય?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "{N1} સેમીને મીટરમાં લખો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "7301 સેમીને મીટરમાં લખો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "{N1} લિટરમાં કેટલા મિલિલિટર હોય?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "7301 લિટરમાં કેટલા મિલિલિટર હોય?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "{N1} કિલોગ્રામમાં કેટલા ગ્રામ હોય?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "7301 કિલોગ્રામમાં કેટલા ગ્રામ હોય?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "તેમાંથી એક ખૂણો {N1}° છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "તેમાંથી એક ખૂણો 7301° છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "{F1} નો મધ્યક શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "7301, 7302, 7303 નો મધ્યક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "7301, 7302, 7303, 7304, 7305, 7306, 7307 નો મધ્યક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "7301, 7302, 7303, 7304 નો મધ્યક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "7301, 7302, 7303, 7304, 7305 નો મધ્યક શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "{F1} નો મધ્યસ્થ શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "7301, 7302, 7303, 7304, 7305, 7306, 7307 નો મધ્યસ્થ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "7301, 7302, 7303 નો મધ્યસ્થ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "7301, 7302, 7303, 7304, 7305, 7306 નો મધ્યસ્થ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "7301, 7302, 7303, 7304 નો મધ્યસ્થ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "7301, 7302, 7303, 7304, 7305 નો મધ્યસ્થ શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "{F1} નો વિસ્તાર શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "7301, 7302, 7303, 7304, 7305, 7306, 7307 નો વિસ્તાર શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "7301, 7302, 7303, 7304 નો વિસ્તાર શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "7301, 7302, 7303, 7304, 7305, 7306 નો વિસ્તાર શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "7301, 7302, 7303, 7304, 7305 નો વિસ્તાર શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "7301, 7302, 7303 નો વિસ્તાર શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "x = {N1} હોય ત્યારે {F1} ની કિંમત શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "x = -7303 હોય ત્યારે 7301x + 7302 ની કિંમત શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "x = 7303 હોય ત્યારે 7301x + 7302 ની કિંમત શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "x = -7303 હોય ત્યારે 7301x − 7302 ની કિંમત શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "x = 7303 હોય ત્યારે 7301x − 7302 ની કિંમત શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "{F1} ઉકેલો. x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "7301x − 7302 = 7303 ઉકેલો. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "7301x − 7302 = -7303 ઉકેલો. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "7301x + 7302 = 7303 ઉકેલો. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "7301x + 7302 = -7303 ઉકેલો. x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "{F1} અને {F2} માંથી પસાર થતી રેખાનો ઢાળ શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "(7301, -7302) અને (7303, 7304) માંથી પસાર થતી રેખાનો ઢાળ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "(7301, -7302) અને (7303, -7304) માંથી પસાર થતી રેખાનો ઢાળ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "(7301, 7302) અને (7303, -7304) માંથી પસાર થતી રેખાનો ઢાળ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "(-7301, -7302) અને (-7303, -7304) માંથી પસાર થતી રેખાનો ઢાળ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "(-7301, 7302) અને (7303, 7304) માંથી પસાર થતી રેખાનો ઢાળ શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "{N1} ત્રિજ્યાવાળા વર્તુળનો પરિઘ {N2} દશાંશ સ્થાન સુધી શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "7301 ત્રિજ્યાવાળા વર્તુળનો પરિઘ 7302 દશાંશ સ્થાન સુધી શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "{N1} ત્રિજ્યાવાળા વર્તુળનું ક્ષેત્રફળ {N2} દશાંશ સ્થાન સુધી શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "7301 ત્રિજ્યાવાળા વર્તુળનું ક્ષેત્રફળ 7302 દશાંશ સ્થાન સુધી શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "{N1} નો સૌથી નાનો અવિભાજ્ય અવયવ કયો છે?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "7301 નો સૌથી નાનો અવિભાજ્ય અવયવ કયો છે?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "(જો {N1} અવિભાજ્ય હોય, તો {N2} લખો.)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(જો 7302 અવિભાજ્ય હોય, તો 7303 લખો.)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "{N1} અને {N2} નો લઘુતમ સામાન્ય અવયવી (LCM) શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "7301 અને 7302 નો લઘુતમ સામાન્ય અવયવી (LCM) શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "{N1} અને {N2} નો ગુરુતમ સામાન્ય અવયવ (HCF) શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "7301 અને 7302 નો ગુરુતમ સામાન્ય અવયવ (HCF) શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "એક કાટકોણ ત્રિકોણની નાની બાજુઓ {N1} અને {N2} છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "એક કાટકોણ ત્રિકોણની નાની બાજુઓ 7301 અને 7302 છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_side": {
+   "template": "એક કાટકોણ ત્રિકોણનો કર્ણ {N1} છે અને એક બાજુ {N2} છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "એક કાટકોણ ત્રિકોણનો કર્ણ 7301 છે અને એક બાજુ 7302 છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "choose": {
+   "template": "ક્રમ મહત્ત્વનો ન હોય તો {N2} વસ્તુઓમાંથી {N1} વસ્તુઓ કેટલી રીતે પસંદ કરી શકાય?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "ક્રમ મહત્ત્વનો ન હોય તો 7302 વસ્તુઓમાંથી 7301 વસ્તુઓ કેટલી રીતે પસંદ કરી શકાય?",
+       true,
+       "LaBSE sentence 0.888 >= calibrated threshold 0.841"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "{N2} જુદી જુદી વસ્તુઓમાંથી {N1} વસ્તુઓને એક હરોળમાં કેટલી રીતે ગોઠવી શકાય?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "7302 જુદી જુદી વસ્તુઓમાંથી 7301 વસ્તુઓને એક હરોળમાં કેટલી રીતે ગોઠવી શકાય?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "એક પ્રયોગ {N1} સંભાવનાથી સફળ થાય છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "એક પ્રયોગ 7301/7302 સંભાવનાથી સફળ થાય છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "{N1} થી {N2} સુધી {F1} dx ના સંકલનનું મૂલ્ય શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "7303 થી 7304 સુધી 7301x^7302 dx ના સંકલનનું મૂલ્ય શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "આધાર {N1} પર {N2} નો લઘુગણક = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "આધાર 7301 પર 7302 નો લઘુગણક = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "અનુક્રમ {F1} નું {N1}મું પદ શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "અનુક્રમ 7302, 7303, 7304, 7305, … નું 7301મું પદ શોધો.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "અનુક્રમ 7302, 7303, 7304, -7305, … નું 7301મું પદ શોધો.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "અનુક્રમ 7302, 7303, -7304, -7305, … નું 7301મું પદ શોધો.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "અનુક્રમ -7302, -7303, -7304, -7305, … નું 7301મું પદ શોધો.",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "અનુક્રમ -7302, 7303, 7304, 7305, … નું 7301મું પદ શોધો.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 8
+    }
+   },
+   "validated": false
+  },
+  "solve_sys": {
+   "template": "ઉકેલો: {F1} અને {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "ઉકેલો: 7301x + 7302y = -7303 અને 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "ઉકેલો: x + 7301y = 7302 અને 7303x − 7304y = -7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "ઉકેલો: 7301x + 7302y = 7303 અને 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "ઉકેલો: x + 7301y = -7302 અને 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "ઉકેલો: x + 7301y = 7302 અને 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "{F1} નું સમષ્ટિ વિચરણ શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "7301, 7302, 7303 નું સમષ્ટિ વિચરણ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "7301, 7302, 7303, 7304 નું સમષ્ટિ વિચરણ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "7301, 7302, 7303, 7304, 7305 નું સમષ્ટિ વિચરણ શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_ang": {
+   "template": "એક કાટકોણ ત્રિકોણનો કર્ણ {N1} છે અને એક ખૂણો {N2}° છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "એક કાટકોણ ત્રિકોણનો કર્ણ 7301 છે અને એક ખૂણો 7302° છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "ખૂણાની સામેની બાજુ {N1} દશાંશ સ્થાન સુધી શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "ખૂણાની સામેની બાજુ 7303 દશાંશ સ્થાન સુધી શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "adj_side": {
+   "template": "ખૂણાની પાસેની બાજુ {N1} દશાંશ સ્થાન સુધી શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "ખૂણાની પાસેની બાજુ 7303 દશાંશ સ્થાન સુધી શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "imag": {
+   "template": "{F1} નો કાલ્પનિક ભાગ શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "(7301 − 7302i)(7303 + 7304i) નો કાલ્પનિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "(7301 + 7302i)(-7303 − 7304i) નો કાલ્પનિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "(-7301 − 7302i)(-7303 + 7304i) નો કાલ્પનિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "(7301 + 7302i)(7303 − 7304i) નો કાલ્પનિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "(7301 − 7302i)(-7303 + 7304i) નો કાલ્પનિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "{F1} નો વાસ્તવિક ભાગ શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "(-7301 − 7302i)(-7303 − 7304i) નો વાસ્તવિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "(7301 − 7302i)(7303 + 7304i) નો વાસ્તવિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "(-7301 − 7302i)(7303 + 7304i) નો વાસ્તવિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "(-7301 + 7302i)(7303 − 7304i) નો વાસ્તવિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "(7301 + 7302i)(7303 + 7304i) નો વાસ્તવિક ભાગ શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "x → {N1} થાય ત્યારે {F1} નું લક્ષ શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "x → -7301 થાય ત્યારે (x² − 7302x − 7303) / (x + 7304) નું લક્ષ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "x → 7301 થાય ત્યારે (x² − 7302x) / (x − 7303) નું લક્ષ શોધો.",
+       true,
+       "LaBSE sentence 0.911 >= calibrated threshold 0.841"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "x → 7301 થાય ત્યારે (x² − 7302) / (x − 7303) નું લક્ષ શોધો.",
+       true,
+       "LaBSE sentence 0.908 >= calibrated threshold 0.841"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "x → 7301 થાય ત્યારે (x² − 7302x + 7303) / (x − 7304) નું લક્ષ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "x → -7301 થાય ત્યારે (x² + 7302x + 7303) / (x + 7304) નું લક્ષ શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "{F1} નો નિશ્ચાયક શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "[[7301, 7302], [7303, 7304]] નો નિશ્ચાયક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "[[7301, -7302], [-7303, 7304]] નો નિશ્ચાયક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "[[7301, -7302], [7303, 7304]] નો નિશ્ચાયક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "[[-7301, 7302], [7303, -7304]] નો નિશ્ચાયક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "[[-7301, -7302], [7303, 7304]] નો નિશ્ચાયક શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "{F1} નું સૌથી મોટું લાક્ષણિક મૂલ્ય (eigenvalue) શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "[[7301, -7302], [7303, 7304]] નું સૌથી મોટું લાક્ષણિક મૂલ્ય (eigenvalue) શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "[[7301, 7302], [-7303, -7304]] નું સૌથી મોટું લાક્ષણિક મૂલ્ય (eigenvalue) શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "[[7301, 7302], [7303, 7304]] નું સૌથી મોટું લાક્ષણિક મૂલ્ય (eigenvalue) શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "[[7301, 7302], [-7303, 7304]] નું સૌથી મોટું લાક્ષણિક મૂલ્ય (eigenvalue) શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "[[-7301, 7302], [7303, -7304]] નું સૌથી મોટું લાક્ષણિક મૂલ્ય (eigenvalue) શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "બિંદુઓ {F1} માટે ન્યૂનતમ વર્ગ પદ્ધતિથી ઢાળ b શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "બિંદુઓ (7301, 7302), (7303, 7304), (7305, 7306) માટે ન્યૂનતમ વર્ગ પદ્ધતિથી ઢાળ b શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "બિંદુઓ (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308) માટે ન્યૂનતમ વર્ગ પદ્ધતિથી ઢાળ b શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "બિંદુઓ (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310) માટે ન્યૂનતમ વર્ગ પદ્ધતિથી ઢાળ b શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "પ્રથમ પદ {N1} અને ગુણોત્તર {N2} વાળી સમગુણોત્તર શ્રેણીનો અનંત સુધીનો સરવાળો શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "પ્રથમ પદ 7301 અને ગુણોત્તર -7302/7303 વાળી સમગુણોત્તર શ્રેણીનો અનંત સુધીનો સરવાળો શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "પ્રથમ પદ 7301 અને ગુણોત્તર 7302/7303 વાળી સમગુણોત્તર શ્રેણીનો અનંત સુધીનો સરવાળો શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "પ્રથમ પદ {N2} અને ગુણોત્તર {N3} વાળી સમગુણોત્તર શ્રેણીનાં પ્રથમ {N1} પદોનો સરવાળો શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "પ્રથમ પદ 7302 અને ગુણોત્તર 7303/7304 વાળી સમગુણોત્તર શ્રેણીનાં પ્રથમ 7301 પદોનો સરવાળો શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "પ્રથમ પદ 7302 અને ગુણોત્તર -7303/7304 વાળી સમગુણોત્તર શ્રેણીનાં પ્રથમ 7301 પદોનો સરવાળો શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "{F1} અને {F2} નો અદિશ ગુણાકાર શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "(7301, -7302, 7303) અને (-7304, -7305, -7306) નો અદિશ ગુણાકાર શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "(7301, -7302, 7303) અને (-7304, -7305, 7306) નો અદિશ ગુણાકાર શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "(7301, 7302, 7303) અને (7304, 7305, -7306) નો અદિશ ગુણાકાર શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "(7301, 7302, -7303) અને (-7304, -7305, -7306) નો અદિશ ગુણાકાર શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "(-7301, 7302, 7303) અને (7304, 7305, 7306) નો અદિશ ગુણાકાર શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 28
+    }
+   },
+   "validated": true
+  },
+  "magnitude": {
+   "template": "સદિશ {F1} નું માન (લંબાઈ) શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "સદિશ (7301, 7302) નું માન (લંબાઈ) શોધો.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "disease": {
+   "template": "એક રોગ લોકોના {N1} ભાગને અસર કરે છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "એક રોગ લોકોના 7301/7302 ભાગને અસર કરે છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "એક પરીક્ષણ બીમાર લોકોમાંથી {N1} ભાગમાં તેને પકડી પાડે છે અને તંદુરસ્ત લોકોમાંથી {N2} ભાગ માટે ભૂલથી હકારાત્મક પરિણામ આપે છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "એક પરીક્ષણ બીમાર લોકોમાંથી 7303/7304 ભાગમાં તેને પકડી પાડે છે અને તંદુરસ્ત લોકોમાંથી 7305/7306 ભાગ માટે ભૂલથી હકારાત્મક પરિણામ આપે છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "{F1} માટે લાક્ષણિક સમીકરણનું મોટું બીજ શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "y″ − 7301y = 7302 માટે લાક્ષણિક સમીકરણનું મોટું બીજ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "y″ − 7301y′ + 7302y = 7303 માટે લાક્ષણિક સમીકરણનું મોટું બીજ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "y″ + 7301y′ − 7302y = 7303 માટે લાક્ષણિક સમીકરણનું મોટું બીજ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "y″ + 7301y′ + 7302y = 7303 માટે લાક્ષણિક સમીકરણનું મોટું બીજ શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "y″ − 7301y′ − 7302y = 7303 માટે લાક્ષણિક સમીકરણનું મોટું બીજ શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "બે અવસ્થાવાળી શૃંખલા A થી B માં {N1} સંભાવનાથી અને B થી A માં {N2} સંભાવનાથી જાય છે.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "બે અવસ્થાવાળી શૃંખલા A થી B માં 7301/7302 સંભાવનાથી અને B થી A માં 7303/7304 સંભાવનાથી જાય છે.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "શ્રેણી {F1} (n ની કિંમત {N1} થી ∞ સુધી) ની અભિસરણ ત્રિજ્યા શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "શ્રેણી Σ n²·xⁿ / 7301ⁿ (n ની કિંમત 7302 થી ∞ સુધી) ની અભિસરણ ત્રિજ્યા શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "શ્રેણી Σ n·xⁿ / 7301ⁿ (n ની કિંમત 7302 થી ∞ સુધી) ની અભિસરણ ત્રિજ્યા શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "શ્રેણી Σ xⁿ / 7301ⁿ (n ની કિંમત 7302 થી ∞ સુધી) ની અભિસરણ ત્રિજ્યા શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "{N1} આસપાસ {F2} ની ટેલર શ્રેણીમાં {F1} નો સહગુણક શોધો.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "7305 આસપાસ 7302/(7303 − 7304x) ની ટેલર શ્રેણીમાં x^7301 નો સહગુણક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "7305 આસપાસ 7302/(7303 + 7304x) ની ટેલર શ્રેણીમાં x^7301 નો સહગુણક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "7303 આસપાસ e^(-7302x) ની ટેલર શ્રેણીમાં x^7301 નો સહગુણક શોધો.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "7303 આસપાસ e^(7302x) ની ટેલર શ્રેણીમાં x^7301 નો સહગુણક શોધો.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "વર્ષ {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "વર્ષ 0",
+       true,
+       "round trip"
+      ],
+      [
+       "year 1",
+       "વર્ષ 1",
+       true,
+       "round trip"
+      ],
+      [
+       "year 2",
+       "વર્ષ 2",
+       true,
+       "round trip"
+      ],
+      [
+       "year 3",
+       "વર્ષ 3",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "વર્ષ 9000: 9001",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "guj",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 73,
+ "sentences_code_built_total": 350,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

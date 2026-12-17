@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} درجه",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 درجه",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} ثانیه",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 ثانیه",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "{N1} پیش از میلاد",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "3000 پیش از میلاد",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "{N1} میلادی",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "1440 میلادی",
+       true,
+       "round trip"
+      ],
+      [
+       "2000 CE",
+       "2000 میلادی",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} سال",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1,000 سال",
+       true,
+       "round trip"
+      ],
+      [
+       "10 years",
+       "10 سال",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100 سال",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "شمردن تا {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "شمردن تا 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "شمردن تا 20",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "جمع کردن تا {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "جمع کردن تا 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Adding within 100",
+       "جمع کردن تا 100",
+       true,
+       "LaBSE 0.781 >= calibrated threshold 0.690"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "start_with": {
+   "template": "با {N1} شروع کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "با 2 شروع کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "با 7 شروع کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "از {N1} شروع کنید و {N2} به جلو بشمارید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "از 2 شروع کنید و 0 به جلو بشمارید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "از 8 شروع کنید و 1 به جلو بشمارید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "از 5 شروع کنید و 1 به جلو بشمارید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "از 8 شروع کنید و 2 به جلو بشمارید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "از 4 شروع کنید و 1 به جلو بشمارید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "از {N1} شروع کنید و {N2} به عقب بشمارید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "از 5 شروع کنید و 0 به عقب بشمارید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "از 6 شروع کنید و 0 به عقب بشمارید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "از 6 شروع کنید و 3 به عقب بشمارید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "از 4 شروع کنید و 4 به عقب بشمارید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "از 9 شروع کنید و 8 به عقب بشمارید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "در {N1} چند ده‌تایی است؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "در 63 چند ده‌تایی است؟",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "در 7301 چند ده‌تایی است؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} ده‌تایی + {N2} یکی = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 ده‌تایی + 7 یکی = 47",
+       true,
+       "round trip"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 ده‌تایی + 8 یکی = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 ده‌تایی + 6 یکی = 56",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "جواب {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "جواب 63.",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "جواب 35.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}: {N1} را بنویسید و {N2} را انتقال دهید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13: 3 را بنویسید و 1 را انتقال دهید.",
+       true,
+       "LaBSE sentence 0.880 >= calibrated threshold 0.863"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14: 4 را بنویسید و 1 را انتقال دهید.",
+       true,
+       "LaBSE sentence 0.890 >= calibrated threshold 0.863"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13: 3 را بنویسید و 1 را انتقال دهید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "پس {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "پس 20 ÷ 4 = 5.",
+       true,
+       "LaBSE sentence 0.982 >= calibrated threshold 0.863"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "پس 156 ÷ 4 = 39.",
+       true,
+       "LaBSE sentence 0.984 >= calibrated threshold 0.863"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "پس 1 + ½ + ¼ + … = 2.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "کدام عدد ضرب در {N1} برابر {N2} می‌شود؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "کدام عدد ضرب در 9 برابر 36 می‌شود؟",
+       true,
+       "LaBSE sentence 0.919 >= calibrated threshold 0.863"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "کدام عدد ضرب در 2 برابر 14 می‌شود؟",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "کدام عدد ضرب در 5 برابر 20 می‌شود؟",
+       true,
+       "LaBSE sentence 0.917 >= calibrated threshold 0.863"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "کدام عدد ضرب در 8 برابر 32 می‌شود؟",
+       true,
+       "LaBSE sentence 0.912 >= calibrated threshold 0.863"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "کدام عدد ضرب در 2 برابر 6 می‌شود؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "{F1} را به شکل اعشاری بنویسید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "7/10 را به شکل اعشاری بنویسید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "7301/7302 را به شکل اعشاری بنویسید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3}، باقی‌مانده {N4}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3، باقی‌مانده 3.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "یک مثلث زاویه‌های {N1}° و {N2}° دارد.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "یک مثلث زاویه‌های 50° و 60° دارد.",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "یک مثلث زاویه‌های 7301° و 7302° دارد.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "{F1} را حل کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "4x − 3 = 21 را حل کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "x² − 7x + 12 = 0 را حل کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "x² − 7301x + 7302 = 7303 را حل کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "x² + 7301x − 7302 = 7303 را حل کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "x² + 7301x + 7302 = 7303 را حل کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "{N1}% از {N2} چند است؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "15% از 80 چند است؟",
+       true,
+       "round trip"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "7301% از 7302 چند است؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "در یک کیسه {N1} توپ سرخ و {N2} توپ آبی است.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "در یک کیسه 3 توپ سرخ و 5 توپ آبی است.",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "در یک کیسه 7301 توپ سرخ و 7302 توپ آبی است.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "{N1} را به نسبت {N2} تقسیم کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "40 را به نسبت 2 : 3 تقسیم کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "7301 را به نسبت 7302 : 7303 تقسیم کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "{F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "f(g(3)) را پیدا کنید.",
+       true,
+       "LaBSE 0.957 >= calibrated threshold 0.690"
+      ],
+      [
+       "Find n.",
+       "n را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find f′(2).",
+       "f′(2) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find x.",
+       "x را پیدا کنید.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "Find f(g(7303)).",
+       "f(g(7303)) را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "در {N1} چند یکی است؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "در 7301 چند یکی است؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(آن را مانند {F1} بنویسید)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(آن را مانند 7301/7302 بنویسید)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "{F1} را کاملاً ساده کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "7301/7302 را کاملاً ساده کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "یک مستطیل {N1} cm طول و {N2} cm عرض دارد.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "یک مستطیل 7301 cm طول و 7302 cm عرض دارد.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "در {N1} متر چند سانتی‌متر است؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "در 7301 متر چند سانتی‌متر است؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "در {N1} کیلومتر چند متر است؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "در 7301 کیلومتر چند متر است؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "{N1} سانتی‌متر را به متر بنویسید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "7301 سانتی‌متر را به متر بنویسید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "در {N1} لیتر چند میلی‌لیتر است؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "در 7301 لیتر چند میلی‌لیتر است؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "در {N1} کیلوگرام چند گرام است؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "در 7301 کیلوگرام چند گرام است؟",
+       true,
+       "LaBSE sentence 0.951 >= calibrated threshold 0.863"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "یکی {N1}° است.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "یکی 7301° است.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "اوسط {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "اوسط 7301, 7302, 7303 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "اوسط 7301, 7302, 7303, 7304, 7305, 7306, 7307 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "اوسط 7301, 7302, 7303, 7304 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "اوسط 7301, 7302, 7303, 7304, 7305 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "میانه {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "میانه 7301, 7302, 7303, 7304, 7305, 7306, 7307 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "میانه 7301, 7302, 7303 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "میانه 7301, 7302, 7303, 7304, 7305, 7306 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "میانه 7301, 7302, 7303, 7304 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "میانه 7301, 7302, 7303, 7304, 7305 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "دامنه {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "دامنه 7301, 7302, 7303, 7304, 7305, 7306, 7307 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "دامنه 7301, 7302, 7303, 7304 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "دامنه 7301, 7302, 7303, 7304, 7305, 7306 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "دامنه 7301, 7302, 7303, 7304, 7305 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "دامنه 7301, 7302, 7303 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "وقتی x = {N1} باشد، {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "وقتی x = -7303 باشد، 7301x + 7302 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "وقتی x = 7303 باشد، 7301x + 7302 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "وقتی x = -7303 باشد، 7301x − 7302 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "وقتی x = 7303 باشد، 7301x − 7302 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "{F1} را حل کنید. x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "7301x − 7302 = 7303 را حل کنید. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "7301x − 7302 = -7303 را حل کنید. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "7301x + 7302 = 7303 را حل کنید. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "7301x + 7302 = -7303 را حل کنید. x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "شیب خطی را که از {F1} و {F2} می‌گذرد پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "شیب خطی را که از (7301, -7302) و (7303, 7304) می‌گذرد پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "شیب خطی را که از (7301, -7302) و (7303, -7304) می‌گذرد پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "شیب خطی را که از (7301, 7302) و (7303, -7304) می‌گذرد پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "شیب خطی را که از (-7301, -7302) و (-7303, -7304) می‌گذرد پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "شیب خطی را که از (-7301, 7302) و (7303, 7304) می‌گذرد پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "محیط دایره‌ای با شعاع {N1} را تا {N2} رقم اعشاری پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "محیط دایره‌ای با شعاع 7301 را تا 7302 رقم اعشاری پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "مساحت دایره‌ای با شعاع {N1} را تا {N2} رقم اعشاری پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "مساحت دایره‌ای با شعاع 7301 را تا 7302 رقم اعشاری پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "کوچک‌ترین عامل اولیه {N1} چیست؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "کوچک‌ترین عامل اولیه 7301 چیست؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "(اگر {N1} عدد اولیه است، {N2} را بنویسید.)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(اگر 7302 عدد اولیه است، 7303 را بنویسید.)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "کوچک‌ترین مضرب مشترک {N1} و {N2} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "کوچک‌ترین مضرب مشترک 7301 و 7302 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "بزرگ‌ترین قاسم مشترک {N1} و {N2} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "بزرگ‌ترین قاسم مشترک 7301 و 7302 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "یک مثلث قایم‌الزاویه ضلع‌های کوتاه {N1} و {N2} دارد.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "یک مثلث قایم‌الزاویه ضلع‌های کوتاه 7301 و 7302 دارد.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_side": {
+   "template": "یک مثلث قایم‌الزاویه وتر {N1} و یک ضلع {N2} دارد.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "یک مثلث قایم‌الزاویه وتر 7301 و یک ضلع 7302 دارد.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "choose": {
+   "template": "اگر ترتیب مهم نباشد، به چند راه می‌توان {N1} چیز از {N2} چیز انتخاب کرد؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "اگر ترتیب مهم نباشد، به چند راه می‌توان 7301 چیز از 7302 چیز انتخاب کرد؟",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "به چند راه می‌توان {N1} چیز از {N2} چیز مختلف را در یک قطار چید؟",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "به چند راه می‌توان 7301 چیز از 7302 چیز مختلف را در یک قطار چید؟",
+       true,
+       "LaBSE sentence 0.886 >= calibrated threshold 0.864"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "یک آزمایش با احتمال {N1} موفق می‌شود.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "یک آزمایش با احتمال 7301/7302 موفق می‌شود.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "انتگرال {F1} dx را از {N1} تا {N2} حساب کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "انتگرال 7301x^7302 dx را از 7303 تا 7304 حساب کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "log در پایه {N1} از {N2} = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "log در پایه 7301 از 7302 = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "جمله شماره {N1} ترادف {F1} را پیدا کنید",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "جمله شماره 7301 ترادف 7302, 7303, 7304, 7305, … را پیدا کنید",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "جمله شماره 7301 ترادف 7302, 7303, 7304, -7305, … را پیدا کنید",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "جمله شماره 7301 ترادف 7302, 7303, -7304, -7305, … را پیدا کنید",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "جمله شماره 7301 ترادف -7302, -7303, -7304, -7305, … را پیدا کنید",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "جمله شماره 7301 ترادف -7302, 7303, 7304, 7305, … را پیدا کنید",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 8
+    }
+   },
+   "validated": true
+  },
+  "solve_sys": {
+   "template": "حل کنید: {F1} و {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "حل کنید: 7301x + 7302y = -7303 و 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "حل کنید: x + 7301y = 7302 و 7303x − 7304y = -7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "حل کنید: 7301x + 7302y = 7303 و 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "حل کنید: x + 7301y = -7302 و 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "حل کنید: x + 7301y = 7302 و 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "واریانس جامعه {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "واریانس جامعه 7301, 7302, 7303 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "واریانس جامعه 7301, 7302, 7303, 7304 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "واریانس جامعه 7301, 7302, 7303, 7304, 7305 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_ang": {
+   "template": "یک مثلث قایم‌الزاویه وتر {N1} و یک زاویه {N2}° دارد.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "یک مثلث قایم‌الزاویه وتر 7301 و یک زاویه 7302° دارد.",
+       true,
+       "LaBSE sentence 0.899 >= calibrated threshold 0.864"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "ضلع مقابل زاویه را تا {N1} رقم اعشاری پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "ضلع مقابل زاویه را تا 7303 رقم اعشاری پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "adj_side": {
+   "template": "ضلع مجاور زاویه را تا {N1} رقم اعشاری پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "ضلع مجاور زاویه را تا 7303 رقم اعشاری پیدا کنید.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "imag": {
+   "template": "بخش موهومی {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "بخش موهومی (7301 − 7302i)(7303 + 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "بخش موهومی (7301 + 7302i)(-7303 − 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "بخش موهومی (-7301 − 7302i)(-7303 + 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "بخش موهومی (7301 + 7302i)(7303 − 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "بخش موهومی (7301 − 7302i)(-7303 + 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "بخش حقیقی {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "بخش حقیقی (-7301 − 7302i)(-7303 − 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "بخش حقیقی (7301 − 7302i)(7303 + 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "بخش حقیقی (-7301 − 7302i)(7303 + 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "بخش حقیقی (-7301 + 7302i)(7303 − 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "بخش حقیقی (7301 + 7302i)(7303 + 7304i) را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "حد {F1} را وقتی x → {N1} پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "حد (x² − 7302x − 7303) / (x + 7304) را وقتی x → -7301 پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "حد (x² − 7302x) / (x − 7303) را وقتی x → 7301 پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "حد (x² − 7302) / (x − 7303) را وقتی x → 7301 پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "حد (x² − 7302x + 7303) / (x − 7304) را وقتی x → 7301 پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "حد (x² + 7302x + 7303) / (x + 7304) را وقتی x → -7301 پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "دترمینان {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "دترمینان [[7301, 7302], [7303, 7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "دترمینان [[7301, -7302], [-7303, 7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "دترمینان [[7301, -7302], [7303, 7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "دترمینان [[-7301, 7302], [7303, -7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "دترمینان [[-7301, -7302], [7303, 7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "بزرگ‌ترین مقدار ویژه {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "بزرگ‌ترین مقدار ویژه [[7301, -7302], [7303, 7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "بزرگ‌ترین مقدار ویژه [[7301, 7302], [-7303, -7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "بزرگ‌ترین مقدار ویژه [[7301, 7302], [7303, 7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "بزرگ‌ترین مقدار ویژه [[7301, 7302], [-7303, 7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "بزرگ‌ترین مقدار ویژه [[-7301, 7302], [7303, -7304]] را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "شیب کمترین مربعات b را برای نقطه‌های {F1} پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "شیب کمترین مربعات b را برای نقطه‌های (7301, 7302), (7303, 7304), (7305, 7306) پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "شیب کمترین مربعات b را برای نقطه‌های (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308) پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "شیب کمترین مربعات b را برای نقطه‌های (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310) پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "مجموع تا بی‌نهایت سلسله هندسی با جمله اول {N1} و نسبت {N2} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "مجموع تا بی‌نهایت سلسله هندسی با جمله اول 7301 و نسبت -7302/7303 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "مجموع تا بی‌نهایت سلسله هندسی با جمله اول 7301 و نسبت 7302/7303 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "مجموع {N1} جمله اول سلسله هندسی با جمله اول {N2} و نسبت {N3} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "مجموع 7301 جمله اول سلسله هندسی با جمله اول 7302 و نسبت 7303/7304 را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "مجموع 7301 جمله اول سلسله هندسی با جمله اول 7302 و نسبت -7303/7304 را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "ضرب نقطه‌ای {F1} و {F2} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "ضرب نقطه‌ای (7301, -7302, 7303) و (-7304, -7305, -7306) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "ضرب نقطه‌ای (7301, -7302, 7303) و (-7304, -7305, 7306) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "ضرب نقطه‌ای (7301, 7302, 7303) و (7304, 7305, -7306) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "ضرب نقطه‌ای (7301, 7302, -7303) و (-7304, -7305, -7306) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "ضرب نقطه‌ای (-7301, 7302, 7303) و (7304, 7305, 7306) را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 28
+    }
+   },
+   "validated": true
+  },
+  "magnitude": {
+   "template": "اندازه بردار {F1} را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "اندازه بردار (7301, 7302) را پیدا کنید.",
+       true,
+       "LaBSE sentence 0.924 >= calibrated threshold 0.864"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "disease": {
+   "template": "یک مریضی {N1} مردم را مبتلا می‌سازد.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "یک مریضی 7301/7302 مردم را مبتلا می‌سازد.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "یک آزمایش آن را در {N1} افراد مریض تشخیص می‌دهد و برای {N2} افراد سالم به اشتباه نتیجه مثبت می‌دهد.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "یک آزمایش آن را در 7303/7304 افراد مریض تشخیص می‌دهد و برای 7305/7306 افراد سالم به اشتباه نتیجه مثبت می‌دهد.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "برای {F1}، ریشه بزرگ‌تر معادله مشخصه را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "برای y″ − 7301y = 7302، ریشه بزرگ‌تر معادله مشخصه را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "برای y″ − 7301y′ + 7302y = 7303، ریشه بزرگ‌تر معادله مشخصه را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "برای y″ + 7301y′ − 7302y = 7303، ریشه بزرگ‌تر معادله مشخصه را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "برای y″ + 7301y′ + 7302y = 7303، ریشه بزرگ‌تر معادله مشخصه را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "برای y″ − 7301y′ − 7302y = 7303، ریشه بزرگ‌تر معادله مشخصه را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "یک زنجیره دوحالته با احتمال {N1} از A به B و با احتمال {N2} از B به A می‌رود.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "یک زنجیره دوحالته با احتمال 7301/7302 از A به B و با احتمال 7303/7304 از B به A می‌رود.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "شعاع همگرایی سلسله {F1} (n از {N1} تا ∞) را پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "شعاع همگرایی سلسله Σ n²·xⁿ / 7301ⁿ (n از 7302 تا ∞) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "شعاع همگرایی سلسله Σ n·xⁿ / 7301ⁿ (n از 7302 تا ∞) را پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "شعاع همگرایی سلسله Σ xⁿ / 7301ⁿ (n از 7302 تا ∞) را پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "ضریب {F1} را در سلسله تیلور {F2} در اطراف {N1} پیدا کنید.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "ضریب x^7301 را در سلسله تیلور 7302/(7303 − 7304x) در اطراف 7305 پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "ضریب x^7301 را در سلسله تیلور 7302/(7303 + 7304x) در اطراف 7305 پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "ضریب x^7301 را در سلسله تیلور e^(-7302x) در اطراف 7303 پیدا کنید.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "ضریب x^7301 را در سلسله تیلور e^(7302x) در اطراف 7303 پیدا کنید.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "سال {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "سال 0",
+       true,
+       "round trip"
+      ],
+      [
+       "year 1",
+       "سال 1",
+       true,
+       "round trip"
+      ],
+      [
+       "year 2",
+       "سال 2",
+       true,
+       "round trip"
+      ],
+      [
+       "year 3",
+       "سال 3",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "سال 9000: 9001",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "prs",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 74,
+ "sentences_code_built_total": 359,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

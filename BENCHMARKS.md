@@ -1,0 +1,193 @@
+# Vidya Open: every benchmark and every audit
+
+Author: KEYUR SHAILESHKUMAR PATEL · ORCID https://orcid.org/0009-0008-5261-043X · KP26 Research Lab, London  
+Conducted independently; not an official Brunel University London project.
+
+*Made by `python3 scripts/benchmarks_table.py` from the result files in this repository; nothing is typed by hand. Failed audits are listed in the same tables as passed ones.*
+
+> **In easy words:** the app teaches the same 161 lessons in 16 languages. A computer translated them, then an AI reviewer checked and rewrote every sentence and every button text. Then other AI graders, who did not know which texts had been changed, checked samples ("blind audits"). An audit **passes** only when it finds **0 serious errors**. When an audit failed, every finding was fixed and a new audit with a new random sample was run. No native speaker has checked any language yet (🟡 AI-graded). Other tests check maths answers, privacy, accessibility and speed.
+
+## Languages: where each one stands
+
+| Language | Last full pass | Lessons offered | Lesson sentences passing all checks | Interface strings translated | Blind audits run | Failed | Last audit of each kind |
+|---|---|---|---|---|---|---|---|
+| Gujarati (`guj`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,579 of 1,580 (1 identical to English) | 21 | 8 | lesson: seed 84 PASS; interface: seed early ui3 PASS; mini (lesson + interface): seed 83 PASS; word senses by course: seed 776 PASS |
+| Amharic (`amh`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,579 of 1,580 (1 identical to English) | 15 | 11 | lesson: seed 604 PASS; interface: seed 404 PASS; word senses by course: seed 762 PASS |
+| Arabic (`arb`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,578 of 1,580 (2 identical to English) | 6 | 3 | lesson: seed 502 PASS; interface: seed 512 PASS; word senses by course: seed 781 PASS |
+| Bengali (`ben`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,579 of 1,580 (1 identical to English) | 17 | 10 | lesson: seed 316 PASS; interface: seed 315 PASS; word senses by course: seed 763 PASS |
+| Chinese (Mandarin) (`cmn`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 (3 identical to English) | 10 | 6 | interface: seed 622 PASS; lesson: seed 624 PASS; mini (lesson + interface): seed 625 PASS; word senses by course: seed 784 PASS |
+| French (`fra`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 7 | 3 | lesson: seed 641 PASS; interface: seed 642 PASS; mini (lesson + interface): seed 644 PASS; word senses by course: seed 785 PASS |
+| Hausa (`hau`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,576 of 1,580 (4 identical to English) | 5 | 2 | lesson: seed 743 PASS; interface: seed 744 PASS; mini (lesson + interface): seed 745 PASS |
+| Hindi (`hin`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 (3 identical to English) | 7 | 3 | interface: seed 523 PASS; lesson: seed 525 PASS; word senses by course: seed 778 PASS |
+| Indonesian (`ind`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 4 | 0 | lesson: seed 701 PASS; interface: seed 702 PASS; mini (lesson + interface): seed 703 PASS; word senses by course: seed 767 PASS |
+| Pashto (`pbt`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,576 of 1,580 (4 identical to English) | 8 | 4 | interface: seed 586 PASS; lesson: seed 583 PASS; mini (lesson + interface): seed 587 PASS; word senses by course: seed 768 PASS |
+| Portuguese (Brazil) (`por`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 6 | 3 | lesson: seed 684 PASS; interface: seed 685 PASS; mini (lesson + interface): seed 686 PASS |
+| Dari (`prs`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 (3 identical to English) | 6 | 1 | interface: seed 563 PASS; lesson: seed 562 PASS; mini (lesson + interface): seed 565 PASS; word senses by course: seed 769 PASS |
+| Russian (`rus`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,575 of 1,580 (5 identical to English) | 10 | 4 | lesson: seed 203 PASS; interface: seed 208 PASS; mini (lesson + interface): seed 205 PASS; word senses by course: seed 780 PASS |
+| Spanish (`spa`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 4 | 0 | lesson: seed 661 PASS; interface: seed 662 PASS; mini (lesson + interface): seed 663 PASS; word senses by course: seed 771 PASS |
+| Swahili (`swh`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 5 | 1 | lesson: seed 722 PASS; interface: seed 723 PASS; mini (lesson + interface): seed 724 PASS; word senses by course: seed 772 PASS |
+| Urdu (`urd`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 (3 identical to English) | 5 | 1 | interface: seed 541 PASS; lesson: seed 543 PASS; mini (lesson + interface): seed 544 PASS; word senses by course: seed 773 PASS |
+
+## Every blind translation audit
+
+"Serious" means a wrong meaning, a wrong subject word, a wrong number, broken text, or English left where the language has a word. "Minor" means right meaning but awkward wording. Graders are AI (Claude subagents), blind to which texts were changed. Files: `runs/translate/audit/` and `runs/ui_translate/audit/` (sample, key and grades of each seed).
+
+| Language | Seed | What was checked | Items | OK | Minor | Serious | Result |
+|---|---|---|---|---|---|---|---|
+| Amharic | 71 | lesson | 150 | 120 | 27 | 3 | **FAIL** |
+| Amharic | 72 | lesson | 150 | 130 | 18 | 2 | **FAIL** |
+| Amharic | 73 | lesson | 150 | 135 | 14 | 1 | **FAIL** |
+| Amharic | 74 | lesson | 150 | 140 | 9 | 1 | **FAIL** |
+| Amharic | 75 | lesson | 150 | 138 | 11 | 1 | **FAIL** |
+| Amharic | 76 | lesson | 150 | 143 | 7 | 0 | PASS |
+| Amharic | 401 | interface | 1,575 | 1,500 | 72 | 3 | **FAIL** |
+| Amharic | 402 | interface | 1,575 | 1,540 | 31 | 4 | **FAIL** |
+| Amharic | 403 | interface | 1,575 | 1,542 | 31 | 2 | **FAIL** |
+| Amharic | 404 | interface | 1,575 | 1,548 | 27 | 0 | PASS |
+| Amharic | 601 | lesson | 741 | 704 | 35 | 2 | **FAIL** |
+| Amharic | 602 | lesson | 744 | 713 | 30 | 1 | **FAIL** |
+| Amharic | 603 | lesson | 738 | 706 | 31 | 1 | **FAIL** |
+| Amharic | 604 | lesson | 740 | 716 | 24 | 0 | PASS |
+| Amharic | 762 | word senses by course | 44 | 33 | 11 | 0 | PASS |
+| Arabic | 501 | lesson | 663 | 631 | 31 | 1 | **FAIL** |
+| Arabic | 502 | lesson | 658 | 638 | 20 | 0 | PASS |
+| Arabic | 511 | interface | 1,585 | 1,538 | 46 | 1 | **FAIL** |
+| Arabic | 512 | interface | 1,590 | 1,568 | 22 | 0 | PASS |
+| Arabic | 774 | word senses by course | 42 | 38 | 2 | 2 | **FAIL** |
+| Arabic | 781 | word senses by course | 47 | 43 | 4 | 0 | PASS |
+| Bengali | 301 | lesson | 785 | 715 | 69 | 1 | **FAIL** |
+| Bengali | 302 | lesson | 766 | 745 | 21 | 0 | PASS |
+| Bengali | 303 | lesson | 33 | 27 | 6 | 0 | PASS |
+| Bengali | 304 | interface | 393 | 333 | 41 | 19 | **FAIL** |
+| Bengali | 305 | interface | 395 | 359 | 34 | 2 | **FAIL** |
+| Bengali | 306 | interface | 331 | 312 | 18 | 1 | **FAIL** |
+| Bengali | 307 | interface | 338 | 321 | 16 | 1 | **FAIL** |
+| Bengali | 308 | interface | 1,578 | 1,506 | 67 | 5 | **FAIL** |
+| Bengali | 309 | lesson | 45 | 41 | 4 | 0 | PASS |
+| Bengali | 310 | interface | 1,578 | 1,548 | 29 | 1 | **FAIL** |
+| Bengali | 311 | interface | 1,578 | 1,541 | 35 | 2 | **FAIL** |
+| Bengali | 312 | interface | 1,578 | 1,538 | 38 | 2 | **FAIL** |
+| Bengali | 313 | interface | 1,578 | 1,548 | 28 | 2 | **FAIL** |
+| Bengali | 314 | lesson | 33 | 32 | 1 | 0 | PASS |
+| Bengali | 315 | interface | 1,578 | 1,549 | 29 | 0 | PASS |
+| Bengali | 316 | lesson | 37 | 32 | 5 | 0 | PASS |
+| Bengali | 763 | word senses by course | 44 | 32 | 12 | 0 | PASS |
+| Chinese (Mandarin) | 621 | interface | 1,574 | 1,451 | 86 | 37 | **FAIL** |
+| Chinese (Mandarin) | 622 | interface | 1,574 | 1,546 | 28 | 0 | PASS |
+| Chinese (Mandarin) | 623 | lesson | 983 | 932 | 46 | 5 | **FAIL** |
+| Chinese (Mandarin) | 624 | lesson | 963 | 939 | 24 | 0 | PASS |
+| Chinese (Mandarin) | 625 | mini (lesson + interface) | 74 | 69 | 5 | 0 | PASS |
+| Chinese (Mandarin) | 764 | word senses by course | 46 | 43 | 2 | 1 | **FAIL** |
+| Chinese (Mandarin) | 777 | word senses by course | 48 | 42 | 5 | 1 | **FAIL** |
+| Chinese (Mandarin) | 779 | word senses by course | 50 | 43 | 5 | 2 | **FAIL** |
+| Chinese (Mandarin) | 783 | word senses by course | 48 | 41 | 6 | 1 | **FAIL** |
+| Chinese (Mandarin) | 784 | word senses by course | 48 | 43 | 5 | 0 | PASS |
+| French | 641 | lesson | 383 | 348 | 35 | 0 | PASS |
+| French | 642 | interface | 1,576 | 1,503 | 73 | 0 | PASS |
+| French | 643 | mini (lesson + interface) | 161 | 157 | 3 | 1 | **FAIL** |
+| French | 644 | mini (lesson + interface) | 162 | 160 | 2 | 0 | PASS |
+| French | 765 | word senses by course | 47 | 40 | 6 | 1 | **FAIL** |
+| French | 782 | word senses by course | 48 | 40 | 5 | 3 | **FAIL** |
+| French | 785 | word senses by course | 50 | 45 | 5 | 0 | PASS |
+| Gujarati | 62 | lesson | 150 | 131 | 18 | 1 | **FAIL** |
+| Gujarati | 63 | lesson | 30 | 23 | 7 | 0 | PASS |
+| Gujarati | 64 | lesson | 25 | 20 | 5 | 0 | PASS |
+| Gujarati | 67 | lesson | 66 | 59 | 7 | 0 | PASS |
+| Gujarati | 77 | lesson | 178 | 159 | 16 | 3 | **FAIL** |
+| Gujarati | 78 | lesson | 196 | 188 | 8 | 0 | PASS |
+| Gujarati | 79 | lesson | 486 | 461 | 23 | 2 | **FAIL** |
+| Gujarati | 79 | interface | 39 | 22 | 10 | 7 | **FAIL** |
+| Gujarati | 80 | lesson | 102 | 96 | 6 | 0 | PASS |
+| Gujarati | 81 | interface | 199 | 185 | 13 | 1 | **FAIL** |
+| Gujarati | 82 | interface | 195 | 189 | 6 | 0 | PASS |
+| Gujarati | 83 | mini (lesson + interface) | 30 | 27 | 3 | 0 | PASS |
+| Gujarati | 84 | lesson | 100 | 91 | 9 | 0 | PASS |
+| Gujarati | 85 | interface | 1,575 | 1,510 | 59 | 6 | **FAIL** |
+| Gujarati | 86 | interface | 1,575 | 1,534 | 41 | 0 | PASS |
+| Gujarati | 761 | word senses by course | 45 | 22 | 19 | 4 | **FAIL** |
+| Gujarati | 775 | word senses by course | 58 | 48 | 8 | 2 | **FAIL** |
+| Gujarati | 776 | word senses by course | 59 | 49 | 10 | 0 | PASS |
+| Gujarati | early ui | interface | 39 | 31 | 8 | 0 | PASS |
+| Gujarati | early ui2 | interface | 2 | 2 | 0 | 0 | PASS |
+| Gujarati | early ui3 | interface | 1 | 1 | 0 | 0 | PASS |
+| Hausa | 741 | lesson | 987 | 910 | 72 | 5 | **FAIL** |
+| Hausa | 742 | lesson | 984 | 959 | 24 | 1 | **FAIL** |
+| Hausa | 743 | lesson | 982 | 960 | 22 | 0 | PASS |
+| Hausa | 744 | interface | 1,572 | 1,531 | 41 | 0 | PASS |
+| Hausa | 745 | mini (lesson + interface) | 81 | 77 | 4 | 0 | PASS |
+| Hindi | 521 | interface | 1,573 | 1,531 | 42 | 0 | PASS |
+| Hindi | 522 | lesson | 490 | 460 | 29 | 1 | **FAIL** |
+| Hindi | 523 | interface | 1,573 | 1,549 | 24 | 0 | PASS |
+| Hindi | 524 | lesson | 477 | 451 | 25 | 1 | **FAIL** |
+| Hindi | 525 | lesson | 474 | 459 | 15 | 0 | PASS |
+| Hindi | 766 | word senses by course | 43 | 35 | 7 | 1 | **FAIL** |
+| Hindi | 778 | word senses by course | 47 | 41 | 6 | 0 | PASS |
+| Indonesian | 701 | lesson | 451 | 439 | 12 | 0 | PASS |
+| Indonesian | 702 | interface | 1,576 | 1,561 | 15 | 0 | PASS |
+| Indonesian | 703 | mini (lesson + interface) | 51 | 48 | 3 | 0 | PASS |
+| Indonesian | 767 | word senses by course | 46 | 46 | 0 | 0 | PASS |
+| Pashto | 581 | interface | 1,576 | 1,515 | 58 | 3 | **FAIL** |
+| Pashto | 582 | lesson | 858 | 805 | 45 | 8 | **FAIL** |
+| Pashto | 583 | lesson | 841 | 810 | 31 | 0 | PASS |
+| Pashto | 584 | interface | 1,576 | 1,535 | 40 | 1 | **FAIL** |
+| Pashto | 585 | interface | 1,576 | 1,549 | 26 | 1 | **FAIL** |
+| Pashto | 586 | interface | 1,576 | 1,553 | 23 | 0 | PASS |
+| Pashto | 587 | mini (lesson + interface) | 64 | 52 | 12 | 0 | PASS |
+| Pashto | 768 | word senses by course | 42 | 29 | 13 | 0 | PASS |
+| Portuguese (Brazil) | 681 | lesson | 316 | 298 | 17 | 1 | **FAIL** |
+| Portuguese (Brazil) | 682 | lesson | 312 | 301 | 10 | 1 | **FAIL** |
+| Portuguese (Brazil) | 683 | lesson | 309 | 301 | 7 | 1 | **FAIL** |
+| Portuguese (Brazil) | 684 | lesson | 307 | 304 | 3 | 0 | PASS |
+| Portuguese (Brazil) | 685 | interface | 1,576 | 1,554 | 22 | 0 | PASS |
+| Portuguese (Brazil) | 686 | mini (lesson + interface) | 48 | 47 | 1 | 0 | PASS |
+| Dari | 561 | interface | 1,574 | 1,538 | 34 | 2 | **FAIL** |
+| Dari | 562 | lesson | 719 | 697 | 22 | 0 | PASS |
+| Dari | 563 | interface | 1,574 | 1,556 | 18 | 0 | PASS |
+| Dari | 564 | mini (lesson + interface) | 49 | 46 | 3 | 0 | PASS |
+| Dari | 565 | mini (lesson + interface) | 42 | 38 | 4 | 0 | PASS |
+| Dari | 769 | word senses by course | 45 | 35 | 10 | 0 | PASS |
+| Russian | 201 | lesson | 569 | 533 | 33 | 3 | **FAIL** |
+| Russian | 202 | lesson | 561 | 546 | 15 | 0 | PASS |
+| Russian | 203 | lesson | 40 | 31 | 9 | 0 | PASS |
+| Russian | 204 | interface | 315 | 294 | 21 | 0 | PASS |
+| Russian | 205 | mini (lesson + interface) | 37 | 28 | 9 | 0 | PASS |
+| Russian | 206 | interface | 1,571 | 1,495 | 72 | 4 | **FAIL** |
+| Russian | 207 | interface | 1,571 | 1,528 | 42 | 1 | **FAIL** |
+| Russian | 208 | interface | 1,571 | 1,524 | 47 | 0 | PASS |
+| Russian | 770 | word senses by course | 42 | 30 | 5 | 7 | **FAIL** |
+| Russian | 780 | word senses by course | 46 | 37 | 9 | 0 | PASS |
+| Spanish | 661 | lesson | 260 | 252 | 8 | 0 | PASS |
+| Spanish | 662 | interface | 1,576 | 1,528 | 48 | 0 | PASS |
+| Spanish | 663 | mini (lesson + interface) | 148 | 146 | 2 | 0 | PASS |
+| Spanish | 771 | word senses by course | 45 | 38 | 7 | 0 | PASS |
+| Swahili | 721 | lesson | 786 | 749 | 34 | 3 | **FAIL** |
+| Swahili | 722 | lesson | 773 | 759 | 14 | 0 | PASS |
+| Swahili | 723 | interface | 1,576 | 1,539 | 37 | 0 | PASS |
+| Swahili | 724 | mini (lesson + interface) | 132 | 126 | 6 | 0 | PASS |
+| Swahili | 772 | word senses by course | 41 | 36 | 5 | 0 | PASS |
+| Urdu | 541 | interface | 1,573 | 1,550 | 23 | 0 | PASS |
+| Urdu | 542 | lesson | 609 | 569 | 37 | 3 | **FAIL** |
+| Urdu | 543 | lesson | 593 | 577 | 16 | 0 | PASS |
+| Urdu | 544 | mini (lesson + interface) | 64 | 63 | 1 | 0 | PASS |
+| Urdu | 773 | word senses by course | 41 | 37 | 4 | 0 | PASS |
+
+In all: 136 audits, 76 passed, **60 failed**; 81,372 items graded.
+
+## Other benchmarks
+
+| Benchmark | Result | Date | File |
+|---|---|---|---|
+| Maths answers checked by a second, independent solver | 2,486 of 2,486 agree, 0 disagree | 2026-11-28 | `runs/benchmarks/maths_second_solver.json` |
+| Privacy and integrity (B1 to B4) | requests to other hosts: 0; tampered pack refused: True; learner name in plain storage: False | 2026-12-17 | `runs/benchmarks/privacy_integrity.json` |
+| Accessibility (axe-core 4.14.0, WCAG 2.0/2.1 A and AA) | 44 screens, 0 violations | 2026-12-17 | `runs/a11y_audit/results.json` |
+| Screen sizes (phone to desktop, 3 languages incl. right-to-left) | 100 screens; no sideways scroll 100; buttons under 40 px 0; passed True |  | `runs/responsive/results.json` |
+| Speed (simulated: CPU 6x slower, 360x640, slow network, first visit) | first screen 5,050 ms, lesson 183 ms, 274,722 bytes |  | `runs/perf/current.json` |
+| Search: right lesson in the top 3 (80 test queries) | 78 of 80 (old search 29) |  | `runs/search/dev_eval.json` |
+
+Side-by-side facts with Kolibri and Kiwix (no ranking): `runs/benchmarks/offline_comparison.md`. What the infrastructure is and what was measured: `INFRASTRUCTURE.md`.
+
+## Known limits
+
+- All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.
+- Benchmarks with an older date were measured before all 16 languages were finished and are re-run before each release.
+- Open problems and their state: `ISSUES.md`.

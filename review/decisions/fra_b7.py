@@ -1,0 +1,50 @@
+D={}
+D[0]='la démocratie'; D[1]="l'élection"; D[2]='le pouvoir judiciaire'; D[3]='le pouvoir législatif'
+D[4]='le pouvoir exécutif'; D[6]='le pouvoir législatif'
+D[9]="L'article 26 de la Déclaration universelle des droits de l'homme affirme que toute personne a droit à l'éducation."
+D[10]='Assemblée générale'
+D[11]="Décrivez la Déclaration universelle des droits de l'homme."
+D[14]="Les droits de l'homme appartiennent à chaque personne du seul fait qu'elle est un être humain, par exemple le droit à la vie, à l'éducation et à la liberté d'expression."
+D[16]="Les droits de l'homme appartiennent à tous ; le droit à l'éducation en fait partie."
+D[17]='En 1948.'
+D[18]="Ce n'est pas un traité en soi, mais de nombreux traités et lois nationales ultérieurs s'appuient sur elle."
+D[20]="Citez quelques droits fondamentaux de la personne."
+D[22]="Certaines personnes pensent que seuls les adultes ont des droits."
+D[28]="Le droit d'exprimer ses opinions."
+D[29]="Quand la Déclaration universelle des droits de l'homme a-t-elle été adoptée ?"
+D[30]="Quel droit l'article 26 de la Déclaration universelle décrit-il ?"
+D[31]='la déclaration'; D[32]="l'éducation"
+D[40]='le droit'
+D[41]="quelques droits de l'homme"
+D[43]="Un lieu où l'on juge les affaires judiciaires."
+D[44]="Mettez-vous d'accord en famille sur trois règles justes et écrivez-les."
+D[48]="Les familles établissent des règles familiales."
+D[51]="Les lois sont faites par un organe législatif, appliquées par le gouvernement et la police, et interprétées par les tribunaux."
+D[53]="Les lois sont des règles établies par un gouvernement et dont les tribunaux assurent le respect."
+D[55]="Les lois sont des règles établies par un gouvernement."
+D[57]="Les règles aident les gens à vivre et à travailler ensemble en sécurité et dans l'équité."
+D[58]="Les règles nous protègent et garantissent l'équité."
+D[59]="Certaines personnes pensent que le règlement de l'école est une loi."
+D[60]="Distinguez les règles des lois."
+D[61]="Le gouvernement (l'organe qui fait les lois)."
+D[62]="Qu'est-ce qu'une loi ?"
+D[63]="Qui fait les lois d'un pays ?"
+D[67]="un type d'école"
+D[69]="l'équité et la justice"; D[70]='le gouvernement'; D[71]='la loi'; D[72]='la règle'
+D[73]='la balance de la justice'
+D[76]="Une erreur dans un programme s'appelle un bug ; la corriger, c'est déboguer."
+D[78]="Une petite quantité de données envoyée sur un réseau."
+D[80]="Mettez le sachet de thé dans la tasse."
+D[81]='Les algorithmes'
+D[82]="Un algorithme est une suite claire d'étapes."
+D[84]="Un algorithme est une suite d'instructions, étape par étape, pour résoudre un problème ou accomplir une tâche, comme une recette."
+D[86]="Faites d'abord bouillir l'eau."
+D[87]="Faire bouillir l'eau, ajouter le sachet de thé, verser l'eau."
+D[88]="Les informaticiens comparent les algorithmes selon la façon dont leur temps d'exécution augmente avec la taille des données d'entrée."
+D[90]="De faux messages qui cherchent à voler des informations."
+D[91]="Trouvez et corrigez un bug."
+D[92]="Trouver et corriger les erreurs d'un programme s'appelle le débogage."
+D[93]="Les bons algorithmes sont corrects, se terminent en un temps raisonnable et sont clairs."
+D[96]="Remettez dans l'ordre pour faire du thé : verser l'eau, faire bouillir l'eau, ajouter le sachet de thé."
+D[97]="Certaines personnes oublient des étapes parce qu'elles leur semblent évidentes."
+D[98]="Des instructions étape par étape."

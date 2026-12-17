@@ -1,0 +1,21 @@
+{
+ "what": "Full reproduce test: the build zip was unzipped into an empty folder (/tmp/repro), the input cache (data/_cache: corpora, models, outside test sets; each listed with its SHA-256 in the frozen manifests) was linked in, and python run_all.py was run from scratch. Every file in the original SHA256SUMS.txt was compared with the rebuilt file.",
+ "date": "2026-11-21",
+ "author": "KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X)",
+ "original_merkle_root": "1a335f17d6d5f95c022f36e165ad2ee134e268d3bb7ea072dae2bdca19899a00",
+ "all_gates_passed_in_rebuild": true,
+ "files_compared": 5086,
+ "identical": 5072,
+ "different": 14,
+ "missing_or_new": 0,
+ "differences_explained": {
+  "9 PDFs in reports/": "identical text (pdftotext); only the embedded creation timestamp differs",
+  "reports/RESULTS.md": "only the 'generated' time line",
+  "reports/results.json": "run durations in seconds, absolute folder paths of two PDFs, and one font-download error message",
+  "runs/build_maths_pack/manifest.json, runs/run_all/manifest.json": "run time stamps and durations",
+  "runs/ui_translate/summary.json": "run durations in seconds",
+  "runs/langcourse/fonts.json": "the font server answered 404 the first time and 403 the second for one unavailable font (LINEAR script); the font is missing in both builds, so no output changed"
+ },
+ "conclusion": "Every result, lesson, pack, figure and number reproduced exactly; the only differences are clock times, durations, folder paths and one network error message.",
+ "easy_words": "We unpacked the project in a brand-new folder and rebuilt everything from zero. Every result came out exactly the same. The only things that changed were clock times, how many seconds steps took, and folder names."
+}

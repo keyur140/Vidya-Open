@@ -1,0 +1,927 @@
+{
+ "language": "cmn",
+ "seed": 623,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3810,
+  "reviewed-rewrite-gated": 863,
+  "code-built": 298,
+  "reviewed-confirmed": 353,
+  "frame": 914
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "A right-angled triangle has shorter sides 7301 and 7302.",
+    "tr": "一个直角三角形的两条直角边为7301和7302。",
+    "check": null,
+    "pattern": "rt_short"
+   },
+   {
+    "en": "Start at 1 and count on 6.",
+    "tr": "从1开始，往后数6。",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+    "tr": "求[[-7301, 7302], [7303, -7304]]的最大特征值。",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Answer 63.",
+    "tr": "答案是63。",
+    "check": null,
+    "pattern": "answer_n"
+   },
+   {
+    "en": "Start at 1 and count on 4.",
+    "tr": "从1开始，往后数4。",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+    "tr": "一种检测能在7303/7304的患者中检出该病，并对7305/7306的健康人错误地给出阳性结果。",
+    "check": null,
+    "pattern": "test"
+   },
+   {
+    "en": "A rectangle is 7301 cm long and 7302 cm wide.",
+    "tr": "一个长方形长7301厘米，宽7302厘米。",
+    "check": null,
+    "pattern": "rect"
+   },
+   {
+    "en": "Find n.",
+    "tr": "求n。",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Find x.",
+    "tr": "求x。",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Solve 7301x + 7302 = -7303. x = ?",
+    "tr": "解7301x + 7302 = -7303。x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Find term number 7301 of the sequence 7302, -7303, -7304, -7305, …",
+    "tr": "求数列7302, -7303, -7304, -7305, …的第7301项",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Share 7301 in the ratio 7302 : 7303.",
+    "tr": "把7301按7302 : 7303的比分配。",
+    "check": null,
+    "pattern": "share"
+   },
+   {
+    "en": "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+    "tr": "求当x → 7301时(x² − 7302x) / (x − 7303)的极限。",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Adding within 100",
+    "tr": "100以内的加法",
+    "check": null,
+    "pattern": "adding_within"
+   },
+   {
+    "en": "Start at 10 and count back 2.",
+    "tr": "从10开始，往前数2。",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Write 7301/7302 as a decimal.",
+    "tr": "把7301/7302写成小数。",
+    "check": null,
+    "pattern": "as_decimal"
+   },
+   {
+    "en": "Start at 10 and count back 4.",
+    "tr": "从10开始，往前数4。",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+    "tr": "解：7301x + 7302y = 7303和7304x − 7305y = -7306。",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Which number times 8 is 64?",
+    "tr": "哪个数乘以8等于64？",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − 7304y = -7305.",
+    "tr": "解：7301x + 7302y = 7303和x − 7304y = -7305。",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+    "tr": "求数列7302, 7303, -7304, -7305, …的第7301项",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Find 7301x + 7302 when x = 7303.",
+    "tr": "当x = 7303时，求7301x + 7302。",
+    "check": null,
+    "pattern": "find_when"
+   },
+   {
+    "en": "5 + 7 + 1 = 13: write 3, carry 1.",
+    "tr": "5 + 7 + 1 = 13：写3，进1。",
+    "check": null,
+    "pattern": "carry"
+   },
+   {
+    "en": "Start at 9 and count on 0.",
+    "tr": "从9开始，往后数0。",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304.",
+    "tr": "求7301, 7302, 7303, 7304的平均数。",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "2 seconds",
+    "tr": "2秒",
+    "check": null,
+    "pattern": "n_seconds"
+   },
+   {
+    "en": "So 20 ÷ 4 = 5.",
+    "tr": "所以20 ÷ 4 = 5。",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Start at 9 and count back 9.",
+    "tr": "从9开始，往前数9。",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+    "tr": "求半径为7301的圆的周长，精确到小数点后7302位。",
+    "check": null,
+    "pattern": "circ_circ"
+   },
+   {
+    "en": "Which number times 8 is 96?",
+    "tr": "哪个数乘以8等于96？",
+    "check": null,
+    "pattern": "times_is"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “tidy”.",
+    "tr": "这就是“整理”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A thermometer measures _____.",
+    "tr": "填空：温度计测量 _____。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “honest”.",
+    "tr": "这就是“诚实”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “declaration”.",
+    "tr": "这就是“宣言”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A named box that stores a value.”",
+    "tr": "哪个词的意思是：“一个有名字、用来存放值的盒子。”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “vaccine” mean?",
+    "tr": "“疫苗”是什么意思？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “map”.",
+    "tr": "这就是“地图”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “source”.",
+    "tr": "这就是“来源”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “need” mean?",
+    "tr": "“必需品”是什么意思？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “beat”.",
+    "tr": "这就是“节拍”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hard” mean?",
+    "tr": "“硬的”是什么意思？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Blood vessels that carry blood back to the heart are _____.",
+    "tr": "填空：把血液运回心脏的血管是 _____。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Understanding how another person feels is called _____.",
+    "tr": "填空：理解别人的感受叫作 _____。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Mixing yellow and blue paint makes _____.",
+    "tr": "填空：黄色和蓝色颜料混合得到 _____。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A place where legal cases are decided.”",
+    "tr": "哪个词的意思是：“裁决法律案件的地方。”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “One event of buying or selling.”",
+    "tr": "哪个词的意思是：“一次买或卖的事件。”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Checking learning during teaching in order to adjust it is _____ assessment.",
+    "tr": "填空：在教学过程中检查学习情况以便调整教学，这是 _____ 评价。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “empathy”.",
+    "tr": "这就是“同理心”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A device that records images using light is a _____.",
+    "tr": "填空：利用光记录图像的设备是 _____。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “horizon line” mean?",
+    "tr": "“地平线”是什么意思？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “variable”.",
+    "tr": "这就是“变量”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To divide work fairly.”",
+    "tr": "哪个词的意思是：“为了公平地分配工作。”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The method and practice of teaching.”",
+    "tr": "哪个词的意思是：“教学的方法和实践。”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A contract usually needs an offer and an _____.",
+    "tr": "填空：合同通常需要要约和 _____。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “sample” mean?",
+    "tr": "“样本”是什么意思？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A program used to write and edit documents is a word _____.",
+    "tr": "填空：用来编写和编辑文档的程序是文字 _____。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “resistance” mean?",
+    "tr": "“电阻”是什么意思？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The arrangement of the parts of a picture is called _____.",
+    "tr": "填空：画面各部分的安排叫作 _____。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “deadline”.",
+    "tr": "这就是“截止日期”的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “test” mean?",
+    "tr": "“测试”是什么意思？",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "generator",
+    "tr": "发电机",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Weather and climate",
+    "tr": "天气和气候",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Binary numbers",
+    "tr": "二进制数",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "start",
+    "tr": "开始",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "input",
+    "tr": "输入",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "X takes -7301 with probability 7302/7303, -7304 with probability 7305/7306, 7307 with probability 7308/7309.",
+    "tr": "X 取 -7301 与概率 7302/7303, -7304 与概率 7305/7306, 7307 与概率 7308/7309.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Middle",
+    "tr": "中间",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Pacific Ocean",
+    "tr": "太平洋",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "market",
+    "tr": "市场",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Muscles",
+    "tr": "肌肉",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Europe",
+    "tr": "欧洲",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "water",
+    "tr": "水",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "title",
+    "tr": "标题",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "prototype",
+    "tr": "原型",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Family",
+    "tr": "家庭",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Neptune",
+    "tr": "海王星",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "urbanisation",
+    "tr": "城市化",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "government",
+    "tr": "政府",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "designer",
+    "tr": "设计师",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "driver",
+    "tr": "司机",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "for",
+    "tr": "为",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "symptom",
+    "tr": "症状",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Protein",
+    "tr": "蛋白质",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "alliance",
+    "tr": "联盟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "freedom of expression",
+    "tr": "言论自由",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "seed",
+    "tr": "种子",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "clinical trial",
+    "tr": "临床试验",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Construction safety",
+    "tr": "施工安全",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "privacy",
+    "tr": "隐私",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sample",
+    "tr": "样本",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Good teachers state a few positive rules, teach them, notice good behaviour and respond calmly and consistently to problems.",
+    "tr": "好的教师会提出几条正面的规则，教给学生，留意良好的行为，并冷静、一致地处理问题。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Your friend is crying.",
+    "tr": "你的朋友在哭。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain what the internet is.",
+    "tr": "解释什么是互联网。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Weather is day to day; climate is the long-term average.",
+    "tr": "天气是每天的情况；气候是长期的平均情况。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How long is the hypotenuse?",
+    "tr": "斜边有多长？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The next state depends only on the current state.",
+    "tr": "下一个状态只取决于当前状态。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Exercise is moving your body.",
+    "tr": "锻炼就是活动身体。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Repeating information to remember it.",
+    "tr": "为了记住信息而重复它。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "bark",
+    "tr": "树皮",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Stock, or inventory, is the goods a business keeps to sell.",
+    "tr": "库存也叫存货，是企业为了销售而存放的货物。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In an emergency, get to safety and call for help.",
+    "tr": "遇到紧急情况时，先到安全的地方，再呼救。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which is the largest ocean?",
+    "tr": "哪个大洋最大？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The legislature",
+    "tr": "立法机关",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Which planet is third from the Sun?",
+    "tr": "从太阳数起，第三颗行星是哪一颗？",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The force that opposes motion between surfaces is friction.",
+    "tr": "阻碍两个表面之间相对运动的力是摩擦力。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "owning a car",
+    "tr": "拥有一辆汽车",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think rest is always best after an injury.",
+    "tr": "有些人认为受伤后休息总是最好的。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "force",
+    "tr": "力",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Shakespeare was a writer.",
+    "tr": "莎士比亚是一位作家。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What the symbols mean.",
+    "tr": "这些符号的意思。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "We choose a material for what it can do.",
+    "tr": "我们根据材料能做什么来选择它。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Find your pulse at your wrist.",
+    "tr": "在手腕上找到你的脉搏。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Energy = power × time.",
+    "tr": "能量 = 功率 × 时间。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Moving tectonic plates cause volcanoes and earthquakes.",
+    "tr": "构造板块的移动引起火山和地震。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A plan for what will be taught in one lesson is called a lesson what?",
+    "tr": "一节课要教什么内容的计划叫作教学什么？",
+    "check": "LaBSE sentence 0.875 >= calibrated threshold 0.837",
+    "pattern": null
+   },
+   {
+    "en": "Flows and fills the bottom of a container.",
+    "tr": "会流动，并填满容器的底部。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain what courts do.",
+    "tr": "解释法院做什么。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Families, schools and neighbourhoods are communities.",
+    "tr": "家庭、学校和街坊都是社区。",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "liquid",
+    "tr": "液体",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Cars and rivers move but do not grow, feed or reproduce.",
+    "tr": "汽车和河流会动，但不会生长、摄食或繁殖。",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "key",
+    "tr": "图例",
+    "check": "deterministic checks pass; round trip logged (chrF 0.088, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the range of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "求7301, 7302, 7303, 7304, 7305的极差。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.131, bi 0.0174); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Spreadsheet formulas use cell references, so changing one input recalculates every dependent cell.",
+    "tr": "电子表格公式使用单元格引用，所以改变一个输入，所有相关的单元格都会重新计算。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.466, bi 0.0856); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the determinant of [[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]].",
+    "tr": "求[[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]]的行列式。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.114, bi 0.0014); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In 4/4 time, a whole note lasts _____ beats.",
+    "tr": "在4/4拍中，全音符持续 _____ 拍。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.435, bi 0.1274); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "catch",
+    "tr": "接住",
+    "check": "deterministic checks pass; round trip logged (chrF 0.037, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, -7303) and (-7304, 7305, -7306).",
+    "tr": "求(7301, 7302, -7303)与(-7304, 7305, -7306)的点积。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.124, bi 0.0666); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Start with the ones and exchange a ten when you need more ones.",
+    "tr": "从个位开始，个位不够减时换一个十。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.253, bi 0.0017); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Cross at a safe place where drivers can see you.",
+    "tr": "在司机能看到你的安全地点过马路。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.465, bi 0.092); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "hyp",
+    "tr": "斜边",
+    "check": "deterministic checks pass; round trip logged (chrF 0.159, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A line of stitches joining two pieces of fabric is a seam.",
+    "tr": "把两块布连在一起的一行针脚是接缝。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.424, bi 0.0011); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Make a model volcano with baking soda and vinegar (with an adult).",
+    "tr": "（和大人一起）用小苏打和醋做一个火山模型。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.461, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Geometric series",
+    "tr": "等比级数",
+    "check": "deterministic checks pass; round trip logged (chrF 0.127, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A huge body of salt water.",
+    "tr": "一大片咸水。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.319, bi 0.018); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Multiplying or dividing top and bottom by the same number keeps the value.",
+    "tr": "分子和分母同时乘以或除以同一个数，分数的值不变。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.51, bi 0.0629); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Think of place and of shared interests.",
+    "tr": "想想居住的地方和共同的兴趣。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.253, bi 0.0055); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The sine of an angle is the length of the opposite side divided by the length of the hypotenuse.",
+    "tr": "一个角的正弦是对边长度除以斜边长度。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.531, bi 0.0213); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "With compound interest, you earn interest on your interest too, so savings grow faster over time.",
+    "tr": "按复利计算，利息也会再生利息，所以储蓄会随着时间增长得更快。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.488, bi 0.0112); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Common denominator to add; multiply straight across; to divide, multiply by the reciprocal.",
+    "tr": "加法要通分；乘法直接分子乘分子、分母乘分母；除法则乘以倒数。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.3, bi 0.0225); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Giving a vaccine to protect against a disease is called vaccination.",
+    "tr": "接种疫苗来预防疾病叫作免疫接种。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.504, bi 0.6001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "To change to a smaller unit, multiply.",
+    "tr": "换算成较小的单位时，用乘法。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.186, bi 0.0259); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Tiny living things that can make us ill.",
+    "tr": "会让我们生病的微小生物。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.217, bi 0.0013); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a bar split into 2 equal parts with some shaded",
+    "tr": "一个平均分成2份、部分涂色的长条",
+    "check": "deterministic checks pass; round trip logged (chrF 0.274, bi 0.0174); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A person receiving health care.",
+    "tr": "接受医疗护理的人。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.413, bi 0.2544); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Multiplication is commutative: changing the order of the numbers does not change the product.",
+    "tr": "乘法满足交换律：交换因数的位置，积不变。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.36, bi 0.21); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The hour hand is the shorter hand on a clock.",
+    "tr": "时针是钟面上较短的针。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.492, bi 0.0216); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A living thing that eats others.",
+    "tr": "吃其他生物的生物。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.322, bi 0.1881); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A sticky film of bacteria on teeth is called plaque.",
+    "tr": "牙齿上一层黏黏的细菌膜叫作牙菌斑。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.514, bi 0.6655); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Magnitude by Pythagoras; dot product zero means perpendicular.",
+    "tr": "用勾股定理求模；点积为零表示垂直。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.213, bi 0.0185); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The key explains them.",
+    "tr": "图例解释它们。",
+    "check": "deterministic checks pass; round trip logged (chrF 0.515, bi 0.0003); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

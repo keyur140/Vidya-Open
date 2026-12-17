@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} ዲግሪ",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 ዲግሪ",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} ሰከንድ",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 ሰከንድ",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "ዓ.ዓ. {N1}",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "ዓ.ዓ. 3000",
+       true,
+       "LaBSE 0.925 >= calibrated threshold 0.787"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "እ.ኤ.አ. {N1}",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "እ.ኤ.አ. 1440",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "2000 CE",
+       "እ.ኤ.አ. 2000",
+       true,
+       "LaBSE 0.868 >= calibrated threshold 0.787"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} ዓመታት",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1,000 ዓመታት",
+       true,
+       "round trip"
+      ],
+      [
+       "10 years",
+       "10 ዓመታት",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100 ዓመታት",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "እስከ {N1} ድረስ መቁጠር",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "እስከ 10 ድረስ መቁጠር",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "እስከ 20 ድረስ መቁጠር",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "እስከ {N1} ድረስ መደመር",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "እስከ 10 ድረስ መደመር",
+       true,
+       "LaBSE 0.813 >= calibrated threshold 0.787"
+      ],
+      [
+       "Adding within 100",
+       "እስከ 100 ድረስ መደመር",
+       true,
+       "LaBSE 0.845 >= calibrated threshold 0.787"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "start_with": {
+   "template": "በ{N1} ጀምር።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "በ2 ጀምር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "በ7 ጀምር።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "ከ{N1} ጀምረህ {N2} ወደ ፊት ቁጠር።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "ከ2 ጀምረህ 0 ወደ ፊት ቁጠር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "ከ8 ጀምረህ 1 ወደ ፊት ቁጠር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "ከ5 ጀምረህ 1 ወደ ፊት ቁጠር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "ከ8 ጀምረህ 2 ወደ ፊት ቁጠር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "ከ4 ጀምረህ 1 ወደ ፊት ቁጠር።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "ከ{N1} ጀምረህ {N2} ወደ ኋላ ቁጠር።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "ከ5 ጀምረህ 0 ወደ ኋላ ቁጠር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "ከ6 ጀምረህ 0 ወደ ኋላ ቁጠር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "ከ6 ጀምረህ 3 ወደ ኋላ ቁጠር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "ከ4 ጀምረህ 4 ወደ ኋላ ቁጠር።",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "ከ9 ጀምረህ 8 ወደ ኋላ ቁጠር።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "በ{N1} ውስጥ ስንት አሥሮች አሉ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "በ63 ውስጥ ስንት አሥሮች አሉ?",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "በ7301 ውስጥ ስንት አሥሮች አሉ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} አሥሮች + {N2} አሐዶች = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 አሥሮች + 7 አሐዶች = 47",
+       true,
+       "LaBSE sentence 0.951 >= calibrated threshold 0.879"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 አሥሮች + 8 አሐዶች = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 አሥሮች + 6 አሐዶች = 56",
+       true,
+       "LaBSE sentence 0.942 >= calibrated threshold 0.879"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "መልስ፦ {N1}።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "መልስ፦ 63።",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "መልስ፦ 35።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}፦ {N1} ጻፍ፣ {N2} አስተላልፍ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13፦ 3 ጻፍ፣ 1 አስተላልፍ።",
+       true,
+       "round trip"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14፦ 4 ጻፍ፣ 1 አስተላልፍ።",
+       true,
+       "round trip"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13፦ 3 ጻፍ፣ 1 አስተላልፍ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "ስለዚህ {F1}።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "ስለዚህ 20 ÷ 4 = 5።",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "ስለዚህ 156 ÷ 4 = 39።",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "ስለዚህ 1 + ½ + ¼ + … = 2።",
+       true,
+       "LaBSE sentence 0.987 >= calibrated threshold 0.879"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "በ{N1} ሲባዛ {N2} የሚሆነው ቁጥር የትኛው ነው?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "በ9 ሲባዛ 36 የሚሆነው ቁጥር የትኛው ነው?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "በ2 ሲባዛ 14 የሚሆነው ቁጥር የትኛው ነው?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "በ5 ሲባዛ 20 የሚሆነው ቁጥር የትኛው ነው?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "በ8 ሲባዛ 32 የሚሆነው ቁጥር የትኛው ነው?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "በ2 ሲባዛ 6 የሚሆነው ቁጥር የትኛው ነው?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "{F1}ን በአስርዮሽ ጻፍ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "7/10ን በአስርዮሽ ጻፍ።",
+       true,
+       "LaBSE sentence 0.936 >= calibrated threshold 0.879"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "7301/7302ን በአስርዮሽ ጻፍ።",
+       true,
+       "LaBSE sentence 0.944 >= calibrated threshold 0.879"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3}፣ ቀሪ {N4}።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3፣ ቀሪ 3።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "አንድ ሦስት ማዕዘን {N1}° እና {N2}° የሆኑ ማዕዘኖች አሉት።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "አንድ ሦስት ማዕዘን 50° እና 60° የሆኑ ማዕዘኖች አሉት።",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "አንድ ሦስት ማዕዘን 7301° እና 7302° የሆኑ ማዕዘኖች አሉት።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "{F1}ን ፍታ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "4x − 3 = 21ን ፍታ።",
+       true,
+       "LaBSE sentence 0.910 >= calibrated threshold 0.879"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "x² − 7x + 12 = 0ን ፍታ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "x² − 7301x + 7302 = 7303ን ፍታ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "x² + 7301x − 7302 = 7303ን ፍታ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "x² + 7301x + 7302 = 7303ን ፍታ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "የ{N2} {N1}% ስንት ነው?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "የ80 15% ስንት ነው?",
+       true,
+       "LaBSE sentence 0.926 >= calibrated threshold 0.879"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "የ7302 7301% ስንት ነው?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "አንድ ቦርሳ ውስጥ {N1} ቀይ እና {N2} ሰማያዊ ኳሶች አሉ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "አንድ ቦርሳ ውስጥ 3 ቀይ እና 5 ሰማያዊ ኳሶች አሉ።",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "አንድ ቦርሳ ውስጥ 7301 ቀይ እና 7302 ሰማያዊ ኳሶች አሉ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "{N1}ን በ{N2} ጥምርታ አካፍል።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "40ን በ2 : 3 ጥምርታ አካፍል።",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "7301ን በ7302 : 7303 ጥምርታ አካፍል።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "{F1}ን ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "f(g(3))ን ፈልግ።",
+       true,
+       "LaBSE 0.952 >= calibrated threshold 0.787"
+      ],
+      [
+       "Find n.",
+       "nን ፈልግ።",
+       true,
+       "LaBSE 0.818 >= calibrated threshold 0.787"
+      ],
+      [
+       "Find f′(2).",
+       "f′(2)ን ፈልግ።",
+       true,
+       "LaBSE 0.950 >= calibrated threshold 0.787"
+      ],
+      [
+       "Find x.",
+       "xን ፈልግ።",
+       true,
+       "LaBSE 0.864 >= calibrated threshold 0.787"
+      ],
+      [
+       "Find f(g(7303)).",
+       "f(g(7303))ን ፈልግ።",
+       true,
+       "LaBSE 0.938 >= calibrated threshold 0.787"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "በ{N1} ውስጥ ስንት አሐዶች አሉ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "በ7301 ውስጥ ስንት አሐዶች አሉ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(እንደ {F1} አድርገህ ጻፍ)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(እንደ 7301/7302 አድርገህ ጻፍ)",
+       true,
+       "LaBSE sentence 0.963 >= calibrated threshold 0.879"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "{F1}ን ሙሉ በሙሉ አቃልል።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "7301/7302ን ሙሉ በሙሉ አቃልል።",
+       true,
+       "LaBSE 0.915 >= calibrated threshold 0.787"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "አንድ አራት ማዕዘን ርዝመቱ {N1} ሴ.ሜ፣ ወርዱ {N2} ሴ.ሜ ነው።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "አንድ አራት ማዕዘን ርዝመቱ 7301 ሴ.ሜ፣ ወርዱ 7302 ሴ.ሜ ነው።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "በ{N1} ሜትር ውስጥ ስንት ሴንቲሜትር አለ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "በ7301 ሜትር ውስጥ ስንት ሴንቲሜትር አለ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "በ{N1} ኪሎሜትር ውስጥ ስንት ሜትር አለ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "በ7301 ኪሎሜትር ውስጥ ስንት ሜትር አለ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "{N1} ሴ.ሜ በሜትር ጻፍ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "7301 ሴ.ሜ በሜትር ጻፍ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "በ{N1} ሊትር ውስጥ ስንት ሚሊሊትር አለ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "በ7301 ሊትር ውስጥ ስንት ሚሊሊትር አለ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "በ{N1} ኪሎግራም ውስጥ ስንት ግራም አለ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "በ7301 ኪሎግራም ውስጥ ስንት ግራም አለ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "አንዱ {N1}° ነው።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "አንዱ 7301° ነው።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "የ{F1} አማካይ ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "የ7301, 7302, 7303 አማካይ ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "የ7301, 7302, 7303, 7304, 7305, 7306, 7307 አማካይ ፈልግ።",
+       true,
+       "LaBSE sentence 0.881 >= calibrated threshold 0.879"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "የ7301, 7302, 7303, 7304 አማካይ ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "የ7301, 7302, 7303, 7304, 7305 አማካይ ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "የ{F1} መካከለኛ እሴቱን (median) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "የ7301, 7302, 7303, 7304, 7305, 7306, 7307 መካከለኛ እሴቱን (median) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "የ7301, 7302, 7303 መካከለኛ እሴቱን (median) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "የ7301, 7302, 7303, 7304, 7305, 7306 መካከለኛ እሴቱን (median) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "የ7301, 7302, 7303, 7304 መካከለኛ እሴቱን (median) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "የ7301, 7302, 7303, 7304, 7305 መካከለኛ እሴቱን (median) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "የ{F1} ክልል (range) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "የ7301, 7302, 7303, 7304, 7305, 7306, 7307 ክልል (range) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "የ7301, 7302, 7303, 7304 ክልል (range) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "የ7301, 7302, 7303, 7304, 7305, 7306 ክልል (range) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "የ7301, 7302, 7303, 7304, 7305 ክልል (range) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "የ7301, 7302, 7303 ክልል (range) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "x = {N1} ሲሆን የ{F1}ን ዋጋ ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "x = -7303 ሲሆን የ7301x + 7302ን ዋጋ ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "x = 7303 ሲሆን የ7301x + 7302ን ዋጋ ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "x = -7303 ሲሆን የ7301x − 7302ን ዋጋ ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "x = 7303 ሲሆን የ7301x − 7302ን ዋጋ ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "{F1}ን ፍታ። x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "7301x − 7302 = 7303ን ፍታ። x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "7301x − 7302 = -7303ን ፍታ። x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "7301x + 7302 = 7303ን ፍታ። x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "7301x + 7302 = -7303ን ፍታ። x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "በ{F1} እና በ{F2} በኩል የሚያልፈውን መስመር ተዳፋት ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "በ(7301, -7302) እና በ(7303, 7304) በኩል የሚያልፈውን መስመር ተዳፋት ፈልግ።",
+       true,
+       "LaBSE sentence 0.919 >= calibrated threshold 0.879"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "በ(7301, -7302) እና በ(7303, -7304) በኩል የሚያልፈውን መስመር ተዳፋት ፈልግ።",
+       true,
+       "LaBSE sentence 0.922 >= calibrated threshold 0.879"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "በ(7301, 7302) እና በ(7303, -7304) በኩል የሚያልፈውን መስመር ተዳፋት ፈልግ።",
+       true,
+       "LaBSE sentence 0.917 >= calibrated threshold 0.879"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "በ(-7301, -7302) እና በ(-7303, -7304) በኩል የሚያልፈውን መስመር ተዳፋት ፈልግ።",
+       true,
+       "LaBSE sentence 0.921 >= calibrated threshold 0.879"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "በ(-7301, 7302) እና በ(7303, 7304) በኩል የሚያልፈውን መስመር ተዳፋት ፈልግ።",
+       true,
+       "LaBSE sentence 0.915 >= calibrated threshold 0.879"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "ራዲየሱ {N1} የሆነውን የክብ ዙሪያ እስከ {N2} የአስርዮሽ ቦታ ድረስ ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "ራዲየሱ 7301 የሆነውን የክብ ዙሪያ እስከ 7302 የአስርዮሽ ቦታ ድረስ ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "ራዲየሱ {N1} የሆነውን የክብ ስፋት እስከ {N2} የአስርዮሽ ቦታ ድረስ ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "ራዲየሱ 7301 የሆነውን የክብ ስፋት እስከ 7302 የአስርዮሽ ቦታ ድረስ ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "የ{N1} ትንሹ ቀዳማይ አካፋይ ምንድን ነው?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "የ7301 ትንሹ ቀዳማይ አካፋይ ምንድን ነው?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "({N1} ቀዳማይ ቁጥር ከሆነ {N2} ብለህ ጻፍ።)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(7302 ቀዳማይ ቁጥር ከሆነ 7303 ብለህ ጻፍ።)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "የ{N1} እና የ{N2} ትንሹን የጋራ ብዜት (LCM) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "የ7301 እና የ7302 ትንሹን የጋራ ብዜት (LCM) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "የ{N1} እና የ{N2} ታላቁን የጋራ አካፋይ (HCF) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "የ7301 እና የ7302 ታላቁን የጋራ አካፋይ (HCF) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "አንድ ቀኝ ማዕዘን ሦስት ማዕዘን አጫጭር ጎኖቹ {N1} እና {N2} ናቸው።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "አንድ ቀኝ ማዕዘን ሦስት ማዕዘን አጫጭር ጎኖቹ 7301 እና 7302 ናቸው።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_side": {
+   "template": "የአንድ ቀኝ ማዕዘን ሦስት ማዕዘን ሃይፖቴኑዝ {N1}፣ አንዱ ጎኑ ደግሞ {N2} ነው።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "የአንድ ቀኝ ማዕዘን ሦስት ማዕዘን ሃይፖቴኑዝ 7301፣ አንዱ ጎኑ ደግሞ 7302 ነው።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "choose": {
+   "template": "ቅደም ተከተል ቦታ ከሌለው ከ{N2} ነገሮች ውስጥ {N1} ነገሮችን በስንት መንገድ መምረጥ ይቻላል?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "ቅደም ተከተል ቦታ ከሌለው ከ7302 ነገሮች ውስጥ 7301 ነገሮችን በስንት መንገድ መምረጥ ይቻላል?",
+       true,
+       "LaBSE sentence 0.905 >= calibrated threshold 0.879"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "ከ{N2} የተለያዩ ነገሮች ውስጥ {N1} ነገሮችን በአንድ ረድፍ በስንት መንገድ መደርደር ይቻላል?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "ከ7302 የተለያዩ ነገሮች ውስጥ 7301 ነገሮችን በአንድ ረድፍ በስንት መንገድ መደርደር ይቻላል?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "አንድ ሙከራ በ{N1} ዕድል ይሳካል።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "አንድ ሙከራ በ7301/7302 ዕድል ይሳካል።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "ከ{N1} እስከ {N2} ያለውን የ{F1} dx ኢንቴግራል አስላ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "ከ7303 እስከ 7304 ያለውን የ7301x^7302 dx ኢንቴግራል አስላ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "በመሠረት {N1} የ{N2} ሎጋሪዝም = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "በመሠረት 7301 የ7302 ሎጋሪዝም = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "የቅደም ተከተሉን {F1} {N1}ኛ አባል ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "የቅደም ተከተሉን 7302, 7303, 7304, 7305, … 7301ኛ አባል ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "የቅደም ተከተሉን 7302, 7303, 7304, -7305, … 7301ኛ አባል ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "የቅደም ተከተሉን 7302, 7303, -7304, -7305, … 7301ኛ አባል ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "የቅደም ተከተሉን -7302, -7303, -7304, -7305, … 7301ኛ አባል ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "የቅደም ተከተሉን -7302, 7303, 7304, 7305, … 7301ኛ አባል ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 8
+    }
+   },
+   "validated": true
+  },
+  "solve_sys": {
+   "template": "ፍታ፦ {F1} እና {F2}።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "ፍታ፦ 7301x + 7302y = -7303 እና 7304x − 7305y = -7306።",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "ፍታ፦ x + 7301y = 7302 እና 7303x − 7304y = -7305።",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "ፍታ፦ 7301x + 7302y = 7303 እና 7304x − 7305y = -7306።",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "ፍታ፦ x + 7301y = -7302 እና 7303x − 7304y = 7305።",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "ፍታ፦ x + 7301y = 7302 እና 7303x − 7304y = 7305።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "የ{F1} የሕዝብ ቫሪያንስ (population variance) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "የ7301, 7302, 7303 የሕዝብ ቫሪያንስ (population variance) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "የ7301, 7302, 7303, 7304 የሕዝብ ቫሪያንስ (population variance) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "የ7301, 7302, 7303, 7304, 7305 የሕዝብ ቫሪያንስ (population variance) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_ang": {
+   "template": "የአንድ ቀኝ ማዕዘን ሦስት ማዕዘን ሃይፖቴኑዝ {N1}፣ አንዱ ማዕዘኑ ደግሞ {N2}° ነው።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "የአንድ ቀኝ ማዕዘን ሦስት ማዕዘን ሃይፖቴኑዝ 7301፣ አንዱ ማዕዘኑ ደግሞ 7302° ነው።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "ከማዕዘኑ ተቃራኒ ያለውን ጎን እስከ {N1} የአስርዮሽ ቦታ ድረስ ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "ከማዕዘኑ ተቃራኒ ያለውን ጎን እስከ 7303 የአስርዮሽ ቦታ ድረስ ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "adj_side": {
+   "template": "ከማዕዘኑ አጠገብ ያለውን ጎን ርዝመት እስከ {N1} የአስርዮሽ ቦታ ድረስ ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "ከማዕዘኑ አጠገብ ያለውን ጎን ርዝመት እስከ 7303 የአስርዮሽ ቦታ ድረስ ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "imag": {
+   "template": "የ{F1} ምናባዊ ክፍልን ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "የ(7301 − 7302i)(7303 + 7304i) ምናባዊ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "የ(7301 + 7302i)(-7303 − 7304i) ምናባዊ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "የ(-7301 − 7302i)(-7303 + 7304i) ምናባዊ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "የ(7301 + 7302i)(7303 − 7304i) ምናባዊ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "የ(7301 − 7302i)(-7303 + 7304i) ምናባዊ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "የ{F1} እውነተኛ ክፍልን ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "የ(-7301 − 7302i)(-7303 − 7304i) እውነተኛ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "የ(7301 − 7302i)(7303 + 7304i) እውነተኛ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "የ(-7301 − 7302i)(7303 + 7304i) እውነተኛ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "የ(-7301 + 7302i)(7303 − 7304i) እውነተኛ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "የ(7301 + 7302i)(7303 + 7304i) እውነተኛ ክፍልን ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "x → {N1} ሲቀርብ የ{F1} ወሰን (limit) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "x → -7301 ሲቀርብ የ(x² − 7302x − 7303) / (x + 7304) ወሰን (limit) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "x → 7301 ሲቀርብ የ(x² − 7302x) / (x − 7303) ወሰን (limit) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "x → 7301 ሲቀርብ የ(x² − 7302) / (x − 7303) ወሰን (limit) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "x → 7301 ሲቀርብ የ(x² − 7302x + 7303) / (x − 7304) ወሰን (limit) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "x → -7301 ሲቀርብ የ(x² + 7302x + 7303) / (x + 7304) ወሰን (limit) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "የ{F1} ዲተርሚናንትን ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "የ[[7301, 7302], [7303, 7304]] ዲተርሚናንትን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "የ[[7301, -7302], [-7303, 7304]] ዲተርሚናንትን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "የ[[7301, -7302], [7303, 7304]] ዲተርሚናንትን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "የ[[-7301, 7302], [7303, -7304]] ዲተርሚናንትን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "የ[[-7301, -7302], [7303, 7304]] ዲተርሚናንትን ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "የ{F1} ትልቁን የራስ እሴት (eigenvalue) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "የ[[7301, -7302], [7303, 7304]] ትልቁን የራስ እሴት (eigenvalue) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "የ[[7301, 7302], [-7303, -7304]] ትልቁን የራስ እሴት (eigenvalue) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "የ[[7301, 7302], [7303, 7304]] ትልቁን የራስ እሴት (eigenvalue) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "የ[[7301, 7302], [-7303, 7304]] ትልቁን የራስ እሴት (eigenvalue) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "የ[[-7301, 7302], [7303, -7304]] ትልቁን የራስ እሴት (eigenvalue) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "ለነጥቦቹ {F1} በትንሹ ካሬዎች ዘዴ የሚገኘውን ተዳፋት b ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "ለነጥቦቹ (7301, 7302), (7303, 7304), (7305, 7306) በትንሹ ካሬዎች ዘዴ የሚገኘውን ተዳፋት b ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "ለነጥቦቹ (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308) በትንሹ ካሬዎች ዘዴ የሚገኘውን ተዳፋት b ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "ለነጥቦቹ (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310) በትንሹ ካሬዎች ዘዴ የሚገኘውን ተዳፋት b ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "የመጀመሪያ አባሉ {N1}፣ ጥምርታው {N2} የሆነውን የጂኦሜትሪክ ተከታታይ ማለቂያ የሌለውን ድምር ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "የመጀመሪያ አባሉ 7301፣ ጥምርታው -7302/7303 የሆነውን የጂኦሜትሪክ ተከታታይ ማለቂያ የሌለውን ድምር ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "የመጀመሪያ አባሉ 7301፣ ጥምርታው 7302/7303 የሆነውን የጂኦሜትሪክ ተከታታይ ማለቂያ የሌለውን ድምር ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "የመጀመሪያ አባሉ {N2}፣ ጥምርታው {N3} የሆነውን የጂኦሜትሪክ ተከታታይ የመጀመሪያዎቹን {N1} አባላት ድምር ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "የመጀመሪያ አባሉ 7302፣ ጥምርታው 7303/7304 የሆነውን የጂኦሜትሪክ ተከታታይ የመጀመሪያዎቹን 7301 አባላት ድምር ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "የመጀመሪያ አባሉ 7302፣ ጥምርታው -7303/7304 የሆነውን የጂኦሜትሪክ ተከታታይ የመጀመሪያዎቹን 7301 አባላት ድምር ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "የ{F1} እና የ{F2} የነጥብ ብዜቱን (dot product) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "የ(7301, -7302, 7303) እና የ(-7304, -7305, -7306) የነጥብ ብዜቱን (dot product) ፈልግ።",
+       true,
+       "LaBSE sentence 0.957 >= calibrated threshold 0.879"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "የ(7301, -7302, 7303) እና የ(-7304, -7305, 7306) የነጥብ ብዜቱን (dot product) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "የ(7301, 7302, 7303) እና የ(7304, 7305, -7306) የነጥብ ብዜቱን (dot product) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "የ(7301, 7302, -7303) እና የ(-7304, -7305, -7306) የነጥብ ብዜቱን (dot product) ፈልግ።",
+       true,
+       "LaBSE sentence 0.957 >= calibrated threshold 0.879"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "የ(-7301, 7302, 7303) እና የ(7304, 7305, 7306) የነጥብ ብዜቱን (dot product) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 28
+    }
+   },
+   "validated": true
+  },
+  "magnitude": {
+   "template": "የቬክተሩን {F1} መጠን (ርዝመት) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "የቬክተሩን (7301, 7302) መጠን (ርዝመት) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "disease": {
+   "template": "አንድ በሽታ ከሰዎች ውስጥ {N1} የሚሆኑትን ያጠቃል።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "አንድ በሽታ ከሰዎች ውስጥ 7301/7302 የሚሆኑትን ያጠቃል።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "አንድ ምርመራ ከታመሙ ሰዎች ውስጥ {N1} በሚሆኑት ላይ በሽታውን ያገኘዋል፤ ከጤናማ ሰዎች ውስጥ ደግሞ {N2} ለሚሆኑት በስህተት አዎንታዊ ውጤት ይሰጣል።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "አንድ ምርመራ ከታመሙ ሰዎች ውስጥ 7303/7304 በሚሆኑት ላይ በሽታውን ያገኘዋል፤ ከጤናማ ሰዎች ውስጥ ደግሞ 7305/7306 ለሚሆኑት በስህተት አዎንታዊ ውጤት ይሰጣል።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "ለ{F1}፣ የባሕሪያዊ እኩልታውን ትልቁን ሥር ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "ለy″ − 7301y = 7302፣ የባሕሪያዊ እኩልታውን ትልቁን ሥር ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "ለy″ − 7301y′ + 7302y = 7303፣ የባሕሪያዊ እኩልታውን ትልቁን ሥር ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "ለy″ + 7301y′ − 7302y = 7303፣ የባሕሪያዊ እኩልታውን ትልቁን ሥር ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "ለy″ + 7301y′ + 7302y = 7303፣ የባሕሪያዊ እኩልታውን ትልቁን ሥር ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "ለy″ − 7301y′ − 7302y = 7303፣ የባሕሪያዊ እኩልታውን ትልቁን ሥር ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "ሁለት ሁኔታዎች ያሉት ሰንሰለት ከ A ወደ B በ{N1} ዕድል፣ ከ B ወደ A ደግሞ በ{N2} ዕድል ይሸጋገራል።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "ሁለት ሁኔታዎች ያሉት ሰንሰለት ከ A ወደ B በ7301/7302 ዕድል፣ ከ B ወደ A ደግሞ በ7303/7304 ዕድል ይሸጋገራል።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "የተከታታዩ {F1} (n ከ{N1} እስከ ∞) የመጠጋት ራዲየስ (radius of convergence) ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "የተከታታዩ Σ n²·xⁿ / 7301ⁿ (n ከ7302 እስከ ∞) የመጠጋት ራዲየስ (radius of convergence) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "የተከታታዩ Σ n·xⁿ / 7301ⁿ (n ከ7302 እስከ ∞) የመጠጋት ራዲየስ (radius of convergence) ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "የተከታታዩ Σ xⁿ / 7301ⁿ (n ከ7302 እስከ ∞) የመጠጋት ራዲየስ (radius of convergence) ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "የ{F2} የቴይለር ተከታታይ በ{N1} ዙሪያ ሲዘረጋ የ{F1} ተባባሪ ቁጥርን ፈልግ።",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "የ7302/(7303 − 7304x) የቴይለር ተከታታይ በ7305 ዙሪያ ሲዘረጋ የx^7301 ተባባሪ ቁጥርን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "የ7302/(7303 + 7304x) የቴይለር ተከታታይ በ7305 ዙሪያ ሲዘረጋ የx^7301 ተባባሪ ቁጥርን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "የe^(-7302x) የቴይለር ተከታታይ በ7303 ዙሪያ ሲዘረጋ የx^7301 ተባባሪ ቁጥርን ፈልግ።",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "የe^(7302x) የቴይለር ተከታታይ በ7303 ዙሪያ ሲዘረጋ የx^7301 ተባባሪ ቁጥርን ፈልግ።",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "ዓመት {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "ዓመት 0",
+       true,
+       "round trip"
+      ],
+      [
+       "year 1",
+       "ዓመት 1",
+       true,
+       "round trip"
+      ],
+      [
+       "year 2",
+       "ዓመት 2",
+       true,
+       "round trip"
+      ],
+      [
+       "year 3",
+       "ዓመት 3",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "ዓመት 9000: 9001",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "amh",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 76,
+ "sentences_code_built_total": 361,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

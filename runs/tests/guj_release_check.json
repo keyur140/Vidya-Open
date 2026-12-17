@@ -1,0 +1,92 @@
+{
+ "pass": 20,
+ "errors": [],
+ "manifest_sha256": "b5bb452d617a4d28426cf6f90a6081ea4859d17d9b491af5a17dacc18e93af0f",
+ "source_packs_match_pass": true,
+ "served_packs_match_pass": true,
+ "served_pack_sha256": {
+  "packs/arts-guj.json": "0c2f5eb6a1525fe6c1af9325524acc6e7819f80f8954e9de65ef20ee4ffc2a59",
+  "packs/business-guj.json": "29c07ece3c54ceb0224bc16f7472e3ede81c7990d146e86e930995e0316cd947",
+  "packs/care-guj.json": "650d986f703d1ccc88df5c2a62ade87fe01275cae8e705af9535dd34b064fd8d",
+  "packs/civics-guj.json": "c7f0fd6ed8789229c64a2758a9b5bf3c39daddf583c82f7b2af6881406c97528",
+  "packs/computing-guj.json": "bcd934f3a043faa50bc63d7e0d3ccae3145477b2b7adc40e80c5ffca0415fb95",
+  "packs/engineering-guj.json": "db8570544afe829a3e08611cc8d366fe3ab941260a42417a22c8406ae9544e61",
+  "packs/farming-guj.json": "a2cad5d908fb08079fa5f384de51ca6d5a376ca69964894fbf75fbf04cf416fb",
+  "packs/geography-guj.json": "7bc2d30ee75b72cf1e8c551d7edb36343badbd593c854648037090728d0cc8a5",
+  "packs/health-guj.json": "c74816f9886f3f69cee1e67c6e4aaf719d9df48d9b1f7044793c0a3aed3de5ef",
+  "packs/history-guj.json": "70d16e42241cdc6f023846389c5b843ac5751f25596919a8d83d246192092126",
+  "packs/humanities-guj.json": "ccb6e3f171274baa394f3edcfbb7f5b136401c56b953023c2980ea03c05bcebd",
+  "packs/life-guj.json": "e16a535317fbd2c62829f6675a0bf120a89d116947ca786de0f604600832d1f5",
+  "packs/maths-guj.json": "0c263b71d34f69f4f3a064ae0cd259110e6b12621dfed94615bcf730c6297fa5",
+  "packs/money-guj.json": "d114c983085f784a4fab95497a42d581104bb7a5a5209664d464e327e37c4316",
+  "packs/science-guj.json": "993fb3f81f1f9ba71f54b80140fe238a847a05b28df116765474f8a0aec07b86",
+  "packs/services-guj.json": "533ec146b85623e6aca6832f6f5ffb362ddf71d3e73634927526d9d0b500e707",
+  "packs/society-guj.json": "61f77e79ad0f7b5f669b59724d3a88fc63da40574744760c86459a185dc797d2",
+  "packs/teaching-guj.json": "a7cbb29e50a2d096255983d3003d783384d829d3eb406a0172bc683f460156b8"
+ },
+ "present": {
+  "ભીના કરો": true,
+  "તે એક ટૂંકો દસ્તાવેજ છે": true,
+  "તડકાવાળો દિવસ": true,
+  "1000 મિલિલિટર": true,
+  "નિયત સંકલિત બે સીમાઓ વચ્ચે": true,
+  "કર્ણ કેટલો લાંબો છે?": true,
+  "સાબુ અને પાણીથી હાથ ધોવાથી જંતુઓ દૂર થાય છે": true,
+  "ચાલતી વ્યક્તિને રાહદારી કહે છે": true
+ },
+ "absent": {
+  "ટૂંકું દસ્તાવેજ": true,
+  "મિલિલીટર": true,
+  "હાયપોટેન્યુઝ": true,
+  "ઝીંગા સાથે શ્વાસ": true,
+  "કેન્સરનો ત્રાસ": true,
+  "પેસેન્જર કહેવામાં": true,
+  "જડીબાયોડ": true,
+  "તેને લેવા કહેવામાં": true,
+  "હાથ ધોવાથી જીવાણુઓ": true
+ },
+ "ledger": {
+  "sentences": 6379,
+  "ok": 6379,
+  "ready": 5634,
+  "by_method": {
+   "ai-draft": 250,
+   "clauses": 3,
+   "code-built": 349,
+   "first-pass": 1727,
+   "frame": 1055,
+   "n-best": 157,
+   "reviewed-rewrite": 2309,
+   "reviewed-rewrite-gated": 438,
+   "term-repair": 79,
+   "wide-beam": 12
+  }
+ },
+ "tests": {
+  "lang_strict": {
+   "passed": true,
+   "result_sha256": "57d804f247acf77da0eb8cc3afd2f204258c379ff236fc6c8f0c8252a7750d98",
+   "screens_with_english": 0,
+   "canaries": {
+    "guj": {
+     "orcid_unchanged": true,
+     "english_canary_caught": true,
+     "digit_canary_caught": true
+    }
+   }
+  },
+  "review": {
+   "passed": true,
+   "log_sha256": "a39786602c55b61548179c4a73c166de63d8e2af7c3cc422962bccff79f3d70c"
+  },
+  "d61": {
+   "passed": true,
+   "log_sha256": "57621e1fd7ed8df9dbde44a261fa4a088df0aa2fab31cb8be32da8e491bf026a"
+  },
+  "language_isolation": {
+   "passed": true,
+   "log_sha256": "c0df6b0fa3a7e538a67a78744ef344ba40088cf27b6c0dc97abab510d3d9d3d7"
+  }
+ },
+ "passed": true
+}

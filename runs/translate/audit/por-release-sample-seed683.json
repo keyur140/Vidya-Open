@@ -1,0 +1,927 @@
+{
+ "language": "por",
+ "seed": 683,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3368,
+  "reviewed-confirmed": 1409,
+  "code-built": 358,
+  "reviewed-rewrite-gated": 189,
+  "frame": 1005
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "How many millilitres are in 7301 litres?",
+    "tr": "Quantos mililitros há em 7301 litros?",
+    "check": null,
+    "pattern": "ml_in_l"
+   },
+   {
+    "en": "8 + 5 = 13: write 3, carry 1.",
+    "tr": "8 + 5 = 13: escreva 3 e leve 1.",
+    "check": null,
+    "pattern": "carry"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [7303, -7304]].",
+    "tr": "Encontre o maior autovalor de [[7301, 7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+    "tr": "Encontre o produto escalar de (7301, -7302, 7303) e (-7304, -7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, -7305, -7306], [-7307, -7308, 7309]].",
+    "tr": "Encontre o determinante de [[-7301, 7302, -7303], [7304, -7305, -7306], [-7307, -7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find n.",
+    "tr": "Encontre n.",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Start at 6 and count back 5.",
+    "tr": "Comece em 6 e conte 5 para trás.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "A triangle has angles 7301° and 7302°.",
+    "tr": "Um triângulo tem ângulos de 7301° e 7302°.",
+    "check": null,
+    "pattern": "tri_angles"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, -7303) and (-7304, 7305, 7306).",
+    "tr": "Encontre o produto escalar de (-7301, -7302, -7303) e (-7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Start at 2 and count back 2.",
+    "tr": "Comece em 2 e conte 2 para trás.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, 7303) and (7304, 7305, 7306).",
+    "tr": "Encontre o produto escalar de (-7301, -7302, 7303) e (7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Which number times 8 is 96?",
+    "tr": "Qual número vezes 8 dá 96?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Solve 7301x − 7302 = 7303. x = ?",
+    "tr": "Resolva 7301x − 7302 = 7303. x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − 7304y = 7305.",
+    "tr": "Resolva: 7301x + 7302y = 7303 e x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+    "tr": "Encontre a parte real de (-7301 + 7302i)(7303 − 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Simplify 7301/7302 fully.",
+    "tr": "Simplifique 7301/7302 completamente.",
+    "check": null,
+    "pattern": "simplify"
+   },
+   {
+    "en": "Adding within 10",
+    "tr": "Somar até 10",
+    "check": null,
+    "pattern": "adding_within"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, 7303) and (-7304, -7305, -7306).",
+    "tr": "Encontre o produto escalar de (7301, 7302, 7303) e (-7304, -7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the determinant of [[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]].",
+    "tr": "Encontre o determinante de [[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "year 0",
+    "tr": "ano 0",
+    "check": null,
+    "pattern": "year_n"
+   },
+   {
+    "en": "Start at 1 and count on 4.",
+    "tr": "Comece em 1 e conte 4 para a frente.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 7 and count on 0.",
+    "tr": "Comece em 7 e conte 0 para a frente.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, 7302) and (7303, -7304).",
+    "tr": "Encontre a inclinação da reta que passa por (-7301, 7302) e (7303, -7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+    "tr": "Calcule a integral de 7301x^7302 dx de 7303 a 7304.",
+    "check": null,
+    "pattern": "integral"
+   },
+   {
+    "en": "Start at 1 and count on 9.",
+    "tr": "Comece em 1 e conte 9 para a frente.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 4 and count on 1.",
+    "tr": "Comece em 4 e conte 1 para a frente.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "tr": "Encontre o determinante de [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the limit as x → -7301 of (x² − 7302) / (x + 7303).",
+    "tr": "Encontre o limite quando x → -7301 de (x² − 7302) / (x + 7303).",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Which number times 9 is 36?",
+    "tr": "Qual número vezes 9 dá 36?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the population variance of 7301, 7302, 7303, 7304.",
+    "tr": "Encontre a variância populacional de 7301, 7302, 7303, 7304.",
+    "check": null,
+    "pattern": "popvar"
+   }
+  ],
+  "frame": [
+   {
+    "en": "Which word means: “The line made by a fold.”",
+    "tr": "Qual palavra significa: “A linha deixada por uma dobra.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Right and equal for everyone.”",
+    "tr": "Qual palavra significa: “Certo e igual para todos.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hygiene” mean?",
+    "tr": "O que significa “higiene”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “secondary colour” mean?",
+    "tr": "O que significa “cor secundária”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: An instrument that makes very small objects look larger is a _____.",
+    "tr": "Complete a lacuna: Um instrumento que faz objetos muito pequenos parecerem maiores é um _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Antibiotics are used to treat infections caused by _____.",
+    "tr": "Complete a lacuna: Os antibióticos são usados para tratar infecções causadas por _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “atom”.",
+    "tr": "Esse é o significado de “átomo”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A helmet worn on building sites.”",
+    "tr": "Qual palavra significa: “Proteção para a cabeça usada em canteiros de obras.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “grain” mean?",
+    "tr": "O que significa “grão”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hemisphere” mean?",
+    "tr": "O que significa “hemisfério”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The Japanese art of folding paper is called _____.",
+    "tr": "Complete a lacuna: A arte japonesa de dobrar papel se chama _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Interest earned on interest.”",
+    "tr": "Qual palavra significa: “Juros ganhos sobre juros.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “conifer” mean?",
+    "tr": "O que significa “conífera”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A source of electrical energy.”",
+    "tr": "Qual palavra significa: “Uma fonte de energia elétrica.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person trained to prepare and give out medicines is a _____.",
+    "tr": "Complete a lacuna: Uma pessoa capacitada para preparar e fornecer medicamentos é um _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “symptom”.",
+    "tr": "Esse é o significado de “sintoma”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “X-ray” mean?",
+    "tr": "O que significa “raio X”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The line at 0 degrees longitude is the _____.",
+    "tr": "Complete a lacuna: A linha que fica a 0 grau de longitude é o _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “tooth decay”.",
+    "tr": "Esse é o significado de “cárie”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “plot”.",
+    "tr": "Esse é o significado de “enredo”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Carbohydrates give the body _____.",
+    "tr": "Complete a lacuna: Os carboidratos dão _____ ao corpo.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “empathy” mean?",
+    "tr": "O que significa “empatia”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “label”.",
+    "tr": "Esse é o significado de “etiqueta”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “stitch” mean?",
+    "tr": "O que significa “ponto”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Money a bank pays you for keeping savings there is called _____.",
+    "tr": "Complete a lacuna: O dinheiro que um banco paga a você por guardar as suas economias lá se chama _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person or company that gives work.”",
+    "tr": "Qual palavra significa: “Uma pessoa ou organização que dá trabalho.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “farm” mean?",
+    "tr": "O que significa “fazenda”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “toddler”.",
+    "tr": "Esse é o significado de “criança pequena”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Plants make their own food by _____.",
+    "tr": "Complete a lacuna: As plantas produzem o próprio alimento por meio da _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To get bigger over time.”",
+    "tr": "Qual palavra significa: “Ficar maior com o tempo.”?",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "A line showing events in order.",
+    "tr": "Uma linha que mostra os eventos em ordem.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "5 parts.",
+    "tr": "5 partes.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "element",
+    "tr": "elemento",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Read the label, take the right dose at the right time, keep medicines out of children's reach and never use someone else's prescription.",
+    "tr": "Leia o rótulo, tome a dose certa no momento certo, mantenha os medicamentos fora do alcance das crianças e nunca use receita de outra pessoa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "With n bits you can make 2ⁿ different patterns; one byte (8 bits) can store 256 different values, from 0 to 255.",
+    "tr": "Com n bits você pode fazer 2ⁿ padrões diferentes; um byte (8 bits) pode armazenar 256 valores diferentes, de 0 a 255.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person who designs buildings is an _____.",
+    "tr": "Uma pessoa que projeta edifícios é um _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Democracy also needs fair laws, free speech and independent courts.",
+    "tr": "A democracia também precisa de leis justas, liberdade de expressão e tribunais independentes.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Blood carries oxygen.",
+    "tr": "O sangue transporta oxigênio.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Stay safe.",
+    "tr": "Fique em segurança.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think 3² = 6.",
+    "tr": "Algumas pessoas pensam que 3² = 6.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "grass",
+    "tr": "grama",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "sea",
+    "tr": "mar",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "There are _____ planets in the solar system.",
+    "tr": "Há _____ planetas no sistema solar.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some metals, such as aluminium, are light.",
+    "tr": "Alguns metais, como o alumínio, são leves.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is a budget?",
+    "tr": "O que é um orçamento?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "house",
+    "tr": "casa",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "three ways to save energy at home",
+    "tr": "três maneiras de economizar energia em casa",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Movement and exercise",
+    "tr": "Movimento e exercício",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A routine is what we do every day, in the same order.",
+    "tr": "Uma rotina é o que fazemos todos os dias, na mesma ordem.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "= x + 3 for x ≠ 3.",
+    "tr": "= x + 3 para x ≠ 3.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Extrapolation can be unreliable.",
+    "tr": "A extrapolação pode não ser confiável.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Where does bread come from?",
+    "tr": "De onde vem o pão?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The second one.",
+    "tr": "O segundo.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Antibiotics are used to treat infections caused by bacteria.",
+    "tr": "Os antibióticos são usados para tratar infecções causadas por bactérias.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Forces and motion",
+    "tr": "Forças e movimento",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "acceptance",
+    "tr": "aceitação",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Use strong passwords that are long and unique.",
+    "tr": "Use senhas fortes que sejam longas e únicas.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A microphone sends sound into the computer.",
+    "tr": "Um microfone envia som para o computador.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "clean hands, vital signs and respect",
+    "tr": "mãos limpas, sinais vitais e respeito",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A gift is not usually a contract.",
+    "tr": "Um presente geralmente não é um contrato.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "An evergreen conifer",
+    "tr": "Uma conífera perene",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Compose a photo using the rule of thirds.",
+    "tr": "Compor uma foto usando a regra dos terços.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "So the equator is at 0°.",
+    "tr": "Por isso o equador está em 0°.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Washing hands with soap and water removes _____.",
+    "tr": "Lavar as mãos com água e sabão remove _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "X takes -7301 with probability 7302/7303, 7304 with probability 7305/7306, -7307 with probability 7308/7309.",
+    "tr": "X assume -7301 com probabilidade 7302/7303, 7304 com probabilidade 7305/7306, -7307 com probabilidade 7308/7309.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "template",
+    "tr": "molde",
+    "check": "LaBSE 0.748 >= calibrated threshold 0.744",
+    "pattern": null
+   },
+   {
+    "en": "negative",
+    "tr": "negativa",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How many more Apples than Pears?",
+    "tr": "Quantas maçãs a mais do que peras?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "subject",
+    "tr": "assunto",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Animals that live in the wild.",
+    "tr": "Animais que vivem livres na natureza.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Washing clothes is called doing the _____.",
+    "tr": "A tarefa de lavar as roupas se chama _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Each term is r times the last; the infinite sum needs |r| < 1.",
+    "tr": "Cada termo é r vezes o anterior; a soma infinita precisa de |r| < 1.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Many walk between about 9 and 18 months.",
+    "tr": "Muitas começam a andar entre cerca de 9 e 18 meses.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "To lose shape and stop working.",
+    "tr": "Perder a forma e parar de funcionar.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A thermometer measures _____.",
+    "tr": "Um termômetro mede a _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Choose the right tool and the right size, keep tools clean and sharp, and wear eye protection when cutting or striking.",
+    "tr": "Escolha a ferramenta certa e do tamanho certo, mantenha as ferramentas limpas e afiadas e use proteção para os olhos ao cortar ou golpear.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Move every day and play together.",
+    "tr": "Movimentar-se todos os dias e brincar juntos.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "2 seconds is too short to remove germs.",
+    "tr": "2 segundos é pouco tempo para remover os germes.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A rock from which metal can be extracted is an _____.",
+    "tr": "Uma rocha da qual se pode extrair metal é um _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a box with push, friction and gravity forces",
+    "tr": "uma caixa com as forças de empurrão, atrito e gravidade",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Decide when to reorder.",
+    "tr": "Decidir quando fazer um novo pedido.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The numerator is the top number of a fraction.",
+    "tr": "O numerador é o número de cima de uma fração.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Give reasons for a moral choice.",
+    "tr": "Dar razões para uma escolha moral.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The natural home of a plant or animal is its _____.",
+    "tr": "O lar natural de uma planta ou de um animal é o seu _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fish hearts have two chambers; human hearts have four.",
+    "tr": "O coração dos peixes tem duas câmaras; o coração humano tem quatro.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "in",
+    "tr": "in",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Mining is taking minerals such as coal, metal ores and stone out of the ground.",
+    "tr": "A mineração consiste em retirar do solo minerais como carvão, minérios metálicos e pedra.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Describe how the heart pumps blood.",
+    "tr": "Descrever como o coração bombeia o sangue.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Food given to animals.",
+    "tr": "Alimento dado aos animais.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plants use light to make food and release oxygen.",
+    "tr": "As plantas usam a luz para produzir alimento e liberam oxigênio.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Crawl",
+    "tr": "Engatinhar",
+    "check": "deterministic checks pass; round trip logged (chrF 0.23, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A tool used for turning nuts and bolts is a what?",
+    "tr": "Como se chama uma ferramenta usada para girar porcas e parafusos?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.391, bi 0.291); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A time signature such as 4/4 tells you there are four beats in each bar and that a quarter note gets one beat.",
+    "tr": "Uma fórmula de compasso como 4/4 indica que há quatro tempos em cada compasso e que uma semínima vale um tempo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.425, bi 0.0436); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "karate",
+    "tr": "caratê",
+    "check": "deterministic checks pass; round trip logged (chrF 0.103, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Helmet",
+    "tr": "Capacete",
+    "check": "deterministic checks pass; round trip logged (chrF 0.068, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "pliers",
+    "tr": "alicate",
+    "check": "deterministic checks pass; round trip logged (chrF 0.057, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "KEY",
+    "tr": "LEGENDA",
+    "check": "deterministic checks pass; round trip logged (chrF 0.159, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "deciduous",
+    "tr": "caducifólia",
+    "check": "deterministic checks pass; round trip logged (chrF 0.097, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In 4/4 time, a whole note lasts _____ beats.",
+    "tr": "No compasso 4/4, a semibreve dura _____ tempos.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.456, bi 0.2749); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "fizzy drinks",
+    "tr": "refrigerantes",
+    "check": "deterministic checks pass; round trip logged (chrF 0.073, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Ask if they are okay and stay with them.",
+    "tr": "Pergunte se a pessoa está bem e fique ao lado dela.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.56, bi 0.5737); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "How many beats does a half note last in 4/4 time?",
+    "tr": "Quantos tempos dura uma mínima no compasso 4/4?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.355, bi 0.1851); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count arrangements with factorials.",
+    "tr": "Contar ordenações com fatoriais.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.314, bi 0.0022); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Fire",
+    "tr": "Bombeiros",
+    "check": "deterministic checks pass; round trip logged (chrF 0.577, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Use the laws of indices to simplify powers.",
+    "tr": "Usar as propriedades das potências para simplificar expressões com potências.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.573, bi 0.0089); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Power",
+    "tr": "Expansão",
+    "check": "deterministic checks pass; round trip logged (chrF 0.103, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "canopy",
+    "tr": "dossel",
+    "check": "deterministic checks pass; round trip logged (chrF 0.075, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tempo",
+    "tr": "andamento",
+    "check": "deterministic checks pass; round trip logged (chrF 0.069, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Some people pull stitches too tight.",
+    "tr": "Algumas pessoas puxam os pontos com força demais.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.574, bi 0.1246); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tram",
+    "tr": "bonde",
+    "check": "deterministic checks pass; round trip logged (chrF 0.119, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A file smooths surfaces.",
+    "tr": "Uma lima alisa superfícies.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.477, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Bulb",
+    "tr": "Lâmpada",
+    "check": "deterministic checks pass; round trip logged (chrF 0.062, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Bark",
+    "tr": "Casca",
+    "check": "deterministic checks pass; round trip logged (chrF 0.087, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Where lines into the distance meet.",
+    "tr": "Onde se encontram as linhas que se afastam ao longe.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.415, bi 0.6875); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Add indices: 3 + 4.",
+    "tr": "Some os expoentes: 3 + 4.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.465, bi 0.031); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Chunks make fewer items to hold.",
+    "tr": "Com os blocos, há menos itens para reter.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.343, bi 0.2397); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Plants and animals are living things.",
+    "tr": "Toda planta e todo animal é um ser vivo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.464, bi 0.5049); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Quadratic equations",
+    "tr": "Equações do segundo grau",
+    "check": "deterministic checks pass; round trip logged (chrF 0.39, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The teen numbers are ten and some more.",
+    "tr": "Os números de onze a dezenove são dez e mais alguns.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.49, bi 0.028); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Repeating information to remember it.",
+    "tr": "Repassar uma informação várias vezes para memorizá-la.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.517, bi 0.0176); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

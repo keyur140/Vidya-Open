@@ -1,0 +1,879 @@
+{
+ "language": "pbt",
+ "seed": 583,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 4225,
+  "reviewed-rewrite-gated": 729,
+  "code-built": 348,
+  "reviewed-confirmed": 22,
+  "frame": 878
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Start at 6 and count back 4.",
+    "tr": "له 6 څخه پیل وکړئ او 4 شاته وشمېرئ.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "tr": "د [[-7301, 7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]] دیترمینان پیدا کړئ.",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "د 7301, 7302, 7303, 7304, 7305 اوسط پیدا کړئ.",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "Find the determinant of [[7301, 7302], [7303, 7304]].",
+    "tr": "د [[7301, 7302], [7303, 7304]] دیترمینان پیدا کړئ.",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 9 and count back 1.",
+    "tr": "له 9 څخه پیل وکړئ او 1 شاته وشمېرئ.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Which number times 8 is 32?",
+    "tr": "کوم عدد چې په 8 کې ضرب شي 32 کېږي؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 2 is 6?",
+    "tr": "کوم عدد چې په 2 کې ضرب شي 6 کېږي؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+    "tr": "د 7301, 7302, 7303, 7304, 7305, 7306, 7307 میانه پیدا کړئ.",
+    "check": null,
+    "pattern": "median"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+    "tr": "د (7301, 7302, 7303) او (7304, 7305, -7306) نقطه یي ضرب پیدا کړئ.",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Which number times 8 is 80?",
+    "tr": "کوم عدد چې په 8 کې ضرب شي 80 کېږي؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 7 is 35?",
+    "tr": "کوم عدد چې په 7 کې ضرب شي 35 کېږي؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 8 is 56?",
+    "tr": "کوم عدد چې په 8 کې ضرب شي 56 کېږي؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+    "tr": "د ټکو (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310) لپاره د لږو مربعاتو میلان b پیدا کړئ.",
+    "check": null,
+    "pattern": "lsq"
+   },
+   {
+    "en": "Start at 1 and count on 1.",
+    "tr": "له 1 څخه پیل وکړئ او 1 مخکې وشمېرئ.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 3 and count back 3.",
+    "tr": "له 3 څخه پیل وکړئ او 3 شاته وشمېرئ.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the population variance of 7301, 7302, 7303, 7304.",
+    "tr": "د 7301, 7302, 7303, 7304 د ټول نفوس واریانس پیدا کړئ.",
+    "check": null,
+    "pattern": "popvar"
+   },
+   {
+    "en": "Start at 4 and count back 4.",
+    "tr": "له 4 څخه پیل وکړئ او 4 شاته وشمېرئ.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(7303 + 7304i).",
+    "tr": "د (-7301 − 7302i)(7303 + 7304i) خیالي برخه پیدا کړئ.",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Which number times 8 is 48?",
+    "tr": "کوم عدد چې په 8 کې ضرب شي 48 کېږي؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "What is 15% of 80?",
+    "tr": "له 80 څخه 15% څو کېږي؟",
+    "check": null,
+    "pattern": "percent_of"
+   },
+   {
+    "en": "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+    "tr": "د 7305 شاوخوا د 7302/(7303 + 7304x) په ټیلر لړۍ کې د x^7301 ضریب پیدا کړئ.",
+    "check": null,
+    "pattern": "taylor"
+   },
+   {
+    "en": "Find the determinant of [[7301, 7302, 7303], [7304, 7305, 7306], [7307, -7308, -7309]].",
+    "tr": "د [[7301, 7302, 7303], [7304, 7305, 7306], [7307, -7308, -7309]] دیترمینان پیدا کړئ.",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Which number times 3 is 9?",
+    "tr": "کوم عدد چې په 3 کې ضرب شي 9 کېږي؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the determinant of [[7301, 7302, 7303], [-7304, 7305, -7306], [7307, 7308, 7309]].",
+    "tr": "د [[7301, 7302, 7303], [-7304, 7305, -7306], [7307, 7308, 7309]] دیترمینان پیدا کړئ.",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the determinant of [[-7301, -7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "tr": "د [[-7301, -7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]] دیترمینان پیدا کړئ.",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, -7302], [7303, -7304]].",
+    "tr": "د [[7301, -7302], [7303, -7304]] تر ټولو لوی ځانګړی ارزښت پیدا کړئ.",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, -7303) and (7304, 7305, -7306).",
+    "tr": "د (-7301, 7302, -7303) او (7304, 7305, -7306) نقطه یي ضرب پیدا کړئ.",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "So 1 + ½ + ¼ + … = 2.",
+    "tr": "نو 1 + ½ + ¼ + … = 2.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Solve x² − 7x + 12 = 0.",
+    "tr": "x² − 7x + 12 = 0 حل کړئ.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, 7303) and (7304, 7305, 7306).",
+    "tr": "د (-7301, -7302, 7303) او (7304, 7305, 7306) نقطه یي ضرب پیدا کړئ.",
+    "check": null,
+    "pattern": "dot"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “opinion”.",
+    "tr": "دا د “نظر” معنا ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A number system using only 0 and 1.”",
+    "tr": "کومه کلمه دا معنا لري: “د عددونو یو سیستم چې یوازې 0 او 1 کاروي.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A feature that helps a living thing survive in its environment is an _____.",
+    "tr": "تش ځای ډک کړئ: هغه ځانګړتیا چې له یوه ژوندي موجود سره مرسته کوي په خپل چاپېریال کې ژوندی پاتې شي _____ دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “friend” mean?",
+    "tr": "“ملګری” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Separate letters that can be rearranged.”",
+    "tr": "کومه کلمه دا معنا لري: “بېل بېل توري چې له سره ترتیبېدای شي.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “concrete” mean?",
+    "tr": "“کانکریټ” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A curved structure over an opening.”",
+    "tr": "کومه کلمه دا معنا لري: “د یوې خلاصې تشې پر سر یو کوږ جوړښت.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A line of stitches joining two pieces of fabric is a _____.",
+    "tr": "تش ځای ډک کړئ: د کوکونو هغه کرښه چې د ټوکر دوې ټوټې سره نښلوي _____ دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The part of a plant that grows down into the soil and takes in water is the _____.",
+    "tr": "تش ځای ډک کړئ: د بوټي هغه برخه چې ښکته په خاوره کې وده کوي او اوبه اخلي _____ ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “contract”.",
+    "tr": "دا د “قرارداد” معنا ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “beat” mean?",
+    "tr": "“ضرب” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “binary” mean?",
+    "tr": "“دوه ګونی” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “privacy”.",
+    "tr": "دا د “محرمیت” معنا ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A statement that can be checked and shown to be true is a _____.",
+    "tr": "تش ځای ډک کړئ: هغه بیان چې وکتل شي او ثابت شي چې رښتیا دی _____ دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “promotion” mean?",
+    "tr": "“ترویج” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “CPU” mean?",
+    "tr": "“CPU” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “structure”.",
+    "tr": "دا د “جوړښت” معنا ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: An error in a computer program is called a _____.",
+    "tr": "تش ځای ډک کړئ: په کمپیوټري پروګرام کې تېروتنې ته _____ ویل کېږي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “plan”.",
+    "tr": "دا د “پلان جوړول” معنا ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “right” mean?",
+    "tr": "“حق” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Explains the symbols on a map.”",
+    "tr": "کومه کلمه دا معنا لري: “د نقشې سمبولونه تشریح کوي.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “United Nations”.",
+    "tr": "دا د “ملګري ملتونه” معنا ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “chlorophyll” mean?",
+    "tr": "“کلوروفیل” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “sample” mean?",
+    "tr": "“نمونه” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hazard” mean?",
+    "tr": "“خطر” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “template”.",
+    "tr": "دا د “قالب” معنا ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “brand” mean?",
+    "tr": "“برانډ” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “headline”.",
+    "tr": "دا د “سرلیک” معنا ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To give a task to someone else.”",
+    "tr": "کومه کلمه دا معنا لري: “بل چا ته د یوې دندې سپارل.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “opinion” mean?",
+    "tr": "“نظر” څه معنا لري؟",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "100 years is a century.",
+    "tr": "100 کاله یوه پېړۍ ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "16 bits is two bytes.",
+    "tr": "16 بټونه دوه بایټونه دي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A budget is a plan for money.",
+    "tr": "بودیجه د پیسو لپاره پلان دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A budget is a plan, not a bank.",
+    "tr": "بودیجه یو پلان دی، نه بانک.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A coin is money, not a plan.",
+    "tr": "سکه پیسې دي، نه پلان.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A contract is not a tax.",
+    "tr": "قرارداد مالیه نه ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A dentist treats teeth.",
+    "tr": "د غاښونو ډاکټر د غاښونو درملنه کوي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A library is a place for books.",
+    "tr": "کتابتون د کتابونو ځای دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A receipt is proof of payment.",
+    "tr": "رسید د تادیې ثبوت دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A season is a part of the year.",
+    "tr": "موسم د کال یوه برخه ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A warranty is a promise to repair a product.",
+    "tr": "تضمین د محصول د ترمیم ژمنه ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Allergies are not infections.",
+    "tr": "حساسیتونه انتانونه نه دي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Astronomy is the study of space.",
+    "tr": "ستورپوهنه د فضا مطالعه ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Manufacturing is making goods.",
+    "tr": "تولید د توکو جوړول دي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Psychology studies the mind and behaviour of individuals.",
+    "tr": "ارواپوهنه د افرادو ذهن او چلند مطالعه کوي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sound is a form of energy but not an energy source for homes.",
+    "tr": "غږ د انرژۍ یوه بڼه ده خو د کورونو لپاره د انرژۍ سرچینه نه ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The rulers of ancient Egypt were called _____.",
+    "tr": "د لرغوني مصر واکمنانو ته _____ ویل کېدل.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The scientific study of the mind and behaviour is _____.",
+    "tr": "د ذهن او چلند علمي مطالعه _____ ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The title is the name of the story.",
+    "tr": "سرلیک د کیسې نوم دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Theology is the study of religion.",
+    "tr": "الهیات د دین مطالعه ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "hieroglyphics",
+    "tr": "هیروګلیفونه",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "physical therapy",
+    "tr": "فزیکي درملنه",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Some people find only one unknown.",
+    "tr": "ځینې خلک یوازې یو مجهول پیدا کوي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think it happened everywhere at once.",
+    "tr": "ځینې خلک فکر کوي چې دا هر ځای په یوه وخت پېښ شو.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "architect",
+    "tr": "معمار",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A substance changing from solid to liquid is _____.",
+    "tr": "د یوې مادې له جامد څخه په مایع بدلېدل _____ دي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person trained to prepare and give out medicines is a pharmacist.",
+    "tr": "هغه کس چې د درملو د چمتو کولو او ورکولو لپاره روزل شوی وي درملپوه دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Why does it not grow?",
+    "tr": "ولې وده نه کوي؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain how forces change motion.",
+    "tr": "تشریح کړئ چې قوې حرکت څنګه بدلوي.",
+    "check": "LaBSE sentence 0.873 >= calibrated threshold 0.840",
+    "pattern": null
+   },
+   {
+    "en": "When you borrow, you pay interest.",
+    "tr": "کله چې پور اخلئ، سود ورکوئ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The usual weather over many years.",
+    "tr": "د ډېرو کلونو په اوږدو کې د هوا عادي حالت.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Living and non-living things",
+    "tr": "ژوندي او غیر ژوندي شیان",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A skill that most children reach by a certain age is a developmental _____.",
+    "tr": "هغه مهارت چې ډېری ماشومان یې تر یوه ټاکلي عمر پورې زده کوي د ودې یو _____ دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "When a seed begins to grow, it _____.",
+    "tr": "کله چې تخم وده پیل کړي، _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "History of traditional medicine",
+    "tr": "د دودیز طب تاریخ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Eye protection",
+    "tr": "د سترګو ساتنه",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Describe its effects on work and cities.",
+    "tr": "پر کار او ښارونو یې اغېزې تشریح کړئ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Citizenship and law",
+    "tr": "ښاروندي او قانون",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "The goods a business keeps to sell are its stock or _____.",
+    "tr": "هغه توکي چې یوه سوداګري یې د پلورلو لپاره ساتي، د هغې موجود مالونه یا _____ ده.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "routine",
+    "tr": "معمول",
+    "check": "LaBSE 0.882 >= calibrated threshold 0.803",
+    "pattern": null
+   },
+   {
+    "en": "exit",
+    "tr": "د وتلو لار",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "The rule is log(ab) = log a + log b.",
+    "tr": "قاعده دا ده: log(ab) = log a + log b.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Each term is r times the last; the infinite sum needs |r| < 1.",
+    "tr": "هره جمله د مخکینۍ r ځله ده؛ نامتناهي مجموعه |r| < 1 ته اړتیا لري.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "headline",
+    "tr": "سرلیک",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Most of our food comes from farms.",
+    "tr": "زموږ ډېری خواړه له فارمونو څخه راځي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In the long run many chains settle into a stationary distribution π with π = πP.",
+    "tr": "په اوږده موده کې ډېر ځنځیرونه په یوه ثابته توزیع π کې ځای نیسي چې π = πP.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The line at 0 degrees longitude is the Prime Meridian.",
+    "tr": "هغه کرښه چې په 0 درجې طول البلد کې ده لومړنی نصف النهار دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Use a different, long password for each account.",
+    "tr": "د هر حساب لپاره یو بېل او اوږد پټنوم وکاروئ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Passing water through sand or another material to remove particles is _____.",
+    "tr": "د ذرو د لرې کولو لپاره له شګو یا بلې مادې څخه د اوبو تېرول _____ دي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Thames is in England.",
+    "tr": "ټېمز په انګلستان کې دی.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A stadium is a place where sport is played.",
+    "tr": "لوبغالی هغه ځای دی چې ورزش پکې کېږي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The four inner planets are rocky; the four outer planets are giants made mostly of gas or ice.",
+    "tr": "څلور دنننۍ سیارې ډبرینې دي؛ څلور بهرنۍ سیارې لویې دي او زیاتره له ګاز یا یخ جوړې دي.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Coal powered steam engines, and new machines such as the spinning jenny made textiles faster.",
+    "tr": "ډبرو سکرو د بړاس انجنونه چلول، او نویو ماشینونو لکه سپینینګ جیني د ټوکرانو جوړول ګړندي کړل.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.543, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Bookkeeping means writing down money in and money out.",
+    "tr": "د حسابونو ثبت د راغلو او وتلو پیسو لیکلو ته وایي.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.294, bi 0.4438); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "To add fractions, first make the bottoms the same.",
+    "tr": "د کسرونو د جمع کولو لپاره لومړی لاندیني عددونه یو شان کړئ.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.489, bi 0.0034); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The scalar factor for an eigenvector is called an eigenvalue.",
+    "tr": "د ځانګړي وکتور سکالر ضریب ته ځانګړی ارزښت ویل کېږي.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.464, bi 0.0316); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "symptom",
+    "tr": "عرض",
+    "check": "deterministic checks pass; round trip logged (chrF 0.023, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Sum to infinity of 3 + 1 + 1/3 + …",
+    "tr": "د 3 + 1 + 1/3 + … تر لایتناهي پورې مجموعه",
+    "check": "deterministic checks pass; round trip logged (chrF 0.593, bi 0.1849); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Thread a needle and tie a knot.",
+    "tr": "په ستن کې تار تېر کړئ او غوټه ورکړئ.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.195, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The farming of fish and other water animals and plants is called _____.",
+    "tr": "د کبانو او نورو اوبیزو ژویو او بوټو روزنې ته _____ ویل کېږي.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.443, bi 0.001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Rain, snow and hail are forms of precipitation.",
+    "tr": "باران، واوره او ږلۍ د اورښت بڼې دي.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.547, bi 0.0878); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The pattern of long and short sounds.",
+    "tr": "د اوږدو او لنډو غږونو نمونه.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.541, bi 0.0222); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "consistent",
+    "tr": "یو شان",
+    "check": "deterministic checks pass; round trip logged (chrF 0.052, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Plants and photosynthesis",
+    "tr": "بوټي او ضیایي ترکیب",
+    "check": "deterministic checks pass; round trip logged (chrF 0.18, bi 0.0036); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The beat is steady.",
+    "tr": "ضرب ثابت دی.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.159, bi 0.0041); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "After ten we keep going: eleven, twelve, thirteen, up to twenty.",
+    "tr": "له لسو وروسته مخکې ځو: یوولس، دوولس، دیارلس، تر شلو پورې.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.589, bi 0.6548); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "brittle",
+    "tr": "ماتېدونکی",
+    "check": "deterministic checks pass; round trip logged (chrF 0.11, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "key",
+    "tr": "لارښود",
+    "check": "deterministic checks pass; round trip logged (chrF 0.079, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "List every row: T/F for each letter, then work out the statement.",
+    "tr": "هر کتار ولیکئ: د هر توري لپاره T/F، بیا بیان معلوم کړئ.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.586, bi 0.4338); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "We can run, jump, hop, throw and catch.",
+    "tr": "موږ منډه وهلای، ټوپ وهلای، په یوه پښه ټوپ وهلای، غورځولای او نیولای شو.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.378, bi 0.0021); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Some people order only when stock runs out.",
+    "tr": "ځینې خلک یوازې هغه وخت فرمایش ورکوي چې موجود مالونه خلاص شي.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.529, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A zip is a fastener.",
+    "tr": "ځنځیرک د تړلو یوه وسیله ده.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.169, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the moral of a fable.",
+    "tr": "د یوه حکایت پند پیدا کړئ.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.206, bi 0.0429); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Pythagoras' theorem",
+    "tr": "د فیثاغورث قضیه",
+    "check": "deterministic checks pass; round trip logged (chrF 0.439, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a food chain from grass to rabbit to fox",
+    "tr": "د خوړو یو ځنځیر له وښو څخه سوی ته او بیا ګیدړې ته",
+    "check": "deterministic checks pass; round trip logged (chrF 0.49, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "stadium",
+    "tr": "لوبغالی",
+    "check": "deterministic checks pass; round trip logged (chrF 0.066, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "résumé",
+    "tr": "ریزومې",
+    "check": "deterministic checks pass; round trip logged (chrF 0.211, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "legend",
+    "tr": "لارښود",
+    "check": "deterministic checks pass; round trip logged (chrF 0.101, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find your pulse at your wrist.",
+    "tr": "خپل نبض په مړوند کې پیدا کړئ.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.53, bi 0.0003); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Take a pulse.",
+    "tr": "نبض ونیسئ.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.449, bi 0.1157); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Sewing joins pieces of fabric with a needle and thread.",
+    "tr": "ګنډل د ټوکر ټوټې په ستن او تار سره نښلوي.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.35, bi 0.0027); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "upside down",
+    "tr": "سرچپه",
+    "check": "deterministic checks pass; round trip logged (chrF 0.067, bi None); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

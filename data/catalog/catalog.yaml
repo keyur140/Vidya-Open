@@ -1,0 +1,300 @@
+# Vidya Open: Data Catalog
+# Author: KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X)
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science,
+#   Brunel University London, UK; (2) KP26 Research Lab, London, UK
+# Conducted independently; not an official Brunel University London project.
+#
+# Every source that Vidya Open may use for the app, the research, or model training.
+# licence_class:
+#   fully_open      -> CC0, public domain, CC BY, CC BY-SA, MIT, Apache-2.0 (allowed in packs; any use)
+#   non_commercial  -> NC licences (catalogued for the Atlas only; NOT bundled; NOT used for training)
+#   mixed           -> per-item licence; only fully_open items may be used
+#   terms           -> custom terms; read before use
+# uses: app (bundled in offline packs), atlas (counted in Study 1), training (fine-tuning/eval), reference
+# sha256 of each downloaded snapshot is written by `python -m vidya.fetch.run` into data/catalog/snapshots.json.
+# Licences were recorded on 2026-11-11 from each publisher's site. ALWAYS re-check before redistributing.
+
+sources:
+  # ---------------- Encyclopaedic & reference (many languages) ----------------
+  - id: wikipedia
+    name: Wikipedia (all language editions)
+    url: https://www.wikipedia.org
+    licence: CC BY-SA 4.0
+    licence_class: fully_open
+    languages: via_api  # Wikimedia sitematrix, ~340 editions
+    fields: all
+    levels: [2, 3, 4, 5, 6]
+    offline: Kiwix ZIM files
+    uses: [app, atlas, training]
+    fetcher: wikimedia_sitematrix
+    notes: Share-alike; anything derived must stay CC BY-SA.
+  - id: wikibooks
+    name: Wikibooks (open textbooks)
+    url: https://www.wikibooks.org
+    licence: CC BY-SA 4.0
+    licence_class: fully_open
+    languages: via_api
+    fields: all
+    levels: [1, 2, 3, 4, 5, 6]
+    offline: Kiwix ZIM files
+    uses: [app, atlas, training]
+    fetcher: wikimedia_sitematrix
+  - id: wikiversity
+    name: Wikiversity
+    url: https://www.wikiversity.org
+    licence: CC BY-SA 4.0
+    licence_class: fully_open
+    languages: via_api
+    fields: all
+    levels: [3, 4, 5, 6, 7]
+    offline: Kiwix ZIM files
+    uses: [app, atlas, training]
+    fetcher: wikimedia_sitematrix
+  - id: wiktionary
+    name: Wiktionary (dictionaries)
+    url: https://www.wiktionary.org
+    licence: CC BY-SA 4.0
+    licence_class: fully_open
+    languages: via_api
+    fields: ["0231", "0232"]
+    levels: [0, 1, 2, 3, 4, 5, 6]
+    offline: Kiwix ZIM files
+    uses: [app, atlas, training]
+    fetcher: wikimedia_sitematrix
+  - id: wikidata
+    name: Wikidata
+    url: https://www.wikidata.org
+    licence: CC0 1.0
+    licence_class: fully_open
+    languages: multilingual
+    fields: all
+    levels: [3, 4, 5, 6]
+    uses: [reference, training]
+  - id: kiwix_library
+    name: Kiwix library (offline ZIM archives)
+    url: https://library.kiwix.org
+    licence: per archive (repackages the original content)
+    licence_class: mixed
+    languages: per archive
+    fields: all
+    levels: [0, 1, 2, 3, 4, 5, 6, 7]
+    offline: native (ZIM)
+    uses: [app, atlas]
+    fetcher: kiwix_opds
+
+  # ---------------- Textbooks & courses ----------------
+  - id: openstax
+    name: OpenStax textbooks
+    url: https://openstax.org
+    licence: mostly CC BY 4.0 (a few titles CC BY-NC-SA; check each book)
+    licence_class: mixed
+    languages: [eng, spa, pol]
+    fields: ["0511", "0512", "0531", "0533", "0541", "0542", "0311", "0312", "0313", "0314", "0222", "0411", "0412", "0413", "0913", "0613"]
+    levels: [3, 5, 6]
+    uses: [app, atlas, training]
+  - id: open_textbook_library
+    name: Open Textbook Library (University of Minnesota)
+    url: https://open.umn.edu/opentextbooks
+    licence: per book (mostly CC BY / CC BY-SA)
+    licence_class: mixed
+    languages: [eng]
+    fields: all
+    levels: [5, 6, 7]
+    uses: [app, atlas, training]
+  - id: siyavula
+    name: Siyavula open maths and science textbooks
+    url: https://www.siyavula.com
+    licence: CC BY (check each title)
+    licence_class: mixed
+    languages: [eng, afr]
+    fields: ["0541", "0531", "0533", "0511"]
+    levels: [2, 3]
+    uses: [app, atlas, training]
+  - id: libretexts
+    name: LibreTexts
+    url: https://libretexts.org
+    licence: per page (many CC BY-NC-SA)
+    licence_class: mixed
+    languages: [eng]
+    fields: all
+    levels: [5, 6, 7]
+    uses: [atlas]
+  - id: mit_ocw
+    name: MIT OpenCourseWare
+    url: https://ocw.mit.edu
+    licence: CC BY-NC-SA 4.0
+    licence_class: non_commercial
+    languages: [eng]
+    fields: all
+    levels: [6, 7, 8]
+    uses: [atlas]
+    notes: Counted in the Atlas, never bundled or used for training (NC conflicts with the fully-open rule).
+  - id: khan_academy
+    name: Khan Academy
+    url: https://www.khanacademy.org
+    licence: CC BY-NC-SA 3.0 (content); some materials restricted
+    licence_class: non_commercial
+    languages: [eng, spa, por, fra, hin, urd, prs, pus]
+    fields: ["0541", "0542", "0511", "0531", "0533", "0311", "0222", "0613"]
+    levels: [1, 2, 3, 5]
+    uses: [atlas]
+  - id: ck12
+    name: CK-12 FlexBooks
+    url: https://www.ck12.org
+    licence: CC BY-NC 3.0
+    licence_class: non_commercial
+    languages: [eng, spa]
+    fields: ["0541", "0511", "0531", "0533", "0532"]
+    levels: [1, 2, 3]
+    uses: [atlas]
+
+  # ---------------- Early literacy in many languages (ages 0-10) ----------------
+  - id: storyweaver
+    name: StoryWeaver (Pratham Books)
+    url: https://storyweaver.org.in
+    licence: CC BY 4.0
+    licence_class: fully_open
+    languages: many  # 300+ languages
+    fields: ["0021", "0231"]
+    levels: [0, 1]
+    uses: [app, atlas, training]
+  - id: african_storybook
+    name: African Storybook
+    url: https://www.africanstorybook.org
+    licence: CC BY 3.0/4.0 (check each book)
+    licence_class: mixed
+    languages: many  # 200+ African languages
+    fields: ["0021", "0231"]
+    levels: [0, 1]
+    uses: [app, atlas, training]
+  - id: bloom_library
+    name: Bloom Library (SIL)
+    url: https://bloomlibrary.org
+    licence: per book (mostly CC BY)
+    licence_class: mixed
+    languages: many
+    fields: ["0021", "0231", "0912", "0811"]
+    levels: [0, 1, 2]
+    uses: [app, atlas, training]
+  - id: global_digital_library
+    name: Global Digital Library
+    url: https://digitallibrary.io
+    licence: per book (mostly CC BY)
+    licence_class: mixed
+    languages: many
+    fields: ["0021", "0231"]
+    levels: [0, 1]
+    uses: [app, atlas]
+    notes: Check that the service is still online before relying on it.
+
+  # ---------------- Books (public domain) ----------------
+  - id: gutenberg
+    name: Project Gutenberg
+    url: https://www.gutenberg.org
+    licence: Public domain in the USA (check local law); trademark terms for the PG name
+    licence_class: fully_open
+    languages: via_catalog
+    fields: via_locc_mapping
+    levels: [3, 4, 5, 6]
+    uses: [app, atlas, training]
+    fetcher: gutenberg_catalog
+
+  # ---------------- Language data (every language) ----------------
+  - id: iso639_3
+    name: ISO 639-3 code tables (via pycountry)
+    url: https://iso639-3.sil.org
+    licence: SIL terms of use (free); pycountry LGPL-2.1
+    licence_class: terms
+    languages: all
+    uses: [reference, atlas]
+  - id: glottolog
+    name: Glottolog
+    url: https://glottolog.org
+    licence: CC BY 4.0
+    licence_class: fully_open
+    languages: all
+    uses: [reference, atlas]
+  - id: tatoeba
+    name: Tatoeba sentences
+    url: https://tatoeba.org
+    licence: CC BY 2.0 FR (sentences)
+    licence_class: fully_open
+    languages: many  # 400+
+    fields: ["0231"]
+    levels: [0, 1, 2, 3]
+    uses: [app, training]
+  - id: flores_200
+    name: FLORES-200 translation benchmark
+    url: https://github.com/facebookresearch/flores
+    licence: CC BY-SA 4.0
+    licence_class: fully_open
+    languages: many  # 200
+    uses: [training]
+    notes: Evaluation only; never train on it.
+  - id: common_voice
+    name: Mozilla Common Voice
+    url: https://commonvoice.mozilla.org
+    licence: CC0 1.0
+    licence_class: fully_open
+    languages: many  # 100+
+    uses: [training]
+    notes: Speech data for offline read-aloud and listening.
+
+  # ---------------- Open models (run free, offline) ----------------
+  - id: madlad400
+    name: MADLAD-400 translation models
+    url: https://huggingface.co/google/madlad400-3b-mt
+    licence: Apache-2.0
+    licence_class: fully_open
+    languages: many  # 400+
+    uses: [training]
+    notes: Preferred translator under the fully-open rule.
+  - id: nllb200
+    name: NLLB-200 translation models
+    url: https://huggingface.co/facebook/nllb-200-distilled-600M
+    licence: CC BY-NC 4.0
+    licence_class: non_commercial
+    languages: many  # 200
+    uses: [reference]
+    notes: Non-commercial; not used by default.
+  - id: smollm2
+    name: SmolLM2 (135M / 360M / 1.7B)
+    url: https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct
+    licence: Apache-2.0
+    licence_class: fully_open
+    languages: [eng]
+    uses: [training]
+    notes: Small enough for in-browser tutoring on mid-range phones.
+  - id: olmo2
+    name: OLMo 2 (fully open weights, data and code)
+    url: https://huggingface.co/allenai
+    licence: Apache-2.0
+    licence_class: fully_open
+    languages: [eng]
+    uses: [training]
+  - id: phi_mini
+    name: Phi mini models
+    url: https://huggingface.co/microsoft
+    licence: MIT
+    licence_class: fully_open
+    languages: multilingual
+    uses: [training]
+
+  # ---------------- Context data for the Atlas ----------------
+  - id: uis_data
+    name: UNESCO Institute for Statistics data
+    url: https://uis.unesco.org
+    licence: CC BY-SA 3.0 IGO
+    licence_class: fully_open
+    languages: [eng, fra]
+    uses: [atlas, reference]
+    notes: Out-of-school and enrolment figures for weighting gaps by people affected.
+  - id: openalex
+    name: OpenAlex scholarly metadata
+    url: https://openalex.org
+    licence: CC0 1.0
+    licence_class: fully_open
+    languages: multilingual
+    fields: all
+    levels: [7, 8]
+    uses: [atlas, reference]

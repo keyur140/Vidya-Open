@@ -1,0 +1,113 @@
+{
+ "homoglyph": [],
+ "trap_wrong": [
+  [
+   "\\bscale\\b(?=.*(map|drawing|distance|bar))",
+   "A key explains the symbols, and a scale shows how distances on the map compare with real distances.",
+   "کیلي سمبولونه تشریح کوي، او مقیاس ښيي چې د نقشې واټنونه له رښتینو واټنونو سره څنګه پرتله کېږي."
+  ],
+  [
+   "\\bmoral\\b(?=.*(stor|fable|lesson))",
+   "A short story that teaches a moral lesson, often with animals, is a fable.",
+   "هغه لنډه کیسه چې اخلاقي درس ورکوي او ډېر وخت ژوي پکې وي، حکایت دی."
+  ],
+  [
+   "\\bcarry\\b|\\bcarried\\b",
+   "Carry when a column adds to 10 or more; borrow when the top digit is too small.",
+   "کله چې یو ستون 10 یا زیات شي انتقال یې کړئ؛ کله چې پاسنی رقم ډېر کوچنی وي قرض واخلئ."
+  ],
+  [
+   "\\bfractions?\\b",
+   "A fraction is part of a whole that has been cut into equal parts.",
+   "کسر د هغه بشپړ شي یوه برخه ده چې په برابرو برخو وېشل شوی وي."
+  ],
+  [
+   "\\bfractions?\\b",
+   "In the long run, what fraction of the time is it in state A?",
+   "په اوږده موده کې د وخت کومه برخه په A حالت کې وي؟"
+  ],
+  [
+   "\\bright[- ]angle",
+   "A rectangle has four sides and four right angles.",
+   "مستطیل څلور ضلعې او څلور قایمې زاویې لري."
+  ],
+  [
+   "\\bsubtract",
+   "The elimination method removes one variable by adding or subtracting equations.",
+   "د حذف طریقه د معادلو د جمع یا تفریق له لارې یو متحول لرې کوي."
+  ],
+  [
+   "\\b(the|a|its) mean\\b|\\bmean of\\b",
+   "Bigger spread means values are further from the mean.",
+   "زیاته خپرېدنه دا معنا لري چې قیمتونه له اوسط څخه لا لرې دي."
+  ],
+  [
+   "\\bvariance\\b",
+   "Variance uses squared differences from the mean.",
+   "واریانس له اوسط څخه مربع شوي توپیرونه کاروي."
+  ]
+ ],
+ "trap_count": {
+  "\\bright[- ]angle": 11,
+  "\\bstaff\\b(?=.*(music|note|line))": 5,
+  "\\bcharges?\\b(?=.*(electr|positive|negative|ion|proton|particle))": 3,
+  "\\bcarry\\b|\\bcarried\\b": 16,
+  "\\bdigits?\\b": 31,
+  "\\bbinary\\b": 15,
+  "\\bnails?\\b(?=.*(hammer|wood|driv))": 2,
+  "\\bmass\\b": 7,
+  "\\bcurrent\\b(?=.*(electr|amp|circuit|flow))": 9,
+  "\\bcrops?\\b": 11,
+  "\\bplates?\\b(?=.*(tectonic|boundar|move))": 5,
+  "\\bkey\\b(?=.*(map|symbol))": 3,
+  "\\bscale\\b(?=.*(map|drawing|distance|bar))": 1,
+  "\\bvolcano": 7,
+  "\\bcraft\\b": 2,
+  "\\bfables?\\b": 7,
+  "\\bmoral\\b(?=.*(stor|fable|lesson))": 3,
+  "\\bdenominators?\\b": 16,
+  "\\bfractions?\\b": 30,
+  "\\bnumerators?\\b": 7,
+  "\\bsubtract": 25,
+  "\\bborrow\\b(?=.*(\\d|ten|digit|ones))": 4,
+  "\\b(the|a|its) mean\\b|\\bmean of\\b": 9,
+  "\\bbananas?\\b": 4,
+  "\\bpears?\\b": 5,
+  "\\bbar chart": 2,
+  "\\bbinomial\\b": 5,
+  "\\barea\\b(?=.*(rectangle|perimeter|length|cm|circle|curve|square))": 15,
+  "\\bproduct of\\b|\\bthe product\\b(?=.*(\\d|number|multipl|factor|log))": 4,
+  "\\bwhole numbers?\\b": 3,
+  "\\bcomplex numbers?\\b": 6,
+  "\\b(powers?|exponents?|indices|index)\\b(?=.*(\\d|[a-z]ᵐ|x\\b|base|zero|logarithm|series|multipl|equation|root))": 22,
+  "\\bdifferentiat": 4,
+  "\\bgradient\\b|\\bslope\\b": 10,
+  "\\btimes tables?\\b": 1,
+  "\\bfactors?\\b(?=.*(\\d|prime|factoris|HCF|common))": 11,
+  "\\bexpected value\\b": 5,
+  "\\bfunctions?\\b(?=.*(f\\(|graph|input|output|x\\b|derivative|limit|approach))": 4,
+  "\\bintegra(l|ls|te|tion)\\b(?!.*(school|communit))": 10,
+  "\\blimits?\\b(?=.*(function|approach|x →|exist|substitution|factoris))": 6,
+  "\\bstates? of matter\\b|\\bchange of state\\b|\\bchanges? state\\b|\\bstates?\\b(?=.*(Markov|chain))": 1,
+  "\\bdeterminant\\b": 2,
+  "\\bperimeter\\b": 9,
+  "\\bsquare roots?\\b": 6,
+  "\\bprimes?\\b(?! (minister|meridian))": 13,
+  "\\b(odd|even) numbers?\\b|\\bis (odd|even)\\b|\\beven prime\\b": 3,
+  "\\b(dice|die)\\b(?=.*(fair|roll|P\\(|six|throw))": 1,
+  "\\bhypotenuse\\b": 7,
+  "\\bsolutions?\\b(?=.*(equation|x =|quadratic|second))": 2,
+  "\\bseries\\b(?=.*(Σ|sum|term|converge|geometric|Taylor|power|ratio))": 4,
+  "\\bterms?\\b(?=.*(sequence|series|like|algebra|expression|nth))": 2,
+  "\\bvariance\\b": 5,
+  "\\bhands?\\b(?=.*(clock|hour|minute))": 9,
+  "\\bruler\\b": 1,
+  "\\binterest\\b(?=.*(borrow|sav|paid|compound|simple|bank|money|rate|earn))": 8,
+  "\\bmatter\\b(?=.*(atom|particle|solid|state|made of))": 2,
+  "\\bforces?\\b(?=.*(push|pull|newton|friction|gravity|motion|mass))": 8,
+  "\\bthe Sun\\b": 17,
+  "\\bMercury\\b": 4,
+  "\\bcustom\\b": 1,
+  "\\bconcrete\\b(?=.*(pictorial|abstract|object))": 3
+ }
+}

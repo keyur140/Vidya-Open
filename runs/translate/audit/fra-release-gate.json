@@ -1,0 +1,622 @@
+{
+ "language": "fra",
+ "rule": "a route passes when its audit has 0 serious errors; failed audits are kept; fixes are re-audited with a fresh seed",
+ "grader_kind": "ai",
+ "author": {
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "history": [
+  {
+   "seed": 641,
+   "date": "2026-12-15",
+   "kind": "release audit: stratified sample + all gated",
+   "n": 383,
+   "per_route": {
+    "reviewed-confirmed": 0,
+    "gated-all": 0,
+    "code-built": 0,
+    "frame": 0,
+    "reviewed-rewrite": 0
+   },
+   "serious": 0,
+   "serious_ids": [],
+   "minor": 35,
+   "pass": true,
+   "grader_kind": "ai",
+   "files": {
+    "runs/translate/audit/fra-seed641-a-blind.json": "8e72958a11cdf67b4ad0aa7fae634803d77b56168e0667555c0cad2959314e05",
+    "runs/translate/audit/fra-seed641-a-grades.json": "2221bc40a15a5064f405b18df8be8188a27c83d49275dff81b09b3819f3f9938",
+    "runs/translate/audit/fra-seed641-b-blind.json": "2ce248764409c1c1e0a6f5268bed9c072c32e4fa043564abaaca5318a898209b",
+    "runs/translate/audit/fra-seed641-b-grades.json": "eb90b3aeff47c2745843bd91c924e7d3cab707fc1ba1652180dd5ecddb7cd210",
+    "runs/translate/audit/fra-seed641-c-blind.json": "de99e8427d3d400ce03cc2a6704ebc3c289fb93edfaa26a2eb671e7ac064adb8",
+    "runs/translate/audit/fra-seed641-c-grades.json": "fd8b247761f860aeff1e594a2c5cadfd0e7e77d5f9a30350a9004a0ad7d538a9",
+    "runs/translate/audit/fra-seed641-d-blind.json": "6309e13cc346a491d062e388dc59c1f12ddb12421259fa4b7c9bd70f44a41c13",
+    "runs/translate/audit/fra-seed641-d-grades.json": "4afef5d46360bf988c128ebc2d9d88463b4bb88f1ec69fadd0a8fa9f80ede015",
+    "runs/translate/audit/fra-seed641-key.json": "d1a131b9d1426eb438535cfd5bf4e6bfe3f7e318343576594cdacd05ea4ac3f9"
+   }
+  }
+ ],
+ "routes": {
+  "reviewed-rewrite-gated": {
+   "n": 263,
+   "ok": 235,
+   "minor": 28,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true,
+   "seed": 641,
+   "scope": "all audit-gated sentences (not a sample)",
+   "released_pool": {
+    "n": 263,
+    "sentences": {
+     "Young fish": "Alevins",
+     "Two angles lie on a straight line.": "Deux angles sont sur une même droite.",
+     "byte": "l'octet",
+     "A pattern is a guide for cutting.": "Un patron est un modèle qui sert à couper.",
+     "A letter stands for a number; substitute to evaluate.": "Une lettre représente un nombre ; on la remplace par sa valeur pour calculer.",
+     "What does a map key tell you?": "Que vous apprend la légende d'une carte ?",
+     "clinic": "un centre de santé",
+     "Look in the subject section, or ask the librarian.": "Regardez au rayon documentaire, ou demandez au bibliothécaire.",
+     "A zip is a fastener.": "Une fermeture éclair est un système de fermeture.",
+     "The key explains symbols; the compass shows direction.": "La légende explique les symboles ; la rose des vents indique la direction.",
+     "Start at 1 and count on 1.": "Partez de 1 et avancez de 1.",
+     "A substance changing from solid to liquid is melting.": "Quand une substance passe de l'état solide à l'état liquide, on parle de fusion.",
+     "Check a news story.": "Vérifiez une information.",
+     "Washing clothes is called doing the what?": "Comment appelle-t-on le fait de laver les vêtements ?",
+     "Simplify and evaluate expressions.": "Simplifiez et calculez des expressions.",
+     "A fair dice gives P(6) = 1/6.": "Avec un dé équilibré, P(6) = 1/6.",
+     "A nut is rounded off because the spanner was too big.": "Un écrou est abîmé parce que la clé était trop grande.",
+     "a staff with whole, half and quarter notes": "une portée avec des rondes, des blanches et des noires",
+     "Report": "Rédiger l'article",
+     "Long hand at 6 means 30 minutes.": "Grande aiguille sur le 6 : 30 minutes.",
+     "The minute hand is the longer hand on a clock.": "L'aiguille des minutes est la plus longue des aiguilles d'une horloge.",
+     "Sort laundry.": "Triez le linge.",
+     "use-by date": "la date limite de consommation",
+     "steady state": "le régime permanent",
+     "file": "la lime",
+     "key": "la légende",
+     "Laws of indices": "Règles de calcul sur les puissances",
+     "Binomial probability": "La loi binomiale",
+     "Long division works from the leftmost digit of the dividend.": "La division posée commence par le chiffre le plus à gauche du dividende.",
+     "On the number line −3 is further left, so it is smaller.": "Sur la droite graduée, −3 est plus à gauche, donc il est plus petit.",
+     "Legs 6 and 8.": "Côtés de l'angle droit : 6 et 8.",
+     "A hand tool with a heavy head, used for driving nails, is a hammer.": "Un outil à main à tête lourde, qui sert à enfoncer des clous, est un marteau.",
+     "Name one thing they like to do for themselves.": "Citez une chose qu'elle aime faire elle-même.",
+     "fins": "les nageoires",
+     "magnet": "l'aimant",
+     "Check a solution by substituting it back.": "Vérifiez une solution en la remplaçant dans l'équation.",
+     "chisel": "un ciseau à bois",
+     "two lines meeting at one point": "deux droites qui se coupent en un point",
+     "sole": "la plante du pied",
+     "The gradient of a straight line is how steep it is: change in y divided by change in x.": "La pente d'une droite indique à quel point elle est raide : variation de y divisée par variation de x.",
+     "Note what they try.": "Notez ce que l'enfant essaie.",
+     "Eliminate one unknown, solve, then substitute back.": "Éliminez une inconnue, résolvez, puis remplacez dans l'autre équation.",
+     "Highest common factor and lowest common multiple": "Plus grand commun diviseur et plus petit commun multiple",
+     "Divide from the left, then check by multiplying back.": "Divisez en commençant par la gauche, puis vérifiez avec une multiplication.",
+     "handicraft": "le travail manuel",
+     "Test": "Analyse",
+     "HCF: biggest number that divides both.": "PGCD : le plus grand nombre qui divise les deux.",
+     "In which stroke is the fuel-air mixture squeezed?": "Pendant quel temps le mélange air-carburant est-il comprimé ?",
+     "Use a map key.": "Utilisez la légende d'une carte.",
+     "A time signature such as 4/4 tells you there are four beats in each bar and that a quarter note gets one beat.": "Une indication de mesure comme 4/4 indique qu'il y a quatre temps dans chaque mesure et qu'une noire vaut un temps.",
+     "Start at 2 and count on 0.": "Partez de 2 et avancez de 0.",
+     "a number line": "une droite graduée",
+     "points and a best-fit line": "des points et une droite d'ajustement",
+     "Is the camera steady?": "L'appareil est-il stable ?",
+     "feed": "l'alimentation (matière entrante)",
+     "hard hat": "le casque de chantier",
+     "Veins come back.": "Les veines ramènent le sang.",
+     "WANTS": "ENVIES",
+     "Plate": "Assiette",
+     "The traffic light for cars is red.": "Le feu pour les voitures est rouge.",
+     "Explain fairness.": "Expliquez ce qu'est la justice (l'équité).",
+     "Tens and ones (place value)": "Dizaines et unités (valeur de position)",
+     "A spreadsheet.": "Un tableur.",
+     "How high or low a sound is.": "À quel point un son est aigu ou grave.",
+     "Slow and steady wins the race": "Rien ne sert de courir ; il faut partir à point",
+     "Income": "Recettes",
+     "broken bones": "les fractures",
+     "arteries: away": "artères : départ du cœur",
+     "non-fiction": "les documentaires",
+     "Eight planets travel around it in orbits.": "Huit planètes tournent autour, sur des orbites.",
+     "Find one story book and one fact book.": "Trouvez un livre d'histoires et un documentaire.",
+     "Median: middle.": "Médiane : la valeur du milieu.",
+     "tens rods and ones cubes": "des barres de dizaines et des cubes d'unités",
+     "A fraction is equal parts of a whole: top is parts taken, bottom is parts in all.": "Une fraction représente des parts égales d'un tout : le numérateur est le nombre de parts prises, le dénominateur le nombre total de parts.",
+     "Not easily scratched or dented.": "Qui ne se raye pas et ne se cabosse pas facilement.",
+     "Use the quadratic formula.": "Utilisez la formule du second degré.",
+     "Joints": "Articulations",
+     "Attraction is a pulling force.": "L'attraction est une force qui attire.",
+     "zip": "la fermeture éclair",
+     "fuse box": "le tableau électrique",
+     "Quadratic equations": "Équations du second degré",
+     "The subject (non-fiction) section": "Le rayon documentaire (par sujet)",
+     "Carrying moves a ten from the ones column to the tens column.": "La retenue fait passer une dizaine de la colonne des unités à la colonne des dizaines.",
+     "A spreadsheet": "un tableur",
+     "Write 0 in the answer for that place and carry on.": "Écrivez 0 dans le quotient à ce rang et continuez.",
+     "Careful, sharp folds make neat crafts.": "Des plis soigneux et bien marqués donnent des créations nettes.",
+     "Order of operations": "Priorités opératoires",
+     "Attend": "Être présent",
+     "unique": "unique (différent pour chaque compte)",
+     "processing": "la transformation",
+     "Solve two linear equations together by elimination.": "Résolvez un système de deux équations du premier degré par combinaison.",
+     "Melody is the tune.": "La mélodie, c'est l'air d'un morceau.",
+     "hyp": "hypoténuse",
+     "side effect": "l'effet indésirable",
+     "hem": "l'ourlet",
+     "monitor": "l'écran",
+     "Slow and steady wins the race.": "Rien ne sert de courir ; il faut partir à point.",
+     "One box in a spreadsheet.": "Une case d'une feuille de calcul.",
+     "A tool used for turning nuts and bolts is a what?": "Comment s'appelle l'outil qui sert à tourner les écrous et les boulons ?",
+     "crossing": "un passage piéton",
+     "Standby still uses some energy.": "La veille consomme quand même un peu d'énergie.",
+     "The basic rules of how a country is governed.": "Les règles fondamentales de l'organisation du pouvoir dans un pays.",
+     "In computing, phishing is a scam.": "En informatique, le hameçonnage est une arnaque.",
+     "Watch an ice cube melt on a plate.": "Regardez un glaçon fondre dans une assiette.",
+     "Tenths are the first place after the point.": "Les dixièmes occupent le premier rang après le point décimal.",
+     "Perimeter is the distance all the way around a shape.": "Le périmètre est la longueur du tour complet d'une figure.",
+     "coding language": "langage informatique",
+     "Eigenvalues": "Valeurs propres",
+     "The time when you go to sleep.": "Le moment où l'on va se coucher.",
+     "Recording the money that comes into and goes out of a business is called bookkeeping.": "Enregistrer l'argent qui entre dans une entreprise et qui en sort s'appelle la tenue des comptes.",
+     "Draw with one-point perspective.": "Dessinez en perspective à un point de fuite.",
+     "Write a lesson plan.": "Rédigez une fiche de préparation de leçon.",
+     "Money skills": "Savoir gérer son argent",
+     "a parabola crossing at 2 and 3": "une parabole qui coupe l'axe en 2 et en 3",
+     "pliers": "une pince",
+     "Find the magnitude of a vector.": "Calculez la norme d'un vecteur.",
+     "If nothing works, the number is prime.": "Si aucune division ne tombe juste, le nombre est premier.",
+     "It is an information book.": "C'est un documentaire.",
+     "Some people count the starting number again when counting on.": "Certaines personnes recomptent le nombre de départ quand elles comptent à partir de lui.",
+     "Some people think non-fiction means boring.": "Certaines personnes pensent que les documentaires sont forcément ennuyeux.",
+     "Some people read the hands the wrong way round.": "Certaines personnes inversent les deux aiguilles.",
+     "Health care": "Soins vétérinaires",
+     "Some people leave devices on standby thinking they use no power.": "Certaines personnes laissent les appareils en veille en pensant qu'ils ne consomment rien.",
+     "publicity": "la médiatisation",
+     "Name common site hazards.": "Citez les dangers courants sur un chantier.",
+     "Power": "Détente (temps moteur)",
+     "Even stitches make strong seams.": "Des points réguliers donnent des coutures solides.",
+     "The compression stroke": "Le temps de compression",
+     "a map with a key and a compass arrow": "une carte avec une légende et une flèche indiquant le nord",
+     "Some people mix up HCF and LCM.": "Certaines personnes confondent PGCD et PPCM.",
+     "Ask if they are okay": "Lui demander si ça va",
+     "pictorial": "imagé",
+     "an algorithm as a flowchart": "un algorithme sous forme de logigramme",
+     "A function is a rule that assigns exactly one output to each input.": "Une fonction est une règle qui associe exactement une image à chaque antécédent.",
+     "LCM: smallest number both divide into.": "PPCM : le plus petit nombre divisible par les deux.",
+     "Read traffic lights.": "Lisez les feux tricolores.",
+     "Find the gradient of a straight line.": "Calculez la pente (coefficient directeur) d'une droite.",
+     "The teen numbers are ten and some more.": "Les nombres de onze à dix-neuf, c'est dix et encore quelques-uns.",
+     "Angles on a straight line add up to 180 degrees.": "La somme des angles sur une droite est de 180 degrés.",
+     "When it points to 6, it is half past.": "Quand elle pointe sur le 6, il est … heure(s) et demie.",
+     "Health care and social care": "Santé et action sociale",
+     "Pond": "La mare",
+     "guideline": "une recommandation",
+     "Area of a circle with radius 3, to 1 decimal place?": "Aire d'un disque de rayon 3, arrondie à 1 décimale ?",
+     "(simplest fraction)": "(forme irréductible)",
+     "Solve one- and two-step linear equations.": "Résolvez des équations du premier degré en une ou deux étapes.",
+     "Sew a running stitch and a seam.": "Cousez un point avant et une couture.",
+     "Recall multiplication facts up to 10 × 10.": "Récitez les tables de multiplication jusqu'à 10 × 10.",
+     "Stories are not enough.": "Les témoignages ne suffisent pas.",
+     "an agreement enforceable by law": "un accord dont la loi peut imposer le respect",
+     "Use the dot product to test for perpendicular vectors.": "Utilisez le produit scalaire pour vérifier si des vecteurs sont orthogonaux.",
+     "melting": "la fusion",
+     "résumé": "un CV",
+     "In 4/4 time, a quarter note lasts _____ beat.": "Dans une mesure à 4/4, une noire dure _____ temps.",
+     "Add the ones first, then the tens, carrying when needed.": "Additionnez d'abord les unités, puis les dizaines, avec une retenue si nécessaire.",
+     "pitch": "la hauteur d'un son",
+     "No, they must be taken again": "Non, il faut refaire les prélèvements",
+     "in": "in (mot-clé)",
+     "An excavator is a digging machine.": "Une pelleteuse est une machine qui creuse.",
+     "A line of stitches joining two pieces of fabric is a what?": "Comment s'appelle une ligne de points qui assemble deux morceaux de tissu ?",
+     "With a grown-up, make a torch bulb light using one battery and two wires.": "Avec un adulte, allumez une ampoule de lampe de poche avec une pile et deux fils.",
+     "In 4/4 time, a quarter note lasts one beat.": "Dans une mesure à 4/4, une noire dure un temps.",
+     "Tidy": "Ranger",
+     "Expected value is the probability-weighted average.": "L'espérance est la moyenne pondérée par les probabilités.",
+     "Notes show high or low and long or short.": "Les notes indiquent si un son est aigu ou grave, long ou court.",
+     "Times tables": "Tables de multiplication",
+     "The short hand is just past 3 and the long hand points to 6.": "La petite aiguille est juste après le 3 et la grande aiguille pointe sur le 6.",
+     "movable type": "les caractères mobiles",
+     "add the indices": "additionner les exposants",
+     "It can go long without water": "Il peut rester longtemps sans boire",
+     "Perimeter is the distance around the edge of a shape.": "Le périmètre est la longueur du contour d'une figure.",
+     "Division undoes times.": "La division défait la multiplication.",
+     "young fish, clean water, harvest": "alevins, eau propre, récolte",
+     "Tell fiction from non-fiction.": "Distinguez la fiction des documentaires.",
+     "stitch": "un point (de couture)",
+     "To multiply, times the tops and times the bottoms.": "Pour multiplier, multipliez les numérateurs entre eux et les dénominateurs entre eux.",
+     "A whole note is 4 beats.": "Une ronde vaut 4 temps.",
+     "evergreen": "à feuillage persistant",
+     "Ask if they are okay and stay with them.": "Lui demander si ça va et rester avec lui.",
+     "Simultaneous equations": "Systèmes d'équations",
+     "screening": "le dégrillage",
+     "spreadsheet": "un tableur",
+     "Why does it not grow?": "Pourquoi ne pousse-t-elle pas ?",
+     "It spreads the building's weight into the ground.": "Elles répartissent le poids du bâtiment dans le sol.",
+     "up": "le haut",
+     "A skill that most children reach by a certain age is called a developmental what?": "Comment s'appelle une compétence que la plupart des enfants acquièrent à un certain âge ?",
+     "Ask an older relative about one home remedy they knew.": "Demandez à un parent âgé de vous parler d'un remède de grand-mère qu'il connaissait.",
+     "Screen": "Dégriller",
+     "Some people leave out the n choose k factor.": "Certaines personnes oublient le facteur « k parmi n ».",
+     "Find the probability of equally likely outcomes.": "Calculez la probabilité d'issues équiprobables.",
+     "One loop of thread through fabric.": "Une boucle de fil passée dans le tissu.",
+     "pattern": "un patron",
+     "What is the probability they have the disease?": "Quelle est la probabilité qu'elle soit malade ?",
+     "Measure twice, pin the pieces, then sew with small, even stitches.": "Mesurez deux fois, épinglez les morceaux, puis cousez à petits points réguliers.",
+     "chunk": "un bloc",
+     "annual": "annuel (qui vit un an)",
+     "One is picked at random.": "On en tire une au hasard.",
+     "How many beats does a half note last in 4/4 time?": "Combien de temps dure une blanche dans une mesure à 4/4 ?",
+     "Style": "Coiffer",
+     "Cut off the extra strip.": "Coupez la bande en trop.",
+     "site": "le chantier",
+     "A tool used for turning nuts and bolts is a spanner.": "Un outil qui sert à tourner les écrous et les boulons est une clé (clé plate).",
+     "Crawl": "Ramper",
+     "formative": "formative (évaluation)",
+     "Be a good sport.": "Soyez fair-play.",
+     "At the vanishing point.": "Au point de fuite.",
+     "Prime Meridian:": "Méridien d'origine :",
+     "In 4/4 time, a whole note lasts _____ beats.": "Dans une mesure à 4/4, une ronde dure _____ temps.",
+     "Magnitude by Pythagoras; dot product zero means perpendicular.": "La norme se calcule avec Pythagore ; un produit scalaire nul signifie que les vecteurs sont orthogonaux.",
+     "KEY": "LÉGENDE",
+     "herb": "une herbe aromatique",
+     "staff": "portée",
+     "Listening skills": "Savoir écouter",
+     "Non-fiction is factual writing, and it can be exciting.": "Les documentaires présentent des faits réels, et ils peuvent être passionnants.",
+     "Differentiation": "Dérivation",
+     "screwdriver": "un tournevis",
+     "template": "le gabarit",
+     "Prime Meridian": "Méridien d'origine",
+     "Lens": "Objectif",
+     "Phishing is a trick, not a safe login.": "Le hameçonnage est une ruse, pas une connexion sécurisée.",
+     "Write a mass balance.": "Écrivez un bilan de matière.",
+     "Use the series for e to the x.": "Utilisez la série de e puissance x.",
+     "Store safely": "Ranger en sécurité",
+     "Point to each thing as you say its number.": "Montrez chaque objet du doigt en disant son nombre.",
+     "With a grown-up, sew a button onto a scrap of cloth.": "Avec un adulte, cousez un bouton sur une chute de tissu.",
+     "It counts the ways to arrange n different things in a row.": "Elle compte les façons de ranger n objets différents en ligne.",
+     "The hour hand is the shorter hand on a clock.": "L'aiguille des heures est la plus courte des aiguilles d'une horloge.",
+     "A function gives one output for each input.": "Une fonction donne une seule image pour chaque antécédent.",
+     "(simplest form)": "(forme irréductible)",
+     "Vital signs": "Les constantes vitales",
+     "When the long hand points to 12, it is exactly o'clock.": "Quand la grande aiguille pointe sur le 12, il est … heure(s) pile.",
+     "Long hand: minutes.": "Grande aiguille : les minutes.",
+     "thread": "le fil",
+     "Reflect": "Reformuler",
+     "Find a stationary distribution for two states.": "Trouvez une loi stationnaire pour deux états.",
+     "Gradient is rise over run.": "La pente, c'est la montée divisée par l'avancée.",
+     "Point to each dot.": "Montrez chaque point du doigt.",
+     "Count the beats of common notes.": "Comptez les temps des notes courantes.",
+     "In column methods, digits with the same place value are written in the same column.": "Dans les opérations posées, les chiffres de même rang sont écrits dans la même colonne.",
+     "Expected value": "L'espérance mathématique",
+     "Get help.": "Appelez les secours.",
+     "germinates": "germe",
+     "What is its area?": "Quelle est son aire ?",
+     "Basic first aid": "Les gestes de premiers secours",
+     "A file smooths surfaces.": "Une lime rend les surfaces lisses.",
+     "Antiderivative x².": "Primitive de x².",
+     "brittle": "cassant",
+     "spanner": "une clé plate",
+     "The circumference is the distance around a circle.": "Le périmètre d'un cercle est la longueur du tour du cercle.",
+     "Seedling": "Le jeune plant",
+     "conductor": "un conducteur",
+     "tidy": "rangé",
+     "Keep stitches even so the fabric lies flat.": "Faites des points réguliers pour que le tissu reste bien à plat.",
+     "the Prime Meridian": "le méridien d'origine",
+     "Fins are for swimming and steering.": "Les nageoires servent à nager et à se diriger.",
+     "In 4/4 time, a whole note lasts four beats, a half note two beats and a quarter note one beat.": "Dans une mesure à 4/4, une ronde dure quatre temps, une blanche deux temps et une noire un temps.",
+     "A hand tool with a heavy head, used for driving nails, is a _____.": "Un outil à main à tête lourde, qui sert à enfoncer des clous, est un _____.",
+     "Angles on a straight line add up to 180°.": "La somme des angles sur une droite est de 180°.",
+     "A plan for what will be taught in one lesson is a lesson plan.": "Le plan de ce qui sera enseigné pendant une leçon s'appelle une fiche de préparation.",
+     "milestone": "une étape clé",
+     "Independence": "Autonomie",
+     "Some people pull stitches too tight.": "Certaines personnes serrent trop leurs points.",
+     "Wrong size of spanner": "Clé de mauvaise taille"
+    }
+   },
+   "later_audits": [
+    {
+     "seed": 643,
+     "date": "2026-12-15",
+     "kind": "mini audit of the last fixes (lesson + interface) with decoys",
+     "n": 161,
+     "per_route": {
+      "ui-changed": {
+       "ok": 88,
+       "minor": 1
+      },
+      "lesson-gated-new": {
+       "ok": 9,
+       "minor": 1
+      },
+      "decoy-lesson": {
+       "ok": 10
+      },
+      "decoy-ui": {
+       "ok": 10
+      },
+      "lesson-changed": {
+       "ok": 29,
+       "serious": 1
+      },
+      "ui-held": {
+       "ok": 11,
+       "minor": 1
+      }
+     },
+     "serious": 1,
+     "pass": false,
+     "grader_kind": "ai",
+     "files": {
+      "fra-seed643-blind.json": "bb1efd8a97f38061ff44005c4966b93111fb9e83e62b4179ec214f162f207ac8",
+      "fra-seed643-grades.json": "83c8bf2c49d88acc2ebf889f54425039cad33e6b5be265d6c35834798dea6d67",
+      "fra-seed643-mini-key.json": "d134ed5c25d2c8f0f129f37b7428023dccfe272556273802740f975544291882"
+     }
+    },
+    {
+     "seed": 644,
+     "date": "2026-12-15",
+     "kind": "mini audit of the last fixes (lesson + interface) with decoys",
+     "n": 162,
+     "per_route": {
+      "ui-changed": {
+       "ok": 90
+      },
+      "lesson-changed": {
+       "ok": 30,
+       "minor": 1
+      },
+      "decoy-ui": {
+       "ok": 10
+      },
+      "decoy-lesson": {
+       "ok": 10
+      },
+      "ui-held": {
+       "ok": 12
+      },
+      "lesson-gated-new": {
+       "ok": 8,
+       "minor": 1
+      }
+     },
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "fra-seed644-blind.json": "95f1d82a756d2fec51fb0ed599628d81c54176b9193628dc1e726bf89d9a5458",
+      "fra-seed644-grades.json": "ed1bbb94d606b9b30cb78c96ef22a6f28615dd04e286ad79aa28288aeaeb6844",
+      "fra-seed644-mini-key.json": "70baeddcf82ecaf12a03a2d5926a91e3b9bd1535529d7191011e7a9e0b3fad1d"
+     },
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "Careful, sharp folds make neat crafts.": "Des plis soigneux et bien marqués donnent des réalisations bien finies.",
+       "Use the series for e to the x.": "Utilisez le développement en série de e puissance x.",
+       "A nut is rounded off because the spanner was too big.": "Les angles d'un écrou sont arrondis parce que la clé était trop grande.",
+       "The teen numbers are ten and some more.": "Les nombres de onze à dix-neuf sont formés d'une dizaine et de quelques unités.",
+       "Store safely": "Ranger en lieu sûr",
+       "Eliminate one unknown, solve, then substitute back.": "Éliminez une inconnue, résolvez, puis reportez la valeur trouvée dans l'autre équation.",
+       "Point to each thing as you say its number.": "Montrez chaque objet du doigt en disant le nombre correspondant.",
+       "Ask if they are okay and stay with them.": "Demandez-lui si ça va et restez avec lui.",
+       "Division undoes times.": "La division est l'opération inverse de la multiplication."
+      }
+     }
+    },
+    {
+     "seed": 765,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 47,
+     "per_route": {
+      "sense": {
+       "ok": 26,
+       "minor": 6,
+       "serious": 1
+      },
+      "fix": {
+       "ok": 4
+      },
+      "decoy": {
+       "ok": 10
+      }
+     },
+     "serious": 1,
+     "pass": false,
+     "grader_kind": "ai",
+     "files": {
+      "fra-seed765-blind.json": "971458fc1f065fda561e4fdee395a9119f574748c0f741c6abc387321ca72534",
+      "fra-seed765-grades.json": "2447a1eac7821bf6b81dff31e0f360a924389581a0aaef37d179d9ade234e7a2",
+      "fra-seed765-sense-key.json": "be7bdbcf2571c377e56c2878214a1d6e9b12aa3007be1cde88ae6a780eda3f11"
+     }
+    },
+    {
+     "seed": 782,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 48,
+     "per_route": {
+      "sense": {
+       "ok": 28,
+       "minor": 2,
+       "serious": 2
+      },
+      "decoy": {
+       "ok": 8,
+       "serious": 1,
+       "minor": 1
+      },
+      "fix": {
+       "ok": 4,
+       "minor": 2
+      }
+     },
+     "serious": 3,
+     "pass": false,
+     "grader_kind": "ai",
+     "files": {
+      "fra-seed782-blind.json": "57dc21d3a80c5c3449e86ca990fd6bea4d6d05a1ea5dd741936fd23353ef05ba",
+      "fra-seed782-grades.json": "dd7f41ea6ed6ab1c7d7da8c52bf610a45214d502c55192f9dc1fe96d0af85e8a",
+      "fra-seed782-sense-key.json": "3497f1428208c75eb4080cecd9694c012c3de431015886319d36259805ebc10f"
+     }
+    },
+    {
+     "seed": 785,
+     "date": "2026-12-17",
+     "kind": "sense mini audit: course-dependent word cards (concrete, plan, feed, consumer, subject, harvest) with decoys",
+     "n": 50,
+     "per_route": {
+      "sense": {
+       "ok": 29,
+       "minor": 3
+      },
+      "decoy": {
+       "ok": 10
+      },
+      "fix": {
+       "ok": 6,
+       "minor": 2
+      }
+     },
+     "serious": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "fra-seed785-blind.json": "d85d3fcbf7cc5a3906f1f1f1b7caf98bca72335584100d3cd4f6099d6aff0e08",
+      "fra-seed785-grades.json": "182506a4d9602a7fcf777674d3082ab635646fee0271890e8208a54c6c4af5cb",
+      "fra-seed785-sense-key.json": "d5b36ba279970acc457b1cd0108269e4e12881de1d080dc4f5b658ef2f4c1702"
+     }
+    },
+    {
+     "seed": 785,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "harvest",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "harvest": "récolter"
+      }
+     }
+    },
+    {
+     "seed": 785,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "To gather ripe crops.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "To gather ripe crops.": "Ramasser les cultures mûres."
+      }
+     }
+    },
+    {
+     "seed": 785,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "To collect the grown fish.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "To collect the grown fish.": "Sortir de l'eau les poissons qui ont grandi."
+      }
+     }
+    },
+    {
+     "seed": 785,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "plan@teaching",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "plan": "le plan"
+      }
+     }
+    },
+    {
+     "seed": 785,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "A plan for what will be taught in one lesson is called a lesson what?",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "A plan for what will be taught in one lesson is called a lesson what?": "Le document qui décrit ce qui sera enseigné pendant une leçon s'appelle un « … de cours ». Quel mot manque ?"
+      }
+     }
+    },
+    {
+     "seed": 785,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "plan@engineering",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "plan": "le plan"
+      }
+     }
+    },
+    {
+     "seed": 785,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "concrete@teaching",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "concrete": "le concret"
+      }
+     }
+    },
+    {
+     "seed": 785,
+     "pass": true,
+     "kind": "released pool of one course text graded in this audit",
+     "card": "A plan for what will be taught in one lesson is a lesson plan.",
+     "released_pool": {
+      "note": "exact text graded with no serious finding",
+      "sentences": {
+       "A plan for what will be taught in one lesson is a lesson plan.": "Le document qui décrit ce qui sera enseigné pendant une leçon s'appelle le plan de cours."
+      }
+     }
+    }
+   ]
+  },
+  "reviewed-confirmed": {
+   "n": 30,
+   "ok": 29,
+   "minor": 1,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "code-built": {
+   "n": 30,
+   "ok": 28,
+   "minor": 2,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "frame": {
+   "n": 30,
+   "ok": 28,
+   "minor": 2,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "reviewed-rewrite": {
+   "n": 30,
+   "ok": 28,
+   "minor": 2,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  }
+ }
+}

@@ -1,0 +1,2359 @@
+{
+ "grader_kind": "ai",
+ "grader": "independent AI grader (Claude subagent), blind to route, method and earlier text",
+ "rule": "serious = changes meaning, wrong term (multi-meaning words judged by UI context; subject names as the field; two English words must not collapse into one Russian word), changes/drops/adds a number, {placeholder}, symbol or emoji, or ungrammatical enough to mislead. minor = meaning correct but unnatural/awkward wording, small spelling/inflection slip, or less common synonym. ok = correct and natural. House conventions (ASCII digits, formal вы, infinitive buttons, plural-safe counts like 'Уроков: {0}', сдал(а), «» around section names, Latin product/licence/standard/file names, incomplete fragments) are not errors; deviation is at most minor.",
+ "grades": [
+  {
+   "id": "ru0003",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0007",
+   "grade": "minor",
+   "reason": "'прочитаю это вам' slightly awkward",
+   "suggested": "Привет, {0}! Давайте вместе выучим «{1}». Нажмите 🔊, и я прочитаю вам."
+  },
+  {
+   "id": "ru0011",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0015",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0019",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0023",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0027",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0031",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0035",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0039",
+   "grade": "minor",
+   "reason": "adds 'обычаи' (legal set phrase), slightly expands source",
+   "suggested": "Право войны и гуманитарное право"
+  },
+  {
+   "id": "ru0043",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0047",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0051",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0055",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0059",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0063",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0067",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0071",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0075",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0079",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0083",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0087",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0091",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0095",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0099",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0103",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0107",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0111",
+   "grade": "minor",
+   "reason": "collapses with 'Occupational health and safety' (Охрана труда)",
+   "suggested": "Безопасность на рабочем месте"
+  },
+  {
+   "id": "ru0115",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0119",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0123",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0127",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0131",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0135",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0139",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0143",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0147",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0151",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0155",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0159",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0163",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0167",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0171",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0175",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0179",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0183",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0187",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0191",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0195",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0199",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0203",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0207",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0211",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0215",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0219",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0223",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0227",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0231",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0235",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0239",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0243",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0247",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0251",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0255",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0259",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0263",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0267",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0271",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0275",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0279",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0283",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0287",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0291",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0295",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0299",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0303",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0307",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0311",
+   "grade": "minor",
+   "reason": "for young children 'стишки/песенки' more natural",
+   "suggested": "Стишки и песенки"
+  },
+  {
+   "id": "ru0315",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0319",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0323",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0327",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0331",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0335",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0339",
+   "grade": "minor",
+   "reason": "'tutor' more precisely 'репетитор/наставник'",
+   "suggested": "🤖 ИИ-репетитор на устройстве (необязательно)"
+  },
+  {
+   "id": "ru0343",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0347",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0351",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0355",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0359",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0363",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0367",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0371",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0375",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0379",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0383",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0387",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0391",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0395",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0399",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0403",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0407",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0411",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0415",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0419",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0423",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0427",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0431",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0435",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0439",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0443",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0447",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0451",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0455",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0459",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0463",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0467",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0471",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0475",
+   "grade": "minor",
+   "reason": "Russian uses decimal comma",
+   "suggested": "Земля (9,81 м/с²)"
+  },
+  {
+   "id": "ru0479",
+   "grade": "minor",
+   "reason": "drops 'services'",
+   "suggested": "Службы гигиены и охраны труда"
+  },
+  {
+   "id": "ru0483",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0487",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0491",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0495",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0499",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0503",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0507",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0511",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0515",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0519",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0523",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0527",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0531",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0535",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0539",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0543",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0547",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0551",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0555",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0559",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0563",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0567",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0571",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0575",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0579",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0583",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0587",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0591",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0595",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0599",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0603",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0607",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0611",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0615",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0619",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0623",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0627",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0631",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0635",
+   "grade": "minor",
+   "reason": "ambiguous: if it means language of instruction, 'Язык обучения'",
+   "suggested": "Язык обучения"
+  },
+  {
+   "id": "ru0639",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0643",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0647",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0651",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0655",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0659",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0663",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0667",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0671",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0675",
+   "grade": "minor",
+   "reason": "'Краткий цикл' is the usual ISCED wording",
+   "suggested": "Краткий цикл высшего образования"
+  },
+  {
+   "id": "ru0679",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0683",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0687",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0691",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0695",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0699",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0703",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0707",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0711",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0715",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0719",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0723",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0727",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0731",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0735",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0739",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0743",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0747",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0751",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0755",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0759",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0763",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0767",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0771",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0775",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0779",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0783",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0787",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0791",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0795",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0799",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0803",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0807",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0811",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0815",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0819",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0823",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0827",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0831",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0835",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0839",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0843",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0847",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0851",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0855",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0859",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0863",
+   "grade": "minor",
+   "reason": "'Теплофизика' is the more usual term",
+   "suggested": "Теплофизика"
+  },
+  {
+   "id": "ru0867",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0871",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0875",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0879",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0883",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0887",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0891",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0895",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0899",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0903",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0907",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0911",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0915",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0919",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0923",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0927",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0931",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0935",
+   "grade": "minor",
+   "reason": "'мой' redundant in Russian",
+   "suggested": "🎓 Получить сертификат"
+  },
+  {
+   "id": "ru0939",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0943",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0947",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0951",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0955",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0959",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0963",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0967",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0971",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0975",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0979",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0983",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0987",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0991",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0995",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru0999",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1003",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1007",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1011",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1015",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1019",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1023",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1027",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1031",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1035",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1039",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1043",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1047",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1051",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1055",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1059",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1063",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1067",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1071",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1075",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1079",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1083",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1087",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1091",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1095",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1099",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1103",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1107",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1111",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1115",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1119",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1123",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1127",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1131",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1135",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1139",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1143",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1147",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1151",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1155",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1159",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1163",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1167",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1171",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1175",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1179",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1183",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1187",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1191",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1195",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1199",
+   "grade": "minor",
+   "reason": "'AI tutor' more precisely 'ИИ-репетитор'",
+   "suggested": ""
+  },
+  {
+   "id": "ru1203",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1207",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1211",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1215",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1219",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1223",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1227",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1231",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1235",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1239",
+   "grade": "minor",
+   "reason": "'идентичности' awkward here",
+   "suggested": "недопущение кого-либо к обучению из-за оплаты, личности, пола, религии, касты, национальности, языка или политических взглядов."
+  },
+  {
+   "id": "ru1243",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1247",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1251",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1255",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1259",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1263",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1267",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1271",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1275",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1279",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1283",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1287",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1291",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1295",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1299",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1303",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1307",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1311",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1315",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1319",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1323",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1327",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1331",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1335",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1339",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1343",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1347",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1351",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1355",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1359",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1363",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1367",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1371",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1375",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1379",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1383",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1387",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1391",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1395",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1399",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1403",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1407",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1411",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1415",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1419",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1423",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1427",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1431",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1435",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1439",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1443",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1447",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1451",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1455",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1459",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1463",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1467",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1471",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1475",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1479",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1483",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1487",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1491",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1495",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1499",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1503",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1507",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1511",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1515",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1519",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1523",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1527",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1531",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1535",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1539",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1543",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1547",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1551",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1555",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1559",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1563",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  },
+  {
+   "id": "ru1567",
+   "grade": "ok",
+   "reason": "correct and natural",
+   "suggested": ""
+  }
+ ]
+}

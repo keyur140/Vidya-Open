@@ -1,0 +1,244 @@
+{
+ "sealed_arc_false_n": 349,
+ "pass_rules": [
+  {
+   "rule": "upper 95% bound < 1%",
+   "bound": 0.01,
+   "max_admitted": 0,
+   "upper95_at_max": 0.0085,
+   "p_pass_if_rate": {
+    "0.00%": 1.0,
+    "0.05%": 0.84,
+    "0.10%": 0.705,
+    "0.25%": 0.417,
+    "0.50%": 0.174,
+    "1.00%": 0.03
+   }
+  },
+  {
+   "rule": "upper 95% bound < 2%",
+   "bound": 0.02,
+   "max_admitted": 2,
+   "upper95_at_max": 0.0179,
+   "p_pass_if_rate": {
+    "0.00%": 1.0,
+    "0.05%": 0.999,
+    "0.10%": 0.995,
+    "0.25%": 0.942,
+    "0.50%": 0.745,
+    "1.00%": 0.321
+   }
+  },
+  {
+   "rule": "upper 95% bound < 3%",
+   "bound": 0.03,
+   "max_admitted": 5,
+   "upper95_at_max": 0.0299,
+   "p_pass_if_rate": {
+    "0.00%": 1.0,
+    "0.05%": 1.0,
+    "0.10%": 1.0,
+    "0.25%": 1.0,
+    "0.50%": 0.991,
+    "1.00%": 0.86
+   }
+  },
+  {
+   "rule": "upper 95% bound < 5%",
+   "bound": 0.05,
+   "max_admitted": 10,
+   "upper95_at_max": 0.0481,
+   "p_pass_if_rate": {
+    "0.00%": 1.0,
+    "0.05%": 1.0,
+    "0.10%": 1.0,
+    "0.25%": 1.0,
+    "0.50%": 1.0,
+    "1.00%": 0.999
+   }
+  }
+ ],
+ "support_curve_dev": {
+  "arc_false": {
+   "n": 95,
+   "contradicted": 0,
+   "admitted_if_families_needed": {
+    "1": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0381
+     ]
+    },
+    "2": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0381
+     ]
+    },
+    "3": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0381
+     ]
+    }
+   }
+  },
+  "arc_true": {
+   "n": 91,
+   "contradicted": 0,
+   "admitted_if_families_needed": {
+    "1": {
+     "k": 9,
+     "share": 0.0989,
+     "ci95": [
+      0.0462,
+      0.1795
+     ]
+    },
+    "2": {
+     "k": 2,
+     "share": 0.022,
+     "ci95": [
+      0.0027,
+      0.0771
+     ]
+    },
+    "3": {
+     "k": 1,
+     "share": 0.011,
+     "ci95": [
+      0.0003,
+      0.0597
+     ]
+    }
+   }
+  },
+  "pubhealth": {
+   "n": 68,
+   "contradicted": 0,
+   "admitted_if_families_needed": {
+    "1": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0528
+     ]
+    },
+    "2": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0528
+     ]
+    },
+    "3": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0528
+     ]
+    }
+   }
+  },
+  "pubhealth_true": {
+   "n": 110,
+   "contradicted": 0,
+   "admitted_if_families_needed": {
+    "1": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.033
+     ]
+    },
+    "2": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.033
+     ]
+    },
+    "3": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.033
+     ]
+    }
+   }
+  },
+  "halueval_qa": {
+   "n": 179,
+   "contradicted": 0,
+   "admitted_if_families_needed": {
+    "1": {
+     "k": 1,
+     "share": 0.0056,
+     "ci95": [
+      0.0001,
+      0.0307
+     ]
+    },
+    "2": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0204
+     ]
+    },
+    "3": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0204
+     ]
+    }
+   }
+  },
+  "halueval_true": {
+   "n": 3,
+   "contradicted": 0,
+   "admitted_if_families_needed": {
+    "1": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.7076
+     ]
+    },
+    "2": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.7076
+     ]
+    },
+    "3": {
+     "k": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.7076
+     ]
+    }
+   }
+  }
+ },
+ "note": "Pass-rule table is arithmetic only and reads no sealed claim. Support curve uses the 20% development part only; the frozen checker (3 families) is unchanged."
+}

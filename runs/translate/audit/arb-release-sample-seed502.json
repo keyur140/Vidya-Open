@@ -1,0 +1,927 @@
+{
+ "language": "arb",
+ "seed": 502,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 4079,
+  "code-built": 319,
+  "reviewed-rewrite-gated": 538,
+  "reviewed-confirmed": 388,
+  "frame": 935
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Start at 8 and count on 1.",
+    "tr": "ابدأ من 8 وعُدّ 1 إلى الأمام.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Solve x² − 7x + 12 = 0.",
+    "tr": "حل x² − 7x + 12 = 0.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(-7303 − 7304i).",
+    "tr": "أوجد الجزء التخيلي من (-7301 − 7302i)(-7303 − 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Solve 7301x − 7302 = -7303. x = ?",
+    "tr": "حل 7301x − 7302 = -7303. x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Start at 10 and count back 10.",
+    "tr": "ابدأ من 10 وعُدّ 10 إلى الخلف.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "A rectangle is 7301 cm long and 7302 cm wide.",
+    "tr": "مستطيل طوله 7301 سم وعرضه 7302 سم.",
+    "check": null,
+    "pattern": "rect"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − 7304y = 7305.",
+    "tr": "حل: 7301x + 7302y = 7303 وx − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Start at 8 and count on 2.",
+    "tr": "ابدأ من 8 وعُدّ 2 إلى الأمام.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find f(g(-7303)).",
+    "tr": "أوجد f(g(-7303)).",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "أوجد تباين المجتمع لـ 7301, 7302, 7303, 7304, 7305.",
+    "check": null,
+    "pattern": "popvar"
+   },
+   {
+    "en": "How many metres are in 7301 km?",
+    "tr": "كم مترًا في 7301 كم؟",
+    "check": null,
+    "pattern": "m_in_km"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+    "tr": "أوجد أكبر قيمة ذاتية للمصفوفة [[7301, 7302], [-7303, 7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the HCF of 7301 and 7302.",
+    "tr": "أوجد القاسم المشترك الأكبر للعددين 7301 و7302.",
+    "check": null,
+    "pattern": "hcf"
+   },
+   {
+    "en": "How many millilitres are in 7301 litres?",
+    "tr": "كم مليلترًا في 7301 لتر؟",
+    "check": null,
+    "pattern": "ml_in_l"
+   },
+   {
+    "en": "Which number times 11 is 77?",
+    "tr": "ما العدد الذي إذا ضُرب في 11 كان الناتج 77؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304.",
+    "tr": "أوجد الوسط الحسابي لـ 7301, 7302, 7303, 7304.",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "Which number times 7 is 21?",
+    "tr": "ما العدد الذي إذا ضُرب في 7 كان الناتج 21؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Counting to 20",
+    "tr": "العد حتى 20",
+    "check": null,
+    "pattern": "counting_to"
+   },
+   {
+    "en": "A disease affects 7301/7302 of people.",
+    "tr": "يصيب مرض ما 7301/7302 من الناس.",
+    "check": null,
+    "pattern": "disease"
+   },
+   {
+    "en": "Find 7301x + 7302 when x = 7303.",
+    "tr": "أوجد 7301x + 7302 عندما x = 7303.",
+    "check": null,
+    "pattern": "find_when"
+   },
+   {
+    "en": "Find n.",
+    "tr": "أوجد n.",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Write 7301/7302 as a decimal.",
+    "tr": "اكتب 7301/7302 في صورة عدد عشري.",
+    "check": null,
+    "pattern": "as_decimal"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(7303 − 7304i).",
+    "tr": "أوجد الجزء التخيلي من (-7301 − 7302i)(7303 − 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "What is 7301% of 7302?",
+    "tr": "كم يساوي 7301% من 7302؟",
+    "check": null,
+    "pattern": "percent_of"
+   },
+   {
+    "en": "8 + 5 = 13: write 3, carry 1.",
+    "tr": "8 + 5 = 13: اكتب 3 واحمل 1.",
+    "check": null,
+    "pattern": "carry"
+   },
+   {
+    "en": "Which number times 8 is 80?",
+    "tr": "ما العدد الذي إذا ضُرب في 8 كان الناتج 80؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "A triangle has angles 7301° and 7302°.",
+    "tr": "زاويتا مثلث هما 7301° و7302°.",
+    "check": null,
+    "pattern": "tri_angles"
+   },
+   {
+    "en": "Start at 3 and count back 2.",
+    "tr": "ابدأ من 3 وعُدّ 2 إلى الخلف.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find term number 7301 of the sequence 7302, -7303, -7304, -7305, …",
+    "tr": "أوجد الحد رقم 7301 من المتتالية 7302, -7303, -7304, -7305, …",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+    "tr": "أوجد الوسيط لـ 7301, 7302, 7303, 7304, 7305, 7306.",
+    "check": null,
+    "pattern": "median"
+   }
+  ],
+  "frame": [
+   {
+    "en": "Fill the gap: Proteins help the body grow and _____ itself.",
+    "tr": "املأ الفراغ: البروتينات تساعد الجسم على النمو و_____ نفسه.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “feedback” mean?",
+    "tr": "ما معنى “التغذية الراجعة”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “clinical trial”.",
+    "tr": "هذا هو معنى “التجربة السريرية”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A formal agreement between countries is a _____.",
+    "tr": "املأ الفراغ: الاتفاق الرسمي بين الدول هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Breaks easily without bending.”",
+    "tr": "أي كلمة تعني: “ينكسر بسهولة دون أن ينثني.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The line at 0 degrees longitude is the _____.",
+    "tr": "املأ الفراغ: الخط عند خط الطول 0 درجة هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A skill that most children reach by a certain age is a developmental _____.",
+    "tr": "املأ الفراغ: المهارة التي يبلغها معظم الأطفال في سن معيّنة هي _____ نمائي.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The material entering a process.”",
+    "tr": "أي كلمة تعني: “المادة التي تدخل في عملية.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Money you spend.”",
+    "tr": "أي كلمة تعني: “المال الذي تنفقه.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The branch of government that interprets laws is the _____.",
+    "tr": "املأ الفراغ: فرع الحكم الذي يفسّر القوانين هو السلطة _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “heart” mean?",
+    "tr": "ما معنى “القلب”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Money you receive.”",
+    "tr": "أي كلمة تعني: “مال تحصل عليه.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “election”.",
+    "tr": "هذا هو معنى “الانتخاب”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hieroglyphs” mean?",
+    "tr": "ما معنى “الهيروغليفية”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “prescription” mean?",
+    "tr": "ما معنى “وصفة طبية”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To take hold of something moving.”",
+    "tr": "أي كلمة تعني: “أن تمسك شيئًا متحركًا.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: In 4/4 time, a whole note lasts _____ beats.",
+    "tr": "املأ الفراغ: في الميزان 4/4، تدوم النوتة الكاملة _____ نبضات.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “concrete”.",
+    "tr": "هذا هو معنى “الخرسانة”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “seat belt”.",
+    "tr": "هذا هو معنى “حزام الأمان”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Information coming out of a computer.”",
+    "tr": "أي كلمة تعني: “معلومات تخرج من الحاسوب.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “steam engine” mean?",
+    "tr": "ما معنى “المحرك البخاري”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “element” mean?",
+    "tr": "ما معنى “عنصر”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Something used to treat an illness.”",
+    "tr": "أي كلمة تعني: “شيء يُستخدم لعلاج مرض.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “language” mean?",
+    "tr": "ما معنى “اللغة”؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Molten rock below the Earth's surface is called _____.",
+    "tr": "املأ الفراغ: الصخور المنصهرة تحت سطح الأرض تسمى _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “X-ray”.",
+    "tr": "هذا هو معنى “الأشعة السينية”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A device that forwards data between computer networks is a _____.",
+    "tr": "املأ الفراغ: الجهاز الذي ينقل البيانات بين شبكات الحاسوب هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: When water is heated and turns into a gas, the process is called _____.",
+    "tr": "املأ الفراغ: عندما يُسخَّن الماء ويتحول إلى غاز، تسمى العملية _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “fuel”.",
+    "tr": "هذا هو معنى “الوقود”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “product”.",
+    "tr": "هذا هو معنى “المنتج”.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "Europe",
+    "tr": "أوروبا",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Is this unusual?",
+    "tr": "هل هذا غير عادي؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "root",
+    "tr": "الجذر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person who designs buildings is called what?",
+    "tr": "ما اسم الشخص الذي يصمم المباني؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "breakfast",
+    "tr": "الإفطار",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "acceptance",
+    "tr": "القبول",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "One hundred years.",
+    "tr": "مائة سنة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "pilot",
+    "tr": "الطيار",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "crops",
+    "tr": "المحاصيل",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "formula",
+    "tr": "الصيغة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Design",
+    "tr": "التصميم",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Expenses",
+    "tr": "النفقات",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "William Shakespeare",
+    "tr": "ويليام شكسبير",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sewing basics",
+    "tr": "أساسيات الخياطة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Dissolved oxygen",
+    "tr": "الأكسجين المذاب",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a holiday",
+    "tr": "عطلة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A budget is a plan for money.",
+    "tr": "الميزانية هي خطة للمال.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "artery",
+    "tr": "الشريان",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "needle",
+    "tr": "الإبرة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Business and office skills",
+    "tr": "مهارات العمل والمكتب",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Selling goods directly to the public is called retail.",
+    "tr": "بيع السلع مباشرة للجمهور يسمى التجزئة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "supplier",
+    "tr": "المورد",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "lens",
+    "tr": "العدسة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person who buys goods or services is a _____.",
+    "tr": "الشخص الذي يشتري السلع أو الخدمات هو _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "X-ray",
+    "tr": "الأشعة السينية",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a variable",
+    "tr": "متغير",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "recovery",
+    "tr": "التعافي",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "plaster",
+    "tr": "الجبس",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In the morning.",
+    "tr": "في الصباح.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "When was the United Nations founded?",
+    "tr": "متى تأسست الأمم المتحدة؟",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "A prime number is a whole number greater than 1 whose only factors are 1 and itself.",
+    "tr": "العدد الأولي عدد صحيح أكبر من 1 ليس له عوامل إلا 1 والعدد نفسه.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think Gutenberg invented all printing.",
+    "tr": "بعض الناس يظنون أن غوتنبرغ اخترع الطباعة كلها.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Hair care basics",
+    "tr": "أساسيات العناية بالشعر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The study of what is morally right and wrong is called ethics.",
+    "tr": "دراسة الصواب والخطأ من الناحية الأخلاقية تسمى علم الأخلاق.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "rainfall",
+    "tr": "كمية الأمطار",
+    "check": "LaBSE 0.798 >= calibrated threshold 0.659",
+    "pattern": null
+   },
+   {
+    "en": "a 2 by 2 matrix",
+    "tr": "مصفوفة 2 في 2",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Not brushing lets plaque build up.",
+    "tr": "عدم تفريش الأسنان يجعل البلاك يتراكم.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "To share 40 in the ratio 2 : 3, add the parts (5), find one part (40 ÷ 5 = 8), then 2 × 8 = 16 and 3 × 8 = 24.",
+    "tr": "لتقسيم 40 بنسبة 2 : 3، اجمع الأجزاء (5)، وأوجد الجزء الواحد (40 ÷ 5 = 8)، ثم 2 × 8 = 16 و3 × 8 = 24.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "100 kg/h of feed enters a dryer and 30 kg/h of water leaves as vapour.",
+    "tr": "تدخل مجففًا 100 kg/h من مادة التغذية، ويخرج منه 30 kg/h من الماء على شكل بخار.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Open questions",
+    "tr": "الأسئلة المفتوحة",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Know when to wash hands.",
+    "tr": "اعرف متى تغسل يديك.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Opposite and adjacent depend on which angle you are using.",
+    "tr": "الضلعان المقابل والمجاور يعتمدان على الزاوية التي تستخدمها.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "architect",
+    "tr": "المهندس المعماري",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In a solid, particles vibrate in fixed places.",
+    "tr": "في المادة الصلبة تهتز الجسيمات في أماكن ثابتة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Keep it to one or two pages, put the newest items first, use clear headings, tell the truth and check spelling.",
+    "tr": "اجعلها في صفحة أو صفحتين، وضع الأحدث أولًا، واستخدم عناوين واضحة، وقل الحقيقة، وتحقّق من الإملاء.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sxy = 3, Sxx = 2.",
+    "tr": "Sxy = 3، Sxx = 2.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The ability to store and recall information is memory.",
+    "tr": "القدرة على تخزين المعلومات واسترجاعها هي الذاكرة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "the legislature",
+    "tr": "السلطة التشريعية",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The standard deviation is the square root of the variance.",
+    "tr": "الانحراف المعياري هو الجذر التربيعي للتباين.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A Markov chain moves between states with fixed probabilities that depend only on the current state.",
+    "tr": "تنتقل سلسلة ماركوف بين حالات باحتمالات ثابتة تعتمد فقط على الحالة الحالية.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A dentist treats teeth.",
+    "tr": "طبيب الأسنان يعالج الأسنان.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The expected value of a random variable is the sum of each value multiplied by its probability.",
+    "tr": "القيمة المتوقعة لمتغيّر عشوائي هي مجموع كل قيمة مضروبة في احتمالها.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Treating others' views with care.",
+    "tr": "التعامل مع آراء الآخرين بعناية.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The right tool, used safely.",
+    "tr": "الأداة المناسبة، مستخدمة بأمان.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Group A has 5, group B has 3",
+    "tr": "في المجموعة أ 5، وفي المجموعة ب 3",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Learning about different beliefs helps us respect one another.",
+    "tr": "التعرّف على المعتقدات المختلفة يساعدنا على احترام بعضنا بعضًا.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A person whose job is to put out fires is a firefighter.",
+    "tr": "الشخص الذي عمله إطفاء الحرائق هو رجل الإطفاء.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "7 apples",
+    "tr": "7 تفاحات",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Look in the subject section, or ask the librarian.",
+    "tr": "ابحث في قسم الموضوعات، أو اسأل أمين المكتبة.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Energy from sources that do not run out, such as sunlight and wind, is called renewable energy.",
+    "tr": "الطاقة المستمدة من مصادر لا تنفد، مثل ضوء الشمس والرياح، تسمى الطاقة المتجددة.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Hairdressers wash, cut and style hair.",
+    "tr": "يغسل مصففو الشعر الشعر ويقصّونه ويصففونه.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.452, bi 0.0113); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Photosynthesis happens in chloroplasts.",
+    "tr": "يحدث البناء الضوئي في البلاستيدات الخضراء.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.503, bi 0.0748); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A factor of a number divides it exactly.",
+    "tr": "عامل العدد يقسمه قسمة تامة.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.529, bi 0.0386); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "fee",
+    "tr": "رسم",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "gills",
+    "tr": "الخياشيم",
+    "check": "deterministic checks pass; round trip logged (chrF 0.061, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+    "tr": "أوجد الضرب القياسي للمتجهين (-7301, 7302, 7303) و(7304, 7305, 7306).",
+    "check": "deterministic checks pass; round trip logged (chrF 0.543, bi 0.1853); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Underground it is magma.",
+    "tr": "تحت الأرض تسمى صهارة.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.512, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "plaque",
+    "tr": "البلاك",
+    "check": "deterministic checks pass; round trip logged (chrF 0.099, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Water vapour cooling to form droplets is called condensation.",
+    "tr": "تبرّد بخار الماء وتكوّن القطيرات يسمى التكثف.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.599, bi 0.0083); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "An invoice is a bill.",
+    "tr": "الفاتورة مطالبة بالدفع.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.248, bi 0.5645); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "shoot",
+    "tr": "الساق النامية",
+    "check": "deterministic checks pass; round trip logged (chrF 0.081, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The hypotenuse is the longest side of a right-angled triangle.",
+    "tr": "الوتر هو أطول ضلع في المثلث القائم الزاوية.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.513, bi 0.014); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "amps",
+    "tr": "أمبير",
+    "check": "deterministic checks pass; round trip logged (chrF 0.178, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Test the endpoints separately.",
+    "tr": "افحص طرفي الفترة كلًّا على حدة.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.226, bi 0.095); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A pattern is a guide for cutting.",
+    "tr": "النموذج (الباترون) دليل للقص.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.478, bi 0.0037); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Hydrogen is not released as a gas by photosynthesis.",
+    "tr": "البناء الضوئي لا يطلق الهيدروجين غازًا.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.357, bi 0.4146); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Fold",
+    "tr": "اطوِ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.096, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A child stacks blocks and they fall.",
+    "tr": "يرصّ طفل المكعبات فوق بعضها فتسقط.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.414, bi 0.0009); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "raw",
+    "tr": "نيء",
+    "check": "deterministic checks pass; round trip logged (chrF 0.057, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Burning fuel pushes pistons, which turn a crankshaft.",
+    "tr": "احتراق الوقود يدفع المكابس، والمكابس تدير عمود المرفق.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.273, bi 0.0011); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Multiply: add indices.",
+    "tr": "عند الضرب: اجمع الأسس.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.133, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, 7302) and (-7303, 7304).",
+    "tr": "أوجد ميل الخط المار بالنقطتين (-7301, 7302) و(-7303, 7304).",
+    "check": "deterministic checks pass; round trip logged (chrF 0.528, bi 0.0362); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Use the concrete-pictorial-abstract approach.",
+    "tr": "استخدم منهج المحسوس-المصوَّر-المجرد.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.566, bi 0.2384); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Limits",
+    "tr": "النهايات",
+    "check": "deterministic checks pass; round trip logged (chrF 0.025, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Enzymes have a best temperature.",
+    "tr": "للإنزيمات درجة حرارة مثلى.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.505, bi 0.0456); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, -7303) and (-7304, 7305, 7306).",
+    "tr": "أوجد الضرب القياسي للمتجهين (-7301, -7302, -7303) و(-7304, 7305, 7306).",
+    "check": "deterministic checks pass; round trip logged (chrF 0.563, bi 0.3162); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "It supports everything above it.",
+    "tr": "يحمل كل ما فوقه.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.39, bi 0.0086); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Differentiate powers of x.",
+    "tr": "اشتق قوى x.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.538, bi 0.4998); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find them on a map.",
+    "tr": "جِدها على الخريطة.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.456, bi 0.0058); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Simplify and evaluate expressions.",
+    "tr": "بسّط العبارات واحسب قيمتها.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.195, bi 0.0002); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

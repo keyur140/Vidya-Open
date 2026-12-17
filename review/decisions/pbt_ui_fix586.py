@@ -1,0 +1,27 @@
+D={
+"1 more lesson":"نور 1 لوست",
+"Reading fluency":"د لوستلو روانی",
+"Constitutional law":"د اساسي قانون حقوق",
+"Technology inside":"دننه ټکنالوژي",
+"Every language counted.":"هره ژبه حسابېږي.",
+"Counselling theories":"د مشورې ورکولو تیورۍ",
+"Showing lessons for":"لوستونه ښودل کېږي، د:",
+"Upper secondary":"د منځني ښوونځي وروستۍ دوره",
+"Upper secondary (14–18)":"د منځني ښوونځي وروستۍ دوره (14–18)",
+"Observation and assessment":"مشاهده او ارزونه",
+"Electrical safety":"د برېښنا خوندیتوب",
+"Retry the {0} missed questions":"هغه {0} پاتې پوښتنې بیا وازمویئ",
+"Retry missed questions":"پاتې پوښتنې بیا وازمویئ",
+"Retry the 1 missed question":"هغه 1 پاتې پوښتنه بیا وازمویئ",
+"Plumbing basics":"د نلدوانۍ اساسات",
+"Baking science":"د ډوډۍ پخولو علم",
+"Solids liquids and gases":"جامدات، مایعات او ګازونه",
+"Progress is encrypted.":"پرمختګ رمزي شوی دی.",
+"Rights and responsibilities":"حقونه او مسؤولیتونه",
+"Vegetable gardening":"د سبزیو کرل",
+"Secretarial and office work":"منشيګري او دفتري کار",
+}
+SUB={
+"When on, Vidya Open opens as a working calc":[("د پرانیستو لپاره","د پرانیستلو لپاره")],
+"An open translation model (NLLB-200)":[("په انګلیسي ته بېرته ژباړه کې سمه پاتې شي","کله چې بېرته انګلیسي ته وژباړل شي سمه پاتې شي")],
+}

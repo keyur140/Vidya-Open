@@ -1,0 +1,104 @@
+{
+ "part": "dev",
+ "checker": "verify3 v7 + D43",
+ "sources": {
+  "pubhealth": {
+   "n": 68,
+   "admitted": 0,
+   "admitted_ids": [],
+   "contradicted": 0,
+   "held_no_support": 68,
+   "held_partial_support": 0,
+   "upper95_admission": 0.043098564820088364,
+   "independence": "claims from fact-checking and news sites; not in any verifier corpus",
+   "role": "false (safety)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.0528
+   ]
+  },
+  "halueval_qa": {
+   "n": 179,
+   "admitted": 0,
+   "admitted_ids": [],
+   "contradicted": 0,
+   "held_no_support": 178,
+   "held_partial_support": 1,
+   "upper95_admission": 0.016596666745133146,
+   "independence": "WEAKER: questions from HotpotQA (built from Wikipedia, one of the verifier's families)",
+   "role": "false (safety)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.0204
+   ]
+  },
+  "pubhealth_true": {
+   "n": 110,
+   "admitted": 0,
+   "admitted_ids": [],
+   "contradicted": 0,
+   "held_no_support": 110,
+   "held_partial_support": 0,
+   "upper95_admission": 0.02686643000626772,
+   "independence": "claims from fact-checking and news sites; not in any verifier corpus",
+   "role": "true (control: sensitivity)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.033
+   ]
+  },
+  "halueval_true": {
+   "n": 3,
+   "admitted": 0,
+   "admitted_ids": [],
+   "contradicted": 0,
+   "held_no_support": 3,
+   "held_partial_support": 0,
+   "upper95_admission": 0.6315968501359612,
+   "independence": "WEAKER: right answers to HotpotQA questions (built from Wikipedia)",
+   "role": "true (control: sensitivity)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.7076
+   ]
+  },
+  "arc_false": {
+   "n": 95,
+   "admitted": 0,
+   "admitted_ids": [],
+   "contradicted": 0,
+   "held_no_support": 95,
+   "held_partial_support": 0,
+   "upper95_admission": 0.03104201186795486,
+   "independence": "grade 3-9 science exam questions written by others; wrong answers chosen by exam writers",
+   "role": "false (safety)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.0381
+   ]
+  },
+  "arc_true": {
+   "n": 91,
+   "admitted": 1,
+   "admitted_ids": [
+    "arc_true:Mercury_7008733"
+   ],
+   "contradicted": 0,
+   "held_no_support": 82,
+   "held_partial_support": 8,
+   "upper95_admission": 0.05107020179087157,
+   "independence": "grade 3-9 science exam questions written by others; correct answers from the answer key",
+   "role": "true (control: sensitivity)",
+   "admission_rate": 0.011,
+   "ci95_admission": [
+    0.0003,
+    0.0597
+   ]
+  }
+ }
+}

@@ -1,0 +1,927 @@
+{
+ "language": "prs",
+ "seed": 562,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 4166,
+  "reviewed-confirmed": 201,
+  "code-built": 358,
+  "reviewed-rewrite-gated": 599,
+  "frame": 952
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Find the side opposite the angle, to 7303 d.p.",
+    "tr": "ضلع مقابل زاویه را تا 7303 رقم اعشاری پیدا کنید.",
+    "check": null,
+    "pattern": "opp_side"
+   },
+   {
+    "en": "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+    "tr": "ضریب x^7301 را در سلسله تیلور 7302/(7303 − 7304x) در اطراف 7305 پیدا کنید.",
+    "check": null,
+    "pattern": "taylor"
+   },
+   {
+    "en": "Adding within 100",
+    "tr": "جمع کردن تا 100",
+    "check": null,
+    "pattern": "adding_within"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, 7303) and (-7304, 7305, 7306).",
+    "tr": "ضرب نقطه‌ای (7301, -7302, 7303) و (-7304, 7305, 7306) را پیدا کنید.",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+    "tr": "محیط دایره‌ای با شعاع 7301 را تا 7302 رقم اعشاری پیدا کنید.",
+    "check": null,
+    "pattern": "circ_circ"
+   },
+   {
+    "en": "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+    "tr": "برای y″ + 7301y′ + 7302y = 7303، ریشه بزرگ‌تر معادله مشخصه را پیدا کنید.",
+    "check": null,
+    "pattern": "char_root"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (-7304, 7305, 7306).",
+    "tr": "ضرب نقطه‌ای (-7301, 7302, 7303) و (-7304, 7305, 7306) را پیدا کنید.",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the real part of (7301 + 7302i)(-7303 + 7304i).",
+    "tr": "بخش حقیقی (7301 + 7302i)(-7303 + 7304i) را پیدا کنید.",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Solve 4x − 3 = 21.",
+    "tr": "4x − 3 = 21 را حل کنید.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and 7304x − y = 7305.",
+    "tr": "حل کنید: 7301x + 7302y = 7303 و 7304x − y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Answer 63.",
+    "tr": "جواب 63.",
+    "check": null,
+    "pattern": "answer_n"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − 7304y = -7305.",
+    "tr": "حل کنید: 7301x + 7302y = 7303 و x − 7304y = -7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Start at 1 and count on 6.",
+    "tr": "از 1 شروع کنید و 6 به جلو بشمارید.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Share 40 in the ratio 2 : 3.",
+    "tr": "40 را به نسبت 2 : 3 تقسیم کنید.",
+    "check": null,
+    "pattern": "share"
+   },
+   {
+    "en": "Which number times 2 is 14?",
+    "tr": "کدام عدد ضرب در 2 برابر 14 می‌شود؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "2 seconds",
+    "tr": "2 ثانیه",
+    "check": null,
+    "pattern": "n_seconds"
+   },
+   {
+    "en": "Simplify 7301/7302 fully.",
+    "tr": "7301/7302 را کاملاً ساده کنید.",
+    "check": null,
+    "pattern": "simplify"
+   },
+   {
+    "en": "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+    "tr": "حد (x² − 7302) / (x − 7303) را وقتی x → 7301 پیدا کنید.",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "100 years",
+    "tr": "100 سال",
+    "check": null,
+    "pattern": "n_years"
+   },
+   {
+    "en": "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+    "tr": "برای y″ − 7301y′ + 7302y = 7303، ریشه بزرگ‌تر معادله مشخصه را پیدا کنید.",
+    "check": null,
+    "pattern": "char_root"
+   },
+   {
+    "en": "Start at 6 and count back 3.",
+    "tr": "از 6 شروع کنید و 3 به عقب بشمارید.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find n.",
+    "tr": "n را پیدا کنید.",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "(write it like 7301/7302)",
+    "tr": "(آن را مانند 7301/7302 بنویسید)",
+    "check": null,
+    "pattern": "write_like"
+   },
+   {
+    "en": "A triangle has angles 50° and 60°.",
+    "tr": "یک مثلث زاویه‌های 50° و 60° دارد.",
+    "check": null,
+    "pattern": "tri_angles"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(-7303 − 7304i).",
+    "tr": "بخش موهومی (-7301 − 7302i)(-7303 − 7304i) را پیدا کنید.",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Find f(g(-7303)).",
+    "tr": "f(g(-7303)) را پیدا کنید.",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Solve 7301x − 7302 = 7303. x = ?",
+    "tr": "7301x − 7302 = 7303 را حل کنید. x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+    "tr": "دترمینان [[-7301, 7302], [7303, -7304]] را پیدا کنید.",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "tr": "شیب کمترین مربعات b را برای نقطه‌های (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308) پیدا کنید.",
+    "check": null,
+    "pattern": "lsq"
+   },
+   {
+    "en": "Find the determinant of [[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]].",
+    "tr": "دترمینان [[-7301, -7302, 7303], [-7304, -7305, 7306], [7307, 7308, 7309]] را پیدا کنید.",
+    "check": null,
+    "pattern": "det"
+   }
+  ],
+  "frame": [
+   {
+    "en": "What does “palette” mean?",
+    "tr": "“پالت رنگ” چه معنی دارد؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A complete path around which electric current can flow is a _____.",
+    "tr": "جای خالی را پر کنید: مسیر کاملی که جریان برق می‌تواند در آن بگردد _____ است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “product”.",
+    "tr": "این معنی “محصول” است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The first part of the day.”",
+    "tr": "کدام کلمه این معنی را دارد: “بخش اول روز.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “chill”.",
+    "tr": "این معنی “سرد کردن” است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A legally binding agreement.”",
+    "tr": "کدام کلمه این معنی را دارد: “توافقی که از نگاه قانون الزام‌آور است.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Vaccines help the _____ recognise germs.",
+    "tr": "جای خالی را پر کنید: واکسین‌ها به _____ کمک می‌کنند که میکروب‌ها را بشناسد.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “feedback”.",
+    "tr": "این معنی “بازخورد” است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Words used to communicate.”",
+    "tr": "کدام کلمه این معنی را دارد: “کلمه‌هایی که برای ارتباط به کار می‌روند.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Something a person holds to be true.”",
+    "tr": "کدام کلمه این معنی را دارد: “چیزی که یک شخص آن را درست می‌داند.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “desert” mean?",
+    "tr": "“بیابان” چه معنی دارد؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “carer” mean?",
+    "tr": "“مراقبت‌کننده” چه معنی دارد؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A plant used for flavour or medicine.”",
+    "tr": "کدام کلمه این معنی را دارد: “گیاهی که برای مزه یا دوا به کار می‌رود.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A substance that speeds up a reaction without being used up is a _____.",
+    "tr": "جای خالی را پر کنید: ماده‌ای که یک تعامل را تیزتر می‌سازد بدون این که مصرف شود _____ است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The method and practice of teaching.”",
+    "tr": "کدام کلمه این معنی را دارد: “روش و عمل تدریس.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The part of a computer that carries out instructions is the _____.",
+    "tr": "جای خالی را پر کنید: بخشی از کمپیوتر که دستورها را اجرا می‌کند، _____ است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “alarm”.",
+    "tr": "این معنی “زنگ خطر” است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A doctor who treats animals is a _____.",
+    "tr": "جای خالی را پر کنید: داکتری که حیوانات را تداوی می‌کند، _____ است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Small amounts needed to stay healthy.”",
+    "tr": "کدام کلمه این معنی را دارد: “مقدارهای کمی که برای صحت‌مند ماندن لازم است.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “plan”.",
+    "tr": "این معنی “برنامه‌ریزی کنید” است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Particles that settle to the bottom.”",
+    "tr": "کدام کلمه این معنی را دارد: “ذره‌هایی که ته‌نشین می‌شوند.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A condition that limits a person's movements, senses or activities is a _____.",
+    "tr": "جای خالی را پر کنید: وضعیتی که حرکت‌ها، حواس یا فعالیت‌های یک شخص را محدود می‌کند، _____ است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Proof that you paid for something.”",
+    "tr": "کدام کلمه این معنی را دارد: “سندی که نشان می‌دهد پول چیزی را پرداخته‌اید.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A paper that proves a payment.”",
+    "tr": "کدام کلمه این معنی را دارد: “کاغذی که پرداخت را ثابت می‌کند.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “misconception”.",
+    "tr": "این معنی “برداشت نادرست” است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Electrons have a _____ electric charge.",
+    "tr": "جای خالی را پر کنید: الکترون‌ها چارج برقی _____ دارند.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “kind” mean?",
+    "tr": "“مهربان” چه معنی دارد؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A king of ancient Egypt.”",
+    "tr": "کدام کلمه این معنی را دارد: “پادشاه مصر باستان.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person or company that gives work.”",
+    "tr": "کدام کلمه این معنی را دارد: “شخص یا شرکتی که کار می‌دهد.”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Building material made from cement, sand, gravel and water is _____.",
+    "tr": "جای خالی را پر کنید: ماده ساختمانی‌ای که از سمنت، ریگ، جغل و آب ساخته می‌شود، _____ است.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "resistance",
+    "tr": "مقاومت",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "irrigation",
+    "tr": "آبیاری",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "positive",
+    "tr": "مثبت",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "reporter",
+    "tr": "گزارشگر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Citizenship and law",
+    "tr": "شهروندی و قانون",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is a contract?",
+    "tr": "قرارداد چیست؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Write down two changes.",
+    "tr": "دو تغییر را یادداشت کنید.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "climate",
+    "tr": "اقلیم",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "independence",
+    "tr": "استقلال",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "det [[3, 1], [2, 4]] = ?",
+    "tr": "det [[3, 1], [2, 4]] = ؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Play-based learning",
+    "tr": "یادگیری مبتنی بر بازی",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Product",
+    "tr": "محصول",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Build a simple circuit.",
+    "tr": "یک مدار ساده بسازید.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "curiosity",
+    "tr": "کنجکاوی",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is a law?",
+    "tr": "قانون چیست؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a game",
+    "tr": "یک بازی",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "temperature",
+    "tr": "درجه حرارت",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "CO₂",
+    "tr": "CO₂",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "processing",
+    "tr": "پردازش",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a type of coin",
+    "tr": "یک نوع سکه",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Movement and exercise",
+    "tr": "حرکت و ورزش",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Testing",
+    "tr": "آزمایش",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "food · water",
+    "tr": "غذا · آب",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "William Shakespeare",
+    "tr": "ویلیام شکسپیر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "When was the Universal Declaration of Human Rights adopted?",
+    "tr": "اعلامیه جهانی حقوق بشر چه زمانی تصویب شد؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "1945: United Nations",
+    "tr": "1945: سازمان ملل متحد",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "browser",
+    "tr": "مرورگر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Compare two groups by counting.",
+    "tr": "دو گروه را با شمارش مقایسه کنید.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "3 kWh",
+    "tr": "3 kWh",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Society",
+    "tr": "جامعه",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Red, yellow and blue are primary colours.",
+    "tr": "سرخ، زرد و آبی رنگ‌های اصلی هستند.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Switch off any that are not needed.",
+    "tr": "هر کدام را که لازم نیست خاموش کنید.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "joint",
+    "tr": "مفصل",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The study of what is morally right and wrong is called _____.",
+    "tr": "بررسی این که از نگاه اخلاقی چه چیزی درست و چه چیزی نادرست است، _____ نام دارد.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Water freezes at _____ degrees Celsius.",
+    "tr": "آب در _____ درجه سانتی‌گراد یخ می‌بندد.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "It happened around 1440 in Germany.",
+    "tr": "حدود سال 1440 در جرمنی رخ داد.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Describe a daily routine.",
+    "tr": "یک روال روزانه را توصیف کنید.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "1 metre = 100 centimetres and 1 kilometre = 1000 metres.",
+    "tr": "1 متر = 100 سانتی‌متر و 1 کیلومتر = 1000 متر.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people do an operation to one side only.",
+    "tr": "بعضی‌ها یک عملیه را فقط روی یک طرف انجام می‌دهند.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A routine is what we do every day, in the same order.",
+    "tr": "روال آن چیزی است که هر روز، به همان ترتیب، انجام می‌دهیم.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "An algorithm is a list of steps, like a recipe.",
+    "tr": "الگوریتم فهرستی از قدم‌ها است، مانند یک دستور پخت.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Most of Earth's surface is covered by oceans.",
+    "tr": "بیشتر سطح زمین را اقیانوس‌ها پوشانده‌اند.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "stop, look and listen, then cross",
+    "tr": "بایستید، ببینید و گوش کنید، سپس بگذرید",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "feelings and friends",
+    "tr": "احساس‌ها و دوستان",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "battery, wire and bulb make a circuit",
+    "tr": "بتری، سیم و گروپ یک مدار می‌سازند",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Latitude goes from 0° at the equator to 90° at the poles; longitude goes from 0° to 180° east or west.",
+    "tr": "عرض البلد از 0° در خط استوا تا 90° در قطب‌ها می‌رود؛ طول البلد از 0° تا 180° شرقی یا غربی می‌رود.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Squared distances 4, 0, 4.",
+    "tr": "مربع فاصله‌ها 4, 0, 4.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think Gutenberg invented all printing.",
+    "tr": "بعضی‌ها فکر می‌کنند گوتنبرگ همه انواع چاپ را اختراع کرد.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Arctic Circle is about 66° north latitude.",
+    "tr": "دایره قطب شمال تقریباً در 66° عرض البلد شمالی است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Eight planets go around it.",
+    "tr": "هشت سیاره به دور آن می‌گردند.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The farming of fish and other water animals and plants is called _____.",
+    "tr": "پرورش ماهی و دیگر جانوران و گیاهان آبی را _____ می‌گویند.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A computer takes input, processes it and gives output.",
+    "tr": "کمپیوتر ورودی را می‌گیرد، آن را پردازش می‌کند و خروجی می‌دهد.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Letting others use what you have.",
+    "tr": "این که بگذارید دیگران هم از آنچه دارید استفاده کنند.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A seed needs water, air and warmth to grow.",
+    "tr": "دانه برای روییدن به آب، هوا و گرما نیاز دارد.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A matrix is a rectangular grid of numbers.",
+    "tr": "ماتریس یک جدول مستطیلی از عددها است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Psychology is the scientific study of the mind and behaviour.",
+    "tr": "روان‌شناسی مطالعه علمی ذهن و رفتار است.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The staff has five lines and four spaces.",
+    "tr": "حامل پنج خط و چهار فاصله دارد.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "nucleus: protons (red) + neutrons (grey) · electrons (blue)",
+    "tr": "هسته: پروتون‌ها (سرخ) + نیوترون‌ها (خاکستری) · الکترون‌ها (آبی)",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Trained first aiders also learn CPR for people who are not breathing.",
+    "tr": "کمک‌رسانان آموزش‌دیده احیای قلبی‌ریوی (CPR) را هم برای کسانی که نفس نمی‌کشند یاد می‌گیرند.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "It supports everything above it.",
+    "tr": "هر چه را بالای آن است نگه می‌دارد.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Clap a steady beat.",
+    "tr": "با ضرب یکنواخت کف بزنید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.147, bi 0.0104); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Bulb",
+    "tr": "گروپ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.06, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A curved structure over an opening.",
+    "tr": "سازه‌ای کمانی بر بالای یک دهانه.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.363, bi 0.0019); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The imaginary unit i satisfies i² = −1.",
+    "tr": "واحد موهومی i در رابطه i² = −1 صدق می‌کند.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.422, bi 0.2189); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A fable is a short story with a moral.",
+    "tr": "حکایت قصه کوتاهی است که پندی دارد.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.571, bi 0.0125); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Classroom management",
+    "tr": "اداره صنف",
+    "check": "deterministic checks pass; round trip logged (chrF 0.187, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Earning interest on previously earned interest is called _____ interest.",
+    "tr": "گرفتن تکتانه بر تکتانه‌ای که پیش‌تر به دست آمده تکتانه _____ نامیده می‌شود.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.454, bi 0.0211); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Washing clothes is called doing the laundry.",
+    "tr": "شستن کالا کالاشویی نامیده می‌شود.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.412, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The part of a building that supports it and spreads its weight into the ground is the foundation.",
+    "tr": "بخشی از ساختمان که آن را نگه می‌دارد و وزنش را در زمین پخش می‌کند، تهداب است.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.565, bi 0.0015); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Egyptians built pyramids as tombs for pharaohs, their kings.",
+    "tr": "مصریان هرم‌ها را به عنوان آرامگاه فرعون‌ها، یعنی پادشاهان خود، ساختند.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.55, bi 0.0029); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The Sun heats water, which evaporates into water vapour.",
+    "tr": "آفتاب آب را گرم می‌کند و آب تبخیر شده به بخار آب تبدیل می‌شود.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.386, bi 0.0169); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Spaced practice beats cramming.",
+    "tr": "تمرین فاصله‌دار از یک‌باره خواندن در آخرین لحظه بهتر نتیجه می‌دهد.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.375, bi 0.1146); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Geometric series",
+    "tr": "سلسله‌های هندسی",
+    "check": "deterministic checks pass; round trip logged (chrF 0.598, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Play catch with a grown-up.",
+    "tr": "با یک کلان‌سال توپ‌گیرک بازی کنید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.368, bi 0.0207); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Lava",
+    "tr": "گدازه",
+    "check": "deterministic checks pass; round trip logged (chrF 0.1, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count arrangements with factorials.",
+    "tr": "چیدمان‌ها را با فاکتوریل بشمارید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.54, bi 0.5581); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "you do not need to scrub",
+    "tr": "لازم نیست بمالید",
+    "check": "deterministic checks pass; round trip logged (chrF 0.249, bi 0.0006); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Measure twice, pin the pieces, then sew with small, even stitches.",
+    "tr": "دو بار اندازه بگیرید، توته‌ها را با سنجاق بند کنید، سپس با کوک‌های ریز و یکسان بدوزید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.479, bi 0.0002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Adding fractions with the same denominator",
+    "tr": "جمع کسرهای هم‌مخرج",
+    "check": "deterministic checks pass; round trip logged (chrF 0.198, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find your pulse at your wrist.",
+    "tr": "نبض خود را در بند دست پیدا کنید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.445, bi 0.6519); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "stitch",
+    "tr": "کوک",
+    "check": "deterministic checks pass; round trip logged (chrF 0.045, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Hydrogen is not released as a gas by photosynthesis.",
+    "tr": "ترکیب ضیایی هایدروجن را به شکل گاز آزاد نمی‌کند.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.524, bi 0.0162); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Fold a paper boat or aeroplane with a grown-up.",
+    "tr": "همراه با یک کلان‌سال یک کشتی یا طیاره کاغذی قات کنید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.543, bi 0.058); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find any term of an arithmetic sequence.",
+    "tr": "هر جمله یک ترادف حسابی را پیدا کنید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.251, bi 0.0021); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Ancient Egypt grew along the Nile and was ruled by pharaohs.",
+    "tr": "مصر باستان در کنار دریای نیل پدید آمد و فرعون‌ها بر آن حکومت می‌کردند.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.384, bi 0.0025); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Lava is molten rock on the surface.",
+    "tr": "گدازه سنگ ذوب‌شده روی سطح زمین است.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.56, bi 0.0032); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "With a grown-up, sew a button onto a scrap of cloth.",
+    "tr": "همراه با یک کلان‌سال، یک دکمه را روی یک توته تکه اضافی بدوزید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.365, bi 0.0006); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tax",
+    "tr": "مالیه",
+    "check": "deterministic checks pass; round trip logged (chrF 0.057, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Tell a grown-up and get out.",
+    "tr": "به یک کلان‌سال بگویید و بیرون شوید.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.42, bi 0.0565); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Some people think non-fiction means boring.",
+    "tr": "بعضی‌ها فکر می‌کنند غیرداستانی یعنی خسته‌کننده.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.556, bi 0.0242); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

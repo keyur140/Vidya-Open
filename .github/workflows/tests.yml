@@ -1,0 +1,29 @@
+# Vidya Open: tests, file fingerprints and the maths pack rebuild on every push.
+# Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
+name: tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Tests (no model downloads, no browser)
+        run: python -m pytest -q tests --ignore=tests/e2e
+      - name: Every file matches SHA256SUMS.txt, Merkle root, maths pack rebuilt byte for byte
+        run: python verify.py
+      - name: BENCHMARKS.md is up to date with the result files
+        run: |
+          python scripts/benchmarks_table.py
+          git diff --exit-code BENCHMARKS.md

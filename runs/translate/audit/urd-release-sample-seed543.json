@@ -1,0 +1,927 @@
+{
+ "language": "urd",
+ "seed": 543,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3799,
+  "reviewed-confirmed": 697,
+  "code-built": 355,
+  "reviewed-rewrite-gated": 473,
+  "frame": 937
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Which number times 6 is 72?",
+    "tr": "کس عدد کو 6 سے ضرب دینے پر 72 آتا ہے؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, -7303], [-7304, -7305, 7306], [-7307, 7308, -7309]].",
+    "tr": "[[-7301, 7302, -7303], [-7304, -7305, 7306], [-7307, 7308, -7309]] کا مقطع معلوم کریں۔",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find term number 7301 of the sequence -7302, -7303, -7304, 7305, …",
+    "tr": "متوالیہ -7302, -7303, -7304, 7305, … کا 7301واں رکن معلوم کریں",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+    "tr": "حل کریں: x + 7301y = 7302 اور 7303x − 7304y = 7305۔",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "log base 7301 of 7302 = ?",
+    "tr": "اساس 7301 پر 7302 کا log = ?",
+    "check": null,
+    "pattern": "log_base"
+   },
+   {
+    "en": "What is 7301% of 7302?",
+    "tr": "7302 کا 7301% کتنا ہے؟",
+    "check": null,
+    "pattern": "percent_of"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, -7303) and (7304, -7305, 7306).",
+    "tr": "(7301, -7302, -7303) اور (7304, -7305, 7306) کی نقطی ضرب معلوم کریں۔",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "tr": "نقاط (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308) کے لیے اقل مربعات کی ڈھلوان b معلوم کریں۔",
+    "check": null,
+    "pattern": "lsq"
+   },
+   {
+    "en": "Find k.",
+    "tr": "k معلوم کریں۔",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Start at 8 and count back 0.",
+    "tr": "8 سے شروع کریں اور 0 پیچھے گنیں۔",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find E[X].",
+    "tr": "E[X] معلوم کریں۔",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Start at 3 and count on 6.",
+    "tr": "3 سے شروع کریں اور 6 آگے گنیں۔",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+    "tr": "حل کریں: x + 7301y = -7302 اور 7303x − 7304y = 7305۔",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Which number times 12 is 144?",
+    "tr": "کس عدد کو 12 سے ضرب دینے پر 144 آتا ہے؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 3 and count back 0.",
+    "tr": "3 سے شروع کریں اور 0 پیچھے گنیں۔",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+    "tr": "y″ + 7301y′ − 7302y = 7303 کے لیے، امتیازی مساوات کا بڑا جذر معلوم کریں۔",
+    "check": null,
+    "pattern": "char_root"
+   },
+   {
+    "en": "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+    "tr": "7301, 7302, 7303, 7304, 7305, 7306, 7307 کا وسطانیہ معلوم کریں۔",
+    "check": null,
+    "pattern": "median"
+   },
+   {
+    "en": "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "7301, 7302, 7303, 7304, 7305 کی آبادی والی تغیریت معلوم کریں۔",
+    "check": null,
+    "pattern": "popvar"
+   },
+   {
+    "en": "Which number times 8 is 48?",
+    "tr": "کس عدد کو 8 سے ضرب دینے پر 48 آتا ہے؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Write 7301 cm in metres.",
+    "tr": "7301 سینٹی میٹر کو میٹر میں لکھیں۔",
+    "check": null,
+    "pattern": "cm_to_m"
+   },
+   {
+    "en": "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+    "tr": "7305 کے گرد 7302/(7303 + 7304x) کے ٹیلر سلسلے میں x^7301 کا عددی سر معلوم کریں۔",
+    "check": null,
+    "pattern": "taylor"
+   },
+   {
+    "en": "2000 CE",
+    "tr": "2000 عیسوی",
+    "check": null,
+    "pattern": "n_ce"
+   },
+   {
+    "en": "Which number times 10 is 50?",
+    "tr": "کس عدد کو 10 سے ضرب دینے پر 50 آتا ہے؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 5 is 20?",
+    "tr": "کس عدد کو 5 سے ضرب دینے پر 20 آتا ہے؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 10 is 120?",
+    "tr": "کس عدد کو 10 سے ضرب دینے پر 120 آتا ہے؟",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = 7306.",
+    "tr": "حل کریں: 7301x + 7302y = 7303 اور 7304x − 7305y = 7306۔",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the range of 7301, 7302, 7303, 7304.",
+    "tr": "7301, 7302, 7303, 7304 کی سعت معلوم کریں۔",
+    "check": null,
+    "pattern": "range"
+   },
+   {
+    "en": "Find the determinant of [[7301, 7302, 7303], [7304, 7305, 7306], [7307, -7308, -7309]].",
+    "tr": "[[7301, 7302, 7303], [7304, 7305, 7306], [7307, -7308, -7309]] کا مقطع معلوم کریں۔",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 10 and count back 0.",
+    "tr": "10 سے شروع کریں اور 0 پیچھے گنیں۔",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Start at 7 and count on 2.",
+    "tr": "7 سے شروع کریں اور 2 آگے گنیں۔",
+    "check": null,
+    "pattern": "count_on"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “skill”.",
+    "tr": "یہ “مہارت” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “sample” mean?",
+    "tr": "“نمونہ” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “spaced practice”.",
+    "tr": "یہ “وقفے دار مشق” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A wrong idea that seems right to the learner.”",
+    "tr": "کس لفظ کا مطلب ہے: “ایک غلط خیال جو سیکھنے والے کو درست لگتا ہے۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The amount of a medicine to be taken at one time is a _____.",
+    "tr": "خالی جگہ پُر کریں: ایک وقت میں لی جانے والی دوا کی مقدار _____ کہلاتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A tiny negatively charged particle around the nucleus.”",
+    "tr": "کس لفظ کا مطلب ہے: “مرکزے کے گرد ایک ننھا منفی چارج والا ذرہ۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “receipt” mean?",
+    "tr": "“رسید” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “battery”.",
+    "tr": "یہ “بیٹری” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Half of the Earth.”",
+    "tr": "کس لفظ کا مطلب ہے: “زمین کا آدھا حصہ۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The Industrial Revolution began in the _____ century.",
+    "tr": "خالی جگہ پُر کریں: صنعتی انقلاب _____ ویں صدی میں شروع ہوا۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “document” mean?",
+    "tr": "“دستاویز” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Johannes _____ developed a printing press with movable type in Europe.",
+    "tr": "خالی جگہ پُر کریں: یوہانس _____ نے یورپ میں متحرک حروف والا چھاپہ خانہ تیار کیا۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The force that opposes motion between surfaces is _____.",
+    "tr": "خالی جگہ پُر کریں: سطحوں کے درمیان حرکت کی مخالفت کرنے والی قوت _____ کہلاتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “raw” mean?",
+    "tr": "“کچا” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: When a seed begins to grow, it _____.",
+    "tr": "خالی جگہ پُر کریں: جب بیج اگنا شروع کرتا ہے تو وہ _____ کرتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The part of a computer that carries out instructions is the _____.",
+    "tr": "خالی جگہ پُر کریں: کمپیوٹر کا وہ حصہ جو ہدایات پر عمل کرتا ہے _____ کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “greenhouse gas” mean?",
+    "tr": "“گرین ہاؤس گیس” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “bug” mean?",
+    "tr": "“بگ” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “catalogue”.",
+    "tr": "یہ “فہرستِ کتب (کیٹلاگ)” کا مطلب ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A substance made of one kind of atom.”",
+    "tr": "کس لفظ کا مطلب ہے: “ایک قسم کے ایٹموں سے بنا مادہ۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “vitamin” mean?",
+    "tr": "“وٹامن” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “How much a material opposes current.”",
+    "tr": "کس لفظ کا مطلب ہے: “کوئی مواد برقی رو کی کتنی مخالفت کرتا ہے۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Living things need _____ to survive.",
+    "tr": "خالی جگہ پُر کریں: جانداروں کو زندہ رہنے کے لیے _____ کی ضرورت ہوتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Money a bank pays you for keeping savings there is called _____.",
+    "tr": "خالی جگہ پُر کریں: بینک میں بچت رکھنے پر بینک آپ کو جو رقم دیتا ہے وہ _____ کہلاتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Washing clothes is called doing the _____.",
+    "tr": "خالی جگہ پُر کریں: کپڑے دھونے کو _____ کرنا کہتے ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “grain” mean?",
+    "tr": "“اناج” کا کیا مطلب ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Plants make their own food by _____.",
+    "tr": "خالی جگہ پُر کریں: پودے _____ کے ذریعے اپنی غذا خود بناتے ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “People moving from villages to cities.”",
+    "tr": "کس لفظ کا مطلب ہے: “لوگوں کا دیہات سے شہروں میں منتقل ہونا۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Melted rock underground.”",
+    "tr": "کس لفظ کا مطلب ہے: “زیرِ زمین پگھلی ہوئی چٹان۔”",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Learning through play is called _____ learning.",
+    "tr": "خالی جگہ پُر کریں: کھیل کے ذریعے سیکھنا _____ سیکھنا کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "infection",
+    "tr": "انفیکشن",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Washing hands",
+    "tr": "ہاتھ دھونا",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Income",
+    "tr": "آمدنی",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "1939 is when the Second World War began.",
+    "tr": "1939 میں دوسری جنگ عظیم شروع ہوئی۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "They keep what they hear confidential, unless someone is at risk of harm.",
+    "tr": "وہ جو کچھ سنتے ہیں اسے خفیہ رکھتے ہیں، جب تک کہ کسی کو نقصان کا خطرہ نہ ہو۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sample",
+    "tr": "نمونہ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Citizenship and law",
+    "tr": "شہریت اور قانون",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Organise",
+    "tr": "منظم کریں",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "dry",
+    "tr": "خشک",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "enzymes",
+    "tr": "انزائم",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Water from the soil.",
+    "tr": "مٹی سے پانی۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Process",
+    "tr": "عمل",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What must drivers do?",
+    "tr": "ڈرائیوروں کو کیا کرنا چاہیے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Glass is transparent",
+    "tr": "شیشہ شفاف ہے",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "firefighter",
+    "tr": "فائر فائٹر",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "kilogram",
+    "tr": "کلوگرام",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The legislature makes laws.",
+    "tr": "قانون ساز ادارہ قوانین بناتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "mining",
+    "tr": "کان کنی",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Living things need _____ to survive.",
+    "tr": "جانداروں کو زندہ رہنے کے لیے _____ کی ضرورت ہوتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "interview",
+    "tr": "انٹرویو",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Food and water",
+    "tr": "خوراک اور پانی",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Antarctica",
+    "tr": "انٹارکٹیکا",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a new toy",
+    "tr": "ایک نیا کھلونا",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The planet closest to the Sun is _____.",
+    "tr": "سورج کے قریب ترین سیارہ _____ ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Forces and motion",
+    "tr": "قوتیں اور حرکت",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "nitrogen",
+    "tr": "نائٹروجن",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "air pressure",
+    "tr": "ہوا کا دباؤ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A useful question is: 'How would I feel if someone did this to me?'",
+    "tr": "ایک مفید سوال یہ ہے کہ: 'اگر کوئی میرے ساتھ ایسا کرے تو میں کیا محسوس کروں گا؟'",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Our bodies love to move.",
+    "tr": "ہمارے جسم حرکت کرنا پسند کرتے ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Write down two changes.",
+    "tr": "دو تبدیلیاں لکھیں۔",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Building material made from cement, sand, gravel and water is concrete.",
+    "tr": "سیمنٹ، ریت، بجری اور پانی سے بنا تعمیراتی مواد کنکریٹ کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Try placing it on a third line for a more interesting picture.",
+    "tr": "زیادہ دلچسپ تصویر کے لیے اسے تہائی والی کسی لکیر پر رکھ کر دیکھیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "election",
+    "tr": "انتخاب",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Electrical energy use is measured in kilowatt-hours.",
+    "tr": "برقی توانائی کا استعمال کلو واٹ آور میں ناپا جاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The steady pulse in music.",
+    "tr": "موسیقی کی یکساں دھڑکن۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Decimals",
+    "tr": "اعشاری اعداد",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A binary digit is called a bit.",
+    "tr": "ایک ثنائی ہندسے کو بٹ کہا جاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In how many rows is it true?",
+    "tr": "یہ کتنی قطاروں میں درست ہے؟",
+    "check": "LaBSE sentence 0.875 >= calibrated threshold 0.844",
+    "pattern": null
+   },
+   {
+    "en": "A loop repeats them.",
+    "tr": "لوپ انہیں دہراتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "petrol engines",
+    "tr": "پیٹرول انجن",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "We know 4 × 5 = 20.",
+    "tr": "ہم جانتے ہیں کہ 4 × 5 = 20۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The web is one service that runs on the internet.",
+    "tr": "ویب انٹرنیٹ پر چلنے والی ایک خدمت ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A substance changing from solid to liquid is melting.",
+    "tr": "کسی مادے کا ٹھوس سے مائع میں بدلنا پگھلنا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Finding and fixing errors in a program is called _____.",
+    "tr": "کسی پروگرام میں غلطیاں ڈھونڈنا اور درست کرنا _____ کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The mean is the total divided by how many values.",
+    "tr": "اوسط کل مجموعے کو قدروں کی تعداد سے تقسیم کرنے سے ملتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The least-squares line y = a + bx makes the sum of squared vertical errors as small as possible.",
+    "tr": "اقل مربعات والی لکیر y = a + bx عمودی غلطیوں کے مربعوں کا مجموعہ جتنا ممکن ہو چھوٹا کرتی ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Area = length × width.",
+    "tr": "رقبہ = لمبائی × چوڑائی۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "one half equals two quarters",
+    "tr": "ایک نصف، دو چوتھائیوں کے برابر ہے",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "clean, separate, cook (then chill)",
+    "tr": "صاف کریں، الگ رکھیں، پکائیں (پھر ٹھنڈا کریں)",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is the larger share?",
+    "tr": "بڑا حصہ کتنا ہے؟",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Symbols",
+    "tr": "علامتیں",
+    "check": "LaBSE 0.919 >= calibrated threshold 0.776",
+    "pattern": null
+   },
+   {
+    "en": "Plate",
+    "tr": "پلیٹ",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people use your thumb to take a pulse.",
+    "tr": "کچھ لوگ نبض دیکھنے کے لیے انگوٹھا استعمال کرتے ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Water vapour cooling to form droplets is called condensation.",
+    "tr": "آبی بخارات کا ٹھنڈا ہو کر قطرے بنانا تکثیف کہلاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Rinse and dry.",
+    "tr": "پانی سے دھوئیں اور خشک کریں۔",
+    "check": "LaBSE 0.822 >= calibrated threshold 0.776",
+    "pattern": null
+   },
+   {
+    "en": "A video game is a want.",
+    "tr": "ویڈیو گیم ایک خواہش ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A Taylor series represents a function as an infinite sum of terms calculated from its derivatives at a single point.",
+    "tr": "ٹیلر سلسلہ کسی تفاعل کو ارکان کے ایک لامتناہی مجموعے کی صورت میں ظاہر کرتا ہے، جن کا حساب ایک ہی نقطے پر اس کے مشتقات سے کیا جاتا ہے۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people read 3x as 3 + x.",
+    "tr": "کچھ لوگ 3x کو 3 + x پڑھتے ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A proportion states that two ratios are equal.",
+    "tr": "تناسب بتاتا ہے کہ دو نسبتیں برابر ہیں۔",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Chew a piece of plain bread slowly for two minutes.",
+    "tr": "سادہ روٹی کا ایک ٹکڑا دو منٹ تک آہستہ آہستہ چبائیں۔",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "The minute hand is the longer hand on a clock.",
+    "tr": "منٹ کی سوئی گھڑی کی لمبی سوئی ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.315, bi 0.0177); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Illness caused by germs.",
+    "tr": "جراثیم سے ہونے والی بیماری۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.13, bi 0.0225); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Antiderivative x².",
+    "tr": "ضد مشتق x²۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.237, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The Prime Meridian is at 0 degrees longitude.",
+    "tr": "خطِ نصف النہارِ اول 0 ڈگری طول بلد پر ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.423, bi 0.0471); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Explain multiplication as repeated addition.",
+    "tr": "ضرب کو بار بار جمع کے طور پر بیان کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.525, bi 0.5859); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Inside the radius it converges; outside it diverges.",
+    "tr": "رداس کے اندر یہ متقارب ہوتا ہے؛ باہر متباعد ہوتا ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.479, bi 0.0169); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "amperes",
+    "tr": "ایمپیئر",
+    "check": "deterministic checks pass; round trip logged (chrF 0.311, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "ash",
+    "tr": "راکھ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.159, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "the rhythm",
+    "tr": "ردھم",
+    "check": "deterministic checks pass; round trip logged (chrF 0.31, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In a binomial distribution, each trial has only two possible outcomes.",
+    "tr": "دو رقمی تقسیم میں ہر تجربے کے صرف دو ممکنہ نتائج ہوتے ہیں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.557, bi 0.2019); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Leaves are where most photosynthesis happens.",
+    "tr": "زیادہ تر ضیائی تالیف پتوں میں ہوتی ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.254, bi 0.0007); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "ore",
+    "tr": "کچ دھات",
+    "check": "deterministic checks pass; round trip logged (chrF 0.159, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "palette",
+    "tr": "رنگوں کی تختی",
+    "check": "deterministic checks pass; round trip logged (chrF 0.076, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A tendon joins muscle to bone.",
+    "tr": "وتر پٹھے کو ہڈی سے جوڑتا ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.287, bi 0.0001); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Use a transition matrix.",
+    "tr": "انتقالی قالب استعمال کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.486, bi 0.4519); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A power of a power multiplies the indices: (aᵐ)ⁿ = aᵐⁿ.",
+    "tr": "قوت کی قوت میں قوت نما ضرب ہوتے ہیں: (aᵐ)ⁿ = aᵐⁿ۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.457, bi 0.1897); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "stitch",
+    "tr": "ٹانکا",
+    "check": "deterministic checks pass; round trip logged (chrF 0.078, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "gills",
+    "tr": "گلپھڑے",
+    "check": "deterministic checks pass; round trip logged (chrF 0.074, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "With two different real roots, include both exponentials.",
+    "tr": "دو مختلف حقیقی جذور ہوں تو دونوں قوت نمائی حصے شامل کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.43, bi 0.025); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tidy",
+    "tr": "چیزیں سمیٹنا",
+    "check": "deterministic checks pass; round trip logged (chrF 0.078, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Tell rules from laws.",
+    "tr": "اصولوں اور قوانین میں فرق بتائیں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.244, bi 0.0722); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find Taylor coefficients.",
+    "tr": "ٹیلر عددی سر معلوم کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.34, bi 0.0235); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Solve quadratic equations by factorising.",
+    "tr": "اجزائے ضربی بنا کر دو درجی مساواتیں حل کریں۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.419, bi 0.0155); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Multiplication distributes over addition.",
+    "tr": "ضرب، جمع پر تقسیمی ہوتی ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.579, bi 0.0565); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Ice is a solid.",
+    "tr": "برف ٹھوس ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.469, bi 0.0005); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "concrete, pictorial, abstract",
+    "tr": "ٹھوس، تصویری، مجرد",
+    "check": "deterministic checks pass; round trip logged (chrF 0.113, bi 0.1743); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "the beat",
+    "tr": "بیٹ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.22, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Integration reverses differentiation.",
+    "tr": "تکمل تفرق کو الٹ دیتا ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.433, bi 0.0055); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Tidy",
+    "tr": "چیزیں سمیٹنا",
+    "check": "deterministic checks pass; round trip logged (chrF 0.078, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A ratio compares amounts.",
+    "tr": "نسبت مقداروں کا موازنہ کرتی ہے۔",
+    "check": "deterministic checks pass; round trip logged (chrF 0.254, bi 0.5308); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

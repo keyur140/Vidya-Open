@@ -1,0 +1,101 @@
+{
+ "note": "minor findings of mini audit 587 (passed, 0 serious); several reverse earlier graders' suggestions, so they are queued for the native-speaker review instead of another rewrite round",
+ "items": [
+  {
+   "en": "[interface] Retry the {0} missed questions",
+   "tr": "هغه {0} پاتې پوښتنې بیا وازمویئ",
+   "group": "ui-changed",
+   "grade": "minor",
+   "suggested": "هغه {0} غلطې شوې پوښتنې بیا وازمویئ",
+   "reason": "\"missed\" rendered as پاتې (remaining); missed = answered wrong"
+  },
+  {
+   "en": "[interface] Technology inside",
+   "tr": "دننه ټکنالوژي",
+   "group": "ui-changed",
+   "grade": "minor",
+   "suggested": "دننه کارول شوې ټکنالوژي",
+   "reason": "fragmentary/vague; reads as 'inner technology'"
+  },
+  {
+   "en": "immune",
+   "tr": "معافیت",
+   "group": "decoy-lesson",
+   "grade": "minor",
+   "suggested": "معاف (معافیت لرونکی)",
+   "reason": "adjective 'immune' rendered as noun 'immunity'"
+  },
+  {
+   "en": "[interface] Constitutional law",
+   "tr": "د اساسي قانون حقوق",
+   "group": "ui-changed",
+   "grade": "minor",
+   "suggested": "اساسي حقوق",
+   "reason": "'rights of the constitution' is a loose rendering of the field name"
+  },
+  {
+   "en": "[interface] Upper secondary",
+   "tr": "د منځني ښوونځي وروستۍ دوره",
+   "group": "ui-held",
+   "grade": "minor",
+   "suggested": "لوړه ثانوي دوره (لیسه)",
+   "reason": "'last period of middle school' is loose; Afghan upper secondary is لیسه"
+  },
+  {
+   "en": "focus",
+   "tr": "فوکس",
+   "group": "decoy-lesson",
+   "grade": "minor",
+   "suggested": "تمرکز",
+   "reason": "loanword where a Pashto word exists"
+  },
+  {
+   "en": "[interface] Upper secondary (14–18)",
+   "tr": "د منځني ښوونځي وروستۍ دوره (14–18)",
+   "group": "ui-changed",
+   "grade": "minor",
+   "suggested": "لوړه ثانوي دوره (لیسه) (14–18)",
+   "reason": "'last period of middle school' is loose; Afghan upper secondary is لیسه"
+  },
+  {
+   "en": "[interface] An open translation model (NLLB-200) runs on an ordinary processor. Every sentence must keep its numbers and signs, survive a round trip back to English, and pass meaning checks calibrated for each language (LaBSE, WordNet). Sentence patterns written for each language are built by code, with formulas copied exactly. Words from Wikidata are used only after the same checks.",
+   "tr": "یو پرانیستی ژباړې ماډل (NLLB-200) پر یوه عادي پروسیسر چلېږي. هره جمله باید خپل عددونه او نښې وساتي، کله چې بېرته انګلیسي ته وژباړل شي سمه پاتې شي، او هغه د معنا کتنې تېرې کړي چې د هرې ژبې لپاره برابرې شوې دي (LaBSE, WordNet). د جملو هغه نمونې چې د هرې ژبې لپاره لیکل شوې په کوډ جوړېږي، او فورمولونه دقیق کاپي کېږي. د Wikidata کلمې یوازې له همدې کتنو وروسته کارول کېږي.",
+   "group": "ui-changed",
+   "grade": "minor",
+   "suggested": "د ژباړې یو پرانیستی ماډل (NLLB-200) پر یوه عادي پروسیسر چلېږي. ...",
+   "reason": "word order 'پرانیستی ژباړې ماډل' awkward"
+  },
+  {
+   "en": "[interface] Retry missed questions",
+   "tr": "پاتې پوښتنې بیا وازمویئ",
+   "group": "ui-changed",
+   "grade": "minor",
+   "suggested": "غلطې شوې پوښتنې بیا وازمویئ",
+   "reason": "\"missed\" rendered as پاتې (remaining)"
+  },
+  {
+   "en": "Spaced practice beats cramming.",
+   "tr": "واټن لرونکی تمرین تر وروستۍ شېبې پورې د ګړندي لوستلو څخه ښه دی.",
+   "group": "lesson-gated-new",
+   "grade": "minor",
+   "suggested": "په وقفو سره تمرین تر وروستۍ شېبې پورې له ګړندي لوستلو ښه دی.",
+   "reason": "'واټن لرونکی تمرین' awkward for spaced practice"
+  },
+  {
+   "en": "Find term number 7301 of the sequence -7302, -7303, 7304, 7305, …",
+   "tr": "د ترادف -7302، -7303، 7304، 7305، … 7301مه جمله پیدا کړئ.",
+   "group": "lesson-gated-new",
+   "grade": "minor",
+   "suggested": "د ترادف -7302، -7303، 7304، 7305، … 7301م حد پیدا کړئ.",
+   "reason": "'term' of a sequence is usually حد, not جمله"
+  },
+  {
+   "en": "[interface] Retry the 1 missed question",
+   "tr": "هغه 1 پاتې پوښتنه بیا وازمویئ",
+   "group": "ui-changed",
+   "grade": "minor",
+   "suggested": "هغه 1 غلطه شوې پوښتنه بیا وازمویئ",
+   "reason": "\"missed\" rendered as پاتې (remaining)"
+  }
+ ]
+}

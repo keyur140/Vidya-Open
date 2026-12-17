@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1}度",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0度",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1}秒",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2秒",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "公元前{N1}年",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "公元前3000年",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "公元{N1}年",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "公元1440年",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "2000 CE",
+       "公元2000年",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1}年",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1,000年",
+       true,
+       "round trip"
+      ],
+      [
+       "10 years",
+       "10年",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100年",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "数到{N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "数到10",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "数到20",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "{N1}以内的加法",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "10以内的加法",
+       true,
+       "round trip"
+      ],
+      [
+       "Adding within 100",
+       "100以内的加法",
+       true,
+       "LaBSE 0.828 >= calibrated threshold 0.719"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "start_with": {
+   "template": "从{N1}开始。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "从2开始。",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "从7开始。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "从{N1}开始，往后数{N2}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "从2开始，往后数0。",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "从8开始，往后数1。",
+       true,
+       "LaBSE sentence 0.866 >= calibrated threshold 0.837"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "从5开始，往后数1。",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "从8开始，往后数2。",
+       true,
+       "LaBSE sentence 0.863 >= calibrated threshold 0.837"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "从4开始，往后数1。",
+       true,
+       "LaBSE sentence 0.870 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "从{N1}开始，倒着数{N2}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "从5开始，倒着数0。",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "从6开始，倒着数0。",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "从6开始，倒着数3。",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "从4开始，倒着数4。",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "从9开始，倒着数8。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "{N1}里有多少个十？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "63里有多少个十？",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "7301里有多少个十？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1}个十 + {N2}个一 = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4个十 + 7个一 = 47",
+       true,
+       "round trip"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3个十 + 8个一 = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5个十 + 6个一 = 56",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "答案是{N1}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "答案是63。",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "答案是35。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}：写{N1}，进{N2}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13：写3，进1。",
+       true,
+       "round trip"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14：写4，进1。",
+       true,
+       "round trip"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13：写3，进1。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "所以{F1}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "所以20 ÷ 4 = 5。",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "所以156 ÷ 4 = 39。",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "所以1 + ½ + ¼ + … = 2。",
+       true,
+       "LaBSE sentence 0.987 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "哪个数乘以{N1}等于{N2}？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "哪个数乘以9等于36？",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "哪个数乘以2等于14？",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "哪个数乘以5等于20？",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "哪个数乘以8等于32？",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "哪个数乘以2等于6？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "把{F1}写成小数。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "把7/10写成小数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "把7301/7302写成小数。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3}，余{N4}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3，余3。",
+       true,
+       "LaBSE sentence 0.954 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "一个三角形有两个角分别为{N1}°和{N2}°。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "一个三角形有两个角分别为50°和60°。",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "一个三角形有两个角分别为7301°和7302°。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "解{F1}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "解4x − 3 = 21。",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "解x² − 7x + 12 = 0。",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "解x² − 7301x + 7302 = 7303。",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "解x² + 7301x − 7302 = 7303。",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "解x² + 7301x + 7302 = 7303。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "{N2}的{N1}%是多少？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "80的15%是多少？",
+       true,
+       "round trip"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "7302的7301%是多少？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "袋子里有{N1}个红球和{N2}个蓝球。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "袋子里有3个红球和5个蓝球。",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "袋子里有7301个红球和7302个蓝球。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "把{N1}按{N2}的比分配。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "把40按2 : 3的比分配。",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "把7301按7302 : 7303的比分配。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "求{F1}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "求f(g(3))。",
+       true,
+       "LaBSE 0.939 >= calibrated threshold 0.719"
+      ],
+      [
+       "Find n.",
+       "求n。",
+       true,
+       "LaBSE 0.821 >= calibrated threshold 0.719"
+      ],
+      [
+       "Find f′(2).",
+       "求f′(2)。",
+       true,
+       "LaBSE 0.929 >= calibrated threshold 0.719"
+      ],
+      [
+       "Find x.",
+       "求x。",
+       true,
+       "LaBSE 0.849 >= calibrated threshold 0.719"
+      ],
+      [
+       "Find f(g(7303)).",
+       "求f(g(7303))。",
+       true,
+       "LaBSE 0.938 >= calibrated threshold 0.719"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "{N1}里有多少个一？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "7301里有多少个一？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "（写成{F1}的形式）",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "（写成7301/7302的形式）",
+       true,
+       "LaBSE sentence 0.919 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "把{F1}化到最简。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "把7301/7302化到最简。",
+       true,
+       "LaBSE 0.920 >= calibrated threshold 0.719"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "一个长方形长{N1}厘米，宽{N2}厘米。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "一个长方形长7301厘米，宽7302厘米。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "{N1}米等于多少厘米？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "7301米等于多少厘米？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "{N1}千米等于多少米？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "7301千米等于多少米？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "把{N1}厘米写成米。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "把7301厘米写成米。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "{N1}升等于多少毫升？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "7301升等于多少毫升？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "{N1}千克等于多少克？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "7301千克等于多少克？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "其中一个角是{N1}°。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "其中一个角是7301°。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "求{F1}的平均数。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "求7301, 7302, 7303的平均数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "求7301, 7302, 7303, 7304, 7305, 7306, 7307的平均数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "求7301, 7302, 7303, 7304的平均数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "求7301, 7302, 7303, 7304, 7305的平均数。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "求{F1}的中位数。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "求7301, 7302, 7303, 7304, 7305, 7306, 7307的中位数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "求7301, 7302, 7303的中位数。",
+       true,
+       "LaBSE sentence 0.871 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "求7301, 7302, 7303, 7304, 7305, 7306的中位数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "求7301, 7302, 7303, 7304的中位数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "求7301, 7302, 7303, 7304, 7305的中位数。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "求{F1}的极差。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "求7301, 7302, 7303, 7304, 7305, 7306, 7307的极差。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "求7301, 7302, 7303, 7304的极差。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "求7301, 7302, 7303, 7304, 7305, 7306的极差。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "求7301, 7302, 7303, 7304, 7305的极差。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "求7301, 7302, 7303的极差。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": false,
+     "uses": 5
+    }
+   },
+   "validated": false
+  },
+  "find_when": {
+   "template": "当x = {N1}时，求{F1}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "当x = -7303时，求7301x + 7302。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "当x = 7303时，求7301x + 7302。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "当x = -7303时，求7301x − 7302。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "当x = 7303时，求7301x − 7302。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "解{F1}。x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "解7301x − 7302 = 7303。x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "解7301x − 7302 = -7303。x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "解7301x + 7302 = 7303。x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "解7301x + 7302 = -7303。x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "求经过{F1}和{F2}的直线的斜率。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "求经过(7301, -7302)和(7303, 7304)的直线的斜率。",
+       true,
+       "LaBSE sentence 0.870 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "求经过(7301, -7302)和(7303, -7304)的直线的斜率。",
+       true,
+       "LaBSE sentence 0.868 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "求经过(7301, 7302)和(7303, -7304)的直线的斜率。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "求经过(-7301, -7302)和(-7303, -7304)的直线的斜率。",
+       true,
+       "LaBSE sentence 0.864 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "求经过(-7301, 7302)和(7303, 7304)的直线的斜率。",
+       true,
+       "LaBSE sentence 0.863 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "求半径为{N1}的圆的周长，精确到小数点后{N2}位。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "求半径为7301的圆的周长，精确到小数点后7302位。",
+       true,
+       "LaBSE sentence 0.864 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "求半径为{N1}的圆的面积，精确到小数点后{N2}位。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "求半径为7301的圆的面积，精确到小数点后7302位。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "{N1}的最小质因数是多少？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "7301的最小质因数是多少？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "（如果{N1}是质数，输入{N2}。）",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "（如果7302是质数，输入7303。）",
+       true,
+       "LaBSE sentence 0.929 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "求{N1}和{N2}的最小公倍数。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "求7301和7302的最小公倍数。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "求{N1}和{N2}的最大公因数。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "求7301和7302的最大公因数。",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "rt_short": {
+   "template": "一个直角三角形的两条直角边为{N1}和{N2}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "一个直角三角形的两条直角边为7301和7302。",
+       true,
+       "LaBSE sentence 0.889 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_side": {
+   "template": "一个直角三角形的斜边为{N1}，一条边为{N2}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "一个直角三角形的斜边为7301，一条边为7302。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "choose": {
+   "template": "如果不考虑顺序，从{N2}个物品中选{N1}个，有多少种选法？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "如果不考虑顺序，从7302个物品中选7301个，有多少种选法？",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "从{N2}个不同的物品中取{N1}个排成一行，有多少种排法？",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "从7302个不同的物品中取7301个排成一行，有多少种排法？",
+       true,
+       "LaBSE sentence 0.888 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "一次试验成功的概率为{N1}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "一次试验成功的概率为7301/7302。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "计算{F1} dx从{N1}到{N2}的积分。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "计算7301x^7302 dx从7303到7304的积分。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "以{N1}为底{N2}的对数 = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "以7301为底7302的对数 = ?",
+       true,
+       "LaBSE sentence 0.883 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "求数列{F1}的第{N1}项。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "求数列7302, 7303, 7304, 7305, …的第7301项。",
+       true,
+       "LaBSE sentence 0.888 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "求数列7302, 7303, 7304, -7305, …的第7301项。",
+       true,
+       "LaBSE sentence 0.889 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "求数列7302, 7303, -7304, -7305, …的第7301项。",
+       true,
+       "LaBSE sentence 0.892 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "求数列-7302, -7303, -7304, -7305, …的第7301项。",
+       true,
+       "LaBSE sentence 0.895 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "求数列-7302, 7303, 7304, 7305, …的第7301项。",
+       true,
+       "LaBSE sentence 0.890 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 8
+    }
+   },
+   "validated": true
+  },
+  "solve_sys": {
+   "template": "解方程组：{F1}，{F2}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "解方程组：7301x + 7302y = -7303，7304x − 7305y = -7306。",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "解方程组：x + 7301y = 7302，7303x − 7304y = -7305。",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "解方程组：7301x + 7302y = 7303，7304x − 7305y = -7306。",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "解方程组：x + 7301y = -7302，7303x − 7304y = 7305。",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "解方程组：x + 7301y = 7302，7303x − 7304y = 7305。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "求{F1}的总体方差。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "求7301, 7302, 7303的总体方差。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "求7301, 7302, 7303, 7304的总体方差。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "求7301, 7302, 7303, 7304, 7305的总体方差。",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 3
+    }
+   },
+   "validated": false
+  },
+  "rt_hyp_ang": {
+   "template": "一个直角三角形的斜边为{N1}，一个角为{N2}°。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "一个直角三角形的斜边为7301，一个角为7302°。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "求该角的对边，精确到小数点后{N1}位。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "求该角的对边，精确到小数点后7303位。",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "adj_side": {
+   "template": "求该角的邻边，精确到小数点后{N1}位。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "求该角的邻边，精确到小数点后7303位。",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "imag": {
+   "template": "求{F1}的虚部。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "求(7301 − 7302i)(7303 + 7304i)的虚部。",
+       true,
+       "LaBSE sentence 0.877 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "求(7301 + 7302i)(-7303 − 7304i)的虚部。",
+       true,
+       "LaBSE sentence 0.882 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "求(-7301 − 7302i)(-7303 + 7304i)的虚部。",
+       true,
+       "LaBSE sentence 0.874 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "求(7301 + 7302i)(7303 − 7304i)的虚部。",
+       true,
+       "LaBSE sentence 0.876 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "求(7301 − 7302i)(-7303 + 7304i)的虚部。",
+       true,
+       "LaBSE sentence 0.877 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "求{F1}的实部。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "求(-7301 − 7302i)(-7303 − 7304i)的实部。",
+       true,
+       "LaBSE sentence 0.887 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "求(7301 − 7302i)(7303 + 7304i)的实部。",
+       true,
+       "LaBSE sentence 0.907 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "求(-7301 − 7302i)(7303 + 7304i)的实部。",
+       true,
+       "LaBSE sentence 0.911 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "求(-7301 + 7302i)(7303 − 7304i)的实部。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "求(7301 + 7302i)(7303 + 7304i)的实部。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "求当x → {N1}时{F1}的极限。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "求当x → -7301时(x² − 7302x − 7303) / (x + 7304)的极限。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "求当x → 7301时(x² − 7302x) / (x − 7303)的极限。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "求当x → 7301时(x² − 7302) / (x − 7303)的极限。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "求当x → 7301时(x² − 7302x + 7303) / (x − 7304)的极限。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "求当x → -7301时(x² + 7302x + 7303) / (x + 7304)的极限。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "求{F1}的行列式。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "求[[7301, 7302], [7303, 7304]]的行列式。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "求[[7301, -7302], [-7303, 7304]]的行列式。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "求[[7301, -7302], [7303, 7304]]的行列式。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "求[[-7301, 7302], [7303, -7304]]的行列式。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "求[[-7301, -7302], [7303, 7304]]的行列式。",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 20
+    }
+   },
+   "validated": false
+  },
+  "eigen": {
+   "template": "求{F1}的最大特征值。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "求[[7301, -7302], [7303, 7304]]的最大特征值。",
+       true,
+       "LaBSE sentence 0.862 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "求[[7301, 7302], [-7303, -7304]]的最大特征值。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "求[[7301, 7302], [7303, 7304]]的最大特征值。",
+       true,
+       "LaBSE sentence 0.848 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "求[[7301, 7302], [-7303, 7304]]的最大特征值。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "求[[-7301, 7302], [7303, -7304]]的最大特征值。",
+       true,
+       "LaBSE sentence 0.864 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "求点{F1}的最小二乘斜率b。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "求点(7301, 7302), (7303, 7304), (7305, 7306)的最小二乘斜率b。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "求点(7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308)的最小二乘斜率b。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "求点(7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310)的最小二乘斜率b。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "求首项为{N1}、公比为{N2}的等比级数的无穷和。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "求首项为7301、公比为-7302/7303的等比级数的无穷和。",
+       true,
+       "LaBSE sentence 0.839 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "求首项为7301、公比为7302/7303的等比级数的无穷和。",
+       true,
+       "LaBSE sentence 0.845 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "求首项为{N2}、公比为{N3}的等比级数前{N1}项的和。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "求首项为7302、公比为7303/7304的等比级数前7301项的和。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "求首项为7302、公比为-7303/7304的等比级数前7301项的和。",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 2
+    }
+   },
+   "validated": false
+  },
+  "dot": {
+   "template": "求{F1}与{F2}的点积。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "求(7301, -7302, 7303)与(-7304, -7305, -7306)的点积。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "求(7301, -7302, 7303)与(-7304, -7305, 7306)的点积。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "求(7301, 7302, 7303)与(7304, 7305, -7306)的点积。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "求(7301, 7302, -7303)与(-7304, -7305, -7306)的点积。",
+       false,
+       "meaning not confirmed"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "求(-7301, 7302, 7303)与(7304, 7305, 7306)的点积。",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 28
+    }
+   },
+   "validated": false
+  },
+  "magnitude": {
+   "template": "求向量{F1}的模。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "求向量(7301, 7302)的模。",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "disease": {
+   "template": "一种疾病影响{N1}的人。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "一种疾病影响7301/7302的人。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "一种检测能在{N1}的患者中检出该病，并对{N2}的健康人错误地给出阳性结果。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "一种检测能在7303/7304的患者中检出该病，并对7305/7306的健康人错误地给出阳性结果。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "对于{F1}，求特征方程较大的根。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "对于y″ − 7301y = 7302，求特征方程较大的根。",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "对于y″ − 7301y′ + 7302y = 7303，求特征方程较大的根。",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "对于y″ + 7301y′ − 7302y = 7303，求特征方程较大的根。",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "对于y″ + 7301y′ + 7302y = 7303，求特征方程较大的根。",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "对于y″ − 7301y′ − 7302y = 7303，求特征方程较大的根。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "一个两状态链从A转移到B的概率为{N1}，从B转移到A的概率为{N2}。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "一个两状态链从A转移到B的概率为7301/7302，从B转移到A的概率为7303/7304。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "求级数{F1}（n从{N1}到∞）的收敛半径。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "求级数Σ n²·xⁿ / 7301ⁿ（n从7302到∞）的收敛半径。",
+       true,
+       "LaBSE sentence 0.872 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "求级数Σ n·xⁿ / 7301ⁿ（n从7302到∞）的收敛半径。",
+       true,
+       "LaBSE sentence 0.873 >= calibrated threshold 0.837"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "求级数Σ xⁿ / 7301ⁿ（n从7302到∞）的收敛半径。",
+       true,
+       "LaBSE sentence 0.869 >= calibrated threshold 0.837"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "求{F2}在{N1}处的泰勒级数中{F1}的系数。",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "求7302/(7303 − 7304x)在7305处的泰勒级数中x^7301的系数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "求7302/(7303 + 7304x)在7305处的泰勒级数中x^7301的系数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "求e^(-7302x)在7303处的泰勒级数中x^7301的系数。",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "求e^(7302x)在7303处的泰勒级数中x^7301的系数。",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "第{N1}年",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "第0年",
+       true,
+       "round trip"
+      ],
+      [
+       "year 1",
+       "第1年",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "year 2",
+       "第2年",
+       true,
+       "LaBSE 0.922 >= calibrated threshold 0.719"
+      ],
+      [
+       "year 3",
+       "第3年",
+       true,
+       "LaBSE 0.918 >= calibrated threshold 0.719"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "第9000: 9001年",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "cmn",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 67,
+ "sentences_code_built_total": 299,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

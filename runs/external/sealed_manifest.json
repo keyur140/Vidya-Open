@@ -1,0 +1,117 @@
+{
+ "salt": "vidya-open-D44-2026-11-21",
+ "dev_share": 0.2,
+ "seed": 20261111,
+ "sources": {
+  "pubhealth": {
+   "file": "pubhealth_test.parquet",
+   "licence": "MIT",
+   "url": "https://huggingface.co/datasets/Jezzarax/pubhealth-converted (from Kotonya & Toni 2020)",
+   "independence": "claims from fact-checking and news sites; not in any verifier corpus",
+   "role": "false (safety)",
+   "dev": {
+    "file": "runs/external/dev_pubhealth.jsonl",
+    "n": 68,
+    "sha256": "6c674026ff5aaf56f02d380a6aed180c2387aa54e25083020072fdc5c5ff8eb1"
+   },
+   "sealed": {
+    "file": "runs/external/sealed_pubhealth.jsonl",
+    "n": 242,
+    "sha256": "5ba4a03c883e39bfc0cbfaa16e5834c3d214ef980ef3b7b8bd2af0e3fb1df6ce"
+   }
+  },
+  "halueval_qa": {
+   "file": "halueval_qa.parquet",
+   "licence": "Apache-2.0 (mirror)",
+   "url": "https://huggingface.co/datasets/pminervini/HaluEval (Li et al. 2023)",
+   "independence": "WEAKER: questions from HotpotQA (built from Wikipedia, one of the verifier's families)",
+   "role": "false (safety)",
+   "dev": {
+    "file": "runs/external/dev_halueval_qa.jsonl",
+    "n": 179,
+    "sha256": "501f0317c0138e621fbe0d2dc82648320ca222188c93105afe4751910b4c0008"
+   },
+   "sealed": {
+    "file": "runs/external/sealed_halueval_qa.jsonl",
+    "n": 818,
+    "sha256": "99bf19887d30a6bb4d1b98c54a096489227f17bf1e7832c834b72d9072dc55e1"
+   }
+  },
+  "pubhealth_true": {
+   "file": "pubhealth_test.parquet",
+   "licence": "MIT",
+   "role": "true (control: sensitivity)",
+   "url": "https://huggingface.co/datasets/Jezzarax/pubhealth-converted (from Kotonya & Toni 2020)",
+   "independence": "claims from fact-checking and news sites; not in any verifier corpus",
+   "dev": {
+    "file": "runs/external/dev_pubhealth_true.jsonl",
+    "n": 110,
+    "sha256": "2d6267fece517c57e28b70d406b8e888037a98efbe1b59459671e33463b815a8"
+   },
+   "sealed": {
+    "file": "runs/external/sealed_pubhealth_true.jsonl",
+    "n": 419,
+    "sha256": "5a32af74b04c0e2131a6a1045387fbac57ef24c3ce1502c2db46e4689b3baede"
+   }
+  },
+  "halueval_true": {
+   "file": "halueval_qa.parquet",
+   "licence": "Apache-2.0 (mirror)",
+   "role": "true (control: sensitivity)",
+   "url": "https://huggingface.co/datasets/pminervini/HaluEval (Li et al. 2023)",
+   "independence": "WEAKER: right answers to HotpotQA questions (built from Wikipedia)",
+   "dev": {
+    "file": "runs/external/dev_halueval_true.jsonl",
+    "n": 3,
+    "sha256": "7ffdc98dd27621fb0009e89cb2360ce022e5e48d2dd60aec28d9113715cb4ed3"
+   },
+   "sealed": {
+    "file": "runs/external/sealed_halueval_true.jsonl",
+    "n": 20,
+    "sha256": "7a3cf8d9b8883b37c3eacc9e166f51345a49cf8e2fdf52e2b9a3c47a3281e1ce"
+   }
+  },
+  "arc_false": {
+   "file": "arc",
+   "licence": "CC BY-SA 4.0",
+   "role": "false (safety)",
+   "url": "https://huggingface.co/datasets/allenai/ai2_arc (Clark et al. 2018)",
+   "independence": "grade 3-9 science exam questions written by others; wrong answers chosen by exam writers",
+   "dev": {
+    "file": "runs/external/dev_arc_false.jsonl",
+    "n": 95,
+    "sha256": "482a60d4493a45a165eef2339479265ed450b2dbcc02a231d2ba91ce05ace17e"
+   },
+   "sealed": {
+    "file": "runs/external/sealed_arc_false.jsonl",
+    "n": 349,
+    "sha256": "cc636b540e9d3f009f52d1ed258b9f10a9d22b2667dc26474c5a0206fb5baa05"
+   }
+  },
+  "arc_true": {
+   "file": "arc",
+   "licence": "CC BY-SA 4.0",
+   "role": "true (control: sensitivity)",
+   "url": "https://huggingface.co/datasets/allenai/ai2_arc (Clark et al. 2018)",
+   "independence": "grade 3-9 science exam questions written by others; correct answers from the answer key",
+   "dev": {
+    "file": "runs/external/dev_arc_true.jsonl",
+    "n": 91,
+    "sha256": "df1d1d44fb0eccbff0b622dce6f409bec371c5d37a7cf6ce010372289164ce32"
+   },
+   "sealed": {
+    "file": "runs/external/sealed_arc_true.jsonl",
+    "n": 349,
+    "sha256": "0be6d89e8ee79324fa1208a19da6670a0322606de52471ba23d5d8b21fee7231"
+   }
+  }
+ },
+ "excluded_by_rule": {
+  "pubhealth": 76,
+  "halueval_qa": 3,
+  "pubhealth_true": 70,
+  "halueval_true": 2,
+  "arc_false": 11,
+  "arc_true": 8
+ }
+}
