@@ -1,4 +1,27 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:257DE0,50:00B894,100:F2A600&height=150&section=header&text=Vidya%20Open&fontColor=ffffff&fontSize=48&desc=Free%2C%20offline%2C%20verified%20education%20for%20every%20human&descSize=15&descAlignY=72" alt="Vidya Open" width="100%"/>
+</p>
+
 # Vidya Open 📚
+
+<p align="center"><a href="https://keyur140.github.io/Vidya-Open/"><img alt="Open the live app" src="https://img.shields.io/badge/LIVE%20APP-open%20it%20in%20your%20browser%2C%20works%20offline%20after%20the%20first%20visit-257DE0?style=for-the-badge"></a></p>
+
+**▶ Open the app in your browser:** [keyur140.github.io/Vidya-Open](https://keyur140.github.io/Vidya-Open/) (works offline after the first visit) · **⬇ Download everything:** [latest release](https://github.com/keyur140/Vidya-Open/releases/latest) · **Results:** [BENCHMARKS.md](BENCHMARKS.md) · **What went wrong and what was done:** [ISSUES.md](ISSUES.md)
+
+**A KP26 Research Lab project**
+
+**Free, offline, verified education for every human.** Any age, any subject, any language. No internet needed after download, no cost, no account, and learners' data never leaves their device.
+
+**Author:** KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent). Sole author; see [AUTHORS.md](AUTHORS.md).
+**ORCID:** https://orcid.org/0009-0008-5261-043X
+**Affiliations:** 1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; 2) KP26 Research Lab, London, UK
+*Conducted independently; not an official Brunel University London project.*
+*KP26 Research Lab is the author's personal research name.*
+**Lab contact:** kp26.research.lab@gmail.com
+
+**Use of AI assistance:** The idea, the design and every key decision are the author's. The software, the lesson drafts, the translation reviews and the documents were prepared with the help of an AI assistant (Claude, by Anthropic), under the author's direction. All translation reviews and blind audits were done by AI, not by native speakers. AI tools are not authors.
+
+Licence: code AGPL-3.0-only, or a separate commercial licence (dual licence, see `COMMERCIAL.md`); lessons CC BY-SA 4.0 (see `LICENSE-CONTENT.md`). Version 0.1.0.
 
 [![version](https://img.shields.io/badge/version-0.1.0-blue)](CHANGES.md)
 [![licence: AGPL-3.0-only or commercial](https://img.shields.io/badge/code-AGPL--3.0--only%20or%20commercial%20(dual%20licence)-green)](LICENSE)
@@ -6,15 +29,17 @@
 [![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational)](BENCHMARKS.md)
 [![audits](https://img.shields.io/badge/blind%20audits-136%20(60%20failed%2C%20all%20listed)-orange)](BENCHMARKS.md)
 [![tests](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/Vidya-Open/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/Vidya-Open)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-a6ce39)](https://orcid.org/0009-0008-5261-043X)
 
-**▶ Open the app in your browser:** [keyur140.github.io/Vidya-Open](https://keyur140.github.io/Vidya-Open/) (works offline after the first visit) · **⬇ Download everything:** [latest release](https://github.com/keyur140/Vidya-Open/releases/latest) · **Results:** [BENCHMARKS.md](BENCHMARKS.md) · **What went wrong and what was done:** [ISSUES.md](ISSUES.md)
-
-**Free, offline, verified education for every human.** Any age, any subject, any language. No internet needed after download, no cost, no account, and learners' data never leaves their device.
-
-**Author:** KEYUR SHAILESHKUMAR PATEL · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
-MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK · KP26 Research Lab, London, UK · Contact: kp26.research.lab@gmail.com
-*Conducted independently; not an official Brunel University London project.* Sole author; see [AUTHORS.md](AUTHORS.md).
+```mermaid
+timeline
+    title Project timeline
+    Nov 2026 : App, lessons and research plan built : First machine translations
+    28 Nov to 16 Dec 2026 : AI review of every sentence in 16 languages : Blind AI audits, failed ones kept on record
+    17 Dec 2026 : First public release 0.1.0 on GitHub : Live app page and wiki
+    Next : OSF registration of the research plan : Native-speaker review : Confirmatory runs, once, after registration
+```
 
 
 <!-- PLAIN:START -->
@@ -158,7 +183,7 @@ Every chart is drawn by code from the result files in this repository (`scripts/
 
 **Use the app now:** open [https://keyur140.github.io/Vidya-Open/](https://keyur140.github.io/Vidya-Open/) on a phone or computer, then "Add to Home screen" / "Install".
 
-**Run your own copy (no installation):**
+**Run your own copy (no installation):** download the [latest release](https://github.com/keyur140/Vidya-Open/releases/latest), unzip it, then double-click `run_app.bat` (Windows) or run `bash run_app.sh` (macOS, Linux). Or by hand:
 ```bash
 python -m http.server 8000 -d app
 # open http://localhost:8000 on a phone or computer, then "Add to Home screen" / "Install"
@@ -248,6 +273,9 @@ review/              working files of the AI translation review: decisions, kept
 scripts/             small tools (BENCHMARKS.md table)
 DECISIONS.md         every design change made after seeing test results
 CHANGES.md           what changed, by date; ISSUES.md: every problem found and what was done
+run_app.sh / .bat    start the app on your own computer (needs Python); then open http://localhost:8000
+.github/workflows/   tests, live app page, wiki copy, release, OpenSSF Scorecard
+wiki/                the pages of the GitHub wiki
 BENCHMARKS.md        every benchmark and every blind translation audit, failed ones included
 INFRASTRUCTURE.md    what the build and the app need, and what was measured
 SHA256SUMS.txt       fingerprints of every file; MERKLE_ROOT.txt
