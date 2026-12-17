@@ -2,6 +2,9 @@
 # Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
 # Started by hand only (Actions tab, "release", "Run workflow"). The zip is rebuilt from the registered commit and the
 # release is refused unless its SHA-256 equals the SHA-256 of the zip held on OSF.
+# The tag is put on the current commit of main, not on the registered commit: GitHub refuses to let a workflow tag an
+# older commit whose workflow files differ from main (first try, 17 Dec 2026: HTTP 403). So the workflow also refuses
+# to run if anything other than documents and workflow files changed since the registered commit.
 name: release
 on:
   workflow_dispatch:
@@ -27,6 +30,11 @@ jobs:
         run: pip install -r requirements.txt
       - name: Check out the registered commit beside the current one
         run: git worktree add "$RUNNER_TEMP/registered" "$REGISTERED_COMMIT"
+      - name: Nothing but documents and workflow files changed since the registered commit
+        run: |
+          set -eu
+          CHANGED=$(git diff --name-only "$REGISTERED_COMMIT" HEAD -- app packs vidya data data_cards runs reports tests scripts review reviews docs/figures docs/screenshots preregistration/osf_preregistration.md verify.py run_all.py requirements.txt LICENSE LICENSE-CONTENT.md COMMERCIAL.md NOTICE.md)
+          if [ -n "$CHANGED" ]; then echo "::error::Changed since the registered commit: $CHANGED"; exit 1; fi
       - name: Every file of the registered commit matches its SHA256SUMS.txt
         working-directory: ${{ runner.temp }}/registered
         run: python verify.py
@@ -46,7 +54,9 @@ jobs:
             echo '```'
             echo "Merkle root of the files inside: \`$(cat MERKLE_ROOT.txt)\`"
             echo
-            echo "Made from commit \`${REGISTERED_COMMIT}\`, the commit registered on OSF: https://doi.org/10.17605/OSF.IO/2GE6C. The same zip, with the same SHA-256, is held there."
+            echo "The attached zip is made from commit \`${REGISTERED_COMMIT}\`, the commit registered on OSF: https://doi.org/10.17605/OSF.IO/2GE6C. The same zip, with the same SHA-256, is held there."
+            echo
+            echo "The tag \`${TAG}\` points at the later commit \`${GITHUB_SHA}\`. It differs from the registered commit only in documents and workflow files that record the registration; no lesson, pack, code or result file changed (the workflow checks this). GitHub's own \"Source code\" downloads below are of that later commit; the attached zip is the registered one."
           } > "$RUNNER_TEMP/notes.md"
           cat "$RUNNER_TEMP/$ZIP.sha256" >> "$GITHUB_STEP_SUMMARY"
       - name: Publish the release
@@ -54,7 +64,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "$TAG" \
-            --target "$REGISTERED_COMMIT" \
+            --target "$GITHUB_SHA" \
             --title "Vidya Open 0.1.0 (first public release, registered on OSF)" \
             --notes-file "$RUNNER_TEMP/notes.md" \
             "$RUNNER_TEMP/vidya-open-0.1.0.zip" "$RUNNER_TEMP/vidya-open-0.1.0.zip.sha256"

@@ -36,5 +36,5 @@ are recorded on this page, in `preregistration/REGISTERED.md`, in `README.md`, `
 2. Done, 17 December 2026: the zip, the plan, the benchmarks and the checksum files were attached to the OSF registration draft, and each uploaded file was checked against its SHA-256.
 3. Done, 17 December 2026: the author chose the foreknowledge statement, gave the go, and approved the registration. A registration cannot be undone.
 4. Done, 17 December 2026: link, DOI, commit and fingerprints are written here and in `README.md`, `CITATION.cff`, `.zenodo.json` and the wiki.
-5. The release zip is published on GitHub by the `release` workflow, which the author starts. It is built from the registered commit.
+5. The release zip is published on GitHub by the `release` workflow. It is built from the registered commit and compared with the SHA-256 on OSF. The tag `v0.1.0` sits on a later commit of the main branch that differs only in documents and workflow files (`ISSUES.md`, issue 29).
 6. Next: the confirmatory studies are run once, as registered. Any change after registration is recorded in `DECISIONS.md` and `deviations.json` with its date and reason.
