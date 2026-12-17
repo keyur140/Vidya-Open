@@ -36,7 +36,7 @@ Vidya Open is a learning app. You open it once with internet, and after that it 
 ## Limits, stated plainly
 - All translation audits were graded by AI. No native speaker has reviewed the translations yet.
 - The research is computer-only. No real learners took part.
-- The results are exploratory. The research plan is written but not yet registered on OSF.
+- The results are exploratory. The research plan was registered on OSF on 17 December 2026 ([doi 10.17605/OSF.IO/2GE6C](https://doi.org/10.17605/OSF.IO/2GE6C)); the final tests it describes have not been run yet.
 - The release is not signed with a key yet; file fingerprints are in place.
 
 ## Pages

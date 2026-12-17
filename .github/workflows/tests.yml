@@ -27,3 +27,25 @@ jobs:
         run: |
           python scripts/benchmarks_table.py
           git diff --exit-code BENCHMARKS.md
+  registered-zip:
+    # The zip held on OSF (https://doi.org/10.17605/OSF.IO/2GE6C) can be rebuilt byte for byte from the registered commit.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      REGISTERED_COMMIT: 7bdf0c53c00d3276236d79a870f73befb7158b68
+      REGISTERED_ZIP_SHA256: 017950a576cf4e1e5878a91f0e0937ce2943d17a2a54c84b0b1bee9d3aed1c3f
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Rebuild the registered zip and compare its SHA-256 with the one on OSF
+        run: |
+          set -eu
+          git worktree add "$RUNNER_TEMP/registered" "$REGISTERED_COMMIT"
+          cd "$RUNNER_TEMP/registered"
+          python scripts/make_release_zip.py "$RUNNER_TEMP/vidya-open-0.1.0.zip"
+          echo "$REGISTERED_ZIP_SHA256  vidya-open-0.1.0.zip" > "$RUNNER_TEMP/expected.sha256"
+          cd "$RUNNER_TEMP" && sha256sum -c expected.sha256

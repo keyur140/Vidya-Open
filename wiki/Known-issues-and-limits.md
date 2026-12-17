@@ -9,7 +9,7 @@ Things went wrong while this was built, and some things are not done. They are a
 ## Open on the day of release
 - **No native-speaker review.** Every translation is AI-checked only. The words to check first are listed per language in [review/native/](https://github.com/keyur140/Vidya-Open/tree/main/review/native).
 - **No real learners.** The research is computer-only; learners are simulated.
-- **Not registered yet.** The research plan is written; registering it on OSF is the author's step, planned by 26 December 2026.
+- **Final tests not run yet.** The research plan was registered on OSF on 17 December 2026 ([doi 10.17605/OSF.IO/2GE6C](https://doi.org/10.17605/OSF.IO/2GE6C)). The confirmatory studies it describes are still to be run, once.
 - **Not signed.** No signing key exists yet; file fingerprints are in place.
 - **England-curriculum lessons are English only.** The 10,119 Oak National Academy lessons are not translated.
 - **The fact checker is very strict.** On practice claims written by others it let through 0 of 95 false claims but only 1 of 91 true ones.

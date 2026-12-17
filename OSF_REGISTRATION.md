@@ -4,24 +4,37 @@
 **Affiliations:** 1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; 2) KP26 Research Lab, London, UK  
 *Conducted independently; not an official Brunel University London project.*
 
-> **In easy words:** the research plan (`preregistration/osf_preregistration.md`) is not registered yet. When the author
-> registers it on OSF, the plan is locked in public before the final tests are run, so the rules cannot be changed after
-> seeing the results. This page will then hold the link, the date and the fingerprints, all copied from OSF and the files.
+> **In easy words:** the research plan is **registered and public on OSF** since 17 December 2026 (https://doi.org/10.17605/OSF.IO/2GE6C).
+> It is locked: the rules for the final tests cannot be changed after seeing the results. The final (confirmatory) tests
+> had not been run when it was registered; they are run once, as the plan says. Everything published before that is practice (exploratory).
 
 | What | Value |
 |---|---|
-| Registration | not yet (only the author can register; planned by 26 December 2026) |
+| Status | **REGISTERED** 17 December 2026, 23:11:30 UTC (approved by the author the same day; public; no embargo) |
+| Registration link and DOI | https://osf.io/2ge6c/ · https://doi.org/10.17605/OSF.IO/2GE6C |
+| Template | OSF Preregistration |
 | OSF project | none: on 17 December 2026 OSF did not allow a new project to be created, so the files are attached to the registration itself |
-| Registration draft | prepared on 17 December 2026 with the OSF Preregistration form, private until the author registers it |
-| Plan | `preregistration/osf_preregistration.md` (draft v0.1) and `reports/Preregistration.pdf` |
-| Release archived with it | `vidya-open-0.1.0.zip`, with `SHA256SUMS.txt` and `MERKLE_ROOT.txt` inside; the zip's own SHA-256 is given on the GitHub release page and on OSF |
-| Translation results archived with it | `BENCHMARKS.md`, `runs/benchmarks/translation_audits.json`, every audit's sample, key and grades (`runs/translate/audit/`, `runs/ui_translate/audit/`), failed audits included |
+| Plan | `preregistration/osf_preregistration.md` and `reports/Preregistration.pdf`; plan SHA-256 `705f39c0b8f46ae1f2f53e8314d7015ef938e67c39493a2b5ca2b35d59b2fa21` |
+| Git commit registered | `7bdf0c53c00d3276236d79a870f73befb7158b68` (version 0.1.0) |
+| Release archived with it | `vidya-open-0.1.0.zip`, 192,597,232 bytes, 10,443 files, SHA-256 `017950a576cf4e1e5878a91f0e0937ce2943d17a2a54c84b0b1bee9d3aed1c3f`; Merkle root of the files inside `0241bbe9887e580897e3dff707e7ae6dccc0513e8be955d8e8c8e462eecf4b54`. The `release` workflow rebuilds this zip from the registered commit and refuses to publish if the SHA-256 differs |
+| Files on OSF | 27 files (plan, PDF, zip and its SHA-256, `SHA256SUMS.txt`, `MERKLE_ROOT.txt`, `README.md`, licence files, `REPRODUCE.md`, `INFRASTRUCTURE.md`, `DECISIONS.md`, `deviations.json`, `CHANGES.md`, `ISSUES.md`, ethics review, `BENCHMARKS.md`, audit results, `RESULTS.md`, exploratory run report, `confirmatory.py`, its dry run, the sealed manifest). OSF's SHA-256 matched the file of the registered commit for every one, before and after registering |
+| Foreknowledge statement (the author's choice) | "Authors have observed the data, but have not performed the proposed analyses": development parts were seen and used for tuning, as the plan discloses; the sealed parts and the confirmatory sets were not opened |
+| Translation results archived with it | `BENCHMARKS.md`, `runs/benchmarks/translation_audits.json` and, inside the zip, every audit's sample, key and grades (`runs/translate/audit/`, `runs/ui_translate/audit/`), failed audits included |
 | Models | NLLB-200 distilled 600M (CTranslate2 int8), LaBSE, DeBERTa-v3-base NLI and all-MiniLM-L6-v2; SHA-256 of each model file in `REPRODUCE.md` |
-| Licence | code AGPL-3.0-only or commercial (`COMMERCIAL.md`); lessons CC BY-SA 4.0; machine-translated text CC BY-NC 4.0 (model licence) |
+| Licence | code AGPL-3.0-only or commercial (`COMMERCIAL.md`); lessons CC BY-SA 4.0; machine-translated text CC BY-NC 4.0 (model licence). OSF's own licence menu has no AGPL entry, so it shows CC BY-SA 4.0, the licence of the written plan |
+
+## Kept exactly as registered
+
+The plan `preregistration/osf_preregistration.md`, `reports/Preregistration.pdf` and the other reports are not edited after
+registration, so that their fingerprints stay equal to the copies on OSF. This is why the first lines of the plan still say
+"DRAFT v0.1, not yet frozen" and "the OSF DOI will be added here": that was true when the file was locked. The link and the DOI
+are recorded on this page, in `preregistration/REGISTERED.md`, in `README.md`, `CITATION.cff` and `.zenodo.json` instead.
 
 ## Steps
 
-1. Done, 17 December 2026: the repository is public on GitHub (https://github.com/keyur140/Vidya-Open). The release zip is published there by the `release` workflow, which the author starts.
-2. The same zip, the plan, the benchmarks and the checksum files are attached to the OSF registration draft, and each uploaded file is checked against its SHA-256.
-3. The author registers the plan on OSF (this locks it). Only the author can do this step.
-4. The OSF registration link and date are written here and in `preregistration/osf_preregistration.md`; then the confirmatory studies are run once.
+1. Done, 17 December 2026: the repository is public on GitHub (https://github.com/keyur140/Vidya-Open).
+2. Done, 17 December 2026: the zip, the plan, the benchmarks and the checksum files were attached to the OSF registration draft, and each uploaded file was checked against its SHA-256.
+3. Done, 17 December 2026: the author chose the foreknowledge statement, gave the go, and approved the registration. A registration cannot be undone.
+4. Done, 17 December 2026: link, DOI, commit and fingerprints are written here and in `README.md`, `CITATION.cff`, `.zenodo.json` and the wiki.
+5. The release zip is published on GitHub by the `release` workflow, which the author starts. It is built from the registered commit.
+6. Next: the confirmatory studies are run once, as registered. Any change after registration is recorded in `DECISIONS.md` and `deviations.json` with its date and reason.

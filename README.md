@@ -29,6 +29,7 @@ Licence: code AGPL-3.0-only, or a separate commercial licence (dual licence, see
 [![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational)](BENCHMARKS.md)
 [![audits](https://img.shields.io/badge/blind%20audits-136%20(60%20failed%2C%20all%20listed)-orange)](BENCHMARKS.md)
 [![tests](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml)
+[![OSF preregistration](https://img.shields.io/badge/OSF%20preregistration-10.17605%2FOSF.IO%2F2GE6C-2a9d8f)](https://doi.org/10.17605/OSF.IO/2GE6C)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/Vidya-Open/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/Vidya-Open)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-a6ce39)](https://orcid.org/0009-0008-5261-043X)
 
@@ -37,8 +38,8 @@ timeline
     title Project timeline
     Nov 2026 : App, lessons and research plan built : First machine translations
     28 Nov to 16 Dec 2026 : AI review of every sentence in 16 languages : Blind AI audits, failed ones kept on record
-    17 Dec 2026 : First public release 0.1.0 on GitHub : Live app page and wiki
-    Next : OSF registration of the research plan : Native-speaker review : Confirmatory runs, once, after registration
+    17 Dec 2026 : First public release 0.1.0 on GitHub : Live app page and wiki : Research plan registered on OSF (doi 10.17605/OSF.IO/2GE6C)
+    Next : Confirmatory runs, once, as registered : Native-speaker review
 ```
 
 
@@ -83,7 +84,7 @@ timeline
 
 **Is it up to date?** Facts are re-checked continuously: on every new version, any time on demand, and whenever a source page changes. Each lesson shows the date it was last checked, and a lesson not re-checked for 30 days is marked 're-check due'.
 
-**How sure can we be?** These are practice (exploratory) results that guide the design. The final tests are written down in advance in an OSF preregistration, so the rules cannot be changed after seeing results. Every file has a SHA-256 fingerprint, so anyone can re-run everything and check that nothing was altered.
+**How sure can we be?** These are practice (exploratory) results that guide the design. The final tests are written down in advance in an OSF preregistration (registered on 17 December 2026, https://doi.org/10.17605/OSF.IO/2GE6C), so the rules cannot be changed after seeing results. Every file has a SHA-256 fingerprint, so anyone can re-run everything and check that nothing was altered.
 
 <details><summary><b>Word list</b> (what the technical words mean)</summary>
 
@@ -177,7 +178,7 @@ Every chart is drawn by code from the result files in this repository (`scripts/
 | **Visual learning** | A picture in every lesson; original mascot Vidi the owl; cartoon counting objects; tap-to-count; step-by-step examples; stars, medals and celebrations | ✅ Built; accessibility audit 0 violations (axe-core, WCAG 2.1 A/AA, 11 screens) |
 | **Exploratory E2: readability** | Is every lesson easy enough to read for its age? | ✅ 7/65 were too hard; rewritten (D6); now 0/65 |
 | **Exploratory E3: course journey** | 1,000 simulated learners take the whole course | ✅ Median 866 questions for the 64 lessons that have questions (the 65th, first numbers, is done with a grown-up); see the Exploratory Run Report |
-| **Open science** | OSF preregistration draft, SHA-256 manifest + Merkle root, byte-identical rebuild, decision log, run manifests | ✅ |
+| **Open science** | OSF preregistration (registered 17 Dec 2026, [doi 10.17605/OSF.IO/2GE6C](https://doi.org/10.17605/OSF.IO/2GE6C)), SHA-256 manifest + Merkle root, byte-identical rebuild, decision log, run manifests | ✅ |
 
 ## Quick start
 
@@ -263,7 +264,7 @@ app/                 offline PWA (HTML/CSS/JS, service worker, packs, language l
 vidya/               Python: taxonomy, catalog, maths pack builder + checker, verifier, fetchers, studies
 data/                taxonomy (ISCED, ISO 639-3), data catalog, fixtures, manual evidence template
 packs/               built lesson packs (+ build reports)
-preregistration/     OSF preregistration draft (methods)
+preregistration/     the research plan as registered on OSF (methods); REGISTERED.md holds the link
 data_cards/          what each dataset is, how it was made, known limits
 reports/             RESULTS.md, results.json, Project_Brief.pdf, Introduction.pdf, impact_report.pdf
 runs/                machine-readable manifests for every run, e2e screenshots
@@ -329,7 +330,7 @@ Improvement happens in three checkable ways.
 ## Roadmap
 
 1. Keep cross-checking Oak National Academy's key points against other publishers (all 11,030 lesson pages are read; D35, D36).
-2. Take the external reviewer's answers on the outside test into the preregistration, run the Atlas with internet once, then freeze the preregistration on OSF and run the sealed outside test once.
+2. Done on 17 December 2026: the research plan is registered on OSF (https://doi.org/10.17605/OSF.IO/2GE6C). Next, as registered: run the Atlas with internet once and the sealed outside test once.
 3. Run Studies 2C and 3 with free local models.
 4. Raise 3-source coverage: add more trusted publishers, and test a meaning-based matcher against the same planted false facts
    (today 3 publishers confirm very few facts, so subject lessons are held; maths is checked by code and is available).
@@ -365,7 +366,7 @@ BibTeX:
   note    = {ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.}
 }
 ```
-Machine-readable metadata: [CITATION.cff](CITATION.cff). An OSF DOI will be added after registration.
+Machine-readable metadata: [CITATION.cff](CITATION.cff). Research plan registered on OSF on 17 December 2026: https://doi.org/10.17605/OSF.IO/2GE6C (details in [OSF_REGISTRATION.md](OSF_REGISTRATION.md)).
 
 ## Licences
 

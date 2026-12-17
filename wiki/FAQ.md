@@ -28,4 +28,4 @@ Yes, free of charge, under the licences on the [Licence and citation](Licence-an
 Run `python verify.py`. See [Reproduce and verify](Reproduce-and-verify).
 
 **Is the research plan registered?**
-Not yet. See [Preregistration and OSF](Preregistration-and-OSF).
+Yes, on OSF, since 17 December 2026: https://doi.org/10.17605/OSF.IO/2GE6C. See [Preregistration and OSF](Preregistration-and-OSF).
