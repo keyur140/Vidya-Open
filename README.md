@@ -102,6 +102,19 @@ flowchart LR
 
 All of this happens once, before release, on one ordinary computer. The learner's phone only opens the finished files: no internet, no server and no AI service while learning. What the infrastructure is and what was measured: [INFRASTRUCTURE.md](INFRASTRUCTURE.md).
 
+## Results in pictures
+
+Every chart is drawn by code from the result files in this repository (`scripts/benchmark_charts.py`, `vidya/impact_charts.py`, `vidya/figures.py`).
+
+![Every blind translation audit per language: 136 run, 60 failed, all on record](docs/figures/f11_audits_by_language.png)
+
+| | |
+|---|---|
+| ![What the audits checked](docs/figures/f12_audits_by_kind.png) | ![Lessons and interface texts translated per language](reports/figures/languages.png) |
+| ![Megabytes a learner downloads](reports/figures/download.png) | ![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png) |
+
+*Reading the charts:* blue means an audit passed with 0 serious errors, orange means it failed; a failed audit stays on record, everything it found is fixed, and a new audit with a fresh sample is run. All graders are AI. No native speaker has reviewed the translations yet. Numbers and files: [BENCHMARKS.md](BENCHMARKS.md).
+
 ## What is inside (version 0.1.0)
 
 | Part | What it does | Status |
@@ -216,7 +229,7 @@ A longer, easy-language impact report is in [`reports/impact_report.pdf`](report
 
 All 65 lesson pictures: [docs/figures/lesson_gallery.png](docs/figures/lesson_gallery.png) · Mascot: [docs/figures/mascot.png](docs/figures/mascot.png)
 
-Screenshots are captured automatically by `tests/e2e/screenshots.py`. Charts are in `docs/figures/`.
+Screenshots are captured automatically by `tests/e2e/screenshots.py`. Charts are in `docs/figures/` and `reports/figures/`.
 
 ## Project structure
 

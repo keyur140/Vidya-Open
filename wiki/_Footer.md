@@ -1,0 +1,1 @@
+Vidya Open 0.1.0. Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X, KP26 Research Lab, London. Conducted independently; not an official Brunel University London project. These pages are copied from the `wiki/` folder of the repository; please propose changes there.

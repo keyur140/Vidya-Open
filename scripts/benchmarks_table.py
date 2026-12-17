@@ -69,6 +69,7 @@ def main():
       'accessibility and speed.\n')
     # languages
     w('## Languages: where each one stands\n')
+    w('![Blind audits per language: passed and failed](docs/figures/f11_audits_by_language.png)\n')
     w('| Language | Last full pass | Lessons offered | Lesson sentences passing all checks | Interface strings translated | Blind audits run | Failed | Last audit of each kind |')
     w('|---|---|---|---|---|---|---|---|')
     by = collections.defaultdict(list)
@@ -85,6 +86,7 @@ def main():
     w('')
     # all audits
     w('## Every blind translation audit\n')
+    w('![Blind audits by what they checked](docs/figures/f12_audits_by_kind.png)\n')
     w('"Serious" means a wrong meaning, a wrong subject word, a wrong number, broken text, or English left where the language '
       'has a word. "Minor" means right meaning but awkward wording. Graders are AI (Claude subagents), blind to which texts '
       'were changed. Files: `runs/translate/audit/` and `runs/ui_translate/audit/` (sample, key and grades of each seed).\n')
@@ -123,6 +125,8 @@ def main():
         s = J('runs/search/dev_eval.json')['right_lesson_in_top_3']['all']
         row('Search: right lesson in the top 3 (80 test queries)', f"{s['finder']} of {s['n']} (old search {s['old']})", '', 'runs/search/dev_eval.json')
     except (OSError, KeyError): pass
+    w('\n![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png)\n')
+    w('\nCharts are drawn from the same result files by `python3 scripts/benchmark_charts.py`.\n')
     w('\nSide-by-side facts with Kolibri and Kiwix (no ranking): `runs/benchmarks/offline_comparison.md`. What the infrastructure is and what was measured: `INFRASTRUCTURE.md`.\n')
     w('## Known limits\n')
     w('- All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.')

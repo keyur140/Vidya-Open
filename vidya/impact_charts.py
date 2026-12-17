@@ -213,10 +213,16 @@ def fig_languages() -> Path | None:
         a1.text(tr[k]["lessons_offered"] + 2, i, str(tr[k]["lessons_offered"]), va="center", fontsize=7.5)
     a1.set_yticks(list(y)); a1.set_yticklabels([NAMES.get(k, k) for k in langs], fontsize=8); a1.invert_yaxis()
     a1.set_title(f"Lessons fully translated (of {tr[langs[0]]['lessons']})", fontsize=9, color=PAL["blue"], loc="left")
-    model = [100 * (ui[k]["from_glossary"] + ui[k]["from_model"]) / ui[k]["strings_total"] if k in ui else 0 for k in langs]
-    draft = [100 * ui[k].get("from_ai_draft", 0) / ui[k]["strings_total"] if k in ui else 0 for k in langs]
-    a2.barh(y, model, color=PAL["teal"], label="open model + word list")
-    a2.barh(y, draft, left=model, color=PAL["orange"], label="AI draft, passed the checks")
+    pc = lambda k, f: 100 * f(ui[k]) / ui[k]["strings_total"] if k in ui else 0
+    rew = [pc(k, lambda m: m.get("reviewed_rewrite", 0)) for k in langs]
+    conf = [pc(k, lambda m: m.get("reviewed_confirmed", 0)) for k in langs]
+    rest = [pc(k, lambda m: max(0, m["translated"] - m.get("reviewed_rewrite", 0) - m.get("reviewed_confirmed", 0))) for k in langs]
+    a2.barh(y, rew, color=PAL["blue"], label="AI-reviewed and rewritten")
+    a2.barh(y, conf, left=rew, color=PAL["orange"], label="AI-reviewed and confirmed")
+    a2.barh(y, rest, left=[a + b for a, b in zip(rew, conf)], color=PAL["grey"], label="other")
+    for i, k in enumerate(langs):
+        if k in ui:
+            a2.text(2, i, f"{ui[k]['translated']:,} of {ui[k]['strings_total']:,}", va="center", ha="left", fontsize=7, color="white")
     a2.set_xlim(0, 100); a2.set_title("Buttons and menus translated (%)", fontsize=9, color=PAL["teal"], loc="left")
     a2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.07), ncol=2, fontsize=7.5, frameon=False)
     fig.suptitle("Learning in a mother tongue: never half-translated", fontsize=10, color=PAL["purple"], x=0.02, ha="left")

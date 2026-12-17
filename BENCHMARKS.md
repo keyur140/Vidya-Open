@@ -9,6 +9,8 @@ Conducted independently; not an official Brunel University London project.
 
 ## Languages: where each one stands
 
+![Blind audits per language: passed and failed](docs/figures/f11_audits_by_language.png)
+
 | Language | Last full pass | Lessons offered | Lesson sentences passing all checks | Interface strings translated | Blind audits run | Failed | Last audit of each kind |
 |---|---|---|---|---|---|---|---|
 | Gujarati (`guj`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,579 of 1,580 (1 identical to English) | 21 | 8 | lesson: seed 84 PASS; interface: seed early ui3 PASS; mini (lesson + interface): seed 83 PASS; word senses by course: seed 776 PASS |
@@ -29,6 +31,8 @@ Conducted independently; not an official Brunel University London project.
 | Urdu (`urd`) | 44 | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 (3 identical to English) | 5 | 1 | interface: seed 541 PASS; lesson: seed 543 PASS; mini (lesson + interface): seed 544 PASS; word senses by course: seed 773 PASS |
 
 ## Every blind translation audit
+
+![Blind audits by what they checked](docs/figures/f12_audits_by_kind.png)
 
 "Serious" means a wrong meaning, a wrong subject word, a wrong number, broken text, or English left where the language has a word. "Minor" means right meaning but awkward wording. Graders are AI (Claude subagents), blind to which texts were changed. Files: `runs/translate/audit/` and `runs/ui_translate/audit/` (sample, key and grades of each seed).
 
@@ -183,6 +187,12 @@ In all: 136 audits, 76 passed, **60 failed**; 81,372 items graded.
 | Screen sizes (phone to desktop, 3 languages incl. right-to-left) | 100 screens; no sideways scroll 100; buttons under 40 px 0; passed True |  | `runs/responsive/results.json` |
 | Speed (simulated: CPU 6x slower, 360x640, slow network, first visit) | first screen 5,050 ms, lesson 183 ms, 274,722 bytes |  | `runs/perf/current.json` |
 | Search: right lesson in the top 3 (80 test queries) | 78 of 80 (old search 29) |  | `runs/search/dev_eval.json` |
+
+![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png)
+
+
+Charts are drawn from the same result files by `python3 scripts/benchmark_charts.py`.
+
 
 Side-by-side facts with Kolibri and Kiwix (no ranking): `runs/benchmarks/offline_comparison.md`. What the infrastructure is and what was measured: `INFRASTRUCTURE.md`.
 

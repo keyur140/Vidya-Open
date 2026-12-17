@@ -1,0 +1,21 @@
+# Known issues and limits
+
+## In easy words
+Things went wrong while this was built, and some things are not done. They are all written down, with what was done about each one.
+
+## The list
+[ISSUES.md](https://github.com/keyur140/Vidya-Open/blob/main/ISSUES.md) has 26 entries on 17 December 2026: what was wrong, how it was found, what was done, and whether it is fixed or open.
+
+## Open on the day of release
+- **No native-speaker review.** Every translation is AI-checked only. The words to check first are listed per language in [review/native/](https://github.com/keyur140/Vidya-Open/tree/main/review/native).
+- **No real learners.** The research is computer-only; learners are simulated.
+- **Not registered yet.** The research plan is written; registering it on OSF is the author's step, planned by 26 December 2026.
+- **Not signed.** No signing key exists yet; file fingerprints are in place.
+- **England-curriculum lessons are English only.** The 10,119 Oak National Academy lessons are not translated.
+- **The fact checker is very strict.** On practice claims written by others it let through 0 of 95 false claims but only 1 of 91 true ones.
+- **Simpler wording can drift.** A spot check of 50 "Easy words" sentences found 6 that changed the meaning, so the lesson's exact words are always shown under the simpler sentence.
+- **Translated text and commercial use.** Machine-translated text made with NLLB-200 falls under that model's CC BY-NC 4.0 licence.
+
+## Report a problem
+- A wrong translation, a broken screen, a wrong fact: https://github.com/keyur140/Vidya-Open/issues
+- A security problem: see [SECURITY.md](https://github.com/keyur140/Vidya-Open/blob/main/SECURITY.md)

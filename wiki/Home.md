@@ -1,0 +1,52 @@
+# Vidya Open
+
+<p align="center"><img src="https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/mascot.png" alt="Vidi the owl, the mascot of Vidya Open" width="150"></p>
+
+![version](https://img.shields.io/badge/version-0.1.0-blue) ![code](https://img.shields.io/badge/code-AGPL--3.0--only-green) ![lessons](https://img.shields.io/badge/lessons-CC%20BY--SA%204.0-green) ![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational) ![audits](https://img.shields.io/badge/blind%20audits-136%20(60%20failed%2C%20all%20listed)-orange) ![offline](https://img.shields.io/badge/works-offline-purple)
+
+Free, offline learning app with lessons in English and 16 more languages. It runs in a web browser, needs no account, and works without internet after the first visit.
+
+- **Open the app:** https://keyur140.github.io/Vidya-Open/
+- **Download everything:** https://github.com/keyur140/Vidya-Open/releases/latest
+- **Every benchmark and audit, failed ones included:** [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md)
+- **What went wrong and what was done:** [ISSUES.md](https://github.com/keyur140/Vidya-Open/blob/main/ISSUES.md)
+
+**Author:** KEYUR SHAILESHKUMAR PATEL, ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X). MSc Artificial Intelligence student, Brunel University London; KP26 Research Lab, London. Contact: kp26.research.lab@gmail.com
+*Conducted independently; not an official Brunel University London project.*
+
+## In easy words
+Vidya Open is a learning app. You open it once with internet, and after that it works with no internet at all. It costs nothing and asks for no name or email. The lessons are in 17 languages. Computers and AI checked the translations many times, and every check is written down here, also the ones that failed. No native speaker has checked the translations yet, and no real learners have been studied.
+
+![The same app on a phone, a tablet and a laptop, in dark colours and in right-to-left languages](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/responsive_design.png)
+
+## Status on 17 December 2026 (version 0.1.0, first public release)
+
+| What | Number | Where it comes from |
+|---|---|---|
+| Lessons in English | 10,286 (167 written for Vidya Open, 10,119 from Oak National Academy) | [README](https://github.com/keyur140/Vidya-Open/blob/main/README.md) |
+| Languages besides English | 16, each with 161 of 161 lessons shown | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
+| Lesson sentences passing all checks, per language | 6,379 of 6,379 | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
+| Interface texts translated, per language | 1,575 to 1,580 of 1,580 (the rest are the same as in English) | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
+| Blind translation audits | 136 run, 60 failed, every one listed | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
+| Automated tests | 112 passed | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
+| Files with a SHA-256 fingerprint | all of them | [SHA256SUMS.txt](https://github.com/keyur140/Vidya-Open/blob/main/SHA256SUMS.txt) |
+
+![Every blind translation audit per language: 136 run, 60 failed, all on record](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f11_audits_by_language.png)
+
+## Limits, stated plainly
+- All translation audits were graded by AI. No native speaker has reviewed the translations yet.
+- The research is computer-only. No real learners took part.
+- The results are exploratory. The research plan is written but not yet registered on OSF.
+- The release is not signed with a key yet; file fingerprints are in place.
+
+## Pages
+- [Getting started](Getting-started)
+- [Languages](Languages)
+- [How a translation reaches a learner](How-translation-works)
+- [Benchmarks and audits](Benchmarks-and-audits)
+- [Infrastructure](Infrastructure)
+- [Reproduce and verify](Reproduce-and-verify)
+- [Known issues and limits](Known-issues-and-limits)
+- [Preregistration and OSF](Preregistration-and-OSF)
+- [Licence and citation](Licence-and-citation)
+- [Questions and answers](FAQ)

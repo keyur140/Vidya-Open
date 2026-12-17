@@ -8,7 +8,7 @@ claim about energy or data-centre use, because neither has been measured.
 
 ## Easy words
 Vidya Open does all the heavy work once, before release: it translates the lessons, checks every fact and sentence, and
-packs everything into signed files. A learner's phone then only opens those files. It needs no internet, no server and
+packs everything into files that each carry a fingerprint (SHA-256). A learner's phone then only opens those files. It needs no internet, no server and
 no AI service while the learner uses it. The building step used hosted AI reviewers (Claude) to check the translations;
 the finished app does not.
 
@@ -19,6 +19,10 @@ the finished app does not.
 | 1. Build (once per release) | One ordinary computer, CPU only (this run: 4 cores, 15 GB memory, no GPU) | Open models run locally: NLLB-200 distilled 600M (CTranslate2 int8, 678 MB, SHA-256 in `data/_cache/mt/model.sha256`), LaBSE sentence check (1.8 GB), NLI DeBERTa-v3 check (38 MB); rule checks, release gate, 3-source fact check, second maths solver | Final pass for 16 languages: 0.6 to 11.8 minutes per language, 80.5 minutes in all, two languages at a time (`runs/translate/manifests/*-pass44.json`); each 6,379 of 6,379 sentences ready |
 | 1b. Review (once per change) | Hosted AI (Claude), as reviewer and as blind graders | Every lesson sentence and interface string reviewed; 136 blind audits, 60 failed and fixed (`BENCHMARKS.md`) | AI-graded only (🟡); no native-speaker check yet |
 | 2. Learning (every day) | The learner's own browser, offline | Pre-built packs, local search, exact maths, encrypted local storage | 0 requests to other hosts (B1); tampered pack refused (B2); unchanged pack verified (B3); learner name not stored readably (B4) (`runs/benchmarks/privacy_integrity.json`) |
+
+![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png)
+
+![Megabytes a learner downloads](reports/figures/download.png)
 
 ## The app on the device
 - Size: 143 MB with all 358 lesson packs (110 MB packs, 33 MB code and interface); 161 lessons in each of 16 languages plus 10,286 lessons in the 70 base packs.
