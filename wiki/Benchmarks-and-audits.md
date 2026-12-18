@@ -30,6 +30,11 @@ Blue means an audit passed with 0 serious errors; orange means it failed.
 ## How to read a failed audit
 A failed audit means the graders found at least one serious error in the sample. The fail is kept. Every finding is fixed, or kept with a written reason, and a new audit with a new random seed is run. The record of what was fixed after each fail is in [CHANGES.md](https://github.com/keyur140/Vidya-Open/blob/main/CHANGES.md).
 
+## The 613 starter lessons added on 18 December 2026
+- Blind AI audits: 7 gradings, 6 failed and were kept, every finding fixed; the last one (seed 791) passed with 0 serious findings in 90 lessons. Every one of the 613 lessons was graded at least once.
+- 3-source fact check (frozen verifier, publisher copies rebuilt on 18 December 2026): 3 of 1,226 facts confirmed, so 0 of 613 lessons are shown to learners yet; 0 of 600 planted wrong facts were confirmed.
+- Details: [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) and decision D65 in [DECISIONS.md](https://github.com/keyur140/Vidya-Open/blob/main/DECISIONS.md).
+
 ## Limits
 - All graders are AI. AI graders can miss errors and can agree with each other for the wrong reason.
 - A sample audit shows the error rate of the sample; it does not prove that every sentence is right.

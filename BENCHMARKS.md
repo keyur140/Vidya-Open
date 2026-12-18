@@ -193,6 +193,18 @@ In all: 136 audits, 76 passed, **60 failed**; 81,372 items graded.
 
 In all: 7 gradings, 1 passed, **6 failed**; every one of the 613 lessons was graded at least once. Grading is by AI, not by subject experts.
 
+## 3-source fact check of the added English lessons (after registration)
+
+The frozen verifier (`vidya/verify3.py`, unchanged) with the registered settings, on publisher copies rebuilt on 18 December 2026 (`runs/sources3/`). A fact counts as confirmed only when three independent publisher families support it and none contradicts it. Reported apart from the registered run (plan rule 6d-5). Files: `runs/verify3_added/`.
+
+| Measure | Result |
+|---|---|
+| Facts confirmed by 3 families | 3 of 1,226 |
+| Facts held (fewer than 3 families) | 1,220 |
+| Facts flagged (a source seems to disagree) | 3 |
+| Lessons with every fact confirmed (shown to learners) | 0 of 613 |
+| Planted wrong facts wrongly confirmed (seeded sample) | 0 of 600 (one-sided 95% upper bound 0.50%) |
+
 ## Other benchmarks
 
 | Benchmark | Result | Date | File |

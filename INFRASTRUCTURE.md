@@ -25,7 +25,7 @@ the finished app does not.
 ![Megabytes a learner downloads](reports/figures/download.png)
 
 ## The app on the device
-- Size: 137.4 MB (137,366,832 bytes in 4,317 files) with all 358 lesson packs (113.6 MB packs, 23.7 MB everything else); 161 lessons in each of 16 languages plus 10,286 lessons in the 70 base packs.
+- Size: 143.2 MB (143,160,462 bytes in 4,328 files) with all 369 lesson packs (119.4 MB packs, 23.8 MB everything else); 161 lessons in each of 16 languages plus 10,286 lessons in the 70 base packs and 613 starter lessons in the 11 packs added on 18 December 2026 (measured with `du -sb app`).
 - First visit: 274,722 bytes transferred; first screen 5,050 ms, lesson 183 ms on a simulated low-cost phone (CPU 6 times slower, slow network) (`runs/perf/current.json`). The part of the app kept for offline use from the start is 3.8 MB (54 files listed in `app/version.json`); every other pack is fetched only when the learner opens it.
 - Screens: 100 phone-to-desktop screens checked, 0 with sideways scroll, 0 buttons under 40 px (`runs/responsive/results.json`); 44 screens, 0 accessibility violations (axe-core 4.14.0).
 - Every file has a SHA-256 in `SHA256SUMS.txt`; the Merkle root in `MERKLE_ROOT.txt`; `python verify.py` re-checks them and rebuilds the maths pack byte for byte.

@@ -19,11 +19,11 @@ Vidya Open is a learning app. You open it once with internet, and after that it 
 
 ![The same app on a phone, a tablet and a laptop, in dark colours and in right-to-left languages](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/responsive_design.png)
 
-## Status on 17 December 2026 (version 0.1.0, first public release)
+## Status on 18 December 2026 (version 0.1.0 released 17 December, plus the additions after it)
 
 | What | Number | Where it comes from |
 |---|---|---|
-| Lessons in English | 10,286 (167 written for Vidya Open, 10,119 from Oak National Academy) | [README](https://github.com/keyur140/Vidya-Open/blob/main/README.md) |
+| Lessons in English | 10,286 (167 written for Vidya Open, 10,119 from Oak National Academy), plus 613 starter lessons added 18 Dec 2026 that wait for the fact check (decision D65) | [README](https://github.com/keyur140/Vidya-Open/blob/main/README.md) |
 | Languages besides English | 16, each with 161 of 161 lessons shown | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Lesson sentences passing all checks, per language | 6,379 of 6,379 | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Interface texts translated, per language | 1,575 to 1,580 of 1,580 (the rest are the same as in English) | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |

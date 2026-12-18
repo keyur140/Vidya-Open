@@ -128,6 +128,25 @@ def main():
         w(f'\nIn all: {len(AD)} gradings, {len(AD) - fl} passed, **{fl} failed**; every one of the 613 lessons was graded at least once. '
           'Grading is by AI, not by subject experts.\n')
         json.dump(AD, open('runs/benchmarks/added_audits.json', 'w'), indent=1)
+    # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
+    if os.path.exists('runs/verify3_added/summary.json'):
+        S = J('runs/verify3_added/summary.json')
+        f, l = S['facts'], S['lessons']
+        w('## 3-source fact check of the added English lessons (after registration)\n')
+        w('The frozen verifier (`vidya/verify3.py`, unchanged) with the registered settings, on publisher copies rebuilt on '
+          '18 December 2026 (`runs/sources3/`). A fact counts as confirmed only when three independent publisher families '
+          'support it and none contradicts it. Reported apart from the registered run (plan rule 6d-5). '
+          'Files: `runs/verify3_added/`.\n')
+        w('| Measure | Result |')
+        w('|---|---|')
+        w(f"| Facts confirmed by 3 families | {f['verified']} of {f['n']:,} |")
+        w(f"| Facts held (fewer than 3 families) | {f['by_status'].get('held', 0):,} |")
+        w(f"| Facts flagged (a source seems to disagree) | {f['by_status'].get('conflict', 0)} |")
+        w(f"| Lessons with every fact confirmed (shown to learners) | {l['verified_all_facts']} of {l['n']} |")
+        if 'planted' in S:
+            p = S['planted']
+            w(f"| Planted wrong facts wrongly confirmed (seeded sample) | {p['admitted']} of {p['n']} (one-sided 95% upper bound {p['upper95_admission']:.2%}) |")
+        w('')
     # other benchmarks
     w('## Other benchmarks\n')
     w('| Benchmark | Result | Date | File |')

@@ -14,7 +14,7 @@ All the heavy work is done once, before release: translating, checking, and pack
 ![Minutes of the final translation pass per language](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f13_build_minutes.png)
 
 ## The app on the device
-- Size: 137.4 MB with all 358 lesson packs.
+- Size: 143.2 MB with all 369 lesson packs (11 packs of starter lessons added on 18 December 2026).
 - First visit: 274,722 bytes transferred; first screen 5,050 ms and a lesson 183 ms on a simulated low-cost phone.
 - Optional, experimental AI tutor: off by default. If switched on, it downloads a small open model once (SmolLM2-1.7B) and runs it on the device (needs WebGPU). It is not covered by the automated tests.
 

@@ -1355,6 +1355,35 @@ Every box of the subject map now has one short English lesson. A computer model 
 and repaired what it found, and separate blind checks were repeated until one passed with no serious problem. Learners still see
 a lesson only after its facts are confirmed by three independent publishers or by a named expert.
 
+### Addendum to D65 (2026-12-18, 16:30 London): result of the 3-source fact check
+Run with the frozen verifier (`vidya/verify3.py`, unchanged), settings `VIDYA_MATCH=meaning`, `VIDYA_G4=1`, all publishers of
+`DEFAULT_ENABLED`; FOLDOC could not vote (DEV-2). Publisher copies rebuilt on 18 December 2026; their fingerprints and what could not
+be read are in `runs/sources3/` (`snapshots.json`, `rebuild_20261218.md`). Runner `scripts/added_content/verify_added.py`, summary
+`scripts/added_content/summarise_verification.py`, results in `runs/verify3_added/` (`summary.json`, `fact_verification.json`,
+`planted_verification.json`, manifests).
+- **Facts:** 3 of 1,226 confirmed by three independent publisher families (95% interval 0.05% to 0.71%); 1,220 held; 3 flagged
+  because a source sentence seemed to disagree.
+- **Lessons:** 0 of 613 have every fact confirmed, so all 613 stay "held": visible in reviewer mode, not shown to learners.
+- **Planted wrong facts** (seeded sample of 600 of the 2,422 made, size fixed before the run): 0 wrongly confirmed (one-sided 95%
+  upper bound 0.50%).
+- **Why so few:** every publisher copy answered (only FOLDOC reported an error). At least one publisher supported 95 of the 1,226
+  facts (7.7%), against 156 of 378 (41%) for the 0.1.0 lessons in the November development run; the drop is the same for copies
+  that are fixed dumps (Simple English Wikipedia 2023, OpenStax), so it comes from the facts, not from the rebuilt copies. The new
+  facts are longer (14.3 words against 10.7) and more specialised; support falls with the level (level 3: 21 of 122 facts found at
+  least one publisher; level 8: 4 of 160).
+- **The three flagged facts, read by the AI assistant:** 0411:2 "Money paid to workers for the work they do is called wages" (the
+  disagreeing sentences define "danger money" and "dirty money": a false alarm); 1021:2 "Mosquitoes lay their eggs in still water"
+  (the sentence is about El Niño and mosquitoes moving to towns: a false alarm); 0612:4 "A unique number that identifies a device
+  on a network is called an IP address" (the sentence defines a MAC address, and the wording does fit both: loose wording, to be
+  reworded in the next round). No lesson text was changed after the run.
+- **What would let learners see these lessons:** facts that three publisher families confirm, or approval by a named teacher or
+  subject expert (the app's rule, unchanged).
+
+### In plain words
+The fact checker looked for every new fact in the copies of trusted websites. It found three independent confirmations for only
+3 of the 1,226 facts, so none of the new lessons can be shown to learners yet. It also let none of the 600 deliberately wrong
+facts through. The new lessons stay in the app for reviewers until teachers or experts check them.
+
 ## Decision D66 (2026-12-18): curriculum views for India, the USA and Singapore (plan 6e, E4; exploratory)
 **Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
 **What:** topic maps in `data/curricula/` (made by `scripts/curricula/*.py`), each with the source document, its SHA-256 and the

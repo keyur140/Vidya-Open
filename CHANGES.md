@@ -268,6 +268,9 @@ Work after the registration; the registered zip, the plan and release 0.1.0 are 
 - The 0.1.0 packs are byte-identical (checked by `tests/test_added.py` against `data/added/frozen_packs_0.1.0.json`).
 - New tools in `scripts/added_content/`: `gen_lessons.py`, `assemble.py`, `term_check.py`, `term_plan.py`, `show.py`, `verify_added.py`;
   builder `vidya/subjects/added.py`; corrections with reasons in `data/added/corrections/`.
+- 3-source fact check of the 613 added lessons (frozen verifier, publisher copies rebuilt on 18 December 2026, `runs/sources3/`):
+  3 of 1,226 facts confirmed, 0 of 613 lessons fully confirmed, so all stay held for learners; 0 of 600 planted wrong facts
+  confirmed (addendum to D65, `runs/verify3_added/summary.json`, table in `BENCHMARKS.md`).
 - Curriculum views (plan 6e, exploratory, decision D66): topic maps for USA Common Core (mathematics, English language arts), Singapore
   (five syllabuses) and India NCERT (four subjects, classes XI and XII) in `data/curricula/`; linking rule in `vidya/curriculum_views.py`;
   results in `runs/curricula/`. 196 of 364 topics link to a lesson; the others are listed as not covered yet.

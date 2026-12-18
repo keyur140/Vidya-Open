@@ -1,0 +1,78 @@
+{
+ "author": {
+  "affiliations": [
+   "MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK",
+   "KP26 Research Lab, London, UK"
+  ],
+  "family_names": "PATEL",
+  "given_names": "KEYUR SHAILESHKUMAR",
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "note": "Conducted independently; not an official Brunel University London project.",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "environment": {
+  "platform": "Linux-6.18.44-fc-v2836-x86_64-with-glibc2.39",
+  "python": "3.13.18"
+ },
+ "inputs": {
+  "lessons": {
+   "path": "data/added/additions.json",
+   "sha256": "0163faf44b215d5267773c59b4b94d3d9f72680e1b045ec223bd0052ff78d65f"
+  },
+  "verifier": {
+   "path": "vidya/verify3.py",
+   "sha256": "6957d9b4b764e5fd05a179e319b98759036060b26ead25d45c4cb203da008636"
+  }
+ },
+ "notes": "Added-lesson check (plan rule 6d-5); reported apart from the confirmatory run. Snapshots rebuilt 18 Dec 2026 from live pages, so they are not byte-equal to the November snapshots.",
+ "outputs": {
+  "results": {
+   "path": "runs/verify3_added/fact_verification.json",
+   "sha256": "4a68d58b272058acc3e32af6cca919e97940231e995849589532549d6f054ce2"
+  }
+ },
+ "parameters": {
+  "g4": true,
+  "match": "meaning",
+  "planted_made": 2422,
+  "planted_sample": 600,
+  "planted_seed": 20261897,
+  "publishers_dropped": [],
+  "publishers_enabled": [
+   "simplewiki",
+   "wiktionary",
+   "wordnet",
+   "foldoc",
+   "mdn",
+   "mathsisfun",
+   "who_un",
+   "fao_ilo",
+   "uk_public",
+   "uk_more",
+   "usgov_seed",
+   "us_more",
+   "canada",
+   "esa",
+   "icrc",
+   "eu",
+   "tate",
+   "uk_oak",
+   "uk_nhs",
+   "uk_metoffice",
+   "us_nasa",
+   "us_usgs",
+   "us_cdc",
+   "us_eia",
+   "us_cfpb",
+   "us_nps",
+   "eu_learning",
+   "openstax",
+   "nasa",
+   "medlineplus"
+  ]
+ },
+ "project": "Vidya Open",
+ "run": "verify3_added_real",
+ "utc_time": "2026-12-18T16:12:43Z",
+ "version": "0.1.0"
+}
