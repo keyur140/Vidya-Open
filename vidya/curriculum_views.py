@@ -7,6 +7,8 @@
 """A curriculum view re-orders the SAME lessons by another country's grades. It adds no facts and changes no check.
 
 Input: data/curricula/<id>.json, a topic map in Vidya Open's own words (topic, grade, official code where the licence allows).
+A map whose licence is not confirmed names a file under data/_cache ("text_in_cache"); its wording is read from there for
+linking and never written to the committed view.
 Rules, set before any result was seen and the same as the lesson matching of decision D48:
   1. a topic may be linked to a lesson only if both are in the same ISCED broad field and the levels differ by at most one;
   2. the text similarity (TF-IDF cosine, English stop words removed, sublinear tf) must be at least TOPIC_MIN = 0.30;
@@ -79,7 +81,17 @@ def build() -> dict:
     summary = {}
     for f in sorted((ROOT / "data" / "curricula").glob("*.json")):
         cur = json.loads(f.read_text(encoding="utf-8"))
+        cached = cur.get("text_in_cache")
+        if cached:                                     # official wording whose licence is not confirmed: read from the local cache only
+            p = ROOT / cached
+            if not p.exists():
+                summary[f.stem] = {"curriculum": cur["curriculum"], "skipped": f"local cache {cached} missing"}
+                continue
+            text = json.loads(p.read_text(encoding="utf-8"))
+            cur = {**cur, "topics": [{**t, "topic": text.get(t["code"], t.get("label", ""))} for t in cur["topics"]]}
         res = link(cur, lessons)
+        if cached:                                     # the committed view keeps codes and links, not the cached wording
+            res["rows"] = [{k: v for k, v in r.items() if k != "topic"} for r in res["rows"]]
         write_json(OUT / f"{f.stem}_view.json", res, pretty=True)
         summary[f.stem] = {k: res[k] for k in ("curriculum", "topics", "topics_with_a_lesson", "topics_not_covered_yet", "topics_covered_by_source")}
     write_json(OUT / "summary.json", {"lessons_considered": len(lessons), "views": summary}, pretty=True)

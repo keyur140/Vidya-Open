@@ -1,0 +1,4309 @@
+{
+ "curriculum": "Sweden: upper secondary school subjects (gymnasieskolan), English subject names",
+ "country": "SE",
+ "publisher": "Skolverket",
+ "licence": "open data (Skolverket Syllabus API)",
+ "source_document": {
+  "api": "https://api.skolverket.se/syllabus/v1/subjects?schooltype=GY",
+  "retrieved_utc": "2026-12-18"
+ },
+ "rule": "one topic per upper secondary subject (school type GY), ISCED level 3, named by its official English name. Language subjects (mother tongues, modern languages, sign language, Swedish, English, Latin, Greek and national minority languages) are left out: Vidya Open teaches languages in its separate language courses. Field: the ISCED-F detailed field whose name is closest in meaning to the English subject name (cosine of all-MiniLM-L6-v2 embeddings), recorded with its similarity.",
+ "status": "exploratory (plan 6e, E4)",
+ "written_by": "official English subject names",
+ "topics_by_field": {
+  "0413": 8,
+  "0414": 4,
+  "0214": 4,
+  "1015": 6,
+  "0912": 8,
+  "1041": 25,
+  "0511": 4,
+  "0211": 17,
+  "0732": 22,
+  "0716": 46,
+  "0731": 5,
+  "0231": 5,
+  "0714": 35,
+  "0811": 4,
+  "0613": 7,
+  "0721": 17,
+  "0841": 17,
+  "1014": 7,
+  "1012": 12,
+  "0922": 1,
+  "1011": 2,
+  "0715": 14,
+  "0522": 7,
+  "1032": 6,
+  "0213": 13,
+  "1013": 9,
+  "0215": 28,
+  "0212": 14,
+  "0914": 5,
+  "0831": 8,
+  "0612": 7,
+  "0611": 12,
+  "0722": 15,
+  "0713": 12,
+  "0416": 7,
+  "0223": 1,
+  "0821": 9,
+  "0712": 16,
+  "0112": 2,
+  "0915": 4,
+  "0533": 3,
+  "0532": 3,
+  "0913": 2,
+  "0923": 6,
+  "0724": 5,
+  "0222": 3,
+  "0321": 5,
+  "0311": 2,
+  "0415": 1,
+  "1031": 2,
+  "0421": 1,
+  "0531": 1,
+  "0232": 4,
+  "0917": 1,
+  "0723": 5,
+  "0812": 5,
+  "0911": 2,
+  "1021": 4,
+  "1022": 2,
+  "0541": 6,
+  "0521": 3,
+  "0313": 5,
+  "0111": 4,
+  "0312": 2,
+  "0411": 1,
+  "0221": 2,
+  "0314": 2,
+  "0114": 1
+ },
+ "topics": [
+  {
+   "code": "SE-GY-ADMI",
+   "isced_level": 3,
+   "field": "0413",
+   "field_similarity": 0.733,
+   "label": "Administration",
+   "topic": "Administration"
+  },
+  {
+   "code": "SE-GY-AFFA",
+   "isced_level": 3,
+   "field": "0414",
+   "field_similarity": 0.502,
+   "label": "Business Communication",
+   "topic": "Business Communication"
+  },
+  {
+   "code": "SE-GY-AKRO",
+   "isced_level": 3,
+   "field": "0214",
+   "field_similarity": 0.336,
+   "label": "Acrobatics",
+   "topic": "Acrobatics"
+  },
+  {
+   "code": "SE-GY-AKTI",
+   "isced_level": 3,
+   "field": "1015",
+   "field_similarity": 0.513,
+   "label": "Activities and experiences",
+   "topic": "Activities and experiences"
+  },
+  {
+   "code": "SE-GY-AKTV",
+   "isced_level": 3,
+   "field": "0413",
+   "field_similarity": 0.447,
+   "label": "Activity leadership",
+   "topic": "Activity leadership"
+  },
+  {
+   "code": "SE-GY-AKUT",
+   "isced_level": 3,
+   "field": "0912",
+   "field_similarity": 0.431,
+   "label": "Emergency care",
+   "topic": "Emergency care"
+  },
+  {
+   "code": "SE-GY-ALLM",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.402,
+   "label": "General Railway Technology",
+   "topic": "General Railway Technology"
+  },
+  {
+   "code": "SE-GY-ANAT",
+   "isced_level": 3,
+   "field": "0511",
+   "field_similarity": 0.52,
+   "label": "Anatomy and physiology",
+   "topic": "Anatomy and physiology"
+  },
+  {
+   "code": "SE-GY-ANIM",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.369,
+   "label": "Animation",
+   "topic": "Animation"
+  },
+  {
+   "code": "SE-GY-ANLA",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.757,
+   "label": "Civil Construction",
+   "topic": "Civil Construction"
+  },
+  {
+   "code": "SE-GY-ANLG",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.374,
+   "label": "Heavy Equipment Operator",
+   "topic": "Heavy Equipment Operator"
+  },
+  {
+   "code": "SE-GY-ANLN",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.435,
+   "label": "Construction Machinery Technology",
+   "topic": "Construction Machinery Technology"
+  },
+  {
+   "code": "SE-GY-ARKI",
+   "isced_level": 3,
+   "field": "0731",
+   "field_similarity": 0.569,
+   "label": "Architecture",
+   "topic": "Architecture"
+  },
+  {
+   "code": "SE-GY-ARTI",
+   "isced_level": 3,
+   "field": "0231",
+   "field_similarity": 0.318,
+   "label": "Artificial Intelligence",
+   "topic": "Artificial Intelligence"
+  },
+  {
+   "code": "SE-GY-ATVO",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.433,
+   "label": "ATV and Motorcycle Technology",
+   "topic": "ATV and Motorcycle Technology"
+  },
+  {
+   "code": "SE-GY-AUTA",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.484,
+   "label": "Automated Systems",
+   "topic": "Automated Systems"
+  },
+  {
+   "code": "SE-GY-AUTM",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.694,
+   "label": "Automation Technology",
+   "topic": "Automation Technology"
+  },
+  {
+   "code": "SE-GY-AUTO",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.393,
+   "label": "Automated Processes",
+   "topic": "Automated Processes"
+  },
+  {
+   "code": "SE-GY-AVEO",
+   "isced_level": 3,
+   "field": "0811",
+   "field_similarity": 0.421,
+   "label": "Breeding and Rearing of Horses",
+   "topic": "Breeding and Rearing of Horses"
+  },
+  {
+   "code": "SE-GY-BACE",
+   "isced_level": 3,
+   "field": "0613",
+   "field_similarity": 0.392,
+   "label": "Backend Development",
+   "topic": "Backend Development"
+  },
+  {
+   "code": "SE-GY-BAGI",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.322,
+   "label": "Baking",
+   "topic": "Baking"
+  },
+  {
+   "code": "SE-GY-BAND",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.291,
+   "label": "Bulldozer",
+   "topic": "Bulldozer"
+  },
+  {
+   "code": "SE-GY-BANK",
+   "isced_level": 3,
+   "field": "1014",
+   "field_similarity": 0.3,
+   "label": "Track Maintenance for Equestrian Sports",
+   "topic": "Track Maintenance for Equestrian Sports"
+  },
+  {
+   "code": "SE-GY-BARB",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.361,
+   "label": "Barber – Advanced",
+   "topic": "Barber – Advanced"
+  },
+  {
+   "code": "SE-GY-BARN",
+   "isced_level": 3,
+   "field": "0922",
+   "field_similarity": 0.677,
+   "label": "Child and Adolescent Care",
+   "topic": "Child and Adolescent Care"
+  },
+  {
+   "code": "SE-GY-BARR",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.348,
+   "label": "Barber – Techniques",
+   "topic": "Barber – Techniques"
+  },
+  {
+   "code": "SE-GY-BART",
+   "isced_level": 3,
+   "field": "1011",
+   "field_similarity": 0.455,
+   "label": "Bartending and Responsible Service",
+   "topic": "Bartending and Responsible Service"
+  },
+  {
+   "code": "SE-GY-BELA",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.292,
+   "label": "Road Paving",
+   "topic": "Road Paving"
+  },
+  {
+   "code": "SE-GY-BERG",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.321,
+   "label": "Rock Handling",
+   "topic": "Rock Handling"
+  },
+  {
+   "code": "SE-GY-BESO",
+   "isced_level": 3,
+   "field": "1015",
+   "field_similarity": 0.753,
+   "label": "Tourism and Hospitality",
+   "topic": "Tourism and Hospitality"
+  },
+  {
+   "code": "SE-GY-BETO",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.426,
+   "label": "Concrete",
+   "topic": "Concrete"
+  },
+  {
+   "code": "SE-GY-BEVA",
+   "isced_level": 3,
+   "field": "0522",
+   "field_similarity": 0.521,
+   "label": "Conservation biology",
+   "topic": "Conservation biology"
+  },
+  {
+   "code": "SE-GY-BEVK",
+   "isced_level": 3,
+   "field": "1032",
+   "field_similarity": 0.376,
+   "label": "Surveillance",
+   "topic": "Surveillance"
+  },
+  {
+   "code": "SE-GY-BILD",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.662,
+   "label": "Art",
+   "topic": "Art"
+  },
+  {
+   "code": "SE-GY-BILK",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.68,
+   "label": "Art – Artistic Development",
+   "topic": "Art – Artistic Development"
+  },
+  {
+   "code": "SE-GY-BILT",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.622,
+   "label": "Art Theory",
+   "topic": "Art Theory"
+  },
+  {
+   "code": "SE-GY-BILV",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.393,
+   "label": "Image and Visualization",
+   "topic": "Image and Visualization"
+  },
+  {
+   "code": "SE-GY-BIMA",
+   "isced_level": 3,
+   "field": "0413",
+   "field_similarity": 0.273,
+   "label": "BIM",
+   "topic": "BIM"
+  },
+  {
+   "code": "SE-GY-BIOD",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.324,
+   "label": "Beekeeping",
+   "topic": "Beekeeping"
+  },
+  {
+   "code": "SE-GY-BIOE",
+   "isced_level": 3,
+   "field": "0511",
+   "field_similarity": 0.561,
+   "label": "Biotechnology",
+   "topic": "Biotechnology"
+  },
+  {
+   "code": "SE-GY-BIOG",
+   "isced_level": 3,
+   "field": "0511",
+   "field_similarity": 0.79,
+   "label": "Biology",
+   "topic": "Biology"
+  },
+  {
+   "code": "SE-GY-BIOL",
+   "isced_level": 3,
+   "field": "0511",
+   "field_similarity": 0.514,
+   "label": "Biology in Aquatic Environments",
+   "topic": "Biology in Aquatic Environments"
+  },
+  {
+   "code": "SE-GY-BRAN",
+   "isced_level": 3,
+   "field": "1032",
+   "field_similarity": 0.506,
+   "label": "Fire Protection",
+   "topic": "Fire Protection"
+  },
+  {
+   "code": "SE-GY-BROD",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.415,
+   "label": "Bread-Based Café Lunches",
+   "topic": "Bread-Based Café Lunches"
+  },
+  {
+   "code": "SE-GY-BRUK",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.613,
+   "label": "Applied Music and Accompaniment",
+   "topic": "Applied Music and Accompaniment"
+  },
+  {
+   "code": "SE-GY-BUSS",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.574,
+   "label": "Bus technology",
+   "topic": "Bus technology"
+  },
+  {
+   "code": "SE-GY-BYGA",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.616,
+   "label": "Construction Structures",
+   "topic": "Construction Structures"
+  },
+  {
+   "code": "SE-GY-BYGG",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.497,
+   "label": "Land-Based Building Maintenance",
+   "topic": "Land-Based Building Maintenance"
+  },
+  {
+   "code": "SE-GY-BYGO",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.753,
+   "label": "Building and construction",
+   "topic": "Building and construction"
+  },
+  {
+   "code": "SE-GY-BYGP",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.582,
+   "label": "The Construction Process",
+   "topic": "The Construction Process"
+  },
+  {
+   "code": "SE-GY-BYGR",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.512,
+   "label": "Construction Production Management",
+   "topic": "Construction Production Management"
+  },
+  {
+   "code": "SE-GY-CADA",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.375,
+   "label": "CAD",
+   "topic": "CAD"
+  },
+  {
+   "code": "SE-GY-CAMA",
+   "isced_level": 3,
+   "field": "0912",
+   "field_similarity": 0.272,
+   "label": "CAM",
+   "topic": "CAM"
+  },
+  {
+   "code": "SE-GY-CHAK",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.73,
+   "label": "Meat Processing",
+   "topic": "Meat Processing"
+  },
+  {
+   "code": "SE-GY-CHOK",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.308,
+   "label": "Chocolate and Confectionery",
+   "topic": "Chocolate and Confectionery"
+  },
+  {
+   "code": "SE-GY-CIRK",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.304,
+   "label": "Circus",
+   "topic": "Circus"
+  },
+  {
+   "code": "SE-GY-CYKE",
+   "isced_level": 3,
+   "field": "0914",
+   "field_similarity": 0.35,
+   "label": "Bike Technology",
+   "topic": "Bike Technology"
+  },
+  {
+   "code": "SE-GY-DACS",
+   "isced_level": 3,
+   "field": "0831",
+   "field_similarity": 0.37,
+   "label": "Deck Operations",
+   "topic": "Deck Operations"
+  },
+  {
+   "code": "SE-GY-DANE",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.406,
+   "label": "Dance Technique",
+   "topic": "Dance Technique"
+  },
+  {
+   "code": "SE-GY-DANG",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.582,
+   "label": "Dance Performance",
+   "topic": "Dance Performance"
+  },
+  {
+   "code": "SE-GY-DANI",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.572,
+   "label": "Dance Improvisation and Composition",
+   "topic": "Dance Improvisation and Composition"
+  },
+  {
+   "code": "SE-GY-DANK",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.626,
+   "label": "Dance – Artistic Development",
+   "topic": "Dance – Artistic Development"
+  },
+  {
+   "code": "SE-GY-DANN",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.413,
+   "label": "Dance Technique – Extension",
+   "topic": "Dance Technique – Extension"
+  },
+  {
+   "code": "SE-GY-DANS",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.483,
+   "label": "Dance Foundations",
+   "topic": "Dance Foundations"
+  },
+  {
+   "code": "SE-GY-DANT",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.417,
+   "label": "Dance Theory",
+   "topic": "Dance Theory"
+  },
+  {
+   "code": "SE-GY-DATL",
+   "isced_level": 3,
+   "field": "0612",
+   "field_similarity": 0.399,
+   "label": "Data storage",
+   "topic": "Data storage"
+  },
+  {
+   "code": "SE-GY-DATO",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.592,
+   "label": "Automated Manufacturing",
+   "topic": "Automated Manufacturing"
+  },
+  {
+   "code": "SE-GY-DATR",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.641,
+   "label": "Computer and Communication Technology",
+   "topic": "Computer and Communication Technology"
+  },
+  {
+   "code": "SE-GY-DENU",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.341,
+   "label": "Young Horse Development",
+   "topic": "Young Horse Development"
+  },
+  {
+   "code": "SE-GY-DESI",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.496,
+   "label": "Design",
+   "topic": "Design"
+  },
+  {
+   "code": "SE-GY-DIGA",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.403,
+   "label": "Digital Creation",
+   "topic": "Digital Creation"
+  },
+  {
+   "code": "SE-GY-DIGD",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.439,
+   "label": "Digital Design",
+   "topic": "Digital Design"
+  },
+  {
+   "code": "SE-GY-DIGI",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.341,
+   "label": "Digital Pattern Making",
+   "topic": "Digital Pattern Making"
+  },
+  {
+   "code": "SE-GY-DIST",
+   "isced_level": 3,
+   "field": "0612",
+   "field_similarity": 0.318,
+   "label": "Distributed Control Systems",
+   "topic": "Distributed Control Systems"
+  },
+  {
+   "code": "SE-GY-DJUA",
+   "isced_level": 3,
+   "field": "0811",
+   "field_similarity": 0.591,
+   "label": "Animal Husbandry – Livestock",
+   "topic": "Animal Husbandry – Livestock"
+  },
+  {
+   "code": "SE-GY-DJUH",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.496,
+   "label": "Animal Husbandry – Horses",
+   "topic": "Animal Husbandry – Horses"
+  },
+  {
+   "code": "SE-GY-DJUI",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.606,
+   "label": "Pet Shop Animal Care",
+   "topic": "Pet Shop Animal Care"
+  },
+  {
+   "code": "SE-GY-DJUL",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.488,
+   "label": "Animal Husbandry – Companion Animals",
+   "topic": "Animal Husbandry – Companion Animals"
+  },
+  {
+   "code": "SE-GY-DJUP",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.516,
+   "label": "Zoo Animals",
+   "topic": "Zoo Animals"
+  },
+  {
+   "code": "SE-GY-DJUR",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.552,
+   "label": "Animals in Research",
+   "topic": "Animals in Research"
+  },
+  {
+   "code": "SE-GY-DJUT",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.488,
+   "label": "Animal Transport",
+   "topic": "Animal Transport"
+  },
+  {
+   "code": "SE-GY-DJUV",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.654,
+   "label": "Animal Health Care",
+   "topic": "Animal Health Care"
+  },
+  {
+   "code": "SE-GY-DRIF",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.267,
+   "label": "Maintenance and Reliability",
+   "topic": "Maintenance and Reliability"
+  },
+  {
+   "code": "SE-GY-DRIT",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.534,
+   "label": "Operations Technology",
+   "topic": "Operations Technology"
+  },
+  {
+   "code": "SE-GY-EKOL",
+   "isced_level": 3,
+   "field": "0522",
+   "field_similarity": 0.707,
+   "label": "Ecology in Land-Based Environments",
+   "topic": "Ecology in Land-Based Environments"
+  },
+  {
+   "code": "SE-GY-ELDI",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.455,
+   "label": "Electric Power Distribution Technology",
+   "topic": "Electric Power Distribution Technology"
+  },
+  {
+   "code": "SE-GY-ELEK",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.437,
+   "label": "Electrical Circuits",
+   "topic": "Electrical Circuits"
+  },
+  {
+   "code": "SE-GY-ELER",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.633,
+   "label": "Electronics",
+   "topic": "Electronics"
+  },
+  {
+   "code": "SE-GY-ELET",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.676,
+   "label": "Electronics Manufacturing",
+   "topic": "Electronics Manufacturing"
+  },
+  {
+   "code": "SE-GY-ELLA",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.495,
+   "label": "Electricity Theory",
+   "topic": "Electricity Theory"
+  },
+  {
+   "code": "SE-GY-ELMA",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.357,
+   "label": "Electrical Measurement Technology",
+   "topic": "Electrical Measurement Technology"
+  },
+  {
+   "code": "SE-GY-ELMO",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.383,
+   "label": "Electric Motor-Driven Systems",
+   "topic": "Electric Motor-Driven Systems"
+  },
+  {
+   "code": "SE-GY-ELTE",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.579,
+   "label": "Electrical Technology",
+   "topic": "Electrical Technology"
+  },
+  {
+   "code": "SE-GY-ELTK",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.582,
+   "label": "Electrical Technology – Railway",
+   "topic": "Electrical Technology – Railway"
+  },
+  {
+   "code": "SE-GY-ENER",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.608,
+   "label": "Energy technology",
+   "topic": "Energy technology"
+  },
+  {
+   "code": "SE-GY-ENSE",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.225,
+   "label": "Ensemble",
+   "topic": "Ensemble"
+  },
+  {
+   "code": "SE-GY-ENSM",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.552,
+   "label": "Ensemble – Artistic Development",
+   "topic": "Ensemble – Artistic Development"
+  },
+  {
+   "code": "SE-GY-ENTP",
+   "isced_level": 3,
+   "field": "0414",
+   "field_similarity": 0.486,
+   "label": "Entrepreneurship and Business",
+   "topic": "Entrepreneurship and Business"
+  },
+  {
+   "code": "SE-GY-ENTR",
+   "isced_level": 3,
+   "field": "0416",
+   "field_similarity": 0.385,
+   "label": "Entrepreneurship",
+   "topic": "Entrepreneurship"
+  },
+  {
+   "code": "SE-GY-ESTE",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.694,
+   "label": "Creative Arts Communication",
+   "topic": "Creative Arts Communication"
+  },
+  {
+   "code": "SE-GY-EURY",
+   "isced_level": 3,
+   "field": "0912",
+   "field_similarity": 0.273,
+   "label": "Eurythmy",
+   "topic": "Eurythmy"
+  },
+  {
+   "code": "SE-GY-EVEN",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.369,
+   "label": "Event Technology",
+   "topic": "Event Technology"
+  },
+  {
+   "code": "SE-GY-EXPO",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.398,
+   "label": "Visual Merchandising",
+   "topic": "Visual Merchandising"
+  },
+  {
+   "code": "SE-GY-FACK",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.401,
+   "label": "Technical Drawing and Design",
+   "topic": "Technical Drawing and Design"
+  },
+  {
+   "code": "SE-GY-FARG",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.532,
+   "label": "Marine Engineering",
+   "topic": "Marine Engineering"
+  },
+  {
+   "code": "SE-GY-FARS",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.402,
+   "label": "Fresh Foods and Delicatessen",
+   "topic": "Fresh Foods and Delicatessen"
+  },
+  {
+   "code": "SE-GY-FARU",
+   "isced_level": 3,
+   "field": "0831",
+   "field_similarity": 0.44,
+   "label": "Marine Maintenance",
+   "topic": "Marine Maintenance"
+  },
+  {
+   "code": "SE-GY-FARY",
+   "isced_level": 3,
+   "field": "0831",
+   "field_similarity": 0.327,
+   "label": "Deck Officer",
+   "topic": "Deck Officer"
+  },
+  {
+   "code": "SE-GY-FASE",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.512,
+   "label": "Building Automation Systems",
+   "topic": "Building Automation Systems"
+  },
+  {
+   "code": "SE-GY-FASG",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.483,
+   "label": "Building Automation",
+   "topic": "Building Automation"
+  },
+  {
+   "code": "SE-GY-FASH",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.512,
+   "label": "Building Services Technology",
+   "topic": "Building Services Technology"
+  },
+  {
+   "code": "SE-GY-FAST",
+   "isced_level": 3,
+   "field": "1032",
+   "field_similarity": 0.467,
+   "label": "Property Management",
+   "topic": "Property Management"
+  },
+  {
+   "code": "SE-GY-FILM",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.481,
+   "label": "Film Studies",
+   "topic": "Film Studies"
+  },
+  {
+   "code": "SE-GY-FILO",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.537,
+   "label": "Film and Television Production",
+   "topic": "Film and Television Production"
+  },
+  {
+   "code": "SE-GY-FILS",
+   "isced_level": 3,
+   "field": "0223",
+   "field_similarity": 0.591,
+   "label": "Philosophy",
+   "topic": "Philosophy"
+  },
+  {
+   "code": "SE-GY-FINI",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.474,
+   "label": "Fine Woodworking – Advanced",
+   "topic": "Fine Woodworking – Advanced"
+  },
+  {
+   "code": "SE-GY-FINN",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.482,
+   "label": "Fine Woodworking – Techniques",
+   "topic": "Fine Woodworking – Techniques"
+  },
+  {
+   "code": "SE-GY-FISE",
+   "isced_level": 3,
+   "field": "0831",
+   "field_similarity": 0.94,
+   "label": "Fisheries",
+   "topic": "Fisheries"
+  },
+  {
+   "code": "SE-GY-FISK",
+   "isced_level": 3,
+   "field": "0831",
+   "field_similarity": 0.804,
+   "label": "Fisheries and Aquatic Resource Management",
+   "topic": "Fisheries and Aquatic Resource Management"
+  },
+  {
+   "code": "SE-GY-FLOI",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.306,
+   "label": "Floristry – Advanced",
+   "topic": "Floristry – Advanced"
+  },
+  {
+   "code": "SE-GY-FLOS",
+   "isced_level": 3,
+   "field": "0416",
+   "field_similarity": 0.326,
+   "label": "Floristry – Design and Sales",
+   "topic": "Floristry – Design and Sales"
+  },
+  {
+   "code": "SE-GY-FLOT",
+   "isced_level": 3,
+   "field": "0522",
+   "field_similarity": 0.268,
+   "label": "Floristry Techniques and Composition",
+   "topic": "Floristry Techniques and Composition"
+  },
+  {
+   "code": "SE-GY-FLYA",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.334,
+   "label": "Aircraft – Gas Turbine Engines",
+   "topic": "Aircraft – Gas Turbine Engines"
+  },
+  {
+   "code": "SE-GY-FLYE",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.394,
+   "label": "Aircraft – Electricity Theory, Electronics and Digital Systems",
+   "topic": "Aircraft – Electricity Theory, Electronics and Digital Systems"
+  },
+  {
+   "code": "SE-GY-FLYG",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.344,
+   "label": "Airport Technology",
+   "topic": "Airport Technology"
+  },
+  {
+   "code": "SE-GY-FLYK",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.342,
+   "label": "Aircraft – Piston Engines",
+   "topic": "Aircraft – Piston Engines"
+  },
+  {
+   "code": "SE-GY-FLYL",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.423,
+   "label": "Aircraft Maintenance Technology",
+   "topic": "Aircraft Maintenance Technology"
+  },
+  {
+   "code": "SE-GY-FLYO",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.4,
+   "label": "Aircraft – Composite Repairs",
+   "topic": "Aircraft – Composite Repairs"
+  },
+  {
+   "code": "SE-GY-FLYP",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.439,
+   "label": "Aircraft – Metal Repairs",
+   "topic": "Aircraft – Metal Repairs"
+  },
+  {
+   "code": "SE-GY-FLYU",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.433,
+   "label": "Aircraft – Maintenance Technology",
+   "topic": "Aircraft – Maintenance Technology"
+  },
+  {
+   "code": "SE-GY-FLYY",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.522,
+   "label": "Aircraft – Operations Technology",
+   "topic": "Aircraft – Operations Technology"
+  },
+  {
+   "code": "SE-GY-FODN",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.329,
+   "label": "Vehicle Damage Repair Technology",
+   "topic": "Vehicle Damage Repair Technology"
+  },
+  {
+   "code": "SE-GY-FODO",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.252,
+   "label": "Vehicle Damage Repair – Spot Repairs",
+   "topic": "Vehicle Damage Repair – Spot Repairs"
+  },
+  {
+   "code": "SE-GY-FOET",
+   "isced_level": 3,
+   "field": "0413",
+   "field_similarity": 0.819,
+   "label": "Business Administration",
+   "topic": "Business Administration"
+  },
+  {
+   "code": "SE-GY-FORB",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.552,
+   "label": "Combination Vehicles – Passenger Transport",
+   "topic": "Combination Vehicles – Passenger Transport"
+  },
+  {
+   "code": "SE-GY-FORD",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.593,
+   "label": "Automotive and Transport Studies",
+   "topic": "Automotive and Transport Studies"
+  },
+  {
+   "code": "SE-GY-FORF",
+   "isced_level": 3,
+   "field": "0112",
+   "field_similarity": 0.589,
+   "label": "Preschool and School-Age Educare Practice",
+   "topic": "Preschool and School-Age Educare Practice"
+  },
+  {
+   "code": "SE-GY-FORI",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.345,
+   "label": "Vehicle Damage Repair – Plastic Repairs",
+   "topic": "Vehicle Damage Repair – Plastic Repairs"
+  },
+  {
+   "code": "SE-GY-FORK",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.239,
+   "label": "Automotive Painting – Spot Repairs",
+   "topic": "Automotive Painting – Spot Repairs"
+  },
+  {
+   "code": "SE-GY-FORL",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.361,
+   "label": "Automotive Painting Technology",
+   "topic": "Automotive Painting Technology"
+  },
+  {
+   "code": "SE-GY-FORM",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.595,
+   "label": "Craft and Design",
+   "topic": "Craft and Design"
+  },
+  {
+   "code": "SE-GY-FORN",
+   "isced_level": 3,
+   "field": "0214",
+   "field_similarity": 0.383,
+   "label": "Automotive Painting",
+   "topic": "Automotive Painting"
+  },
+  {
+   "code": "SE-GY-FORO",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.613,
+   "label": "Combination Vehicles – Freight Transport",
+   "topic": "Combination Vehicles – Freight Transport"
+  },
+  {
+   "code": "SE-GY-FORP",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.331,
+   "label": "Vehicle Damage Repair",
+   "topic": "Vehicle Damage Repair"
+  },
+  {
+   "code": "SE-GY-FORS",
+   "isced_level": 3,
+   "field": "0416",
+   "field_similarity": 0.608,
+   "label": "Sales and Customer Service",
+   "topic": "Sales and Customer Service"
+  },
+  {
+   "code": "SE-GY-FORV",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.561,
+   "label": "Automotive Electronics and Software",
+   "topic": "Automotive Electronics and Software"
+  },
+  {
+   "code": "SE-GY-FOTO",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.392,
+   "label": "Photography",
+   "topic": "Photography"
+  },
+  {
+   "code": "SE-GY-FRIB",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.605,
+   "label": "Hairdressing – Treatments",
+   "topic": "Hairdressing – Treatments"
+  },
+  {
+   "code": "SE-GY-FRID",
+   "isced_level": 3,
+   "field": "0915",
+   "field_similarity": 0.541,
+   "label": "Recreation and Wellness",
+   "topic": "Recreation and Wellness"
+  },
+  {
+   "code": "SE-GY-FRIE",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.566,
+   "label": "Hairdressing – Techniques",
+   "topic": "Hairdressing – Techniques"
+  },
+  {
+   "code": "SE-GY-FRII",
+   "isced_level": 3,
+   "field": "1014",
+   "field_similarity": 0.418,
+   "label": "Recreation Facility Operations and Maintenance",
+   "topic": "Recreation Facility Operations and Maintenance"
+  },
+  {
+   "code": "SE-GY-FRIR",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.567,
+   "label": "Hairdressing – Advanced",
+   "topic": "Hairdressing – Advanced"
+  },
+  {
+   "code": "SE-GY-FRIT",
+   "isced_level": 3,
+   "field": "1014",
+   "field_similarity": 0.476,
+   "label": "Recreation Studies",
+   "topic": "Recreation Studies"
+  },
+  {
+   "code": "SE-GY-FROT",
+   "isced_level": 3,
+   "field": "0613",
+   "field_similarity": 0.351,
+   "label": "Frontend Development",
+   "topic": "Frontend Development"
+  },
+  {
+   "code": "SE-GY-FRUK",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.589,
+   "label": "Breakfast and Buffet Service",
+   "topic": "Breakfast and Buffet Service"
+  },
+  {
+   "code": "SE-GY-FUNK",
+   "isced_level": 3,
+   "field": "0915",
+   "field_similarity": 0.472,
+   "label": "Functioning and Impairment",
+   "topic": "Functioning and Impairment"
+  },
+  {
+   "code": "SE-GY-FYSF",
+   "isced_level": 3,
+   "field": "0533",
+   "field_similarity": 0.732,
+   "label": "Physics – Advanced",
+   "topic": "Physics – Advanced"
+  },
+  {
+   "code": "SE-GY-FYSI",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.519,
+   "label": "Physical Theatre",
+   "topic": "Physical Theatre"
+  },
+  {
+   "code": "SE-GY-FYSK",
+   "isced_level": 3,
+   "field": "0533",
+   "field_similarity": 0.802,
+   "label": "Physics",
+   "topic": "Physics"
+  },
+  {
+   "code": "SE-GY-GASS",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.332,
+   "label": "Oxy-Fuel Pipe Welding",
+   "topic": "Oxy-Fuel Pipe Welding"
+  },
+  {
+   "code": "SE-GY-GEOG",
+   "isced_level": 3,
+   "field": "0532",
+   "field_similarity": 0.43,
+   "label": "Geography",
+   "topic": "Geography"
+  },
+  {
+   "code": "SE-GY-GERO",
+   "isced_level": 3,
+   "field": "0913",
+   "field_similarity": 0.503,
+   "label": "Gerontology and geriatrics",
+   "topic": "Gerontology and geriatrics"
+  },
+  {
+   "code": "SE-GY-GLAA",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.63,
+   "label": "Glass Craft",
+   "topic": "Glass Craft"
+  },
+  {
+   "code": "SE-GY-GLAB",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.36,
+   "label": "Glassblowing",
+   "topic": "Glassblowing"
+  },
+  {
+   "code": "SE-GY-GLAF",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.504,
+   "label": "Glass Decoration",
+   "topic": "Glass Decoration"
+  },
+  {
+   "code": "SE-GY-GLAS",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.249,
+   "label": "Glazing Technology",
+   "topic": "Glazing Technology"
+  },
+  {
+   "code": "SE-GY-GODA",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.52,
+   "label": "Freight Transport – Tank and Bulk",
+   "topic": "Freight Transport – Tank and Bulk"
+  },
+  {
+   "code": "SE-GY-GODD",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.521,
+   "label": "Freight Transport – Distribution and Long Haul",
+   "topic": "Freight Transport – Distribution and Long Haul"
+  },
+  {
+   "code": "SE-GY-GODE",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.458,
+   "label": "Freight Handling – Forklifts",
+   "topic": "Freight Handling – Forklifts"
+  },
+  {
+   "code": "SE-GY-GODH",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.414,
+   "label": "Freight Handling – Vehicle-Mounted Cranes",
+   "topic": "Freight Handling – Vehicle-Mounted Cranes"
+  },
+  {
+   "code": "SE-GY-GODK",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.623,
+   "label": "Freight Transport – Forestry",
+   "topic": "Freight Transport – Forestry"
+  },
+  {
+   "code": "SE-GY-GODN",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.428,
+   "label": "Freight Handling – Wheel Loaders",
+   "topic": "Freight Handling – Wheel Loaders"
+  },
+  {
+   "code": "SE-GY-GODO",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.467,
+   "label": "Freight Transport – Containers and Recycling",
+   "topic": "Freight Transport – Containers and Recycling"
+  },
+  {
+   "code": "SE-GY-GODP",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.582,
+   "label": "Freight Transport – Construction Logistics",
+   "topic": "Freight Transport – Construction Logistics"
+  },
+  {
+   "code": "SE-GY-GODR",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.547,
+   "label": "Freight Transport – Vacuum and Jetting Trucks",
+   "topic": "Freight Transport – Vacuum and Jetting Trucks"
+  },
+  {
+   "code": "SE-GY-GODT",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.556,
+   "label": "Freight Transport – Special Haulage",
+   "topic": "Freight Transport – Special Haulage"
+  },
+  {
+   "code": "SE-GY-GOLV",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.3,
+   "label": "Flooring",
+   "topic": "Flooring"
+  },
+  {
+   "code": "SE-GY-GOST",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.6,
+   "label": "Freight Transport",
+   "topic": "Freight Transport"
+  },
+  {
+   "code": "SE-GY-GRAF",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.411,
+   "label": "Graphic Illustration",
+   "topic": "Graphic Illustration"
+  },
+  {
+   "code": "SE-GY-GRAI",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.466,
+   "label": "Graphic Communication",
+   "topic": "Graphic Communication"
+  },
+  {
+   "code": "SE-GY-GRAN",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.376,
+   "label": "Interface Design",
+   "topic": "Interface Design"
+  },
+  {
+   "code": "SE-GY-GRAS",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.541,
+   "label": "Graphic Production",
+   "topic": "Graphic Production"
+  },
+  {
+   "code": "SE-GY-GRAV",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.279,
+   "label": "Excavators",
+   "topic": "Excavators"
+  },
+  {
+   "code": "SE-GY-GRON",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.324,
+   "label": "Grounds Care and Small Engine Technology",
+   "topic": "Grounds Care and Small Engine Technology"
+  },
+  {
+   "code": "SE-GY-GRUN",
+   "isced_level": 3,
+   "field": "0923",
+   "field_similarity": 0.516,
+   "label": "Basic Health and Social Care",
+   "topic": "Basic Health and Social Care"
+  },
+  {
+   "code": "SE-GY-GUIN",
+   "isced_level": 3,
+   "field": "0522",
+   "field_similarity": 0.478,
+   "label": "Nature Interpretation",
+   "topic": "Nature Interpretation"
+  },
+  {
+   "code": "SE-GY-GULM",
+   "isced_level": 3,
+   "field": "0724",
+   "field_similarity": 0.394,
+   "label": "Goldsmithing – Specialized Techniques",
+   "topic": "Goldsmithing – Specialized Techniques"
+  },
+  {
+   "code": "SE-GY-GULS",
+   "isced_level": 3,
+   "field": "0724",
+   "field_similarity": 0.373,
+   "label": "Goldsmithing – Advanced",
+   "topic": "Goldsmithing – Advanced"
+  },
+  {
+   "code": "SE-GY-GULT",
+   "isced_level": 3,
+   "field": "0724",
+   "field_similarity": 0.392,
+   "label": "Goldsmithing – Techniques",
+   "topic": "Goldsmithing – Techniques"
+  },
+  {
+   "code": "SE-GY-GYMN",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.468,
+   "label": "Upper Secondary Engineering Practice",
+   "topic": "Upper Secondary Engineering Practice"
+  },
+  {
+   "code": "SE-GY-HALA",
+   "isced_level": 3,
+   "field": "1015",
+   "field_similarity": 0.587,
+   "label": "Sustainable Tourism",
+   "topic": "Sustainable Tourism"
+  },
+  {
+   "code": "SE-GY-HALB",
+   "isced_level": 3,
+   "field": "0731",
+   "field_similarity": 0.485,
+   "label": "Sustainable Urban Development",
+   "topic": "Sustainable Urban Development"
+  },
+  {
+   "code": "SE-GY-HALC",
+   "isced_level": 3,
+   "field": "0912",
+   "field_similarity": 0.776,
+   "label": "Health and Medical Care",
+   "topic": "Health and Medical Care"
+  },
+  {
+   "code": "SE-GY-HALL",
+   "isced_level": 3,
+   "field": "0811",
+   "field_similarity": 0.488,
+   "label": "Sustainable Production",
+   "topic": "Sustainable Production"
+  },
+  {
+   "code": "SE-GY-HALO",
+   "isced_level": 3,
+   "field": "0912",
+   "field_similarity": 0.486,
+   "label": "Health and Well-Being",
+   "topic": "Health and Well-Being"
+  },
+  {
+   "code": "SE-GY-HALR",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.419,
+   "label": "Sustainable Energy Systems",
+   "topic": "Sustainable Energy Systems"
+  },
+  {
+   "code": "SE-GY-HALS",
+   "isced_level": 3,
+   "field": "0912",
+   "field_similarity": 0.638,
+   "label": "Health Education",
+   "topic": "Health Education"
+  },
+  {
+   "code": "SE-GY-HALT",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.263,
+   "label": "Concrete Coring",
+   "topic": "Concrete Coring"
+  },
+  {
+   "code": "SE-GY-HAND",
+   "isced_level": 3,
+   "field": "0416",
+   "field_similarity": 0.718,
+   "label": "Retail and Commerce",
+   "topic": "Retail and Commerce"
+  },
+  {
+   "code": "SE-GY-HANE",
+   "isced_level": 3,
+   "field": "0416",
+   "field_similarity": 0.423,
+   "label": "Sustainable Commerce",
+   "topic": "Sustainable Commerce"
+  },
+  {
+   "code": "SE-GY-HANL",
+   "isced_level": 3,
+   "field": "0923",
+   "field_similarity": 0.409,
+   "label": "Clinical Supervision in Health and Social Care",
+   "topic": "Clinical Supervision in Health and Social Care"
+  },
+  {
+   "code": "SE-GY-HARC",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.522,
+   "label": "Hair and Makeup – Intermediate",
+   "topic": "Hair and Makeup – Intermediate"
+  },
+  {
+   "code": "SE-GY-HARO",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.523,
+   "label": "Hair and Makeup – Advanced",
+   "topic": "Hair and Makeup – Advanced"
+  },
+  {
+   "code": "SE-GY-HARS",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.517,
+   "label": "Hair Styling and Makeup Techniques",
+   "topic": "Hair Styling and Makeup Techniques"
+  },
+  {
+   "code": "SE-GY-HARV",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.692,
+   "label": "Hair Care and Salon Skills",
+   "topic": "Hair Care and Salon Skills"
+  },
+  {
+   "code": "SE-GY-HASS",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.346,
+   "label": "Equestrian Facility Operations and Maintenance",
+   "topic": "Equestrian Facility Operations and Maintenance"
+  },
+  {
+   "code": "SE-GY-HAST",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.474,
+   "label": "Equine Studies",
+   "topic": "Equine Studies"
+  },
+  {
+   "code": "SE-GY-HELK",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.3,
+   "label": "Helicopter Technology",
+   "topic": "Helicopter Technology"
+  },
+  {
+   "code": "SE-GY-HIST",
+   "isced_level": 3,
+   "field": "0222",
+   "field_similarity": 0.483,
+   "label": "History",
+   "topic": "History"
+  },
+  {
+   "code": "SE-GY-HJUL",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.332,
+   "label": "Wheel Loaders",
+   "topic": "Wheel Loaders"
+  },
+  {
+   "code": "SE-GY-HJUU",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.371,
+   "label": "Wheel Equipment Technology",
+   "topic": "Wheel Equipment Technology"
+  },
+  {
+   "code": "SE-GY-HUMN",
+   "isced_level": 3,
+   "field": "0222",
+   "field_similarity": 0.616,
+   "label": "Humanities and Social Sciences Specialization",
+   "topic": "Humanities and Social Sciences Specialization"
+  },
+  {
+   "code": "SE-GY-HUMT",
+   "isced_level": 3,
+   "field": "0222",
+   "field_similarity": 0.631,
+   "label": "Humanities and Social Sciences – Honors",
+   "topic": "Humanities and Social Sciences – Honors"
+  },
+  {
+   "code": "SE-GY-HUND",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.616,
+   "label": "Canine Studies",
+   "topic": "Canine Studies"
+  },
+  {
+   "code": "SE-GY-HUSB",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.703,
+   "label": "Building Construction",
+   "topic": "Building Construction"
+  },
+  {
+   "code": "SE-GY-HUSV",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.436,
+   "label": "Caravan and Motorhome Technology",
+   "topic": "Caravan and Motorhome Technology"
+  },
+  {
+   "code": "SE-GY-IDRO",
+   "isced_level": 3,
+   "field": "0915",
+   "field_similarity": 0.47,
+   "label": "Physical Education and Health",
+   "topic": "Physical Education and Health"
+  },
+  {
+   "code": "SE-GY-INDA",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.714,
+   "label": "Industrial Automation",
+   "topic": "Industrial Automation"
+  },
+  {
+   "code": "SE-GY-INDB",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.47,
+   "label": "Industrial Robotics",
+   "topic": "Industrial Robotics"
+  },
+  {
+   "code": "SE-GY-INDD",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.58,
+   "label": "Industrial Design",
+   "topic": "Industrial Design"
+  },
+  {
+   "code": "SE-GY-INDE",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.647,
+   "label": "Industrial Processes",
+   "topic": "Industrial Processes"
+  },
+  {
+   "code": "SE-GY-INDG",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.512,
+   "label": "Industrial Digitalization",
+   "topic": "Industrial Digitalization"
+  },
+  {
+   "code": "SE-GY-INDI",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.57,
+   "label": "Industrial Technology – Advanced",
+   "topic": "Industrial Technology – Advanced"
+  },
+  {
+   "code": "SE-GY-INDK",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.601,
+   "label": "Industrial Production Methods",
+   "topic": "Industrial Production Methods"
+  },
+  {
+   "code": "SE-GY-INDL",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.426,
+   "label": "Industrial Electric Motor Control",
+   "topic": "Industrial Electric Motor Control"
+  },
+  {
+   "code": "SE-GY-INDO",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.691,
+   "label": "Industrial Automation Technology",
+   "topic": "Industrial Automation Technology"
+  },
+  {
+   "code": "SE-GY-INDP",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.614,
+   "label": "Industrial Production",
+   "topic": "Industrial Production"
+  },
+  {
+   "code": "SE-GY-INDR",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.564,
+   "label": "Industrial Internal Transport",
+   "topic": "Industrial Internal Transport"
+  },
+  {
+   "code": "SE-GY-INDT",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.434,
+   "label": "Industrial Measurement Technology",
+   "topic": "Industrial Measurement Technology"
+  },
+  {
+   "code": "SE-GY-INDU",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.495,
+   "label": "Industrial Technical Insulation",
+   "topic": "Industrial Technical Insulation"
+  },
+  {
+   "code": "SE-GY-INFA",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.649,
+   "label": "Information Technology",
+   "topic": "Information Technology"
+  },
+  {
+   "code": "SE-GY-INFO",
+   "isced_level": 3,
+   "field": "0321",
+   "field_similarity": 0.456,
+   "label": "Information and Communication",
+   "topic": "Information and Communication"
+  },
+  {
+   "code": "SE-GY-INFR",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.508,
+   "label": "Information Technology in Automated Systems",
+   "topic": "Information Technology in Automated Systems"
+  },
+  {
+   "code": "SE-GY-INFT",
+   "isced_level": 3,
+   "field": "0612",
+   "field_similarity": 0.561,
+   "label": "Information Systems Architecture",
+   "topic": "Information Systems Architecture"
+  },
+  {
+   "code": "SE-GY-INKO",
+   "isced_level": 3,
+   "field": "0416",
+   "field_similarity": 0.366,
+   "label": "Purchasing",
+   "topic": "Purchasing"
+  },
+  {
+   "code": "SE-GY-INSR",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.469,
+   "label": "Instrument or Voice",
+   "topic": "Instrument or Voice"
+  },
+  {
+   "code": "SE-GY-INST",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.322,
+   "label": "Installation Technology",
+   "topic": "Installation Technology"
+  },
+  {
+   "code": "SE-GY-INTE",
+   "isced_level": 3,
+   "field": "0311",
+   "field_similarity": 0.653,
+   "label": "International Economics",
+   "topic": "International Economics"
+  },
+  {
+   "code": "SE-GY-INTN",
+   "isced_level": 3,
+   "field": "0415",
+   "field_similarity": 0.427,
+   "label": "International work",
+   "topic": "International work"
+  },
+  {
+   "code": "SE-GY-INTR",
+   "isced_level": 3,
+   "field": "1031",
+   "field_similarity": 0.424,
+   "label": "International Relations",
+   "topic": "International Relations"
+  },
+  {
+   "code": "SE-GY-INUS",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.478,
+   "label": "Industrial IT",
+   "topic": "Industrial IT"
+  },
+  {
+   "code": "SE-GY-JAKT",
+   "isced_level": 3,
+   "field": "0522",
+   "field_similarity": 0.644,
+   "label": "Hunting and Wildlife Management",
+   "topic": "Hunting and Wildlife Management"
+  },
+  {
+   "code": "SE-GY-JARN",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.505,
+   "label": "Railway Construction",
+   "topic": "Railway Construction"
+  },
+  {
+   "code": "SE-GY-JOUR",
+   "isced_level": 3,
+   "field": "0321",
+   "field_similarity": 0.701,
+   "label": "Journalistic Writing",
+   "topic": "Journalistic Writing"
+  },
+  {
+   "code": "SE-GY-JURI",
+   "isced_level": 3,
+   "field": "0421",
+   "field_similarity": 0.908,
+   "label": "Law",
+   "topic": "Law"
+  },
+  {
+   "code": "SE-GY-KATT",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.485,
+   "label": "Feline Studies",
+   "topic": "Feline Studies"
+  },
+  {
+   "code": "SE-GY-KEMI",
+   "isced_level": 3,
+   "field": "0531",
+   "field_similarity": 0.823,
+   "label": "Chemistry",
+   "topic": "Chemistry"
+  },
+  {
+   "code": "SE-GY-KINF",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.329,
+   "label": "Chinese – Advanced",
+   "topic": "Chinese – Advanced"
+  },
+  {
+   "code": "SE-GY-KING",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.333,
+   "label": "Chinese – Foundation",
+   "topic": "Chinese – Foundation"
+  },
+  {
+   "code": "SE-GY-KINO",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.297,
+   "label": "Chinese – Intermediate",
+   "topic": "Chinese – Intermediate"
+  },
+  {
+   "code": "SE-GY-KINY",
+   "isced_level": 3,
+   "field": "0231",
+   "field_similarity": 0.389,
+   "label": "Chinese – Beginner",
+   "topic": "Chinese – Beginner"
+  },
+  {
+   "code": "SE-GY-KLAI",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.413,
+   "label": "Classical Ballet",
+   "topic": "Classical Ballet"
+  },
+  {
+   "code": "SE-GY-KLAS",
+   "isced_level": 3,
+   "field": "0232",
+   "field_similarity": 0.521,
+   "label": "Classical Greek – Language and Culture",
+   "topic": "Classical Greek – Language and Culture"
+  },
+  {
+   "code": "SE-GY-KLIN",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.472,
+   "label": "IT Technical Support",
+   "topic": "IT Technical Support"
+  },
+  {
+   "code": "SE-GY-KOML",
+   "isced_level": 3,
+   "field": "0917",
+   "field_similarity": 0.536,
+   "label": "Complementary Training for Professional Dancers",
+   "topic": "Complementary Training for Professional Dancers"
+  },
+  {
+   "code": "SE-GY-KOMM",
+   "isced_level": 3,
+   "field": "0612",
+   "field_similarity": 0.367,
+   "label": "Communication Networks",
+   "topic": "Communication Networks"
+  },
+  {
+   "code": "SE-GY-KOMN",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.33,
+   "label": "Components and Systems – Plumbing and HVACR",
+   "topic": "Components and Systems – Plumbing and HVACR"
+  },
+  {
+   "code": "SE-GY-KOMO",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.389,
+   "label": "Components and Systems – Electrical Installation",
+   "topic": "Components and Systems – Electrical Installation"
+  },
+  {
+   "code": "SE-GY-KONA",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.74,
+   "label": "The Arts and Society",
+   "topic": "The Arts and Society"
+  },
+  {
+   "code": "SE-GY-KONH",
+   "isced_level": 3,
+   "field": "0723",
+   "field_similarity": 0.51,
+   "label": "Artisan Crafts",
+   "topic": "Artisan Crafts"
+  },
+  {
+   "code": "SE-GY-KONI",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.334,
+   "label": "Patisserie",
+   "topic": "Patisserie"
+  },
+  {
+   "code": "SE-GY-KONN",
+   "isced_level": 3,
+   "field": "0723",
+   "field_similarity": 0.468,
+   "label": "Artisan Crafts – Advanced",
+   "topic": "Artisan Crafts – Advanced"
+  },
+  {
+   "code": "SE-GY-KONR",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.552,
+   "label": "Engineering Design",
+   "topic": "Engineering Design"
+  },
+  {
+   "code": "SE-GY-KONS",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.665,
+   "label": "Art and Culture",
+   "topic": "Art and Culture"
+  },
+  {
+   "code": "SE-GY-KONU",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.499,
+   "label": "Engineering Design Technology",
+   "topic": "Engineering Design Technology"
+  },
+  {
+   "code": "SE-GY-KORE",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.387,
+   "label": "Choreography",
+   "topic": "Choreography"
+  },
+  {
+   "code": "SE-GY-KORN",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.336,
+   "label": "Horse Driving",
+   "topic": "Horse Driving"
+  },
+  {
+   "code": "SE-GY-KORS",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.459,
+   "label": "Choir",
+   "topic": "Choir"
+  },
+  {
+   "code": "SE-GY-KOSO",
+   "isced_level": 3,
+   "field": "0912",
+   "field_similarity": 0.484,
+   "label": "Diet and Health",
+   "topic": "Diet and Health"
+  },
+  {
+   "code": "SE-GY-KRAF",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.505,
+   "label": "Heat and Power Technology",
+   "topic": "Heat and Power Technology"
+  },
+  {
+   "code": "SE-GY-KREA",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.449,
+   "label": "Creative Writing",
+   "topic": "Creative Writing"
+  },
+  {
+   "code": "SE-GY-KREI",
+   "isced_level": 3,
+   "field": "0232",
+   "field_similarity": 0.486,
+   "label": "Creative Writing in English",
+   "topic": "Creative Writing in English"
+  },
+  {
+   "code": "SE-GY-KULT",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.398,
+   "label": "Heritage Sheet Metalwork",
+   "topic": "Heritage Sheet Metalwork"
+  },
+  {
+   "code": "SE-GY-KYLO",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.295,
+   "label": "Refrigeration and Heat Pump Technology",
+   "topic": "Refrigeration and Heat Pump Technology"
+  },
+  {
+   "code": "SE-GY-LABO",
+   "isced_level": 3,
+   "field": "0914",
+   "field_similarity": 0.472,
+   "label": "Laboratory Technology",
+   "topic": "Laboratory Technology"
+  },
+  {
+   "code": "SE-GY-LAGE",
+   "isced_level": 3,
+   "field": "0416",
+   "field_similarity": 0.434,
+   "label": "Warehouse and Terminal",
+   "topic": "Warehouse and Terminal"
+  },
+  {
+   "code": "SE-GY-LANB",
+   "isced_level": 3,
+   "field": "0812",
+   "field_similarity": 0.61,
+   "label": "Agricultural Machinery Technology",
+   "topic": "Agricultural Machinery Technology"
+  },
+  {
+   "code": "SE-GY-LANT",
+   "isced_level": 3,
+   "field": "0811",
+   "field_similarity": 0.705,
+   "label": "Livestock",
+   "topic": "Livestock"
+  },
+  {
+   "code": "SE-GY-LASA",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.358,
+   "label": "Truck Body Building – Tank and Bulk",
+   "topic": "Truck Body Building – Tank and Bulk"
+  },
+  {
+   "code": "SE-GY-LASB",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.372,
+   "label": "Trucks – Systems and Diagnostics Technology",
+   "topic": "Trucks – Systems and Diagnostics Technology"
+  },
+  {
+   "code": "SE-GY-LASI",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.529,
+   "label": "Trucks and Mobile Machinery – Engine Technology",
+   "topic": "Trucks and Mobile Machinery – Engine Technology"
+  },
+  {
+   "code": "SE-GY-LASL",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.467,
+   "label": "Trucks and Mobile Machinery – Service and Maintenance Technology",
+   "topic": "Trucks and Mobile Machinery – Service and Maintenance Technology"
+  },
+  {
+   "code": "SE-GY-LASN",
+   "isced_level": 3,
+   "field": "1032",
+   "field_similarity": 0.253,
+   "label": "Lock Installation",
+   "topic": "Lock Installation"
+  },
+  {
+   "code": "SE-GY-LASO",
+   "isced_level": 3,
+   "field": "1032",
+   "field_similarity": 0.394,
+   "label": "Lock and Access Control Technology",
+   "topic": "Lock and Access Control Technology"
+  },
+  {
+   "code": "SE-GY-LASP",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.389,
+   "label": "Truck Body Building – Box Vans",
+   "topic": "Truck Body Building – Box Vans"
+  },
+  {
+   "code": "SE-GY-LASS",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.425,
+   "label": "Truck Body Building – Log Transport",
+   "topic": "Truck Body Building – Log Transport"
+  },
+  {
+   "code": "SE-GY-LAST",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.48,
+   "label": "Trucks – Repair and Systems Technology",
+   "topic": "Trucks – Repair and Systems Technology"
+  },
+  {
+   "code": "SE-GY-LASY",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.429,
+   "label": "Truck Body Building – Containers and Construction",
+   "topic": "Truck Body Building – Containers and Construction"
+  },
+  {
+   "code": "SE-GY-LATS",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.574,
+   "label": "Songwriting",
+   "topic": "Songwriting"
+  },
+  {
+   "code": "SE-GY-LEDA",
+   "isced_level": 3,
+   "field": "0413",
+   "field_similarity": 0.642,
+   "label": "Leadership and Organization",
+   "topic": "Leadership and Organization"
+  },
+  {
+   "code": "SE-GY-LEDN",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.438,
+   "label": "Utility Construction",
+   "topic": "Utility Construction"
+  },
+  {
+   "code": "SE-GY-LITT",
+   "isced_level": 3,
+   "field": "0232",
+   "field_similarity": 0.693,
+   "label": "Literature",
+   "topic": "Literature"
+  },
+  {
+   "code": "SE-GY-LIVM",
+   "isced_level": 3,
+   "field": "0911",
+   "field_similarity": 0.439,
+   "label": "Food and Nutrition Studies",
+   "topic": "Food and Nutrition Studies"
+  },
+  {
+   "code": "SE-GY-LIVS",
+   "isced_level": 3,
+   "field": "1021",
+   "field_similarity": 0.621,
+   "label": "Food Hygiene",
+   "topic": "Food Hygiene"
+  },
+  {
+   "code": "SE-GY-LJUD",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.734,
+   "label": "Audio Production",
+   "topic": "Audio Production"
+  },
+  {
+   "code": "SE-GY-LOGI",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.662,
+   "label": "Accommodation and Hospitality",
+   "topic": "Accommodation and Hospitality"
+  },
+  {
+   "code": "SE-GY-LOGS",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.534,
+   "label": "Logistics",
+   "topic": "Logistics"
+  },
+  {
+   "code": "SE-GY-MAIN",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.351,
+   "label": "Marine Electrical Systems",
+   "topic": "Marine Electrical Systems"
+  },
+  {
+   "code": "SE-GY-MALA",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.377,
+   "label": "Construction Painting – Historic Painting Techniques",
+   "topic": "Construction Painting – Historic Painting Techniques"
+  },
+  {
+   "code": "SE-GY-MALE",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.456,
+   "label": "Construction Painting",
+   "topic": "Construction Painting"
+  },
+  {
+   "code": "SE-GY-MALI",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.539,
+   "label": "Construction Painting – Interior",
+   "topic": "Construction Painting – Interior"
+  },
+  {
+   "code": "SE-GY-MALT",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.694,
+   "label": "Meals and the Hospitality Sector",
+   "topic": "Meals and the Hospitality Sector"
+  },
+  {
+   "code": "SE-GY-MALU",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.428,
+   "label": "Construction Painting – Exterior",
+   "topic": "Construction Painting – Exterior"
+  },
+  {
+   "code": "SE-GY-MANI",
+   "isced_level": 3,
+   "field": "1022",
+   "field_similarity": 0.528,
+   "label": "Human Safety",
+   "topic": "Human Safety"
+  },
+  {
+   "code": "SE-GY-MANN",
+   "isced_level": 3,
+   "field": "0231",
+   "field_similarity": 0.591,
+   "label": "Human Language",
+   "topic": "Human Language"
+  },
+  {
+   "code": "SE-GY-MANS",
+   "isced_level": 3,
+   "field": "0723",
+   "field_similarity": 0.397,
+   "label": "The Human Factor in Industry",
+   "topic": "The Human Factor in Industry"
+  },
+  {
+   "code": "SE-GY-MANU",
+   "isced_level": 3,
+   "field": "0724",
+   "field_similarity": 0.262,
+   "label": "Manual Pattern Making",
+   "topic": "Manual Pattern Making"
+  },
+  {
+   "code": "SE-GY-MARA",
+   "isced_level": 3,
+   "field": "0831",
+   "field_similarity": 0.463,
+   "label": "Marine Systems",
+   "topic": "Marine Systems"
+  },
+  {
+   "code": "SE-GY-MARE",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.427,
+   "label": "Marine Maintenance Technology",
+   "topic": "Marine Maintenance Technology"
+  },
+  {
+   "code": "SE-GY-MARK",
+   "isced_level": 3,
+   "field": "0414",
+   "field_similarity": 0.678,
+   "label": "Marketing",
+   "topic": "Marketing"
+  },
+  {
+   "code": "SE-GY-MARL",
+   "isced_level": 3,
+   "field": "0812",
+   "field_similarity": 0.446,
+   "label": "Soil Science",
+   "topic": "Soil Science"
+  },
+  {
+   "code": "SE-GY-MARM",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.424,
+   "label": "Marine Engine Technology",
+   "topic": "Marine Engine Technology"
+  },
+  {
+   "code": "SE-GY-MARN",
+   "isced_level": 3,
+   "field": "1015",
+   "field_similarity": 0.647,
+   "label": "Marketing in Tourism",
+   "topic": "Marketing in Tourism"
+  },
+  {
+   "code": "SE-GY-MART",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.437,
+   "label": "Marine Construction Technology",
+   "topic": "Marine Construction Technology"
+  },
+  {
+   "code": "SE-GY-MASB",
+   "isced_level": 3,
+   "field": "0541",
+   "field_similarity": 0.564,
+   "label": "Mathematics – Specialization B",
+   "topic": "Mathematics – Specialization B"
+  },
+  {
+   "code": "SE-GY-MASC",
+   "isced_level": 3,
+   "field": "0541",
+   "field_similarity": 0.509,
+   "label": "Mathematics – Specialization C",
+   "topic": "Mathematics – Specialization C"
+  },
+  {
+   "code": "SE-GY-MASI",
+   "isced_level": 3,
+   "field": "0533",
+   "field_similarity": 0.448,
+   "label": "Engineering Officer",
+   "topic": "Engineering Officer"
+  },
+  {
+   "code": "SE-GY-MASK",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.473,
+   "label": "Land-Based Machinery and Equipment",
+   "topic": "Land-Based Machinery and Equipment"
+  },
+  {
+   "code": "SE-GY-MASN",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.387,
+   "label": "Engine Room Operations",
+   "topic": "Engine Room Operations"
+  },
+  {
+   "code": "SE-GY-MASS",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.408,
+   "label": "Massage",
+   "topic": "Massage"
+  },
+  {
+   "code": "SE-GY-MATC",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.351,
+   "label": "Measurement and Control Technology",
+   "topic": "Measurement and Control Technology"
+  },
+  {
+   "code": "SE-GY-MATD",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.394,
+   "label": "Food and Beverage Combinations",
+   "topic": "Food and Beverage Combinations"
+  },
+  {
+   "code": "SE-GY-MATE",
+   "isced_level": 3,
+   "field": "0541",
+   "field_similarity": 0.738,
+   "label": "Mathematics",
+   "topic": "Mathematics"
+  },
+  {
+   "code": "SE-GY-MATF",
+   "isced_level": 3,
+   "field": "0541",
+   "field_similarity": 0.62,
+   "label": "Mathematics – Advanced",
+   "topic": "Mathematics – Advanced"
+  },
+  {
+   "code": "SE-GY-MATG",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.611,
+   "label": "Culinary Arts",
+   "topic": "Culinary Arts"
+  },
+  {
+   "code": "SE-GY-MATO",
+   "isced_level": 3,
+   "field": "0541",
+   "field_similarity": 0.556,
+   "label": "Mathematics – Intermediate",
+   "topic": "Mathematics – Intermediate"
+  },
+  {
+   "code": "SE-GY-MATR",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.637,
+   "label": "Materials Technology",
+   "topic": "Materials Technology"
+  },
+  {
+   "code": "SE-GY-MATT",
+   "isced_level": 3,
+   "field": "0541",
+   "field_similarity": 0.576,
+   "label": "Mathematics – Honors",
+   "topic": "Mathematics – Honors"
+  },
+  {
+   "code": "SE-GY-MEDC",
+   "isced_level": 3,
+   "field": "0914",
+   "field_similarity": 0.789,
+   "label": "Medical Technology",
+   "topic": "Medical Technology"
+  },
+  {
+   "code": "SE-GY-MEDI",
+   "isced_level": 3,
+   "field": "0321",
+   "field_similarity": 0.858,
+   "label": "Media, Journalism and Communication",
+   "topic": "Media, Journalism and Communication"
+  },
+  {
+   "code": "SE-GY-MEDP",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.639,
+   "label": "Media Production",
+   "topic": "Media Production"
+  },
+  {
+   "code": "SE-GY-MEDT",
+   "isced_level": 3,
+   "field": "0321",
+   "field_similarity": 0.457,
+   "label": "Media Theory",
+   "topic": "Media Theory"
+  },
+  {
+   "code": "SE-GY-MEKA",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.42,
+   "label": "Mechanical Maintenance",
+   "topic": "Mechanical Maintenance"
+  },
+  {
+   "code": "SE-GY-MILC",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.556,
+   "label": "Environmentally Certified Construction",
+   "topic": "Environmentally Certified Construction"
+  },
+  {
+   "code": "SE-GY-MILJ",
+   "isced_level": 3,
+   "field": "0521",
+   "field_similarity": 0.686,
+   "label": "Environmental and Energy Studies",
+   "topic": "Environmental and Energy Studies"
+  },
+  {
+   "code": "SE-GY-MILO",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.608,
+   "label": "Environmental and Water Technology",
+   "topic": "Environmental and Water Technology"
+  },
+  {
+   "code": "SE-GY-MJUV",
+   "isced_level": 3,
+   "field": "0613",
+   "field_similarity": 0.515,
+   "label": "Software Design",
+   "topic": "Software Design"
+  },
+  {
+   "code": "SE-GY-MMAS",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.386,
+   "label": "MMA Pipe Welding",
+   "topic": "MMA Pipe Welding"
+  },
+  {
+   "code": "SE-GY-MOBI",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.381,
+   "label": "Mobile Machinery – Repair and Systems Technology",
+   "topic": "Mobile Machinery – Repair and Systems Technology"
+  },
+  {
+   "code": "SE-GY-MOBL",
+   "isced_level": 3,
+   "field": "0914",
+   "field_similarity": 0.397,
+   "label": "Mobile Machinery – Systems and Diagnostics Technology",
+   "topic": "Mobile Machinery – Systems and Diagnostics Technology"
+  },
+  {
+   "code": "SE-GY-MODD",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.631,
+   "label": "Fashion Design and Sewing",
+   "topic": "Fashion Design and Sewing"
+  },
+  {
+   "code": "SE-GY-MOTE",
+   "isced_level": 3,
+   "field": "0313",
+   "field_similarity": 0.313,
+   "label": "Meetings and Events",
+   "topic": "Meetings and Events"
+  },
+  {
+   "code": "SE-GY-MOTO",
+   "isced_level": 3,
+   "field": "0724",
+   "field_similarity": 0.318,
+   "label": "Chainsaws and Clearing Saws",
+   "topic": "Chainsaws and Clearing Saws"
+  },
+  {
+   "code": "SE-GY-MURO",
+   "isced_level": 3,
+   "field": "0731",
+   "field_similarity": 0.383,
+   "label": "Bricklaying and Plastering",
+   "topic": "Bricklaying and Plastering"
+  },
+  {
+   "code": "SE-GY-MUSE",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.614,
+   "label": "Music Theory – Composition",
+   "topic": "Music Theory – Composition"
+  },
+  {
+   "code": "SE-GY-MUSF",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.632,
+   "label": "Music for Professional Dancers",
+   "topic": "Music for Professional Dancers"
+  },
+  {
+   "code": "SE-GY-MUSI",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.697,
+   "label": "Music",
+   "topic": "Music"
+  },
+  {
+   "code": "SE-GY-MUSP",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.718,
+   "label": "Music Production",
+   "topic": "Music Production"
+  },
+  {
+   "code": "SE-GY-MUST",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.495,
+   "label": "Music Theory",
+   "topic": "Music Theory"
+  },
+  {
+   "code": "SE-GY-NATA",
+   "isced_level": 3,
+   "field": "0532",
+   "field_similarity": 0.679,
+   "label": "Natural Sciences – Honors",
+   "topic": "Natural Sciences – Honors"
+  },
+  {
+   "code": "SE-GY-NATB",
+   "isced_level": 3,
+   "field": "0521",
+   "field_similarity": 0.462,
+   "label": "Land-Based Studies",
+   "topic": "Land-Based Studies"
+  },
+  {
+   "code": "SE-GY-NATE",
+   "isced_level": 3,
+   "field": "0413",
+   "field_similarity": 0.552,
+   "label": "Network Administration",
+   "topic": "Network Administration"
+  },
+  {
+   "code": "SE-GY-NATL",
+   "isced_level": 3,
+   "field": "0522",
+   "field_similarity": 0.606,
+   "label": "Nature and Landscape Conservation",
+   "topic": "Nature and Landscape Conservation"
+  },
+  {
+   "code": "SE-GY-NATO",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.544,
+   "label": "Network and Communication Services",
+   "topic": "Network and Communication Services"
+  },
+  {
+   "code": "SE-GY-NATS",
+   "isced_level": 3,
+   "field": "0532",
+   "field_similarity": 0.594,
+   "label": "Natural Sciences – Specialization",
+   "topic": "Natural Sciences – Specialization"
+  },
+  {
+   "code": "SE-GY-NATT",
+   "isced_level": 3,
+   "field": "1015",
+   "field_similarity": 0.591,
+   "label": "Nature Tourism",
+   "topic": "Nature Tourism"
+  },
+  {
+   "code": "SE-GY-NATU",
+   "isced_level": 3,
+   "field": "0111",
+   "field_similarity": 0.665,
+   "label": "Science Studies",
+   "topic": "Science Studies"
+  },
+  {
+   "code": "SE-GY-NATV",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.521,
+   "label": "Network Technologies",
+   "topic": "Network Technologies"
+  },
+  {
+   "code": "SE-GY-OMVR",
+   "isced_level": 3,
+   "field": "0913",
+   "field_similarity": 0.761,
+   "label": "Nursing",
+   "topic": "Nursing"
+  },
+  {
+   "code": "SE-GY-ORIG",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.483,
+   "label": "Artwork, Reproduction and Prepress",
+   "topic": "Artwork, Reproduction and Prepress"
+  },
+  {
+   "code": "SE-GY-PALV",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.428,
+   "label": "Dog Grooming and Coat Care",
+   "topic": "Dog Grooming and Coat Care"
+  },
+  {
+   "code": "SE-GY-PEDA",
+   "isced_level": 3,
+   "field": "0111",
+   "field_similarity": 0.618,
+   "label": "Educational Work",
+   "topic": "Educational Work"
+  },
+  {
+   "code": "SE-GY-PEDG",
+   "isced_level": 3,
+   "field": "0111",
+   "field_similarity": 0.893,
+   "label": "Educational Science",
+   "topic": "Educational Science"
+  },
+  {
+   "code": "SE-GY-PERA",
+   "isced_level": 3,
+   "field": "0413",
+   "field_similarity": 0.583,
+   "label": "Human Resources Administration",
+   "topic": "Human Resources Administration"
+  },
+  {
+   "code": "SE-GY-PERB",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.414,
+   "label": "Passenger Car – Repair and Systems Technology",
+   "topic": "Passenger Car – Repair and Systems Technology"
+  },
+  {
+   "code": "SE-GY-PERI",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.512,
+   "label": "Passenger Car – Service and Maintenance Technology",
+   "topic": "Passenger Car – Service and Maintenance Technology"
+  },
+  {
+   "code": "SE-GY-PERL",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.364,
+   "label": "Passenger Car – Systems and Diagnostics Technology",
+   "topic": "Passenger Car – Systems and Diagnostics Technology"
+  },
+  {
+   "code": "SE-GY-PERN",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.635,
+   "label": "Passenger Transport – Charter Operations",
+   "topic": "Passenger Transport – Charter Operations"
+  },
+  {
+   "code": "SE-GY-PERO",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.6,
+   "label": "Passenger Transport – School Transport Operations",
+   "topic": "Passenger Transport – School Transport Operations"
+  },
+  {
+   "code": "SE-GY-PERR",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.532,
+   "label": "Passenger Transport – Taxi Operations",
+   "topic": "Passenger Transport – Taxi Operations"
+  },
+  {
+   "code": "SE-GY-PERS",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.667,
+   "label": "Passenger Transport",
+   "topic": "Passenger Transport"
+  },
+  {
+   "code": "SE-GY-PERT",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.627,
+   "label": "Passenger Transport – Medical Transport",
+   "topic": "Passenger Transport – Medical Transport"
+  },
+  {
+   "code": "SE-GY-PESO",
+   "isced_level": 3,
+   "field": "0923",
+   "field_similarity": 0.624,
+   "label": "Educational and Social Work – Specialization",
+   "topic": "Educational and Social Work – Specialization"
+  },
+  {
+   "code": "SE-GY-PISA",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.231,
+   "label": "Snow Groomer – Repair and Systems Technology",
+   "topic": "Snow Groomer – Repair and Systems Technology"
+  },
+  {
+   "code": "SE-GY-PISM",
+   "isced_level": 3,
+   "field": "1012",
+   "field_similarity": 0.286,
+   "label": "Snow Groomer Operator",
+   "topic": "Snow Groomer Operator"
+  },
+  {
+   "code": "SE-GY-PLAA",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.222,
+   "label": "Tiling",
+   "topic": "Tiling"
+  },
+  {
+   "code": "SE-GY-PLAL",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.373,
+   "label": "Sheet Metalwork – Titanium Zinc",
+   "topic": "Sheet Metalwork – Titanium Zinc"
+  },
+  {
+   "code": "SE-GY-PLAS",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.38,
+   "label": "Sheet Metalwork – Copper",
+   "topic": "Sheet Metalwork – Copper"
+  },
+  {
+   "code": "SE-GY-PLAT",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.419,
+   "label": "Sheet Metalwork – Welding Methods",
+   "topic": "Sheet Metalwork – Welding Methods"
+  },
+  {
+   "code": "SE-GY-POLT",
+   "isced_level": 3,
+   "field": "0312",
+   "field_similarity": 0.407,
+   "label": "Politics and Sustainable Development",
+   "topic": "Politics and Sustainable Development"
+  },
+  {
+   "code": "SE-GY-PRAK",
+   "isced_level": 3,
+   "field": "0414",
+   "field_similarity": 0.528,
+   "label": "Practical Marketing",
+   "topic": "Practical Marketing"
+  },
+  {
+   "code": "SE-GY-PRJE",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.403,
+   "label": "Design Engineering – Plumbing and HVACR",
+   "topic": "Design Engineering – Plumbing and HVACR"
+  },
+  {
+   "code": "SE-GY-PROA",
+   "isced_level": 3,
+   "field": "0612",
+   "field_similarity": 0.365,
+   "label": "Programming, Data Structures and Algorithms",
+   "topic": "Programming, Data Structures and Algorithms"
+  },
+  {
+   "code": "SE-GY-PROC",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.453,
+   "label": "Process Automation",
+   "topic": "Process Automation"
+  },
+  {
+   "code": "SE-GY-PROD",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.569,
+   "label": "Production Methods",
+   "topic": "Production Methods"
+  },
+  {
+   "code": "SE-GY-PROE",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.578,
+   "label": "Process Technology",
+   "topic": "Process Technology"
+  },
+  {
+   "code": "SE-GY-PROG",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.37,
+   "label": "Programming",
+   "topic": "Programming"
+  },
+  {
+   "code": "SE-GY-PROI",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.518,
+   "label": "Production Equipment",
+   "topic": "Production Equipment"
+  },
+  {
+   "code": "SE-GY-PROJ",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.521,
+   "label": "Design Engineering – Railway",
+   "topic": "Design Engineering – Railway"
+  },
+  {
+   "code": "SE-GY-PROL",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.455,
+   "label": "Design Engineering – Electrical Installation",
+   "topic": "Design Engineering – Electrical Installation"
+  },
+  {
+   "code": "SE-GY-PRON",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.359,
+   "label": "Production Control – Electrical Installation",
+   "topic": "Production Control – Electrical Installation"
+  },
+  {
+   "code": "SE-GY-PROO",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.537,
+   "label": "Principles of Production Management",
+   "topic": "Principles of Production Management"
+  },
+  {
+   "code": "SE-GY-PROR",
+   "isced_level": 3,
+   "field": "0613",
+   "field_similarity": 0.489,
+   "label": "Programming for Technical Applications",
+   "topic": "Programming for Technical Applications"
+  },
+  {
+   "code": "SE-GY-PROS",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.426,
+   "label": "Production Control – Plumbing and HVACR",
+   "topic": "Production Control – Plumbing and HVACR"
+  },
+  {
+   "code": "SE-GY-PROU",
+   "isced_level": 3,
+   "field": "0613",
+   "field_similarity": 0.424,
+   "label": "Product Development",
+   "topic": "Product Development"
+  },
+  {
+   "code": "SE-GY-PROV",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.522,
+   "label": "Production Development",
+   "topic": "Production Development"
+  },
+  {
+   "code": "SE-GY-PSYK",
+   "isced_level": 3,
+   "field": "0912",
+   "field_similarity": 0.521,
+   "label": "Psychiatry",
+   "topic": "Psychiatry"
+  },
+  {
+   "code": "SE-GY-PSYL",
+   "isced_level": 3,
+   "field": "0313",
+   "field_similarity": 0.78,
+   "label": "Psychology",
+   "topic": "Psychology"
+  },
+  {
+   "code": "SE-GY-PSYO",
+   "isced_level": 3,
+   "field": "0313",
+   "field_similarity": 0.681,
+   "label": "Psychology – Advanced",
+   "topic": "Psychology – Advanced"
+  },
+  {
+   "code": "SE-GY-RATT",
+   "isced_level": 3,
+   "field": "0313",
+   "field_similarity": 0.373,
+   "label": "Forensic psychiatry",
+   "topic": "Forensic psychiatry"
+  },
+  {
+   "code": "SE-GY-REDO",
+   "isced_level": 3,
+   "field": "0411",
+   "field_similarity": 0.726,
+   "label": "Accounting",
+   "topic": "Accounting"
+  },
+  {
+   "code": "SE-GY-REGE",
+   "isced_level": 3,
+   "field": "0413",
+   "field_similarity": 0.307,
+   "label": "Control Systems",
+   "topic": "Control Systems"
+  },
+  {
+   "code": "SE-GY-REGI",
+   "isced_level": 3,
+   "field": "0213",
+   "field_similarity": 0.388,
+   "label": "Directing",
+   "topic": "Directing"
+  },
+  {
+   "code": "SE-GY-RELI",
+   "isced_level": 3,
+   "field": "0221",
+   "field_similarity": 0.552,
+   "label": "Religion",
+   "topic": "Religion"
+  },
+  {
+   "code": "SE-GY-RELO",
+   "isced_level": 3,
+   "field": "0221",
+   "field_similarity": 0.599,
+   "label": "Religion – Advanced",
+   "topic": "Religion – Advanced"
+  },
+  {
+   "code": "SE-GY-RENA",
+   "isced_level": 3,
+   "field": "0723",
+   "field_similarity": 0.298,
+   "label": "Raindeer Industry",
+   "topic": "Raindeer Industry"
+  },
+  {
+   "code": "SE-GY-RENN",
+   "isced_level": 3,
+   "field": "0522",
+   "field_similarity": 0.456,
+   "label": "The Reindeer and its Natural Environment",
+   "topic": "The Reindeer and its Natural Environment"
+  },
+  {
+   "code": "SE-GY-REPE",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.352,
+   "label": "Repertoire",
+   "topic": "Repertoire"
+  },
+  {
+   "code": "SE-GY-RESE",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.353,
+   "label": "Emergency Power Systems",
+   "topic": "Emergency Power Systems"
+  },
+  {
+   "code": "SE-GY-RESO",
+   "isced_level": 3,
+   "field": "1015",
+   "field_similarity": 0.675,
+   "label": "Travel and Destinations",
+   "topic": "Travel and Destinations"
+  },
+  {
+   "code": "SE-GY-RETO",
+   "isced_level": 3,
+   "field": "0321",
+   "field_similarity": 0.277,
+   "label": "Rhetoric",
+   "topic": "Rhetoric"
+  },
+  {
+   "code": "SE-GY-RETR",
+   "isced_level": 3,
+   "field": "0232",
+   "field_similarity": 0.464,
+   "label": "Rhetoric in English",
+   "topic": "Rhetoric in English"
+  },
+  {
+   "code": "SE-GY-RIDN",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.36,
+   "label": "Horse Riding",
+   "topic": "Horse Riding"
+  },
+  {
+   "code": "SE-GY-RITO",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.371,
+   "label": "Technical Drawing and Surveying Technology",
+   "topic": "Technical Drawing and Surveying Technology"
+  },
+  {
+   "code": "SE-GY-ROBO",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.377,
+   "label": "Robotics Technology",
+   "topic": "Robotics Technology"
+  },
+  {
+   "code": "SE-GY-ROST",
+   "isced_level": 3,
+   "field": "0911",
+   "field_similarity": 0.387,
+   "label": "Voice Studies",
+   "topic": "Voice Studies"
+  },
+  {
+   "code": "SE-GY-RYTM",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.425,
+   "label": "Rhythm",
+   "topic": "Rhythm"
+  },
+  {
+   "code": "SE-GY-SAKE",
+   "isced_level": 3,
+   "field": "1032",
+   "field_similarity": 0.482,
+   "label": "Security and Alarm Systems",
+   "topic": "Security and Alarm Systems"
+  },
+  {
+   "code": "SE-GY-SALL",
+   "isced_level": 3,
+   "field": "0841",
+   "field_similarity": 0.563,
+   "label": "Companion Animal Studies",
+   "topic": "Companion Animal Studies"
+  },
+  {
+   "code": "SE-GY-SAMD",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.507,
+   "label": "Contemporary Dance",
+   "topic": "Contemporary Dance"
+  },
+  {
+   "code": "SE-GY-SAMH",
+   "isced_level": 3,
+   "field": "0312",
+   "field_similarity": 0.446,
+   "label": "Civics",
+   "topic": "Civics"
+  },
+  {
+   "code": "SE-GY-SAMM",
+   "isced_level": 3,
+   "field": "1014",
+   "field_similarity": 0.293,
+   "label": "Joining",
+   "topic": "Joining"
+  },
+  {
+   "code": "SE-GY-SCEI",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.365,
+   "label": "Stage Performance",
+   "topic": "Stage Performance"
+  },
+  {
+   "code": "SE-GY-SCEK",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.478,
+   "label": "Stage Work – Contemporay Dance",
+   "topic": "Stage Work – Contemporay Dance"
+  },
+  {
+   "code": "SE-GY-SCEN",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.355,
+   "label": "Stage Design",
+   "topic": "Stage Design"
+  },
+  {
+   "code": "SE-GY-SCES",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.308,
+   "label": "Stage Character Work",
+   "topic": "Stage Character Work"
+  },
+  {
+   "code": "SE-GY-SCEV",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.462,
+   "label": "Stage Work – Classical Ballet",
+   "topic": "Stage Work – Classical Ballet"
+  },
+  {
+   "code": "SE-GY-SERH",
+   "isced_level": 3,
+   "field": "0612",
+   "field_similarity": 0.542,
+   "label": "Server Management and Information Services",
+   "topic": "Server Management and Information Services"
+  },
+  {
+   "code": "SE-GY-SERI",
+   "isced_level": 3,
+   "field": "1011",
+   "field_similarity": 0.439,
+   "label": "Land-Based Service Technology",
+   "topic": "Land-Based Service Technology"
+  },
+  {
+   "code": "SE-GY-SERR",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.64,
+   "label": "Food and Beverage Service",
+   "topic": "Food and Beverage Service"
+  },
+  {
+   "code": "SE-GY-SERV",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.704,
+   "label": "Customer Service and Hospitality",
+   "topic": "Customer Service and Hospitality"
+  },
+  {
+   "code": "SE-GY-SIGN",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.415,
+   "label": "Railway Signalling Technology",
+   "topic": "Railway Signalling Technology"
+  },
+  {
+   "code": "SE-GY-SIMN",
+   "isced_level": 3,
+   "field": "1014",
+   "field_similarity": 0.312,
+   "label": "Swimming Instructor",
+   "topic": "Swimming Instructor"
+  },
+  {
+   "code": "SE-GY-SJOA",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.425,
+   "label": "Maritime Safety",
+   "topic": "Maritime Safety"
+  },
+  {
+   "code": "SE-GY-SKAG",
+   "isced_level": 3,
+   "field": "0831",
+   "field_similarity": 0.385,
+   "label": "Archipelago Navigation",
+   "topic": "Archipelago Navigation"
+  },
+  {
+   "code": "SE-GY-SKOG",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.702,
+   "label": "Forestry Machinery Technology",
+   "topic": "Forestry Machinery Technology"
+  },
+  {
+   "code": "SE-GY-SKOM",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.673,
+   "label": "Forestry Machines",
+   "topic": "Forestry Machines"
+  },
+  {
+   "code": "SE-GY-SKOS",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.839,
+   "label": "Forestry Production",
+   "topic": "Forestry Production"
+  },
+  {
+   "code": "SE-GY-SKOT",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.262,
+   "label": "Grounds Maintenance",
+   "topic": "Grounds Maintenance"
+  },
+  {
+   "code": "SE-GY-SKOV",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.842,
+   "label": "Forestry Management",
+   "topic": "Forestry Management"
+  },
+  {
+   "code": "SE-GY-SMAS",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.714,
+   "label": "Small-Scale Forestry Technology",
+   "topic": "Small-Scale Forestry Technology"
+  },
+  {
+   "code": "SE-GY-SNOF",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.281,
+   "label": "Snow Vehicle – Service and Maintenance Technology",
+   "topic": "Snow Vehicle – Service and Maintenance Technology"
+  },
+  {
+   "code": "SE-GY-SNOI",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.3,
+   "label": "Snowmaking Technology",
+   "topic": "Snowmaking Technology"
+  },
+  {
+   "code": "SE-GY-SNOK",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.261,
+   "label": "Snowmobile – Repair and Systems Technology",
+   "topic": "Snowmobile – Repair and Systems Technology"
+  },
+  {
+   "code": "SE-GY-SOCA",
+   "isced_level": 3,
+   "field": "0923",
+   "field_similarity": 0.734,
+   "label": "Social Work",
+   "topic": "Social Work"
+  },
+  {
+   "code": "SE-GY-SOCI",
+   "isced_level": 3,
+   "field": "0314",
+   "field_similarity": 0.747,
+   "label": "Sociology",
+   "topic": "Sociology"
+  },
+  {
+   "code": "SE-GY-SOCL",
+   "isced_level": 3,
+   "field": "0923",
+   "field_similarity": 0.684,
+   "label": "Social Care",
+   "topic": "Social Care"
+  },
+  {
+   "code": "SE-GY-SOLC",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.171,
+   "label": "Solar Panel Installation",
+   "topic": "Solar Panel Installation"
+  },
+  {
+   "code": "SE-GY-SOLE",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.289,
+   "label": "Solar Cell Technology",
+   "topic": "Solar Cell Technology"
+  },
+  {
+   "code": "SE-GY-SOMF",
+   "isced_level": 3,
+   "field": "0723",
+   "field_similarity": 0.458,
+   "label": "Sewing – Advanced",
+   "topic": "Sewing – Advanced"
+  },
+  {
+   "code": "SE-GY-SPAD",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.464,
+   "label": "Rail Vehicles – Electricity Theory and Technology",
+   "topic": "Rail Vehicles – Electricity Theory and Technology"
+  },
+  {
+   "code": "SE-GY-SPAF",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.384,
+   "label": "Rail Vehicles – Power and Traction",
+   "topic": "Rail Vehicles – Power and Traction"
+  },
+  {
+   "code": "SE-GY-SPAN",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.436,
+   "label": "Rail Vehicle – Systems Technology",
+   "topic": "Rail Vehicle – Systems Technology"
+  },
+  {
+   "code": "SE-GY-SPAO",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.448,
+   "label": "Rail Vehicles – Electronics",
+   "topic": "Rail Vehicles – Electronics"
+  },
+  {
+   "code": "SE-GY-SPAR",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.404,
+   "label": "Rail Vehicles – Programmable Systems",
+   "topic": "Rail Vehicles – Programmable Systems"
+  },
+  {
+   "code": "SE-GY-SPAT",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.478,
+   "label": "Rail Vehicles – Traffic Control and Signalling Systems",
+   "topic": "Rail Vehicles – Traffic Control and Signalling Systems"
+  },
+  {
+   "code": "SE-GY-SPAU",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.415,
+   "label": "Rail Vehicles – Maintenance Technology",
+   "topic": "Rail Vehicles – Maintenance Technology"
+  },
+  {
+   "code": "SE-GY-SPAY",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.479,
+   "label": "Rail Vehicles – Operations Technology",
+   "topic": "Rail Vehicles – Operations Technology"
+  },
+  {
+   "code": "SE-GY-SPEC",
+   "isced_level": 3,
+   "field": "1014",
+   "field_similarity": 0.451,
+   "label": "Specialized Sports",
+   "topic": "Specialized Sports"
+  },
+  {
+   "code": "SE-GY-SPEI",
+   "isced_level": 3,
+   "field": "0114",
+   "field_similarity": 0.669,
+   "label": "Special Education",
+   "topic": "Special Education"
+  },
+  {
+   "code": "SE-GY-SPRI",
+   "isced_level": 3,
+   "field": "0812",
+   "field_similarity": 0.272,
+   "label": "Sprinkler Technology",
+   "topic": "Sprinkler Technology"
+  },
+  {
+   "code": "SE-GY-SPRO",
+   "isced_level": 3,
+   "field": "0231",
+   "field_similarity": 0.544,
+   "label": "Language and Knowledge Development in Preschool and School-Age Educare",
+   "topic": "Language and Knowledge Development in Preschool and School-Age Educare"
+  },
+  {
+   "code": "SE-GY-STAD",
+   "isced_level": 3,
+   "field": "1021",
+   "field_similarity": 0.628,
+   "label": "Cleaning Services",
+   "topic": "Cleaning Services"
+  },
+  {
+   "code": "SE-GY-STAL",
+   "isced_level": 3,
+   "field": "0821",
+   "field_similarity": 0.329,
+   "label": "Scaffolding",
+   "topic": "Scaffolding"
+  },
+  {
+   "code": "SE-GY-STEN",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.209,
+   "label": "Stone Installation",
+   "topic": "Stone Installation"
+  },
+  {
+   "code": "SE-GY-STES",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.323,
+   "label": "Stone Paving",
+   "topic": "Stone Paving"
+  },
+  {
+   "code": "SE-GY-STYK",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.492,
+   "label": "Meat Cutting",
+   "topic": "Meat Cutting"
+  },
+  {
+   "code": "SE-GY-STYR",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.422,
+   "label": "Control Technology",
+   "topic": "Control Technology"
+  },
+  {
+   "code": "SE-GY-SUPP",
+   "isced_level": 3,
+   "field": "1031",
+   "field_similarity": 0.494,
+   "label": "Technical Support and Service Operations",
+   "topic": "Technical Support and Service Operations"
+  },
+  {
+   "code": "SE-GY-SVEE",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.416,
+   "label": "Welding Technology",
+   "topic": "Welding Technology"
+  },
+  {
+   "code": "SE-GY-SVEI",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.293,
+   "label": "Welding Method TIG",
+   "topic": "Welding Method TIG"
+  },
+  {
+   "code": "SE-GY-SVEM",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.248,
+   "label": "Welding Method MIG/MAG",
+   "topic": "Welding Method MIG/MAG"
+  },
+  {
+   "code": "SE-GY-SVTS",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.342,
+   "label": "Welding Method MMA",
+   "topic": "Welding Method MMA"
+  },
+  {
+   "code": "SE-GY-TAKO",
+   "isced_level": 3,
+   "field": "0731",
+   "field_similarity": 0.291,
+   "label": "Roofing and Waterproofing Installation",
+   "topic": "Roofing and Waterproofing Installation"
+  },
+  {
+   "code": "SE-GY-TATS",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.23,
+   "label": "Wet Room Waterproofing",
+   "topic": "Wet Room Waterproofing"
+  },
+  {
+   "code": "SE-GY-TAVL",
+   "isced_level": 3,
+   "field": "1014",
+   "field_similarity": 0.575,
+   "label": "Competitive Sports",
+   "topic": "Competitive Sports"
+  },
+  {
+   "code": "SE-GY-TEAT",
+   "isced_level": 3,
+   "field": "0215",
+   "field_similarity": 0.431,
+   "label": "Theatre Theory",
+   "topic": "Theatre Theory"
+  },
+  {
+   "code": "SE-GY-TEKA",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.462,
+   "label": "Technology – Honors",
+   "topic": "Technology – Honors"
+  },
+  {
+   "code": "SE-GY-TEKI",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.596,
+   "label": "Technology",
+   "topic": "Technology"
+  },
+  {
+   "code": "SE-GY-TEKK",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.499,
+   "label": "Technology – Specialization",
+   "topic": "Technology – Specialization"
+  },
+  {
+   "code": "SE-GY-TEKN",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.48,
+   "label": "Technical Insulation",
+   "topic": "Technical Insulation"
+  },
+  {
+   "code": "SE-GY-TERR",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.585,
+   "label": "Off-Road Transport",
+   "topic": "Off-Road Transport"
+  },
+  {
+   "code": "SE-GY-TEXT",
+   "isced_level": 3,
+   "field": "0231",
+   "field_similarity": 0.351,
+   "label": "Text Communication",
+   "topic": "Text Communication"
+  },
+  {
+   "code": "SE-GY-TIGS",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.338,
+   "label": "TIG Pipe Welding",
+   "topic": "TIG Pipe Welding"
+  },
+  {
+   "code": "SE-GY-TILA",
+   "isced_level": 3,
+   "field": "1022",
+   "field_similarity": 0.293,
+   "label": "Applied Maintenance",
+   "topic": "Applied Maintenance"
+  },
+  {
+   "code": "SE-GY-TILD",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.531,
+   "label": "Applied Electrical Technology",
+   "topic": "Applied Electrical Technology"
+  },
+  {
+   "code": "SE-GY-TILL",
+   "isced_level": 3,
+   "field": "0613",
+   "field_similarity": 0.433,
+   "label": "Applied Programming",
+   "topic": "Applied Programming"
+  },
+  {
+   "code": "SE-GY-TILM",
+   "isced_level": 3,
+   "field": "0313",
+   "field_similarity": 0.68,
+   "label": "Applied Psychology",
+   "topic": "Applied Psychology"
+  },
+  {
+   "code": "SE-GY-TILP",
+   "isced_level": 3,
+   "field": "0212",
+   "field_similarity": 0.384,
+   "label": "Applied CAD",
+   "topic": "Applied CAD"
+  },
+  {
+   "code": "SE-GY-TILT",
+   "isced_level": 3,
+   "field": "0611",
+   "field_similarity": 0.554,
+   "label": "Applied Technology",
+   "topic": "Applied Technology"
+  },
+  {
+   "code": "SE-GY-TILV",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.485,
+   "label": "Manufacturing Documentation",
+   "topic": "Manufacturing Documentation"
+  },
+  {
+   "code": "SE-GY-TRAA",
+   "isced_level": 3,
+   "field": "0214",
+   "field_similarity": 0.361,
+   "label": "Carpentry",
+   "topic": "Carpentry"
+  },
+  {
+   "code": "SE-GY-TRAD",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.476,
+   "label": "Landscape Construction",
+   "topic": "Landscape Construction"
+  },
+  {
+   "code": "SE-GY-TRAG",
+   "isced_level": 3,
+   "field": "0112",
+   "field_similarity": 0.437,
+   "label": "Training Theory",
+   "topic": "Training Theory"
+  },
+  {
+   "code": "SE-GY-TRAN",
+   "isced_level": 3,
+   "field": "0311",
+   "field_similarity": 0.365,
+   "label": "Training and Competition Theory",
+   "topic": "Training and Competition Theory"
+  },
+  {
+   "code": "SE-GY-TRAR",
+   "isced_level": 3,
+   "field": "0812",
+   "field_similarity": 0.897,
+   "label": "Horticulture",
+   "topic": "Horticulture"
+  },
+  {
+   "code": "SE-GY-TRAV",
+   "isced_level": 3,
+   "field": "0214",
+   "field_similarity": 0.264,
+   "label": "Harness Racing Studies",
+   "topic": "Harness Racing Studies"
+  },
+  {
+   "code": "SE-GY-TRUC",
+   "isced_level": 3,
+   "field": "0715",
+   "field_similarity": 0.39,
+   "label": "Forklift Technology",
+   "topic": "Forklift Technology"
+  },
+  {
+   "code": "SE-GY-UNDA",
+   "isced_level": 3,
+   "field": "0716",
+   "field_similarity": 0.285,
+   "label": "Maintenance – Hydraulics and Pneumatics",
+   "topic": "Maintenance – Hydraulics and Pneumatics"
+  },
+  {
+   "code": "SE-GY-UNDE",
+   "isced_level": 3,
+   "field": "0915",
+   "field_similarity": 0.124,
+   "label": "Suspended Ceiling Installation",
+   "topic": "Suspended Ceiling Installation"
+  },
+  {
+   "code": "SE-GY-UNDH",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.511,
+   "label": "Maintenance – Electrical Technology",
+   "topic": "Maintenance – Electrical Technology"
+  },
+  {
+   "code": "SE-GY-UNDL",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.294,
+   "label": "Maintenance – Pump Technology",
+   "topic": "Maintenance – Pump Technology"
+  },
+  {
+   "code": "SE-GY-UNDR",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.5,
+   "label": "Maintenance – Automation",
+   "topic": "Maintenance – Automation"
+  },
+  {
+   "code": "SE-GY-UNGD",
+   "isced_level": 3,
+   "field": "0314",
+   "field_similarity": 0.6,
+   "label": "Sociology of Youth",
+   "topic": "Sociology of Youth"
+  },
+  {
+   "code": "SE-GY-VAGB",
+   "isced_level": 3,
+   "field": "0731",
+   "field_similarity": 0.502,
+   "label": "Road Construction",
+   "topic": "Road Construction"
+  },
+  {
+   "code": "SE-GY-VAGH",
+   "isced_level": 3,
+   "field": "0111",
+   "field_similarity": 0.47,
+   "label": "Graders",
+   "topic": "Graders"
+  },
+  {
+   "code": "SE-GY-VANI",
+   "isced_level": 3,
+   "field": "1013",
+   "field_similarity": 0.436,
+   "label": "Housekeeping",
+   "topic": "Housekeeping"
+  },
+  {
+   "code": "SE-GY-VARD",
+   "isced_level": 3,
+   "field": "0923",
+   "field_similarity": 0.556,
+   "label": "Health and Social Care – Specialization",
+   "topic": "Health and Social Care – Specialization"
+  },
+  {
+   "code": "SE-GY-VATE",
+   "isced_level": 3,
+   "field": "0914",
+   "field_similarity": 0.381,
+   "label": "Water Treatment Technology",
+   "topic": "Water Treatment Technology"
+  },
+  {
+   "code": "SE-GY-VATN",
+   "isced_level": 3,
+   "field": "0831",
+   "field_similarity": 0.523,
+   "label": "Aquaculture",
+   "topic": "Aquaculture"
+  },
+  {
+   "code": "SE-GY-VATT",
+   "isced_level": 3,
+   "field": "0713",
+   "field_similarity": 0.421,
+   "label": "Hydropower Technology",
+   "topic": "Hydropower Technology"
+  },
+  {
+   "code": "SE-GY-VAXD",
+   "isced_level": 3,
+   "field": "0812",
+   "field_similarity": 0.662,
+   "label": "Plant Cultivation",
+   "topic": "Plant Cultivation"
+  },
+  {
+   "code": "SE-GY-VAXK",
+   "isced_level": 3,
+   "field": "0521",
+   "field_similarity": 0.502,
+   "label": "Plant Studies",
+   "topic": "Plant Studies"
+  },
+  {
+   "code": "SE-GY-VAXT",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.437,
+   "label": "Greenhouse Technology",
+   "topic": "Greenhouse Technology"
+  },
+  {
+   "code": "SE-GY-VENI",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.332,
+   "label": "Ventilation Technology",
+   "topic": "Ventilation Technology"
+  },
+  {
+   "code": "SE-GY-VENL",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.22,
+   "label": "Ventilation – Installation",
+   "topic": "Ventilation – Installation"
+  },
+  {
+   "code": "SE-GY-VENT",
+   "isced_level": 3,
+   "field": "0722",
+   "field_similarity": 0.412,
+   "label": "Ventilation Manufacturing",
+   "topic": "Ventilation Manufacturing"
+  },
+  {
+   "code": "SE-GY-VERK",
+   "isced_level": 3,
+   "field": "0714",
+   "field_similarity": 0.439,
+   "label": "Tool Technology",
+   "topic": "Tool Technology"
+  },
+  {
+   "code": "SE-GY-VISE",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.638,
+   "label": "Visual Production",
+   "topic": "Visual Production"
+  },
+  {
+   "code": "SE-GY-VISU",
+   "isced_level": 3,
+   "field": "0211",
+   "field_similarity": 0.454,
+   "label": "Visual Communication",
+   "topic": "Visual Communication"
+  },
+  {
+   "code": "SE-GY-VVSI",
+   "isced_level": 3,
+   "field": "0732",
+   "field_similarity": 0.272,
+   "label": "Plumbing and HVACR Insulation",
+   "topic": "Plumbing and HVACR Insulation"
+  },
+  {
+   "code": "SE-GY-VVSN",
+   "isced_level": 3,
+   "field": "1021",
+   "field_similarity": 0.281,
+   "label": "Plumbing and HVACR – Installation",
+   "topic": "Plumbing and HVACR – Installation"
+  },
+  {
+   "code": "SE-GY-VVSO",
+   "isced_level": 3,
+   "field": "1021",
+   "field_similarity": 0.365,
+   "label": "Plumbing and HVACR Property Management",
+   "topic": "Plumbing and HVACR Property Management"
+  },
+  {
+   "code": "SE-GY-VVST",
+   "isced_level": 3,
+   "field": "0721",
+   "field_similarity": 0.322,
+   "label": "Plumbing and HVACR Technology",
+   "topic": "Plumbing and HVACR Technology"
+  },
+  {
+   "code": "SE-GY-WEBB",
+   "isced_level": 3,
+   "field": "0613",
+   "field_similarity": 0.426,
+   "label": "Web Development",
+   "topic": "Web Development"
+  },
+  {
+   "code": "SE-GY-WEBS",
+   "isced_level": 3,
+   "field": "0612",
+   "field_similarity": 0.367,
+   "label": "Web Server Programming",
+   "topic": "Web Server Programming"
+  },
+  {
+   "code": "SE-GY-YRKE",
+   "isced_level": 3,
+   "field": "1041",
+   "field_similarity": 0.662,
+   "label": "Commercial Transport",
+   "topic": "Commercial Transport"
+  },
+  {
+   "code": "SE-GY-YTTR",
+   "isced_level": 3,
+   "field": "0712",
+   "field_similarity": 0.404,
+   "label": "Outdoor Facilities Maintenance",
+   "topic": "Outdoor Facilities Maintenance"
+  }
+ ]
+}

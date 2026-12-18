@@ -76,8 +76,15 @@ def test_curriculum_views_keep_the_preset_rule_and_copy_no_codes_without_a_licen
     assert curriculum_views.TOPIC_MIN == curriculum_merge.TOPIC_MIN == 0.30 and curriculum_views.TOP_K == 3
     for f in sorted((ROOT / "data" / "curricula").glob("*.json")):
         c = json.loads(f.read_text(encoding="utf-8"))
-        assert c["licence"] and c["source_document"]["sha256"] and c["status"].startswith("exploratory")
-        assert all(t["topic"] and 0 <= t["isced_level"] <= 8 and len(t["field"]) == 4 for t in c["topics"])
+        sd = c["source_document"]
+        # a fingerprint of the source: one document hash, or a hash per document/program, or an open API address (D69)
+        assert c["licence"] and c["status"].startswith("exploratory") and (sd.get("sha256") or sd.get("api") or sd.get("sitemap")
+               or all(isinstance(x, dict) and x.get("sha256") for x in sd.get("documents") or sd.get("programs") or sd.get("books") or sd.get("pages") or [{}])), f.name
+        if c.get("text_in_cache"):                            # wording whose licence is not confirmed stays in the local cache (D69)
+            assert c["text_in_cache"].startswith("data/_cache/") and all("topic" not in t and t["label"] for t in c["topics"]), f.name
+        else:
+            assert all(t["topic"] for t in c["topics"]), f.name
+        assert all(0 <= t["isced_level"] <= 8 and len(t["field"]) == 4 for t in c["topics"]), f.name
         if c["country"] == "SG":                              # all rights reserved: topic order only, no official codes
             assert all("code" not in t for t in c["topics"])
         if c["country"] == "US":

@@ -1529,3 +1529,33 @@ This can only lower a model's scores.
 ### In plain words
 One small model got stuck repeating itself. Instead of letting that stop the whole test, a stuck answer now counts as a wrong answer, and we
 report how often it happened.
+
+## Decision D69 (2026-12-18, 22:25 London): new English lessons for every open-curriculum topic no lesson teaches (written before any lesson was drafted)
+**Goal (the author's request, 18 Dec 21:31-21:58):** English first, at the level of the 0.1.0 lessons: a starter lesson for every topic of every
+open curriculum or open topic list that can be read, at all nine levels, with no duplicates; translation only afterwards.
+**Sources.** A list of about 100 sources was shown to the author before any new one was read
+(`/mnt/project-files/vidya-open-changes/curricula/open_sources_list.md`, copied to `runs/curricula/open_sources_list.md`). Each site is checked
+first (robots.txt, terms, licence) with the project's honest User-Agent; a site that refuses automated readers is dropped, never bypassed
+(dropped on 18 Dec: New Zealand, Queensland, Ireland, France, NGSS, Philippines, Northern Ireland, Western Australia, Open University, Red Seal;
+Victoria's site was offline; the Australian Curriculum's robots.txt disallows its content). Maps in `data/curricula/` with one script each in
+`scripts/curricula/`: England, Scotland, Norway (NLOD), Alberta, South Africa CAPS, Sweden (upper secondary subjects), US Common Core, Singapore,
+India NCERT (levels 0-3); ESCO knowledge (CC BY 4.0, levels 4-5); OpenStax section titles (CC BY 4.0, levels 5-6); MIT OpenCourseWare course titles
+(levels 6-7); OpenAlex research topics (CC0, level 8). Where reuse of the official wording is not confirmed (Alberta, South Africa, MIT course
+descriptions) that wording stays in the local cache (`text_in_cache`) and only codes, levels and short names are committed.
+**Gap rule** (`scripts/curricula/gap_list.py`, fixed before the list was looked at, tightened once at 22:05 before any request was built because
+average linkage chained distinct textbook sections into one group): a topic is covered when the D48/curriculum-view rule links it to a Vidya
+Open lesson; uncovered topics of different sources are merged into one planned lesson when every pair has MiniLM cosine >= 0.70 (complete
+linkage, same broad field, same level); two topics of the same source merge only when near-identical (>= 0.85).
+**Writing.** `scripts/curricula/gap_requests.py` makes requests of at most 6 lessons per field and level, in priority order (levels 0 to 8).
+`scripts/added_content/gen_gap_lessons.py` uses the model, schema, rules and checks of D65 (`gen_lessons.py`) plus: one lesson per topic, key
+terms not already taught in the field, no shared key term or title in one answer. Spending limit set by the author: **US$50 in total** on the
+author's own API key (pilot, batch and retries together), run on the author's laptop; requests beyond the limit are written in the cloud
+session under the same checks (author: "till 50$ and rest here but we cover the whole list"). After writing: the D65 gates (term_check,
+term_plan, shape), blind audits with fresh seeds until one passes with no serious finding, and the three-source fact check; every new lesson is
+"held" (hidden from learners) until its facts are verified. Exploratory (plan 6e, E4); part of no confirmatory hypothesis.
+
+### In plain words
+We listed every open school curriculum and open course list we could find, showed the list to the author, and read the ones that allow it.
+Every topic that no Vidya lesson teaches yet gets one new English lesson; topics that mean the same thing in different countries share one
+lesson. At most $50 is spent on the AI service; the rest is written here. All new lessons pass the same checks as before and stay hidden until
+their facts are confirmed.
