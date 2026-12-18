@@ -1,0 +1,688 @@
+{
+ "field": "0713",
+ "name": "Electricity and energy",
+ "runs": {
+  "0": "a+alts",
+  "1": "b+patch",
+  "3": "b+patch+late",
+  "4": "b+alts",
+  "5": "b",
+  "6": "b",
+  "7": "a",
+  "8": "a"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "staying_safe_with_electricity",
+   "title": "Staying safe with electricity",
+   "body": [
+    "Electricity makes lamps shine and fans spin. It comes to our home through wires.",
+    "Electricity can hurt you badly. Never touch plugs, sockets or wires. Always ask a grown-up for help."
+   ],
+   "example": {
+    "q": "Your toy needs to be plugged in. What do you do?",
+    "steps": [
+     "Do not touch the plug yourself.",
+     "Ask a grown-up to help you."
+    ],
+    "a": "Ask a grown-up."
+   },
+   "facts": [
+    "The power that makes lamps light up is called [[electricity]].",
+    "A hole in the wall where a plug goes is called a [[socket|power socket|wall socket]]."
+   ],
+   "glossary": [
+    {
+     "term": "electricity",
+     "definition": "Power that makes lamps, fans and televisions work."
+    },
+    {
+     "term": "plug",
+     "definition": "The end of a cable that goes into the wall."
+    },
+    {
+     "term": "wire",
+     "definition": "A thin cable that carries power to things."
+    }
+   ],
+   "activity": "Walk around your home with a grown-up. Point to things that use electricity, but do not touch the plugs.",
+   "mcq": {
+    "q": "What do we call the hole in the wall where a plug goes?",
+    "correct": "a socket",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a window",
+      "why": "A window lets in light and air."
+     },
+     {
+      "option": "a door",
+      "why": "A door is what we open to go into a room."
+     },
+     {
+      "option": "a drawer",
+      "why": "A drawer is a box in furniture for keeping things."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "eye",
+      "label": "See a plug"
+     },
+     {
+      "icon": "hand",
+      "label": "Do not touch"
+     },
+     {
+      "icon": "person",
+      "label": "Get a grown-up"
+     }
+    ],
+    "caption": "what to do when you see a plug"
+   },
+   "easy": "Electricity is useful but it can hurt. Do not touch plugs.",
+   "deep": "Electricity can flow through the human body and cause burns or a shock, so only trained adults should handle plugs and wires.",
+   "objectives": [
+    "Name things that use electricity.",
+    "Say why we do not touch sockets."
+   ],
+   "mistake": {
+    "mistake": "Some people think a socket is safe to touch if nothing is plugged in.",
+    "fix": "A socket can still carry electricity, so never poke anything into it."
+   },
+   "summary": "Electricity is useful, but children must never touch plugs, sockets or wires."
+  },
+  {
+   "level": 1,
+   "id": "simple_electric_circuits",
+   "title": "Simple electric circuits",
+   "body": [
+    "Electricity can only flow when it has a path that goes all the way round. This path is called a circuit. A simple circuit has a battery, wires and a bulb.",
+    "If there is a gap in the path, the electricity stops and the bulb goes dark. A switch makes or breaks this gap, so we can turn the bulb on and off."
+   ],
+   "example": {
+    "q": "A torch has a good battery and bulb, but the switch is off. Does the bulb light?",
+    "steps": [
+     "The switch is off, so there is a gap in the path.",
+     "Electricity cannot go all the way round."
+    ],
+    "a": "No, the bulb stays dark."
+   },
+   "facts": [
+    "A [[bulb]] gives out light when electricity flows through it.",
+    "Electricity flows along a thin metal [[wire]]."
+   ],
+   "glossary": [
+    {
+     "term": "battery",
+     "definition": "A small store of energy that pushes electricity along wires."
+    },
+    {
+     "term": "circuit",
+     "definition": "A path that lets electricity flow all the way round."
+    },
+    {
+     "term": "switch",
+     "definition": "A part that opens or closes a gap in a path for electricity."
+    }
+   ],
+   "activity": "With a grown-up, look at a torch and find its battery, its switch and its bulb. Turn it on and off and talk about the gap the switch makes.",
+   "mcq": {
+    "q": "What gives out light when electricity flows through it?",
+    "correct": "a bulb",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a battery",
+      "why": "A battery stores energy and pushes electricity."
+     },
+     {
+      "option": "a switch",
+      "why": "A switch turns the flow on and off."
+     },
+     {
+      "option": "a wire",
+      "why": "A wire carries electricity but does not light up."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "bolt",
+      "label": "Battery"
+     },
+     {
+      "icon": "tool",
+      "label": "Wires"
+     },
+     {
+      "icon": "bulb",
+      "label": "Bulb"
+     }
+    ],
+    "caption": "the three parts of a simple circuit"
+   },
+   "easy": "Electricity needs a full loop to flow. A switch opens and closes the loop.",
+   "deep": "In a closed circuit the battery pushes electric charge through the wires and bulb and back again; opening the switch breaks the loop so no current flows.",
+   "objectives": [
+    "Name the parts of a simple circuit.",
+    "Explain why a gap stops a bulb from lighting."
+   ],
+   "mistake": {
+    "mistake": "Some people think one wire from a battery is enough to light a bulb.",
+    "fix": "Electricity needs a complete loop, so the bulb must be joined to both ends of the battery."
+   },
+   "summary": "A circuit is a complete loop, and electricity flows only when the loop has no gap."
+  },
+  {
+   "level": 3,
+   "id": "ohms_law",
+   "title": "Ohm's law",
+   "body": [
+    "Voltage, current and resistance are linked in a simple way. Ohm's law says that V = I × R, where V is the potential difference in volts, I is the current in amperes and R is the resistance in ohms.",
+    "The law holds for metal conductors kept at a constant temperature. If you know two of the three quantities, you can work out the third."
+   ],
+   "example": {
+    "q": "A 12 V supply is connected across a 4 Ω resistor. What current flows?",
+    "steps": [
+     "Rearrange V = I × R to get I = V ÷ R.",
+     "I = 12 ÷ 4 = 3 A."
+    ],
+    "a": "3 A"
+   },
+   "facts": [
+    "The unit of electrical resistance is the [[ohm]].",
+    "At constant temperature, the current through a metal conductor is directly proportional to the [[potential difference|voltage]] across it."
+   ],
+   "glossary": [
+    {
+     "term": "current",
+     "definition": "The rate of flow of electric charge, measured in amperes."
+    },
+    {
+     "term": "resistance",
+     "definition": "How strongly a component opposes the flow of charge."
+    },
+    {
+     "term": "resistor",
+     "definition": "A component made to give a fixed opposition to current."
+    }
+   ],
+   "activity": "Under supervision, build a circuit with a low-voltage battery, a resistor and a meter. Measure the current for two different batteries and check that V ÷ I stays about the same.",
+   "mcq": {
+    "q": "What is the unit of electrical resistance?",
+    "correct": "the ohm",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "the volt",
+      "why": "The volt is the unit of potential difference."
+     },
+     {
+      "option": "the ampere",
+      "why": "The ampere is the unit of electric current."
+     },
+     {
+      "option": "the watt",
+      "why": "The watt is the unit of power."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "bolt",
+      "label": "Voltage V"
+     },
+     {
+      "icon": "drop",
+      "label": "Current I"
+     },
+     {
+      "icon": "minus",
+      "label": "Resistance R"
+     }
+    ],
+    "caption": "the three quantities linked by Ohm's law"
+   },
+   "easy": "More push gives more flow. More resistance gives less flow.",
+   "deep": "Components that obey Ohm's law are called ohmic; a filament lamp is not ohmic because its resistance rises as it heats up.",
+   "objectives": [
+    "Use V = I × R to find an unknown quantity.",
+    "State the condition under which Ohm's law holds."
+   ],
+   "mistake": {
+    "mistake": "Some people think a bigger resistance lets more current flow.",
+    "fix": "For the same voltage, a bigger resistance gives a smaller current."
+   },
+   "summary": "Ohm's law, V = I × R, links voltage, current and resistance for a conductor at constant temperature."
+  },
+  {
+   "level": 4,
+   "id": "electrical_installation",
+   "title": "Electrical installation",
+   "body": [
+    "A building's electrical installation starts where the supply enters and ends at the sockets, lights and fixed appliances. The supply goes to a distribution board, which splits it into separate final circuits. Each circuit has its own protective device.",
+    "Protective devices and earthing keep people and buildings safe. Wiring rules differ from country to country, so installation work must follow local regulations and be done or checked by a qualified electrician."
+   ],
+   "example": {
+    "q": "A 2300 W kettle runs on a 230 V supply. What current does it draw?",
+    "steps": [
+     "Use I = P ÷ V.",
+     "I = 2300 ÷ 230 = 10 A."
+    ],
+    "a": "10 A"
+   },
+   "facts": [
+    "A [[circuit breaker]] automatically switches off a circuit when the current becomes too high.",
+    "A [[residual current device|residual-current device]] disconnects the supply when it detects current leaking to earth."
+   ],
+   "glossary": [
+    {
+     "term": "distribution board",
+     "definition": "The panel that divides the incoming supply into separate circuits."
+    },
+    {
+     "term": "final circuit",
+     "definition": "A circuit that feeds sockets, lights or appliances directly."
+    },
+    {
+     "term": "earthing",
+     "definition": "Connecting exposed metal parts to the ground so that fault current has a safe path."
+    }
+   ],
+   "activity": "Without opening it, look at the distribution board at home or at work. Read the labels and list which circuit feeds which room or machine.",
+   "mcq": {
+    "q": "Which device automatically switches off a circuit when the current becomes too high?",
+    "correct": "a circuit breaker",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a light switch",
+      "why": "A light switch is operated by hand and does not react to high current."
+     },
+     {
+      "option": "a socket outlet",
+      "why": "A socket outlet is a connection point for plugs, not a protective device."
+     },
+     {
+      "option": "a transformer",
+      "why": "A transformer changes the voltage of an alternating supply."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "bolt",
+      "label": "Supply"
+     },
+     {
+      "icon": "box",
+      "label": "Distrib. board"
+     },
+     {
+      "icon": "house",
+      "label": "Circuits"
+     }
+    ],
+    "caption": "power flows from the supply through the board to each circuit"
+   },
+   "easy": "Power comes in, is split into circuits, and each circuit has a safety switch.",
+   "deep": "Cable size and protective device rating are chosen together so that the device trips before the cable overheats, and fault loop impedance must be low enough for fast disconnection.",
+   "objectives": [
+    "Describe the main parts of a building's electrical installation.",
+    "Explain the job of circuit breakers and residual current devices."
+   ],
+   "mistake": {
+    "mistake": "Some people think a circuit breaker protects people from all electric shocks.",
+    "fix": "A circuit breaker mainly protects cables from overcurrent; a residual current device gives extra protection against shock."
+   },
+   "summary": "An installation splits the supply into circuits, each protected by devices and earthing, and must follow local rules."
+  },
+  {
+   "level": 5,
+   "id": "solar_power_systems",
+   "title": "Solar power systems",
+   "body": [
+    "A solar power system turns sunlight into electricity with photovoltaic panels. The panels produce direct current, which an inverter changes into alternating current for normal appliances. Off-grid systems also use batteries and a charge controller.",
+    "To size a system, technicians compare the daily energy demand with the solar energy available at the site. A simple first estimate divides the daily demand in kilowatt-hours by the local peak sun hours, then adds an allowance for losses."
+   ],
+   "example": {
+    "q": "A home needs 3 kWh per day and the site gets 5 peak sun hours. Ignoring losses, what array size is needed?",
+    "steps": [
+     "Array power = daily energy ÷ peak sun hours.",
+     "3 kWh ÷ 5 h = 0.6 kW."
+    ],
+    "a": "0.6 kW, before adding an allowance for losses"
+   },
+   "facts": [
+    "A [[photovoltaic]] cell converts sunlight directly into electricity.",
+    "An [[inverter]] converts direct current from solar panels into alternating current."
+   ],
+   "glossary": [
+    {
+     "term": "peak sun hours",
+     "definition": "The number of hours per day of sunlight at 1000 W per square metre that would give the same daily energy."
+    },
+    {
+     "term": "charge controller",
+     "definition": "A device that regulates how batteries are charged from solar panels."
+    },
+    {
+     "term": "array",
+     "definition": "A group of solar panels wired together."
+    }
+   ],
+   "activity": "Over one sunny day, note at several times when a roof or open area is in shade. Sketch where panels would get the most sun without shading.",
+   "mcq": {
+    "q": "Which device converts direct current from solar panels into alternating current?",
+    "correct": "an inverter",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a rectifier",
+      "why": "A rectifier does the opposite: it converts alternating current into direct current."
+     },
+     {
+      "option": "a charge controller",
+      "why": "A charge controller regulates battery charging; it does not make alternating current."
+     },
+     {
+      "option": "a transformer",
+      "why": "A transformer changes the level of an alternating voltage and cannot work on steady direct current."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "sun",
+      "label": "Sunlight"
+     },
+     {
+      "icon": "box",
+      "label": "PV panel"
+     },
+     {
+      "icon": "gear",
+      "label": "Inverter"
+     }
+    ],
+    "caption": "sunlight becomes direct current, then alternating current"
+   },
+   "easy": "Solar panels make electricity from sunlight. An inverter makes it usable in the home.",
+   "deep": "Panel output falls as cell temperature rises and when even part of a panel is shaded, so real systems are sized with derating factors; connection to a grid must be approved by qualified people under local rules.",
+   "objectives": [
+    "Name the main components of a solar power system.",
+    "Estimate array size from daily demand and peak sun hours."
+   ],
+   "mistake": {
+    "mistake": "Some people think a panel's rated power is what it gives all day.",
+    "fix": "Rated power is measured under standard test conditions, and real daily energy depends on sunlight, temperature and shading."
+   },
+   "summary": "Solar systems turn sunlight into direct current, convert it to alternating current, and are sized from daily demand and peak sun hours."
+  },
+  {
+   "level": 6,
+   "id": "power_systems_three_phase_supply",
+   "title": "Power systems: three-phase supply",
+   "body": [
+    "Most electric power is generated, transmitted and distributed as three-phase alternating current. The three phase voltages have equal magnitude and frequency but are shifted in time by one third of a cycle. This gives smooth power flow and uses conductor material efficiently.",
+    "In a balanced star connection, line voltage is √3 times phase voltage and line current equals phase current. Total real power is P = √3 × V_L × I_L × cos φ, where cos φ is the power factor."
+   ],
+   "example": {
+    "q": "A balanced load takes 10 A at 400 V line voltage with power factor 0.8. What is the real power?",
+    "steps": [
+     "P = √3 × V_L × I_L × cos φ = 1.732 × 400 × 10 × 0.8.",
+     "P ≈ 5543 W."
+    ],
+    "a": "About 5.54 kW"
+   },
+   "facts": [
+    "In a balanced three-phase system, the three voltages are displaced from each other by [[120 degrees|120°]].",
+    "In a balanced star connection, line voltage equals the square root of three times the [[phase voltage]]."
+   ],
+   "glossary": [
+    {
+     "term": "power factor",
+     "definition": "The ratio of real power to apparent power, equal to cos φ for sinusoidal waveforms."
+    },
+    {
+     "term": "star connection",
+     "definition": "A three-phase arrangement where one end of each winding joins at a common neutral point."
+    },
+    {
+     "term": "delta connection",
+     "definition": "A three-phase arrangement where the windings are joined end to end in a closed loop."
+    }
+   ],
+   "activity": "Draw three sine waves on one graph, each shifted by one third of a cycle. Add their values at several instants and check that the sum is zero.",
+   "mcq": {
+    "q": "In a balanced three-phase system, by how much are the three voltages displaced from each other?",
+    "correct": "120 degrees",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "90 degrees",
+      "why": "A 90 degree shift describes quadrature, as in a two-phase system."
+     },
+     {
+      "option": "180 degrees",
+      "why": "A 180 degree shift means two waves are exactly opposite, as in a split single-phase supply."
+     },
+     {
+      "option": "60 degrees",
+      "why": "Three equal shifts must share 360 degrees, so each is 120 degrees, not 60."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "gear",
+      "label": "Generator"
+     },
+     {
+      "icon": "bolt",
+      "label": "Transmission"
+     },
+     {
+      "icon": "house",
+      "label": "Load"
+     }
+    ],
+    "caption": "three-phase power from generation to load"
+   },
+   "easy": "Big power networks use three alternating voltages, evenly spaced in time.",
+   "deep": "In a balanced system the instantaneous total power is constant and the neutral current is zero; unbalanced systems are analysed with symmetrical components.",
+   "objectives": [
+    "State the relationship between line and phase quantities in star and delta.",
+    "Calculate real power in a balanced three-phase load."
+   ],
+   "mistake": {
+    "mistake": "Some people calculate three-phase power as 3 × V_L × I_L × cos φ.",
+    "fix": "With line quantities the factor is √3, giving P = √3 × V_L × I_L × cos φ."
+   },
+   "summary": "Three-phase systems use three equal voltages 120 degrees apart, and balanced power is P = √3 V_L I_L cos φ."
+  },
+  {
+   "level": 7,
+   "id": "symmetrical_components_fault_analysis",
+   "title": "Symmetrical components for fault analysis",
+   "body": [
+    "The method of symmetrical components writes any set of three unbalanced phasors as the sum of three balanced sets: positive, negative and zero sequence. With the operator a = 1∠120°, I_a = I_0 + I_1 + I_2, I_b = I_0 + a²I_1 + aI_2 and I_c = I_0 + aI_1 + a²I_2.",
+    "If the network is balanced and linear, the three sequence networks are uncoupled, so an unbalanced fault is solved by connecting them at the fault point. The method does not decouple networks with unbalanced impedances, such as untransposed lines, and non-linear elements need extra approximation."
+   ],
+   "example": {
+    "q": "A bolted single line-to-ground fault has E = 1.0 pu, Z_1 = j0.2, Z_2 = j0.2 and Z_0 = j0.1 pu. Find the fault current.",
+    "steps": [
+     "The sequence networks are in series: I_0 = 1/(j0.5) = −j2 pu.",
+     "I_f = 3I_0, so |I_f| = 3 × 2 = 6 pu."
+    ],
+    "a": "6 pu"
+   },
+   "facts": [
+    "The sequence component made of three equal phasors in phase with each other is the [[zero sequence|zero-sequence]] component.",
+    "The method of resolving unbalanced three-phase phasors into balanced sets was introduced by [[Fortescue]]."
+   ],
+   "glossary": [
+    {
+     "term": "sequence network",
+     "definition": "The single-phase equivalent circuit for one set of balanced components."
+    },
+    {
+     "term": "operator a",
+     "definition": "A complex number of magnitude 1 and angle 120 degrees."
+    },
+    {
+     "term": "bolted fault",
+     "definition": "A short circuit with zero impedance at the fault point."
+    }
+   ],
+   "activity": "In a spreadsheet, write three unequal phase currents as complex numbers, compute their zero, positive and negative sequence parts, then add them back to check you recover the originals.",
+   "mcq": {
+    "q": "Which sequence component consists of three equal phasors in phase with each other?",
+    "correct": "zero sequence",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "positive sequence",
+      "why": "Positive sequence phasors are balanced in the normal phase order a-b-c."
+     },
+     {
+      "option": "negative sequence",
+      "why": "Negative sequence phasors are balanced but in the reverse phase order a-c-b."
+     },
+     {
+      "option": "direct axis",
+      "why": "The direct axis is a rotor reference axis in machine theory, not a sequence component."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "star",
+      "label": "Positive seq"
+     },
+     {
+      "icon": "chart",
+      "label": "Negative seq"
+     },
+     {
+      "icon": "minus",
+      "label": "Zero seq"
+     }
+    ],
+    "caption": "three balanced sets that sum to unbalanced phasors"
+   },
+   "easy": "Split unbalanced three-phase quantities into three balanced sets that are easier to solve.",
+   "deep": "Zero-sequence current needs a return path through neutral or earth, so transformer winding connections and earthing strongly shape the zero-sequence network.",
+   "objectives": [
+    "Decompose unbalanced phasors into sequence components.",
+    "Calculate a single line-to-ground fault current from sequence impedances."
+   ],
+   "mistake": {
+    "mistake": "Some people think sequence components are separate currents that physically flow in the wires.",
+    "fix": "They are a mathematical change of variables; only the phase currents actually flow."
+   },
+   "summary": "Symmetrical components turn an unbalanced fault in a balanced linear network into three uncoupled balanced problems."
+  },
+  {
+   "level": 8,
+   "id": "shockley_queisser_efficiency_limit",
+   "title": "The Shockley–Queisser efficiency limit",
+   "body": [
+    "In 1961 Shockley and Queisser used detailed balance to find the maximum efficiency of a single p-n junction solar cell. They assumed each absorbed photon above the band gap makes one electron-hole pair, energy above the gap is lost as heat, and the only unavoidable recombination is radiative.",
+    "For the standard unconcentrated AM1.5 solar spectrum, the limit is about 33 per cent, reached near a band gap of 1.3 to 1.4 eV. Tandem cells, concentration and hot-carrier or multiple-exciton concepts aim to exceed it by breaking one or more of its assumptions."
+   ],
+   "example": {
+    "q": "In a cell with a 1.1 eV band gap, how much of a 3.0 eV photon's energy is lost as heat?",
+    "steps": [
+     "The photon makes one electron-hole pair, which relaxes to the band edges.",
+     "3.0 − 1.1 = 1.9 eV is lost as heat."
+    ],
+    "a": "About 1.9 eV"
+   },
+   "facts": [
+    "The loss of photon energy above the band gap as heat in a solar cell is called [[thermalisation|thermalization]].",
+    "The Shockley–Queisser limit is derived using the principle of [[detailed balance]]."
+   ],
+   "glossary": [
+    {
+     "term": "band gap",
+     "definition": "The energy difference between the valence band and the conduction band."
+    },
+    {
+     "term": "radiative recombination",
+     "definition": "An electron and a hole rejoining and emitting a photon."
+    },
+    {
+     "term": "tandem cell",
+     "definition": "A stack of junctions with different gaps, each absorbing part of the spectrum."
+    }
+   ],
+   "activity": "Using a published solar spectrum table and a spreadsheet, count the photon flux above several band gaps and multiply by the gap energy to sketch the ultimate efficiency curve.",
+   "mcq": {
+    "q": "What is the loss of photon energy above the band gap as heat called?",
+    "correct": "thermalisation",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "transmission loss",
+      "why": "Transmission loss is photons below the band gap passing through unabsorbed."
+     },
+     {
+      "option": "Auger recombination",
+      "why": "Auger recombination is a non-radiative process in which energy goes to a third carrier."
+     },
+     {
+      "option": "shading loss",
+      "why": "Shading loss is light blocked by front contacts or objects."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "sun",
+      "label": "Photon in"
+     },
+     {
+      "icon": "bolt",
+      "label": "e-h pair"
+     },
+     {
+      "icon": "flame",
+      "label": "Excess heat"
+     }
+    ],
+    "caption": "a high-energy photon makes one pair and loses the excess as heat"
+   },
+   "easy": "A solar cell with one junction can turn at most about a third of sunlight into electricity.",
+   "deep": "The limit balances absorption against radiative emission at the cell temperature; real cells fall below it because of non-radiative recombination, resistance and optical losses.",
+   "objectives": [
+    "State the assumptions of the Shockley–Queisser limit.",
+    "Explain how tandem cells can exceed the single-junction limit."
+   ],
+   "mistake": {
+    "mistake": "Some people think the Shockley–Queisser limit applies to every kind of solar cell.",
+    "fix": "It applies to a single junction under its stated assumptions; tandem and concentrator cells can go above it."
+   },
+   "summary": "Detailed balance limits a single-junction solar cell under standard unconcentrated sunlight to about 33 per cent efficiency."
+  }
+ ]
+}

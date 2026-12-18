@@ -1,0 +1,100 @@
+# Vidya Open: tests for content added after the registration freeze (plan section 6d-5) and for curriculum views (6e)
+# Author: KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X)
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science,
+#   Brunel University London, UK; (2) KP26 Research Lab, London, UK
+# Conducted independently; not an official Brunel University London project.
+# Licence: AGPL-3.0-only (code) · Ethical Charter: ETHICAL_CHARTER.md — made for learning, never against learners.
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts" / "added_content"))
+
+
+def _added():
+    return [(json.loads(f.read_text(encoding="utf-8"))) for f in sorted((ROOT / "data" / "added" / "lessons").glob("*.json"))]
+
+
+def test_frozen_english_packs_are_untouched():
+    rec = json.loads((ROOT / "data" / "added" / "frozen_packs_0.1.0.json").read_text(encoding="utf-8"))["files"]
+    assert len(rec) >= 70
+    for name, sha in rec.items():
+        assert hashlib.sha256((ROOT / "packs" / name).read_bytes()).hexdigest() == sha, name
+
+
+def test_added_lessons_pass_the_shape_checks_and_ids_are_new():
+    import gen_lessons as g
+    old = set(json.loads((ROOT / "scripts" / "added_content" / "boxes.json").read_text(encoding="utf-8"))["existing_ids"])
+    ids = []
+    for doc in _added():
+        for l in doc["lessons"]:
+            assert g.check_lesson(l) == [], (doc["field"], l["id"])
+            ids.append(l["id"])
+    assert ids and len(ids) == len(set(ids)) and not (set(ids) & old)
+
+
+def test_added_packs_rebuild_to_the_same_lessons(tmp_path, monkeypatch):
+    from vidya.subjects import added
+    monkeypatch.setattr(added, "write_json", lambda p, obj, pretty=True: Path(tmp_path / Path(p).name).write_text(json.dumps(obj, ensure_ascii=False, sort_keys=True), encoding="utf-8"))
+    out = added.build(out_dir=tmp_path)
+    assert out and all(all(v["gates"].values()) for v in out.values())
+    strip = lambda p: [{k: v for k, v in s.items() if k not in ("verification", "review")} for s in p["skills"]]
+    for sid in out:
+        built = json.loads((tmp_path / f"{sid}-en.json").read_text(encoding="utf-8"))
+        shipped = json.loads((ROOT / "packs" / f"{sid}-en.json").read_text(encoding="utf-8"))
+        assert strip(built) == strip(shipped), sid
+
+
+def test_added_lessons_are_never_shown_without_the_fact_check():
+    n = 0
+    for f in sorted((ROOT / "packs").glob("plus*-en.json")):
+        p = json.loads(f.read_text(encoding="utf-8"))
+        assert p["requires_verification"] is True and p["added_after_freeze"]["rule"].startswith("registered plan section 6d-5")
+        for s in p["skills"]:
+            n += 1
+            assert s["verification"]["status"] in ("held", "verified", "conflict")
+            if s["verification"]["status"] == "verified":
+                assert s["verification"]["n_min_publishers"] >= 3
+    assert n > 0
+
+
+def test_every_field_has_a_lesson_at_every_level():
+    have = set()
+    for f in sorted((ROOT / "packs").glob("*-en.json")):
+        p = json.loads(f.read_text(encoding="utf-8"))
+        if not p["id"].startswith("oak"):
+            have |= {(s["field"], int(s["level"])) for s in p["skills"]}
+    fields = [t["detailed"] for t in json.loads((ROOT / "data" / "taxonomy" / "isced_f_2013.json").read_text(encoding="utf-8"))]
+    missing = [(f, lv) for f in fields for lv in range(9) if (f, lv) not in have]
+    assert not missing, missing[:10]
+
+
+def test_curriculum_views_keep_the_preset_rule_and_copy_no_codes_without_a_licence():
+    from vidya import curriculum_merge, curriculum_views
+    assert curriculum_views.TOPIC_MIN == curriculum_merge.TOPIC_MIN == 0.30 and curriculum_views.TOP_K == 3
+    for f in sorted((ROOT / "data" / "curricula").glob("*.json")):
+        c = json.loads(f.read_text(encoding="utf-8"))
+        assert c["licence"] and c["source_document"]["sha256"] and c["status"].startswith("exploratory")
+        assert all(t["topic"] and 0 <= t["isced_level"] <= 8 and len(t["field"]) == 4 for t in c["topics"])
+        if c["country"] == "SG":                              # all rights reserved: topic order only, no official codes
+            assert all("code" not in t for t in c["topics"])
+        if c["country"] == "US":
+            assert c["required_notice"].startswith("© Copyright 2010. National Governors Association")
+            assert len({t["code"] for t in c["topics"]}) == len(c["topics"])
+
+
+def test_a_taught_term_is_taught_by_one_lesson_only():
+    """Term rule of the own review (18 Dec 2026): like the 0.1.0 lessons, a taught term (gap answer, any accepted
+    spelling) belongs to one lesson. Allowed repeats are recorded with a reason in data/added/term_exceptions.json."""
+    import term_plan
+    out = term_plan.main()
+    assert out["plan"] == {}, sorted(out["plan"])[:10]
+
+
+def test_no_two_added_lessons_share_a_title_or_a_whole_sentence():
+    import term_check
+    term_check.main([])
+    data = json.loads((ROOT / "runs" / "added" / "term_check.json").read_text(encoding="utf-8"))
+    assert data["D_same_title"] == [] and data["C_identical_sentence"] == [] and data["B_same_field_adjacent_level_same_term"] == []

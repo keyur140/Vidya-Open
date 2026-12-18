@@ -1,0 +1,75 @@
+{
+ "about": "Hand corrections of the own review, 18 Dec 2026.",
+ "patch": {
+  "0711:8": {
+   "body.0": "A non-isothermal CSTR with an exothermic reaction can have more than one steady state for the same inputs. Steady states lie where the S-shaped heat generation curve meets the straight heat removal line. With a single first-order reaction, up to three intersections occur, and the middle one is unstable.",
+   "example": {
+    "q": "Heat generation and removal curves meet at low, middle and high temperatures. What does the slope test say about each steady state?",
+    "steps": [
+     "The slope condition (removal line steeper than the generation curve) is necessary for stability; at the middle point it fails, so that state is unstable.",
+     "The low and high points meet the slope condition, but they can still oscillate, so the eigenvalues of the full Jacobian must be checked."
+    ],
+    "a": "The middle state is unstable; the low and high states may be stable, which the Jacobian confirms."
+   },
+   "mcq.wrong.2.why": "The low and high states are also physical steady states, and reactors are often run at them.",
+   "_why": "Blind audit 787 (18 Dec): the slope condition was presented as sufficient for stability (serious finding); the three-state claim now names first-order kinetics."
+  },
+  "0731:1": {
+   "facts.0": "Many bricks are made from [[clay]] that is baked hard in a hot oven called a kiln.",
+   "_why": "Blind audit 787 (18 Dec): sun-dried mud bricks are traditional too."
+  },
+  "0031:7": {
+   "body.0": "A widely used model says small teams pass through stages: forming, storming, norming and performing. A fifth stage, adjourning, was added later for when the team ends. Some writers link each stage to a different style of leadership, from clear direction early on to delegation later, but that link comes from other theories.",
+   "_why": "Blind audit 787 (18 Dec): the leadership-style link is not part of the stage model."
+  },
+  "0322:7": {
+   "picture.items": [
+    {
+     "icon": "eye",
+     "label": "Retrieved"
+    },
+    {
+     "icon": "check",
+     "label": "Relevant"
+    },
+    {
+     "icon": "star",
+     "label": "Overlap"
+    }
+   ],
+   "glossary.2": {
+    "term": "F-measure",
+    "definition": "The harmonic mean of precision and recall."
+   },
+   "_why": "Blind audit 787 (18 Dec): picture item and spelling."
+  },
+  "0232:8": {
+   "activity": "Take one published reconstruction of a proto-language word. Check each sound correspondence it relies on, and say whether borrowing, analogy or chance could explain the match instead.",
+   "_why": "Blind audit 787 (18 Dec): the activity was not at doctoral level."
+  },
+  "1032:8": {
+   "mistake.fix": "This is the prosecutor's fallacy; P(E | Hd) and P(Hd | E) differ, and Bayes' theorem links them only through the prior odds and P(E | Hp) as well.",
+   "_why": "Blind audit 787 (18 Dec): loose wording in the fix."
+  },
+  "0715:8": {
+   "body.0": "Linear elastic fracture mechanics describes the stress field near a crack tip by the stress intensity factor K = Yσ√(πa). Here σ is the remote stress, a is the crack length (the half-length for an internal crack) and Y is a geometry factor.",
+   "glossary.2": {
+    "term": "threshold",
+    "definition": "The value of ΔK, written ΔK_th, below which fatigue cracks do not measurably grow."
+   },
+   "_why": "Blind audit 787 (18 Dec): threshold is a single value; a is the half-length for an internal crack."
+  },
+  "0112:2": {
+   "picture.items.2": {
+    "icon": "heart",
+    "label": "Feelings"
+   },
+   "_why": "Blind audit 787 (18 Dec): cut-off picture label."
+  },
+  "1011:6": {
+   "body.0": "Hygiene distinguishes three processes, and homes mainly use the first two. Cleaning removes soil and many microorganisms; disinfection reduces the number of harmful microorganisms to a safer level; sterilisation kills all microbial life, including bacterial spores.",
+   "_why": "Blind audit 787 (18 Dec): sterilisation is rarely needed at home.",
+   "mcq.wrong.2.why": "Sanitation reduces microbes to a safe level, or means public water and waste services; it does not kill all microbial life including spores."
+  }
+ }
+}

@@ -177,6 +177,22 @@ Conducted independently; not an official Brunel University London project.
 
 In all: 136 audits, 76 passed, **60 failed**; 81,372 items graded.
 
+## Blind audits of the added English lessons (after registration)
+
+613 starter lessons were added on 18 December 2026 so that every field and level has a lesson (decision D65). Each audit: an AI grader (Claude subagent) reads the rendered lessons with a fixed rubric and no knowledge of which were changed. "Serious" means a wrong fact, a broken exercise, an unsafe line or text unfit for the level. One serious finding fails the audit. A failed audit is kept; the findings are fixed and a new sample with a new seed is graded. Files: `runs/added/audits/` (rubric, sample and grades of each).
+
+| Audit | Lessons graded | No finding | Minor | Serious | Result | Lessons with a serious finding |
+|---|---|---|---|---|---|---|
+| seed 786 | 90 | 63 | 24 | 3 | **FAIL** | 0531:0, 0011:6, 0911:4 |
+| seed 787 | 90 | 68 | 16 | 6 | **FAIL** | 0221:5, 0911:4, 0512:1, 0512:5, 0722:1, 0711:8 |
+| seed 788 | 90 | 72 | 17 | 1 | **FAIL** | 0532:7 |
+| seed 789 | 90 | 74 | 11 | 5 | **FAIL** | 0715:5, 0531:6, 0322:0, 0811:8, 0812:8 |
+| seed 790 | 90 | 75 | 14 | 1 | **FAIL** | 0511:5 |
+| seed 791 | 90 | 76 | 14 | 0 | PASS | none |
+| sweep of the 319 lessons not sampled before | 319 | 251 | 63 | 5 | **FAIL** | 0533:7, 0921:7, 0811:4, 0311:2, 0021:7 |
+
+In all: 7 gradings, 1 passed, **6 failed**; every one of the 613 lessons was graded at least once. Grading is by AI, not by subject experts.
+
 ## Other benchmarks
 
 | Benchmark | Result | Date | File |
@@ -186,7 +202,7 @@ In all: 136 audits, 76 passed, **60 failed**; 81,372 items graded.
 | Accessibility (axe-core 4.14.0, WCAG 2.0/2.1 A and AA) | 44 screens, 0 violations | 2026-12-17 | `runs/a11y_audit/results.json` |
 | Screen sizes (phone to desktop, 3 languages incl. right-to-left) | 100 screens; no sideways scroll 100; buttons under 40 px 0; passed True |  | `runs/responsive/results.json` |
 | Speed (simulated: CPU 6x slower, 360x640, slow network, first visit) | first screen 5,050 ms, lesson 183 ms, 274,722 bytes |  | `runs/perf/current.json` |
-| Search: right lesson in the top 3 (80 test queries) | 78 of 80 (old search 29) |  | `runs/search/dev_eval.json` |
+| Search: right lesson in the top 3 (80 test queries) | 76 of 80 (old search 29) |  | `runs/search/dev_eval.json` |
 
 ![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png)
 

@@ -1,0 +1,173 @@
+{
+ "about": "Hand corrections of the own review, 18 Dec 2026.",
+ "replace": {
+  "0211:7": {
+   "level": 7,
+   "id": "loudness_normalisation",
+   "title": "Loudness normalisation and true peak",
+   "body": [
+    "Programmes made in different places can sound very different in loudness, which annoys listeners who must keep changing the volume. Broadcasters and streaming services therefore measure loudness with a standard method that weights frequencies as human hearing does and gates out silence.",
+    "European broadcast practice (EBU R 128) sets an integrated loudness target of −23 on this scale and a maximum true-peak level of −1 dBTP; many streaming services use louder targets, often around −14 to −16. Peaks must be measured between samples too, because the reconstructed signal can exceed the highest sample value and clip in later conversion."
+   ],
+   "example": {
+    "q": "A programme measures −19 on the integrated loudness scale. The broadcast target is −23. What gain should be applied?",
+    "steps": [
+     "Difference = target − measured = −23 − (−19) = −4.",
+     "Apply −4 dB of gain, then check that the true peak stays at or below the limit."
+    ],
+    "a": "Reduce the level by 4 dB."
+   },
+   "facts": [
+    "The unit for loudness relative to digital full scale used in normalisation is [[LUFS]].",
+    "The maximum level of a signal reconstructed between its samples is the [[true peak]]."
+   ],
+   "glossary": [
+    {
+     "term": "integrated loudness",
+     "definition": "The average loudness of a whole programme, measured with gating."
+    },
+    {
+     "term": "gating",
+     "definition": "Leaving quiet parts out of a loudness measurement."
+    },
+    {
+     "term": "dBTP",
+     "definition": "Decibels true peak, the unit for true-peak level."
+    }
+   ],
+   "activity": "Measure two tracks with a free loudness meter and work out the gain each needs to reach −16 LUFS.",
+   "mcq": {
+    "q": "What is the maximum level of a signal reconstructed between its samples called?",
+    "correct": "the true peak",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "the sample peak",
+      "why": "The sample peak is the highest sample value and can miss peaks between samples."
+     },
+     {
+      "option": "the noise floor",
+      "why": "The noise floor is the level of background noise."
+     },
+     {
+      "option": "the integrated loudness",
+      "why": "Integrated loudness is an average over the programme, not a peak."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Measure"
+     },
+     {
+      "icon": "gear",
+      "label": "Adjust gain"
+     },
+     {
+      "icon": "check",
+      "label": "Check peak"
+     }
+    ],
+    "caption": "normalising a programme to a loudness target"
+   },
+   "easy": "Measure loudness in LUFS, adjust to the target and keep the true peak below the limit.",
+   "deep": "Loudness normalisation reduced the incentive to compress music ever harder for loudness, because over-loud masters are simply turned down by the platform.",
+   "objectives": [
+    "Calculate the gain needed to meet a loudness target.",
+    "Explain why true peak differs from sample peak."
+   ],
+   "mistake": {
+    "mistake": "Some people think a file whose samples never reach 0 dBFS cannot clip.",
+    "fix": "Peaks between samples can exceed 0 dBFS after conversion, so true peak must be measured."
+   },
+   "summary": "Loudness is normalised in LUFS to a target, with a true-peak limit to avoid clipping."
+  },
+  "0923:7": {
+   "level": 7,
+   "id": "motivational_interviewing",
+   "title": "Motivational interviewing",
+   "body": [
+    "Many people who could benefit from change, for example in drinking or engagement with services, feel two ways about it. Pushing them with arguments often makes them defend the current behaviour.",
+    "Motivational interviewing is a collaborative counselling style that draws out the person's own reasons for change. The worker uses open questions, affirmations, reflections and summaries, and listens especially for the person's own statements in favour of change."
+   ],
+   "example": {
+    "q": "A client says: 'I know drinking less would help my health, but it's how I relax after work.' What does the worker hear?",
+    "steps": [
+     "The first half is a reason for change; the second is a reason to stay the same.",
+     "The worker reflects both sides, then invites the client to say more about the reasons for change."
+    ],
+    "a": "Ambivalence, with some change talk to build on."
+   },
+   "facts": [
+    "A collaborative counselling style that strengthens a person's own motivation for change is [[motivational interviewing]].",
+    "A person's own statements in favour of change are called [[change talk]]."
+   ],
+   "glossary": [
+    {
+     "term": "ambivalence",
+     "definition": "Having mixed feelings, both for and against a change."
+    },
+    {
+     "term": "reflective listening",
+     "definition": "Repeating or rephrasing what a person says to show understanding."
+    },
+    {
+     "term": "sustain talk",
+     "definition": "A person's statements in favour of keeping things as they are."
+    }
+   ],
+   "activity": "Write three open questions and two reflections you could use with someone who is unsure about a change.",
+   "mcq": {
+    "q": "What are a person's own statements in favour of change called?",
+    "correct": "change talk",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "sustain talk",
+      "why": "Sustain talk favours keeping things as they are."
+     },
+     {
+      "option": "resistance",
+      "why": "Resistance describes pushing back, not arguing for change."
+     },
+     {
+      "option": "a care plan",
+      "why": "A care plan is a written record of agreed goals and actions."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chat",
+      "label": "Ask"
+     },
+     {
+      "icon": "hand",
+      "label": "Reflect"
+     },
+     {
+      "icon": "star",
+      "label": "Change talk"
+     }
+    ],
+    "caption": "working with ambivalence"
+   },
+   "easy": "Draw out the person's own reasons for change. Do not argue.",
+   "deep": "Trials and reviews show that motivational interviewing has modest effects on average that vary across problems, settings and practitioner skill.",
+   "objectives": [
+    "Recognise change talk and sustain talk.",
+    "Use reflections to respond to ambivalence."
+   ],
+   "mistake": {
+    "mistake": "Some people think motivational interviewing means persuading clients with strong arguments.",
+    "fix": "Arguing tends to increase resistance; the worker draws out the client's own reasons instead."
+   },
+   "summary": "Motivational interviewing draws out change talk and works with ambivalence."
+  }
+ }
+}

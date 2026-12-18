@@ -1,0 +1,688 @@
+{
+ "field": "0711",
+ "name": "Chemical engineering and processes",
+ "runs": {
+  "0": "hand",
+  "1": "b+patch",
+  "2": "b+patch+alts",
+  "3": "b",
+  "4": "hand",
+  "5": "a",
+  "7": "a+patch",
+  "8": "a+patch"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "water_and_ice",
+   "title": "Water and ice",
+   "body": [
+    "Water can change. When it gets very cold, it becomes hard ice.",
+    "When ice gets warm, it turns back into water. We can watch it happen."
+   ],
+   "example": {
+    "q": "We put water in the freezer. What happens next day?",
+    "steps": [
+     "The freezer is very cold.",
+     "The water turns hard."
+    ],
+    "a": "It has turned into ice."
+   },
+   "facts": [
+    "When water gets very cold, it [[freezes]].",
+    "When ice gets warm, it [[melts]] into water."
+   ],
+   "glossary": [
+    {
+     "term": "cold",
+     "definition": "Not warm at all."
+    },
+    {
+     "term": "ice",
+     "definition": "Water that is frozen hard."
+    },
+    {
+     "term": "warm",
+     "definition": "A little bit hot."
+    }
+   ],
+   "activity": "With a grown-up, put an ice cube on a plate and watch it melt.",
+   "mcq": {
+    "q": "What happens to ice when it gets warm?",
+    "correct": "it melts",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "it grows",
+      "why": "Ice does not grow when warm; it gets smaller."
+     },
+     {
+      "option": "it freezes",
+      "why": "Freezing happens in the cold, not the warm."
+     },
+     {
+      "option": "it bounces",
+      "why": "Ice does not bounce when it gets warm."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "drop",
+      "label": "Water"
+     },
+     {
+      "icon": "box",
+      "label": "Ice"
+     },
+     {
+      "icon": "drop",
+      "label": "Water"
+     }
+    ],
+    "caption": "water freezes and ice melts"
+   },
+   "easy": "Cold water freezes. Warm ice melts.",
+   "deep": "Freezing and melting are changes of state; they can go back and forth without making a new substance.",
+   "objectives": [
+    "Say what happens when water freezes.",
+    "Watch ice melt with a grown-up."
+   ],
+   "mistake": {
+    "mistake": "Some people think melted ice is a new kind of water.",
+    "fix": "Melted ice is just water again."
+   },
+   "summary": "Water freezes in the cold. Ice melts in the warm."
+  },
+  {
+   "level": 1,
+   "id": "separating_mixtures_sieves_filters",
+   "title": "Separating mixtures with sieves and filters",
+   "body": [
+    "A mixture is two or more things put together. Sometimes we want to take the parts of a mixture apart again.",
+    "A sieve has small holes, so it keeps big pieces and lets small pieces fall through. A filter has tiny holes, so it can keep sand back and let water pass."
+   ],
+   "example": {
+    "q": "How can we get the sand out of sandy water?",
+    "steps": [
+     "Pour the sandy water slowly through a filter.",
+     "The sand stays in the filter and the water drips through."
+    ],
+    "a": "Use a filter."
+   },
+   "facts": [
+    "Two or more things put together make a [[mixture]].",
+    "A tool with a mesh that keeps big pieces and lets small pieces fall through is a [[sieve]]."
+   ],
+   "glossary": [
+    {
+     "term": "filtration",
+     "definition": "Separating a solid from a liquid with a filter."
+    },
+    {
+     "term": "filter",
+     "definition": "A material with tiny holes that lets liquid through but holds back solid bits."
+    },
+    {
+     "term": "mesh",
+     "definition": "A net of wires or threads with small holes."
+    }
+   ],
+   "activity": "With a grown-up, pour some muddy water through a clean cloth into a cup and look at what stays on the cloth. Do not drink the water.",
+   "mcq": {
+    "q": "What do we call two or more things put together?",
+    "correct": "a mixture",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a filter",
+      "why": "A filter is a tool for separating things."
+     },
+     {
+      "option": "a sieve",
+      "why": "A sieve is a tool with holes."
+     },
+     {
+      "option": "a mesh",
+      "why": "A mesh is a net of threads or wires."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "drop",
+      "label": "Muddy water"
+     },
+     {
+      "icon": "box",
+      "label": "Filter"
+     },
+     {
+      "icon": "check",
+      "label": "Clearer water"
+     }
+    ],
+    "caption": "muddy water passing through a filter"
+   },
+   "easy": "A sieve or a filter can take things out of a mixture. Big bits stay behind.",
+   "deep": "Factories use filters to clean water and to collect solid products, choosing hole sizes to suit the size of the pieces.",
+   "objectives": [
+    "Say what a filter does.",
+    "Choose a sieve or a filter to separate a mixture."
+   ],
+   "mistake": {
+    "mistake": "Some people think filtering makes muddy water safe to drink.",
+    "fix": "A simple filter removes bits we can see, but germs and dissolved things can still pass through."
+   },
+   "summary": "Sieves and filters separate mixtures by keeping back pieces that are too big to pass through the holes."
+  },
+  {
+   "level": 2,
+   "id": "speeding_up_chemical_reactions",
+   "title": "Speeding up chemical reactions",
+   "body": [
+    "The rate of a reaction tells us how fast reactants turn into products. For a reaction to happen, particles must collide with enough energy.",
+    "Reactions go faster at higher temperature, at higher concentration and when solids are broken into smaller pieces. A catalyst also speeds up a reaction, and chemical plants use catalysts to make products quickly and with less energy."
+   ],
+   "example": {
+    "q": "Marble reacts with acid. Will large marble chips or marble powder react faster?",
+    "steps": [
+     "Powder has much more surface area exposed to the acid.",
+     "More surface means more collisions each second."
+    ],
+    "a": "The marble powder reacts faster."
+   },
+   "facts": [
+    "When two particles hit each other, it is called a [[collision]].",
+    "Grinding a solid into a powder increases its [[surface area]], so it reacts faster."
+   ],
+   "glossary": [
+    {
+     "term": "rate of reaction",
+     "definition": "How quickly reactants are used up or products are made."
+    },
+    {
+     "term": "catalyst",
+     "definition": "A substance that speeds up a reaction without being used up."
+    },
+    {
+     "term": "activation energy",
+     "definition": "The smallest energy that colliding particles need for a reaction to happen."
+    }
+   ],
+   "activity": "Cut an apple in half. Put one half in a fridge and leave the other on a plate in the room. After one hour, see which half has turned more brown.",
+   "mcq": {
+    "q": "What do we call two particles hitting each other?",
+    "correct": "a collision",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a bond",
+      "why": "A bond holds atoms together; it is not a hit."
+     },
+     {
+      "option": "a product",
+      "why": "A product is a substance made by a reaction."
+     },
+     {
+      "option": "a catalyst",
+      "why": "A catalyst speeds up a reaction without being used up."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "flame",
+      "label": "Temperature"
+     },
+     {
+      "icon": "drop",
+      "label": "Concentration"
+     },
+     {
+      "icon": "gear",
+      "label": "Catalyst"
+     }
+    ],
+    "caption": "three things that can speed up a reaction"
+   },
+   "easy": "Heat, more stuff and smaller pieces make reactions go faster. A catalyst helps too.",
+   "deep": "Higher temperature gives more particles the activation energy, while a catalyst offers a different route with a lower activation energy.",
+   "objectives": [
+    "List factors that change the rate of a reaction.",
+    "Explain rate using the idea of particle collisions."
+   ],
+   "mistake": {
+    "mistake": "Some people think a catalyst is used up in the reaction.",
+    "fix": "A catalyst is unchanged at the end, so it can be used again."
+   },
+   "summary": "Temperature, concentration, surface area and catalysts all change how fast a reaction goes."
+  },
+  {
+   "level": 3,
+   "id": "concentration_and_dilution",
+   "title": "Concentration and dilution",
+   "body": [
+    "The concentration of a solution tells us how much solute is in a given volume. It can be given in grams per cubic decimetre or in moles per cubic decimetre (mol/dm³).",
+    "When we add solvent, the amount of solute stays the same but the volume grows. So c1 × V1 = c2 × V2, a rule used in labs and in process plants to make streams of the right strength."
+   ],
+   "example": {
+    "q": "50 cm³ of a 2.0 mol/dm³ solution is diluted with water to 250 cm³. What is the new concentration?",
+    "steps": [
+     "The amount of solute does not change, so c1 × V1 = c2 × V2.",
+     "c2 = 2.0 × 50 ÷ 250 = 0.40 mol/dm³."
+    ],
+    "a": "0.40 mol/dm³"
+   },
+   "facts": [
+    "Concentration in moles per cubic decimetre equals the amount of solute divided by the [[volume]] of solution.",
+    "Adding solvent to a solution to lower its concentration is called [[dilution|diluting]]."
+   ],
+   "glossary": [
+    {
+     "term": "solute",
+     "definition": "The substance that is dissolved in a liquid."
+    },
+    {
+     "term": "solvent",
+     "definition": "The liquid in which another substance is dissolved."
+    },
+    {
+     "term": "solution",
+     "definition": "A mixture formed when one substance dissolves evenly in a liquid."
+    }
+   ],
+   "activity": "Make a fruit drink with 1 cup of concentrate and 4 cups of water. Work out that the concentrate is now spread through 5 cups, so it is one fifth as strong.",
+   "mcq": {
+    "q": "What is adding solvent to a solution to lower its concentration called?",
+    "correct": "dilution",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "evaporation",
+      "why": "Evaporation removes solvent as vapour, which raises the concentration."
+     },
+     {
+      "option": "filtration",
+      "why": "Filtration separates an insoluble solid from a liquid."
+     },
+     {
+      "option": "neutralisation",
+      "why": "Neutralisation is a reaction between an acid and a base."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "drop",
+      "label": "Concentrated"
+     },
+     {
+      "icon": "drop",
+      "label": "Add solvent"
+     },
+     {
+      "icon": "check",
+      "label": "Diluted"
+     }
+    ],
+    "caption": "a concentrated solution made weaker by adding solvent"
+   },
+   "easy": "Adding water makes a solution weaker. The amount of dissolved stuff stays the same.",
+   "deep": "Because the moles of solute are conserved, c1V1 = c2V2 works in any consistent volume units; when diluting strong acids, the acid is added slowly to water under the guidance of a qualified person.",
+   "objectives": [
+    "Calculate concentration from amount and volume.",
+    "Use c1V1 = c2V2 to find a diluted concentration."
+   ],
+   "mistake": {
+    "mistake": "Some people think diluting a solution removes some of the solute.",
+    "fix": "Dilution keeps the same amount of solute and only increases the volume, so the concentration falls."
+   },
+   "summary": "Concentration is amount of solute per volume, and diluting keeps the solute fixed while the volume rises."
+  },
+  {
+   "level": 4,
+   "id": "reading_a_process_flow_diagram",
+   "title": "Reading a process flow diagram",
+   "body": [
+    "Process operators run plants where liquids and gases move through pumps, pipes, tanks and reactors. A drawing of the main equipment and the paths between them helps everyone understand the process.",
+    "Each item has a tag, such as P-101 for a pump, and arrows show the direction of flow. Some valves let fluid pass in one direction only, so it cannot flow back if a pump stops."
+   ],
+   "example": {
+    "q": "On a diagram, pump P-101 sends liquid to tank T-1 through a valve that allows flow one way only. If the pump stops, can liquid run back?",
+    "steps": [
+     "The valve lets liquid pass only from the pump towards the tank.",
+     "Backflow towards the pump is blocked."
+    ],
+    "a": "No, the one-way valve stops it flowing back."
+   },
+   "facts": [
+    "A drawing that shows the main equipment and flows of a plant is a [[process flow diagram]].",
+    "A valve that lets fluid flow in one direction only is a [[check valve|non-return valve]]."
+   ],
+   "glossary": [
+    {
+     "term": "pump",
+     "definition": "A machine that moves liquid through pipes."
+    },
+    {
+     "term": "tag number",
+     "definition": "A code that identifies one item of equipment."
+    },
+    {
+     "term": "reactor",
+     "definition": "A vessel in which a chemical reaction takes place."
+    }
+   ],
+   "activity": "Draw a simple diagram of water flowing from a tank, through a pump and a check valve, to a tap.",
+   "mcq": {
+    "q": "What is a valve that lets fluid flow in one direction only called?",
+    "correct": "a check valve",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a gate valve",
+      "why": "A gate valve opens or shuts a pipe but allows flow both ways."
+     },
+     {
+      "option": "a relief valve",
+      "why": "A relief valve opens to release excess pressure."
+     },
+     {
+      "option": "a control valve",
+      "why": "A control valve adjusts how much fluid flows."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "drop",
+      "label": "Tank"
+     },
+     {
+      "icon": "gear",
+      "label": "Pump"
+     },
+     {
+      "icon": "box",
+      "label": "Reactor"
+     }
+    ],
+    "caption": "liquid moving through a simple process"
+   },
+   "easy": "The diagram shows equipment and flows. Arrows show the way fluid goes.",
+   "deep": "Process flow diagrams show the main streams; more detailed piping and instrumentation diagrams add every valve, line and instrument.",
+   "objectives": [
+    "Follow the flow on a process flow diagram.",
+    "Say what a check valve does."
+   ],
+   "mistake": {
+    "mistake": "Some people think every valve on a diagram can let fluid flow both ways.",
+    "fix": "Check valves allow flow one way only and are drawn with their own symbol."
+   },
+   "summary": "A process flow diagram shows equipment and flows; check valves stop backflow."
+  },
+  {
+   "level": 5,
+   "id": "distillation_and_reflux",
+   "title": "Distillation and reflux",
+   "body": [
+    "Distillation separates a liquid mixture by heating it, because the parts boil at different temperatures. The more volatile part rises as vapour and is condensed at the top of a column. The less volatile part collects at the bottom.",
+    "Part of the condensed liquid at the top is sent back down the column as reflux. More reflux gives a purer top product but uses more energy for heating and cooling. Operators set the reflux ratio as the flow of reflux divided by the flow of distillate."
+   ],
+   "example": {
+    "q": "A column returns 300 kg/h of reflux and draws off 100 kg/h of distillate. What is the reflux ratio?",
+    "steps": [
+     "Reflux ratio = reflux flow ÷ distillate flow.",
+     "300 ÷ 100 = 3."
+    ],
+    "a": "3"
+   },
+   "facts": [
+    "Distillation separates the parts of a liquid mixture by differences in their [[boiling points|boiling point|volatility]].",
+    "Condensed liquid that is returned to the top of a distillation column is called [[reflux]]."
+   ],
+   "glossary": [
+    {
+     "term": "distillate",
+     "definition": "The product taken from the top of a column."
+    },
+    {
+     "term": "condenser",
+     "definition": "Equipment that cools vapour into a liquid."
+    },
+    {
+     "term": "reboiler",
+     "definition": "Equipment that heats liquid at the base of a column."
+    }
+   ],
+   "activity": "Watch steam from a boiling pan form drops on a cool lid held by its handle, and note where vapour turns back to liquid.",
+   "mcq": {
+    "q": "Distillation separates liquids because they differ in what property?",
+    "correct": "boiling points",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "colour",
+      "why": "Colour does not decide which liquid turns to vapour first."
+     },
+     {
+      "option": "particle size",
+      "why": "Separation by particle size is filtration, not distillation."
+     },
+     {
+      "option": "electric charge",
+      "why": "Separation by charge is used in methods such as electrophoresis."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "flame",
+      "label": "Reboiler"
+     },
+     {
+      "icon": "box",
+      "label": "Column"
+     },
+     {
+      "icon": "drop",
+      "label": "Condenser"
+     }
+    ],
+    "caption": "the main parts of a distillation column"
+   },
+   "easy": "Heat a mix of liquids. The one that boils first goes up and is collected.",
+   "deep": "The McCabe–Thiele method finds the number of ideal stages graphically, assuming constant molar overflow; higher reflux ratios need fewer stages.",
+   "objectives": [
+    "Explain how distillation separates a liquid mixture.",
+    "Calculate a reflux ratio from flow rates."
+   ],
+   "mistake": {
+    "mistake": "Some people think distillation can always give perfectly pure products.",
+    "fix": "Some mixtures form azeotropes that boil at a fixed composition and cannot be fully separated by simple distillation."
+   },
+   "summary": "Distillation separates liquids by boiling point, and reflux improves the purity of the top product."
+  },
+  {
+   "level": 7,
+   "id": "ideal_reactors_cstr_and_pfr",
+   "title": "Ideal reactors: CSTR and PFR",
+   "body": [
+    "Reactor design often starts with two ideal models. In a continuous stirred-tank reactor the contents are perfectly mixed, so the outlet has the same composition as the tank. In a plug flow reactor the fluid moves along a tube with no mixing along its length.",
+    "For a single reaction whose rate falls steadily with conversion, as in isothermal positive-order reactions, a plug flow reactor needs a smaller volume than a stirred tank for the same conversion. Real reactors deviate from ideal flow, and residence time distribution studies measure how far."
+   ],
+   "example": {
+    "q": "A first-order reaction has k = 0.1 per minute. What space time gives 50% conversion in a CSTR and in a PFR?",
+    "steps": [
+     "CSTR: τ = X ÷ (k(1 − X)) = 0.5 ÷ 0.05 = 10 min.",
+     "PFR: τ = ln(1/(1 − X)) ÷ k = 0.693 ÷ 0.1 ≈ 6.9 min."
+    ],
+    "a": "CSTR 10 min; PFR about 6.9 min"
+   },
+   "facts": [
+    "An ideal flow vessel whose contents are perfectly mixed, so the outlet matches the contents, is a [[continuous stirred-tank reactor|CSTR|mixed flow reactor]].",
+    "An ideal tubular vessel in which fluid moves with no mixing along its length is a [[plug flow reactor|PFR|plug-flow reactor]]."
+   ],
+   "glossary": [
+    {
+     "term": "space time",
+     "definition": "Reactor volume divided by the volumetric feed flow rate."
+    },
+    {
+     "term": "conversion",
+     "definition": "The fraction of a reactant that has reacted."
+    },
+    {
+     "term": "residence time distribution",
+     "definition": "The spread of times that fluid elements spend inside a vessel."
+    }
+   ],
+   "activity": "Sketch 1/(−rA) against conversion for a first-order reaction and shade the areas that give CSTR and PFR volumes.",
+   "mcq": {
+    "q": "Which ideal reactor has an outlet composition equal to its contents?",
+    "correct": "continuous stirred-tank reactor",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "plug flow reactor",
+      "why": "A plug flow reactor has composition changing along its length, not uniform contents."
+     },
+     {
+      "option": "packed bed absorber",
+      "why": "An absorber is a gas–liquid separation unit, not an ideal reactor model."
+     },
+     {
+      "option": "batch distillation still",
+      "why": "A still separates liquids by boiling point and is not a reactor model."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Plot 1/(−rA)"
+     },
+     {
+      "icon": "box",
+      "label": "CSTR: box"
+     },
+     {
+      "icon": "minus",
+      "label": "PFR: curve"
+     }
+    ],
+    "caption": "reading reactor volumes from a Levenspiel plot"
+   },
+   "easy": "A stirred tank is fully mixed; a tube reactor is not mixed along its length. The tube usually needs less volume.",
+   "deep": "For negative-order or autocatalytic kinetics the comparison can reverse, and a CSTR followed by a PFR may give the smallest total volume.",
+   "objectives": [
+    "Derive design equations for an ideal CSTR and PFR.",
+    "Compare reactor volumes for given kinetics and state the conditions."
+   ],
+   "mistake": {
+    "mistake": "Some people think a CSTR and a PFR of equal volume always give the same conversion.",
+    "fix": "For positive-order kinetics the PFR gives higher conversion, because the CSTR operates entirely at the low outlet concentration."
+   },
+   "summary": "Ideal CSTR and PFR models bound real reactor behaviour, and their relative size depends on the reaction kinetics."
+  },
+  {
+   "level": 8,
+   "id": "multiple_steady_states_in_reactors",
+   "title": "Multiple steady states in reactors",
+   "body": [
+    "A non-isothermal CSTR with an exothermic reaction can have more than one steady state for the same inputs. Steady states lie where the S-shaped heat generation curve meets the straight heat removal line. With a single first-order reaction, up to three intersections occur, and the middle one is unstable.",
+    "Researchers study these systems with linear stability analysis and bifurcation theory. Varying a parameter such as coolant temperature traces ignition and extinction points and hysteresis loops. Open questions include safe control near unstable states and behaviour of networks with many reactions, where oscillations and chaos can appear."
+   ],
+   "example": {
+    "q": "Heat generation and removal curves meet at low, middle and high temperatures. What does the slope test say about each steady state?",
+    "steps": [
+     "The slope condition (removal line steeper than the generation curve) is necessary for stability; at the middle point it fails, so that state is unstable.",
+     "The low and high points meet the slope condition, but they can still oscillate, so the eigenvalues of the full Jacobian must be checked."
+    ],
+    "a": "The middle state is unstable; the low and high states may be stable, which the Jacobian confirms."
+   },
+   "facts": [
+    "For a single exothermic reaction in a CSTR, the middle of three steady states is [[unstable]].",
+    "The dimensionless ratio of a reaction rate to a transport rate is the [[Damköhler number|Damkohler number]]."
+   ],
+   "glossary": [
+    {
+     "term": "bifurcation",
+     "definition": "A qualitative change in solutions as a parameter passes a critical value."
+    },
+    {
+     "term": "hysteresis",
+     "definition": "Dependence of the present state on the path taken to reach it."
+    },
+    {
+     "term": "ignition point",
+     "definition": "The parameter value where a reactor jumps from the low to the high branch."
+    }
+   ],
+   "activity": "Draw an S-shaped heat generation curve and three removal lines for different coolant temperatures, then mark and classify each intersection.",
+   "mcq": {
+    "q": "In a CSTR with a single exothermic reaction and three steady states, what is the middle one?",
+    "correct": "unstable",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "the most efficient",
+      "why": "Efficiency is not decided by position; the middle state cannot be held without control."
+     },
+     {
+      "option": "globally stable",
+      "why": "Small disturbances move the system away from the middle state."
+     },
+     {
+      "option": "the only physical one",
+      "why": "The low and high states are also physical steady states, and reactors are often run at them."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "flame",
+      "label": "Heat made"
+     },
+     {
+      "icon": "drop",
+      "label": "Heat removed"
+     },
+     {
+      "icon": "scale",
+      "label": "Steady states"
+     }
+    ],
+    "caption": "steady states where heat generation meets heat removal"
+   },
+   "easy": "A hot reactor can settle in more than one way. Some ways are stable and one is not.",
+   "deep": "Linearising the mass and energy balances about a steady state gives a Jacobian whose eigenvalues decide local stability; Hopf bifurcations mark the onset of sustained oscillations.",
+   "objectives": [
+    "Analyse steady-state multiplicity and stability in a non-isothermal CSTR.",
+    "Identify open research problems in reactor nonlinear dynamics."
+   ],
+   "mistake": {
+    "mistake": "Some people think a reactor always has one steady state for given operating conditions.",
+    "fix": "Exothermic reactors can have several steady states, and the one reached depends on start-up history."
+   },
+   "summary": "Exothermic CSTRs can show multiple steady states, whose stability is studied with stability and bifurcation analysis."
+  }
+ ]
+}

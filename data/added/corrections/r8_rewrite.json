@@ -1,0 +1,425 @@
+{
+ "about": "Hand corrections of the own review, 18 Dec 2026.",
+ "replace": {
+  "0011:8": {
+   "level": 8,
+   "id": "qualifications_frameworks",
+   "title": "Qualifications frameworks",
+   "body": [
+    "Many countries arrange their qualifications in a framework of levels, each described by what holders know and can do rather than by how long they studied. Regional meta-frameworks, such as the eight-level European Qualifications Framework adopted in 2008, let countries reference their own levels to a common scale.",
+    "Research asks whether frameworks actually change recognition, mobility and progression, or mainly relabel existing qualifications. Evidence is mixed: effects depend on how far employers and institutions use the levels, and outcome statements are often too general to compare qualifications reliably."
+   ],
+   "example": {
+    "q": "Country X has referenced its national level 9 to level 7 of the European framework. A master's degree sits at national level 9. At which European level is it?",
+    "steps": [
+     "Referencing maps each national level to one level of the shared scale.",
+     "National level 9 maps to European level 7."
+    ],
+    "a": "European level 7."
+   },
+   "facts": [
+    "A structure that places qualifications on levels defined by learning outcomes is a [[qualifications framework]].",
+    "A statement of what a learner knows and can do after completing learning is a [[learning outcome]]."
+   ],
+   "glossary": [
+    {
+     "term": "referencing",
+     "definition": "Linking the levels of a national framework to those of a regional framework."
+    },
+    {
+     "term": "level descriptor",
+     "definition": "A general statement of the outcomes expected at one level."
+    },
+    {
+     "term": "recognition of prior learning",
+     "definition": "Assessing and crediting learning gained outside formal education."
+    }
+   ],
+   "activity": "Find one qualification you hold, look up its level in your national framework and its referenced regional level.",
+   "mcq": {
+    "q": "What is a structure that places qualifications on levels defined by learning outcomes called?",
+    "correct": "a qualifications framework",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a credit transfer agreement",
+      "why": "A credit transfer agreement moves credits between institutions; it does not define levels."
+     },
+     {
+      "option": "an accreditation body",
+      "why": "An accreditation body approves providers or programmes."
+     },
+     {
+      "option": "a curriculum",
+      "why": "A curriculum sets out what is taught in a programme."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "book",
+      "label": "Outcomes"
+     },
+     {
+      "icon": "chart",
+      "label": "Level"
+     },
+     {
+      "icon": "globe",
+      "label": "Reference"
+     }
+    ],
+    "caption": "how qualifications are placed on a shared scale"
+   },
+   "easy": "Frameworks rank qualifications by learning outcomes and link countries' levels.",
+   "deep": "Frameworks are an instrument of policy, so studying their effects needs comparison over time or across countries, which is hard because they are introduced alongside other reforms.",
+   "objectives": [
+    "Explain how a qualifications framework is built from learning outcomes.",
+    "Assess the evidence on whether frameworks improve recognition."
+   ],
+   "mistake": {
+    "mistake": "Some people think two qualifications at the same framework level are equal in content.",
+    "fix": "The same level means a similar complexity of outcomes, not the same knowledge or skills."
+   },
+   "summary": "Qualifications frameworks place qualifications on levels of learning outcomes, with mixed evidence on their effects."
+  },
+  "0021:8": {
+   "level": 8,
+   "id": "scaling_literacy_assessments_with_irt",
+   "title": "Scaling literacy assessments with IRT",
+   "body": [
+    "Large international literacy and numeracy surveys give each person only some of the test items, so raw scores cannot be compared directly. Item response theory models the chance of a correct answer as a function of the person's ability and the item's properties, placing people and items on one scale.",
+    "In the one-parameter (Rasch) model, P(correct) = exp(θ − b) / (1 + exp(θ − b)), where θ is ability and b is item difficulty. Because individual abilities are measured with error, surveys report several plausible values per person, drawn from each person's ability distribution, to estimate population results correctly."
+   ],
+   "example": {
+    "q": "In the Rasch model, a person's ability is 1 logit above an item's difficulty. What is the probability of a correct answer?",
+    "steps": [
+     "P = e¹ / (1 + e¹) = 2.718 / 3.718.",
+     "This is about 0.73."
+    ],
+    "a": "About 73%."
+   },
+   "facts": [
+    "Models linking the chance of a correct answer to a person's ability and item properties form [[item response theory|IRT]].",
+    "In the Rasch model, the ability at which a person has a 50% chance of success on an item is its [[item difficulty|difficulty]]."
+   ],
+   "glossary": [
+    {
+     "term": "plausible values",
+     "definition": "Several random draws from a person's estimated ability distribution, used for population statistics."
+    },
+    {
+     "term": "logit",
+     "definition": "The log of the odds; the unit of the Rasch scale."
+    },
+    {
+     "term": "test equating",
+     "definition": "Placing scores from different test forms on one scale."
+    }
+   ],
+   "activity": "Compute Rasch probabilities for ability minus difficulty of −2, 0 and +2 and sketch the curve.",
+   "mcq": {
+    "q": "In the Rasch model, what is the ability at which a person has a 50% chance of success on an item?",
+    "correct": "the item difficulty",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "the discrimination",
+      "why": "Discrimination is how sharply success rises with ability; it is fixed in the Rasch model."
+     },
+     {
+      "option": "the guessing parameter",
+      "why": "A guessing parameter sets a lower limit for success in some other models."
+     },
+     {
+      "option": "the reliability",
+      "why": "Reliability is the consistency of scores, not an item location."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "check",
+      "label": "Responses"
+     },
+     {
+      "icon": "gear",
+      "label": "IRT model"
+     },
+     {
+      "icon": "chart",
+      "label": "Scale"
+     }
+    ],
+    "caption": "from responses to a common scale"
+   },
+   "easy": "IRT puts people and items on one scale, even when people see different items.",
+   "deep": "Results depend on model fit and on items working the same way across languages and countries; checking this measurement invariance remains an active research area.",
+   "objectives": [
+    "Calculate a Rasch model probability.",
+    "Explain why surveys report plausible values."
+   ],
+   "mistake": {
+    "mistake": "Some people think a person's single best ability estimate can be averaged to give exact population results.",
+    "fix": "Individual estimates contain error, so plausible values are used to avoid biased population statistics."
+   },
+   "summary": "Item response theory scales literacy assessments; plausible values give correct population estimates."
+  },
+  "0923:8": {
+   "level": 8,
+   "id": "realist_evaluation",
+   "title": "Realist evaluation",
+   "body": [
+    "Social work programmes often work for some people in some places but not others. Realist evaluation asks what works, for whom, in what circumstances and how, instead of only whether a programme works on average.",
+    "Evaluators state programme theories as context–mechanism–outcome configurations: in a given context, programme resources trigger a change in people's reasoning, which produces an outcome. Data from many sources test and refine these theories, which makes the method demanding and its findings hard to pool."
+   ],
+   "example": {
+    "q": "A mentoring scheme for young care leavers improves housing outcomes in one city but not another. What would a realist evaluator ask?",
+    "steps": [
+     "Which differences in context, such as housing supply or mentor training, matter?",
+     "What mechanism, such as trust leading to help-seeking, works in one context but not the other?"
+    ],
+    "a": "How context and mechanism combine to produce the different outcomes."
+   },
+   "facts": [
+    "An evaluation approach that asks what works, for whom, in what circumstances and how is [[realist evaluation]].",
+    "In realist evaluation, the change in people's reasoning triggered by a programme's resources is the [[mechanism]]."
+   ],
+   "glossary": [
+    {
+     "term": "programme theory",
+     "definition": "An explanation of how and why a programme is expected to work."
+    },
+    {
+     "term": "context",
+     "definition": "The conditions that shape whether a mechanism is triggered."
+    },
+    {
+     "term": "CMO configuration",
+     "definition": "A statement linking a context, a mechanism and an outcome."
+    }
+   ],
+   "activity": "Choose a support service you know and write two context–mechanism–outcome statements for it.",
+   "mcq": {
+    "q": "In realist evaluation, what is the change in people's reasoning triggered by programme resources called?",
+    "correct": "the mechanism",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "the context",
+      "why": "The context is the surrounding conditions, not the change in reasoning."
+     },
+     {
+      "option": "the outcome",
+      "why": "The outcome is the result produced, not the process."
+     },
+     {
+      "option": "the intervention",
+      "why": "The intervention supplies the resources that may trigger a mechanism."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "house",
+      "label": "Context"
+     },
+     {
+      "icon": "gear",
+      "label": "Mechanism"
+     },
+     {
+      "icon": "chart",
+      "label": "Outcome"
+     }
+    ],
+    "caption": "a context–mechanism–outcome configuration"
+   },
+   "easy": "Ask what works, for whom, where and how.",
+   "deep": "Realist evaluation draws on scientific realism; critics note that mechanisms are hard to observe and that different evaluators may define them differently.",
+   "objectives": [
+    "Write a context–mechanism–outcome configuration.",
+    "Compare realist evaluation with a trial that reports an average effect."
+   ],
+   "mistake": {
+    "mistake": "Some people think a programme that shows no average effect does not work for anyone.",
+    "fix": "An average can hide strong effects in some contexts and none or harm in others."
+   },
+   "summary": "Realist evaluation explains outcomes through mechanisms that work in particular contexts."
+  },
+  "0411:8": {
+   "level": 8,
+   "id": "earnings_management_research",
+   "title": "Earnings management research",
+   "body": [
+    "Managers have choices within accounting rules, for example on estimates of bad debts or the timing of expenses. Research asks whether such choices are used to meet targets, such as avoiding a small loss or meeting analysts' forecasts.",
+    "Because intent cannot be observed, researchers estimate the normal level of accruals with regression models based on the change in revenue and the level of property, plant and equipment, and treat the unexplained part as discretionary. These estimates contain measurement error, and firms may instead manage real activities, such as cutting research spending, which accrual models do not capture."
+   ],
+   "example": {
+    "q": "A firm reports net income of 50 and cash flow from operations of 30. A model predicts normal accruals of 12. What are discretionary accruals?",
+    "steps": [
+     "Total accruals = net income − operating cash flow = 50 − 30 = 20.",
+     "Discretionary accruals = 20 − 12 = 8."
+    ],
+    "a": "8"
+   },
+   "facts": [
+    "Using accounting choices to reach a reported earnings target is [[earnings management]].",
+    "The part of accruals not explained by a firm's normal business activity is [[discretionary accruals]]."
+   ],
+   "glossary": [
+    {
+     "term": "accruals",
+     "definition": "The difference between reported earnings and cash flow from operations."
+    },
+    {
+     "term": "real activities management",
+     "definition": "Changing actual business decisions, such as spending, to meet earnings targets."
+    },
+    {
+     "term": "benchmark",
+     "definition": "A target such as zero earnings or last year's earnings."
+    }
+   ],
+   "activity": "Take one company's annual report and calculate its total accruals from net income and operating cash flow.",
+   "mcq": {
+    "q": "What is the part of accruals not explained by a firm's normal business activity called?",
+    "correct": "discretionary accruals",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "total accruals",
+      "why": "Total accruals include both the normal and the unexplained part."
+     },
+     {
+      "option": "operating cash flow",
+      "why": "Operating cash flow is cash from operations, not accruals."
+     },
+     {
+      "option": "deferred tax",
+      "why": "Deferred tax is a specific balance arising from timing differences in tax."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Total"
+     },
+     {
+      "icon": "gear",
+      "label": "Model normal"
+     },
+     {
+      "icon": "eye",
+      "label": "Residual"
+     }
+    ],
+    "caption": "estimating discretionary accruals"
+   },
+   "easy": "Researchers infer earnings management from unexplained accruals.",
+   "deep": "Concentrations of reported earnings just above zero and just above forecasts are a second line of evidence, though they can also have other explanations.",
+   "objectives": [
+    "Calculate total and discretionary accruals.",
+    "Assess the limits of accrual models."
+   ],
+   "mistake": {
+    "mistake": "Some people think high discretionary accruals prove that managers misled investors.",
+    "fix": "They are estimates with error; they suggest, but do not prove, opportunistic choices."
+   },
+   "summary": "Earnings management is studied through discretionary accruals, with known measurement limits."
+  },
+  "0413:8": {
+   "level": 8,
+   "id": "common_method_bias",
+   "title": "Common method bias in survey research",
+   "body": [
+    "Much management research asks the same respondents, in one survey, about both predictors and outcomes, such as leadership and job satisfaction. Part of the correlation may then come from the shared method, for example a general tendency to answer positively, rather than from a real relationship.",
+    "Procedural remedies come first: collect variables from different sources or at different times, and protect anonymity. Statistical checks include measuring a marker variable that should be unrelated in theory and partialling its correlation out; the popular single-factor test is widely regarded as weak."
+   ],
+   "example": {
+    "q": "Job satisfaction and commitment correlate at 0.50 in one survey. A theoretically unrelated marker correlates 0.10 with both. What is the adjusted correlation?",
+    "steps": [
+     "Adjusted r = (0.50 − 0.10) ÷ (1 − 0.10) = 0.40 ÷ 0.90.",
+     "This is about 0.44."
+    ],
+    "a": "About 0.44."
+   },
+   "facts": [
+    "Bias in relationships caused by measuring variables with the same method is [[common method bias]].",
+    "A variable unrelated in theory to the study variables, used to estimate method variance, is a [[marker variable]]."
+   ],
+   "glossary": [
+    {
+     "term": "method variance",
+     "definition": "Variation in scores caused by the measurement method rather than the construct."
+    },
+    {
+     "term": "social desirability",
+     "definition": "The tendency to answer in a way that looks good to others."
+    },
+    {
+     "term": "temporal separation",
+     "definition": "Measuring predictor and outcome at different times."
+    }
+   ],
+   "activity": "Design a survey study on leadership and engagement that collects the two variables from different sources.",
+   "mcq": {
+    "q": "What is a variable unrelated in theory to the study variables, used to estimate method variance, called?",
+    "correct": "a marker variable",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a control variable",
+      "why": "A control variable is held constant because it is a likely cause, not unrelated."
+     },
+     {
+      "option": "a moderator",
+      "why": "A moderator changes the strength of a relationship."
+     },
+     {
+      "option": "a mediator",
+      "why": "A mediator carries the effect from predictor to outcome."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "person",
+      "label": "Two sources"
+     },
+     {
+      "icon": "chart",
+      "label": "Marker"
+     },
+     {
+      "icon": "check",
+      "label": "Adjust"
+     }
+    ],
+    "caption": "reducing common method bias"
+   },
+   "easy": "Same-source surveys can inflate correlations; design and markers reduce the bias.",
+   "deep": "How large common method bias is varies by construct and measure; designs with multiple sources or time points give stronger evidence than any statistical fix.",
+   "objectives": [
+    "Explain how common method bias arises.",
+    "Adjust a correlation with a marker variable."
+   ],
+   "mistake": {
+    "mistake": "Some people think a non-significant single-factor test shows a study is free of common method bias.",
+    "fix": "The test is weak; procedural remedies and better designs are needed."
+   },
+   "summary": "Common method bias can inflate survey correlations; separate sources and marker variables help."
+  }
+ }
+}

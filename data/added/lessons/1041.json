@@ -1,0 +1,688 @@
+{
+ "field": "1041",
+ "name": "Transport services",
+ "runs": {
+  "0": "a",
+  "2": "b",
+  "3": "b",
+  "4": "b",
+  "5": "b+patch",
+  "6": "a",
+  "7": "a+late",
+  "8": "a+alts"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "ways_we_travel",
+   "title": "Ways we travel",
+   "body": [
+    "We travel to go to new places. We can walk, ride a bike or take a bus.",
+    "A train runs on long metal rails. A boat carries people across water."
+   ],
+   "example": {
+    "q": "How can we cross a river with no bridge?",
+    "steps": [
+     "Think about what floats on water.",
+     "A boat floats and carries people."
+    ],
+    "a": "By boat"
+   },
+   "facts": [
+    "A big road vehicle that carries many people is called a [[bus]].",
+    "A long vehicle that runs on rails is called a [[train]]."
+   ],
+   "glossary": [
+    {
+     "term": "travel",
+     "definition": "To go from one place to another."
+    },
+    {
+     "term": "driver",
+     "definition": "The person who makes a car or bus go."
+    },
+    {
+     "term": "passenger",
+     "definition": "A person who rides but does not drive."
+    }
+   ],
+   "activity": "With a grown-up, look outside and count the cars, bikes and buses you see.",
+   "mcq": {
+    "q": "What do we call a long vehicle that runs on rails?",
+    "correct": "a train",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a boat",
+      "why": "A boat moves on water, not on rails."
+     },
+     {
+      "option": "a bike",
+      "why": "A bike has two wheels and you pedal it."
+     },
+     {
+      "option": "a kite",
+      "why": "A kite is a toy that flies in the wind."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "house",
+      "label": "Leave home"
+     },
+     {
+      "icon": "person",
+      "label": "Ride the bus"
+     },
+     {
+      "icon": "book",
+      "label": "Get to school"
+     }
+    ],
+    "caption": "a trip from home to school"
+   },
+   "easy": "We go places by walking, bus, train or boat.",
+   "deep": "People choose how to travel by how far they go, how fast they need to be and what is near them.",
+   "objectives": [
+    "Name three ways to travel.",
+    "Say which way to travel across water."
+   ],
+   "mistake": {
+    "mistake": "Some people think all vehicles drive on roads.",
+    "fix": "Trains use rails, boats use water and planes fly in the air."
+   },
+   "summary": "We travel in many ways, such as walking, by bus, by train and by boat."
+  },
+  {
+   "level": 2,
+   "id": "reading_a_timetable",
+   "title": "Reading a timetable",
+   "body": [
+    "A timetable is a table that shows when buses, trains, boats or planes leave and arrive. Each column or row usually stands for one stop or one journey.",
+    "Most timetables use the 24-hour clock, so 14:30 means half past two in the afternoon. To find a journey time, subtract the departure time from the arrival time."
+   ],
+   "example": {
+    "q": "A bus leaves at 08:45 and arrives at 09:20. How long is the journey?",
+    "steps": [
+     "From 08:45 to 09:00 is 15 minutes.",
+     "From 09:00 to 09:20 is 20 minutes, so 15 + 20 = 35."
+    ],
+    "a": "35 minutes"
+   },
+   "facts": [
+    "A table listing the times when buses or trains depart and arrive is called a [[timetable|schedule]].",
+    "The system that writes times of day from 00:00 to 23:59 is the [[24-hour clock|twenty-four-hour clock]]."
+   ],
+   "glossary": [
+    {
+     "term": "departure",
+     "definition": "The moment a vehicle leaves a stop or station."
+    },
+    {
+     "term": "arrival",
+     "definition": "The moment a vehicle reaches a stop or station."
+    },
+    {
+     "term": "journey time",
+     "definition": "How long a trip takes from start to end."
+    }
+   ],
+   "activity": "Find a printed or online timetable for a local bus or train and work out the journey time between two stops.",
+   "mcq": {
+    "q": "What do we call a table that lists when buses or trains depart and arrive?",
+    "correct": "a timetable",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a ticket",
+      "why": "A ticket shows you have paid to travel; it does not list times."
+     },
+     {
+      "option": "a map",
+      "why": "A map shows places and routes, not departure times."
+     },
+     {
+      "option": "a calendar",
+      "why": "A calendar shows days and months, not vehicle times."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "book",
+      "label": "Find route"
+     },
+     {
+      "icon": "star",
+      "label": "Read leaving"
+     },
+     {
+      "icon": "check",
+      "label": "Read arriving"
+     }
+    ],
+    "caption": "steps for reading a timetable"
+   },
+   "easy": "A timetable tells you when a bus or train leaves and arrives.",
+   "deep": "Timetables help passengers plan connections; a short gap between arrival and the next departure is called a tight connection and carries a risk of missing it if there is a delay.",
+   "objectives": [
+    "Read departure and arrival times from a timetable.",
+    "Calculate a journey time using the 24-hour clock."
+   ],
+   "mistake": {
+    "mistake": "Some people think 15:00 on a timetable means three o'clock in the morning.",
+    "fix": "On the 24-hour clock, 15:00 means three o'clock in the afternoon."
+   },
+   "summary": "A timetable shows when vehicles leave and arrive, and lets you work out journey times."
+  },
+  {
+   "level": 3,
+   "id": "hub_and_spoke_networks",
+   "title": "Hub-and-spoke transport networks",
+   "body": [
+    "A transport network is a set of places joined by routes. In a point-to-point network, every place has a direct route to every other place.",
+    "In a hub-and-spoke network, routes run from outer places to one central hub, where passengers or goods change vehicles. This needs far fewer routes, but many trips take longer because of the change at the hub."
+   ],
+   "example": {
+    "q": "Five cities are linked. How many routes are needed point-to-point, and how many with one city as a hub?",
+    "steps": [
+     "Point-to-point: n(n − 1) ÷ 2 = 5 × 4 ÷ 2 = 10 routes.",
+     "Hub-and-spoke: n − 1 = 5 − 1 = 4 routes."
+    ],
+    "a": "10 routes point-to-point; 4 routes with a hub"
+   },
+   "facts": [
+    "A network in which every place has a direct route to every other place is called a [[point-to-point]] network.",
+    "A network in which outer places are linked only through one central place is called a [[hub-and-spoke|hub and spoke]] network."
+   ],
+   "glossary": [
+    {
+     "term": "hub",
+     "definition": "A central place where many routes meet and travellers change vehicles."
+    },
+    {
+     "term": "network",
+     "definition": "A set of places joined by routes."
+    },
+    {
+     "term": "transfer",
+     "definition": "Changing from one vehicle or route to another during a trip."
+    }
+   ],
+   "activity": "Draw five dots for five towns. Join them point-to-point, then again through one central dot, and count the lines each time.",
+   "mcq": {
+    "q": "What type of network gives every place a direct route to every other place?",
+    "correct": "point-to-point",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "hub-and-spoke",
+      "why": "In hub-and-spoke, outer places connect only through a central hub."
+     },
+     {
+      "option": "one-way",
+      "why": "One-way describes the direction of traffic on a road, not a network type."
+     },
+     {
+      "option": "ring road",
+      "why": "A ring road is a single road that goes around a town."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "house",
+      "label": "Outer town"
+     },
+     {
+      "icon": "star",
+      "label": "Central hub"
+     },
+     {
+      "icon": "house",
+      "label": "Outer town"
+     }
+    ],
+    "caption": "outer towns linked through a central hub"
+   },
+   "easy": "A hub is a big central stop. Many routes meet there so people can change.",
+   "deep": "Hub-and-spoke networks let operators fill larger vehicles on fewer routes, while point-to-point networks give faster direct trips but need many more routes as places are added.",
+   "objectives": [
+    "Compare point-to-point and hub-and-spoke networks.",
+    "Calculate the number of routes each network needs."
+   ],
+   "mistake": {
+    "mistake": "Some people think a hub-and-spoke network is always faster for travellers.",
+    "fix": "It uses fewer routes, but trips through the hub are often longer than a direct route."
+   },
+   "summary": "Hub-and-spoke networks need fewer routes than point-to-point networks, but many trips include a change at the hub."
+  },
+  {
+   "level": 4,
+   "id": "driving_theory_stopping_distance",
+   "title": "Driving theory: stopping distance",
+   "body": [
+    "A driver cannot stop a vehicle at once. First the driver sees a hazard and reacts, and the vehicle keeps moving during this time; then the brakes slow it down.",
+    "Stopping distance is thinking distance plus braking distance. Speed, tiredness, wet or icy roads, worn tyres and heavy loads all make the distance longer, so safe drivers keep a large gap to the vehicle in front."
+   ],
+   "example": {
+    "q": "A car moves at 20 metres per second. The driver takes 0.7 seconds to react, and braking takes 25 metres. What is the stopping distance?",
+    "steps": [
+     "Thinking distance = 20 × 0.7 = 14 metres.",
+     "Stopping distance = 14 + 25 = 39 metres."
+    ],
+    "a": "39 metres"
+   },
+   "facts": [
+    "The distance a vehicle travels while the driver reacts to a hazard is called the [[thinking distance|reaction distance]].",
+    "Total stopping distance equals thinking distance plus [[braking distance]]."
+   ],
+   "glossary": [
+    {
+     "term": "hazard",
+     "definition": "Anything on or near the road that could cause a crash."
+    },
+    {
+     "term": "reaction time",
+     "definition": "The time between seeing danger and starting to act."
+    },
+    {
+     "term": "following gap",
+     "definition": "The space kept between your vehicle and the one in front."
+    }
+   ],
+   "activity": "With a partner, drop a ruler between your fingers and catch it to feel how long it takes you to react.",
+   "mcq": {
+    "q": "What is the distance a vehicle travels while the driver reacts to a hazard?",
+    "correct": "thinking distance",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "braking distance",
+      "why": "Braking distance is the distance covered after the brakes are applied."
+     },
+     {
+      "option": "following gap",
+      "why": "The following gap is the space kept to the vehicle in front."
+     },
+     {
+      "option": "fuel range",
+      "why": "Fuel range is how far a vehicle can go on a full tank."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "eye",
+      "label": "See hazard"
+     },
+     {
+      "icon": "bulb",
+      "label": "React"
+     },
+     {
+      "icon": "minus",
+      "label": "Brake"
+     }
+    ],
+    "caption": "the stages of stopping a vehicle"
+   },
+   "easy": "A car needs time and space to stop. Faster means a longer stop.",
+   "deep": "With steady braking, braking distance grows with the square of speed, so doubling speed makes braking distance about four times longer.",
+   "objectives": [
+    "Explain the parts of stopping distance.",
+    "Calculate thinking distance from speed and reaction time."
+   ],
+   "mistake": {
+    "mistake": "Some people think a car stops at the moment the driver presses the brake.",
+    "fix": "The car still travels during the reaction time and while the brakes slow it down."
+   },
+   "summary": "Stopping distance is thinking distance plus braking distance, and it grows quickly with speed and poor conditions."
+  },
+  {
+   "level": 5,
+   "id": "public_transport_operations",
+   "title": "Public transport operations",
+   "body": [
+    "Planners of bus and rail services decide how often vehicles run and how many are needed. Headway is the time between one vehicle and the next on a route, and frequency is how many vehicles pass a point in one hour.",
+    "Cycle time is the time for one full round trip, including rest or layover at the ends. The number of vehicles needed equals cycle time divided by headway, rounded up to a whole number, plus some spare vehicles for maintenance and breakdowns."
+   ],
+   "example": {
+    "q": "A bus route has a cycle time of 90 minutes and a headway of 10 minutes. How many buses are needed in service?",
+    "steps": [
+     "Vehicles needed = cycle time ÷ headway.",
+     "90 ÷ 10 = 9 buses."
+    ],
+    "a": "9 buses, plus spares"
+   },
+   "facts": [
+    "The time interval between successive vehicles on the same route is called the [[headway]].",
+    "The time for one full round trip, including rest at the ends, is the [[cycle time]]."
+   ],
+   "glossary": [
+    {
+     "term": "frequency",
+     "definition": "The number of vehicles passing a point in one hour."
+    },
+    {
+     "term": "layover",
+     "definition": "A planned rest period at the end of a route."
+    },
+    {
+     "term": "fleet",
+     "definition": "All the vehicles an operator owns or uses."
+    }
+   ],
+   "activity": "Stand safely at a bus stop or watch a station board, note the times vehicles pass on one route, and work out the average headway.",
+   "mcq": {
+    "q": "What is the time interval between successive vehicles on the same route called?",
+    "correct": "headway",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "layover",
+      "why": "A layover is a rest period at the end of a route."
+     },
+     {
+      "option": "dwell time",
+      "why": "Dwell time is how long a vehicle stays at one stop."
+     },
+     {
+      "option": "cycle time",
+      "why": "Cycle time is the time for a full round trip."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Set headway"
+     },
+     {
+      "icon": "gear",
+      "label": "Cycle time"
+     },
+     {
+      "icon": "box",
+      "label": "Fleet size"
+     }
+    ],
+    "caption": "planning how many vehicles a route needs"
+   },
+   "easy": "Headway is the wait between buses. It helps decide how many buses a route needs.",
+   "deep": "Frequency in vehicles per hour equals 60 divided by headway in minutes, so a 10-minute headway gives 6 vehicles per hour; shorter headways need more vehicles and drivers.",
+   "objectives": [
+    "Define headway, frequency and cycle time.",
+    "Calculate the number of vehicles needed for a route."
+   ],
+   "mistake": {
+    "mistake": "Some people think the number of buses needed is just the one-way trip time divided by the headway.",
+    "fix": "Use the full round-trip cycle time, including layover, then add spare vehicles."
+   },
+   "summary": "The vehicles needed on a route equal cycle time divided by headway, rounded up, plus spares."
+  },
+  {
+   "level": 6,
+   "id": "generalised_cost_of_travel",
+   "title": "Generalised cost of travel",
+   "body": [
+    "Most people do not travel for its own sake but to reach work, shops or services. For this reason transport demand is described as derived demand.",
+    "Travellers weigh more than the fare. The generalised cost adds the money cost to the money value of travel time, using a value of time, and it is used to predict choices between routes and modes."
+   ],
+   "example": {
+    "q": "A trip costs 2 money units in fare and takes 0.5 hours. The value of time is 10 units per hour. What is the generalised cost?",
+    "steps": [
+     "Time cost = 0.5 × 10 = 5 units.",
+     "Generalised cost = 2 + 5 = 7 units."
+    ],
+    "a": "7 money units"
+   },
+   "facts": [
+    "Transport demand that arises from the need to do other activities is called [[derived demand]].",
+    "The sum of the money cost of a trip and the money value of its travel time is the [[generalised cost|generalized cost]]."
+   ],
+   "glossary": [
+    {
+     "term": "value of time",
+     "definition": "The money a traveller would pay to save one unit of travel time."
+    },
+    {
+     "term": "mode",
+     "definition": "A type of transport, such as rail, road, air or water."
+    },
+    {
+     "term": "in-vehicle time",
+     "definition": "Time spent inside the vehicle during a trip."
+    }
+   ],
+   "activity": "For one regular trip, write down the money cost and the time, then compare two ways of making it.",
+   "mcq": {
+    "q": "What is the sum of a trip's money cost and the money value of its travel time called?",
+    "correct": "generalised cost",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "marginal cost",
+      "why": "Marginal cost is the extra cost of producing one more unit."
+     },
+     {
+      "option": "sunk cost",
+      "why": "A sunk cost is a past cost that cannot be recovered."
+     },
+     {
+      "option": "fixed cost",
+      "why": "A fixed cost does not change with the amount produced."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "coin",
+      "label": "Money cost"
+     },
+     {
+      "icon": "sun",
+      "label": "Time cost"
+     },
+     {
+      "icon": "scale",
+      "label": "Total cost"
+     }
+    ],
+    "caption": "money cost plus time cost gives generalised cost"
+   },
+   "easy": "The real cost of a trip is the money plus the time it takes.",
+   "deep": "Walking and waiting time are often given higher weights than in-vehicle time, and comfort or reliability can also be added to generalised cost.",
+   "objectives": [
+    "Explain derived demand.",
+    "Calculate a generalised cost."
+   ],
+   "mistake": {
+    "mistake": "Some people think travellers choose only the cheapest fare.",
+    "fix": "Travellers trade money against time, so a faster, dearer option can have a lower generalised cost."
+   },
+   "summary": "Generalised cost combines money and time to explain travel choices."
+  },
+  {
+   "level": 7,
+   "id": "four_step_transport_model",
+   "title": "The four-step transport model",
+   "body": [
+    "The classic four-step model forecasts travel in a study area divided into zones. Its stages are trip generation, trip distribution, mode choice and trip assignment to the network.",
+    "Distribution often uses a gravity model, where trips between zones rise with activity and fall with travel cost. The model is trip-based, so it ignores links between trips in a day; activity-based models were developed to address this limit."
+   ],
+   "example": {
+    "q": "Zone A produces 1000 trips. Zones B and C are equally attractive, with deterrence factors f(c) of 0.6 and 0.4, where a higher factor means a lower travel cost. How many trips go to B?",
+    "steps": [
+     "Share to B = 0.6 ÷ (0.6 + 0.4) = 0.6.",
+     "Trips to B = 0.6 × 1000 = 600."
+    ],
+    "a": "600 trips"
+   },
+   "facts": [
+    "In the four-step model, the stage that loads trips onto network routes is trip [[assignment]].",
+    "In the four-step model, the stage that links trip origins to destinations, often with a gravity model, is trip [[distribution]]."
+   ],
+   "glossary": [
+    {
+     "term": "zone",
+     "definition": "A small area of a study region treated as one origin or destination."
+    },
+    {
+     "term": "gravity model",
+     "definition": "A formula where flows rise with activity and fall with travel cost."
+    },
+    {
+     "term": "user equilibrium",
+     "definition": "A state where no traveller can cut their own travel cost by changing route."
+    }
+   ],
+   "activity": "List your trips for one day and note which stages of the model each decision matches.",
+   "mcq": {
+    "q": "Which stage of the four-step model loads trips onto network routes?",
+    "correct": "trip assignment",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "trip generation",
+      "why": "Trip generation estimates how many trips each zone produces and attracts."
+     },
+     {
+      "option": "mode choice",
+      "why": "Mode choice splits trips between car, bus, rail and other modes."
+     },
+     {
+      "option": "trip chaining",
+      "why": "Trip chaining describes linked trips, which the classic model ignores."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "house",
+      "label": "Generation"
+     },
+     {
+      "icon": "globe",
+      "label": "Distribution"
+     },
+     {
+      "icon": "gear",
+      "label": "Mode & route"
+     }
+    ],
+    "caption": "the stages of the four-step model, with mode choice and assignment joined"
+   },
+   "easy": "Planners guess how many trips there are, where they go, how and by which road.",
+   "deep": "Results depend on calibration to observed data; feedback loops between assignment and earlier stages are needed for consistent congested costs.",
+   "objectives": [
+    "Name the four stages in order.",
+    "Explain one limit of trip-based models."
+   ],
+   "mistake": {
+    "mistake": "Some people think each stage can be run once in isolation.",
+    "fix": "Congested travel costs from assignment should feed back to earlier stages until results are consistent."
+   },
+   "summary": "The four-step model forecasts trips through generation, distribution, mode choice and assignment."
+  },
+  {
+   "level": 8,
+   "id": "discrete_choice_in_transport",
+   "title": "Discrete choice models in transport",
+   "body": [
+    "Random utility theory assumes each traveller picks the option with the highest utility, which has an observed part and a random error. If the errors are independent and identically Gumbel distributed, the choice probabilities take the multinomial logit form.",
+    "The logit model implies independence of irrelevant alternatives, which fails when options are close substitutes, as in the red bus and blue bus case. Nested logit and mixed logit relax this, and their estimation and identification remain active research areas."
+   ],
+   "example": {
+    "q": "Observed utilities are 1 for car and 0 for bus in a logit model. What is the probability of car?",
+    "steps": [
+     "P(car) = e^1 ÷ (e^1 + e^0) = 2.718 ÷ 3.718.",
+     "2.718 ÷ 3.718 ≈ 0.731."
+    ],
+    "a": "About 0.73"
+   },
+   "facts": [
+    "The multinomial logit model follows from random utility theory when error terms are independent and identically distributed with a [[Gumbel]] distribution.",
+    "The parameters of discrete choice models are usually estimated by the method of [[maximum likelihood]]."
+   ],
+   "glossary": [
+    {
+     "term": "utility",
+     "definition": "A measure of how attractive an option is to a decision maker."
+    },
+    {
+     "term": "nested logit",
+     "definition": "A model that groups similar options to allow correlated errors."
+    },
+    {
+     "term": "mixed logit",
+     "definition": "A model with random coefficients that allows taste variation and flexible substitution."
+    }
+   ],
+   "activity": "Write down two transport options you use, list their time and cost, and guess the weights you give to each.",
+   "mcq": {
+    "q": "By which method are the parameters of discrete choice models usually estimated?",
+    "correct": "maximum likelihood",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "ordinary least squares",
+      "why": "Ordinary least squares fits linear models of a continuous outcome, not choice probabilities."
+     },
+     {
+      "option": "linear interpolation",
+      "why": "Linear interpolation estimates values between known data points."
+     },
+     {
+      "option": "moving averages",
+      "why": "Moving averages smooth a time series and do not estimate choice parameters."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Utilities"
+     },
+     {
+      "icon": "gear",
+      "label": "Logit formula"
+     },
+     {
+      "icon": "check",
+      "label": "Probabilities"
+     }
+    ],
+    "caption": "utilities turned into choice probabilities by the logit model"
+   },
+   "easy": "These models predict which option people choose from its time, cost and other features.",
+   "deep": "The ratio of the time and cost coefficients gives the value of time, and the independence of irrelevant alternatives can be tested, for example with the Hausman–McFadden test.",
+   "objectives": [
+    "Derive logit probabilities from utilities.",
+    "Explain when the IIA property fails."
+   ],
+   "mistake": {
+    "mistake": "Some people think the logit model works well for any set of options.",
+    "fix": "When options are close substitutes, IIA fails and nested or mixed logit is more suitable."
+   },
+   "summary": "Discrete choice models link the features of options to choice probabilities through random utility."
+  }
+ ]
+}

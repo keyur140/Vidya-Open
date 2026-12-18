@@ -1,0 +1,688 @@
+{
+ "field": "0731",
+ "name": "Architecture and town planning",
+ "runs": {
+  "0": "a",
+  "1": "b+patch",
+  "3": "b+patch",
+  "4": "a+patch",
+  "5": "a",
+  "6": "b+patch",
+  "7": "a+patch",
+  "8": "a"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "rooms_in_a_home",
+   "title": "Rooms in a home",
+   "body": [
+    "A home has different rooms. Each room has its own job.",
+    "We cook food in the kitchen. We sleep in the bedroom. We wash in the bathroom."
+   ],
+   "example": {
+    "q": "Where do we sleep at night?",
+    "steps": [
+     "Think about where your bed is.",
+     "The bed is in the bedroom."
+    ],
+    "a": "In the bedroom"
+   },
+   "facts": [
+    "The room where we cook food is the [[kitchen]].",
+    "The room where we sleep at night is the [[bedroom]]."
+   ],
+   "glossary": [
+    {
+     "term": "room",
+     "definition": "A part of a building with walls and a door."
+    },
+    {
+     "term": "kitchen",
+     "definition": "The place in a home where food is cooked."
+    },
+    {
+     "term": "bathroom",
+     "definition": "The place in a home where we wash."
+    }
+   ],
+   "activity": "Walk around your home with a grown-up and name each room you see.",
+   "mcq": {
+    "q": "Which room do we cook food in?",
+    "correct": "the kitchen",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "the bedroom",
+      "why": "The bedroom is where we sleep."
+     },
+     {
+      "option": "the bathroom",
+      "why": "The bathroom is where we wash."
+     },
+     {
+      "option": "the garden",
+      "why": "A garden is outside, where plants grow."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "bowl",
+      "label": "Kitchen"
+     },
+     {
+      "icon": "star",
+      "label": "Bedroom"
+     },
+     {
+      "icon": "drop",
+      "label": "Bathroom"
+     }
+    ],
+    "caption": "three rooms in a home and their jobs"
+   },
+   "easy": "A home has rooms. Each room is for something different.",
+   "deep": "People who design homes, called architects, plan where each room goes so the home is easy and safe to live in.",
+   "objectives": [
+    "Name three rooms in a home.",
+    "Say what we do in each room."
+   ],
+   "mistake": {
+    "mistake": "Some people think all homes have the same rooms.",
+    "fix": "Homes are different; some have many rooms and some have one room for many jobs."
+   },
+   "summary": "A home has rooms, and each room has its own job."
+  },
+  {
+   "level": 1,
+   "id": "what_buildings_are_made_of",
+   "title": "What buildings are made of",
+   "body": [
+    "Buildings are made from many materials. Some common ones are stone, brick, wood, glass and metal.",
+    "Builders choose materials that are strong and right for the place. Glass lets in light, and bricks make strong walls."
+   ],
+   "example": {
+    "q": "Which material lets light into a room?",
+    "steps": [
+     "Think about windows.",
+     "Windows are made of glass, and light passes through glass."
+    ],
+    "a": "Glass"
+   },
+   "facts": [
+    "Many bricks are made from [[clay]] that is baked hard in a hot oven called a kiln.",
+    "Wood that is cut and used for building is called [[timber]]."
+   ],
+   "glossary": [
+    {
+     "term": "material",
+     "definition": "What something is made from."
+    },
+    {
+     "term": "brick",
+     "definition": "A small hard block used to build walls."
+    },
+    {
+     "term": "glass",
+     "definition": "A hard clear material that light can pass through."
+    }
+   ],
+   "activity": "Walk around your home with a grown-up and name what the walls, windows and doors are made of.",
+   "mcq": {
+    "q": "What do we call wood that is cut and used for building?",
+    "correct": "timber",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "cement",
+      "why": "Cement is a powder used to make concrete and mortar."
+     },
+     {
+      "option": "plastic",
+      "why": "Plastic is a made material, not wood."
+     },
+     {
+      "option": "stone",
+      "why": "Stone is rock taken from the ground."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Brick"
+     },
+     {
+      "icon": "tree",
+      "label": "Timber"
+     },
+     {
+      "icon": "eye",
+      "label": "Glass"
+     }
+    ],
+    "caption": "three common building materials"
+   },
+   "easy": "Buildings are made of things like brick, wood and glass.",
+   "deep": "Each material has different strengths; for example, brick resists fire and weather well, while timber is light and easy to cut.",
+   "objectives": [
+    "Name three building materials.",
+    "Say why a builder might choose one material."
+   ],
+   "mistake": {
+    "mistake": "Some people think all buildings are made of the same material.",
+    "fix": "Builders use many materials and often mix them in one building."
+   },
+   "summary": "Buildings are made from materials such as brick, timber, stone, glass and metal."
+  },
+  {
+   "level": 3,
+   "id": "plans_sections_and_elevations",
+   "title": "Plans, sections and elevations",
+   "body": [
+    "Architects show a building with a set of flat drawings. A plan shows the building from above, as if it were cut across about a metre above the floor. An elevation shows one outside face of the building, seen straight on.",
+    "A section shows the building as if it were sliced from top to bottom. Together these drawings let builders understand the full three-dimensional shape. They are drawn to scale so that measurements can be taken from them."
+   ],
+   "example": {
+    "q": "A simple house has four outside walls facing different directions. How many elevations are needed to show every face?",
+    "steps": [
+     "Each outside face needs one elevation.",
+     "There are 4 faces, so 4 elevations are needed."
+    ],
+    "a": "4 elevations"
+   },
+   "facts": [
+    "A drawing that shows a building from above, cut horizontally, is called a [[floor plan|plan]].",
+    "A drawing that shows one outside face of a building seen straight on is called an [[elevation]]."
+   ],
+   "glossary": [
+    {
+     "term": "section",
+     "definition": "A drawing of a building sliced vertically to show its inside."
+    },
+    {
+     "term": "orthographic projection",
+     "definition": "A way of drawing an object as flat views from separate directions."
+    },
+    {
+     "term": "scale",
+     "definition": "The ratio between a size on a drawing and the real size."
+    }
+   ],
+   "activity": "Draw a simple plan of one room in your home from above, showing the door, window and furniture.",
+   "mcq": {
+    "q": "Which drawing shows one outside face of a building seen straight on?",
+    "correct": "an elevation",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a plan",
+      "why": "A plan shows the building from above."
+     },
+     {
+      "option": "a section",
+      "why": "A section shows the building sliced from top to bottom."
+     },
+     {
+      "option": "a perspective",
+      "why": "A perspective is a realistic view where far things look smaller."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "house",
+      "label": "Plan"
+     },
+     {
+      "icon": "eye",
+      "label": "Elevation"
+     },
+     {
+      "icon": "scissors",
+      "label": "Section"
+     }
+    ],
+    "caption": "three standard architectural views of one building"
+   },
+   "easy": "Architects draw a building from above, from the side and cut open.",
+   "deep": "These views use orthographic projection, so faces parallel to the drawing plane keep their true shape and size at scale, unlike in perspective drawings.",
+   "objectives": [
+    "Tell apart a plan, a section and an elevation.",
+    "Explain why several views are needed."
+   ],
+   "mistake": {
+    "mistake": "Some people think a plan is a picture of the roof.",
+    "fix": "A plan shows the layout as if cut about a metre above the floor, so walls, doors, windows and rooms are visible."
+   },
+   "summary": "Plans, sections and elevations are flat scaled views that together describe a building's shape."
+  },
+  {
+   "level": 4,
+   "id": "reading_scale_on_building_plans",
+   "title": "Reading scale on building plans",
+   "body": [
+    "Building drawings are made smaller than the real building, using a scale. A scale of 1:50 means 1 millimetre on the drawing stands for 50 millimetres in real life.",
+    "On site, always use the written dimensions first. Printed or copied drawings can shrink or stretch, so measuring off the paper can give wrong sizes and unsafe work."
+   ],
+   "example": {
+    "q": "On a 1:50 floor plan, a wall measures 80 mm. How long is the real wall?",
+    "steps": [
+     "Multiply the drawing length by 50: 80 × 50 = 4000 mm.",
+     "Convert to metres: 4000 mm = 4 m."
+    ],
+    "a": "4 metres"
+   },
+   "facts": [
+    "The ratio between a length on a drawing and the real length is called the [[scale]].",
+    "The box on a drawing that gives its name, number, scale and date is the [[title block]]."
+   ],
+   "glossary": [
+    {
+     "term": "dimension",
+     "definition": "A measured size written on a drawing."
+    },
+    {
+     "term": "elevation",
+     "definition": "A drawing of one outside face of a building, seen straight on."
+    },
+    {
+     "term": "floor plan",
+     "definition": "A drawing of a building seen from above, cut through the walls."
+    }
+   ],
+   "activity": "Measure one room in your home with a tape measure and draw it on paper at a scale of 1:50.",
+   "mcq": {
+    "q": "What is the ratio between a length on a drawing and the real length called?",
+    "correct": "the scale",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "the elevation",
+      "why": "An elevation is a drawing of one outside face of a building."
+     },
+     {
+      "option": "the gradient",
+      "why": "A gradient is the steepness of a slope."
+     },
+     {
+      "option": "the tolerance",
+      "why": "A tolerance is the allowed error in a size."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "book",
+      "label": "Read title"
+     },
+     {
+      "icon": "eye",
+      "label": "Check scale"
+     },
+     {
+      "icon": "check",
+      "label": "Use figures"
+     }
+    ],
+    "caption": "steps for reading a building drawing safely"
+   },
+   "easy": "Plans are small copies of a building. The scale tells you how much smaller.",
+   "deep": "Common architectural scales include 1:100 and 1:50 for plans and 1:20 or 1:5 for details; if a written dimension seems wrong, ask the designer rather than guess.",
+   "objectives": [
+    "Convert a drawing length to a real length using a scale.",
+    "Explain why written dimensions are used before measuring the paper."
+   ],
+   "mistake": {
+    "mistake": "Some people measure sizes with a ruler straight off a printed copy.",
+    "fix": "Use the written dimensions, because copies can change size when printed."
+   },
+   "summary": "A scale links drawing lengths to real lengths, but written dimensions always come first."
+  },
+  {
+   "level": 5,
+   "id": "floor_area_ratio_and_site_coverage",
+   "title": "Floor area ratio and site coverage",
+   "body": [
+    "Planners control how much building can go on a piece of land. Two common measures are floor area ratio and site coverage.",
+    "Floor area ratio is the total floor area of all storeys divided by the site area. Site coverage is the ground footprint of the building as a percentage of the site area; the limits and the exact counting rules depend on the local planning authority."
+   ],
+   "example": {
+    "q": "A 1000 m² site has a building with a 500 m² footprint and 2500 m² of total floor area. Find the floor area ratio and site coverage.",
+    "steps": [
+     "Floor area ratio = 2500 ÷ 1000 = 2.5.",
+     "Site coverage = 500 ÷ 1000 × 100 = 50%."
+    ],
+    "a": "Floor area ratio 2.5; site coverage 50%"
+   },
+   "facts": [
+    "The total floor area of a building divided by the area of its site is the [[floor area ratio|FAR|plot ratio]].",
+    "The part of a site covered by a building, as a percentage of site area, is called [[site coverage|lot coverage]]."
+   ],
+   "glossary": [
+    {
+     "term": "footprint",
+     "definition": "The area of ground a building stands on."
+    },
+    {
+     "term": "storey",
+     "definition": "One level or floor of a building."
+    },
+    {
+     "term": "zoning",
+     "definition": "Planning rules that say what land may be used for and how much may be built."
+    }
+   ],
+   "activity": "Sketch your home's plot and building outline on squared paper, then count squares to estimate its site coverage.",
+   "mcq": {
+    "q": "What is the total floor area of a building divided by the site area called?",
+    "correct": "floor area ratio",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "site coverage",
+      "why": "Site coverage uses only the ground footprint, not all storeys."
+     },
+     {
+      "option": "density per hectare",
+      "why": "This counts dwellings or people per hectare, not floor area."
+     },
+     {
+      "option": "setback",
+      "why": "A setback is the required distance from a boundary."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Site area"
+     },
+     {
+      "icon": "house",
+      "label": "Footprint"
+     },
+     {
+      "icon": "chart",
+      "label": "Floor area"
+     }
+    ],
+    "caption": "the three areas used to measure building density"
+   },
+   "easy": "Planners limit how much you can build on land. They compare building size with land size.",
+   "deep": "A tall slim building and a low wide building can have the same floor area ratio but very different site coverage, so planners often use both together with height limits.",
+   "objectives": [
+    "Calculate floor area ratio and site coverage.",
+    "Explain the difference between the two measures."
+   ],
+   "mistake": {
+    "mistake": "Some people think floor area ratio counts only the ground floor.",
+    "fix": "Floor area ratio counts the floor area of all storeys, according to local measuring rules."
+   },
+   "summary": "Floor area ratio and site coverage measure how intensely a site is built on."
+  },
+  {
+   "level": 6,
+   "id": "urban_planning",
+   "title": "Urban planning",
+   "body": [
+    "Urban planning is the process of deciding how land in towns and cities is used and developed. Planners balance housing, work, transport, open space and services for the public good.",
+    "Key tools include zoning, which sets permitted land uses, and density limits, which control how much is built. Many cities now favour mixed use and good public transport to reduce travel distances."
+   ],
+   "example": {
+    "q": "A new neighbourhood covers 12 hectares, including its roads and open space, and contains 600 dwellings. What is its gross density?",
+    "steps": [
+     "Gross density = dwellings ÷ whole area.",
+     "600 ÷ 12 = 50."
+    ],
+    "a": "50 dwellings per hectare"
+   },
+   "facts": [
+    "The amount of development or people per unit of land area is the [[density]].",
+    "A long-term document that sets out how a whole area will be developed is called a [[master plan|masterplan]]."
+   ],
+   "glossary": [
+    {
+     "term": "land use",
+     "definition": "The purpose a piece of land serves, such as housing or industry."
+    },
+    {
+     "term": "zoning",
+     "definition": "Dividing town land into areas with different permitted uses."
+    },
+    {
+     "term": "mixed use",
+     "definition": "Development that combines homes, shops and work in one area."
+    }
+   ],
+   "activity": "Sketch a map of the streets near your home and colour areas by use: homes, shops, work and green space.",
+   "mcq": {
+    "q": "What is the amount of development or people per unit of land area called?",
+    "correct": "density",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "land use",
+      "why": "Land use is the purpose a piece of land serves."
+     },
+     {
+      "option": "mixed use",
+      "why": "Mixed use combines homes, shops and work in one area."
+     },
+     {
+      "option": "urban sprawl",
+      "why": "Urban sprawl is low-density spread of a town into the countryside."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "eye",
+      "label": "Survey"
+     },
+     {
+      "icon": "book",
+      "label": "Plan"
+     },
+     {
+      "icon": "house",
+      "label": "Develop"
+     }
+    ],
+    "caption": "the basic sequence of planning an urban area"
+   },
+   "easy": "Urban planning decides what goes where in a town.",
+   "deep": "Rules and procedures differ by country, but most systems combine strategic plans, land-use regulation and control of individual development proposals.",
+   "objectives": [
+    "Define zoning and density.",
+    "Calculate the dwelling density of a site."
+   ],
+   "mistake": {
+    "mistake": "Some people think strict separation of all land uses always makes the best city.",
+    "fix": "Separating uses can increase travel, so many planners combine compatible uses where it is safe."
+   },
+   "summary": "Urban planning guides how land is used and developed through tools such as zoning, density limits and master plans."
+  },
+  {
+   "level": 7,
+   "id": "whole_life_carbon_assessment",
+   "title": "Whole life carbon assessment",
+   "body": [
+    "Life cycle assessment measures the environmental impacts of a building from material extraction through construction, use and demolition. For carbon, it separates embodied carbon in materials and construction from operational carbon from energy use.",
+    "Results depend strongly on the system boundary, the study period, the data sources and assumptions about future energy supply. Results are only comparable when these conditions are the same, so standards such as the ISO 14040 series and EN 15978 set common rules."
+   ],
+   "example": {
+    "q": "A building has 500 t CO2e embodied carbon and 20 t CO2e per year operational carbon over 50 years. What share is embodied?",
+    "steps": [
+     "Operational = 20 × 50 = 1000 t; total = 500 + 1000 = 1500 t.",
+     "Embodied share = 500 ÷ 1500 ≈ 33%."
+    ],
+    "a": "About one third"
+   },
+   "facts": [
+    "Emissions from the energy used to run a building are called [[operational carbon]].",
+    "Greenhouse gas emissions from making, transporting and installing building materials are called [[embodied carbon]]."
+   ],
+   "glossary": [
+    {
+     "term": "system boundary",
+     "definition": "The stages and processes included in an assessment."
+    },
+    {
+     "term": "functional unit",
+     "definition": "The reference amount of function that results are compared against."
+    },
+    {
+     "term": "life cycle assessment",
+     "definition": "A method that assesses environmental impacts across a product's whole life."
+    }
+   ],
+   "activity": "List the main materials in the room you are in and rank them by how much you think was needed to make them.",
+   "mcq": {
+    "q": "What are emissions from making, transporting and installing building materials called?",
+    "correct": "embodied carbon",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "operational carbon",
+      "why": "Operational carbon comes from energy used while the building is in use."
+     },
+     {
+      "option": "carbon offset",
+      "why": "An offset is a claimed reduction elsewhere, not a building emission."
+     },
+     {
+      "option": "sequestered carbon",
+      "why": "Sequestered carbon is carbon stored, for example in timber."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Product stage"
+     },
+     {
+      "icon": "house",
+      "label": "Use stage"
+     },
+     {
+      "icon": "minus",
+      "label": "End of life"
+     }
+    ],
+    "caption": "the life cycle stages of a building"
+   },
+   "easy": "Buildings cause emissions when they are made and when they are used. Life cycle assessment counts both.",
+   "deep": "As energy grids use less fossil fuel, the operational share falls, so embodied carbon becomes a larger part of whole life impact; this assumption itself is uncertain and should be tested with sensitivity analysis.",
+   "objectives": [
+    "Distinguish embodied from operational carbon.",
+    "Identify assumptions that limit comparison between assessments."
+   ],
+   "mistake": {
+    "mistake": "Some people think an efficient building in use always has low total impact.",
+    "fix": "High embodied carbon in materials can outweigh savings in use, so the whole life must be counted."
+   },
+   "summary": "Life cycle assessment counts impacts from material production to demolition, under clearly stated boundaries and assumptions."
+  },
+  {
+   "level": 8,
+   "id": "space_syntax_and_urban_movement",
+   "title": "Space syntax and urban movement",
+   "body": [
+    "Space syntax represents a building or city as a graph of connected spaces, such as rooms or street lines. It measures configuration, meaning how each space relates to all others, using topological depth rather than metric distance.",
+    "A foundational result is that integration, a normalised measure of mean depth, often correlates with observed pedestrian flows in street networks. Open questions include how far this holds across cultures and street forms, and how to combine configuration with land use and metric distance."
+   ],
+   "example": {
+    "q": "In a system of 5 spaces, one space has depths 1, 1, 2 and 3 to the other four. What is its mean depth?",
+    "steps": [
+     "Total depth = 1 + 1 + 2 + 3 = 7.",
+     "Mean depth = 7 ÷ (5 − 1) = 1.75."
+    ],
+    "a": "1.75"
+   },
+   "facts": [
+    "In space syntax, the measure of how close a space is to all other spaces in topological steps is called [[integration]].",
+    "The theory that street network configuration itself shapes pedestrian flows is called [[natural movement]]."
+   ],
+   "glossary": [
+    {
+     "term": "axial map",
+     "definition": "The fewest and longest straight lines of sight and movement that cover a street network."
+    },
+    {
+     "term": "depth",
+     "definition": "The number of steps from one space to another in a graph."
+    },
+    {
+     "term": "justified graph",
+     "definition": "A graph drawn with one space at the root and others placed by their step distance from it."
+    }
+   ],
+   "activity": "Draw your home as dots for rooms and lines for doors, then count the steps from the entrance to each room.",
+   "mcq": {
+    "q": "In space syntax, what is the measure of how close a space is to all others in topological steps?",
+    "correct": "integration",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "connectivity",
+      "why": "Connectivity counts only the spaces directly linked to a space."
+     },
+     {
+      "option": "choice",
+      "why": "Choice measures how often a space lies on shortest paths between others."
+     },
+     {
+      "option": "density",
+      "why": "Density is the amount of building or people per area."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "globe",
+      "label": "Map spaces"
+     },
+     {
+      "icon": "gear",
+      "label": "Build graph"
+     },
+     {
+      "icon": "chart",
+      "label": "Measure depth"
+     }
+    ],
+    "caption": "steps in a space syntax analysis"
+   },
+   "easy": "Space syntax turns streets or rooms into a network. Well-connected places often get more people walking through.",
+   "deep": "Correlation between integration and flow is an empirical finding, not a law; it weakens where attractors such as stations dominate, and later work adds angular and metric-weighted measures to test robustness.",
+   "objectives": [
+    "Calculate mean depth for a space in a graph.",
+    "Evaluate the limits of correlating integration with movement."
+   ],
+   "mistake": {
+    "mistake": "Some people think space syntax predicts movement from street length alone.",
+    "fix": "It uses topological relations between spaces, and its predictions are correlations that must be tested against observed data."
+   },
+   "summary": "Space syntax measures spatial configuration as a graph and links integration to patterns of movement."
+  }
+ ]
+}

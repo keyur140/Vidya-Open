@@ -12,7 +12,8 @@ Planted false facts are made with the same generators as the development run (pl
 traps), seed MASTER_SEED + 786, fixed before any result of this run was seen. They measure false acceptance
 on the new content and are reported apart. This run is NOT part of the registered confirmatory analysis.
 
-Usage: VIDYA_MATCH=meaning VIDYA_G4=1 python3 scripts/added_content/verify_added.py [--limit N] [--no-planted]
+Usage: VIDYA_MATCH=meaning VIDYA_G4=1 python3 scripts/added_content/verify_added.py real|planted   (resumable)
+The planted control is a seeded sample of 600 of the planted facts (size fixed before any result, to keep the run within a day).
 """
 from __future__ import annotations
 
@@ -63,23 +64,52 @@ def planted_rows(rows):
     return out
 
 
+PLANTED_SAMPLE = 600      # fixed before any result: a seeded sample of the planted false facts (the full set is 2,422)
+
+
+def _run(rows, enabled, part: Path):
+    """Resumable: one line per finished fact; a stored line counts only if its raw fact text is unchanged."""
+    ox = V.OpenStaxIndex()
+    done = {}
+    if part.exists():
+        for l in part.read_text(encoding="utf-8").splitlines():
+            if l.strip():
+                o = json.loads(l); done[o["fact_id"]] = o
+    out = []
+    from vidya.nli import judge, judge2, judge3
+    with part.open("a", encoding="utf-8") as pf:
+        for i, r in enumerate(rows, 1):
+            o = done.get(r["fact_id"])
+            if not (o and o["raw"] == r["raw"]):
+                o = {**r, **V.verify_fact(r["raw"], ox, set(enabled))}
+                pf.write(json.dumps(o) + "\n"); pf.flush()
+            out.append(o)
+            if i % 20 == 0:
+                print(f"  verified {i}/{len(rows)}", flush=True)
+                judge().save(); judge2().save(); judge3().save()
+    judge().save(); judge2().save(); judge3().save()
+    return out
+
+
 def main(argv):
     if os.environ.get("VIDYA_MATCH") != "meaning" or os.environ.get("VIDYA_G4") != "1":
         sys.exit("set VIDYA_MATCH=meaning and VIDYA_G4=1 (registered settings)")
     enabled = [p for p in V.DEFAULT_ENABLED if p not in set(os.environ.get("VIDYA_DROP", "").split(","))]
-    rows = real_rows()
-    if "--no-planted" not in argv:
-        rows = rows + planted_rows(rows)
-    if "--limit" in argv:
-        rows = rows[: int(argv[argv.index("--limit") + 1])]
-    print(f"facts: {sum(not r['planted_false'] for r in rows)}  planted false: {sum(r['planted_false'] for r in rows)}  publishers: {len(enabled)}", flush=True)
-    out = OUT if "--limit" not in argv else OUT / "probe"
-    res = V.run(rows, tuple(enabled), out)
-    write_json(out / "manifest.json", run_manifest(
-        "verify3_added", {"verifier": ROOT / "vidya/verify3.py", "lessons": ROOT / "data/added/additions.json"},
-        {"results": out / "fact_verification.json"},
+    real = real_rows()
+    planted = planted_rows(real)
+    sample = random.Random(MASTER_SEED + 786).sample(planted, PLANTED_SAMPLE)
+    what = argv[0] if argv else "real"
+    rows = real if what == "real" else sample
+    OUT.mkdir(parents=True, exist_ok=True)
+    print(f"{what}: {len(rows)} rows (true facts {len(real)}, planted made {len(planted)}, planted sample {len(sample)})  publishers: {len(enabled)}", flush=True)
+    name = "fact_verification" if what == "real" else "planted_verification"
+    res = _run(rows, enabled, OUT / f"partial_{what}.jsonl")
+    write_json(OUT / f"{name}.json", res)
+    write_json(OUT / f"manifest_{what}.json", run_manifest(
+        "verify3_added_" + what, {"verifier": ROOT / "vidya/verify3.py", "lessons": ROOT / "data/added/additions.json"},
+        {"results": OUT / f"{name}.json"},
         {"publishers_enabled": enabled, "publishers_dropped": sorted(set(V.DEFAULT_ENABLED) - set(enabled)),
-         "match": "meaning", "g4": True, "planted_seed": MASTER_SEED + 786},
+         "match": "meaning", "g4": True, "planted_seed": MASTER_SEED + 786, "planted_made": len(planted), "planted_sample": PLANTED_SAMPLE},
         notes="Added-lesson check (plan rule 6d-5); reported apart from the confirmatory run. Snapshots rebuilt 18 Dec 2026 "
               "from live pages, so they are not byte-equal to the November snapshots."))
     return res

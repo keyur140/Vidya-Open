@@ -1,0 +1,688 @@
+{
+ "field": "0612",
+ "name": "Database and network design and administration",
+ "runs": {
+  "0": "hand",
+  "1": "b",
+  "2": "b",
+  "4": "b",
+  "5": "b",
+  "6": "b",
+  "7": "a",
+  "8": "a"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "talking_far_away",
+   "title": "Talking to people far away",
+   "body": [
+    "Grandma may live far away. We can still talk to her.",
+    "A phone carries our voice to her. On a screen, we can see her face too."
+   ],
+   "example": {
+    "q": "Grandma lives far away. How can we see her and talk?",
+    "steps": [
+     "A grown-up opens the call on the phone.",
+     "We see her face on the screen."
+    ],
+    "a": "With a video call."
+   },
+   "facts": [
+    "We can talk to someone far away on a [[phone]].",
+    "Talking and seeing a face on a screen is a [[video call]]."
+   ],
+   "glossary": [
+    {
+     "term": "far",
+     "definition": "A long way away."
+    },
+    {
+     "term": "voice",
+     "definition": "The sound we make when we talk."
+    },
+    {
+     "term": "face",
+     "definition": "The front of your head."
+    }
+   ],
+   "activity": "With a grown-up, make a toy phone from two cups joined by a long string. Pull the string tight and talk.",
+   "mcq": {
+    "q": "What is it called when we see a face on a screen while we talk?",
+    "correct": "a video call",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a photo",
+      "why": "A photo is a still picture; it does not talk back."
+     },
+     {
+      "option": "a letter",
+      "why": "A letter is written and sent by post."
+     },
+     {
+      "option": "a song",
+      "why": "A song is music we sing."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "hand",
+      "label": "Call"
+     },
+     {
+      "icon": "bolt",
+      "label": "It travels"
+     },
+     {
+      "icon": "smile",
+      "label": "Hello"
+     }
+    ],
+    "caption": "a call to someone far away"
+   },
+   "easy": "A phone lets us talk to people far away.",
+   "deep": "Phones send our voice and picture as signals through networks to the other person.",
+   "objectives": [
+    "Say what a phone lets us do.",
+    "Say what a video call is."
+   ],
+   "mistake": {
+    "mistake": "Some people think you must be in the same room to talk.",
+    "fix": "A phone lets us talk to people far away."
+   },
+   "summary": "Phones and video calls help us talk to people far away."
+  },
+  {
+   "level": 1,
+   "id": "computers_that_talk_together",
+   "title": "Computers that talk together",
+   "body": [
+    "Computers can be joined together so they can share things. A group of joined computers is called a network.",
+    "Some computers join with a cable. Others join with invisible radio signals, called wireless, like a tablet at home."
+   ],
+   "example": {
+    "q": "Two friends send each other a picture from two tablets. What joins the tablets?",
+    "steps": [
+     "The picture must travel from one tablet to the other.",
+     "The tablets are joined by a network."
+    ],
+    "a": "A network"
+   },
+   "facts": [
+    "A group of computers joined so they can share information is called a [[network]].",
+    "A network that joins computers without cables is called a [[wireless]] network."
+   ],
+   "glossary": [
+    {
+     "term": "computer",
+     "definition": "A machine that follows instructions to work with information."
+    },
+    {
+     "term": "cable",
+     "definition": "A long covered wire that carries signals."
+    },
+    {
+     "term": "share",
+     "definition": "To let others use or see something too."
+    }
+   ],
+   "activity": "With a grown-up, find one device at home that uses a cable and one that works without a cable.",
+   "mcq": {
+    "q": "What do we call a group of computers joined so they can share information?",
+    "correct": "a network",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a keyboard",
+      "why": "A keyboard is the set of keys we use to type."
+     },
+     {
+      "option": "a screen",
+      "why": "A screen is the part of a computer that shows pictures."
+     },
+     {
+      "option": "a battery",
+      "why": "A battery stores power for a device."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "person",
+      "label": "Send"
+     },
+     {
+      "icon": "globe",
+      "label": "Network"
+     },
+     {
+      "icon": "person",
+      "label": "Receive"
+     }
+    ],
+    "caption": "a message going from one person to another through a network"
+   },
+   "easy": "Computers can be joined so they can share. This is a network.",
+   "deep": "Networks let computers share files, printers and messages, using cables or radio waves called wireless signals.",
+   "objectives": [
+    "Say what a network is.",
+    "Name two ways computers can be joined."
+   ],
+   "mistake": {
+    "mistake": "Some people think computers can only share things if they are touching.",
+    "fix": "Computers can share through cables or wireless signals, even far apart."
+   },
+   "summary": "A network joins computers so they can share information, with cables or without them."
+  },
+  {
+   "level": 2,
+   "id": "records_and_fields_in_a_database",
+   "title": "Records and fields in a database",
+   "body": [
+    "A database is an organised store of information kept on a computer. Most databases keep information in tables, like a well-drawn grid.",
+    "Each row of a table is a record about one thing, such as one student. Each column is a field, such as name or date of birth."
+   ],
+   "example": {
+    "q": "A school table has 30 students and 4 fields for each. How many pieces of data are in the table?",
+    "steps": [
+     "There are 30 records, one per student.",
+     "30 records × 4 fields = 120 pieces of data."
+    ],
+    "a": "120"
+   },
+   "facts": [
+    "An organised collection of data stored on a computer is called a [[database]].",
+    "In a database table, each row holds one [[record]]."
+   ],
+   "glossary": [
+    {
+     "term": "table",
+     "definition": "A grid of rows and columns that holds data."
+    },
+    {
+     "term": "field",
+     "definition": "One column of a table, holding one kind of information."
+    },
+    {
+     "term": "data",
+     "definition": "Facts and figures that can be stored and used."
+    }
+   ],
+   "activity": "Draw a table of five family members or friends with three fields: name, favourite colour and month of birth.",
+   "mcq": {
+    "q": "In a database table, what does each row hold?",
+    "correct": "one record",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "one field",
+      "why": "A field is a column, not a row."
+     },
+     {
+      "option": "one password",
+      "why": "A password protects access; it is not a row of a table."
+     },
+     {
+      "option": "one program",
+      "why": "A program is a set of instructions, not a row of data."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Table"
+     },
+     {
+      "icon": "chart",
+      "label": "Record (row)"
+     },
+     {
+      "icon": "book",
+      "label": "Field (column)"
+     }
+    ],
+    "caption": "the three main parts of a database table"
+   },
+   "easy": "A database stores information in tables. Rows are records and columns are fields.",
+   "deep": "Because every record has the same fields, a computer can quickly search, sort and count the data.",
+   "objectives": [
+    "Explain what a database is.",
+    "Tell the difference between a record and a field."
+   ],
+   "mistake": {
+    "mistake": "Some people think a field and a record are the same thing.",
+    "fix": "A record is a whole row about one thing, while a field is one column of a single kind of data."
+   },
+   "summary": "A database keeps data in tables where each row is a record and each column is a field."
+  },
+  {
+   "level": 4,
+   "id": "networking_basics",
+   "title": "Networking basics",
+   "body": [
+    "A local area network links devices in one building, such as an office. Computers plug into a switch, and a router connects the local network to other networks like the internet.",
+    "Every device on the network needs an IP address so data reaches the right place. Before you move cables or equipment, ask the network administrator and follow workplace safety rules, especially near power supplies."
+   ],
+   "example": {
+    "q": "A colleague types the IPv4 address 192.168.1.300. Is it valid?",
+    "steps": [
+     "Each of the four numbers in an IPv4 address must be from 0 to 255.",
+     "300 is larger than 255."
+    ],
+    "a": "No, it is not valid."
+   },
+   "facts": [
+    "A unique number that identifies a device on a network is called an [[IP address|Internet Protocol address]].",
+    "A device that connects computers within a local network and sends data only to the right one is a [[switch|network switch]]."
+   ],
+   "glossary": [
+    {
+     "term": "LAN",
+     "definition": "A local area network, linking devices in one building or site."
+    },
+    {
+     "term": "router",
+     "definition": "A device that passes data between different networks."
+    },
+    {
+     "term": "Ethernet cable",
+     "definition": "A common wired cable used to connect devices in a local network."
+    }
+   ],
+   "activity": "With permission, open the network settings on your own computer and write down its IP address.",
+   "mcq": {
+    "q": "What is the unique number that identifies a device on a network?",
+    "correct": "an IP address",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a password",
+      "why": "A password proves who you are; it does not locate a device."
+     },
+     {
+      "option": "a file name",
+      "why": "A file name labels a file, not a device on a network."
+     },
+     {
+      "option": "a serial cable",
+      "why": "A cable is physical equipment, not a number."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Computer"
+     },
+     {
+      "icon": "gear",
+      "label": "Switch"
+     },
+     {
+      "icon": "globe",
+      "label": "Router"
+     }
+    ],
+    "caption": "a computer linked through a switch and a router to other networks"
+   },
+   "easy": "Devices connect to a switch, and a router links to the internet. Each device has an IP address.",
+   "deep": "An IPv4 address has four numbers from 0 to 255; many offices use private ranges such as 192.168.x.x inside the LAN.",
+   "objectives": [
+    "Name the job of a switch and a router.",
+    "Check whether an IPv4 address is valid."
+   ],
+   "mistake": {
+    "mistake": "Some people think a switch and a router do the same job.",
+    "fix": "A switch connects devices inside one network, while a router connects different networks."
+   },
+   "summary": "A local network uses switches, routers and IP addresses to deliver data to the right device."
+  },
+  {
+   "level": 5,
+   "id": "databases_and_sql",
+   "title": "Databases and SQL",
+   "body": [
+    "Relational databases store data in tables that are linked to each other. Technicians use SQL, a standard language, to read and change this data.",
+    "A basic query names the columns to show, the table to use and a condition. For example, SELECT name FROM items WHERE price > 6 shows the names of items costing more than 6."
+   ],
+   "example": {
+    "q": "A table has five items with prices 3, 8, 12, 5 and 20. How many rows does SELECT name FROM items WHERE price > 6 return?",
+    "steps": [
+     "Find prices above 6: 8, 12 and 20.",
+     "Count them: 3 rows."
+    ],
+    "a": "3 rows"
+   },
+   "facts": [
+    "The SQL keyword used to retrieve rows from a table is [[SELECT]].",
+    "In SQL, the clause that filters rows by a condition is [[WHERE]]."
+   ],
+   "glossary": [
+    {
+     "term": "query",
+     "definition": "A request to a database to find or change data."
+    },
+    {
+     "term": "relational database",
+     "definition": "A database that stores data in linked tables."
+    },
+    {
+     "term": "clause",
+     "definition": "One part of an SQL statement, such as FROM."
+    }
+   ],
+   "activity": "On paper, draw a small table of five products and write one query that picks those under a price you choose, then check the result by hand.",
+   "mcq": {
+    "q": "In SQL, which clause filters rows by a condition?",
+    "correct": "WHERE",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "FROM",
+      "why": "FROM names the table to read, it does not filter rows."
+     },
+     {
+      "option": "ORDER BY",
+      "why": "ORDER BY sorts the results; it does not remove rows."
+     },
+     {
+      "option": "INSERT",
+      "why": "INSERT adds new rows to a table."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chat",
+      "label": "SQL query"
+     },
+     {
+      "icon": "gear",
+      "label": "Database"
+     },
+     {
+      "icon": "chart",
+      "label": "Results"
+     }
+    ],
+    "caption": "a query sent to a database returns a set of results"
+   },
+   "easy": "SQL is a language to ask a database for data. SELECT reads data and WHERE picks the rows.",
+   "deep": "Other common statements are INSERT, UPDATE and DELETE; on live systems, test changes on a copy first and follow your organisation's backup procedures.",
+   "objectives": [
+    "Write a simple SELECT query with a WHERE clause.",
+    "Predict the rows a query will return."
+   ],
+   "mistake": {
+    "mistake": "Some people run UPDATE or DELETE without a WHERE clause.",
+    "fix": "Without WHERE the change applies to every row, so always check the condition and have a backup first."
+   },
+   "summary": "SQL lets you read and change data in relational databases, with SELECT to read and WHERE to filter."
+  },
+  {
+   "level": 6,
+   "id": "database_design_and_normalisation",
+   "title": "Database design and normalisation",
+   "body": [
+    "Good database design splits data into tables so that each fact is stored once. Each table has a primary key, and tables are linked through foreign keys.",
+    "Normalisation is a step-by-step method for removing repeated data. First normal form requires single values in each cell, and third normal form requires every non-key column to depend only on the key."
+   ],
+   "example": {
+    "q": "An orders table repeats the customer's address on all 50 orders of that customer. How should it be redesigned?",
+    "steps": [
+     "Move customer details into a Customers table with a primary key.",
+     "Store only the customer's key as a foreign key in each order."
+    ],
+    "a": "The address is stored once, in the Customers table."
+   },
+   "facts": [
+    "A column or set of columns that uniquely identifies each row in a table is called the [[primary key]].",
+    "A column that refers to a row in another table by its unique identifier is a [[foreign key]]."
+   ],
+   "glossary": [
+    {
+     "term": "normalisation",
+     "definition": "Organising tables to reduce repeated data and update errors."
+    },
+    {
+     "term": "redundancy",
+     "definition": "The same data stored in more than one place."
+    },
+    {
+     "term": "update anomaly",
+     "definition": "An error where changing data in one place leaves old copies elsewhere."
+    }
+   ],
+   "activity": "Take a list of books with author names and countries written on every line, and redesign it on paper as two linked tables.",
+   "mcq": {
+    "q": "What is the column or set of columns that uniquely identifies each row in a table?",
+    "correct": "the primary key",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "the foreign key",
+      "why": "A foreign key points to a row in another table."
+     },
+     {
+      "option": "the index",
+      "why": "An index speeds up searches but need not be unique."
+     },
+     {
+      "option": "the schema",
+      "why": "A schema is the overall structure of the database."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "person",
+      "label": "Customers"
+     },
+     {
+      "icon": "box",
+      "label": "Orders"
+     },
+     {
+      "icon": "tool",
+      "label": "Foreign key"
+     }
+    ],
+    "caption": "two tables linked by a foreign key"
+   },
+   "easy": "Store each fact once, and link tables with keys.",
+   "deep": "Normal forms are defined by functional dependencies; designers sometimes denormalise on purpose for speed, accepting extra care to keep copies consistent.",
+   "objectives": [
+    "Identify primary and foreign keys.",
+    "Normalise a table to remove repeated data."
+   ],
+   "mistake": {
+    "mistake": "Some people think one large table is always simpler and safer.",
+    "fix": "Repeated data in one table causes update anomalies, so linked tables are usually more reliable."
+   },
+   "summary": "Database design uses keys and normalisation so each fact is stored once and tables stay consistent."
+  },
+  {
+   "level": 7,
+   "id": "transaction_isolation_levels",
+   "title": "Transaction isolation levels",
+   "body": [
+    "A transaction is a group of database operations treated as one unit, with the properties of atomicity, consistency, isolation and durability. Isolation controls how far concurrent transactions can see or affect each other's uncommitted or changing data.",
+    "Weaker isolation levels improve concurrency but allow anomalies: read committed allows non-repeatable reads, and snapshot isolation can allow write skew. Serializable isolation guarantees that the result equals some one-at-a-time order of the transactions, but it may cost more blocking or more aborted transactions that must be retried."
+   ],
+   "example": {
+    "q": "Two doctors are on call, and the rule is that at least one must stay on call. Under snapshot isolation, each runs a transaction that checks two are on call, then removes themself. What can happen?",
+    "steps": [
+     "Each transaction reads a snapshot showing two on call, so each check passes.",
+     "They update different rows, so no write conflict is detected and both commit."
+    ],
+    "a": "Zero doctors on call: a write skew anomaly"
+   },
+   "facts": [
+    "The properties atomicity, consistency, isolation and durability are known by the acronym [[ACID]].",
+    "The strongest isolation level defined in the SQL standard is [[serializable|serialisable]]."
+   ],
+   "glossary": [
+    {
+     "term": "dirty read",
+     "definition": "Reading data written by a transaction that has not yet committed."
+    },
+    {
+     "term": "write skew",
+     "definition": "An anomaly where two transactions read overlapping data and update different rows, together breaking a rule."
+    },
+    {
+     "term": "snapshot isolation",
+     "definition": "A scheme where each transaction reads a consistent picture of the data as it was when it started."
+    }
+   ],
+   "activity": "Write down two tasks in your workplace that two people might change at the same time. Describe what could go wrong if each person only saw the old state.",
+   "mcq": {
+    "q": "Which isolation level guarantees the same result as running transactions one at a time in some order?",
+    "correct": "serializable",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "read committed",
+      "why": "Read committed only prevents dirty reads and allows non-repeatable reads."
+     },
+     {
+      "option": "read uncommitted",
+      "why": "Read uncommitted is the weakest level and allows dirty reads."
+     },
+     {
+      "option": "repeatable read",
+      "why": "Repeatable read in the standard still allows phantom reads."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "eye",
+      "label": "Read snapshot"
+     },
+     {
+      "icon": "tool",
+      "label": "Update rows"
+     },
+     {
+      "icon": "check",
+      "label": "Commit"
+     }
+    ],
+    "caption": "steps of a transaction under snapshot isolation"
+   },
+   "easy": "Isolation decides how much transactions running together can disturb each other. Stronger isolation is safer but slower.",
+   "deep": "Implementations differ: some systems give serializable isolation using strict two-phase locking, others by detecting dangerous dependency patterns between snapshot transactions, so check the documentation of the system you use.",
+   "objectives": [
+    "Name the anomalies allowed by weaker isolation levels.",
+    "Explain the trade-off between isolation and concurrency."
+   ],
+   "mistake": {
+    "mistake": "Some people think snapshot isolation is the same as serializable isolation.",
+    "fix": "Snapshot isolation prevents many anomalies but can still allow write skew."
+   },
+   "summary": "Isolation levels trade safety against concurrency, and only serializable isolation rules out all anomalies."
+  },
+  {
+   "level": 8,
+   "id": "the_cap_theorem",
+   "title": "The CAP theorem",
+   "body": [
+    "The CAP theorem is a formal result about replicated data stores in an asynchronous network where messages can be lost. It states that during a network partition, a system cannot provide both consistency, meaning linearizability, and availability, meaning every request to a working node gets a response.",
+    "The proof is short: if two replicas cannot communicate, a write at one cannot reach the other, so a read at the second must either return old data or wait. The theorem applies only when a partition occurs; work on models such as PACELC studies the latency and consistency trade-off that remains when the network is healthy."
+   ],
+   "example": {
+    "q": "Replicas A and B are cut off from each other. A client writes x = 5 at A, then another client reads x at B. What can B do?",
+    "steps": [
+     "B cannot learn of the new write while the partition lasts.",
+     "B can return the old value, losing consistency, or refuse or wait, losing availability."
+    ],
+    "a": "B must give up either consistency or availability"
+   },
+   "facts": [
+    "The [[CAP theorem]] states that a distributed data store cannot guarantee consistency, availability and partition tolerance all at once.",
+    "The consistency model in which every operation appears to take effect at a single instant between its start and its end is [[linearizability|linearisability|atomic consistency]]."
+   ],
+   "glossary": [
+    {
+     "term": "network partition",
+     "definition": "A failure that splits a network into groups of nodes that cannot reach each other."
+    },
+    {
+     "term": "replica",
+     "definition": "A copy of data kept on a separate node."
+    },
+    {
+     "term": "eventual consistency",
+     "definition": "A guarantee that replicas will agree if no new updates are made for long enough."
+    }
+   ],
+   "activity": "Pick a service you use that keeps data on many computers. Write down whether, during a failure, you would prefer it to show old data or to show an error, and why.",
+   "mcq": {
+    "q": "Which result states that a distributed data store cannot guarantee consistency, availability and partition tolerance all at once?",
+    "correct": "the CAP theorem",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "Amdahl's law",
+      "why": "Amdahl's law limits the speed-up gained by running part of a program in parallel."
+     },
+     {
+      "option": "Moore's law",
+      "why": "Moore's law is an observed trend in the number of transistors on a chip."
+     },
+     {
+      "option": "the Byzantine generals problem",
+      "why": "This problem is about reaching agreement when some nodes may send false messages."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "check",
+      "label": "Consistency"
+     },
+     {
+      "icon": "bolt",
+      "label": "Availability"
+     },
+     {
+      "icon": "scissors",
+      "label": "Partition"
+     }
+    ],
+    "caption": "the three properties named in the CAP theorem"
+   },
+   "easy": "If parts of a network cannot talk, the system must choose. It gives either correct data or always an answer.",
+   "deep": "The precise statement assumes an asynchronous model and defines consistency as linearizability; with weaker consistency models, such as causal consistency, systems can stay available during partitions.",
+   "objectives": [
+    "State the CAP theorem with its precise definitions.",
+    "Explain the proof using two partitioned replicas."
+   ],
+   "mistake": {
+    "mistake": "Some people think the CAP theorem means a system must always give up one of the three properties.",
+    "fix": "The trade-off is forced only while a network partition is happening."
+   },
+   "summary": "During a network partition, a replicated system must choose between linearizable consistency and availability."
+  }
+ ]
+}

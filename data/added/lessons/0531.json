@@ -1,0 +1,603 @@
+{
+ "field": "0531",
+ "name": "Chemistry",
+ "runs": {
+  "0": "a+patch",
+  "3": "b+alts",
+  "4": "a+alts",
+  "5": "a",
+  "6": "b+patch",
+  "7": "a",
+  "8": "a+patch"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "things_that_dissolve_in_water",
+   "title": "Things that dissolve in water",
+   "body": [
+    "Put some sugar in water and stir it. The sugar seems to disappear.",
+    "The sugar is still there, mixed in the water. We say the sugar dissolves."
+   ],
+   "example": {
+    "q": "Where does the sugar go when we stir it into water?",
+    "steps": [
+     "Stir a spoon of sugar into a cup of water.",
+     "Taste a tiny sip with a grown-up. It tastes sweet."
+    ],
+    "a": "It is still in the water."
+   },
+   "facts": [
+    "When sugar mixes into water and seems to disappear, it [[dissolves]].",
+    "Water with sugar mixed into it tastes [[sweet]]."
+   ],
+   "glossary": [
+    {
+     "term": "dissolve",
+     "definition": "To mix into a liquid until you cannot see it."
+    },
+    {
+     "term": "stir",
+     "definition": "To move a spoon round and round in a cup."
+    },
+    {
+     "term": "sugar",
+     "definition": "Small sweet white or brown grains used in food."
+    }
+   ],
+   "activity": "With a grown-up, stir a spoon of sugar into one cup of water and a spoon of rice into another. Look at which one disappears.",
+   "mcq": {
+    "q": "What does sugar do when we stir it into water?",
+    "correct": "it dissolves",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "it grows",
+      "why": "Sugar does not get bigger in water; it mixes in."
+     },
+     {
+      "option": "it floats",
+      "why": "Floating means staying on top, but stirred sugar mixes into the water."
+     },
+     {
+      "option": "it burns",
+      "why": "Burning needs fire, and nothing burns in a cup of water."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Sugar"
+     },
+     {
+      "icon": "drop",
+      "label": "Water"
+     },
+     {
+      "icon": "bowl",
+      "label": "Stir and mix"
+     }
+    ],
+    "caption": "sugar stirred into water dissolves"
+   },
+   "easy": "Sugar hides in water when you stir it. It is still there.",
+   "deep": "Sugar breaks into pieces too tiny to see, and they spread all through the water.",
+   "objectives": [
+    "Say what dissolve means.",
+    "Show that dissolved sugar is still in the water."
+   ],
+   "mistake": {
+    "mistake": "Some people think the sugar is gone when it dissolves.",
+    "fix": "The sugar is still in the water, and you can taste it."
+   },
+   "summary": "When sugar dissolves, it mixes into water and is still there."
+  },
+  {
+   "level": 3,
+   "id": "moles_and_equations",
+   "title": "Moles and equations",
+   "body": [
+    "Chemists count particles by using a unit called the mole. One mole of any substance contains about 6.02 × 10^23 particles. The mass of one mole in grams equals the relative formula mass of the substance.",
+    "A balanced equation shows how many moles of each substance react and form. For example, 2H₂ + O₂ → 2H₂O means 2 mol of hydrogen react with 1 mol of oxygen to give 2 mol of water. We use these mole ratios to work out the masses of reactants and products."
+   ],
+   "example": {
+    "q": "Hydrogen burns: 2H₂ + O₂ → 2H₂O. What mass of water forms from 4 g of hydrogen? (H₂ = 2 g/mol, H₂O = 18 g/mol)",
+    "steps": [
+     "Moles of H₂ = 4 ÷ 2 = 2 mol.",
+     "The ratio H₂ : H₂O is 2 : 2, so 2 mol of water × 18 g/mol = 36 g."
+    ],
+    "a": "36 g of water"
+   },
+   "facts": [
+    "The number of particles in one mole, about 6.02 × 10^23, is called the [[Avogadro constant|Avogadro number]].",
+    "The SI unit for amount of substance is the [[mole|mol]]."
+   ],
+   "glossary": [
+    {
+     "term": "molar mass",
+     "definition": "The mass of one mole of a substance, in grams per mole."
+    },
+    {
+     "term": "balanced equation",
+     "definition": "A chemical equation with the same number of each type of atom on both sides."
+    },
+    {
+     "term": "relative formula mass",
+     "definition": "The sum of the relative atomic masses of all atoms in a formula."
+    }
+   ],
+   "activity": "Count the grains of rice in one level teaspoon, then count how many teaspoons fill a cup. Multiply to estimate the grains in the cup, which is like counting particles by measuring an amount.",
+   "mcq": {
+    "q": "What is the SI unit for amount of substance?",
+    "correct": "the mole",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "the kilogram",
+      "why": "The kilogram is the SI unit of mass, not amount of substance."
+     },
+     {
+      "option": "the litre",
+      "why": "The litre is a unit of volume."
+     },
+     {
+      "option": "the kelvin",
+      "why": "The kelvin is the SI unit of temperature."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "scale",
+      "label": "Mass in g"
+     },
+     {
+      "icon": "gear",
+      "label": "÷ molar mass"
+     },
+     {
+      "icon": "box",
+      "label": "Moles"
+     }
+    ],
+    "caption": "converting a mass into moles"
+   },
+   "easy": "A mole is a fixed number of tiny particles. Equations tell us how many moles react.",
+   "deep": "Because one mole always holds the same number of particles, mole ratios from a balanced equation let us predict reacting masses, gas volumes and solution concentrations.",
+   "objectives": [
+    "Calculate moles from mass and molar mass.",
+    "Use a balanced equation to find the mass of a product."
+   ],
+   "mistake": {
+    "mistake": "Some people think equal masses of different substances contain the same number of particles.",
+    "fix": "Equal numbers of moles contain equal numbers of particles, but their masses differ because molar masses differ."
+   },
+   "summary": "The mole links mass to number of particles, and balanced equations give the mole ratios of reacting substances."
+  },
+  {
+   "level": 4,
+   "id": "chemical_hazard_labels_at_work",
+   "title": "Chemical hazard labels at work",
+   "body": [
+    "Many workplaces use chemicals such as cleaners, paints and fuels. Each container should have a label that shows its hazards with symbols and short warnings.",
+    "The Globally Harmonized System, used in many countries, shows hazards as red-bordered diamond symbols. More detail on safe use, storage and first aid is given in a document that comes with the chemical."
+   ],
+   "example": {
+    "q": "A container shows a red-bordered diamond with a flame inside. What does this tell you?",
+    "steps": [
+     "The flame symbol means the product is flammable.",
+     "Keep it away from heat, sparks and open flames, and read the full document before use."
+    ],
+    "a": "The product can catch fire easily."
+   },
+   "facts": [
+    "The diamond-shaped symbols with a red border that warn of chemical hazards are hazard [[pictograms]].",
+    "A document giving the hazards, safe handling and first aid for a chemical is a [[safety data sheet|material safety data sheet]]."
+   ],
+   "glossary": [
+    {
+     "term": "hazard",
+     "definition": "Something that can cause harm."
+    },
+    {
+     "term": "risk",
+     "definition": "The chance that harm will happen, and how bad it could be."
+    },
+    {
+     "term": "PPE",
+     "definition": "Personal protective equipment, such as gloves, goggles and masks."
+    }
+   ],
+   "activity": "Find three cleaning products at home or work. Without opening them, read each label and list the warning symbols and words you see.",
+   "mcq": {
+    "q": "What are the red-bordered diamond warning symbols on chemical labels called?",
+    "correct": "hazard pictograms",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "barcodes",
+      "why": "A barcode is a set of lines used for stock and sales, not for warnings."
+     },
+     {
+      "option": "recycling marks",
+      "why": "Recycling marks show how to dispose of packaging, not chemical hazards."
+     },
+     {
+      "option": "batch numbers",
+      "why": "A batch number identifies when a product was made."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "eye",
+      "label": "Read label"
+     },
+     {
+      "icon": "book",
+      "label": "Check the SDS"
+     },
+     {
+      "icon": "shield",
+      "label": "Wear PPE"
+     }
+    ],
+    "caption": "steps before using a workplace chemical"
+   },
+   "easy": "Read the label before you use a chemical. The symbols tell you the danger.",
+   "deep": "The safety data sheet has standard sections, including hazards, first aid, fire fighting, handling and storage, and protective equipment.",
+   "objectives": [
+    "Recognise common hazard pictograms.",
+    "Use a safety data sheet to find safe handling advice."
+   ],
+   "mistake": {
+    "mistake": "Some people think a chemical is safe if it has no smell.",
+    "fix": "Many harmful chemicals have no smell, so always read the label and ask a qualified person if unsure."
+   },
+   "summary": "Hazard labels and safety data sheets tell workers how to use chemicals safely."
+  },
+  {
+   "level": 5,
+   "id": "preparing_solutions_by_dilution",
+   "title": "Preparing solutions by dilution",
+   "body": [
+    "Laboratories often make a weaker solution from a stronger stock solution. The amount of solute stays the same; only the volume of solvent changes.",
+    "This gives the dilution equation C1V1 = C2V2, where C is concentration and V is volume. Accurate work uses a pipette to measure the stock and a volumetric flask to make up the final volume."
+   ],
+   "example": {
+    "q": "How much 1.0 mol/L stock is needed to make 100 mL of 0.10 mol/L solution?",
+    "steps": [
+     "V1 = C2V2 / C1 = (0.10 × 100) / 1.0.",
+     "V1 = 10 mL; make up to 100 mL in a volumetric flask."
+    ],
+    "a": "10 mL of stock"
+   },
+   "facts": [
+    "Concentration expressed as moles of solute per litre of solution is called [[molarity|molar concentration]].",
+    "A flask calibrated to contain one exact volume at a stated temperature is a [[volumetric flask]]."
+   ],
+   "glossary": [
+    {
+     "term": "stock solution",
+     "definition": "A concentrated solution kept for making weaker ones."
+    },
+    {
+     "term": "meniscus",
+     "definition": "The curved surface of a liquid in a narrow tube."
+    },
+    {
+     "term": "aliquot",
+     "definition": "A measured portion taken from a larger sample."
+    }
+   ],
+   "activity": "Practise dilution with food colouring: put 10 mL of coloured water in a measuring jug and add plain water to 100 mL. Compare the colours.",
+   "mcq": {
+    "q": "What is concentration in moles of solute per litre of solution called?",
+    "correct": "molarity",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "density",
+      "why": "Density is mass per unit volume of a substance."
+     },
+     {
+      "option": "molar mass",
+      "why": "Molar mass is the mass of one mole of a substance."
+     },
+     {
+      "option": "solubility",
+      "why": "Solubility is the most solute that can dissolve, not the amount present."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "drop",
+      "label": "Pipette stock"
+     },
+     {
+      "icon": "box",
+      "label": "Add to flask"
+     },
+     {
+      "icon": "check",
+      "label": "Fill to mark"
+     }
+    ],
+    "caption": "making a dilute solution from a stock"
+   },
+   "easy": "To make a weaker solution, take a little strong solution and add water.",
+   "deep": "Because moles of solute are conserved, n = CV is the same before and after dilution; serial dilutions repeat this step to reach very low concentrations accurately.",
+   "objectives": [
+    "Calculate volumes using C1V1 = C2V2.",
+    "Describe correct use of a pipette and volumetric flask."
+   ],
+   "mistake": {
+    "mistake": "Some people read the volume at the top of the curved liquid surface.",
+    "fix": "For clear liquids, read the bottom of the meniscus at eye level."
+   },
+   "summary": "Dilution keeps the moles of solute constant, so C1V1 = C2V2."
+  },
+  {
+   "level": 6,
+   "id": "organic_substitution_reactions",
+   "title": "Organic chemistry: substitution reactions",
+   "body": [
+    "In nucleophilic substitution, a nucleophile replaces a leaving group on a saturated carbon atom. Haloalkanes are classic substrates, and the halide ion is the leaving group. Two limiting mechanisms are described, called SN2 and SN1.",
+    "In SN2, bond forming and bond breaking happen in one concerted step, with attack from the side opposite the leaving group; the rate is k[substrate][nucleophile]. In SN1, the leaving group departs first to give a carbocation, which the nucleophile then attacks; the rate is k[substrate]. Methyl and primary substrates usually react by SN2, while tertiary substrates usually react by SN1."
+   ],
+   "example": {
+    "q": "In an SN2 reaction, the nucleophile concentration is doubled and the substrate concentration is kept the same. How does the rate change?",
+    "steps": [
+     "SN2 is second order: rate = k[substrate][nucleophile].",
+     "Doubling [nucleophile] multiplies the rate by 2."
+    ],
+    "a": "The rate doubles."
+   },
+   "facts": [
+    "In an SN2 reaction, backside attack at a stereocentre causes [[inversion|Walden inversion]] of configuration.",
+    "The rate-determining step of an SN1 reaction forms a [[carbocation|carbenium ion]] intermediate."
+   ],
+   "glossary": [
+    {
+     "term": "nucleophile",
+     "definition": "An electron-pair donor that attacks an electron-poor atom."
+    },
+    {
+     "term": "leaving group",
+     "definition": "An atom or group that departs with the bonding electron pair."
+    },
+    {
+     "term": "substrate",
+     "definition": "The molecule on which a reagent acts in a reaction."
+    }
+   ],
+   "activity": "Hold an umbrella and imagine wind turning it inside out. Sketch how the three groups on carbon flip the same way during SN2 backside attack.",
+   "mcq": {
+    "q": "What intermediate forms in the rate-determining step of an SN1 reaction?",
+    "correct": "a carbocation",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a carbanion",
+      "why": "A carbanion has a negatively charged carbon and is not formed in SN1."
+     },
+     {
+      "option": "a free radical",
+      "why": "Free radicals have an unpaired electron and appear in radical reactions, not SN1."
+     },
+     {
+      "option": "a five-coordinate transition state",
+      "why": "This is the single transition state of SN2, and it is not an intermediate."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Haloalkane"
+     },
+     {
+      "icon": "bolt",
+      "label": "Carbocation"
+     },
+     {
+      "icon": "check",
+      "label": "Product"
+     }
+    ],
+    "caption": "the two steps of an SN1 reaction"
+   },
+   "easy": "A new group pushes out an old group on a carbon atom. It can happen in one step or in two steps.",
+   "deep": "Polar aprotic solvents favour SN2, while polar protic solvents stabilise the carbocation and favour SN1. Because the carbocation is planar, SN1 at a stereocentre tends to give a mixture of both configurations.",
+   "objectives": [
+    "Distinguish SN1 and SN2 mechanisms by rate law and stereochemistry.",
+    "Predict the likely mechanism from the substrate structure."
+   ],
+   "mistake": {
+    "mistake": "Some people think every nucleophilic substitution gives inversion of configuration.",
+    "fix": "Only SN2 gives inversion; SN1 goes through a planar carbocation and tends to give a mixture of configurations."
+   },
+   "summary": "Nucleophilic substitution occurs by a one-step SN2 path with inversion or a two-step SN1 path through a carbocation."
+  },
+  {
+   "level": 7,
+   "id": "transition_state_theory",
+   "title": "Transition state theory",
+   "body": [
+    "Transition state theory gives a rate constant from the properties of reactants and the highest-energy point on the reaction path. The Eyring equation is k = (kBT/h) exp(−ΔG‡/RT), where ΔG‡ is the Gibbs energy of activation.",
+    "The theory assumes a quasi-equilibrium between reactants and the activated complex, and that systems crossing the barrier do not return. It neglects quantum tunnelling, so it can fail for light atoms such as hydrogen at low temperature."
+   ],
+   "example": {
+    "q": "What is the Eyring prefactor kBT/h at 298 K?",
+    "steps": [
+     "kBT = 1.38 × 10^−23 J/K × 298 K = 4.11 × 10^−21 J.",
+     "Divide by h = 6.63 × 10^−34 J s to get 6.2 × 10^12 s^−1."
+    ],
+    "a": "About 6.2 × 10^12 s^−1"
+   },
+   "facts": [
+    "The Arrhenius equation relates a rate constant to temperature through the [[activation energy]].",
+    "The highest-energy configuration along a reaction coordinate is called the [[transition state|activated complex]]."
+   ],
+   "glossary": [
+    {
+     "term": "reaction coordinate",
+     "definition": "A path variable that tracks progress from reactants to products."
+    },
+    {
+     "term": "transmission coefficient",
+     "definition": "A factor correcting the predicted rate for recrossing and tunnelling."
+    },
+    {
+     "term": "potential energy surface",
+     "definition": "The energy of a molecular system as a function of nuclear positions."
+    }
+   ],
+   "activity": "Sketch an energy profile for a one-step reaction. Mark reactants, products, the barrier top, and ΔG‡, then show how a catalyst would change it.",
+   "mcq": {
+    "q": "What is the highest-energy configuration along a reaction coordinate called?",
+    "correct": "the transition state",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "the intermediate",
+      "why": "An intermediate sits in an energy minimum between steps, not at a maximum."
+     },
+     {
+      "option": "the product",
+      "why": "The product is the final species after the barrier is crossed."
+     },
+     {
+      "option": "the ground state",
+      "why": "The ground state is the lowest-energy state of a system."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Reactants"
+     },
+     {
+      "icon": "star",
+      "label": "Barrier top"
+     },
+     {
+      "icon": "check",
+      "label": "Products"
+     }
+    ],
+    "caption": "a reaction crosses an energy barrier"
+   },
+   "easy": "Molecules must climb an energy hill to react. The height of the hill sets the speed.",
+   "deep": "Variational transition state theory places the dividing surface where it minimises the computed rate, which reduces errors from recrossing; tunnelling corrections are added separately.",
+   "objectives": [
+    "Apply the Eyring equation to estimate a rate constant.",
+    "State the assumptions and limits of transition state theory."
+   ],
+   "mistake": {
+    "mistake": "Some people think the transition state is a molecule that can be isolated.",
+    "fix": "The transition state is a maximum along the reaction path and lasts only about one vibration."
+   },
+   "summary": "Transition state theory links rate constants to the activation Gibbs energy, under assumptions of quasi-equilibrium and no recrossing."
+  },
+  {
+   "level": 8,
+   "id": "density_functional_theory",
+   "title": "Density functional theory",
+   "body": [
+    "The Hohenberg–Kohn theorems show that the ground-state electron density fixes the external potential, up to an additive constant, and so all ground-state properties. The ground-state energy is the minimum of an energy functional of the density.",
+    "Kohn and Sham map the interacting system onto non-interacting electrons with the same density. Everything not treated exactly is placed in the exchange–correlation energy, whose exact form is unknown, so approximations are needed."
+   ],
+   "example": {
+    "q": "For an isolated water molecule, what must the electron density integrate to?",
+    "steps": [
+     "Count electrons: oxygen has 8 and each hydrogen has 1, so 8 + 2 = 10.",
+     "The integral of the density over all space equals the electron number N."
+    ],
+    "a": "10 electrons"
+   },
+   "facts": [
+    "The Hohenberg–Kohn theorems show that the ground-state [[electron density]] determines the external potential up to an additive constant.",
+    "In Kohn–Sham theory, many-body effects not treated exactly are collected in the [[exchange–correlation energy|exchange-correlation energy|xc energy]]."
+   ],
+   "glossary": [
+    {
+     "term": "functional",
+     "definition": "A rule that maps a whole function to a single number."
+    },
+    {
+     "term": "Kohn–Sham orbitals",
+     "definition": "One-electron orbitals of a fictitious non-interacting system that reproduces the true density."
+    },
+    {
+     "term": "self-interaction error",
+     "definition": "A spurious interaction of an electron with itself left by approximate functionals."
+    }
+   ],
+   "activity": "List three molecular properties you study. For each, note whether it is a ground-state property covered by the Hohenberg–Kohn theorems or needs an extension such as time-dependent theory.",
+   "mcq": {
+    "q": "According to the Hohenberg–Kohn theorems, what uniquely determines the external potential of a ground state?",
+    "correct": "the electron density",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "the nuclear mass",
+      "why": "Nuclear masses enter nuclear motion, not the electronic ground-state mapping."
+     },
+     {
+      "option": "the spin multiplicity",
+      "why": "Spin multiplicity labels a state but does not fix the external potential."
+     },
+     {
+      "option": "the basis set",
+      "why": "A basis set is a numerical choice for calculation, not a physical quantity."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Guess density"
+     },
+     {
+      "icon": "gear",
+      "label": "Solve KS eqns"
+     },
+     {
+      "icon": "check",
+      "label": "Converged"
+     }
+    ],
+    "caption": "the self-consistent Kohn–Sham cycle"
+   },
+   "easy": "The cloud of electrons in a molecule holds enough information to find its energy.",
+   "deep": "Open problems include strongly correlated systems, delocalisation and self-interaction errors, and the lack of a systematic way to improve approximate functionals towards the exact one.",
+   "objectives": [
+    "State the Hohenberg–Kohn theorems precisely.",
+    "Explain why exchange–correlation approximations limit accuracy."
+   ],
+   "mistake": {
+    "mistake": "Some people think density functional theory is approximate by its nature.",
+    "fix": "The theory is exact in principle; errors come from the approximate exchange–correlation functional used in practice."
+   },
+   "summary": "Density functional theory is exact in principle, but its accuracy depends on approximations to the unknown exchange–correlation functional."
+  }
+ ]
+}

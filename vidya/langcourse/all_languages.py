@@ -18,6 +18,7 @@ import re
 import unicodedata
 
 from ..provenance import ROOT, write_json
+from . import module_file
 from .build import LANG, NUMBERS, NUMBER_WORDS, OUT, UNITS, WIKT, cldr_calendar, cldr_letters, pick_translation
 
 # Wiktionary and CLDR often use a macrolanguage code; the app's full courses use the main individual language.
@@ -84,7 +85,7 @@ def main():
         iso = r["code"]
         if iso in LANG:
             tier = 1
-            f = OUT / f"{iso}.json"
+            f = OUT / module_file(iso)
             n_words = len(json.loads(f.read_text(encoding="utf-8"))["items"]) if f.exists() else 0
             index.append({"code": iso, "name": r["name"], "tier": tier, "words": n_words, "status": r["type"], "dir": r["direction"]})
             counts[tier] += 1
@@ -105,7 +106,7 @@ def main():
         tier = 2 if (days or letters) else (3 if len(items) >= 20 else 4)
         d = direction_of([x["word"] for x in items] + days, r["direction"])
         if tier < 4 or items:
-            write_json(OUT / f"{iso}.json", {"format": "vidya-langcourse/1", "language": iso, "language_name_native": native, "tier": tier,
+            write_json(OUT / module_file(iso), {"format": "vidya-langcourse/1", "language": iso, "language_name_native": native, "tier": tier,
                                             "units": units, "letters": letters, "numbers": numbers, "days": days, "months": months,
                                             "items": items, "sentences": [], "direction": d,
                                             "sources": {"letters": "CLDR (Unicode Consortium)", "days_months": "CLDR via Babel",

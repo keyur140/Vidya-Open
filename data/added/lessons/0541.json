@@ -1,0 +1,263 @@
+{
+ "field": "0541",
+ "name": "Mathematics",
+ "runs": {
+  "4": "hand",
+  "5": "a",
+  "8": "b+patch+late"
+ },
+ "lessons": [
+  {
+   "level": 4,
+   "id": "tolerances_and_measurement",
+   "title": "Tolerances and measurement",
+   "body": [
+    "No part can be made to exactly the size on a drawing. Drawings therefore give a target size and an allowed amount above and below it, such as 25.0 mm ± 0.2 mm.",
+    "A part is accepted if its measured size lies inside these limits. Workers find the upper and lower limits by adding and subtracting the allowed amount."
+   ],
+   "example": {
+    "q": "A shaft must be 25.0 mm ± 0.2 mm. It measures 25.3 mm. Is it accepted?",
+    "steps": [
+     "Limits: 25.0 − 0.2 = 24.8 mm and 25.0 + 0.2 = 25.2 mm.",
+     "25.3 mm is above the upper limit of 25.2 mm."
+    ],
+    "a": "No, it is rejected."
+   },
+   "facts": [
+    "The allowed amount a size may differ from its target is the [[tolerance]].",
+    "The largest size that is still accepted is the [[upper limit]]."
+   ],
+   "glossary": [
+    {
+     "term": "target size",
+     "definition": "The size a part is meant to be."
+    },
+    {
+     "term": "lower limit",
+     "definition": "The smallest size that is still accepted."
+    },
+    {
+     "term": "vernier calliper",
+     "definition": "A measuring tool for small lengths, read to a fraction of a millimetre."
+    }
+   ],
+   "activity": "Measure five similar objects, such as coins, and work out the smallest tolerance that would accept all of them.",
+   "mcq": {
+    "q": "A part is drawn as 40.0 mm ± 0.5 mm. What is its upper limit?",
+    "correct": "40.5 mm",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "39.5 mm",
+      "why": "39.5 mm is the lower limit: 40.0 − 0.5."
+     },
+     {
+      "option": "40.0 mm",
+      "why": "40.0 mm is the target size, not a limit."
+     },
+     {
+      "option": "41.0 mm",
+      "why": "41.0 mm adds 1.0 mm, twice the tolerance."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "tool",
+      "label": "Measure"
+     },
+     {
+      "icon": "scale",
+      "label": "Compare"
+     },
+     {
+      "icon": "check",
+      "label": "Accept"
+     }
+    ],
+    "caption": "checking a part against its tolerance"
+   },
+   "easy": "Tolerance is how far a size may be from its target.",
+   "deep": "Tight tolerances cost more to make and check, so designers set them only as tight as the job needs.",
+   "objectives": [
+    "Find the upper and lower limits from a tolerance.",
+    "Decide whether a measured part is accepted."
+   ],
+   "mistake": {
+    "mistake": "Some people think a part must match the drawing size exactly to be used.",
+    "fix": "A part is accepted anywhere inside its tolerance limits."
+   },
+   "summary": "Tolerance sets the upper and lower limits a part must fall between."
+  },
+  {
+   "level": 5,
+   "id": "linear_interpolation",
+   "title": "Linear interpolation",
+   "body": [
+    "Technicians often read values from tables, such as property data at different temperatures. When the value you need lies between two rows, you can estimate it by linear interpolation.",
+    "The method assumes a straight line between the two known points. If the known points are (x1, y1) and (x2, y2), then y = y1 + (x − x1) × (y2 − y1) ÷ (x2 − x1)."
+   ],
+   "example": {
+    "q": "A table gives 10 at 20 °C and 16 at 30 °C. Estimate the value at 24 °C.",
+    "steps": [
+     "Fraction of the gap: (24 − 20) ÷ (30 − 20) = 0.4.",
+     "Value: 10 + 0.4 × (16 − 10) = 10 + 2.4 = 12.4."
+    ],
+    "a": "12.4"
+   },
+   "facts": [
+    "Estimating a value between two known data points is called [[interpolation]].",
+    "Estimating a value outside the range of known data is called [[extrapolation]]."
+   ],
+   "glossary": [
+    {
+     "term": "data point",
+     "definition": "One pair of known values, such as a temperature and a reading."
+    },
+    {
+     "term": "linear",
+     "definition": "Following a straight line."
+    },
+    {
+     "term": "table",
+     "definition": "Values set out in rows and columns."
+    }
+   ],
+   "activity": "Write down the time and the outdoor temperature at two times of day, then estimate the temperature halfway between them and check it later.",
+   "mcq": {
+    "q": "What is estimating a value between two known data points called?",
+    "correct": "interpolation",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "extrapolation",
+      "why": "Extrapolation estimates values outside the range of the known data."
+     },
+     {
+      "option": "rounding",
+      "why": "Rounding shortens a number to fewer digits; it does not estimate new values."
+     },
+     {
+      "option": "averaging",
+      "why": "Averaging finds a central value of a set, not a value at a chosen point."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Two points"
+     },
+     {
+      "icon": "scale",
+      "label": "Find fraction"
+     },
+     {
+      "icon": "check",
+      "label": "Estimate"
+     }
+    ],
+    "caption": "steps of linear interpolation between two points"
+   },
+   "easy": "If you know two values, you can guess a value in between by drawing a straight line.",
+   "deep": "The error of linear interpolation depends on the curvature of the true function; when the data curve strongly, closer points or higher-order methods give better estimates.",
+   "objectives": [
+    "Apply the linear interpolation formula.",
+    "Explain when interpolation gives a good estimate."
+   ],
+   "mistake": {
+    "mistake": "Some people think linear interpolation always gives the exact value.",
+    "fix": "It gives an approximation that is good only when the data change nearly in a straight line between the points."
+   },
+   "summary": "Linear interpolation estimates a value between two known points by assuming a straight line joins them."
+  },
+  {
+   "level": 8,
+   "id": "research_mathematics",
+   "title": "Research mathematics",
+   "body": [
+    "Research mathematics creates new knowledge by stating precise conjectures and proving them from axioms and earlier theorems. A proof is a complete logical argument that covers every case. Checking many examples gives evidence, but it is not a proof.",
+    "A famous open problem is Goldbach's conjecture: every even integer greater than 2 is the sum of two primes. Computers have checked it for very large numbers, but no general proof is known at the time of writing. New results are shared as preprints and in peer-reviewed journals, where experts check each step."
+   ],
+   "example": {
+    "q": "Check Goldbach's conjecture for the even number 28.",
+    "steps": [
+     "List the primes below 28: 2, 3, 5, 7, 11, 13, 17, 19, 23.",
+     "Test pairs: 5 + 23 = 28 and 11 + 17 = 28."
+    ],
+    "a": "28 = 5 + 23 = 11 + 17. This is a check of one case, not a proof."
+   },
+   "facts": [
+    "A mathematical statement that is believed to be true but has not yet been proved is called a [[conjecture]].",
+    "A proved result that is used mainly as a step towards a larger theorem is called a [[lemma]]."
+   ],
+   "glossary": [
+    {
+     "term": "proof",
+     "definition": "A complete logical argument showing that a statement is true in every case."
+    },
+    {
+     "term": "axiom",
+     "definition": "A basic statement accepted without proof as a starting point."
+    },
+    {
+     "term": "peer review",
+     "definition": "Checking of new work by independent experts before it is published."
+    }
+   ],
+   "activity": "Take a recent preprint in your area. Map the structure of its main proof (definitions, lemmas, the main theorem), mark which steps cite earlier results, and say which step you would check first, or would try to formalise in a proof assistant.",
+   "mcq": {
+    "q": "What is a mathematical statement called that is believed to be true but has not yet been proved?",
+    "correct": "a conjecture",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a theorem",
+      "why": "A theorem is a statement that has already been proved."
+     },
+     {
+      "option": "an axiom",
+      "why": "An axiom is accepted without proof as a starting point, not something waiting for proof."
+     },
+     {
+      "option": "a corollary",
+      "why": "A corollary is a result that follows directly from a proved theorem."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "bulb",
+      "label": "Conjecture"
+     },
+     {
+      "icon": "tool",
+      "label": "Proof"
+     },
+     {
+      "icon": "check",
+      "label": "Peer review"
+     }
+    ],
+    "caption": "how a new mathematical result is made and checked"
+   },
+   "easy": "Mathematicians guess new rules and then prove them with careful logic. Many examples are not enough.",
+   "deep": "The weak Goldbach conjecture, that every odd integer greater than 5 is a sum of three primes, was proved in work first made public as preprints in 2013, while the even (strong) version remains open.",
+   "objectives": [
+    "Distinguish a conjecture, a lemma and a theorem.",
+    "Explain why checking cases is evidence but not proof."
+   ],
+   "mistake": {
+    "mistake": "Some people think a statement checked for millions of cases has been proved.",
+    "fix": "A counterexample could lie beyond the checked range, so only a general proof settles the question."
+   },
+   "summary": "Research mathematics turns precise conjectures into theorems through complete proofs that experts then check."
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "field": "0613",
+ "name": "Software and applications development and analysis",
+ "runs": {
+  "0": "hand",
+  "4": "a",
+  "5": "a",
+  "6": "b",
+  "7": "b+patch",
+  "8": "a"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "apps_and_screens",
+   "title": "Apps and screen time",
+   "body": [
+    "A tablet can have games and drawing tools. Each one is an app.",
+    "A grown-up helps us choose an app. They say when screen time ends."
+   ],
+   "example": {
+    "q": "Zoe wants to draw on the tablet. What does she open?",
+    "steps": [
+     "A grown-up finds the drawing tool.",
+     "Zoe taps it and starts to draw."
+    ],
+    "a": "A drawing app."
+   },
+   "facts": [
+    "A game or tool on a tablet is called an [[app]].",
+    "The flat glass part we look at is the [[screen]]."
+   ],
+   "glossary": [
+    {
+     "term": "tablet",
+     "definition": "A flat computer you hold in your hands."
+    },
+    {
+     "term": "tap",
+     "definition": "To touch lightly with one finger."
+    },
+    {
+     "term": "game",
+     "definition": "Something we play for fun."
+    }
+   ],
+   "activity": "With a grown-up, choose one app and set a timer for when to stop.",
+   "mcq": {
+    "q": "What is a game or tool on a tablet called?",
+    "correct": "an app",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a book",
+      "why": "A book has paper pages, not tools to tap."
+     },
+     {
+      "option": "a ball",
+      "why": "A ball is a toy we throw."
+     },
+     {
+      "option": "a cup",
+      "why": "A cup holds a drink."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "person",
+      "label": "Ask"
+     },
+     {
+      "icon": "hand",
+      "label": "Tap"
+     },
+     {
+      "icon": "star",
+      "label": "Play"
+     }
+    ],
+    "caption": "choosing an app with a grown-up"
+   },
+   "easy": "An app is a game or tool. A grown-up helps.",
+   "deep": "People write apps as programs; young children use them best with a grown-up and with time limits.",
+   "objectives": [
+    "Say what an app is.",
+    "Stop when screen time ends."
+   ],
+   "mistake": {
+    "mistake": "Some people think it is fine to use a tablet all day.",
+    "fix": "Screen time should be short, with lots of other play too."
+   },
+   "summary": "Apps are games and tools. We use them for a short time."
+  },
+  {
+   "level": 4,
+   "id": "keeping_code_safe_version_control",
+   "title": "Keeping code safe with version control",
+   "body": [
+    "Version control is a system that records every change to a set of files. Each saved change, called a commit, has a message that says what changed and why. If a change breaks something, you can go back to an earlier version.",
+    "At work, never put passwords or secret keys into a repository, because many people may be able to read its history. Make small commits often and keep a backup copy in a separate place. Ask a senior colleague before you change shared code."
+   ],
+   "example": {
+    "q": "A change you made this morning stops the program working. What should you do?",
+    "steps": [
+     "Look at the history to find the last commit that worked.",
+     "Go back to that commit, then test the program again."
+    ],
+    "a": "Return to the last working version and test it."
+   },
+   "facts": [
+    "A system that records changes to files over time is called [[version control]].",
+    "A saved set of changes recorded in a repository is called a [[commit]]."
+   ],
+   "glossary": [
+    {
+     "term": "repository",
+     "definition": "The store that holds the files and their full history of changes."
+    },
+    {
+     "term": "branch",
+     "definition": "A separate line of work that can later be joined back to the main code."
+    },
+    {
+     "term": "backup",
+     "definition": "An extra copy of data kept in another place in case the first is lost."
+    }
+   ],
+   "activity": "Save three versions of a short text file with dates in their names, then write one line for each saying what changed.",
+   "mcq": {
+    "q": "What is a saved set of changes recorded in a repository called?",
+    "correct": "a commit",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "a compiler",
+      "why": "A compiler translates source code into a form the machine can run."
+     },
+     {
+      "option": "a bug",
+      "why": "A bug is a fault in a program, not a saved change."
+     },
+     {
+      "option": "a firewall",
+      "why": "A firewall is a security filter for network traffic."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "tool",
+      "label": "Edit"
+     },
+     {
+      "icon": "check",
+      "label": "Test"
+     },
+     {
+      "icon": "box",
+      "label": "Commit"
+     }
+    ],
+    "caption": "a safe change cycle: edit, test, then commit"
+   },
+   "easy": "Version control keeps every saved change, so you can go back if something breaks.",
+   "deep": "Teams use branches to work in parallel and then merge them; clear commit messages make it easier to find which change caused a fault.",
+   "objectives": [
+    "Describe what a commit records.",
+    "Follow safe habits when saving shared code."
+   ],
+   "mistake": {
+    "mistake": "Some people think a repository on their own computer is the same as a backup.",
+    "fix": "If that computer is lost, the history is lost too, so keep a copy in a separate place."
+   },
+   "summary": "Version control records each change to code so work can be tracked, shared safely and restored."
+  },
+  {
+   "level": 5,
+   "id": "unit_testing_basics",
+   "title": "Unit testing basics",
+   "body": [
+    "A unit test checks one small part of a program, such as a single function, on its own. It gives known inputs and compares the actual output with the expected output. If they differ, the test fails and reports the problem.",
+    "Good tests cover normal values, boundary values and invalid inputs. Running all the tests again after every change, to catch new faults in old features, is called regression testing."
+   ],
+   "example": {
+    "q": "A function max(a, b) should return the larger number. How do you test max(4, 9)?",
+    "steps": [
+     "The expected output is 9.",
+     "If the function returns 9 the test passes; any other value means it fails."
+    ],
+    "a": "Pass only if it returns 9."
+   },
+   "facts": [
+    "A test that checks a single function or component in isolation is called a [[unit test]].",
+    "Re-running existing tests after a change to check that nothing old has broken is called [[regression testing]]."
+   ],
+   "glossary": [
+    {
+     "term": "expected output",
+     "definition": "The result a correct program should give for a given input."
+    },
+    {
+     "term": "boundary value",
+     "definition": "An input at the edge of an allowed range, such as the smallest or largest value."
+    },
+    {
+     "term": "test case",
+     "definition": "One set of inputs together with the result that should come out."
+    }
+   ],
+   "activity": "Choose a simple rule, such as a shop discount, and write five test cases with inputs and expected outputs, including the edge values.",
+   "mcq": {
+    "q": "What is a test that checks a single function in isolation called?",
+    "correct": "a unit test",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "an acceptance test",
+      "why": "An acceptance test checks that the whole system meets the users' needs."
+     },
+     {
+      "option": "a load test",
+      "why": "A load test checks how a system performs under heavy use."
+     },
+     {
+      "option": "a code review",
+      "why": "A code review is people reading code to find problems, not running it."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Input"
+     },
+     {
+      "icon": "gear",
+      "label": "Function"
+     },
+     {
+      "icon": "check",
+      "label": "Compare"
+     }
+    ],
+    "caption": "a unit test feeds an input to a function and compares the result"
+   },
+   "easy": "A unit test checks that one small piece of a program gives the right answer.",
+   "deep": "Automated tests often run on every change; testing edge values finds many faults, because mistakes often happen at the limits of a range.",
+   "objectives": [
+    "Write test cases with expected outputs.",
+    "Explain the purpose of regression testing."
+   ],
+   "mistake": {
+    "mistake": "Some people think that passing tests prove a program has no bugs.",
+    "fix": "Tests can show that bugs are present, but they cannot prove that none exist."
+   },
+   "summary": "Unit tests check small parts of a program against expected results and are re-run after changes."
+  },
+  {
+   "level": 6,
+   "id": "machine_learning",
+   "title": "Machine learning",
+   "body": [
+    "Machine learning is a way to build programs that learn patterns from data instead of following only hand-written rules. A model has adjustable parameters, and training changes them so that the model's outputs match known examples.",
+    "In supervised learning, each training example comes with a label, which is the correct answer. The real aim is to perform well on new data, so part of the data is kept back as a test set and is never used for training."
+   ],
+   "example": {
+    "q": "A trained model labels 100 test examples and 90 of its answers are correct. What is its accuracy?",
+    "steps": [
+     "Accuracy = correct answers ÷ total answers.",
+     "90 ÷ 100 = 0.9, which is 90%."
+    ],
+    "a": "90%"
+   },
+   "facts": [
+    "Training a model on examples labelled with the correct answers is called [[supervised learning|supervised]].",
+    "A model that fits its training data closely but performs poorly on new data is said to be [[overfitting|overfit|overfitted]]."
+   ],
+   "glossary": [
+    {
+     "term": "training set",
+     "definition": "The examples used to fit a model's parameters."
+    },
+    {
+     "term": "test set",
+     "definition": "Held-out examples used only to measure how well a trained model works on new data."
+    },
+    {
+     "term": "label",
+     "definition": "The correct answer attached to an example."
+    }
+   ],
+   "activity": "Write ten short messages and mark each as 'useful' or 'junk'. Make a simple rule from the first seven, then check how many of the last three it gets right.",
+   "mcq": {
+    "q": "What is training a model on examples labelled with the correct answers called?",
+    "correct": "supervised learning",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "unsupervised learning",
+      "why": "Unsupervised learning finds structure in data that has no labels."
+     },
+     {
+      "option": "reinforcement learning",
+      "why": "Reinforcement learning learns by taking actions and receiving rewards, not from labelled examples."
+     },
+     {
+      "option": "compiling",
+      "why": "Compiling translates source code into machine code; it does not learn from data."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Labelled data"
+     },
+     {
+      "icon": "gear",
+      "label": "Train model"
+     },
+     {
+      "icon": "bulb",
+      "label": "Predict"
+     }
+    ],
+    "caption": "a model is trained on labelled data and then makes predictions"
+   },
+   "easy": "A computer looks at many examples with answers. Then it guesses answers for new examples.",
+   "deep": "Training usually minimises a loss function, for example by gradient descent; overfitting can be reduced with more data, simpler models, regularisation and checking on a separate validation set.",
+   "objectives": [
+    "Explain the difference between training data and test data.",
+    "Recognise overfitting from training and test results."
+   ],
+   "mistake": {
+    "mistake": "Some people think a model that scores well on its training data will always work well on new data.",
+    "fix": "Only results on held-out data that the model never saw during training show how well it generalises."
+   },
+   "summary": "Machine learning fits a model's parameters to example data so that it can make good predictions on new data."
+  },
+  {
+   "level": 7,
+   "id": "distributed_systems",
+   "title": "Distributed systems",
+   "body": [
+    "A distributed system is a set of computers that communicate over a network and work together as one service. Data is often copied to several machines, called replicas, so that the service survives when one machine fails.",
+    "Networks can lose or delay messages, and links can break, splitting the machines into groups that cannot talk. The CAP theorem shows that during such a partition the system must choose between giving every request an answer and keeping all replicas consistent."
+   ],
+   "example": {
+    "q": "A store keeps 5 replicas. Each write must reach 3 replicas and each read asks 3 replicas. Must every read see the latest write?",
+    "steps": [
+     "Read and write groups must overlap if R + W > N.",
+     "3 + 3 = 6, which is greater than 5, so they share at least one replica."
+    ],
+    "a": "Yes, every read reaches at least one replica with the latest write."
+   },
+   "facts": [
+    "The CAP theorem states that during a network partition a distributed system must give up either consistency or [[availability]].",
+    "Agreement by a group of networked computers on a single value is called [[consensus]]."
+   ],
+   "glossary": [
+    {
+     "term": "replica",
+     "definition": "A copy of the same data kept on another machine."
+    },
+    {
+     "term": "network partition",
+     "definition": "A break in communication that splits computers into groups that cannot reach each other."
+    },
+    {
+     "term": "quorum",
+     "definition": "The minimum number of machines that must take part for an operation to count."
+    }
+   ],
+   "activity": "Think of a shared list edited by two people who lose their connection. Write down what should happen when both change the same line, and compare two possible rules.",
+   "mcq": {
+    "q": "During a network partition, the CAP theorem says a system must give up consistency or what?",
+    "correct": "availability",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "durability",
+      "why": "Durability is a database property about keeping committed data after a crash; it is not one of the CAP choices."
+     },
+     {
+      "option": "throughput",
+      "why": "Throughput is the amount of work done per unit of time, not a CAP guarantee."
+     },
+     {
+      "option": "encryption",
+      "why": "Encryption keeps data secret and is unrelated to the CAP theorem."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "check",
+      "label": "Consistency"
+     },
+     {
+      "icon": "bolt",
+      "label": "Availability"
+     },
+     {
+      "icon": "shield",
+      "label": "Partition tol."
+     }
+    ],
+    "caption": "the three properties named in the CAP theorem"
+   },
+   "easy": "Many computers share work and copies of data. If the network breaks, they cannot be both always up to date and always answering.",
+   "deep": "Consensus protocols such as Paxos and Raft tolerate f crashed machines when there are at least 2f + 1; the FLP result shows that in a fully asynchronous network no deterministic protocol can guarantee consensus if even one machine may crash.",
+   "objectives": [
+    "State the CAP theorem and the condition under which it applies.",
+    "Use the rule R + W > N to check whether read and write quorums overlap."
+   ],
+   "mistake": {
+    "mistake": "Some people think the CAP theorem means a system always has only two of the three properties.",
+    "fix": "The trade-off between consistency and availability is forced only while a network partition is happening."
+   },
+   "summary": "Distributed systems copy data across networked machines and must trade consistency against availability when the network partitions."
+  },
+  {
+   "level": 8,
+   "id": "rices_theorem_limits_of_analysis",
+   "title": "Rice's theorem and limits of analysis",
+   "body": [
+    "Turing showed in 1936 that no algorithm can decide, for every program and input, whether the program halts. Rice's theorem generalises this: every non-trivial semantic property of programs is undecidable. A property is semantic if it depends only on the function the program computes, and non-trivial if some programs have it and some do not.",
+    "The theorem rules out exact static analysis of such properties for all programs, so practical tools approximate. Sound analyses over-approximate program behaviour and may give false alarms, while other tools under-approximate and may miss real errors."
+   ],
+   "example": {
+    "q": "Is the property 'this program outputs 0 on some input' decidable for all programs?",
+    "steps": [
+     "It depends only on what the program computes, so it is semantic.",
+     "Some programs have it and some do not, so it is non-trivial and Rice's theorem applies."
+    ],
+    "a": "No, it is undecidable."
+   },
+   "facts": [
+    "Turing proved that the [[halting problem]] is undecidable.",
+    "Rice's theorem states that every non-trivial semantic property of programs is [[undecidable]]."
+   ],
+   "glossary": [
+    {
+     "term": "decidable",
+     "definition": "Solvable by an algorithm that always stops and gives the correct yes or no answer."
+    },
+    {
+     "term": "semantic property",
+     "definition": "A property of the function a program computes, not of the text of its code."
+    },
+    {
+     "term": "reduction",
+     "definition": "A transformation showing that solving one problem would allow another problem to be solved."
+    }
+   ],
+   "activity": "List five properties of programs and classify each as syntactic or semantic, then say which ones Rice's theorem covers.",
+   "mcq": {
+    "q": "According to Rice's theorem, every non-trivial semantic property of programs is what?",
+    "correct": "undecidable",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "decidable in polynomial time",
+      "why": "Such properties have no deciding algorithm at all, fast or slow."
+     },
+     {
+      "option": "NP-complete",
+      "why": "NP-complete problems are decidable, so this class does not fit."
+     },
+     {
+      "option": "semi-decidable in every case",
+      "why": "Some such properties, such as never halting, are not even semi-decidable."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "book",
+      "label": "Program"
+     },
+     {
+      "icon": "gear",
+      "label": "Analyser"
+     },
+     {
+      "icon": "cross",
+      "label": "No exact test"
+     }
+    ],
+    "caption": "no algorithm decides every semantic property of programs exactly"
+   },
+   "easy": "No computer program can always tell exactly what every other program will do.",
+   "deep": "The proof reduces the halting problem to the property in question; syntactic properties, such as whether the code contains a loop, are not covered and are often decidable.",
+   "objectives": [
+    "State Rice's theorem and its conditions.",
+    "Explain why program analysis tools must approximate."
+   ],
+   "mistake": {
+    "mistake": "Some people think Rice's theorem makes static analysis useless.",
+    "fix": "It rules out exact analysis for all programs, but approximate, sound or bounded analyses remain useful in practice."
+   },
+   "summary": "Rice's theorem extends the undecidability of the halting problem to every non-trivial semantic property of programs."
+  }
+ ]
+}

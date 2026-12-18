@@ -26,6 +26,7 @@ import unicodedata
 import urllib.request
 
 from .. import AUTHOR
+from . import module_file
 from ..provenance import ROOT, sha256_bytes, write_json
 from .concepts import NUMBERS, SENTENCES, UNITS
 from .wiktionary_extract import NUMBER_WORDS, OUT as WIKT
@@ -188,7 +189,7 @@ def build_language(iso: str, wikt: dict, engine=None) -> dict:
     data["content_sha256"] = sha256_bytes(json.dumps({k: data[k] for k in ("letters", "numbers", "days", "months", "items", "sentences")},
                                                      ensure_ascii=False, sort_keys=True).encode())
     OUT.mkdir(parents=True, exist_ok=True)
-    write_json(OUT / f"{iso}.json", data, pretty=False)
+    write_json(OUT / module_file(iso), data, pretty=False)
     return {"language": iso, "words": len(items), "numbers": len(numbers), "letters": len(letters), "sentences": len(sentences),
             **stats, "seconds": round(time.time() - t0, 1)}
 

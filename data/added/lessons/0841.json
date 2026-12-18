@@ -1,0 +1,688 @@
+{
+ "field": "0841",
+ "name": "Veterinary",
+ "runs": {
+  "0": "a+patch",
+  "1": "b",
+  "2": "b+patch",
+  "3": "b",
+  "5": "b",
+  "6": "b+patch+late",
+  "7": "a",
+  "8": "a+patch"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "animals_visit_the_vet",
+   "title": "Animals visit the vet",
+   "body": [
+    "Animals can get sick or hurt, just like us. A vet is a doctor for animals.",
+    "The vet looks at the animal and listens to its heart. The vet helps the animal feel better."
+   ],
+   "example": {
+    "q": "A dog has a sore paw. Who can help it?",
+    "steps": [
+     "Think about who helps sick animals.",
+     "A vet is a doctor for animals."
+    ],
+    "a": "A vet"
+   },
+   "facts": [
+    "The vet listens to the animal's [[heart]].",
+    "A baby dog is called a [[puppy]]."
+   ],
+   "glossary": [
+    {
+     "term": "vet",
+     "definition": "A doctor who helps sick or hurt animals."
+    },
+    {
+     "term": "pet",
+     "definition": "An animal that lives with a family."
+    },
+    {
+     "term": "sick",
+     "definition": "Not well in the body."
+    }
+   ],
+   "activity": "With a grown-up, play vet with a soft toy animal. Gently check its ears, eyes and paws.",
+   "mcq": {
+    "q": "What does the vet listen to?",
+    "correct": "the animal's heart",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "its toys",
+      "why": "Toys do not tell the vet if the animal is well."
+     },
+     {
+      "option": "the radio",
+      "why": "The radio plays music, not news about the animal."
+     },
+     {
+      "option": "its bed",
+      "why": "A bed makes no sound to listen to."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "heart",
+      "label": "Sick pet"
+     },
+     {
+      "icon": "person",
+      "label": "Vet checks"
+     },
+     {
+      "icon": "smile",
+      "label": "Pet is well"
+     }
+    ],
+    "caption": "a sick pet goes to the vet and gets better"
+   },
+   "easy": "A vet is a doctor for animals. The vet helps sick pets.",
+   "deep": "Vets care for pets, farm animals and wild animals, and they also help stop animal illnesses from spreading.",
+   "objectives": [
+    "Say what a vet does.",
+    "Name a baby animal."
+   ],
+   "mistake": {
+    "mistake": "Some people think only people go to the doctor.",
+    "fix": "Animals have their own doctor, called a vet."
+   },
+   "summary": "A vet is a doctor who helps sick and hurt animals."
+  },
+  {
+   "level": 1,
+   "id": "signs_of_a_healthy_animal",
+   "title": "Signs of a healthy animal",
+   "body": [
+    "We can look at an animal to see if it is well. A healthy animal is lively, eats its food and drinks water. Its eyes are bright and its coat or feathers look clean.",
+    "An ill animal may hide, sleep a lot or stop eating. If an animal seems ill, tell a grown-up. A grown-up can call an animal doctor."
+   ],
+   "example": {
+    "q": "A cat will not eat and hides all day. Is it well?",
+    "steps": [
+     "A healthy cat eats and moves about.",
+     "This cat does not eat and hides."
+    ],
+    "a": "It may be ill. Tell a grown-up."
+   },
+   "facts": [
+    "A healthy animal is usually alert, eats well and has bright [[eyes]].",
+    "An animal that suddenly stops eating or drinking may be [[ill|sick|unwell]]."
+   ],
+   "glossary": [
+    {
+     "term": "healthy",
+     "definition": "Well and strong, not ill."
+    },
+    {
+     "term": "coat",
+     "definition": "The fur or hair on an animal's body."
+    },
+    {
+     "term": "alert",
+     "definition": "Awake and watching what is around."
+    }
+   ],
+   "activity": "With a grown-up, watch a pet or a bird from a safe distance and say three things that show it is well.",
+   "mcq": {
+    "q": "What may be wrong with an animal that suddenly stops eating and drinking?",
+    "correct": "it may be ill",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "it is happy",
+      "why": "A happy, healthy animal usually eats and drinks well."
+     },
+     {
+      "option": "it is growing",
+      "why": "Growing animals need more food, not less."
+     },
+     {
+      "option": "it is playing",
+      "why": "Playing is a sign of a lively, well animal."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "parts",
+    "items": [
+     {
+      "icon": "eye",
+      "label": "Bright eyes"
+     },
+     {
+      "icon": "bowl",
+      "label": "Eats well"
+     },
+     {
+      "icon": "smile",
+      "label": "Lively"
+     }
+    ],
+    "caption": "three signs of a healthy animal"
+   },
+   "easy": "A well animal eats, drinks and plays. An ill animal may hide and not eat.",
+   "deep": "Changes in eating, drinking, movement or behaviour are often the first signs of illness, so people who know an animal well can notice problems early.",
+   "objectives": [
+    "Name three signs of a healthy animal.",
+    "Tell a grown-up when an animal seems ill."
+   ],
+   "mistake": {
+    "mistake": "Some people think an animal that sleeps all day is always just lazy.",
+    "fix": "Sleeping much more than usual can be a sign that an animal is ill."
+   },
+   "summary": "Bright eyes, good eating and lively movement show an animal is healthy."
+  },
+  {
+   "level": 2,
+   "id": "how_vaccines_protect_animals",
+   "title": "How vaccines protect animals",
+   "body": [
+    "Germs such as viruses and bacteria can make animals ill. The immune system is the body's defence against these germs. It learns to recognise a germ and fight it faster the next time.",
+    "A vaccine shows the immune system a weakened, killed or harmless part of a germ. The body then makes antibodies and memory cells without getting the real disease. Many vaccines need booster doses to keep protection strong."
+   ],
+   "example": {
+    "q": "Why does a vaccinated dog usually stay well when it meets a disease germ?",
+    "steps": [
+     "The vaccine trained its immune system earlier.",
+     "The body recognises the germ and fights it quickly."
+    ],
+    "a": "Its immune system already knows the germ."
+   },
+   "facts": [
+    "A [[vaccine]] prepares an animal's body to fight a disease before it is infected.",
+    "A later dose that renews protection from an earlier vaccination is a [[booster]]."
+   ],
+   "glossary": [
+    {
+     "term": "antibody",
+     "definition": "A protein made by the body that sticks to a germ and helps destroy it."
+    },
+    {
+     "term": "immune system",
+     "definition": "The body's defence against germs."
+    },
+    {
+     "term": "germ",
+     "definition": "A tiny living thing, such as a virus or bacterium, that can cause disease."
+    }
+   ],
+   "activity": "Look at a pet's vaccination record with an adult, if there is one, and list which diseases it protects against.",
+   "mcq": {
+    "q": "What prepares an animal's body to fight a disease before it is infected?",
+    "correct": "a vaccine",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a vitamin",
+      "why": "A vitamin is a nutrient needed in small amounts; it does not train the body against one germ."
+     },
+     {
+      "option": "a bandage",
+      "why": "A bandage covers a wound; it does not prepare the immune system."
+     },
+     {
+      "option": "a parasite",
+      "why": "A parasite lives on or in another animal and can cause harm."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "shield",
+      "label": "Vaccine given"
+     },
+     {
+      "icon": "book",
+      "label": "Body learns"
+     },
+     {
+      "icon": "check",
+      "label": "Protected"
+     }
+    ],
+    "caption": "how a vaccine builds protection against a disease"
+   },
+   "easy": "A vaccine teaches the body to fight a germ before the germ comes.",
+   "deep": "Vaccines stimulate memory cells, so a later infection triggers a fast, strong response; when most animals in a group are vaccinated, disease also spreads less.",
+   "objectives": [
+    "Explain how a vaccine works.",
+    "Name the body system that fights germs."
+   ],
+   "mistake": {
+    "mistake": "Some people think one vaccination protects an animal for its whole life.",
+    "fix": "Many vaccines need booster doses, as advised by a vet."
+   },
+   "summary": "Vaccines train the immune system to recognise and fight a germ before real infection."
+  },
+  {
+   "level": 3,
+   "id": "zoonoses_diseases_shared_with_people",
+   "title": "Zoonoses: diseases shared with people",
+   "body": [
+    "A zoonosis is a disease that can pass between animals and humans. The pathogen may be a virus, bacterium, parasite or fungus. It can spread by bites, scratches, contaminated food or water, direct contact, or vectors such as mosquitoes and ticks.",
+    "Rabies is a well-known zoonosis that attacks the nervous system and is almost always fatal once signs appear. Vaccinating dogs, washing hands after touching animals and cooking meat thoroughly all reduce risk. Anyone bitten by an animal should wash the wound and get medical help quickly."
+   ],
+   "example": {
+    "q": "A person is bitten by a stray dog where rabies occurs. What should they do first?",
+    "steps": [
+     "Wash the wound well with soap and running water for about 15 minutes.",
+     "Go to a health worker at once for advice on treatment."
+    ],
+    "a": "Wash the wound, then seek medical care quickly."
+   },
+   "facts": [
+    "A disease that can pass between animals and humans is called a [[zoonosis|zoonotic disease]].",
+    "Rabies is usually spread to people through the [[bite]] of an infected animal."
+   ],
+   "glossary": [
+    {
+     "term": "pathogen",
+     "definition": "A living agent, such as a virus or bacterium, that causes disease."
+    },
+    {
+     "term": "vector",
+     "definition": "A living carrier, such as a tick or mosquito, that spreads a pathogen."
+    },
+    {
+     "term": "hygiene",
+     "definition": "Practices such as washing that keep people and places clean and reduce disease."
+    }
+   ],
+   "activity": "Make a short checklist of hygiene steps for after touching animals, such as washing hands with soap, and put it near a sink.",
+   "mcq": {
+    "q": "What is a disease that can pass between animals and humans called?",
+    "correct": "a zoonosis",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "an allergy",
+      "why": "An allergy is an over-reaction of the immune system, not an infection shared with animals."
+     },
+     {
+      "option": "a deficiency",
+      "why": "A deficiency disease is caused by lack of a nutrient."
+     },
+     {
+      "option": "a mutation",
+      "why": "A mutation is a change in genetic material."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "fish",
+      "label": "Animal host"
+     },
+     {
+      "icon": "bolt",
+      "label": "Spread route"
+     },
+     {
+      "icon": "person",
+      "label": "Human"
+     }
+    ],
+    "caption": "a zoonotic pathogen moving from an animal to a person"
+   },
+   "easy": "Some animal diseases can also make people ill. Clean hands and vaccinated pets help.",
+   "deep": "Many emerging human infections come from animals, which is why human, animal and environmental health are often studied together.",
+   "objectives": [
+    "Define a zoonosis.",
+    "Describe three ways to reduce the risk of zoonoses."
+   ],
+   "mistake": {
+    "mistake": "Some people think only wild animals can spread diseases to people.",
+    "fix": "Pets and farm animals can also carry zoonotic pathogens."
+   },
+   "summary": "Zoonoses are diseases shared between animals and humans, and hygiene and vaccination reduce their spread."
+  },
+  {
+   "level": 5,
+   "id": "animal_first_aid",
+   "title": "Animal first aid",
+   "body": [
+    "First aid is the immediate care given to an injured animal before a vet takes over. The standard order is: keep yourself and others safe, check breathing and bleeding, then call a vet. An animal in pain may bite or kick, even if it is usually calm.",
+    "Bleeding is controlled by firm direct pressure with a clean pad. A tape muzzle or commercial muzzle can make handling a dog safer, but never muzzle an animal that is vomiting or struggling to breathe. Keep the animal warm and quiet, and do not give human medicines unless a vet tells you to."
+   ],
+   "example": {
+    "q": "A dog has a cut paw that is bleeding steadily. What are the first two actions?",
+    "steps": [
+     "Approach calmly and restrain safely, with a muzzle if breathing is normal.",
+     "Press a clean pad firmly on the wound and call a vet."
+    ],
+    "a": "Make handling safe, apply direct pressure and call a vet."
+   },
+   "facts": [
+    "Bleeding from a wound is first controlled by applying firm direct [[pressure]].",
+    "A device placed over a dog's mouth to prevent biting during handling is a [[muzzle]]."
+   ],
+   "glossary": [
+    {
+     "term": "restraint",
+     "definition": "Holding or controlling an animal so it can be handled safely."
+    },
+    {
+     "term": "shock",
+     "definition": "A dangerous state in which blood flow to the organs is too low."
+    },
+    {
+     "term": "triage",
+     "definition": "Sorting casualties by how urgently they need care."
+    }
+   ],
+   "activity": "At home or work, write the phone number of the nearest vet and list the items in a simple first aid kit, such as clean pads and bandages.",
+   "mcq": {
+    "q": "What is the first way to control bleeding from a wound?",
+    "correct": "firm direct pressure",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "washing with hot water",
+      "why": "Hot water can increase bleeding and does not stop it."
+     },
+     {
+      "option": "giving pain tablets",
+      "why": "Human medicines can poison animals and do not stop bleeding."
+     },
+     {
+      "option": "leaving the wound open",
+      "why": "An open, bleeding wound keeps losing blood and risks infection."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "shield",
+      "label": "Stay safe"
+     },
+     {
+      "icon": "hand",
+      "label": "Apply pressure"
+     },
+     {
+      "icon": "chat",
+      "label": "Call the vet"
+     }
+    ],
+    "caption": "the basic order of animal first aid"
+   },
+   "easy": "Keep safe, stop the bleeding with pressure and call the vet.",
+   "deep": "Signs of shock include pale gums, a fast weak pulse and cold legs or ears; these animals need urgent veterinary care, kept warm and with minimal handling.",
+   "objectives": [
+    "Apply the standard order of animal first aid.",
+    "Control bleeding safely with direct pressure."
+   ],
+   "mistake": {
+    "mistake": "Some people think a gentle pet will never bite when it is hurt.",
+    "fix": "Pain and fear can make any animal bite, so handle injured animals with care."
+   },
+   "summary": "Animal first aid means making the scene safe, controlling bleeding and getting a vet quickly."
+  },
+  {
+   "level": 6,
+   "id": "veterinary_anatomy_ruminant_stomach",
+   "title": "Veterinary anatomy: the ruminant stomach",
+   "body": [
+    "Comparative anatomy is central to veterinary science because species differ greatly in structure. Ruminants such as cattle, sheep and goats have a stomach with four compartments: rumen, reticulum, omasum and abomasum. The first three are the forestomachs, which have no digestive glands.",
+    "In the rumen and reticulum, microbes ferment plant fibre and produce volatile fatty acids that the animal absorbs for energy. The omasum absorbs water, and the abomasum is the glandular true stomach, comparable to the simple stomach of a dog or human. In the young suckling calf, the oesophageal groove carries milk directly towards the abomasum."
+   ],
+   "example": {
+    "q": "In what order does swallowed feed pass through a cow's stomach compartments?",
+    "steps": [
+     "Feed enters the rumen and reticulum for fermentation.",
+     "It then passes to the omasum and finally the abomasum."
+    ],
+    "a": "Rumen, reticulum, omasum, abomasum"
+   },
+   "facts": [
+    "Bringing up, rechewing and reswallowing feed is called [[rumination]].",
+    "The glandular true stomach of a ruminant is the [[abomasum]]."
+   ],
+   "glossary": [
+    {
+     "term": "forestomach",
+     "definition": "One of the non-glandular compartments before the true stomach in ruminants."
+    },
+    {
+     "term": "rumen",
+     "definition": "The largest compartment of the adult ruminant stomach."
+    },
+    {
+     "term": "fermentation",
+     "definition": "Breakdown of food by microbes without oxygen."
+    }
+   ],
+   "activity": "Watch a cow, sheep or goat at rest, or a video of one, and count how many chews it makes on one mouthful of cud.",
+   "mcq": {
+    "q": "Which compartment of a ruminant stomach is the glandular true stomach?",
+    "correct": "abomasum",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "rumen",
+      "why": "The rumen is the large fermentation chamber and has no digestive glands."
+     },
+     {
+      "option": "omasum",
+      "why": "The omasum is a forestomach that mainly absorbs water."
+     },
+     {
+      "option": "caecum",
+      "why": "The caecum is part of the large intestine, not the stomach."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "leaf",
+      "label": "Rumen"
+     },
+     {
+      "icon": "box",
+      "label": "Omasum"
+     },
+     {
+      "icon": "drop",
+      "label": "Abomasum"
+     }
+    ],
+    "caption": "main path of feed through the rumen (with the reticulum), omasum and abomasum"
+   },
+   "easy": "A cow's stomach has four parts. Microbes break down grass first, then the true stomach digests it.",
+   "deep": "Volatile fatty acids from rumen fermentation supply most of a ruminant's energy, and microbial protein digested further along the gut is a major protein source.",
+   "objectives": [
+    "Name the four compartments of the ruminant stomach in order.",
+    "Describe the main function of each compartment."
+   ],
+   "mistake": {
+    "mistake": "Some people think the forestomachs digest feed with their own enzymes.",
+    "fix": "The forestomachs have no digestive glands; microbes ferment the feed there, and the animal's own enzymes act in the abomasum."
+   },
+   "summary": "The ruminant stomach has three fermenting or absorbing forestomachs and one glandular true stomach, the abomasum."
+  },
+  {
+   "level": 7,
+   "id": "drug_residues_and_withdrawal",
+   "title": "Drug residues and withdrawal periods",
+   "body": [
+    "When a food-producing animal is treated with a medicine, traces called residues can remain in meat, milk or eggs. To protect consumers, each product has a withdrawal period set by the regulator after the last dose.",
+    "Withdrawal periods are based on elimination studies and the maximum residue limit for each tissue. They hold only for the approved species, dose and route; off-label use needs a longer, expert-set period."
+   ],
+   "example": {
+    "q": "A drug follows first-order elimination with a half-life of 6 hours. What fraction of the plasma level remains after 24 hours?",
+    "steps": [
+     "24 hours ÷ 6 hours = 4 half-lives.",
+     "(1/2)^4 = 1/16, which is 6.25 per cent."
+    ],
+    "a": "1/16, about 6.25 per cent"
+   },
+   "facts": [
+    "The time needed for the plasma concentration of a drug to fall by 50 per cent is its [[half-life|elimination half-life]].",
+    "The time that must pass after the last dose before meat or milk from a treated animal may be used for food is the [[withdrawal period|withholding period|withdrawal time]]."
+   ],
+   "glossary": [
+    {
+     "term": "residue",
+     "definition": "A trace of a drug or its breakdown product left in animal tissue or produce."
+    },
+    {
+     "term": "maximum residue limit",
+     "definition": "The highest legally allowed level of a drug trace in a food."
+    },
+    {
+     "term": "first-order kinetics",
+     "definition": "Elimination in which a constant fraction of drug is removed per unit time."
+    }
+   ],
+   "activity": "Read the label of any animal medicine or feed product at work and find where it states the withdrawal period; ask a vet if anything is unclear.",
+   "mcq": {
+    "q": "What is the time after the last dose before meat or milk from a treated animal may be used for food?",
+    "correct": "withdrawal period",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "incubation period",
+      "why": "The incubation period is the time from infection to first signs of disease."
+     },
+     {
+      "option": "dosing interval",
+      "why": "The dosing interval is the time between doses during treatment."
+     },
+     {
+      "option": "shelf life",
+      "why": "Shelf life is how long a product stays usable in storage."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "cross",
+      "label": "Last dose"
+     },
+     {
+      "icon": "chart",
+      "label": "Residues fall"
+     },
+     {
+      "icon": "check",
+      "label": "Food is safe"
+     }
+    ],
+    "caption": "residues fall during the withdrawal period until food is safe"
+   },
+   "easy": "Medicine traces stay in an animal for a while. Farmers must wait before using its milk or meat.",
+   "deep": "Tissue depletion often differs from plasma decline, and injection sites can hold residues longer, which is why periods are set from tissue data, not plasma half-life alone.",
+   "objectives": [
+    "Calculate remaining drug fraction from half-lives.",
+    "Explain the conditions under which a withdrawal period is valid."
+   ],
+   "mistake": {
+    "mistake": "Some people think a drug is gone once the animal looks well.",
+    "fix": "Residues can remain after recovery, so the full withdrawal period must pass."
+   },
+   "summary": "Withdrawal periods, based on elimination data and residue limits, keep drug residues out of food from treated animals."
+  },
+  {
+   "level": 8,
+   "id": "reproduction_number_animal_epidemics",
+   "title": "Reproduction number in animal epidemics",
+   "body": [
+    "The basic reproduction number, R0, is the average number of secondary cases caused by one infectious individual in a fully susceptible population. In simple compartmental models with homogeneous mixing, an infection can invade only if R0 exceeds 1.",
+    "In the same models, a fraction 1 − 1/R0 of the population must be immune to prevent sustained spread. Real herds have contact structure, imperfect vaccines and changing populations, so estimating R0 and its limits from field data is an active research area."
+   ],
+   "example": {
+    "q": "For an infection in a herd with R0 = 4, homogeneous mixing and a fully effective vaccine, what vaccination coverage prevents sustained spread?",
+    "steps": [
+     "Critical coverage = 1 − 1/R0.",
+     "1 − 1/4 = 0.75."
+    ],
+    "a": "75 per cent"
+   },
+   "facts": [
+    "The average number of secondary cases caused by one infectious individual in a fully susceptible population is the [[basic reproduction number|R0|R nought]].",
+    "In simple models with homogeneous mixing, an infection can invade a population only if R0 is greater than [[1|one]]."
+   ],
+   "glossary": [
+    {
+     "term": "herd immunity",
+     "definition": "Indirect protection of susceptible animals when enough of the population is immune."
+    },
+    {
+     "term": "susceptible",
+     "definition": "Able to become infected because of no immunity."
+    },
+    {
+     "term": "compartmental model",
+     "definition": "A model that divides a population into groups such as susceptible, infectious and recovered."
+    }
+   ],
+   "activity": "Using pen and paper, compute critical coverage for R0 values of 2, 5 and 10, and note how it rises as R0 grows.",
+   "mcq": {
+    "q": "What is the average number of secondary cases from one infectious individual in a fully susceptible population called?",
+    "correct": "basic reproduction number",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "case fatality rate",
+      "why": "The case fatality rate is the share of cases that die."
+     },
+     {
+      "option": "incidence rate",
+      "why": "The incidence rate counts new cases per population per time."
+     },
+     {
+      "option": "prevalence",
+      "why": "Prevalence is the share of a population infected at one time."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "person",
+      "label": "One case"
+     },
+     {
+      "icon": "bolt",
+      "label": "Transmission"
+     },
+     {
+      "icon": "chart",
+      "label": "R0 new cases"
+     }
+    ],
+    "caption": "one infectious animal causes R0 new cases on average"
+   },
+   "easy": "R0 tells how many animals one sick animal infects. If it is above 1, the disease can spread.",
+   "deep": "Heterogeneous contact networks, between-farm transmission and vaccine efficacy below 100 per cent change the threshold, so researchers use network models and next-generation matrices to estimate it.",
+   "objectives": [
+    "Define R0 and its invasion threshold.",
+    "Calculate critical vaccination coverage and state its assumptions."
+   ],
+   "mistake": {
+    "mistake": "Some people think R0 is a fixed property of a pathogen alone.",
+    "fix": "R0 depends on the pathogen, the host population and contact patterns, so it varies between settings."
+   },
+   "summary": "R0 sets whether an animal infection can spread and, under simple assumptions, the immunity needed to stop it."
+  }
+ ]
+}

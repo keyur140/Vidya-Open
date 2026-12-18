@@ -37,6 +37,21 @@ def audits():
     return out
 
 
+def added_audits():
+    """Blind audits of the added English lessons, from their grade files (runs/added/audits/<name>/grade_*.json)."""
+    out = []
+    for d in sorted(glob.glob('runs/added/audits/*/')):
+        c = collections.Counter(); boxes = []
+        for f in sorted(glob.glob(d + 'grade_*.json')):
+            for l in J(f)['lessons']:
+                c[l['verdict']] += 1
+                if l['verdict'] == 'serious': boxes.append(l['box'])
+        name = os.path.basename(d.rstrip('/'))
+        out.append({'name': 'sweep of the 319 lessons not sampled before' if name == 'sweep' else 'seed ' + name[4:],
+                    'n': sum(c.values()), 'pass': c['pass'], 'minor': c['minor'], 'serious': c['serious'], 'boxes': boxes})
+    return out
+
+
 def last_pass(iso):
     ms = sorted(glob.glob(f'runs/translate/manifests/{iso}-pass*.json'), key=lambda p: int(re.search(r'pass(\d+)', p).group(1)))
     for p in reversed(ms):
@@ -96,6 +111,23 @@ def main():
         w(f"| {LANG.get(a['language'], a['language'])} | {a['seed']} | {a['part']} | {a['n']:,} | {a['ok']:,} | {a['minor']:,} | {a['serious']} | {'PASS' if a['pass'] else '**FAIL**'} |")
     tot = len(A); fl = sum(not a['pass'] for a in A)
     w(f'\nIn all: {tot} audits, {tot - fl} passed, **{fl} failed**; {sum(a["n"] for a in A):,} items graded.\n')
+    # blind audits of the English lessons added after the registration (reported apart from the registered studies)
+    AD = added_audits()
+    if AD:
+        w('## Blind audits of the added English lessons (after registration)\n')
+        w('613 starter lessons were added on 18 December 2026 so that every field and level has a lesson (decision D65). '
+          'Each audit: an AI grader (Claude subagent) reads the rendered lessons with a fixed rubric and no knowledge of which were '
+          'changed. "Serious" means a wrong fact, a broken exercise, an unsafe line or text unfit for the level. One serious finding '
+          'fails the audit. A failed audit is kept; the findings are fixed and a new sample with a new seed is graded. '
+          'Files: `runs/added/audits/` (rubric, sample and grades of each).\n')
+        w('| Audit | Lessons graded | No finding | Minor | Serious | Result | Lessons with a serious finding |')
+        w('|---|---|---|---|---|---|---|')
+        for a in AD:
+            w(f"| {a['name']} | {a['n']} | {a['pass']} | {a['minor']} | {a['serious']} | {'PASS' if not a['serious'] else '**FAIL**'} | {', '.join(a['boxes']) or 'none'} |")
+        fl = sum(bool(a['serious']) for a in AD)
+        w(f'\nIn all: {len(AD)} gradings, {len(AD) - fl} passed, **{fl} failed**; every one of the 613 lessons was graded at least once. '
+          'Grading is by AI, not by subject experts.\n')
+        json.dump(AD, open('runs/benchmarks/added_audits.json', 'w'), indent=1)
     # other benchmarks
     w('## Other benchmarks\n')
     w('| Benchmark | Result | Date | File |')

@@ -304,11 +304,12 @@ def test_every_iso_language_has_a_course_module():
 def test_no_machine_made_words_outside_the_full_courses():
     """Tiers 2-4 use only human-written (Wiktionary) or standards (CLDR) data; tier-4 modules without words ship no file."""
     import json
+    from vidya.langcourse import module_file
     from vidya.provenance import ROOT
     base = ROOT / "app" / "data" / "langcourse"
     allm = json.loads((base / "modules.json").read_text(encoding="utf-8"))
     for x in allm:
-        f = base / f"{x['code']}.json"
+        f = base / module_file(x['code'])
         if x["tier"] == 4 and not x["words"]:
             assert not f.exists(), x["code"]
         if x["tier"] > 1 and f.exists():
@@ -432,3 +433,29 @@ def test_latin_script_languages_are_never_offered_other_digits():
     for code in ("eng", "fra", "swh", "hau", "ind", "jav", "aaa"):
         assert "opt" not in (d.get(code) or {}), code
     assert d["mwr"] == {"opt": ["deva"]} and d["guj"]["nu"] == "gujr"
+
+
+def test_no_file_has_a_name_windows_reserves():
+    """con, prn, aux, nul, com0-9, lpt0-9 (with any extension) cannot be created on Windows, so the repository
+    could not be checked out there (ISSUES row 30). Language modules with such codes are stored as <code>_.json."""
+    import re
+    from vidya.langcourse import module_file
+    from vidya.provenance import ROOT
+    bad = re.compile(r"^(con|prn|aux|nul|com[0-9]|lpt[0-9])(\..*)?$", re.I)
+    skip = {".git", "_cache", "__pycache__", ".pytest_cache", "node_modules"}
+    found = []
+    stack = [ROOT]
+    while stack:
+        d = stack.pop()
+        for p in d.iterdir():
+            if p.name in skip:
+                continue
+            if bad.match(p.name):
+                found.append(str(p.relative_to(ROOT)))
+            if p.is_dir() and not p.is_symlink():
+                stack.append(p)
+    assert not found, found
+    assert module_file("con") == "con_.json" and module_file("AUX") == "AUX_.json" and module_file("eng") == "eng.json"
+    base = ROOT / "app" / "data" / "langcourse"
+    for code in ("aux", "con", "prn"):
+        assert (base / module_file(code)).exists() and not (base / f"{code}.json").exists(), code

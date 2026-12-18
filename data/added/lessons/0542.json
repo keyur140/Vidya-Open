@@ -1,0 +1,348 @@
+{
+ "field": "0542",
+ "name": "Statistics",
+ "runs": {
+  "0": "a+patch",
+  "4": "a",
+  "5": "a",
+  "8": "a"
+ },
+ "lessons": [
+  {
+   "level": 0,
+   "id": "sorting_and_counting",
+   "title": "Sorting and counting",
+   "body": [
+    "We can put things that are alike together. This is called sorting. We can sort toys by colour or by size.",
+    "Then we can count each group. One, two, three! Now we know which group has more."
+   ],
+   "example": {
+    "q": "There are 2 red blocks and 3 blue blocks. Which group has more?",
+    "steps": [
+     "Count the red blocks: one, two.",
+     "Count the blue blocks: one, two, three."
+    ],
+    "a": "The blue group has more, because 3 is more than 2."
+   },
+   "facts": [
+    "Putting things that are alike into groups is called [[sorting]].",
+    "When one group has a bigger number, it has [[more]]."
+   ],
+   "glossary": [
+    {
+     "term": "group",
+     "definition": "Some things that are put together."
+    },
+    {
+     "term": "count",
+     "definition": "To say numbers in order to find how many."
+    },
+    {
+     "term": "colour",
+     "definition": "Red, blue and yellow are kinds of this."
+    }
+   ],
+   "activity": "With a grown-up, sort some spoons and cups into two piles. Count each pile together.",
+   "mcq": {
+    "q": "What do we call putting things that are alike into groups?",
+    "correct": "sorting",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "cooking",
+      "why": "Cooking is making food hot to eat it."
+     },
+     {
+      "option": "singing",
+      "why": "Singing is making music with your voice."
+     },
+     {
+      "option": "sleeping",
+      "why": "Sleeping is resting with your eyes closed."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Mixed toys"
+     },
+     {
+      "icon": "hand",
+      "label": "Sort"
+     },
+     {
+      "icon": "check",
+      "label": "Count"
+     }
+    ],
+    "caption": "mixed toys are sorted into groups and then counted"
+   },
+   "easy": "Put alike things together. Then count them.",
+   "deep": "Sorting and counting are the first steps of handling data, because they turn a mixed pile into numbers we can compare.",
+   "objectives": [
+    "Sort objects by colour or size.",
+    "Count a group and say which group has more."
+   ],
+   "mistake": {
+    "mistake": "Some people think the group with bigger things always has more things.",
+    "fix": "We must count the things to know which group has more."
+   },
+   "summary": "We sort alike things into groups and count them to see which group has more."
+  },
+  {
+   "level": 4,
+   "id": "sampling_for_quality_checks",
+   "title": "Sampling for quality checks",
+   "body": [
+    "In many workplaces it takes too long to check every item in a batch. Instead, workers check a sample, which is a small part of the batch. The result helps decide if the whole batch is good.",
+    "The sample must be chosen fairly, so every item has an equal chance of being picked. If you only check items from the top of a box, you may miss problems lower down. A quality check never replaces safety rules, so always follow your workplace procedures and ask a supervisor when unsure."
+   ],
+   "example": {
+    "q": "A worker checks 200 bolts from a batch and finds 4 faulty ones. What percentage of the sample is faulty?",
+    "steps": [
+     "Divide faulty by checked: 4 ÷ 200 = 0.02.",
+     "Multiply by 100: 0.02 × 100 = 2."
+    ],
+    "a": "2% of the sample is faulty."
+   },
+   "facts": [
+    "Checking a small part of a batch instead of every item is called [[sampling]].",
+    "A selection in which every item has an equal chance of being chosen is called a [[random sample]]."
+   ],
+   "glossary": [
+    {
+     "term": "batch",
+     "definition": "A group of items made at the same time in the same way."
+    },
+    {
+     "term": "defect",
+     "definition": "A fault that makes an item not meet its standard."
+    },
+    {
+     "term": "inspection",
+     "definition": "Looking at or testing an item to see if it is good enough."
+    }
+   ],
+   "activity": "Take a box of mixed screws, nails or buttons. Shake it, take out 20 without looking, and count how many of each kind you have.",
+   "mcq": {
+    "q": "What is checking a small part of a batch instead of every item called?",
+    "correct": "sampling",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "assembling",
+      "why": "Assembling is putting parts together to build something."
+     },
+     {
+      "option": "packaging",
+      "why": "Packaging is putting finished items into boxes or wrapping."
+     },
+     {
+      "option": "labelling",
+      "why": "Labelling is marking items with names or information."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "box",
+      "label": "Batch"
+     },
+     {
+      "icon": "hand",
+      "label": "Pick sample"
+     },
+     {
+      "icon": "eye",
+      "label": "Inspect"
+     }
+    ],
+    "caption": "a fair sample is taken from a batch and inspected"
+   },
+   "easy": "Check a few items picked fairly to learn about the whole batch.",
+   "deep": "A sample result is only an estimate, so larger random samples usually give a more reliable picture of the whole batch.",
+   "objectives": [
+    "Explain why workplaces use sampling.",
+    "Calculate the percentage of faulty items in a sample."
+   ],
+   "mistake": {
+    "mistake": "Some people think taking the items that are easiest to reach makes a fair sample.",
+    "fix": "A fair sample gives every item in the batch an equal chance of being chosen."
+   },
+   "summary": "Sampling means checking a fairly chosen part of a batch to judge the quality of the whole batch."
+  },
+  {
+   "level": 5,
+   "id": "confidence_intervals_for_a_mean",
+   "title": "Confidence intervals for a mean",
+   "body": [
+    "A sample mean is an estimate of the population mean, but it is rarely exactly right. A confidence interval gives a range of values that is likely to contain the true mean. It is written as the estimate plus or minus a margin of error.",
+    "The margin depends on the standard error, which is the standard deviation divided by the square root of the sample size. For a large sample, a 95% interval is the mean plus or minus 1.96 standard errors. Larger samples give smaller standard errors and narrower intervals."
+   ],
+   "example": {
+    "q": "A sample of 100 parts has mean length 50 mm and standard deviation 10 mm. Find a 95% confidence interval for the mean.",
+    "steps": [
+     "Standard error = 10 ÷ √100 = 10 ÷ 10 = 1 mm.",
+     "Margin = 1.96 × 1 = 1.96, so 50 − 1.96 = 48.04 and 50 + 1.96 = 51.96."
+    ],
+    "a": "48.04 mm to 51.96 mm"
+   },
+   "facts": [
+    "A range of values likely to contain a population parameter is called a [[confidence interval]].",
+    "The spread of the sampling distribution of the mean is measured by the [[standard error]]."
+   ],
+   "glossary": [
+    {
+     "term": "population",
+     "definition": "The whole group that a study wants to learn about."
+    },
+    {
+     "term": "margin of error",
+     "definition": "The amount added to and taken from an estimate to make an interval."
+    },
+    {
+     "term": "sample size",
+     "definition": "The number of observations in a sample."
+    }
+   ],
+   "activity": "Time how long a daily task takes on 10 days. Work out the mean and standard deviation, then the standard error of the mean.",
+   "mcq": {
+    "q": "What is a range of values likely to contain a population parameter called?",
+    "correct": "confidence interval",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "median",
+      "why": "The median is the middle value of ordered data, not a range."
+     },
+     {
+      "option": "outlier",
+      "why": "An outlier is a single value far from the rest of the data."
+     },
+     {
+      "option": "histogram",
+      "why": "A histogram is a chart showing how data are distributed."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chart",
+      "label": "Sample mean"
+     },
+     {
+      "icon": "scale",
+      "label": "Standard error"
+     },
+     {
+      "icon": "check",
+      "label": "Interval"
+     }
+    ],
+    "caption": "from a sample mean and standard error to a confidence interval"
+   },
+   "easy": "A confidence interval is a range where the true average probably lies.",
+   "deep": "For small samples with unknown population standard deviation, the t distribution with n − 1 degrees of freedom replaces 1.96; the 95% means that about 95% of intervals built this way contain the true mean.",
+   "objectives": [
+    "Calculate the standard error of a mean.",
+    "Construct a 95% confidence interval for a large sample."
+   ],
+   "mistake": {
+    "mistake": "Some people think a 95% interval means 95% of the data lie inside it.",
+    "fix": "The interval is about the population mean, not about individual data values."
+   },
+   "summary": "A confidence interval is an estimate plus or minus a margin based on the standard error."
+  },
+  {
+   "level": 8,
+   "id": "maximum_likelihood_estimation",
+   "title": "Maximum likelihood estimation",
+   "body": [
+    "For independent observations x1 to xn with density or mass function f(x; θ), the likelihood is L(θ) = ∏ f(xi; θ), viewed as a function of θ. The maximum likelihood estimator is the value of θ that maximises L, usually found by maximising the log-likelihood. The method is invariant: if θ̂ is the estimator of θ, then g(θ̂) is the estimator of g(θ).",
+    "Under standard regularity conditions, the estimator is consistent and asymptotically normal. Its asymptotic variance is the inverse of the Fisher information, which equals the Cramér–Rao lower bound, so it is asymptotically efficient. These results can fail when the support depends on θ or the parameter lies on the boundary of the parameter space."
+   ],
+   "example": {
+    "q": "In 10 independent Bernoulli trials there are 7 successes. Find the maximum likelihood estimate of p.",
+    "steps": [
+     "Log-likelihood: ℓ(p) = 7 ln p + 3 ln(1 − p).",
+     "Set ℓ′(p) = 7/p − 3/(1 − p) = 0, so 7(1 − p) = 3p, giving p = 7/10."
+    ],
+    "a": "p̂ = 0.7"
+   },
+   "facts": [
+    "The function giving the probability of the observed data in terms of the model parameters is called the [[likelihood|likelihood function]].",
+    "Under regularity conditions, maximum likelihood estimators are asymptotically [[normal|normally distributed|Gaussian]]."
+   ],
+   "glossary": [
+    {
+     "term": "Fisher information",
+     "definition": "The expected value of the squared score, measuring how much the data tell about a parameter."
+    },
+    {
+     "term": "consistency",
+     "definition": "The property that an estimator converges in probability to the true parameter as the sample grows."
+    },
+    {
+     "term": "score",
+     "definition": "The derivative of the log-likelihood with respect to the parameter."
+    }
+   ],
+   "activity": "For the Bernoulli example, compute 7 ln p + 3 ln(1 − p) at p = 0.5, 0.6, 0.7, 0.8 and 0.9 with a calculator, and confirm the largest value is at p = 0.7.",
+   "mcq": {
+    "q": "Under regularity conditions, maximum likelihood estimators are asymptotically what?",
+    "correct": "normal",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "uniform",
+      "why": "A uniform distribution has constant density; it is not the limiting distribution of these estimators."
+     },
+     {
+      "option": "exponential",
+      "why": "The exponential distribution is skewed and lies only on positive values, unlike the limit of a centred estimator."
+     },
+     {
+      "option": "Poisson",
+      "why": "The Poisson distribution is discrete, while the asymptotic distribution here is continuous."
+     }
+    ]
+   },
+   "picture": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "book",
+      "label": "Data"
+     },
+     {
+      "icon": "chart",
+      "label": "Likelihood"
+     },
+     {
+      "icon": "star",
+      "label": "Maximum"
+     }
+    ],
+    "caption": "data define a likelihood whose maximum gives the estimate"
+   },
+   "easy": "Choose the parameter value that makes the data you saw most probable.",
+   "deep": "Asymptotically, √n(θ̂ − θ) converges in distribution to a normal with mean zero and variance equal to the inverse of the Fisher information per observation, which underpins Wald, score and likelihood-ratio tests.",
+   "objectives": [
+    "Derive a maximum likelihood estimator from a log-likelihood.",
+    "State the asymptotic properties of the estimator and their conditions."
+   ],
+   "mistake": {
+    "mistake": "Some people think the likelihood is a probability distribution over the parameter.",
+    "fix": "The likelihood is a function of the parameter for fixed data and need not integrate to one over the parameter."
+   },
+   "summary": "Maximum likelihood estimation chooses the parameter that maximises the likelihood and, under regularity conditions, gives consistent, asymptotically normal and efficient estimators."
+  }
+ ]
+}

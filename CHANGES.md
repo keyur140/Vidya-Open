@@ -258,3 +258,27 @@ Author's go on 17 Dec 2026 to publish on GitHub and OSF. Nothing was public befo
 
 ### In plain words
 This is the first time Vidya Open is put in public. Before that, the papers that still showed old numbers were rewritten from the newest results, the reports were printed again, and the working files of the language checks were added so that anyone can see where each number comes from. The licence is the same as planned; the notes only stop talking about an earlier phase that was never public.
+
+## 18 Dec 2026: a lesson for every field and level (English), curriculum views, the registered fact check
+Work after the registration; the registered zip, the plan and release 0.1.0 are not changed. Everything below is on the work branch
+`added-content-tools` until the English work is finished, then merged once.
+- New packs `packs/plus00-en.json` to `plus10-en.json`: 613 starter lessons, so that all 720 boxes (80 fields, 9 levels) hold an English
+  lesson. Drafted with the Claude API on the author's laptop (about 12.32 US dollars), then read in full and corrected by the AI assistant.
+  How, with every audit result: decision D65 and `BENCHMARKS.md` (six blind gradings failed and were kept; the seventh passed).
+- The 0.1.0 packs are byte-identical (checked by `tests/test_added.py` against `data/added/frozen_packs_0.1.0.json`).
+- New tools in `scripts/added_content/`: `gen_lessons.py`, `assemble.py`, `term_check.py`, `term_plan.py`, `show.py`, `verify_added.py`;
+  builder `vidya/subjects/added.py`; corrections with reasons in `data/added/corrections/`.
+- Curriculum views (plan 6e, exploratory, decision D66): topic maps for USA Common Core (mathematics, English language arts), Singapore
+  (five syllabuses) and India NCERT (four subjects, classes XI and XII) in `data/curricula/`; linking rule in `vidya/curriculum_views.py`;
+  results in `runs/curricula/`. 196 of 364 topics link to a lesson; the others are listed as not covered yet.
+- The registered fact-check run (Study 4 and the sealed claims written by others): deviations written and pushed before any result
+  (decision D64, `deviations.json`); runner `scripts/confirmatory/study4_confirmatory.py`.
+- Windows: three language-course files had names that Windows reserves (`aux`, `con`, `prn`); they are now `aux_.json`, `con_.json`,
+  `prn_.json`, read through `vidya.langcourse.module_file()` and the same rule in `app/js/langcourse.js` (`ISSUES.md` issue 30).
+- `ISSUES.md`: issues 30 to 34 (Windows names; lost source snapshots; sources that can no longer be read; curriculum sources that
+  refuse automated readers; planted facts repeated from development).
+
+### In plain words
+Every subject box now has a short English lesson, checked many times by separate AI graders. The lessons can also be lined up
+against school plans of the USA, Singapore and India. The promised fact test is being run once, and everything that differs from
+the plan was written down first.

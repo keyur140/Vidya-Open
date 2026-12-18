@@ -1319,3 +1319,67 @@ the 546 unseen ones; (4) the fetch date is recorded here and on GitHub, because 
 The test that checks facts against trusted websites is now run once, as promised in the registration. The saved copies of those
 websites from November were lost, so fresh copies are made today with the same code. Every difference from the plan is written
 down before we look at any result.
+
+## Decision D65 (2026-12-18): a starter lesson for every field and level (613 added English lessons)
+**Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
+**Why:** the app's map has 80 ISCED-F fields and 9 levels, 720 boxes. Version 0.1.0 filled 107. The author asked on 18 December 2026
+for every box to hold a lesson, English first, the other languages later.
+**Rule followed:** plan section 6d-5 (D45): content added after the freeze goes through the frozen verifier unchanged, is logged here
+with date and fingerprint, and is reported apart from the confirmatory run. The 0.1.0 packs are not touched (byte-identical; test
+`tests/test_added.py`); the new lessons are in new packs `packs/plus00-en.json` to `packs/plus10-en.json`, one per broad field.
+**How the lessons were made.**
+1. Drafts: Claude Opus 5.5 (`claude-opus-5-5`, Anthropic Message Batches API), one request per field, run on the author's laptop
+   (`scripts/added_content/gen_lessons.py`; two runs, 758 drafts, about 12.32 US dollars). Result files:
+   `results.jsonl` sha256 `eb7a3dd394c9c891…`, `results_b.jsonl` sha256 `b0cdef11e1516a8e…`.
+2. Assembly: `scripts/added_content/assemble.py` (the later run wins per box; shape checks; 613 boxes filled, none empty).
+3. Own review by the AI assistant: every text field of all 613 lessons read in full. No wrong fact was found at that stage; the main
+   defect was repetition between fields. A term rule was fixed: as in 0.1.0, a taught term is the gap answer of one lesson only
+   (recorded exceptions in `data/added/term_exceptions.json`). Corrections are files in `data/added/corrections/` (kinds: replace,
+   patch, drop_alternatives, patch_late; every entry carries its reason). Fingerprint of the corrections: `362bd58f5be78672691ca473af2053ec025464bb8e4991335a37ce88a89c32ab`
+   (sha256 of the lines '<sha256>  <file name>' of data/added/corrections/*.json, sorted by name).
+4. Blind AI audits (rubric, samples and grades in `runs/added/audits/`; table in `BENCHMARKS.md`): seeds 786 to 790 each **failed**
+   (3, 6, 1, 5 and 1 serious findings in samples of 90); a blind sweep of the 319 lessons never sampled found 5 lessons with a serious finding and 63 with minor ones;
+   all findings were fixed and no result was re-graded; seed 791 (the lessons changed after 790 plus a new random draw, 90 in all)
+   **passed** with 0 serious and 14 minor, which were also fixed. After audit 787 every gap alternative (482) was read in its
+   sentence and those that did not fit were removed.
+5. Gates after the last change: shape errors 0; term rule 0 open; no identical sentence or title between lessons; pytest passes.
+**What learners see:** nothing changes in the rule. A lesson is shown to learners only when all its facts are verified by three
+publisher families or a named expert approves it; otherwise it is "held" and visible in reviewer mode. The 3-source check of the
+1,226 new facts is run with the frozen verifier (`scripts/added_content/verify_added.py`); its result is in the addendum below.
+**Limits, stated plainly:** the lessons were drafted and reviewed by AI; no subject expert and no teacher has read them; the audits
+are AI gradings (label 🟡); levels 5 to 8 are short introductions, not courses; school-level boxes outside the core subjects are
+not tied to a national curriculum.
+
+### In plain words
+Every box of the subject map now has one short English lesson. A computer model wrote the drafts, the assistant read all of them
+and repaired what it found, and separate blind checks were repeated until one passed with no serious problem. Learners still see
+a lesson only after its facts are confirmed by three independent publishers or by a named expert.
+
+## Decision D66 (2026-12-18): curriculum views for India, the USA and Singapore (plan 6e, E4; exploratory)
+**Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
+**What:** topic maps in `data/curricula/` (made by `scripts/curricula/*.py`), each with the source document, its SHA-256 and the
+licence note of D37. `vidya/curriculum_views.py` links each topic to lessons by the rule fixed before any result (same broad field,
+level within one, TF-IDF similarity at least 0.30, at most 3 lessons per lesson source). A view adds no facts.
+| Map | Topics | Linked to a lesson | Not covered yet |
+|---|---|---|---|
+| USA Common Core, mathematics (cluster codes) | 147 | 104 | 43 |
+| USA Common Core, English language arts (strand and grade) | 70 | 8 | 62 |
+| Singapore, secondary mathematics | 33 | 27 | 6 |
+| Singapore, primary science | 18 | 15 | 3 |
+| Singapore, lower secondary science | 16 | 12 | 4 |
+| Singapore, lower secondary geography | 4 | 1 | 3 |
+| Singapore, lower secondary history | 4 | 0 | 4 |
+| India NCERT, physics classes XI and XII | 20 | 8 | 12 |
+| India NCERT, chemistry classes XI and XII | 30 | 9 | 21 |
+| India NCERT, biology classes XI and XII | 10 | 5 | 5 |
+| India NCERT, mathematics classes XI and XII | 12 | 7 | 5 |
+**Sources that could not be read (18 December 2026), recorded and not forced:** USA NGSS (nextgenscience.org answers "access denied"
+to automated readers); France Eduscol (its robots.txt allows other readers with a 10-second delay, but its firewall refuses this
+machine); NCERT classes I to X (only offered as two large archive files that the reader could not fetch). These need the official
+files downloaded by a person. Singapore MOE keeps all rights, so only the order of topics is used, in our own words, with no codes.
+**Limits:** descriptions were written by the AI assistant and not reviewed by a teacher; a low link count (for example English
+language arts, 8 of 70) means the app has few lessons there, and the unlinked topics are listed, not hidden (`runs/curricula/`).
+
+### In plain words
+The same lessons can now be lined up against school plans of the USA, Singapore and India. Where a country's topic has no matching
+lesson yet, the list says so. France and the US science standards could not be read by the computer and wait for a person to download them.

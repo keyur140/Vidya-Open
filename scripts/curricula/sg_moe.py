@@ -69,6 +69,38 @@ P6|1|0533|Forms of energy and energy conversion
 """
 
 
+LOWER_SEC_SCIENCE = """
+Sec 1-2|2|0511|How scientists work: asking questions, testing fairly, using evidence, and science in society
+Sec 1-2|2|0531|Telling materials apart by physical properties such as density, strength and how well they conduct
+Sec 1-2|2|0531|Elements, compounds and mixtures; solutions and suspensions
+Sec 1-2|2|0531|Separating mixtures: filtering, evaporating, distilling and chromatography
+Sec 1-2|2|0533|Light as rays: reflection, refraction and the colours in white light
+Sec 1-2|2|0511|Cells as the basic unit of life: parts of plant and animal cells and what they do
+Sec 1-2|2|0531|The particle model of matter: solids, liquids, gases and changes of state
+Sec 1-2|2|0531|Atoms and molecules: protons, neutrons, electrons and simple chemical formulas
+Sec 1-2|2|0533|Forces, pressure, work and the transfer of energy
+Sec 1-2|2|0533|Heat: conduction, convection, radiation, and expansion and contraction
+Sec 1-2|2|0531|Chemical changes: combustion, oxidation, acids and alkalis, word equations
+Sec 1-2|2|0521|Ecosystems: food chains and webs, energy flow, and how living things depend on each other and their surroundings
+Sec 1-2|2|0713|Electrical systems: current, voltage, resistance, series and parallel circuits, and using electricity safely
+Sec 1-2|2|0511|The human digestive system: organs, enzymes and how food is broken down and absorbed
+Sec 1-2|2|0511|Transport in living things: diffusion and osmosis, the blood system, and water and food transport in plants
+Sec 1-2|2|0511|Human reproduction: the reproductive systems, puberty, fertilisation, and preventing infections
+"""
+GEOGRAPHY = """
+Sec 1|2|0532|Water as a resource: where it is found, the water cycle, shortage and pollution, and managing supply
+Sec 1|2|0521|Tropical rainforests and mangroves: where they grow, how they are used, their loss, and protecting them
+Sec 2|2|0731|Housing in cities: shortage, informal settlements, and building homes that last
+Sec 2|2|1041|Transport systems in cities: types, congestion, and planning movement that harms the environment less
+"""
+HISTORY = """
+Sec 1|2|0222|Singapore before 1819: an early trading port and its links with the region and the wider world
+Sec 1|2|0222|Singapore as a port city under British rule, 1819 to 1942: trade, migrants and daily life
+Sec 2|2|0222|The Japanese occupation and the road to independence, 1942 to 1965
+Sec 2|2|0222|The first years as an independent state, 1965 to the late 1970s: defence, jobs and housing
+"""
+
+
 def rows(block: str) -> list[dict]:
     out = []
     for n, line in enumerate(block.strip().splitlines(), 1):
@@ -87,7 +119,16 @@ def main() -> None:
                                        "38a5069a9b33b28a4a1bfcb1552e7f811e3609d7a15cb31975ecb1eaa80bc13f"),
             "sg_moe_primary_science": ("Singapore: Primary Science, Primary 3 to 6 (2023 syllabus)", SCIENCE,
                                        "https://www.moe.gov.sg/media/files/primary/syllabus/ba3562d3-5b31-4459-8693-45cde7b97273.pdf",
-                                       "0556023ceb55fe80de75ae044011b8c77ea7ea494a1873d2b224a9b2b8083ab0")}
+                                       "0556023ceb55fe80de75ae044011b8c77ea7ea494a1873d2b224a9b2b8083ab0"),
+            "sg_moe_lower_secondary_science": ("Singapore: G2/G3 Lower Secondary Science, Secondary 1 and 2 (2023 syllabus)", LOWER_SEC_SCIENCE,
+                                               "https://www.moe.gov.sg/media/files/secondary/syllabuses/science/b6d63789-2ad0-4630-b847-42fd380ec404.pdf",
+                                               "dfaf177b1407371002a3b00633c04f09d873376f8b20170b437008cc70871106"),
+            "sg_moe_lower_secondary_geography": ("Singapore: G2/G3 Lower Secondary Geography, Secondary 1 and 2 (2021 syllabus)", GEOGRAPHY,
+                                                 "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/f13ae16c-4ed8-4463-b105-fb4866ca44b8.pdf",
+                                                 "4d79fd34fc4fff2bad40073264400de64675b3fae25c6e387a20d33f76edee96"),
+            "sg_moe_lower_secondary_history": ("Singapore: G2/G3 Lower Secondary History, Secondary 1 and 2 (2021 syllabus)", HISTORY,
+                                               "https://www.moe.gov.sg/media/files/secondary/fsbb/syllabus/c6f88ba0-afed-42dd-a2e7-6141993955e4.pdf",
+                                               "d95b28805dc89513902457bfc699c235cd2198d66a0b277c45cd1347fd3a50af")}
     for key, (name, block, url, sha) in docs.items():
         out = {"curriculum": name, **common, "source_document": {"url": url, "sha256": sha, "retrieved_utc": "2026-12-18T00:50Z"}, "topics": rows(block)}
         (ROOT / "data" / "curricula" / f"{key}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -14,9 +14,11 @@
   const cache = {};
   const UNIT_EXTRA = [["letters", "Letters and sounds", "🔤"], ["numbers", "Numbers", "🔢"], ["calendar", "Days and months", "📅"]];
 
+  // con, prn, aux ... are device names on Windows and cannot be file names there: those modules are stored as <code>_.json
+  const fileOf = (code) => /^(con|prn|aux|nul|com[0-9]|lpt[0-9])$/i.test(code) ? code + "_" : code;
   const load = async (code) => {
     if (cache[code] !== undefined) return cache[code];
-    try { cache[code] = await (await fetch("data/langcourse/" + code + ".json")).json(); } catch (e) { cache[code] = null; }
+    try { cache[code] = await (await fetch("data/langcourse/" + fileOf(code) + ".json")).json(); } catch (e) { cache[code] = null; }
     return cache[code];
   };
   const index = async () => load("modules");          // not "all": "all" is a real ISO 639-3 code (Allar)

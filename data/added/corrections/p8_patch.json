@@ -1,0 +1,195 @@
+{
+ "about": "Hand corrections of the own review, 18 Dec 2026.",
+ "patch": {
+  "0112:8": {
+   "body.1": "An open research question is why gains in test scores often fade within a few years while some adult outcomes still differ. Economists also summarise such programmes with a benefit-cost ratio, and researchers study whether effects found in small, intensive programmes hold when programmes are scaled up across whole countries.",
+   "facts.0": "The shrinking of an early measured gain in later years is called [[fade-out|fade out]].",
+   "facts.1": "Total monetary benefits of a programme divided by its total costs is the [[benefit-cost ratio]].",
+   "glossary.1": {
+    "term": "longitudinal study",
+    "definition": "A study that follows the same participants over many years."
+   },
+   "mcq": {
+    "q": "What is the shrinking of an early measured gain in later years called?",
+    "correct": "fade-out",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "attrition",
+      "why": "Attrition is the loss of participants from a study."
+     },
+     {
+      "option": "a ceiling effect",
+      "why": "A ceiling effect occurs when a test is too easy to show further gains."
+     },
+     {
+      "option": "selection bias",
+      "why": "Selection bias comes from how participants were chosen."
+     }
+    ]
+   },
+   "example": {
+    "q": "A programme costs 10,000 per child, and its estimated lifetime benefits are 70,000 per child. What is the benefit-cost ratio?",
+    "steps": [
+     "Benefit-cost ratio = total benefits ÷ total costs.",
+     "70,000 ÷ 10,000 = 7."
+    ],
+    "a": "7: about 7 units of benefit for each unit spent."
+   },
+   "_why": "Reading (rewrite, same topic with new terms): longitudinal study and the attrition example repeated 0922:8, and the randomised controlled trial repeated 0912:8."
+  },
+  "1012:8": {
+   "facts.0": "A study plan in which each person receives every treatment being compared is a [[within-subject design|within subject design]].",
+   "facts.1": "A test of the mean difference between two linked measurements is a [[paired t-test|paired t test]].",
+   "glossary.0": {
+    "term": "randomisation",
+    "definition": "Assigning treatments by chance to avoid selection bias."
+   },
+   "glossary.2": {
+    "term": "sign test",
+    "definition": "A test that counts how many pairs favour each treatment, ignoring the size of differences."
+   },
+   "mcq": {
+    "q": "What is a study plan in which each person receives every treatment being compared called?",
+    "correct": "a within-subject design",
+    "fact": 0,
+    "wrong": [
+     {
+      "option": "a parallel-group design",
+      "why": "In a parallel-group design each person receives only one treatment."
+     },
+     {
+      "option": "a cohort study",
+      "why": "A cohort study follows a group over time without assigning treatments."
+     },
+     {
+      "option": "a cross-sectional survey",
+      "why": "A cross-sectional survey measures people once."
+     }
+    ]
+   },
+   "_why": "Reading (rewrite, same topic with new terms): randomisation (0917:3) and double-blind (0917:7) are taught elsewhere; the facts now teach the terms of this design."
+  },
+  "0031:8": {
+   "facts.1": "A statistical method that groups many correlated variables into a few underlying dimensions is [[factor analysis]].",
+   "glossary.0": {
+    "term": "reliability",
+    "definition": "The consistency of a measurement when it is repeated."
+   },
+   "mcq": {
+    "q": "Which statistical method groups many correlated variables into a few underlying dimensions?",
+    "correct": "factor analysis",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "regression",
+      "why": "Regression predicts one outcome from other variables."
+     },
+     {
+      "option": "cluster analysis",
+      "why": "Cluster analysis sorts items into similar groups; it does not estimate underlying dimensions that explain correlations."
+     },
+     {
+      "option": "meta-analysis",
+      "why": "Meta-analysis combines results from several studies."
+     }
+    ]
+   },
+   "mistake": {
+    "mistake": "Some people think a personality questionnaire is accurate as long as people describe themselves honestly.",
+    "fix": "Even honest self-reports carry bias; scores still need evidence of reliability and validity, ideally with other kinds of data."
+   },
+   "_why": "Reading and term rule: reliability and its quiz are taught by 0313:7, and the mistake sentence repeated 0111:7; fact 1 now teaches factor analysis.",
+   "mcq.wrong.1.why": "Cluster analysis sorts items into similar groups; it does not estimate underlying dimensions that explain correlations.",
+   "deep": "Internal consistency is often reported as Cronbach's alpha. Doctoral work also tests whether a scale measures the same thing across groups (measurement invariance, by multi-group confirmatory factor analysis) before group means are compared.",
+   "activity": "Take a published trait scale used in two groups, such as two countries. List the invariance levels (configural, metric, scalar) that must hold before their means can be compared, and say what evidence the paper gives."
+  },
+  "0113:8": {
+   "facts.1": "A common effect size equal to the difference in means divided by a pooled standard deviation is [[Cohen's d]].",
+   "_why": "Reading and term rule: randomised controlled trial is taught by 0912:8 at the same level; fact 1 now teaches Cohen's d."
+  },
+  "0212:8": {
+   "facts.0": "Studying design thinking by recording people's spoken thoughts and coding them is [[protocol analysis]].",
+   "_why": "Term rule: the taught term is kept by 0611:7 (think-aloud); this fact now teaches another term of the lesson."
+  },
+  "0311:8": {
+   "facts.1": "The outcome that would have happened without the treatment is the [[counterfactual]].",
+   "glossary.0": {
+    "term": "control group",
+    "definition": "A group that does not receive the treatment and is used for comparison."
+   },
+   "_why": "Term rule: the taught term is kept by 0917:3 (control group); this fact now teaches another term of the lesson.",
+   "mcq.wrong.2": {
+    "option": "selection on observables",
+    "why": "Selection on observables is the assumption of matching and regression adjustment; difference-in-differences allows fixed unobserved differences between groups."
+   }
+  },
+  "0415:8": {
+   "facts.1": "Finding and grouping repeated patterns in qualitative data is [[thematic analysis]].",
+   "glossary.1": {
+    "term": "field notes",
+    "definition": "The written records a researcher makes while observing."
+   },
+   "_why": "Term rule: the taught term is kept by 0314:7 (field notes); this fact now teaches another term of the lesson."
+  },
+  "0913:8": {
+   "facts.1": "The overall rigour of qualitative research, including credibility and transferability, is its [[trustworthiness]].",
+   "glossary.2": {
+    "term": "data saturation",
+    "definition": "The point at which new data no longer produce new insights."
+   },
+   "_why": "Term rule: the taught term is kept by 0314:8 (saturation); bracketing is taught by 0221:6; this fact now teaches another term of the lesson."
+  },
+  "0732:8": {
+   "facts.1": "The method that linearises the limit state function at the design point to estimate failure probability is [[FORM|first-order reliability method]].",
+   "glossary.2": {
+    "term": "reliability index",
+    "definition": "The measure β, linked to the probability of failure by Pf = Φ(−β)."
+   },
+   "mcq": {
+    "q": "Which method linearises the limit state function at the design point to estimate the probability of failure?",
+    "correct": "FORM (the first-order reliability method)",
+    "fact": 1,
+    "wrong": [
+     {
+      "option": "Monte Carlo simulation",
+      "why": "Monte Carlo simulation samples random values instead of linearising."
+     },
+     {
+      "option": "SORM",
+      "why": "SORM uses a second-order, curved approximation."
+     },
+     {
+      "option": "the partial safety factor method",
+      "why": "Partial factors are applied in design; they do not estimate a probability directly."
+     }
+    ]
+   },
+   "_why": "Reading: fact 1 and its quiz only tested the Greek letter beta, too thin for a doctoral lesson; they now teach FORM."
+  },
+  "0541:8": {
+   "deep": "The weak Goldbach conjecture, that every odd integer greater than 5 is a sum of three primes, was proved in work first made public as preprints in 2013, while the even (strong) version remains open.",
+   "_why": "Reading: the proof was made public in 2013 as preprints; 'published' was loose."
+  },
+  "0416:8": {
+   "picture.caption": "the three parts of the Huff store choice model",
+   "_why": "Reading: the name Huff keeps its capital."
+  },
+  "0531:8": {
+   "picture.caption": "the self-consistent Kohn–Sham cycle",
+   "_why": "Reading: the names Kohn and Sham keep their capitals.",
+   "body.0": "The Hohenberg–Kohn theorems show that the ground-state electron density fixes the external potential, up to an additive constant, and so all ground-state properties. The ground-state energy is the minimum of an energy functional of the density.",
+   "facts.0": "The Hohenberg–Kohn theorems show that the ground-state [[electron density]] determines the external potential up to an additive constant."
+  },
+  "0714:8": {
+   "picture.caption": "steps of Lyapunov's direct method",
+   "_why": "Reading: the name Lyapunov keeps its capital.",
+   "facts.0": "A positive definite function whose derivative along system trajectories is negative semi-definite is called a [[Lyapunov function]].",
+   "mcq.q": "What is a positive definite function with a negative semi-definite derivative along trajectories called?"
+  },
+  "0841:8": {
+   "picture.caption": "one infectious animal causes R0 new cases on average",
+   "_why": "Reading: the symbol R0 keeps its capital."
+  }
+ }
+}

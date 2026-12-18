@@ -1,0 +1,42 @@
+{"grader": "batch 3", "lessons": [
+{"n": 61, "box": "0722:8", "verdict": "pass", "issues": []},
+{"n": 62, "box": "0722:2", "verdict": "pass", "issues": []},
+{"n": 63, "box": "0611:5", "verdict": "pass", "issues": []},
+{"n": 64, "box": "0213:1", "verdict": "pass", "issues": []},
+{"n": 65, "box": "0112:3", "verdict": "pass", "issues": []},
+{"n": 66, "box": "0716:3", "verdict": "pass", "issues": []},
+{"n": 67, "box": "0411:8", "verdict": "pass", "issues": []},
+{"n": 68, "box": "0511:3", "verdict": "pass", "issues": []},
+{"n": 69, "box": "0722:7", "verdict": "pass", "issues": []},
+{"n": 70, "box": "0914:6", "verdict": "pass", "issues": []},
+{"n": 71, "box": "0211:6", "verdict": "pass", "issues": []},
+{"n": 72, "box": "0412:0", "verdict": "pass", "issues": []},
+{"n": 73, "box": "0715:8", "verdict": "minor", "issues": [
+ {"severity": "minor", "rule": "minor", "field": "Glossary (threshold)", "problem": "The threshold is a single value of ΔK (ΔK_th), not 'the range of ΔK below which' cracks do not grow; the definition is worded loosely for doctoral level.", "fix": "threshold: The value of ΔK (ΔK_th) below which fatigue cracks do not measurably grow."},
+ {"severity": "minor", "rule": "minor", "field": "Body", "problem": "'a is the crack length' is imprecise: for an internal (centre) crack a is the half-length.", "fix": "Say 'a is the crack length (half-length for an internal crack)'."}]},
+{"n": 74, "box": "0716:1", "verdict": "minor", "issues": [
+ {"severity": "minor", "rule": "minor", "field": "Fact 0 alternatives", "problem": "Alternative 'steering' gives 'The part a driver turns ... is the steering', which is awkward; the driver turns the steering wheel, and 'steering' is the whole system.", "fix": "Remove the 'steering' alternative and keep only 'steering wheel'."}]},
+{"n": 75, "box": "0223:4", "verdict": "pass", "issues": []},
+{"n": 76, "box": "0711:8", "verdict": "serious", "issues": [
+ {"severity": "serious", "rule": "S4", "field": "Worked example", "problem": "Step 1 says a state is stable if the removal line is steeper than the generation curve. This slope condition is only necessary, not sufficient: the low and high steady states of a non-isothermal CSTR can still be unstable and oscillate (a Hopf bifurcation, which the lesson's own deeper note mentions). So the answer 'the low and high states are stable' is wrong as a general claim at doctoral level.", "fix": "Step 1: The slope condition (removal line steeper than generation curve) is necessary for stability. Step 2: It fails at the middle point, so that state is unstable (a saddle); the low and high points meet it, and are stable unless a dynamic (eigenvalue) test shows oscillatory instability. Answer: The middle state is always unstable; the low and high states may be stable, which is confirmed with the full Jacobian."},
+ {"severity": "serious", "rule": "S3", "field": "Quiz, why-wrong for 'the only physical one'", "problem": "The explanation says the low and high states 'are stable', which is not guaranteed (they can be oscillatory-unstable), so the why-wrong text is false as stated.", "fix": "Why wrong: The low and high states are also physical steady states, and they can be operated."},
+ {"severity": "minor", "rule": "minor", "field": "Body", "problem": "'With a single reaction, up to three intersections occur' holds for simple (e.g. first-order) kinetics; some single-reaction rate laws give more steady states.", "fix": "Say 'With a single first-order reaction, up to three intersections occur'."}]},
+{"n": 77, "box": "0112:2", "verdict": "minor", "issues": [
+ {"severity": "minor", "rule": "minor", "field": "Picture label", "problem": "The label 'Social-emotion' is a cut-off, non-standard term.", "fix": "Use 'Social-emotional' or 'Feelings'."}]},
+{"n": 78, "box": "0841:3", "verdict": "pass", "issues": []},
+{"n": 79, "box": "0417:2", "verdict": "pass", "issues": []},
+{"n": 80, "box": "0211:0", "verdict": "pass", "issues": []},
+{"n": 81, "box": "0313:4", "verdict": "pass", "issues": []},
+{"n": 82, "box": "0521:0", "verdict": "minor", "issues": [
+ {"severity": "minor", "rule": "minor", "field": "Quiz why-wrong (wind)", "problem": "'Wind moves air, not water into holes' is awkward and confusing for early childhood.", "fix": "Why wrong: Wind is moving air; it does not bring water."}]},
+{"n": 83, "box": "0721:5", "verdict": "pass", "issues": []},
+{"n": 84, "box": "1014:2", "verdict": "minor", "issues": [
+ {"severity": "minor", "rule": "minor", "field": "Fact 1 alternatives", "problem": "Alternative 'overload' leaves out the 'slowly ... over time' idea in the sentence; overload alone means working harder than usual, and the gradual increase is progressive overload.", "fix": "Remove the 'overload' alternative."}]},
+{"n": 85, "box": "1011:2", "verdict": "pass", "issues": []},
+{"n": 86, "box": "0531:8", "verdict": "pass", "issues": []},
+{"n": 87, "box": "0715:0", "verdict": "pass", "issues": []},
+{"n": 88, "box": "0223:7", "verdict": "pass", "issues": []},
+{"n": 89, "box": "1011:6", "verdict": "minor", "issues": [
+ {"severity": "minor", "rule": "minor", "field": "Body", "problem": "'Hygiene in the home uses three distinct processes' overstates it: sterilisation is rarely achieved or needed in ordinary home hygiene.", "fix": "Say 'Hygiene distinguishes three processes; homes mainly use cleaning and disinfection.'"}]},
+{"n": 90, "box": "0917:7", "verdict": "pass", "issues": []}
+]}
