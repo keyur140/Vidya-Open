@@ -64,5 +64,16 @@
   "actual": "Default Ollama files are used (smollm2:1.7b Q8_0, qwen2.5:1.5b Q4_K_M, phi3.5:3.8b Q4_0; the plan named no quantisation). Run in the project's cloud container (4 CPU cores, no graphics card, Ollama 0.40.24). Study 3 covers all 65 skills of the frozen maths pack, which is what the registered command run_all.py does; the '60 skills' in the plan text was out of date. Each answer is written to a log before use so a stopped run continues without asking any prompt twice.",
   "reason": "Recording the exact setting; the plan text number did not match the frozen pack.",
   "effect": "None on the method; all 65 lessons are reported."
+ },
+ {
+  "id": "DEV-7",
+  "date": "2026-12-18",
+  "decision": "D68",
+  "written_before_results": true,
+  "section": "5.4 Part C; 6 Study 3",
+  "registered": "Models run through Ollama at temperature 0 (frozen client vidya/study/llm.py, 600-second read limit, no output-length limit).",
+  "actual": "During the run (21:32 London, before any result was counted) a small model repeated itself without stopping on one prompt; the frozen client would end the whole run after 600 s. The runner now records such a prompt as an empty answer (wrong for a maths item, invalid for a tutor answer, not shippable for a lesson), logs the error and reports the count. Other failures still stop the run.",
+  "reason": "Without it one looping prompt would stop the registered run for every model.",
+  "effect": "Can only lower a model's scores; the count of such prompts is reported per model."
  }
 ]

@@ -1518,3 +1518,14 @@ fake model in a temporary copy. Deviations DEV-5 (OLMo file source) and DEV-6 (q
 ### In plain words
 Four small free AI models now answer the planned maths questions and write the planned lessons, once each, on this computer. The rules
 for pass or fail were fixed before. One model (OLMo) had to be fetched from its maker's own page, and that is written down.
+
+### Addendum to D68 (2026-12-18, 21:32 London, during the run, before any result was counted): a prompt with no answer
+SmolLM2 started to repeat itself on one prompt without stopping (Ollama keeps generating; the frozen client waits up to 600 seconds and
+would then stop the whole run). Decided now, before any count: a prompt with no answer within the frozen 600-second limit is recorded as
+an empty answer (wrong for a maths item, invalid for a tutor answer, not shippable for a lesson). The error is written to the answer
+log and the number of such prompts is reported for each model. Any other failure still stops the run. Deviation DEV-7 in `deviations.json`.
+This can only lower a model's scores.
+
+### In plain words
+One small model got stuck repeating itself. Instead of letting that stop the whole test, a stuck answer now counts as a wrong answer, and we
+report how often it happened.

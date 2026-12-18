@@ -18,6 +18,9 @@ run: exactly the steps of `run_all.py --model ollama:<tag>` (preregistration 5.4
      continues from the log, so no prompt is ever asked twice and no answer is ever replaced. The same prompt asked twice
      in one run (some items have identical text) also takes the logged answer; at temperature 0 with a fixed seed the
      model would give the same answer, and answers_reused_from_log counts both cases.
+     If the model gives no answer within the frozen client's 600-second limit (a small model can repeat itself without
+     stopping), the prompt counts as answered with an empty answer: wrong for a maths item, invalid for a tutor answer, not
+     shippable for a lesson. The error is logged and counted (deviation DEV-7, written during the run, before any result).
      Also reported (pre-stated in 5.4): a sensitivity analysis of H5 without the picture-based items.
 analyse: H5 p for each model enters the frozen vidya.study.confirmatory.analyse() together with all earlier counts
      (runs/confirmatory/results_confirmatory_2a.json, unchanged). Writes runs/confirmatory/results_confirmatory_final.json.
@@ -59,11 +62,12 @@ class LoggedOllama(OllamaLLM):
 
     def __init__(self, tag: str, log: Path):
         super().__init__(tag)
-        self.log, self.seen, self.asked, self.reused = log, {}, 0, 0
+        self.log, self.seen, self.asked, self.reused, self.no_answer = log, {}, 0, 0, 0
         if log.exists():
             for line in log.read_text(encoding="utf-8").splitlines():
                 r = json.loads(line)
                 self.seen[r["key"]] = r["answer"]
+                self.no_answer += bool(r.get("error"))
 
     def chat(self, system: str, user: str) -> str:
         key = hashlib.sha256(json.dumps([self.model, self.digest, system, user]).encode()).hexdigest()
@@ -71,9 +75,17 @@ class LoggedOllama(OllamaLLM):
             self.reused += 1
             return self.seen[key]
         t0 = time.time()
-        ans = super().chat(system, user)
+        err = None
+        try:
+            ans = super().chat(system, user)
+        except Exception as e:   # D68 DEV-7: no answer within the frozen client's 600 s = an empty answer
+            if not (isinstance(e, TimeoutError) or isinstance(getattr(e, "reason", None), TimeoutError)):
+                raise            # any other failure (for example Ollama not running) stops the run; nothing is logged
+            ans, err = "", f"no answer within 600 s: {type(e).__name__}: {e}"[:300]
+            self.no_answer += 1
         with self.log.open("a", encoding="utf-8") as f:
-            f.write(json.dumps({"key": key, "seconds": round(time.time() - t0, 2), "answer": ans}, ensure_ascii=False) + "\n")
+            f.write(json.dumps({"key": key, "seconds": round(time.time() - t0, 2), "answer": ans, **({"error": err} if err else {})},
+                               ensure_ascii=False) + "\n")
         self.seen[key] = ans
         self.asked += 1
         return ans
@@ -116,7 +128,7 @@ def run(tag: str) -> None:
     s3 = CE.generate_and_check(m, save_dir=d)
     out = {"study": "Study 2 Part C (H5) and Study 3, confirmatory", "model_tag": tag, "model": m.name, "model_digest": m.digest,
            "seed": m.seed, "temperature": 0, "started_utc": started, "ended_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-           "prompts_asked": m.asked, "answers_reused_from_log": m.reused,
+           "prompts_asked": m.asked, "answers_reused_from_log": m.reused, "prompts_without_an_answer_in_600_s": m.no_answer,
            "frozen_sha256": {f: _sha(f) for f in FROZEN},
            "study2c_accuracy": acc, "study2c_h5_without_picture_items": _h5_without_pictures(rows, T.load_pack()),
            "study2c_tutor_block_rate": block, "study3_ai_written_lessons": s3}
