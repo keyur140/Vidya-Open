@@ -272,7 +272,9 @@ Work after the registration; the registered zip, the plan and release 0.1.0 are 
   (five syllabuses) and India NCERT (four subjects, classes XI and XII) in `data/curricula/`; linking rule in `vidya/curriculum_views.py`;
   results in `runs/curricula/`. 196 of 364 topics link to a lesson; the others are listed as not covered yet.
 - The registered fact-check run (Study 4 and the sealed claims written by others): deviations written and pushed before any result
-  (decision D64, `deviations.json`); runner `scripts/confirmatory/study4_confirmatory.py`.
+  (decision D64, `deviations.json`); runner `scripts/confirmatory/study4_confirmatory.py`; counting script
+  `scripts/confirmatory/analyse_run.py` (calls the frozen analysis unchanged; pushed before the run) and `record_sources.py` (writes the
+  fingerprints of the rebuilt source copies to `runs/sources3/`).
 - Windows: three language-course files had names that Windows reserves (`aux`, `con`, `prn`); they are now `aux_.json`, `con_.json`,
   `prn_.json`, read through `vidya.langcourse.module_file()` and the same rule in `app/js/langcourse.js` (`ISSUES.md` issue 30).
 - `ISSUES.md`: issues 30 to 34 (Windows names; lost source snapshots; sources that can no longer be read; curriculum sources that

@@ -98,3 +98,23 @@ def test_no_two_added_lessons_share_a_title_or_a_whole_sentence():
     term_check.main([])
     data = json.loads((ROOT / "runs" / "added" / "term_check.json").read_text(encoding="utf-8"))
     assert data["D_same_title"] == [] and data["C_identical_sentence"] == [] and data["B_same_field_adjacent_level_same_term"] == []
+
+
+def test_added_lesson_is_verified_only_when_every_current_fact_is_verified(tmp_path):
+    """Same gate as the 0.1.0 packs: all facts verified by the frozen checker, and a stored result counts only for the
+    exact fact text it was run on (a corrected fact falls back to "held")."""
+    from vidya.subjects import added
+    lessons = added.load()[:3]
+    skills = [{"id": l["id"], "verification": {"status": "held"}} for l in lessons]
+
+    def row(l, k, status, raw=None):
+        return {"fact_id": f"{l['field']}:{l['level']}#f{k + 1}", "raw": raw or l["facts"][k], "fact": "x", "status": status, "planted_false": False,
+                "n_publishers": 3 if status == "verified" else 0, "checked_utc": "2026-12-18T00:00:00Z", "publishers_supporting": [], "supports": []}
+    res = [row(lessons[0], 0, "verified"), row(lessons[0], 1, "verified"),
+           row(lessons[1], 0, "verified"), row(lessons[1], 1, "held"),
+           row(lessons[2], 0, "verified"), row(lessons[2], 1, "verified", raw="an older wording of this fact")]
+    f = tmp_path / "fact_verification.json"
+    f.write_text(json.dumps(res), encoding="utf-8")
+    added.attach_verification(lessons, skills, f)
+    assert [s["verification"]["status"] for s in skills] == ["verified", "held", "held"]
+    assert [s["verification"]["n_verified"] for s in skills] == [2, 1, 1]
