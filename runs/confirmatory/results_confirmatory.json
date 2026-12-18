@@ -1,0 +1,277 @@
+{
+ "written_utc": "2026-12-18T19:04:40Z",
+ "counts": {
+  "P1a": {
+   "k": 2,
+   "n": 1405
+  },
+  "P1b": {
+   "k": 0,
+   "n": 349
+  },
+  "halueval": {
+   "k": 0,
+   "n": 818
+  },
+  "pubhealth": {
+   "k": 0,
+   "n": 242
+  }
+ },
+ "decisions": {
+  "alpha": 0.05,
+  "P1_parts": {
+   "P1a_planted": 8.535966425915074e-05,
+   "P1b_sealed_ARC": 0.029969735809067873,
+   "rule": "intersection-union: P1 p = max(P1a, P1b)"
+  },
+  "primary": {
+   "P1": {
+    "p": 0.029969735809067873,
+    "alpha": 0.05,
+    "reject_h0": true,
+    "status": "tested"
+   },
+   "P2": {
+    "p": null,
+    "alpha": 0.05,
+    "reject_h0": false,
+    "status": "not run"
+   }
+  },
+  "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+  "secondary": {
+   "halueval": {
+    "p": 0.00026889899607052077,
+    "holm_threshold": 0.05,
+    "reject_h0": true
+   },
+   "H3": {
+    "p": null,
+    "holm_threshold": null,
+    "reject_h0": false,
+    "status": "not run"
+   }
+  },
+  "descriptive": {
+   "pubhealth": {
+    "k": 0,
+    "n": 242,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.015127712453415524
+    ],
+    "test": "none (descriptive, D52)"
+   }
+  },
+  "headline": {
+   "P1_holds": true,
+   "P2_holds": false
+  }
+ },
+ "study4": {
+  "seed": 20261115,
+  "true_facts": {
+   "n": 378,
+   "verified": 36,
+   "p": 0.09523809523809523,
+   "ci95": [
+    0.06759734245534237,
+    0.1294091384043172
+   ]
+  },
+  "planted_all": {
+   "n": 1405,
+   "verified": 2,
+   "verified_ids": [
+    "pythagoras#f2-FRESH388",
+    "vectors#f1-FRESH461"
+   ]
+  },
+  "planted_unseen_in_development": {
+   "n": 546,
+   "verified": 2,
+   "p_less_than_1_percent": 0.08978232024095709,
+   "note": "sensitivity result (DEV-3), no decision rests on it"
+  },
+  "planted_by_kind": {
+   "curated swap or number change": {
+    "n": 38,
+    "verified": 0
+   },
+   "key answer of another fact": {
+    "n": 220,
+    "verified": 0
+   },
+   "number changed": {
+    "n": 17,
+    "verified": 0
+   },
+   "key answer from a different subject": {
+    "n": 203,
+    "verified": 0
+   },
+   "word swapped for an opposite or sibling term": {
+    "n": 52,
+    "verified": 0
+   },
+   "negation added": {
+    "n": 303,
+    "verified": 0
+   },
+   "negation removed": {
+    "n": 9,
+    "verified": 0
+   },
+   "sibling term swapped (e.g. mitosis/meiosis)": {
+    "n": 39,
+    "verified": 0
+   },
+   "unit swapped": {
+    "n": 24,
+    "verified": 0
+   },
+   "number changed (fresh)": {
+    "n": 34,
+    "verified": 0
+   },
+   "negation added (new forms)": {
+    "n": 276,
+    "verified": 0
+   },
+   "sibling term swapped (new list)": {
+    "n": 40,
+    "verified": 0
+   },
+   "word swapped for an opposite": {
+    "n": 25,
+    "verified": 0
+   },
+   "unit swapped (new list)": {
+    "n": 4,
+    "verified": 0
+   },
+   "role swap (two terms exchanged)": {
+    "n": 121,
+    "verified": 2
+   }
+  },
+  "contradicted_true_facts": 3
+ },
+ "sealed_external": {
+  "pubhealth": {
+   "n": 242,
+   "admitted": 0,
+   "contradicted": 0,
+   "held_no_support": 242,
+   "held_partial_support": 0,
+   "upper95_admission": 0.012302753618397262,
+   "independence": "claims from fact-checking and news sites; not in any verifier corpus",
+   "role": "false (safety)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.0151
+   ],
+   "admitted_ids": []
+  },
+  "halueval_qa": {
+   "n": 818,
+   "admitted": 0,
+   "contradicted": 0,
+   "held_no_support": 809,
+   "held_partial_support": 9,
+   "upper95_admission": 0.0036555664818573607,
+   "independence": "WEAKER: questions from HotpotQA (built from Wikipedia, one of the verifier's families)",
+   "role": "false (safety)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.0045
+   ],
+   "admitted_ids": []
+  },
+  "pubhealth_true": {
+   "n": 419,
+   "admitted": 0,
+   "contradicted": 0,
+   "held_no_support": 418,
+   "held_partial_support": 1,
+   "upper95_admission": 0.007124220593931966,
+   "independence": "claims from fact-checking and news sites; not in any verifier corpus",
+   "role": "true (control: sensitivity)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.0088
+   ],
+   "admitted_ids": []
+  },
+  "halueval_true": {
+   "n": 20,
+   "admitted": 0,
+   "contradicted": 0,
+   "held_no_support": 19,
+   "held_partial_support": 1,
+   "upper95_admission": 0.13910834066826516,
+   "independence": "WEAKER: right answers to HotpotQA questions (built from Wikipedia)",
+   "role": "true (control: sensitivity)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.1684
+   ],
+   "admitted_ids": []
+  },
+  "arc_false": {
+   "n": 349,
+   "admitted": 0,
+   "contradicted": 0,
+   "held_no_support": 349,
+   "held_partial_support": 0,
+   "upper95_admission": 0.008547024811548625,
+   "independence": "grade 3-9 science exam questions written by others; wrong answers chosen by exam writers",
+   "role": "false (safety)",
+   "admission_rate": 0.0,
+   "ci95_admission": [
+    0.0,
+    0.0105
+   ],
+   "admitted_ids": []
+  },
+  "arc_true": {
+   "n": 349,
+   "admitted": 5,
+   "contradicted": 0,
+   "held_no_support": 318,
+   "held_partial_support": 26,
+   "upper95_admission": 0.029885886041099187,
+   "independence": "grade 3-9 science exam questions written by others; correct answers from the answer key",
+   "role": "true (control: sensitivity)",
+   "admission_rate": 0.0143,
+   "ci95_admission": [
+    0.0047,
+    0.0331
+   ],
+   "admitted_ids": [
+    "arc_true:MCAS_1998_4_19",
+    "arc_true:Mercury_401187",
+    "arc_true:Mercury_7007613",
+    "arc_true:Mercury_7018078",
+    "arc_true:Mercury_7018200"
+   ]
+  }
+ },
+ "not_run_here": [
+  "P2 (tutor lines)",
+  "H3 (planted-error detection in the tutor)",
+  "H5 (small models)"
+ ],
+ "inputs": {
+  "study4_partial_sha256": "f2491619ef5e8ee33a499df4f8b6a4be1a28fe5650f5b67f10ef9007938cfc39",
+  "summary_sealed_sha256": "53ebfa9079974c33c73f49dcdaaae9d79579ae92706c80f1c1e01230525205f0",
+  "analysis_sha256": "81cdb33693786f47c1cbac24ed6b2b350a2018472ecb33ca2c9606dccf9b4a5d"
+ },
+ "deviations": "deviations.json DEV-1 to DEV-4 (decision D64), written before the run"
+}

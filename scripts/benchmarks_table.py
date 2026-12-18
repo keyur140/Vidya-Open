@@ -159,6 +159,23 @@ def main():
         fl = sum(bool(a['serious']) for a in PA)
         w(f'\nIn all: {len(PA)} picture audits, {len(PA) - fl} passed, **{fl} failed**. Grading is by AI, not by subject experts.\n')
         json.dump(PA, open('runs/benchmarks/picture_audits.json', 'w'), indent=1)
+    # the registered confirmatory fact-check run (D64), from its result file
+    if os.path.exists('runs/confirmatory/results_confirmatory.json'):
+        R = J('runs/confirmatory/results_confirmatory.json'); c, d, s4 = R['counts'], R['decisions'], R['study4']
+        w('## Registered confirmatory fact-check run (18 December 2026, run once)\n')
+        w('Decisions by the frozen `vidya.study.confirmatory.analyse()`; deviations DEV-1 to DEV-4 written before the run (DECISIONS.md D64). '
+          'File: `runs/confirmatory/results_confirmatory.json`.\n')
+        w('| Test | Wrongly confirmed | p | Decision |')
+        w('|---|---|---|---|')
+        P = d['P1_parts']
+        w(f"| P1(a) planted false facts | {c['P1a']['k']} of {c['P1a']['n']:,} | {P['P1a_planted']:.2g} | part of P1 |")
+        w(f"| P1(b) sealed ARC false answers | {c['P1b']['k']} of {c['P1b']['n']} | {P['P1b_sealed_ARC']:.3f} | part of P1 |")
+        w(f"| **P1 (primary, safety)** | | {d['primary']['P1']['p']:.3f} | {'**holds**' if d['primary']['P1']['reject_h0'] else '**does not hold**'} |")
+        w(f"| P2 (primary, tutor) | | | {d['primary']['P2']['status']} |")
+        w(f"| HaluEval false claims (secondary) | {c['halueval']['k']} of {c['halueval']['n']} | {d['secondary']['halueval']['p']:.2g} | {'holds' if d['secondary']['halueval']['reject_h0'] else 'does not hold'} |")
+        w(f"| PubHealth false claims (descriptive) | {c['pubhealth']['k']} of {c['pubhealth']['n']} | | no test |")
+        w(f"\nTrue facts confirmed (sensitivity, no test): {s4['true_facts']['verified']} of {s4['true_facts']['n']}. Planted facts never seen in development: "
+          f"{s4['planted_unseen_in_development']['verified']} of {s4['planted_unseen_in_development']['n']} confirmed. H3 and H5: not run.\n")
     # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
     if os.path.exists('runs/verify3_added/summary.json'):
         S = J('runs/verify3_added/summary.json')

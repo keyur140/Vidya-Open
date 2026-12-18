@@ -297,3 +297,14 @@ the plan was written down first.
 
 ### In plain words
 The little pictures on the new lessons now show what their words say. Three blind gradings were made; two failed and are kept, the last passed.
+
+## 18 Dec 2026 (evening): the registered fact-check run, once
+- `runs/confirmatory/` (Study 4 run, seed 20261115, and `results_confirmatory.json`), `runs/external/` (sealed sets: result and
+  summary files). Counting by `scripts/confirmatory/analyse_run.py` and the frozen `vidya.study.confirmatory.analyse()`, both unchanged since before the run.
+- Result: P1 holds (2 of 1,405 planted false facts and 0 of 349 sealed ARC false answers confirmed; p = 0.030). HaluEval 0 of 818,
+  PubHealth 0 of 242 false claims confirmed; 36 of 378 true facts confirmed. P2, H3, H5 not run yet.
+- `DECISIONS.md` D64 results addendum, `BENCHMARKS.md` table, README, wiki (Known issues, Preregistration).
+
+### In plain words
+The planned safety test of the fact checker was run once. It let through 2 of 1,405 wrong facts (both scrambled sentences) and none
+of 349 wrong science answers, which is what the plan required. The tutor test is still to come.

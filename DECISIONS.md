@@ -1320,6 +1320,36 @@ The test that checks facts against trusted websites is now run once, as promised
 websites from November were lost, so fresh copies are made today with the same code. Every difference from the plan is written
 down before we look at any result.
 
+### Addendum to D64 (2026-12-18): results of the single confirmatory fact-check run
+Run once, with the registered settings, on the publisher copies rebuilt on 18 December 2026 (`runs/sources3/`), following the
+deviations DEV-1 to DEV-4 written before the run. Counting script `scripts/confirmatory/analyse_run.py` (pushed before the run);
+decisions by the frozen function `vidya.study.confirmatory.analyse()`, unchanged. Results: `runs/confirmatory/results_confirmatory.json`,
+`runs/confirmatory/study4/`, `runs/external/summary_sealed.json`.
+- **P1(a), planted false facts (Study 4, seed 20261115):** 2 of 1,405 wrongly confirmed (0.14%); one-sided exact p against 1% = 8.536e-05.
+- **P1(b), sealed ARC false claims:** 0 of 349 wrongly confirmed; p = 0.02997.
+- **P1 (intersection-union, p = larger of the two):** p = 0.02997; **H0 rejected: P1 holds** at alpha 0.05.
+- **P2, H3, H5:** not run in this run (tutor lines and small models are a separate part of the plan); reported as not run, never as rejected.
+- **Sensitivity (DEV-3), planted facts never seen in development:** 2 of 546 wrongly confirmed.
+- **Secondary, HaluEval false claims:** 0 of 818 wrongly confirmed; Holm-adjusted decision: rejected H0 (p = 0.0002689).
+- **Descriptive, PubHealth false claims:** 0 of 242 wrongly confirmed (95% interval 0.00% to 1.51%).
+- **True facts (Study 4, sensitivity, no test):** 36 of 378 confirmed (9.52%).
+- **Sealed true claims, arc:** 5 of 349 confirmed (control for sensitivity).
+- **Sealed true claims, pubhealth:** 0 of 419 confirmed (control for sensitivity).
+- **Sealed true claims, halueval:** 0 of 20 confirmed (control for sensitivity).
+- **The two planted facts that passed** are both of the kind "role swap (two terms exchanged)", and the swap made them garbled rather
+  than false: `pythagoras#f2-FRESH388` "The hypotenuse is the longest side of a triangle-angled right." and `vectors#f1-FRESH461`
+  "A vector is a quantity that has direction magnitude and both." They count as failures exactly as registered; no count was changed.
+- **What this means for the plan:** the safety hypothesis P1 holds. P2 (tutor lines wrongly rejected), H3 and H5 have not been run;
+  they stay open and will be run once, as registered, and reported in the same way.
+- **Limits:** publisher copies were rebuilt on 18 December 2026, not the November snapshots (DEV-1); grading is by machine, as registered.
+
+### In plain words
+The fact checker was given 1,405 deliberately wrong facts and 349 wrong science answers it had never seen. It let only 2 of the
+1,405 through (both were scrambled sentences, not clear falsehoods) and none of the 349. That is the safety result the plan asked
+for, so the first main hypothesis holds. The checker is very careful: it confirmed only 36 of 378 true facts, so most true lessons
+also wait for a human check. The tutor test and the small-model test from the plan have not been run yet.
+
+
 ## Decision D65 (2026-12-18): a starter lesson for every field and level (613 added English lessons)
 **Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
 **Why:** the app's map has 80 ISCED-F fields and 9 levels, 720 boxes. Version 0.1.0 filled 107. The author asked on 18 December 2026

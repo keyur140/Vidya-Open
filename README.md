@@ -39,7 +39,8 @@ timeline
     Nov 2026 : App, lessons and research plan built : First machine translations
     28 Nov to 16 Dec 2026 : AI review of every sentence in 16 languages : Blind AI audits, failed ones kept on record
     17 Dec 2026 : First public release 0.1.0 on GitHub : Live app page and wiki : Research plan registered on OSF (doi 10.17605/OSF.IO/2GE6C)
-    Next : Confirmatory runs, once, as registered : Native-speaker review
+    18 Dec 2026 : A starter lesson for every field and level : Registered fact-check run done once, safety hypothesis P1 holds
+    Next : Tutor and small-model parts of the plan, once, as registered : Native-speaker review
 ```
 
 
@@ -232,6 +233,7 @@ Results go to `reports/RESULTS.md` and `reports/results.json`; each step's recor
 
 **How big could the impact be?** It depends on what gets built and used next. The honest picture:
 - **Today:** 10,286 lessons: 19 starter subjects (167 lessons) plus 51 England-curriculum courses from Oak National Academy (10,119 lessons); 613 more English starter lessons (one for every field and level, held until their facts are confirmed); and 161 lessons in each of 16 more languages: machine translation, then an AI review of every sentence and blind AI audits (all listed in BENCHMARKS.md). No native speaker has checked the translations yet.
+- **Registered fact-check run (18 Dec 2026, once, decision D64):** the checker wrongly confirmed 2 of 1,405 planted false facts and 0 of 349 sealed false science answers, so the safety hypothesis P1 holds (p = 0.030). It also confirmed 0 of 818 HaluEval and 0 of 242 PubHealth false claims, and 36 of 378 true facts. P2, H3 and H5 are not run yet. Results: `runs/confirmatory/results_confirmatory.json`.
 - **After the freeze:** "Spot it in real life" challenges, and a diagram library (pictures from numbers in maths first, then science diagrams, cycles and timelines). Both add meaning, so each must pass the 3-source fact check first.
 - **Near term:** native-speaker reviews of the 16 languages (the word choices to check first are listed per language in `review/native/`), translation of the England-curriculum lessons, and more languages. This needs translators and teachers.
 - **The research:** the Atlas can give an open, reproducible count of free education across every field, level and language. Others can check it and reuse it.

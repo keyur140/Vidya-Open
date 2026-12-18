@@ -205,6 +205,21 @@ Each added lesson has a picture of three cards (an icon and a short label). The 
 
 In all: 3 picture audits, 1 passed, **2 failed**. Grading is by AI, not by subject experts.
 
+## Registered confirmatory fact-check run (18 December 2026, run once)
+
+Decisions by the frozen `vidya.study.confirmatory.analyse()`; deviations DEV-1 to DEV-4 written before the run (DECISIONS.md D64). File: `runs/confirmatory/results_confirmatory.json`.
+
+| Test | Wrongly confirmed | p | Decision |
+|---|---|---|---|
+| P1(a) planted false facts | 2 of 1,405 | 8.5e-05 | part of P1 |
+| P1(b) sealed ARC false answers | 0 of 349 | 0.030 | part of P1 |
+| **P1 (primary, safety)** | | 0.030 | **holds** |
+| P2 (primary, tutor) | | | not run |
+| HaluEval false claims (secondary) | 0 of 818 | 0.00027 | holds |
+| PubHealth false claims (descriptive) | 0 of 242 | | no test |
+
+True facts confirmed (sensitivity, no test): 36 of 378. Planted facts never seen in development: 2 of 546 confirmed. H3 and H5: not run.
+
 ## 3-source fact check of the added English lessons (after registration)
 
 The frozen verifier (`vidya/verify3.py`, unchanged) with the registered settings, on publisher copies rebuilt on 18 December 2026 (`runs/sources3/`). A fact counts as confirmed only when three independent publisher families support it and none contradicts it. Reported apart from the registered run (plan rule 6d-5). Files: `runs/verify3_added/`.
