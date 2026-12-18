@@ -1297,3 +1297,25 @@ its own script or a digit next to a digit; if no place is safe, the exercise is 
 ### In plain words
 Some fill-the-gap questions had the gap in the wrong place, sometimes in the middle of a word. The app now puts the gap where the
 English puts it, on a whole word, and drops the question if there is no safe place for the gap.
+
+## Decision D64 (2026-12-18): the single confirmatory fact-check run with rebuilt source snapshots (written before any result)
+**Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
+**What is run, once:** Study 4 (section 6d) on the frozen packs, and the sealed external claims of section 6d-4 (PubHealth, HaluEval,
+ARC false and true sets; all six sealed files were checked on 18 December 2026 and match the SHA-256 values on OSF). Verifier,
+builder code, packs and analysis code are byte-identical to registered commit 7bdf0c5 (`vidya/verify3.py`, `verify3_run.py`,
+`external_validation.py`, `nli.py`, `oak_crosscheck.py`, `sources3/*.py`, `subjects/content.py`, `standard_maths.py`,
+`study/confirmatory.py`). Settings as registered: `VIDYA_MATCH=meaning`, `VIDYA_G4=1`, publishers `verify3.DEFAULT_ENABLED`.
+Runner: `scripts/confirmatory/study4_confirmatory.py` (planted set: development generators, seed 20261115; plan written to
+`runs/confirmatory/study4/plan.json` before any verification: 378 true facts, 1,405 planted false facts).
+**Deviations (`deviations.json`, DEV-1 to DEV-4, written before results):** (1) the November source snapshots and their manifests were
+lost with an earlier cloud workspace, so they are rebuilt on 18 December 2026 from the same sources with the same code; live pages have
+changed; (2) FOLDOC is left out because its robots.txt now refuses automated readers; (3) 859 of the 1,405 planted false facts have the
+same text as development ones because some generators do not use the seed; P1(a) is reported on all 1,405 as registered and also on
+the 546 unseen ones; (4) the fetch date is recorded here and on GitHub, because the OSF registration cannot be edited.
+**Fetch dates:** source rebuild started 18 December 2026, 09:51 UTC (simplewiki file: official Wikimedia 2023-11-01 dataset, unchanged).
+**Other studies** (atlas, tutor evaluation, FLORES-200) are not part of this run; they are run later and logged the same way.
+
+### In plain words
+The test that checks facts against trusted websites is now run once, as promised in the registration. The saved copies of those
+websites from November were lost, so fresh copies are made today with the same code. Every difference from the plan is written
+down before we look at any result.

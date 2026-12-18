@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "id": "DEV-1",
+  "date": "2026-12-18",
+  "decision": "D64",
+  "written_before_results": true,
+  "section": "6d (Study 4) and 6d-4 (sealed external claims)",
+  "registered": "The confirmatory run uses the corpus snapshots whose SHA-256 values are listed in the frozen manifests (corpora_manifest.json, govsources_manifest.json).",
+  "actual": "Those snapshots and both manifests were kept only in the data cache of an earlier cloud workspace, which no longer exists; they were never in the registered zip. The snapshots are rebuilt on 18 December 2026 with the same, unchanged builder code (vidya/sources3/*.py, byte-identical to registered commit 7bdf0c5) from the same sources. Live pages have changed since November: some seed pages now answer 404, the Met Office moved pages to another host, and page counts differ. The new manifests and their SHA-256 values are published with the results.",
+  "reason": "The frozen snapshots are lost; the author chose (18 Dec 2026, 10:02 London) to run once with rebuilt snapshots and record the difference rather than wait.",
+  "effect": "Publisher text can differ from November, so verification counts may differ from a run on the November snapshots in either direction."
+ },
+ {
+  "id": "DEV-2",
+  "date": "2026-12-18",
+  "decision": "D64",
+  "written_before_results": true,
+  "section": "6d (Study 4)",
+  "registered": "FOLDOC is one of the dated local snapshots.",
+  "actual": "FOLDOC is left out: its full dictionary now redirects to /Dictionary, which foldoc.org/robots.txt disallows for all automated agents. The project rule is that a site refusing automated readers is dropped, never bypassed.",
+  "reason": "robots.txt (checked 18 Dec 2026).",
+  "effect": "One family (FOLDOC) cannot vote; mainly computing facts are affected; this can only lower verification counts."
+ },
+ {
+  "id": "DEV-3",
+  "date": "2026-12-18",
+  "decision": "D64",
+  "written_before_results": true,
+  "section": "6d (Study 4)",
+  "registered": "A new confirmatory set of planted false facts made after the freeze (seed 20261115, never used in development), with the same kinds as the development sets.",
+  "actual": "The development generators in vidya/verify3_run.py are used unchanged with seed 20261115 in place of 20261111 (groups draw with 20261115, 20261116, 20261117). Some generators (curated swaps, number changes, fixed word lists) do not depend on the seed, so 859 of the 1,405 planted facts have the same text as a development planted fact. They are kept, as the registered generators make them, and flagged. The registered P1(a) result uses all 1,405; the rate on the 546 planted facts never seen in development is also reported as a sensitivity result.",
+  "reason": "Found when the set was generated (plan step, before any verification).",
+  "effect": "Part of the planted set was seen in development, where the verifier was tuned, so P1(a) on all 1,405 may look better than on unseen errors; the 546-fact rate shows this."
+ },
+ {
+  "id": "DEV-4",
+  "date": "2026-12-18",
+  "decision": "D64",
+  "written_before_results": true,
+  "section": "4.2 data cut-off; 6d",
+  "registered": "The date of the single confirmatory fetch will be recorded on OSF before analysis.",
+  "actual": "The OSF registration cannot be edited. The fetch dates are recorded in DECISIONS.md D64, in this file and in the run manifests, committed to the public GitHub work branch added-content-tools before the analysis.",
+  "reason": "OSF registrations are read-only.",
+  "effect": "None on results."
+ }
+]
