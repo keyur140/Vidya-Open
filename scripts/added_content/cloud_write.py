@@ -87,6 +87,9 @@ def main() -> None:
         except Exception as ex:                                  # noqa: BLE001
             print("FAIL\n- not JSON:", ex)
             return
+        import fcntl                                            # several writers: one read-check-write at a time
+        lockf = open(W.OUTDIR / "cloud_lessons.lock", "w")
+        fcntl.flock(lockf, fcntl.LOCK_EX)
         old = stored()
         mine = [x for x in old if x.get("rid") == rid]
         if mine and "--replace" not in sys.argv:
@@ -114,7 +117,9 @@ def main() -> None:
         recs = [{"rid": rid, "field": r["field"], "level": r["level"], "hint": tp[l["topic"]]["hint"],
                  "sources": [f"{s['curriculum']}:{s['code']}" for s in groups[tp[l["topic"]]["gid"]]["sources"]],
                  "lesson": l, "via": "cloud", "written_utc": now} for l in data["lessons"]]
-        OUT.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rest + recs), encoding="utf-8")
+        tmp = OUT.with_suffix(".tmp")
+        tmp.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rest + recs), encoding="utf-8")
+        tmp.replace(OUT)
         (CLAIMS / rid).unlink(missing_ok=True)
         print("PASS", rid, len(recs), "lessons" + (" (replaced)" if mine else ""))
     elif cmd == "status":
