@@ -16,6 +16,7 @@ Usage: python3 scripts/curricula/openalex_topics.py   (reads data/_cache/curricu
 from __future__ import annotations
 
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -46,7 +47,7 @@ SUB = {"Agronomy and Crop Science": "0811", "Animal Science and Zoology": "0511"
        "Pharmacy": "0916", "Medical Laboratory Technology": "0914", "Health Information Management": "0322", "Emergency Medical Services": "0912",
        "Complementary and Manual Therapy": "0917", "Complementary and alternative medicine": "0917", "Radiology, Nuclear Medicine and Imaging": "0914",
        "Geriatrics and Gerontology": "0921", "Pediatrics, Perinatology and Child Health": "0912", "Obstetrics and Gynecology": "0913",
-       "Public Health, Environmental and Occupational Health": "1022", "Rehabilitation": "0915", "Pharmacology (medical)": "0916",
+       "Public Health, Environmental and Occupational Health": "0912", "Rehabilitation": "0915", "Pharmacology (medical)": "0916",
        "Nutrition and Dietetics": "0915", "Applied Microbiology and Biotechnology": "0512", "Microbiology": "0511", "Parasitology": "0511",
        "Ecology, Evolution, Behavior and Systematics": "0511", "Insect Science": "0511", "Plant Science": "0511",
        "Biophysics": "0512", "Geography, Planning and Development": "0731", "Urban Studies": "0731", "Law": "0421",
@@ -65,7 +66,14 @@ def main() -> None:
     for t in raw:
         kw = [k["display_name"] for k in (t.get("keywords") or [])][:10]
         sub, fld = t["subfield"]["display_name"], t["field"]["display_name"]
-        topics.append({"code": t["id"].rsplit("/", 1)[-1], "isced_level": 8, "field": SUB.get(sub, FIELD[fld]),
+        field = SUB.get(sub, FIELD[fld])
+        if sub == "Public Health, Environmental and Occupational Health":   # one OpenAlex subfield, three ISCED fields
+            name = t["display_name"] + " " + " ".join(kw)
+            if re.search(r"(?i)occupational|workplace|work-related|worker|ergonom|industrial hygiene", name):
+                field = "1022"
+            elif re.search(r"(?i)sanitation|drinking water|water supply|wastewater|waste management|solid waste", name):
+                field = "1021"
+        topics.append({"code": t["id"].rsplit("/", 1)[-1], "isced_level": 8, "field": field,
                        "openalex_subfield": sub, "label": t["display_name"],
                        "topic": t["display_name"] + ". " + "; ".join(kw)})
     out = {"curriculum": "OpenAlex research topics (level 8)", "country": "world", "publisher": "OurResearch (OpenAlex)", "licence": "CC0 1.0",

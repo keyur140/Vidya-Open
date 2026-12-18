@@ -82,7 +82,8 @@ def check(r: dict, data: dict, taken_ids: set) -> list[str]:
     want = [t["n"] for t in r["topics"]]
     if [l.get("topic") for l in ls] != want:
         e.append(f"topics are {[l.get('topic') for l in ls]}, expected {want}")
-    taught = {t.lower() for t in r["taught"]}
+    from term_check import norm as tnorm                 # same spelling rule as the term gate (plural s, punctuation)
+    taught = {tnorm(t) for t in r["taught"]}
     keys, titles, ids = set(), set(), set()
     for l in ls:
         if l.get("level") != r["level"]:
@@ -90,7 +91,7 @@ def check(r: dict, data: dict, taken_ids: set) -> list[str]:
         e += [f"topic {l.get('topic')} ({l.get('id')}): {m}" for m in G.check_lesson(l)]
         for f in l.get("facts") or []:
             for k in G.GAP.findall(f):
-                key = k[0].strip().lower()
+                key = tnorm(k[0])
                 if key in taught:
                     e.append(f"topic {l.get('topic')}: key term {key!r} is already taught in this field; choose another fact")
                 if key in keys:

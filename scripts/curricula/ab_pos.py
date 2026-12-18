@@ -132,7 +132,7 @@ def main() -> None:
                     body = [h + (": " + "; ".join(subs) if subs else "") for h, subs in cts_outcomes((t.get("content") or {}).get("en-ca", ""))]
                     body = body or [plain((t.get("content") or {}).get("en-ca", ""))]
                 body = [b for b in body if len(b.split()) >= 3 and not re.match(r"(?i)(students will be encouraged|appreciate|demonstrate basic competencies|create a transitional strategy)", b)]
-                generic = (not tname) or re.match(r"(?i)^(outcome|prescribed general outcome|program of studies|general outcome|specific outcome|objective|rationale|overview)s?\b", tname)
+                generic = (not tname) or re.match(r"(?i)^(outcome|prescribed general outcome|program of studies|general outcome|specific outcome|objective|rationale|overview|learning outcome|the learning process|learning process)s?\b", tname)
                 if voc or generic:
                     if units and units[-1][0] == ctitle:
                         units[-1][1].extend(body)
@@ -143,6 +143,9 @@ def main() -> None:
             for k, (title, body) in enumerate(units, 1):
                 if (not body and not voc) or re.search(r"(?i)\b(project|practicum|internship|work experience|special projects)\b", title):
                     continue                                   # project and practicum courses apply other courses; no topic of their own
+                gm = re.match(r"(?i)^(grade \d+|kindergarten)(?:,\s*(.*))?$", title)
+                if gm:                                         # a grade alone is not a topic name: give the program
+                    title = f"{names.get(pos, pos)}: {gm.group(2)} ({gm.group(1)})" if gm.group(2) else f"{names.get(pos, pos)} ({gm.group(1)})"
                 tc = f"AB-{code}-{k}"
                 text = title + ". " + " ".join(body)
                 texts[tc] = text[:4000]

@@ -41,45 +41,14 @@
   ],
   "index": "https://education.gov.scot/curriculum-for-excellence/experiences-and-outcomes/"
  },
- "rule": "one topic per coded statement. The words of a statement are read from the PDF table by column (Early, First, Second, Third, Fourth), so statements in neighbouring columns are not mixed. Level from the code: 0 (early) -> ISCED 0; 1 and 2 (first, second) -> ISCED 1; 3 and 4 (third, fourth) -> ISCED 2. Field by curriculum area (sciences by organiser). A statement shared by two codes is kept once with both codes. Statements that span two columns in the PDF cannot be read reliably this way; text that starts in lower case, holds pieces of codes or has fewer than 6 words is left out and counted.",
+ "rule": "one topic per coded statement. The words of a statement are read from the PDF table by column (Early, First, Second, Third, Fourth), so statements in neighbouring columns are not mixed. Level from the code: 0 (early) -> ISCED 0; 1 and 2 (first, second) -> ISCED 1; 3 and 4 (third, fourth) -> ISCED 2. Field by curriculum area (sciences by organiser). A statement shared by two codes is kept once with both codes. Statements that span two columns in the PDF cannot be read reliably this way: a statement with a line whose words run from one column into the next without the column gap, or text that starts in lower case, holds pieces of codes or has fewer than 6 words, is left out and counted. Words are given to a column by their left edge against the column's line start (revision of 18 Dec 23:10, after one-letter words at line starts were found in the neighbouring column).",
  "status": "exploratory (plan 6e, E4)",
  "written_by": "machine-extracted statements as published (no paraphrase)",
  "codes_left_out_unreadable_layout": {
   "sciences": [
-   "SCN 0-05a",
-   "SCN 1-05a",
-   "SCN 2-01a",
-   "SCN 2-02a",
-   "SCN 2-03a",
-   "SCN 2-05a",
-   "SCN 2-08a",
-   "SCN 2-09a",
-   "SCN 2-12b",
-   "SCN 2-13a",
-   "SCN 2-16a",
-   "SCN 2-18a",
-   "SCN 2-19a",
-   "TCH 2-02b"
+   "SCN 1-03a"
   ],
   "numeracy and mathematics": [
-   "MNU 2-01a",
-   "MNU 2-02a",
-   "MNU 2-07a",
-   "MNU 2-07b",
-   "MNU 2-09a",
-   "MNU 2-09b",
-   "MNU 2-09c",
-   "MNU 2-10a",
-   "MNU 2-10b",
-   "MNU 2-11a",
-   "MNU 2-11b",
-   "MNU 2-11c",
-   "MNU 2-20b",
-   "MTH 2-07c",
-   "MTH 2-12a",
-   "MTH 2-15a",
-   "MTH 2-16c",
-   "MTH 2-17a",
    "MTH 2-18a",
    "MTH 2-19a",
    "MTH 2-21a",
@@ -92,8 +61,11 @@
    "TCH 2-03a"
   ],
   "expressive arts": [
+   "EXA 0-01a",
    "EXA 0-04a",
+   "EXA 0-06a",
    "EXA 0-07a",
+   "EXA 0-10a",
    "EXA 0-11a",
    "EXA 0-15a",
    "EXA 1-01a",
@@ -102,6 +74,7 @@
    "EXA 1-06a",
    "EXA 1-09a",
    "EXA 1-10a",
+   "EXA 1-11a",
    "EXA 1-13a",
    "EXA 1-18a",
    "EXA 1-19a",
@@ -140,10 +113,12 @@
    "HWB 0-18a",
    "HWB 0-20a",
    "HWB 0-29a",
+   "HWB 0-30a",
    "HWB 0-33a",
    "HWB 0-44a",
    "HWB 0-44b",
    "HWB 0-45a",
+   "HWB 0-45b",
    "HWB 0-47a",
    "HWB 0-47b",
    "HWB 0-48a",
@@ -176,6 +151,7 @@
    "HWB 1-44a",
    "HWB 1-44b",
    "HWB 1-45a",
+   "HWB 1-45b",
    "HWB 1-47a",
    "HWB 1-47b",
    "HWB 1-48a",
@@ -189,20 +165,10 @@
    "HWB 2-27a",
    "HWB 2-28a",
    "HWB 2-30a",
-   "HWB 2-32a",
    "HWB 2-35a",
-   "HWB 2-37a",
-   "HWB 2-38a",
+   "HWB 2-39a",
    "HWB 2-40a",
-   "HWB 2-41a",
-   "HWB 2-42a",
-   "HWB 2-43a",
-   "HWB 2-44a",
-   "HWB 2-44b",
-   "HWB 2-45a",
-   "HWB 2-49a",
-   "HWB 2-50a",
-   "HWB 2-51a",
+   "HWB 2-45b",
    "HWB 3-01a",
    "HWB 3-02a",
    "HWB 3-03a",
@@ -231,13 +197,16 @@
    "HWB 3-29a",
    "HWB 3-30a",
    "HWB 3-34a",
+   "HWB 3-36a",
    "HWB 3-38a",
+   "HWB 3-39a",
    "HWB 3-40a",
    "HWB 3-40b",
    "HWB 3-41a",
    "HWB 3-41b",
    "HWB 3-42a",
    "HWB 3-43a",
+   "HWB 3-43b",
    "HWB 3-44a",
    "HWB 3-44b",
    "HWB 3-44c",
@@ -252,6 +221,7 @@
    "HWB 3-49a",
    "HWB 3-49b",
    "HWB 3-51a",
+   "HWB 3-51b",
    "HWB 4-01a",
    "HWB 4-02a",
    "HWB 4-03a",
@@ -297,66 +267,39 @@
   ],
   "religious and moral education": [
    "RME 0-07a",
+   "RME 0-09a",
    "RME 1-08a",
    "RME 1-09a",
-   "RME 2-01c",
-   "RME 2-02b",
-   "RME 2-03a",
-   "RME 2-03c",
-   "RME 2-04c",
-   "RME 2-05b",
-   "RME 2-06a",
-   "RME 2-06c",
    "RME 2-08a",
    "RME 2-09a",
-   "RME 2-09b",
-   "RME 2-09c",
-   "RME 2-09d",
    "RME 3-07a",
-   "RME 3-08a",
    "RME 4-07a",
    "RME 4-08a",
    "RME 4-09a"
   ],
   "literacy and English": [
-   "ENG 2-03a",
-   "ENG 2-19a",
-   "ENG 2-27a",
    "ENG 3-12a",
    "ENG 3-27a",
    "ENG 4-12a",
    "ENG 4-27a",
-   "LIT 1-01a",
-   "LIT 1-11a",
-   "LIT 1-20a",
-   "LIT 2-01a",
-   "LIT 2-06a",
-   "LIT 2-07a",
    "LIT 2-10a",
-   "LIT 2-11a",
-   "LIT 2-15a",
-   "LIT 2-20a",
-   "LIT 2-21a",
-   "LIT 2-24a",
-   "LIT 2-25a",
-   "LIT 2-28a",
-   "LIT 2-29a",
-   "LIT 3-01a",
+   "LIT 2-13a",
    "LIT 3-05a",
    "LIT 3-06a",
    "LIT 3-10a",
    "LIT 3-13a",
    "LIT 3-14a",
    "LIT 3-15a",
-   "LIT 3-20a",
    "LIT 3-22a",
-   "LIT 4-01a",
+   "LIT 3-23a",
+   "LIT 3-26a",
+   "LIT 3-28a",
    "LIT 4-05a",
    "LIT 4-06a",
    "LIT 4-14a",
    "LIT 4-15a",
-   "LIT 4-20a",
-   "LIT 4-22a"
+   "LIT 4-22a",
+   "LIT 4-26a"
   ]
  },
  "topics": [
@@ -372,14 +315,28 @@
    "area": "sciences",
    "isced_level": 1,
    "field": "0511",
-   "topic": "I can distinguish I between living and non living things. I can sort living things into groups and explain my decisions"
+   "topic": "I can distinguish between living and non living things. I can sort living things into groups and explain my decisions"
   },
   {
    "code": "SCN 1-02a",
    "area": "sciences",
    "isced_level": 1,
    "field": "0511",
-   "topic": "I can explore I examples of food chains and show an appreciation of how animals and plants depend on each other for food"
+   "topic": "I can explore examples of food chains and show an appreciation of how animals and plants depend on each other for food"
+  },
+  {
+   "code": "SCN 2-01a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0511",
+   "topic": "I can identify and classify examples of living things, past and present, to help me appreciate their diversity. I can relate physical and behavioural characteristics to their survival or extinction"
+  },
+  {
+   "code": "SCN 2-02a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0511",
+   "topic": "I can use my knowledge of the interactions and energy flow between plants and animals in ecosystems, food chains and webs. I have contributed to the design or conservation of a wildlife area"
   },
   {
    "code": "SCN 2-02b",
@@ -424,18 +381,11 @@
    "topic": "I can contribute to the design of an investigation to show the effects of different factors on the rate of aerobic respiration and explain my findings"
   },
   {
-   "code": "SCN 0-03a",
-   "area": "sciences",
-   "isced_level": 0,
-   "field": "0511",
-   "topic": "I have helped to grow plants and can name their basic parts. I can talk about how they grow and what I need to do to look after them"
-  },
-  {
-   "code": "SCN 1-03a",
+   "code": "SCN 2-03a",
    "area": "sciences",
    "isced_level": 1,
    "field": "0511",
-   "topic": "I can help to design I experiments to find out what plants need in order to grow and develop. I can observe and record my findings and from what I have learned I can grow healthy plants in school"
+   "topic": "I have collaborated in the design of an investigation into the effects of fertilisers on the growth of plants. I can express an informed view of the risks and benefits of their use"
   },
   {
    "code": "SCN 3-03a",
@@ -480,6 +430,13 @@
    "topic": "Through exploring non- renewable energy sources, I can describe how they are used in Scotland today and express an informed view on the implications for their future use"
   },
   {
+   "code": "TCH 2-02b",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0613",
+   "topic": "I can investigate the use and development of renewable and sustainable energy to gain an awareness of their growing importance in Scotland or beyond"
+  },
+  {
    "code": "SCN 3-04a",
    "area": "sciences",
    "isced_level": 2,
@@ -506,6 +463,20 @@
    "isced_level": 2,
    "field": "0533",
    "topic": "Through investigation, I can explain the formation and use of fossil fuels and contribute to discussions on the responsible use and conservation of finite resources"
+  },
+  {
+   "code": "SCN 0-05a / SCN 1-05a",
+   "area": "sciences",
+   "isced_level": 0,
+   "field": "0533",
+   "topic": "By investigating how water can change from one form to another, I can relate my findings to everyday experiences"
+  },
+  {
+   "code": "SCN 2-05a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0533",
+   "topic": "I can apply my knowledge of how water changes state to help me understand the processes involved in the water cycle in nature over time"
   },
   {
    "code": "SCN 3-05a",
@@ -589,7 +560,7 @@
    "area": "sciences",
    "isced_level": 1,
    "field": "0533",
-   "topic": "By exploring the forces I exerted by magnets on other magnets and magnetic materials, I can contribute to the design of a game"
+   "topic": "By exploring the forces exerted by magnets on other magnets and magnetic materials, I can contribute to the design of a game"
   },
   {
    "code": "SCN 2-07a",
@@ -597,6 +568,13 @@
    "isced_level": 1,
    "field": "0533",
    "topic": "By investigating how friction, including air resistance, affects motion, I can suggest ways to improve efficiency in moving objects"
+  },
+  {
+   "code": "SCN 2-08a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0533",
+   "topic": "I have collaborated in investigations to compare magnetic, electrostatic and gravitational forces and have explored their practical applications"
   },
   {
    "code": "SCN 3-07a",
@@ -659,7 +637,14 @@
    "area": "sciences",
    "isced_level": 1,
    "field": "0533",
-   "topic": "I can describe an I electrical circuit as a continuous loop of conducting materials. I can combine simple components in a series circuit to make a game or model"
+   "topic": "I can describe an electrical circuit as a continuous loop of conducting materials. I can combine simple components in a series circuit to make a game or model"
+  },
+  {
+   "code": "SCN 2-09a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0533",
+   "topic": "I have used a range of electrical components to help to make a variety of circuits for differing purposes. I can represent my circuit using symbols and describe the transfer of energy around the circuit"
   },
   {
    "code": "SCN 3-09a",
@@ -799,14 +784,14 @@
    "area": "sciences",
    "isced_level": 1,
    "field": "0511",
-   "topic": "I have explored my I senses and can discuss their reliability and limitations in responding to the environment"
+   "topic": "I have explored my senses and can discuss their reliability and limitations in responding to the environment"
   },
   {
    "code": "SCN 1-13a",
    "area": "sciences",
    "isced_level": 1,
    "field": "0511",
-   "topic": "I know the symptoms I of some common diseases caused by germs. I can explain how they are spread and discuss how some methods of preventing and treating disease benefit society"
+   "topic": "I know the symptoms of some common diseases caused by germs. I can explain how they are spread and discuss how some methods of preventing and treating disease benefit society"
   },
   {
    "code": "SCN 2-12a",
@@ -814,6 +799,20 @@
    "isced_level": 1,
    "field": "0511",
    "topic": "By investigating some body systems and potential problems which they may develop, I can make informed decisions to help me to maintain my health and wellbeing"
+  },
+  {
+   "code": "SCN 2-12b",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0511",
+   "topic": "I have explored the structure and function of sensory organs to develop my understanding of body actions in response to outside conditions"
+  },
+  {
+   "code": "SCN 2-13a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0511",
+   "topic": "I have contributed to investigations into the role of microorganisms in producing and breaking down some materials"
   },
   {
    "code": "SCN 3-12a",
@@ -967,7 +966,7 @@
    "area": "sciences",
    "isced_level": 1,
    "field": "0531",
-   "topic": "I can make and test I predictions about solids dissolving in water and can relate my findings to the world around me"
+   "topic": "I can make and test predictions about solids dissolving in water and can relate my findings to the world around me"
   },
   {
    "code": "SCN 2-15a",
@@ -975,6 +974,13 @@
    "isced_level": 1,
    "field": "0531",
    "topic": "By contributing to investigations into familiar changes in substances to produce other substances, I can describe how their characteristics have changed"
+  },
+  {
+   "code": "SCN 2-16a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0531",
+   "topic": "I have participated in practical activities to separate simple mixtures of substances and can relate my findings to my everyday experience"
   },
   {
    "code": "SCN 3-15a",
@@ -1066,6 +1072,20 @@
    "isced_level": 2,
    "field": "0531",
    "topic": "I have explored how different materials can be derived from crude oil and their uses. I can explain the importance of carbon compounds in our lives"
+  },
+  {
+   "code": "SCN 2-18a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0531",
+   "topic": "I have investigated different water samples from the environment and explored methods that can be used to clean and conserve water and I am aware of the properties and uses of water"
+  },
+  {
+   "code": "SCN 2-19a",
+   "area": "sciences",
+   "isced_level": 1,
+   "field": "0531",
+   "topic": "I have collaborated in activities which safely demonstrate simple chemical reactions using everyday chemicals. I can show an appreciation of a chemical reaction as being a change in which different materials are made"
   },
   {
    "code": "SCN 3-18a",
@@ -1191,14 +1211,14 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I can share ideas with I others to develop ways of estimating the answer to a calculation or problem, work out the actual answer, then check my solution by comparing it with the estimate"
+   "topic": "I can share ideas with others to develop ways of estimating the answer to a calculation or problem, work out the actual answer, then check my solution by comparing it with the estimate"
   },
   {
    "code": "MNU 1-02a",
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I have investigated I how whole numbers are constructed, can understand the importance of zero within the system and can use my knowledge to explain the link between a digit, its place and its value"
+   "topic": "I have investigated how whole numbers are constructed, can understand the importance of zero within the system and can use my knowledge to explain the link between a digit, its place and its value"
   },
   {
    "code": "MNU 1-03a",
@@ -1206,6 +1226,20 @@
    "isced_level": 1,
    "field": "0541",
    "topic": "I can use addition, subtraction, multiplication and division when solving problems, making best use of the mental strategies and written skills I have developed"
+  },
+  {
+   "code": "MNU 2-01a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can use my knowledge of rounding to routinely estimate the answer to a problem then, after calculating, decide if my answer is reasonable, sharing my solution with others"
+  },
+  {
+   "code": "MNU 2-02a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I have extended the range of whole numbers I can work with and having explored how decimal fractions are constructed, can explain the link between a digit, its place and its value"
   },
   {
    "code": "MNU 2-03a",
@@ -1338,14 +1372,14 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "Having explored I fractions by taking part in practical activities, I can show my understanding of: • how a single item can be shared equally • the notation and I vocabulary associated with fractions • where simple fractions lie on the number line"
+   "topic": "Having explored fractions by taking part in practical activities, I can show my understanding of: • how a single item can be shared equally • the notation and vocabulary associated with fractions • where simple fractions lie on the number line"
   },
   {
    "code": "MNU 1-07b",
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "Through exploring how I groups of items can be shared equally, I can find a fraction of an amount by applying my knowledge of division"
+   "topic": "Through exploring how groups of items can be shared equally, I can find a fraction of an amount by applying my knowledge of division"
   },
   {
    "code": "MTH 1-07c",
@@ -1353,6 +1387,27 @@
    "isced_level": 1,
    "field": "0541",
    "topic": "Through taking part in practical activities including use of pictorial representations, I can demonstrate my understanding of simple fractions which are equivalent"
+  },
+  {
+   "code": "MNU 2-07a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I have investigated the everyday contexts in which simple fractions, percentages or decimal fractions are used and can carry out the necessary calculations to solve related problems"
+  },
+  {
+   "code": "MNU 2-07b",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can show the equivalent forms of simple fractions, decimal fractions and percentages and can choose my preferred form when solving a problem, explaining my choice of method"
+  },
+  {
+   "code": "MTH 2-07c",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I have investigated how a set of equivalent fractions can be created, understanding the meaning of simplest form, and can apply my knowledge to compare and order the most commonly used fractions"
   },
   {
    "code": "MNU 3-07a",
@@ -1450,14 +1505,35 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I can use money to I pay for items and can work out how much change I should I receive"
+   "topic": "I can use money to pay for items and can work out how much change I should receive"
   },
   {
    "code": "MNU 1-09b",
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I I have investigated how different combinations of coins and notes can be used to pay for goods or be given in change"
+   "topic": "I have investigated how different combinations of coins and notes can be used to pay for goods or be given in change"
+  },
+  {
+   "code": "MNU 2-09a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can manage money, compare costs from different retailers, and determine what I can afford to buy"
+  },
+  {
+   "code": "MNU 2-09b",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I understand the costs, benefits and risks of using bank cards to purchase goods or obtain cash and realise that budgeting is important"
+  },
+  {
+   "code": "MNU 2-09c",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can use the terms profit and loss in buying and selling activities and can make simple calculations for this"
   },
   {
    "code": "MNU 0-10a",
@@ -1471,7 +1547,7 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I can tell the time using I 12 hour clocks, realising there is a link with 24 hour notation, explain how it impacts on my daily routine and ensure that I am organised and ready I for events throughout my day"
+   "topic": "I can tell the time using 12 hour clocks, realising there is a link with 24 hour notation, explain how it impacts on my daily routine and ensure that I am organised and ready for events throughout my day"
   },
   {
    "code": "MNU 1-10b",
@@ -1486,6 +1562,20 @@
    "isced_level": 1,
    "field": "0541",
    "topic": "I have begun to develop a sense of how long tasks take by measuring the time taken to complete a range of activities using a variety of timers"
+  },
+  {
+   "code": "MNU 2-10a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can use and interpret electronic and paper-based timetables and schedules to plan events and activities, and make time calculations as part of my planning"
+  },
+  {
+   "code": "MNU 2-10b",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can carry out practical tasks and investigations involving timed events and can explain which unit of time would be most appropriate to use"
   },
   {
    "code": "MNU 2-10c",
@@ -1527,14 +1617,35 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I can estimate how I long or heavy an object is, or what amount it holds, using everyday things as a guide, then measure or weigh it using I appropriate instruments and units"
+   "topic": "I can estimate how long or heavy an object is, or what amount it holds, using everyday things as a guide, then measure or weigh it using appropriate instruments and units"
   },
   {
    "code": "MNU 1-11b",
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I can estimate the area of a shape by counting squares or other I methods"
+   "topic": "I can estimate the area of a shape by counting squares or other methods"
+  },
+  {
+   "code": "MNU 2-11a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can use my knowledge of the sizes of familiar objects or places to assist me when making an estimate of measure"
+  },
+  {
+   "code": "MNU 2-11b",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can use the common units of measure, convert between related units of the metric system and carry out calculations when solving problems"
+  },
+  {
+   "code": "MNU 2-11c",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can explain how different methods can be used to find the perimeter and area of a simple 2D shape or volume of a simple 3D object"
   },
   {
    "code": "MNU 3-11a",
@@ -1576,7 +1687,14 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I have discussed the I important part that numbers play in the world and explored a variety of systems that have been used by civilisations throughout history to record numbers"
+   "topic": "I have discussed the important part that numbers play in the world and explored a variety of systems that have been used by civilisations throughout history to record numbers"
+  },
+  {
+   "code": "MTH 2-12a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I have worked with others to explore, and present our findings on, how mathematics impacts on the world and the important part it has played in advances and inventions"
   },
   {
    "code": "MTH 3-12a",
@@ -1702,7 +1820,7 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I can compare, I describe and show number relationships, using appropriate vocabulary and the symbols for equals, not equal to, less than and greater than"
+   "topic": "I can compare, describe and show number relationships, using appropriate vocabulary and the symbols for equals, not equal to, less than and greater than"
   },
   {
    "code": "MTH 1-15b",
@@ -1710,6 +1828,13 @@
    "isced_level": 1,
    "field": "0541",
    "topic": "When a picture or symbol is used to replace a number in a number statement, I can find its value using my knowledge of number facts and explain my thinking to others"
+  },
+  {
+   "code": "MTH 2-15a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can apply my knowledge of number facts to solve problems where an unknown value is represented by a symbol or letter"
   },
   {
    "code": "MTH 0-16a",
@@ -1747,6 +1872,13 @@
    "topic": "Through practical activities, I can show my understanding of the relationship between 3D objects and their nets"
   },
   {
+   "code": "MTH 2-16c",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I can draw 2D shapes and make representations of 3D objects using an appropriate range of methods and efficient use of resources"
+  },
+  {
    "code": "MTH 3-16a",
    "area": "numeracy and mathematics",
    "isced_level": 2,
@@ -1779,7 +1911,14 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I can describe, follow I and record routes and journeys using signs, words and angles associated with direction and turning"
+   "topic": "I can describe, follow and record routes and journeys using signs, words and angles associated with direction and turning"
+  },
+  {
+   "code": "MTH 2-17a",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I have investigated angles in the environment, and can discuss, describe and classify angles using appropriate mathematical vocabulary"
   },
   {
    "code": "MTH 2-17b",
@@ -1842,14 +1981,14 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I have developed an I awareness of where grid reference systems are used in everyday contexts and can use them to locate and describe position"
+   "topic": "I have developed an awareness of where grid reference systems are used in everyday contexts and can use them to locate and describe position"
   },
   {
    "code": "MTH 1-19a",
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I have explored I symmetry in my own and the wider environment and can create and recognise symmetrical pictures, patterns and shapes"
+   "topic": "I have explored symmetry in my own and the wider environment and can create and recognise symmetrical pictures, patterns and shapes"
   },
   {
    "code": "MTH 4-18a",
@@ -1912,14 +2051,14 @@
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "I have used a range of ways to collect information and can I sort it in a logical, organised and imaginative way using my own and others’ criteria"
+   "topic": "I have used a range of ways to collect information and can sort it in a logical, organised and imaginative way using my own and others’ criteria"
   },
   {
    "code": "MTH 1-21a",
    "area": "numeracy and mathematics",
    "isced_level": 1,
    "field": "0541",
-   "topic": "Using technology and I other methods, I can display data simply, clearly and accurately by creating tables, charts and diagrams, using simple labelling and scale"
+   "topic": "Using technology and other methods, I can display data simply, clearly and accurately by creating tables, charts and diagrams, using simple labelling and scale"
   },
   {
    "code": "MNU 2-20a",
@@ -1927,6 +2066,13 @@
    "isced_level": 1,
    "field": "0541",
    "topic": "Having discussed the variety of ways and range of media used to present data, I can interpret and draw conclusions from the information displayed, recognising that the presentation may be misleading"
+  },
+  {
+   "code": "MNU 2-20b",
+   "area": "numeracy and mathematics",
+   "isced_level": 1,
+   "field": "0541",
+   "topic": "I have carried out investigations and surveys, devising and using a variety of methods to gather information and have worked with others to collate, organise and communicate the results in an appropriate way"
   },
   {
    "code": "MNU 3-20a",
@@ -3609,13 +3755,6 @@
    "topic": "Through creating a range of reference material, I can demonstrate my skills of observing and recording and apply them to work in other areas of the curriculum"
   },
   {
-   "code": "EXA 0-06a",
-   "area": "expressive arts",
-   "isced_level": 0,
-   "field": "0213",
-   "topic": "Inspired by a range of stimuli, I feelings through activities within Working on my own and with others, I use my curiosity and imagination to solve design problems"
-  },
-  {
    "code": "EXA 2-06a",
    "area": "expressive arts",
    "isced_level": 1,
@@ -3656,13 +3795,6 @@
    "isced_level": 0,
    "field": "0215",
    "topic": "I have the opportunity and freedom to choose and explore ways that I can move rhythmically, expressively and playfully"
-  },
-  {
-   "code": "EXA 0-10a",
-   "area": "expressive arts",
-   "isced_level": 0,
-   "field": "0215",
-   "topic": "Inspired by a range of stimuli, I work in dance. I have opportunities to enjoy taking part in dance experiences"
   },
   {
    "code": "EXA 1-08a",
@@ -3984,7 +4116,7 @@
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "I am developing skills I and techniques and improving my level of performance and fitness"
+   "topic": "I am developing skills and techniques and improving my level of performance and fitness"
   },
   {
    "code": "HWB 4-21a",
@@ -4082,7 +4214,7 @@
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "Within and beyond my I place of learning I am enjoying daily opportunities to participate in physical activities and sport, making use of available indoor and outdoor space"
+   "topic": "Within and beyond my place of learning I am enjoying daily opportunities to participate in physical activities and sport, making use of available indoor and outdoor space"
   },
   {
    "code": "HWB 4-25a",
@@ -4117,14 +4249,14 @@
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "I am aware of the role I physical activity plays in keeping me healthy and know that I also need to sleep and rest, to look after my body"
+   "topic": "I am aware of the role physical activity plays in keeping me healthy and know that I also need to sleep and rest, to look after my body"
   },
   {
    "code": "HWB 1-28a",
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "I understand that my I body needs energy to function and that this comes from the food I eat. I am exploring how physical activity contributes to my health and wellbeing"
+   "topic": "I understand that my body needs energy to function and that this comes from the food I eat. I am exploring how physical activity contributes to my health and wellbeing"
   },
   {
    "code": "HWB 4-28a",
@@ -4132,13 +4264,6 @@
    "isced_level": 2,
    "field": "0912",
    "topic": "I have investigated factors which can influence participation in physical activity and food choices, and the impact of activity on population health in the Scottish and wider contexts. I can use this information to discuss policies and inform my own health choices"
-  },
-  {
-   "code": "HWB 0-30a",
-   "area": "health and wellbeing",
-   "isced_level": 0,
-   "field": "0912",
-   "topic": "I enjoy eating a diversity Together we enjoy handling, tasting, talking and learning about different foods, discovering ways in which eating and drinking may help us to grow and keep healthy"
   },
   {
    "code": "HWB 1-30b",
@@ -4215,7 +4340,14 @@
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "I am beginning to I understand that nutritional needs change at different stages of life, for example the role of breastfeeding in infant nutrition"
+   "topic": "I am beginning to understand that nutritional needs change at different stages of life, for example the role of breastfeeding in infant nutrition"
+  },
+  {
+   "code": "HWB 2-32a",
+   "area": "health and wellbeing",
+   "isced_level": 1,
+   "field": "0912",
+   "topic": "I understand that people at different life stages have differing nutritional needs and that some people may eat or avoid certain foods"
   },
   {
    "code": "HWB 2-33a",
@@ -4237,13 +4369,6 @@
    "isced_level": 1,
    "field": "0912",
    "topic": "By investigating food labelling systems, I can begin to understand how to use them to make healthy food choices"
-  },
-  {
-   "code": "HWB 3-36a",
-   "area": "health and wellbeing",
-   "isced_level": 2,
-   "field": "0912",
-   "topic": "Having explored a range of choice, I can discuss how this individual’s health. Using my knowledge of nutrition and current healthy eating advice, I can evaluate the information on food packaging, enabling me to make informed choices when preparing and cooking healthy dishes"
   },
   {
    "code": "HWB 4-35a",
@@ -4271,7 +4396,14 @@
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "I am discovering the I different ways that advertising and the media can affect my choices"
+   "topic": "I am discovering the different ways that advertising and the media can affect my choices"
+  },
+  {
+   "code": "HWB 2-37a",
+   "area": "health and wellbeing",
+   "isced_level": 1,
+   "field": "0912",
+   "topic": "I can understand how advertising and the media are used to influence consumers"
   },
   {
    "code": "HWB 4-37a",
@@ -4299,14 +4431,14 @@
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "I know that there are I medicines and some other substances that can be used in a safe way to improve health and I am becoming aware of how choices I make can affect my health and wellbeing"
+   "topic": "I know that there are medicines and some other substances that can be used in a safe way to improve health and I am becoming aware of how choices I make can affect my health and wellbeing"
   },
   {
-   "code": "HWB 2-39a / HWB 3-39a",
+   "code": "HWB 2-38a",
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "I understand the positive effects have on the mind and body but negative and serious physical, legal consequences of the misuse media and peer groups as values can influence how I feel the impact this may have"
+   "topic": "I understand the effect that a range of substances including tobacco and alcohol can have on the body"
   },
   {
    "code": "HWB 4-39a",
@@ -4316,18 +4448,25 @@
    "topic": "Through investigation, I can explain how images of substance use and misuse can influence people’s behaviour"
   },
   {
-   "code": "HWB 1-42a",
+   "code": "HWB 2-41a",
    "area": "health and wellbeing",
    "isced_level": 1,
    "field": "0912",
-   "topic": "I I know how to react in I unsafe situations and emergencies"
+   "topic": "I can identify the different kinds of risks associated with the use and misuse of a range of substances"
   },
   {
-   "code": "HWB 3-43b",
+   "code": "HWB 2-42a",
    "area": "health and wellbeing",
-   "isced_level": 2,
+   "isced_level": 1,
    "field": "0912",
-   "topic": "After assessing options and the decisions, I can identify safe and actions. I know that the use of alcohol and the decisions that people sexual health. I know the action I should take incidents and emergencies I understand the impact that can have on a person’s health, options. Through investigating substance misuse in my local community I can reflect on specific issues, and discuss how they are being addressed"
+   "topic": "I know of actions I can take to help someone in an emergency"
+  },
+  {
+   "code": "HWB 2-43a",
+   "area": "health and wellbeing",
+   "isced_level": 1,
+   "field": "0912",
+   "topic": "I understand the impact that misuse of substances can have on individuals, their families and friends"
   },
   {
    "code": "HWB 4-43b",
@@ -4351,11 +4490,32 @@
    "topic": "I can show ways of getting help in unsafe situations and emergencies"
   },
   {
-   "code": "HWB 0-45b / HWB 1-45b",
+   "code": "HWB 1-42a",
    "area": "health and wellbeing",
-   "isced_level": 0,
+   "isced_level": 1,
    "field": "0912",
-   "topic": "I understand the importance of others in relationships, and can I understand and can demonstrate required to sustain different types I understand and can explain for, commitment, trust and respect relationships. I understand the relationships including marriage. I recognise that power can exist be used positively as well as and respond appropriately to"
+   "topic": "I know how to react in unsafe situations and emergencies"
+  },
+  {
+   "code": "HWB 2-44a",
+   "area": "health and wellbeing",
+   "isced_level": 1,
+   "field": "0912",
+   "topic": "I understand that a wide range of different kinds of friendships and relationships exist"
+  },
+  {
+   "code": "HWB 2-44b",
+   "area": "health and wellbeing",
+   "isced_level": 1,
+   "field": "0912",
+   "topic": "I am aware that positive friendships and relationships can promote health and the health and wellbeing of others"
+  },
+  {
+   "code": "HWB 2-45a",
+   "area": "health and wellbeing",
+   "isced_level": 1,
+   "field": "0912",
+   "topic": "I am identifying and practising skills to manage changing relationships and I understand the positive impact this can have on my emotional wellbeing"
   },
   {
    "code": "HWB 2-47a",
@@ -4372,11 +4532,25 @@
    "topic": "I can describe the physical and emotional changes during puberty, understand why they are taking place and the importance of personal hygiene"
   },
   {
-   "code": "HWB 3-51b",
+   "code": "HWB 2-49a",
    "area": "health and wellbeing",
-   "isced_level": 2,
+   "isced_level": 1,
    "field": "0912",
-   "topic": "I know how to manage situations health and wellbeing and am appropriate sexual behaviour. I know where to get support and abuse and I understand that from different kinds of abuse. I can explain the importance and responsibility of being a parent/carer, choices and options. I can explain the support and care necessary to ensure a child is nurtured through the different stages of childhood"
+   "topic": "I know that all forms of abuse are wrong and I am developing the skills to keep myself safe and get help if I need it"
+  },
+  {
+   "code": "HWB 2-50a",
+   "area": "health and wellbeing",
+   "isced_level": 1,
+   "field": "0912",
+   "topic": "I am able to describe how human life begins and how a baby is born"
+  },
+  {
+   "code": "HWB 2-51a",
+   "area": "health and wellbeing",
+   "isced_level": 1,
+   "field": "0912",
+   "topic": "I can describe the role of a parent/carer and the skills, commitment and qualities the role requires"
   },
   {
    "code": "HWB 4-51b",
@@ -4411,7 +4585,7 @@
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
-   "topic": "I can talk about my I own beliefs, or express them in other ways"
+   "topic": "I can talk about my own beliefs, or express them in other ways"
   },
   {
    "code": "RME 2-01a",
@@ -4426,6 +4600,13 @@
    "isced_level": 1,
    "field": "0221",
    "topic": "Through exploring the lives and teachings of Jesus and other figures in Christianity, I am increasing my knowledge and understanding of key Christian beliefs"
+  },
+  {
+   "code": "RME 2-01c",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I can show understanding of Christian beliefs and explore the similarities and differences between these and my developing beliefs"
   },
   {
    "code": "RME 3-01a",
@@ -4488,7 +4669,7 @@
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
-   "topic": "I can describe the key I features of the values of Christianity which are expressed in stories"
+   "topic": "I can describe the key features of the values of Christianity which are expressed in stories"
   },
   {
    "code": "RME 2-02a",
@@ -4496,6 +4677,13 @@
    "isced_level": 1,
    "field": "0221",
    "topic": "Through investigating and reflecting upon the lives and teachings of Jesus and key Christian figures, and drawing upon moral values as expressed in Christianity, I am beginning to understand how these have influenced Christian morality"
+  },
+  {
+   "code": "RME 2-02b",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I can share my developing views about values such as fairness and equality and love, caring, sharing and human rights"
   },
   {
    "code": "RME 3-02a",
@@ -4551,7 +4739,7 @@
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
-   "topic": "Through investigating I the Christian communities in my local area, I am discovering how Christian communities demonstrate their beliefs through prayer, worship and special ceremonies. I am developing respect for the practices and traditions of others"
+   "topic": "Through investigating the Christian communities in my local area, I am discovering how Christian communities demonstrate their beliefs through prayer, worship and special ceremonies. I am developing respect for the practices and traditions of others"
   },
   {
    "code": "RME 1-03b",
@@ -4561,11 +4749,25 @@
    "topic": "I am developing an awareness of the ways in which Christians celebrate different times of year and can relate these to my own life and community"
   },
   {
+   "code": "RME 2-03a",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I am increasing my knowledge and understanding of different forms of Christian worship and artefacts and can explain their importance for Christians"
+  },
+  {
    "code": "RME 2-03b",
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
    "topic": "Through investigating the ways in which Christians mark major life events and times of year, I can explain key features of such festivals and celebrations"
+  },
+  {
+   "code": "RME 2-03c",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I can describe the practices and traditions of Christianity and have considered the way these have influenced Scottish society"
   },
   {
    "code": "RME 4-03a",
@@ -4621,7 +4823,7 @@
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
-   "topic": "I can talk about my I own beliefs, or express them in other ways"
+   "topic": "I can talk about my own beliefs, or express them in other ways"
   },
   {
    "code": "RME 2-04a",
@@ -4636,6 +4838,13 @@
    "isced_level": 1,
    "field": "0221",
    "topic": "Through exploring the lives and teachings of significant figures from world religions, I am increasing my knowledge and understanding of their key beliefs"
+  },
+  {
+   "code": "RME 2-04c",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I can show understanding of the beliefs of world religions and explore the similarities and differences between these and my developing beliefs"
   },
   {
    "code": "RME 3-04a",
@@ -4698,7 +4907,7 @@
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
-   "topic": "I can describe the key features of the values of world religions which are expressed in I stories"
+   "topic": "I can describe the key features of the values of world religions which are expressed in stories"
   },
   {
    "code": "RME 2-05a",
@@ -4706,6 +4915,13 @@
    "isced_level": 1,
    "field": "0221",
    "topic": "Through investigating and reflecting upon the lives and teachings of significant figures from world religions, and drawing upon moral values as expressed in religious scriptures and other stories, I am beginning to understand how these have influenced the morality of world religions"
+  },
+  {
+   "code": "RME 2-05b",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I can share my developing views about values such as fairness and equality and love, caring, sharing and human rights"
   },
   {
    "code": "RME 3-05a",
@@ -4761,7 +4977,7 @@
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
-   "topic": "I am discovering how I followers of world religions demonstrate their beliefs through prayer/meditation, worship and special ceremonies. I am developing respect for the practices and traditions of others"
+   "topic": "I am discovering how followers of world religions demonstrate their beliefs through prayer/meditation, worship and special ceremonies. I am developing respect for the practices and traditions of others"
   },
   {
    "code": "RME 1-06b",
@@ -4771,11 +4987,25 @@
    "topic": "I am developing an awareness of the ways in which followers of world religions celebrate different times of year and can relate these to my own life and community"
   },
   {
+   "code": "RME 2-06a",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I am increasing my knowledge and understanding of different forms of worship and artefacts within world religions and can explain their importance for followers of world religions"
+  },
+  {
    "code": "RME 2-06b",
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
    "topic": "Through investigating and reflecting upon the ways in which followers of world religions mark major life events and times of year, I can explain key features of such festivals and celebrations"
+  },
+  {
+   "code": "RME 2-06c",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I can describe and reflect upon practices and traditions of world religions"
   },
   {
    "code": "RME 3-06a",
@@ -4806,11 +5036,11 @@
    "topic": "I am able to reflect upon my own responses to the challenges and opportunities presented by Scotland’s religious and cultural diversity and extend this reflection to the global context"
   },
   {
-   "code": "RME 0-09a",
+   "code": "RME 2-09b",
    "area": "religious and moral education",
-   "isced_level": 0,
+   "isced_level": 1,
    "field": "0221",
-   "topic": "I am developing respect As I play and learn, I am developing my understanding of what is fair and unfair and why caring and sharing are important"
+   "topic": "I am developing my understanding that people have beliefs and values based upon religious or other positions"
   },
   {
    "code": "RME 3-09a",
@@ -4838,14 +5068,28 @@
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
-   "topic": "I can show my I understanding of values such as caring, sharing, fairness, equality and love"
+   "topic": "I can show my understanding of values such as caring, sharing, fairness, equality and love"
   },
   {
    "code": "RME 1-09c",
    "area": "religious and moral education",
    "isced_level": 1,
    "field": "0221",
-   "topic": "I am becoming aware I that people’s beliefs and values affect their actions"
+   "topic": "I am becoming aware that people’s beliefs and values affect their actions"
+  },
+  {
+   "code": "RME 2-09c",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I can explain why different people think that values such as honesty, respect and compassion are important, and I show respect for others"
+  },
+  {
+   "code": "RME 2-09d",
+   "area": "religious and moral education",
+   "isced_level": 1,
+   "field": "0221",
+   "topic": "I am developing my understanding of how my own and other people’s beliefs and values affect their actions"
   },
   {
    "code": "RME 3-09c",
@@ -4887,7 +5131,7 @@
    "area": "literacy and English",
    "isced_level": 0,
    "field": "0232",
-   "topic": "I enjoy exploring and playing with the patterns and sounds of language, and can use what I learn.3"
+   "topic": "I enjoy exploring and playing with the patterns and sounds of language, and can use what I learn."
   },
   {
    "code": "LIT 0-01b / LIT 0-11b",
@@ -4902,6 +5146,20 @@
    "isced_level": 0,
    "field": "0232",
    "topic": "I enjoy exploring events and characters in stories and other texts, sharing my thoughts in different ways"
+  },
+  {
+   "code": "LIT 1-01a / LIT 2-01a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I regularly select and listen to or watch texts which I enjoy and find interesting, and I can explain why I prefer certain sources. I regularly select subject, purpose, format and resources to create texts of my choice"
+  },
+  {
+   "code": "LIT 3-01a / LIT 4-01a",
+   "area": "literacy and English",
+   "isced_level": 2,
+   "field": "0232",
+   "topic": "I regularly select and listen to or watch texts for enjoyment and interest, and I can express how well they meet my needs and expectations, and I can give reasons, with evidence, for my personal response. I can regularly select subject, purpose, format and resources to create texts of my choice, and am developing my own style"
   },
   {
    "code": "LIT 0-02a / ENG 0-03a",
@@ -4922,7 +5180,7 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I am exploring how I pace, gesture, expression, emphasis and choice of words are used to engage others, and I can use I what I learn"
+   "topic": "I am exploring how pace, gesture, expression, emphasis and choice of words are used to engage others, and I can use what I learn"
   },
   {
    "code": "LIT 2-02a",
@@ -4930,6 +5188,13 @@
    "isced_level": 1,
    "field": "0232",
    "topic": "When I engage with others, I can respond in ways appropriate to my role, show that I value others’ contributions and use these to build on thinking"
+  },
+  {
+   "code": "ENG 2-03a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can recognise how the features of spoken language can help in communication, and I can use what I learn. I can recognise different features of my own and others’ spoken language"
   },
   {
    "code": "LIT 3-02a",
@@ -4985,7 +5250,7 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I can select ideas and I relevant information, organise these in a logical sequence and use words which will be interesting and/or useful for others"
+   "topic": "I can select ideas and relevant information, organise these in a logical sequence and use words which will be interesting and/or useful for others"
   },
   {
    "code": "LIT 2-04a",
@@ -5000,6 +5265,13 @@
    "isced_level": 1,
    "field": "0232",
    "topic": "As I listen or watch, I can make notes, organise these under suitable headings and use these to understand ideas and information and create new texts, using my own words as appropriate"
+  },
+  {
+   "code": "LIT 2-06a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can select ideas and relevant information, organise these in an appropriate way for my purpose and use suitable vocabulary for my audience"
   },
   {
    "code": "LIT 3-04a",
@@ -5027,7 +5299,7 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I can show my I understanding of what I listen to or watch by responding to and asking different kinds of questions"
+   "topic": "I can show my understanding of what I listen to or watch by responding to and asking different kinds of questions"
   },
   {
    "code": "LIT 1-08a",
@@ -5035,6 +5307,13 @@
    "isced_level": 1,
    "field": "0232",
    "topic": "To help me develop an informed view, I am learning to recognise the difference between fact and opinion"
+  },
+  {
+   "code": "LIT 2-07a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can show my understanding of what I listen to or watch by responding to literal, inferential, evaluative and other types of questions, and by asking different kinds of questions of my own"
   },
   {
    "code": "LIT 2-08a",
@@ -5104,7 +5383,7 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I can communicate I clearly when engaging with others within and beyond my place of learning, using selected resources4 as required"
+   "topic": "I can communicate clearly when engaging with others within and beyond my place of learning, using selected resources4 as required"
   },
   {
    "code": "LIT 2-09a",
@@ -5133,6 +5412,13 @@
    "isced_level": 2,
    "field": "0232",
    "topic": "I can communicate in a clear, expressive manner when engaging with others within and beyond my place of learning, and can independently select and organise appropriate resources as required"
+  },
+  {
+   "code": "LIT 1-11a / LIT 2-11a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I regularly select and read, listen to or watch texts which I enjoy and find interesting, and I can explain why I prefer certain texts and authors"
   },
   {
    "code": "LIT 3-11a",
@@ -5167,14 +5453,7 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I am learning to select I and use strategies and resources before I read, and as I read, to help make the meaning of texts clear"
-  },
-  {
-   "code": "LIT 2-13a",
-   "area": "literacy and English",
-   "isced_level": 1,
-   "field": "0232",
-   "topic": "Through developing my knowledge read unfamiliar texts with increasing can select and use a range of strategies and resources before I read, and as I read, to make meaning clear and give reasons for my selection"
+   "topic": "I am learning to select and use strategies and resources before I read, and as I read, to help make the meaning of texts clear"
   },
   {
    "code": "LIT 4-13a",
@@ -5202,7 +5481,7 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I am learning to make I notes under given headings and use them to understand information, explore ideas and problems and create new texts"
+   "topic": "I am learning to make notes under given headings and use them to understand information, explore ideas and problems and create new texts"
   },
   {
    "code": "LIT 2-14a",
@@ -5210,6 +5489,13 @@
    "isced_level": 1,
    "field": "0232",
    "topic": "Using what I know about the features of different types of texts, I can find, select and sort information from a variety of sources and use this for different purposes"
+  },
+  {
+   "code": "LIT 2-15a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can make notes, organise them under suitable headings and use them to understand information, develop my thinking, explore problems and create new texts, using my own words as appropriate"
   },
   {
    "code": "LIT 1-16a",
@@ -5279,7 +5565,7 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I can share my I thoughts about structure, characters and/or setting, recognise the writer’s message and relate it to my own experiences, and comment on the effective choice of words and other features"
+   "topic": "I can share my thoughts about structure, characters and/or setting, recognise the writer’s message and relate it to my own experiences, and comment on the effective choice of words and other features"
   },
   {
    "code": "LIT 2-18a",
@@ -5287,6 +5573,13 @@
    "isced_level": 1,
    "field": "0232",
    "topic": "To help me develop an informed view, I can identify and explain the difference between fact and opinion, recognise when I am being influenced, and have assessed how useful and believable my sources are"
+  },
+  {
+   "code": "ENG 2-19a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can: • discuss structure, characterisation and/or setting • recognise the relevance of the writer’s theme and how this relates to my own and others’ experiences • discuss the writer’s style and other features appropriate to genre"
   },
   {
    "code": "LIT 3-18a",
@@ -5324,6 +5617,20 @@
    "topic": "I enjoy exploring events and characters in stories and other texts, sharing my thoughts in different ways"
   },
   {
+   "code": "LIT 1-20a / LIT 2-20a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I enjoy creating texts of my choice and I regularly select subject, purpose, format and resources to suit the needs of my audience"
+  },
+  {
+   "code": "LIT 3-20a / LIT 4-20a",
+   "area": "literacy and English",
+   "isced_level": 2,
+   "field": "0232",
+   "topic": "I enjoy creating texts of my choice and I am developing my own style. I can regularly select subject, purpose, format and resources to suit the needs of my audience"
+  },
+  {
    "code": "LIT 0-21b",
    "area": "literacy and English",
    "isced_level": 0,
@@ -5335,7 +5642,7 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I can spell the most I commonly-used I words, using my knowledge of letter patterns and spelling rules and use resources to help me spell tricky or unfamiliar words"
+   "topic": "I can spell the most commonly-used words, using my knowledge of letter patterns and spelling rules and use resources to help me spell tricky or unfamiliar words"
   },
   {
    "code": "LIT 1-22a",
@@ -5350,6 +5657,13 @@
    "isced_level": 1,
    "field": "0232",
    "topic": "Throughout the writing process, I can check that my writing makes sense"
+  },
+  {
+   "code": "LIT 2-21a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can spell most of the words I need to communicate, using spelling rules, specialist vocabulary, self-correction techniques and a range of resources"
   },
   {
    "code": "LIT 2-22a",
@@ -5373,13 +5687,6 @@
    "topic": "I can use a range of strategies and resources and spell most of the words I need to use, including specialist vocabulary, and ensure that my spelling is accurate"
   },
   {
-   "code": "LIT 3-23a",
-   "area": "literacy and English",
-   "isced_level": 2,
-   "field": "0232",
-   "topic": "As appropriate to my purpose punctuate and structure different sufficient accuracy, and arrange clear, showing straightforward paragraphs. Throughout the writing process, I can review and edit my writing to ensure that it meets its purpose and communicates meaning at first reading"
-  },
-  {
    "code": "LIT 4-21a",
    "area": "literacy and English",
    "isced_level": 2,
@@ -5398,7 +5705,14 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I can present my I writing in a way that will make it legible and attractive for my reader, combining words, images and other features"
+   "topic": "I can present my writing in a way that will make it legible and attractive for my reader, combining words, images and other features"
+  },
+  {
+   "code": "LIT 2-24a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I consider the impact that layout and presentation will have and can combine lettering, graphics and other features to engage my reader"
   },
   {
    "code": "LIT 3-24a",
@@ -5419,14 +5733,21 @@
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I am learning to use my I notes and other types of writing to help me understand information and ideas, explore problems, generate and develop ideas or create new text"
+   "topic": "I am learning to use my notes and other types of writing to help me understand information and ideas, explore problems, generate and develop ideas or create new text"
   },
   {
    "code": "LIT 1-26a",
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I By considering the type of text I am creating,6 I can select ideas and relevant information, organise these in a logical sequence and use words which will be interesting and/or useful for others"
+   "topic": "By considering the type of text I am creating, I can select ideas and relevant information, organise these in a logical sequence and use words which will be interesting and/or useful for others"
+  },
+  {
+   "code": "LIT 2-25a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can use my notes and other types of writing to help me understand information and ideas, explore problems, make decisions, generate and develop ideas or create new text. I recognise the need to acknowledge my sources and can do this appropriately"
   },
   {
    "code": "LIT 2-26a",
@@ -5450,13 +5771,6 @@
    "topic": "I can use notes and other types of writing to generate and develop ideas, retain and recall information, explore problems, make decisions, or create original text. I can make appropriate and responsible use of sources and acknowledge these appropriately"
   },
   {
-   "code": "LIT 3-26a / LIT 4-26a",
-   "area": "literacy and English",
-   "isced_level": 2,
-   "field": "0232",
-   "topic": "I am creating, I can relevant information for essential information or in a logical order. I can use effectively with my"
-  },
-  {
    "code": "LIT 0-26a",
    "area": "literacy and English",
    "isced_level": 0,
@@ -5464,18 +5778,25 @@
    "topic": "Within real and imaginary situations, I share experiences and feelings, ideas and information in a way that communicates my message"
   },
   {
-   "code": "LIT 1-28a / LIT 1-29a",
+   "code": "ENG 2-27a",
    "area": "literacy and English",
    "isced_level": 1,
    "field": "0232",
-   "topic": "I I can convey I information, describe events or processes, share my opinions or persuade my reader in different ways"
+   "topic": "I am learning to use language and style in a way which engages and/or influences my reader"
   },
   {
-   "code": "LIT 3-28a",
+   "code": "LIT 2-28a",
    "area": "literacy and English",
-   "isced_level": 2,
+   "isced_level": 1,
    "field": "0232",
-   "topic": "I can engage and/or influence language, style and tone as I can convey information, describe events, explain processes or concepts, and combine ideas in different ways"
+   "topic": "I can convey information, describe events, explain processes or combine ideas in different ways"
+  },
+  {
+   "code": "LIT 2-29a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can persuade, argue, explore issues or express an opinion using relevant supporting detail and/or evidence"
   },
   {
    "code": "LIT 3-29a",
@@ -5497,6 +5818,13 @@
    "isced_level": 2,
    "field": "0232",
    "topic": "I can persuade, argue, evaluate, explore issues or express and justify opinions within a convincing line of thought, using relevant supporting detail and/or evidence"
+  },
+  {
+   "code": "LIT 1-28a / LIT 1-29a",
+   "area": "literacy and English",
+   "isced_level": 1,
+   "field": "0232",
+   "topic": "I can convey information, describe events or processes, share my opinions or persuade my reader in different ways"
   },
   {
    "code": "ENG 1-30a",

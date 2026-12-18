@@ -12,6 +12,10 @@
      A curriculum does not list one topic twice, so two topics of the same source merge only if they are near-identical
      (cosine >= SAME_SOURCE_MIN, e.g. the same unit in two grades of one level). Each group is one planned lesson; it
      keeps every source code so a curriculum view can link to it later.
+  4. (revision 18 Dec 23:15, before any lesson was written from the list) Groups that would make the same lesson are
+     joined: the same title hint (any field, any level), or the same first 100 characters of open outcome text (one aim
+     repeated in several programmes). The joined group takes the lowest level of its topics; its field is the most
+     frequent one, and a tie goes to the field whose ISCED name is closest to the title hint (MiniLM cosine).
   Guidance notes and cross-references of a programme ("non-statutory", "see English appendix", "Examples") are not topics.
   3. A group's field is the most frequent detailed field of its topics (ties: lowest code); its title hint is the shortest
      label among its topics. Wording of maps whose licence is not confirmed (text_in_cache) is used for merging only;
@@ -36,8 +40,15 @@ OUT = ROOT / "runs" / "curricula" / "gap_list.json"
 DETAIL = ROOT / "data" / "_cache" / "curricula_src" / "gap_detail.json"
 
 
+def norm(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+
+
 def label_of(t: dict) -> str:
     if t.get("label"):
+        p = t.get("program_name") or ""                       # Alberta: short course names need their program
+        if p and len(t["label"]) < 40 and p.lower() not in t["label"].lower():
+            return f"{t['label']} ({p})"
         return t["label"]
     if t.get("stage") and t.get("heading"):                   # England: "Year 3: Number - fractions"
         return re.sub(r"(?i)\s*programme of study", "", t["stage"]).strip() + ": " + t["heading"]
@@ -64,13 +75,14 @@ def main() -> None:
                 code = t.get("code") or f"{f.stem}-{i + 1}"
                 uncovered.append({"curriculum": f.stem, "code": code, "field": t["field"], "level": int(t["isced_level"]),
                                   "label": label_of(t), "text": t["topic"], "public_text": not cached,
-                                  "detail": "" if cached else t["topic"][:220]})
+                                  "detail": "" if cached else t["topic"][:400]})
                 n += 1
         per_cur[f.stem] = {"topics": len(topics), "uncovered": n}
     from sentence_transformers import SentenceTransformer
     import numpy as np
     from sklearn.cluster import AgglomerativeClustering
     model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
+    FIELD_NAMES = {b["field"]: b["name"] for b in json.loads((ROOT / "scripts" / "added_content" / "boxes.json").read_text(encoding="utf-8"))["boxes"]}
     groups = []
     by = defaultdict(list)
     for u in uncovered:
@@ -93,14 +105,43 @@ def main() -> None:
         for u, c in zip(items, cl.labels_):
             part[c].append(u)
         groups += [part[c] for c in sorted(part)]
+    # Rule 4 (revision 18 Dec 23:15, before any lesson was written from the list): groups that would make the same lesson
+    # are joined. The same title hint (any field, any level), or the same first 100 characters of open
+    # outcome text (any field: one competence aim repeated in several programmes). The joined group takes the lowest level.
+    # (Title hints are compared across all fields.)
+    parent = list(range(len(groups)))
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+    seen: dict = {}
+    for i, g in enumerate(groups):
+        keys = {("hint", norm(min((u["label"] for u in g), key=len)))}
+        keys |= {("text", norm(u["text"][:100])) for u in g if u["public_text"] and len(norm(u["text"][:100])) >= 40}
+        for key in keys:
+            if key in seen:
+                parent[find(i)] = find(seen[key])
+            else:
+                seen[key] = i
+    joined = defaultdict(list)
+    for i, g in enumerate(groups):
+        joined[find(i)] += g
+    groups = [sorted(v, key=lambda u: u["level"]) for v in joined.values()]
     out, detail = [], {}
     for k, g in enumerate(sorted(groups, key=lambda g: (g[0]["level"], g[0]["field"], g[0]["label"])), 1):
         fc = Counter(u["field"] for u in g)
-        field = sorted(fc, key=lambda x: (-fc[x], x))[0]
+        top = [x for x in fc if fc[x] == max(fc.values())]
+        if len(top) == 1:
+            field = top[0]
+        else:                                                 # tie: the field whose name is closest to the title hint
+            hint = min((u["label"] for u in g), key=len)
+            e = model.encode([hint] + [FIELD_NAMES[x] for x in top], normalize_embeddings=True)
+            field = top[int(np.argmax(e[1:] @ e[0]))]
         gid = f"G{k:05d}"
         out.append({"id": gid, "level": g[0]["level"], "field": field, "title_hint": min((u["label"] for u in g), key=len),
                     "sources": [{"curriculum": u["curriculum"], "code": u["code"], "label": u["label"]} for u in g],
-                    "detail": next((u["detail"] for u in g if u["detail"] and u["detail"] != u["label"]), "")})
+                    "detail": next((u["detail"] for u in g if u["detail"] and norm(u["detail"]) != norm(u["label"])), "")})
         detail[gid] = [u["text"][:1500] for u in g]
     summ = {"rule": __doc__.split("Output:")[0].strip(), "merge_min": MERGE_MIN, "same_source_min": SAME_SOURCE_MIN, "lessons_considered": len(lessons),
             "by_curriculum": per_cur, "topics_uncovered": len(uncovered), "planned_lessons": len(out),

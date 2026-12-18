@@ -1559,3 +1559,15 @@ We listed every open school curriculum and open course list we could find, showe
 Every topic that no Vidya lesson teaches yet gets one new English lesson; topics that mean the same thing in different countries share one
 lesson. At most $50 is spent on the AI service; the rest is written here. All new lessons pass the same checks as before and stay hidden until
 their facts are confirmed.
+
+**Addendum (2026-12-18, 23:35 London; before the API batch was sent, after 32 requests had been written in the cloud).** The laptop's free
+checks of the request file (before spending) found topic text cut at 90 characters, the same topic name in several requests, topic names that
+were only a grade ("Grade 7"), and mixed-up Scotland statements. Changes: (1) Scotland: words are given to a column by their left edge, and a
+statement printed across two columns is left out (797 statements, 241 codes left out and listed); (2) Alberta: a grade-only course name takes its
+program's name; "learning outcomes" and "the learning process" headings are not topics (1,532 topics); (3) OpenAlex subfield "Public Health,
+Environmental and Occupational Health" goes to 0912 Medicine, with occupational topics kept in 1022 and sanitation topics in 1021; (4) gap rule 4:
+groups with the same title hint (any field, any level), or the same first 100 characters of open outcome text, are joined; the joined group takes
+the lowest level, and a field tie goes to the field whose ISCED name is closest to the hint; (5) requests carry the open outcome text up to 400
+characters; taught terms are listed as written and compared with the term gate's spelling rule; (6) lessons written in the cloud are stored one
+per line with their topics' source codes, so they survive a rebuild; a stored lesson whose topic moved field or level is set aside, not used
+(63 set aside, 120 kept). Result: 19,534 uncovered topics, 17,420 planned lessons, no repeated title hint; 17,300 still to write.

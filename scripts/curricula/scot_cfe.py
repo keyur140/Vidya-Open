@@ -12,7 +12,10 @@ Rule (fixed before linking): one topic per coded statement. The words of a state
 column (Early, First, Second, Third, Fourth), so statements in neighbouring columns are not mixed. Level from the code:
 0 (early) -> ISCED 0; 1 and 2 (first, second) -> ISCED 1; 3 and 4 (third, fourth) -> ISCED 2. Field by curriculum area
 (sciences by organiser). A statement shared by two codes is kept once with both codes. Statements that span two columns in the PDF cannot be read
-reliably this way; text that starts in lower case, holds pieces of codes or has fewer than 6 words is left out and counted.
+reliably this way: a statement with a line whose words run from one column into the next without the column gap, or
+text that starts in lower case, holds pieces of codes or has fewer than 6 words, is left out and counted. Words are given
+to a column by their left edge against the column's line start (revision of 18 Dec 23:10, after one-letter words at line
+starts were found in the neighbouring column).
 
 Usage: python3 scripts/curricula/scot_cfe.py   (reads the PDFs saved in data/_cache/curricula_src/scot/)
 """
@@ -78,13 +81,40 @@ def statements(pdf_path: Path) -> list[dict]:
                     if xm >= e:
                         c = name
                 return c
+            body = [w for w in words if w["top"] > head_bottom and col(w)]
+            # Column text is left-aligned while the labels are centred, so a one-letter word ("I") at the start of a
+            # line can have its middle left of the label edge. Assign words by their left edge against each column's
+            # line start (the smallest left edge shared by at least two words of that column).
+            starts = []
+            for _, name in cs:
+                xs = [round(w["x0"], 1) for w in body if col(w) == name]
+                rep = sorted(x for x in set(xs) if xs.count(x) >= 2)
+                if rep:
+                    starts.append((rep[0], name))
+            starts.sort()
+            def col2(w):
+                c = None
+                for x, name in starts:
+                    if w["x0"] >= x - 1.0:
+                        c = name
+                return c or col(w)
             percol: dict[str, list] = {}
-            for w in words:
-                if w["top"] <= head_bottom:
-                    continue
-                c = col(w)
-                if c:
-                    percol.setdefault(c, []).append(w)
+            for w in body:
+                percol.setdefault(col2(w), []).append(w)
+            # A statement printed across two columns cannot be split by column: on such a line the last word of one
+            # column and the first word of the next are only a word space apart. Words of those lines are marked, and
+            # a statement holding a marked word is left out (counted as unreadable).
+            order = [name for _, name in starts]
+            span = set()
+            for i in range(1, len(order)):
+                for w in percol.get(order[i], []):
+                    for v in percol.get(order[i - 1], []):
+                        if abs(v["top"] - w["top"]) < 2 and 0 <= w["x0"] - v["x1"] < 6:
+                            span |= {id(v), id(w)}
+            for ws in percol.values():
+                for w in ws:
+                    if id(w) in span:
+                        w["text"] = "\u2063" + w["text"]
             for c, ws in percol.items():
                 ws.sort(key=lambda w: (round(w["top"] / 3), w["x0"]))
                 text = " ".join(w["text"] for w in ws)
@@ -94,8 +124,9 @@ def statements(pdf_path: Path) -> list[dict]:
                     st = text[pos:m.start()].strip(" .;")
                     pos = m.end()
                     codes = re.findall(CODE, m.group(1))
-                    ok = len(st.split()) >= 6 and st[:1].isupper() and not re.search(r"\d-\d{2}[a-z]|(^|\s)/(\s|$)", st)
-                    out.append({"codes": codes, "column": c, "statement": re.sub(r"\s+", " ", st), "readable": ok})
+                    ok = len(st.split()) >= 6 and st[:1].isupper() and not re.search(r"\d-\d{2}[a-z]|(^|\s)/(\s|$)|\u2063", st)
+                    st = re.sub(r"(?<=[a-z][.,;])\d\b", "", st)        # footnote numbers ("learn.3")
+                    out.append({"codes": codes, "column": c, "statement": re.sub(r"\s+", " ", st.replace("\u2063", "")), "readable": ok})
     return out
 
 
