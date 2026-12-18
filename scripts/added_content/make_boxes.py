@@ -46,6 +46,9 @@ NOTES = {
 }
 
 
+BANDS = {0: "early", 1: "primary", 2: "lower_sec", 3: "upper_sec", 4: "vocational", 5: "vocational", 6: "bachelor", 7: "master", 8: "doctoral"}
+
+
 def main() -> None:
     tax = json.loads((ROOT / "data" / "taxonomy" / "isced_f_2013.json").read_text(encoding="utf-8"))
     have: dict[str, list] = {t["detailed"]: [] for t in tax}
@@ -56,15 +59,26 @@ def main() -> None:
             ids.append(s["id"])
             if not pack["id"].startswith("oak"):
                 have[s["field"]].append([s["level"], s["title"]])
+    import yaml                                             # the project's own curriculum map: learning goals per field and band
+    cmap = yaml.safe_load((ROOT / "data" / "curriculum_map.yaml").read_text(encoding="utf-8"))["fields"]
+    hints: dict[tuple[str, int], list[str]] = {}            # topic maps of other countries' curricula, in our own words (orientation only)
+    for f in sorted((ROOT / "data" / "curricula").glob("*.json")):
+        cur = json.loads(f.read_text(encoding="utf-8"))
+        for row in cur["topics"]:
+            hints.setdefault((row["field"], row["isced_level"]), []).append(f"{cur['curriculum'].split(':')[0]} {row['grade']}: {row['topic']}")
     boxes = []
     for t in tax:
         d = t["detailed"]
         filled = sorted({lv for lv, _ in have[d]})
+        missing = [lv for lv in range(9) if lv not in filled]
+        goals = {str(lv): cmap[d][BANDS[lv]] for lv in missing if BANDS[lv] in cmap.get(d, {})}
+        other = {str(lv): hints[(d, lv)][:12] for lv in missing if lv in (1, 2, 3) and (d, lv) in hints}
         boxes.append({"field": d, "name": t["detailed_name"], "narrow": t["narrow_name"], "broad": t["broad_name"],
-                      "existing": sorted(have[d]), "missing": [lv for lv in range(9) if lv not in filled], "note": NOTES.get(d, "")})
+                      "existing": sorted(have[d]), "missing": missing, "note": NOTES.get(d, ""), "map": goals, "curricula": other})
     out = {"made_from": "packs/*-en.json at version 0.1.0", "boxes": boxes, "existing_ids": sorted(set(ids))}
     (Path(__file__).parent / "boxes.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(len(boxes), "fields;", sum(len(b["missing"]) for b in boxes), "empty boxes;", len(out["existing_ids"]), "existing lesson ids")
+    print(len(boxes), "fields;", sum(len(b["missing"]) for b in boxes), "empty boxes;", len(out["existing_ids"]), "existing lesson ids;",
+          sum(len(b["map"]) for b in boxes), "boxes with goals from the curriculum map;", sum(len(b["curricula"]) for b in boxes), "with other-country topics")
 
 
 if __name__ == "__main__":

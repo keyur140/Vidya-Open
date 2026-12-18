@@ -15,6 +15,8 @@ Run on a computer that has the API key (the key is read from the environment and
   python gen_lessons.py status                           shows progress
   python gen_lessons.py fetch                            writes results.jsonl and summary.json when the batch has ended
   python gen_lessons.py retry                            direct calls for fields that failed the checks (with the errors shown)
+Second run (school levels 1 to 3, plus the boxes for which the project's own curriculum map names learning goals):
+  python gen_lessons.py pilot  --tag b --levels 1,2,3 --with-map --after results.jsonl      (then submit, status, fetch, retry with the same options)
 Key: ANTHROPIC_API_KEY, or CHARTER_ANTHROPIC_KEY, or --env-file path/to/.env that holds one of them.
 """
 from __future__ import annotations
@@ -221,14 +223,27 @@ def check_field(data: dict, field: str, levels: list[int], taken: set[str]) -> l
 
 
 # ---------------------------------------------------------------- requests
-def load_boxes(levels: list[int]) -> tuple[list[dict], set[str]]:
+def load_boxes(levels: list[int], with_map: bool = False, after: str | None = None) -> tuple[list[dict], set[str]]:
+    """Boxes to write. with_map also takes every empty level for which the project's curriculum map names learning goals.
+    after = an earlier results file: its lessons at other levels are shown to the model (no repeats) and their ids are taken."""
     b = json.loads((HERE / "boxes.json").read_text(encoding="utf-8"))
-    out = []
+    earlier: dict[str, list] = {}
+    if after and (HERE / after).exists():
+        for line in (HERE / after).read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                try:
+                    earlier[r["field"]] = json.loads(r["text"])["lessons"]
+                except Exception:                              # noqa: BLE001
+                    pass
+    out, taken = [], set(b["existing_ids"])
     for x in b["boxes"]:
-        want = [lv for lv in x["missing"] if lv in levels]
+        want = [lv for lv in x["missing"] if lv in levels or (with_map and str(lv) in x.get("map", {}))]
+        drafted = [l for l in earlier.get(x["field"], []) if l.get("level") not in want]
+        taken |= {l.get("id") for l in drafted}
         if want:
-            out.append({**x, "want": want})
-    return out, set(b["existing_ids"])
+            out.append({**x, "want": want, "drafted": [[l.get("level"), l.get("title")] for l in drafted]})
+    return out, taken
 
 
 def user_prompt(box: dict, errors: list[str] | None = None, previous: str | None = None) -> str:
@@ -237,8 +252,22 @@ def user_prompt(box: dict, errors: list[str] | None = None, previous: str | None
     s = (f"Field {box['field']}: {box['name']} (narrow field: {box['narrow']}; broad field: {box['broad']}).\n"
          f"Existing lessons in this field: {ex}.\n"
          f"Write one lesson for each of these levels, in this order: {', '.join(map(str, box['want']))}.\n")
+    drafted = box.get("drafted") or []
+    if drafted:
+        s += "New lessons already drafted for this field (keep them in mind; do not repeat their topics): " + "; ".join(f"level {lv}: {t}" for lv, t in drafted) + ".\n"
+    later = [lv for lv in later if lv not in {d[0] for d in drafted}]
     if later:
         s += f"Levels {', '.join(map(str, later))} will be written later from national school curricula; leave core school topics for them.\n"
+    goals = {int(k): v for k, v in (box.get("map") or {}).items() if int(k) in box["want"]}
+    if goals:
+        s += ("The project's own curriculum map names learning goals for some of these levels. For such a level the lesson's topic MUST be one of "
+              "the listed goals that no existing lesson already teaches; use the goal as the title where it fits. Levels 4 and 5 share one list: "
+              "take two different goals, the more basic one at level 4. If every listed goal is already taught, take the next natural topic.\n"
+              + "\n".join(f"- level {lv}: {'; '.join(g)}" for lv, g in sorted(goals.items())) + "\n")
+    other = {int(k): v for k, v in (box.get("curricula") or {}).items() if int(k) in box["want"]}
+    if other:
+        s += ("Topics that school curricula of other countries teach in this field at this level (orientation only, described in our own words):\n"
+              + "\n".join(f"- level {lv}: {' | '.join(t)}" for lv, t in sorted(other.items())) + "\n")
     s += "Level descriptions:\n" + "\n".join(f"- level {lv}: {LEVELS[lv]}" for lv in box["want"]) + "\n"
     if box["note"]:
         s += f"Note for this field: {box['note']}\n"
@@ -303,8 +332,15 @@ def judge(row: dict, taken: set[str]) -> list[str]:
     return check_field(data, row["field"], row["levels"], taken)
 
 
+TAG = ""
+
+
+def fname(stem: str, ext: str) -> Path:
+    return HERE / (f"{stem}_{TAG}.{ext}" if TAG else f"{stem}.{ext}")
+
+
 def load_rows() -> dict:
-    f = HERE / "results.jsonl"
+    f = fname("results", "jsonl")
     rows = {}
     if f.exists():
         for line in f.read_text(encoding="utf-8").splitlines():
@@ -315,7 +351,7 @@ def load_rows() -> dict:
 
 
 def save_rows(rows: dict, taken: set[str]) -> dict:
-    (HERE / "results.jsonl").write_text("".join(json.dumps(rows[k], ensure_ascii=False) + "\n" for k in sorted(rows)), encoding="utf-8")
+    fname("results", "jsonl").write_text("".join(json.dumps(rows[k], ensure_ascii=False) + "\n" for k in sorted(rows)), encoding="utf-8")
     bad = {k: judge(r, taken) for k, r in rows.items()}
     bad = {k: v for k, v in bad.items() if v}
     spent = sum(cost(r["usage"], r.get("via") == "batch") for r in rows.values()) + sum(x for r in rows.values() for x in r.get("earlier_usd", []))
@@ -323,7 +359,7 @@ def save_rows(rows: dict, taken: set[str]) -> dict:
                "fields_passing_checks": len(rows) - len(bad), "fields_failing_checks": bad,
                "tokens": {k: sum(r["usage"].get(k, 0) for r in rows.values()) for k in ("input_tokens", "output_tokens", "cache_creation_input_tokens", "cache_read_input_tokens")},
                "estimated_usd": round(spent, 2)}
-    (HERE / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
+    fname("summary", "json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
     return summary
 
 
@@ -334,11 +370,18 @@ def main() -> None:
     ap.add_argument("--env-file")
     ap.add_argument("--max-usd", type=float, default=30.0)
     ap.add_argument("--pilot-field", default="0712")
+    ap.add_argument("--tag", default="", help="a short name for a further run; it is added to the names of the output files")
+    ap.add_argument("--with-map", action="store_true", help="also write every empty level for which the curriculum map names learning goals")
+    ap.add_argument("--after", help="results file of an earlier run, for example results.jsonl")
     a = ap.parse_args()
+    global TAG
+    TAG = a.tag
     levels = sorted(int(x) for x in a.levels.split(","))
-    boxes, taken = load_boxes(levels)
+    boxes, taken = load_boxes(levels, a.with_map, a.after)
     by = {b["field"]: b for b in boxes}
-    state_f = HERE / "batch_state.json"
+    if a.pilot_field not in by:
+        a.pilot_field = sorted(by)[0]
+    state_f = fname("batch_state", "json")
     state = json.loads(state_f.read_text()) if state_f.exists() else {}
 
     if a.cmd == "show":                                       # no key needed: print one request, to read the prompt
@@ -357,9 +400,9 @@ def main() -> None:
         state.update(pilot={"field": a.pilot_field, "errors": errs, "usage": row["usage"], "usd_direct": round(cost(row["usage"], False), 3),
                             "estimated_batch_usd": round(per_lesson * n, 2), "lessons": n})
         state_f.write_text(json.dumps(state, indent=1))
-        (HERE / "pilot_output.json").write_text(row["text"], encoding="utf-8")
+        fname("pilot_output", "json").write_text(row["text"], encoding="utf-8")
         print(json.dumps(state["pilot"], indent=1))
-        print("Pilot output saved to pilot_output.json. PILOT", "PASSED" if not errs else "FAILED the checks")
+        print("Pilot output saved. PILOT", "PASSED" if not errs else "FAILED the checks")
     elif a.cmd == "submit":
         est = (state.get("pilot") or {}).get("estimated_batch_usd")
         if est is None:
@@ -402,7 +445,7 @@ def main() -> None:
             errs = judge(row, taken) if row else ["no result"]
             if not errs:
                 continue
-            spent = json.loads((HERE / "summary.json").read_text())["estimated_usd"] if (HERE / "summary.json").exists() else 0
+            spent = json.loads(fname("summary", "json").read_text())["estimated_usd"] if fname("summary", "json").exists() else 0
             if spent > a.max_usd:
                 sys.exit(f"Stopped: spent about ${spent}, above the limit ${a.max_usd}.")
             refused = row and row["stop_reason"] == "refusal"
