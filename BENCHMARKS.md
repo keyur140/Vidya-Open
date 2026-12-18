@@ -193,6 +193,18 @@ In all: 136 audits, 76 passed, **60 failed**; 81,372 items graded.
 
 In all: 7 gradings, 1 passed, **6 failed**; every one of the 613 lessons was graded at least once. Grading is by AI, not by subject experts.
 
+## Blind audits of the pictures of the added lessons (after registration)
+
+Each added lesson has a picture of three cards (an icon and a short label). The lesson audits above showed graders the labels only, never the icons, so on 18 December 2026 all 613 pictures were rendered as images and graded blind by four AI graders per audit (Claude subagents, about 150 pictures each, a new random order per seed). "Serious" means an icon that shows a different thing than its label, a wrong label, a wrong order, unreadable text or anything unsuitable for the age. One serious finding fails the audit; failed audits are kept, everything serious is fixed and all 613 are graded again with a new seed. Minor findings (a weak or repeated icon) are listed in the grade files. Files: `runs/added/picture_audits/`.
+
+| Audit | Pictures graded | No finding | Minor | Serious | Result | Lessons with a serious finding |
+|---|---|---|---|---|---|---|
+| seed 792 | 613 | 358 | 225 | 30 | **FAIL** | 0114:0, 0214:2, 0214:3, 0214:4, 0521:0, 0531:5, 0532:4, 0541:4, 0711:0, 0715:0, 0715:1, 0715:5, 0721:6, 0722:3, 0723:0, 0723:1, 0724:0, 0731:1, 0811:2, 0831:1, 0831:2, 0841:7, 0911:6, 0911:7, 0914:0, 0915:1, 0915:2, 0915:3, 1015:3, 1022:7 |
+| seed 793 | 613 | 474 | 136 | 3 | **FAIL** | 0715:1, 0914:0, 0914:1 |
+| seed 794 | 613 | 466 | 147 | 0 | PASS | none |
+
+In all: 3 picture audits, 1 passed, **2 failed**. Grading is by AI, not by subject experts.
+
 ## 3-source fact check of the added English lessons (after registration)
 
 The frozen verifier (`vidya/verify3.py`, unchanged) with the registered settings, on publisher copies rebuilt on 18 December 2026 (`runs/sources3/`). A fact counts as confirmed only when three independent publisher families support it and none contradicts it. Reported apart from the registered run (plan rule 6d-5). Files: `runs/verify3_added/`.

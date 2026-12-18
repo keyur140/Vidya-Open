@@ -287,3 +287,13 @@ Work after the registration; the registered zip, the plan and release 0.1.0 are 
 Every subject box now has a short English lesson, checked many times by separate AI graders. The lessons can also be lined up
 against school plans of the USA, Singapore and India. The promised fact test is being run once, and everything that differs from
 the plan was written down first.
+
+## 18 Dec 2026 (evening): pictures of the added lessons
+- `vidya/subjects/starters.py`: 130 new icons (for example ear, spanner, flask, shoe parts, fish parts, snowflake, sugar cubes, the
+  neutral "dot"); the icons used by 0.1.0 are unchanged. `scripts/added_content/gen_lessons.py`: the allowed icon list grows to match.
+- `scripts/added_content/assemble.py`: new correction kind `icons`; `data/added/corrections/v1_icons.json` changes icons in 358 lessons, each with a reason.
+- Blind picture audits of all 613 pictures: seeds 792 and 793 **failed** (30 and 3 serious; kept), seed 794 passed (0 serious, 147 minor).
+  Files in `runs/added/picture_audits/`; table in `BENCHMARKS.md` (`scripts/benchmarks_table.py`, `picture_audits()`); `DECISIONS.md` D65 addendum.
+
+### In plain words
+The little pictures on the new lessons now show what their words say. Three blind gradings were made; two failed and are kept, the last passed.

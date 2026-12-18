@@ -34,7 +34,28 @@ PRICE_IN, PRICE_OUT = 4.00, 20.00            # US dollars per million tokens (st
 MAX_TOKENS = 32000
 ICONS = ["sun", "drop", "bowl", "smile", "heart", "person", "book", "gear", "star", "box", "chat", "chart", "eye", "bulb", "hand",
          "house", "scale", "globe", "check", "coin", "minus", "tree", "leaf", "tool", "bolt", "shield", "cross", "fish", "scissors",
-         "flame", "seed"]
+         "flame", "seed",
+         # added 18 Dec 2026 after the icon review of the added lessons (D65): things the first set could not show
+         "cloud", "car", "bus", "plane", "boat", "rock", "grains", "banknote", "music", "brush", "paw", "plug", "screen", "clock",
+         "no", "warning", "battery", "roots", "thermo", "spoon", "tooth",
+         # added 18 Dec 2026 after blind picture audit 792 (failed); "dot" is a neutral marker for ideas no object shows
+         "dot", "spanner", "ruler", "flask", "snow", "microbe", "chart_down", "needle", "magnifier", "pill", "document", "key",
+         "lock", "people", "factory", "cart", "phone", "envelope", "calendar", "bottle", "cup", "pin", "cycle", "bin", "basket",
+         "window", "magnet", "atom", "dna", "brain", "bandage", "wave", "shoe", "thread", "pot", "saw", "trowel", "brick",
+         "lungs", "bone", "wind", "bed", "flag",
+         # added 18 Dec 2026 in the same review, so that every icon shows its own label or is the neutral "dot"
+         "angry", "sad", "apple", "arch", "baby", "ball", "bath", "bell", "brake", "bread", "bubbles", "candle",
+         "capacitor", "resistor", "carrot", "corn", "chain", "civic", "clay", "cloth", "column", "comb", "compass", "cow",
+         "crack", "database", "dice", "door", "down", "up", "ear", "eye_closed", "flower", "fish_gills", "fish_fin",
+         "fish_tail", "fish_scales", "folder", "funnel", "fusebox", "gauge", "glasses", "glove", "helmet", "hen", "sheep",
+         "hook", "image", "layer_top", "layer_mid", "layer_bottom", "lemon", "log", "mic", "mountain", "muscle", "net",
+         "pencil", "pipe", "pixel", "plate", "police", "postbox", "puddle", "rope", "school", "screw", "shirt",
+         "shoe_upper", "shoe_sole", "shoe_heel", "shop", "shovel", "sign", "silt", "soil", "sliders", "soap", "solar",
+         "speaker", "stairs", "stethoscope", "stitch_run", "stitch_back", "stitch_cross", "suitcase", "tank", "toilet",
+         "tower", "trophy", "truck", "tube", "venn", "warehouse", "warp", "weft", "weave", "weighing", "weight", "wheat",
+         "wheel", "wheelchair", "wire",
+         # added after blind picture audit 793 (failed, 3 serious)
+         "cast", "nut", "flask_strong", "sugarcube", "drop_muddy", "stripes"]
 LEVELS = {0: "Early childhood, ages 3 to 5. An adult reads the lesson aloud. Sentences of at most 12 easy words. Concrete things a small child knows. The example and the activity are done with a grown-up.",
           1: "Primary, ages 6 to 11. Short clear sentences and everyday examples.",
           2: "Lower secondary, ages 11 to 14. Clear explanations with the correct basic terms.",

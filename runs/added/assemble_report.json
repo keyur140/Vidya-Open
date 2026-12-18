@@ -22,22 +22,38 @@
  "boxes_filled": 613,
  "boxes_still_empty": [],
  "by_run": {
-  "b": 148,
-  "hand+late": 2,
-  "a+late": 34,
-  "hand": 40,
-  "b+late": 21,
-  "a": 118,
-  "a+patch+late": 14,
-  "b+patch": 100,
-  "a+patch": 68,
-  "a+patch+alts": 9,
-  "a+alts": 17,
-  "b+patch+late": 10,
-  "b+alts": 19,
-  "b+alts+late": 4,
-  "a+patch+alts+late": 2,
-  "b+patch+alts": 7
+  "b+icons": 91,
+  "hand+late": 1,
+  "a+late+icons": 18,
+  "hand": 14,
+  "b+late+icons": 16,
+  "a": 50,
+  "a+patch+late+icons": 10,
+  "b+patch": 45,
+  "b": 57,
+  "a+patch": 39,
+  "a+patch+late": 4,
+  "a+patch+alts+icons": 6,
+  "a+alts": 8,
+  "a+icons": 68,
+  "a+patch+icons": 29,
+  "hand+icons": 26,
+  "b+patch+late+icons": 8,
+  "b+patch+icons": 55,
+  "a+late": 16,
+  "b+alts": 4,
+  "a+alts+icons": 9,
+  "b+alts+late": 1,
+  "b+patch+late": 2,
+  "hand+late+icons": 1,
+  "b+alts+icons": 15,
+  "b+alts+late+icons": 3,
+  "a+patch+alts": 3,
+  "a+patch+alts+late": 1,
+  "b+patch+alts": 3,
+  "b+patch+alts+icons": 4,
+  "a+patch+alts+late+icons": 1,
+  "b+late": 5
  },
  "by_level": {
   "0": 71,
@@ -71,7 +87,7 @@
    "goals": [
     "Dental assisting"
    ],
-   "run": "b+patch",
+   "run": "b+patch+icons",
    "recorded_reason": "The map lists the same single goal, 'Dental assisting', for levels 4 and 5, and both were empty. The level 4 draft carries the goal by name; this level 5 draft is a second topic inside the same goal. Found by rule: the same goal list is given for two empty levels."
   },
   {
@@ -91,7 +107,7 @@
    "goals": [
     "Medicine safety at home"
    ],
-   "run": "b",
+   "run": "b+icons",
    "recorded_reason": "The only goal the curriculum map lists for this box, 'Medicine safety at home', is already the existing level 4 lesson of this field. A second lesson with the same goal would repeat it, so the draft teaches a further topic of the field. Found by rule: the goal equals an existing lesson title."
   },
   {
@@ -100,7 +116,7 @@
    "goals": [
     "Listening skills"
    ],
-   "run": "b",
+   "run": "b+icons",
    "recorded_reason": "The only goal the curriculum map lists for this box, 'Listening skills', is already the existing level 4 lesson of this field. A second lesson with the same goal would repeat it, so the draft teaches a further topic of the field. Found by rule: the goal equals an existing lesson title."
   }
  ],
@@ -153,9 +169,12 @@
   "0111:0": {
    "fields": [
     "facts.1",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0113:0 (teacher); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0113:0 (teacher); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0314:0": {
    "fields": [
@@ -186,9 +205,10 @@
     "facts.0",
     "facts.1",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: energy is kept by 1013:1 and water by 0511:0 (0.1.0); both facts now teach other terms of the lesson."
+   "why": "Term rule: energy is kept by 1013:1 and water by 0511:0 (0.1.0); both facts now teach other terms of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0542:0": {
    "fields": [
@@ -202,9 +222,10 @@
     "facts.1",
     "glossary.0",
     "mcq",
-    "mcq.wrong.1"
+    "mcq.wrong.1",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0712:1 (recycling); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0712:1 (recycling); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0724:0": {
    "fields": [
@@ -212,24 +233,30 @@
     "glossary.1",
     "glossary.2",
     "mcq",
-    "mistake"
+    "mistake",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0724:1 (mine); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): glossary compared a material to an object; implausible mistake."
+   "why": "Term rule: the taught term is kept by 0724:1 (mine); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): glossary compared a material to an object; implausible mistake. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0732:0": {
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0732:4 (foundation); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0732:4 (foundation); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0821:0": {
    "fields": [
     "facts.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0812:1 (roots); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0812:1 (roots); this fact now teaches another term of the lesson. | 'Roots' was a water drop"
   },
   "0831:0": {
    "fields": [
@@ -237,16 +264,20 @@
     "facts.0",
     "mcq",
     "mistake",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0831:4 (gills); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): oxygen, not air; most fish; picture part."
+   "why": "Term rule: the taught term is kept by 0831:4 (gills); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): oxygen, not air; most fish; picture part. | 'Fins' was a hand and 'Tail' a star; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0841:0": {
    "fields": [
     "facts.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0841:4 (veterinarian); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0841:4 (veterinarian); this fact now teaches another term of the lesson. | 'Sick pet' was a heart"
   },
   "0913:0": {
    "fields": [
@@ -258,17 +289,22 @@
   "0914:0": {
    "fields": [
     "facts.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0912:0 (stethoscope); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0912:0 (stethoscope); this fact now teaches another term of the lesson. | 'Thermometer' was a flame; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0916:0": {
    "fields": [
     "facts.1",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0916:4 (pharmacist); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0916:4 (pharmacist); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
   },
   "0917:0": {
    "fields": [
@@ -288,9 +324,10 @@
    "fields": [
     "facts.1",
     "glossary.1",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0031:0 (feeling, 0.1.0); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): the wrong options could also be asked for."
+   "why": "Term rule: the taught term is kept by 0031:0 (feeling, 0.1.0); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): the wrong options could also be asked for. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1022:0": {
    "fields": [
@@ -307,15 +344,18 @@
     "facts.0",
     "facts.1",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 1032:1 (firefighter); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): muddled wording."
+   "why": "Term rule: the taught term is kept by 1032:1 (firefighter); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): muddled wording. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0211:0": {
    "fields": [
-    "example.a"
+    "example.a",
+    "picture.items.0.icon"
    ],
-   "why": "Reading: the answer line now answers the question."
+   "why": "Reading: the answer line now answers the question. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0214:0": {
    "fields": [
@@ -325,15 +365,19 @@
   },
   "0212:0": {
    "fields": [
-    "mistake.fix"
+    "mistake.fix",
+    "picture.items.0.icon"
    ],
-   "why": "Reading: the old fix was odd and too hard for age 3."
+   "why": "Reading: the old fix was odd and too hard for age 3. | blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
   },
   "0532:0": {
    "fields": [
-    "mistake.mistake"
+    "mistake.mistake",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading: the old mistake was a true statement as worded."
+   "why": "Reading: the old mistake was a true statement as worded. | 'Rock' was a box and 'Sand' a sun; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0711:8": {
    "fields": [
@@ -345,9 +389,11 @@
   },
   "0731:1": {
    "fields": [
-    "facts.0"
+    "facts.0",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 787 (18 Dec): sun-dried mud bricks are traditional too."
+   "why": "Blind audit 787 (18 Dec): sun-dried mud bricks are traditional too. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0031:7": {
    "fields": [
@@ -360,9 +406,11 @@
   "0322:7": {
    "fields": [
     "glossary.2",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 787 (18 Dec): picture item and spelling."
+   "why": "Blind audit 787 (18 Dec): picture item and spelling. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0232:8": {
    "fields": [
@@ -379,15 +427,19 @@
   "0715:8": {
    "fields": [
     "body.0",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 787 (18 Dec): threshold is a single value; a is the half-length for an internal crack."
+   "why": "Blind audit 787 (18 Dec): threshold is a single value; a is the half-length for an internal crack. | 'K reaches KIc' (the crack runs) was a red first-aid cross; scissors mean fracture as in 0715:6; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0112:2": {
    "fields": [
+    "picture.items.1.icon",
     "picture.items.2"
    ],
-   "why": "Blind audit 787 (18 Dec): cut-off picture label."
+   "why": "Blind audit 787 (18 Dec): cut-off picture label. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1011:6": {
    "fields": [
@@ -400,9 +452,11 @@
    "fields": [
     "body.1",
     "glossary.0",
-    "mistake.fix"
+    "mistake.fix",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind audit 788 (18 Dec): the glossary said pressure is equal everywhere below the depth of compensation (serious finding); small and young loads now separated."
+   "why": "Blind audit 788 (18 Dec): the glossary said pressure is equal everywhere below the depth of compensation (serious finding); small and young loads now separated. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0724:6": {
    "fields": [
@@ -413,16 +467,20 @@
   "0913:2": {
    "fields": [
     "glossary.0",
-    "picture.caption"
+    "picture.caption",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 788 (18 Dec): fetus dating and picture caption."
+   "why": "Blind audit 788 (18 Dec): fetus dating and picture caption. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0912:8": {
    "fields": [
     "activity",
-    "deep"
+    "deep",
+    "picture.items.1.icon"
    ],
-   "why": "Blind audit 788 (18 Dec): content raised to doctoral level."
+   "why": "Blind audit 788 (18 Dec): content raised to doctoral level. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0923:6": {
    "fields": [
@@ -433,23 +491,27 @@
   "0916:7": {
    "fields": [
     "facts.0",
-    "glossary.1"
+    "glossary.1",
+    "picture.items.1.icon"
    ],
-   "why": "Blind audit 788 (18 Dec): pharmaceutical equivalence is also required; Cmax spelling."
+   "why": "Blind audit 788 (18 Dec): pharmaceutical equivalence is also required; Cmax spelling. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0221:8": {
    "fields": [
     "activity",
-    "deep"
+    "deep",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 788 (18 Dec): content raised to doctoral level."
+   "why": "Blind audit 788 (18 Dec): content raised to doctoral level. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0411:0": {
    "fields": [
     "activity",
-    "mistake"
+    "mistake",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 788 (18 Dec): choking risk at age 3; implausible mistake."
+   "why": "Blind audit 788 (18 Dec): choking risk at age 3; implausible mistake. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0715:7": {
    "fields": [
@@ -460,15 +522,19 @@
   "0722:1": {
    "fields": [
     "body.1",
-    "mcq.wrong"
+    "mcq.wrong",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 788 (18 Dec): wrong options now fit 'wood ___'; pulp named in the body."
+   "why": "Blind audit 788 (18 Dec): wrong options now fit 'wood ___'; pulp named in the body. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0732:2": {
    "fields": [
-    "picture.items.2"
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 788 (18 Dec): picture item did not fit the caption."
+   "why": "Blind audit 788 (18 Dec): picture item did not fit the caption. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1015:7": {
    "fields": [
@@ -479,9 +545,11 @@
   "0715:5": {
    "fields": [
     "facts.0",
-    "mcq.wrong.0.why"
+    "mcq.wrong.0.why",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 789 (18 Dec): milling does not need a fixed workpiece (serious finding)."
+   "why": "Blind audit 789 (18 Dec): milling does not need a fixed workpiece (serious finding). | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0322:0": {
    "fields": [
@@ -499,9 +567,10 @@
   },
   "0812:8": {
    "fields": [
-    "glossary.1"
+    "glossary.1",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 789 (18 Dec): the definition described an orthologue only (serious finding)."
+   "why": "Blind audit 789 (18 Dec): the definition described an orthologue only (serious finding). | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0811:5": {
    "fields": [
@@ -518,30 +587,37 @@
   },
   "1021:2": {
    "fields": [
-    "example"
+    "example",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind audit 789 (18 Dec): the answer gave an action, not the reason."
+   "why": "Blind audit 789 (18 Dec): the answer gave an action, not the reason. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0731:3": {
    "fields": [
     "body.0",
     "deep",
-    "mistake.fix"
+    "mistake.fix",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind audit 789 (18 Dec): cutting height and true-length wording."
+   "why": "Blind audit 789 (18 Dec): cutting height and true-length wording. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0722:6": {
    "fields": [
-    "mcq.wrong.1.why"
+    "mcq.wrong.1.why",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 789 (18 Dec): loose why-wrong."
+   "why": "Blind audit 789 (18 Dec): loose why-wrong. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0011:1": {
    "fields": [
     "facts.0",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0411:0 (counting); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): circular fact."
+   "why": "Term rule: the taught term is kept by 0411:0 (counting); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): circular fact. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0111:1": {
    "fields": [
@@ -554,9 +630,10 @@
   "0112:1": {
    "fields": [
     "facts.0",
-    "glossary.1"
+    "glossary.1",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0112:4 (pre-school); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0112:4 (pre-school); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0113:1": {
    "fields": [
@@ -571,9 +648,10 @@
     "facts.0",
     "glossary.2",
     "mcq",
-    "mcq.q"
+    "mcq.q",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0212:0 (pattern); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0212:0 (pattern); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0221:1": {
    "fields": [
@@ -614,16 +692,18 @@
     "facts.0",
     "facts.1",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: saving is kept by 0411:0 and budget by 0412:2; both facts now teach other terms of the lesson."
+   "why": "Term rule: saving is kept by 0411:0 and budget by 0412:2; both facts now teach other terms of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0413:1": {
    "fields": [
     "facts.0",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0031:1 (goal); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0031:1 (goal); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0414:1": {
    "fields": [
@@ -643,9 +723,10 @@
   "0417:1": {
    "fields": [
     "facts.0",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 1014:0 (team, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 1014:0 (team, 0.1.0); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0421:1": {
    "fields": [
@@ -668,9 +749,12 @@
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0712:4 (filtration); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0712:4 (filtration); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
   },
   "0713:1": {
    "fields": [
@@ -678,17 +762,20 @@
     "facts.1",
     "glossary.1",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: circuit is kept by 0714:3 and switch by 0714:0; both facts now teach other parts named in the body."
+   "why": "Term rule: circuit is kept by 0714:3 and switch by 0714:0; both facts now teach other parts named in the body. | 'Battery' was a lightning bolt and 'Wires' a hammer; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0714:1": {
    "fields": [
     "facts.0",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0714:0 (battery); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0714:0 (battery); this fact now teaches another term of the lesson. | 'Battery' was a box"
   },
   "0821:1": {
    "fields": [
@@ -696,9 +783,11 @@
     "facts.0",
     "facts.1",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: oxygen is kept by 0511:1 (0.1.0) and timber by 0731:1; both facts now teach other terms of the lesson. | Blind sweep (18 Dec): wind does not wash soil."
+   "why": "Term rule: oxygen is kept by 0511:1 (0.1.0) and timber by 0731:1; both facts now teach other terms of the lesson. | Blind sweep (18 Dec): wind does not wash soil. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0913:1": {
    "fields": [
@@ -712,16 +801,22 @@
    "fields": [
     "facts.1",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0111:0 (practice); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0111:0 (practice); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0921:1": {
    "fields": [
     "facts.0",
-    "glossary.1"
+    "glossary.1",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0915:0 (wheelchair); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0915:0 (wheelchair); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1012:1": {
    "fields": [
@@ -736,16 +831,20 @@
    "fields": [
     "facts.0",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 1014:0 (team, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 1014:0 (team, 0.1.0); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1021:1": {
    "fields": [
     "facts.0",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 1021:0 (germ, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 1021:0 (germ, 0.1.0); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0212:1": {
    "fields": [
@@ -767,9 +866,11 @@
     "body.1",
     "facts.1",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0111:5 (objective); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0111:5 (objective); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0411:2": {
    "fields": [
@@ -795,43 +896,53 @@
   "0714:2": {
    "fields": [
     "facts.1",
-    "glossary.1"
+    "glossary.1",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0722:4 (insulator); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0722:4 (insulator); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0716:2": {
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0533:3 (friction); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0533:3 (friction); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0722:2": {
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0532:0 (sand); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0532:0 (sand); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0723:2": {
    "fields": [
     "facts.0",
     "facts.1",
     "glossary.1",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: sheep is kept by 0723:0; fact 1 now teaches another term. Reading: fact 0 read 'synthetic fibres fibres' with its alternative answer; the alternative is removed."
+   "why": "Term rule: sheep is kept by 0723:0; fact 1 now teaches another term. Reading: fact 0 read 'synthetic fibres fibres' with its alternative answer; the alternative is removed. | 'Animal fibres' was a person; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0831:2": {
    "fields": [
     "body.0",
     "facts.0",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0831:4 (gills); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0831:4 (gills); this fact now teaches another term of the lesson. | 'Gills' was a drop and 'Fins' a leaf; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0841:2": {
    "fields": [
@@ -844,15 +955,20 @@
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0913:4 (pulse); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0913:4 (pulse); this fact now teaches another term of the lesson. | 'Temperature' (body) was a flame; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0915:2": {
    "fields": [
-    "facts.1"
+    "facts.1",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0915:4 (joint); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0915:4 (joint); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0923:2": {
    "fields": [
@@ -867,9 +983,10 @@
     "body.0",
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0532:2 (prime meridian, 0.1.0); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): objective not taught."
+   "why": "Term rule: the taught term is kept by 0532:2 (prime meridian, 0.1.0); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): objective not taught. | 'Time zones' was a sun"
   },
   "1031:2": {
    "fields": [
@@ -883,9 +1000,11 @@
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0511:1 (oxygen, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0511:1 (oxygen, 0.1.0); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0413:2": {
    "fields": [
@@ -905,9 +1024,11 @@
    "fields": [
     "facts.1",
     "glossary.0",
-    "mcq.wrong.0.option"
+    "mcq.wrong.0.option",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: composition is kept by 0211:2 (0.1.0); fact 1 now teaches another term. Reading: wrong option reworded."
+   "why": "Term rule: composition is kept by 0211:2 (0.1.0); fact 1 now teaches another term. Reading: wrong option reworded. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0321:3": {
    "fields": [
@@ -928,41 +1049,51 @@
    "fields": [
     "body.1",
     "facts.1",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0811:4 (potassium); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0811:4 (potassium); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0911:3": {
    "fields": [
     "facts.0",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0911:1 (plaque, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0911:1 (plaque, 0.1.0); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
   },
   "0916:3": {
    "fields": [
     "body.0",
     "facts.1",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0917:7 (placebo); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0917:7 (placebo); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0923:3": {
    "fields": [
     "facts.0",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0923:4 (confidentiality); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0923:4 (confidentiality); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1011:3": {
    "fields": [
     "body.1",
     "facts.0",
     "glossary.1",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 1013:2 (cross-contamination); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 1013:2 (cross-contamination); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1014:3": {
    "fields": [
@@ -1019,9 +1150,10 @@
     "facts.1",
     "glossary.0",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon"
    ],
-   "why": "Reading (rewrite, same topic with new terms): taught terms PPE and segregation repeated 1022:4 and 0521:4; the new terms come from community waste work."
+   "why": "Reading (rewrite, same topic with new terms): taught terms PPE and segregation repeated 1022:4 and 0521:4; the new terms come from community waste work. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0911:4": {
    "fields": [
@@ -1030,9 +1162,11 @@
     "example",
     "facts.1",
     "glossary.1",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Reading (rewrite, same topic with new terms): second taught term PPE repeated at this level; it now teaches a chairside term."
+   "why": "Reading (rewrite, same topic with new terms): second taught term PPE repeated at this level; it now teaches a chairside term. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0912:4": {
    "fields": [
@@ -1069,16 +1203,20 @@
    "fields": [
     "facts.0",
     "glossary.1",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0731:3 (floor plan); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0731:3 (floor plan); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0215:4": {
    "fields": [
     "facts.0",
-    "glossary.1"
+    "glossary.1",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0712:3 (decibel); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0712:3 (decibel); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0222:4": {
    "fields": [
@@ -1100,9 +1238,10 @@
     "facts.1",
     "glossary.0",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: active listening is kept by 0031:2 and body language by 0923:2; both facts now teach other terms of the lesson."
+   "why": "Term rule: active listening is kept by 0031:2 and body language by 0923:2; both facts now teach other terms of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0412:4": {
    "fields": [
@@ -1127,23 +1266,27 @@
     "facts.1",
     "glossary.1",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: customer service and loyalty are kept by 0416:2; both facts now teach other terms of the lesson."
+   "why": "Term rule: customer service and loyalty are kept by 0416:2; both facts now teach other terms of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0511:4": {
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0111:5 (objective); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): overgeneralised."
+   "why": "Term rule: the taught term is kept by 0111:5 (objective); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): overgeneralised. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0521:4": {
    "fields": [
-    "facts.1"
+    "facts.1",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: 'sorting' is kept by 0542:0; the alternative answer is removed."
+   "why": "Term rule: 'sorting' is kept by 0542:0; the alternative answer is removed. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0532:4": {
    "fields": [
@@ -1151,9 +1294,12 @@
     "glossary.1",
     "mcq",
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0731:1 (clay); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): silt missing from the picture."
+   "why": "Term rule: the taught term is kept by 0731:1 (clay); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): silt missing from the picture. | 'Sand' was a box; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0611:4": {
    "fields": [
@@ -1161,9 +1307,12 @@
     "facts.1",
     "glossary.2",
     "mcq",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0415:4 (spreadsheet); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): item was not a type of software."
+   "why": "Term rule: the taught term is kept by 0415:4 (spreadsheet); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): item was not a type of software. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0731:4": {
    "fields": [
@@ -1178,26 +1327,31 @@
     "facts.0",
     "glossary.2",
     "mcq",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0811:2 (crop rotation); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): two steps in one label. | Blind audit 791 (18 Dec), minor: mulching taught in the body."
+   "why": "Term rule: the taught term is kept by 0811:2 (crop rotation); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): two steps in one label. | Blind audit 791 (18 Dec), minor: mulching taught in the body. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1013:4": {
    "fields": [
     "body.1",
     "facts.0",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0511:0 (water, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0511:0 (water, 0.1.0); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0512:4": {
    "fields": [
     "body.1",
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading: the name or symbol keeps its capitals."
+   "why": "Reading: the name or symbol keeps its capitals. | acid was a flame (heat) and alkali a shield (safety); all three are liquids; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0912:5": {
    "fields": [
@@ -1205,9 +1359,11 @@
     "facts.0",
     "glossary.0",
     "mcq",
-    "objectives"
+    "objectives",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading (rewrite, same topic with new terms): the pulse example and term repeated 0913:3."
+   "why": "Reading (rewrite, same topic with new terms): the pulse example and term repeated 0913:3. | 'Temperature' (body) was a flame; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0114:5": {
    "fields": [
@@ -1220,9 +1376,11 @@
    "fields": [
     "facts.1",
     "glossary.1",
-    "mcq.wrong.0.why"
+    "mcq.wrong.0.why",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0215:5 (cardioid); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): ambiguous 'speaker'."
+   "why": "Term rule: the taught term is kept by 0215:5 (cardioid); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): ambiguous 'speaker'. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0212:5": {
    "fields": [
@@ -1243,60 +1401,74 @@
    "fields": [
     "facts.0",
     "glossary.1",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0542:4 (random sample); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): equal chance defines a simple random sample."
+   "why": "Term rule: the taught term is kept by 0542:4 (random sample); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): equal chance defines a simple random sample. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0416:5": {
    "fields": [
-    "facts.1"
+    "facts.1",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0413:4 (revenue); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0413:4 (revenue); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0417:5": {
    "fields": [
     "facts.1",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0611:2 (phishing, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0611:2 (phishing, 0.1.0); this fact now teaches another term of the lesson. | 'Back up' was a water drop; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0521:5": {
    "fields": [
     "facts.1",
     "glossary.1",
-    "picture.items"
+    "picture.items",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0811:4 (pH); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): comma in a label."
+   "why": "Term rule: the taught term is kept by 0811:4 (pH); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): comma in a label. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0722:5": {
    "fields": [
     "facts.0",
-    "glossary.1"
+    "glossary.1",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0214:4 (grain); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0214:4 (grain); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0724:5": {
    "fields": [
     "facts.0",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0724:4 (ore, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0724:4 (ore, 0.1.0); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0911:5": {
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 1011:6 (sterilisation); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 1011:6 (sterilisation); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0913:5": {
    "fields": [
     "facts.1",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0912:4 (hand hygiene); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0912:4 (hand hygiene); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1011:5": {
    "fields": [
@@ -1304,9 +1476,10 @@
     "deep",
     "facts.0",
     "glossary.2",
-    "mcq"
+    "mcq",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0412:2 (budget, 0.1.0); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0412:2 (budget, 0.1.0); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1012:5": {
    "fields": [
@@ -1325,9 +1498,10 @@
     "facts.1",
     "glossary.0",
     "glossary.1",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: fixed cost and break-even point are kept by 0311:4; both facts now teach other terms of the lesson."
+   "why": "Term rule: fixed cost and break-even point are kept by 0311:4; both facts now teach other terms of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1022:5": {
    "fields": [
@@ -1339,16 +1513,20 @@
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon"
    ],
-   "why": "Term rule: the taught term is kept by 1031:2 (recovery); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 1031:2 (recovery); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1041:5": {
    "fields": [
     "facts.1",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0215:3 (frequency); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0215:3 (frequency); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0812:5": {
    "fields": [
@@ -1365,9 +1543,11 @@
   },
   "0313:5": {
    "fields": [
-    "picture.caption"
+    "picture.caption",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading: the abbreviation ABC keeps its capitals."
+   "why": "Reading: the abbreviation ABC keeps its capitals. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0031:6": {
    "fields": [
@@ -1382,9 +1562,10 @@
    "fields": [
     "facts.0",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0521:7 (life cycle assessment); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0521:7 (life cycle assessment); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0222:6": {
    "fields": [
@@ -1439,9 +1620,12 @@
     "glossary.1",
     "mistake",
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: rumen is kept by 0811:3; fact 0 now teaches rumination. The mistake sentence was the same as in 0811:3. | Blind audit 791 (18 Dec), minor: reticulum left out."
+   "why": "Term rule: rumen is kept by 0811:3; fact 0 now teaches rumination. The mistake sentence was the same as in 0811:3. | Blind audit 791 (18 Dec), minor: reticulum left out. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0913:6": {
    "fields": [
@@ -1454,9 +1638,10 @@
   "0915:6": {
    "fields": [
     "body.1",
-    "facts.1"
+    "facts.1",
+    "picture.items.1.icon"
    ],
-   "why": "Reading and term rule: daily living is taught by 0921:6 at the same level and assistive device by 0915:5; fact 1 now teaches environmental modification."
+   "why": "Reading and term rule: daily living is taught by 0921:6 at the same level and assistive device by 0915:5; fact 1 now teaches environmental modification. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1012:6": {
    "fields": [
@@ -1464,9 +1649,12 @@
     "facts.0",
     "glossary.1",
     "mcq",
-    "mistake.fix"
+    "mistake.fix",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 1012:4 (keratin); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): heat can also damage hair permanently."
+   "why": "Term rule: the taught term is kept by 1012:4 (keratin); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): heat can also damage hair permanently. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1013:6": {
    "fields": [
@@ -1495,31 +1683,38 @@
   },
   "0512:6": {
    "fields": [
-    "picture.caption"
+    "picture.caption",
+    "picture.items.0.icon"
    ],
-   "why": "Reading: the abbreviation ATP keeps its capitals."
+   "why": "Reading: the abbreviation ATP keeps its capitals. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
   },
   "0531:6": {
    "fields": [
     "facts.1",
-    "picture.caption"
+    "picture.caption",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading: the abbreviation SN1 keeps its capitals."
+   "why": "Reading: the abbreviation SN1 keeps its capitals. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1014:6": {
    "fields": [
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading: the abbreviation ATP keeps its capitals."
+   "why": "Reading: the abbreviation ATP keeps its capitals. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0021:7": {
    "fields": [
     "easy",
     "facts.0",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0542:5 (standard error, 0.1.0); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): the easy version stated the misreading the lesson warns against (serious)."
+   "why": "Term rule: the taught term is kept by 0542:5 (standard error, 0.1.0); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): the easy version stated the misreading the lesson warns against (serious). | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0111:7": {
    "fields": [
@@ -1541,24 +1736,32 @@
   "0716:7": {
    "fields": [
     "facts.1",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0716:3 (buoyancy); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0716:3 (buoyancy); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0731:7": {
    "fields": [
     "facts.0",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading and term rule: life cycle assessment is taught by 0521:7 at the same level with almost the same sentence; fact 0 now teaches operational carbon."
+   "why": "Reading and term rule: life cycle assessment is taught by 0521:7 at the same level with almost the same sentence; fact 0 now teaches operational carbon. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0812:7": {
    "fields": [
     "facts.1",
     "glossary.0",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0821:2 (cambium); this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0821:2 (cambium); this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0915:7": {
    "fields": [
@@ -1579,9 +1782,12 @@
   "1012:7": {
    "fields": [
     "facts.1",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0811:4 (pH); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): a coupler also fitted the old wording."
+   "why": "Term rule: the taught term is kept by 0811:4 (pH); this fact now teaches another term of the lesson. | Blind sweep (18 Dec): a coupler also fitted the old wording. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1013:7": {
    "fields": [
@@ -1606,18 +1812,23 @@
   },
   "0413:7": {
    "fields": [
-    "picture.caption"
+    "picture.caption",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading: the name Lewin keeps its capital."
+   "why": "Reading: the name Lewin keeps its capital. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0711:7": {
    "fields": [
     "body.1",
     "picture.caption",
     "picture.items",
+    "picture.items.1.icon",
+    "picture.items.2.icon",
     "picture.kind"
    ],
-   "why": "Reading: the name Levenspiel keeps its capital."
+   "why": "Reading: the name Levenspiel keeps its capital. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0112:8": {
    "fields": [
@@ -1626,9 +1837,11 @@
     "facts.0",
     "facts.1",
     "glossary.1",
-    "mcq"
+    "mcq",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading (rewrite, same topic with new terms): longitudinal study and the attrition example repeated 0922:8, and the randomised controlled trial repeated 0912:8."
+   "why": "Reading (rewrite, same topic with new terms): longitudinal study and the attrition example repeated 0922:8, and the randomised controlled trial repeated 0912:8. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1012:8": {
    "fields": [
@@ -1654,9 +1867,11 @@
   },
   "0113:8": {
    "fields": [
-    "facts.1"
+    "facts.1",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading and term rule: randomised controlled trial is taught by 0912:8 at the same level; fact 1 now teaches Cohen's d."
+   "why": "Reading and term rule: randomised controlled trial is taught by 0912:8 at the same level; fact 1 now teaches Cohen's d. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0212:8": {
    "fields": [
@@ -1684,9 +1899,10 @@
   "0913:8": {
    "fields": [
     "facts.1",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.1.icon"
    ],
-   "why": "Term rule: the taught term is kept by 0314:8 (saturation); bracketing is taught by 0221:6; this fact now teaches another term of the lesson."
+   "why": "Term rule: the taught term is kept by 0314:8 (saturation); bracketing is taught by 0221:6; this fact now teaches another term of the lesson. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0732:8": {
    "fields": [
@@ -1700,15 +1916,18 @@
   "0541:8": {
    "fields": [
     "activity",
-    "deep"
+    "deep",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Reading: the proof was made public in 2013 as preprints; 'published' was loose. | Blind sweep (18 Dec): content raised to doctoral level."
+   "why": "Reading: the proof was made public in 2013 as preprints; 'published' was loose. | Blind sweep (18 Dec): content raised to doctoral level. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0416:8": {
    "fields": [
-    "picture.caption"
+    "picture.caption",
+    "picture.items.1.icon"
    ],
-   "why": "Reading: the name Huff keeps its capital."
+   "why": "Reading: the name Huff keeps its capital. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0531:8": {
    "fields": [
@@ -1747,9 +1966,11 @@
   },
   "0531:0": {
    "fields": [
-    "facts.0"
+    "facts.0",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 786 (18 Dec): the alternative 'dissolve' made the sentence ungrammatical (serious finding)."
+   "why": "Blind audit 786 (18 Dec): the alternative 'dissolve' made the sentence ungrammatical (serious finding). | 'Sugar' was a box; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
   },
   "0914:6": {
    "fields": [
@@ -1759,49 +1980,66 @@
   },
   "0533:1": {
    "fields": [
-    "facts.0"
+    "facts.0",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 786 (18 Dec): same kind as the 0531:0 finding: the alternative 'vibrate' made the sentence ungrammatical."
+   "why": "Blind audit 786 (18 Dec): same kind as the 0531:0 finding: the alternative 'vibrate' made the sentence ungrammatical. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1014:7": {
    "fields": [
-    "facts.1"
+    "facts.1",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 786 (18 Dec): same kind as the 0531:0 finding: 'a tapering' is ungrammatical."
+   "why": "Blind audit 786 (18 Dec): same kind as the 0531:0 finding: 'a tapering' is ungrammatical. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0511:3": {
    "fields": [
-    "facts.0"
+    "facts.0",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 786 (18 Dec): same kind as the 0531:0 finding: 'an alleles' is ungrammatical."
+   "why": "Blind audit 786 (18 Dec): same kind as the 0531:0 finding: 'an alleles' is ungrammatical. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0921:7": {
    "fields": [
-    "mcq.wrong.2.why"
+    "mcq.wrong.2.why",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): the why-wrong denied that a market model of disability exists (serious)."
+   "why": "Blind sweep (18 Dec): the why-wrong denied that a market model of disability exists (serious). | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0811:4": {
    "fields": [
     "body.0",
     "body.1",
-    "picture.items"
+    "picture.items",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): the pH fact was not taught. | Blind audit 790 (18 Dec): pH taught in the body."
+   "why": "Blind sweep (18 Dec): the pH fact was not taught. | Blind audit 790 (18 Dec): pH taught in the body. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0533:7": {
    "fields": [
     "activity",
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): in an insulator the Fermi level lies inside the gap (serious)."
+   "why": "Blind sweep (18 Dec): in an insulator the Fermi level lies inside the gap (serious). | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0311:2": {
    "fields": [
-    "facts.0"
+    "facts.0",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): the market price need not be the equilibrium price (serious)."
+   "why": "Blind sweep (18 Dec): the market price need not be the equilibrium price (serious). | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0917:4": {
    "fields": [
@@ -1813,22 +2051,29 @@
   "0412:1": {
    "fields": [
     "body.0",
-    "glossary.0"
+    "glossary.0",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): not all coins are round."
+   "why": "Blind sweep (18 Dec): not all coins are round. | 'Note' (paper money) was a box"
   },
   "0716:0": {
    "fields": [
-    "body.1"
+    "body.1",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): boats need life jackets."
+   "why": "Blind sweep (18 Dec): boats need life jackets. | 'Car on road' was a house, 'Boat on water' a drop and 'Plane in sky' a sun"
   },
   "0721:0": {
    "fields": [
     "activity",
-    "body.1"
+    "body.1",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): wholemeal flour is brown; raw dough warning."
+   "why": "Blind sweep (18 Dec): wholemeal flour is brown; raw dough warning. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0915:0": {
    "fields": [
@@ -1838,22 +2083,30 @@
   },
   "0811:0": {
    "fields": [
-    "glossary.1"
+    "glossary.1",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): a hen is any adult female chicken."
+   "why": "Blind sweep (18 Dec): a hen is any adult female chicken. | cow, hen and sheep were a heart, a smile and a star; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1013:0": {
    "fields": [
-    "deep"
+    "deep",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): overstated."
+   "why": "Blind sweep (18 Dec): overstated. | 'Spoon' was a hammer; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0416:3": {
    "fields": [
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): item was not a tool."
+   "why": "Blind sweep (18 Dec): item was not a tool. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0232:2": {
    "fields": [
@@ -1872,9 +2125,12 @@
   "0213:6": {
    "fields": [
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): Analyse stage missing."
+   "why": "Blind sweep (18 Dec): Analyse stage missing. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0914:7": {
    "fields": [
@@ -1884,16 +2140,20 @@
   },
   "0921:8": {
    "fields": [
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon"
    ],
-   "why": "Blind sweep (18 Dec): label grammar."
+   "why": "Blind sweep (18 Dec): label grammar. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1021:5": {
    "fields": [
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): broken label; disposal stage."
+   "why": "Blind sweep (18 Dec): broken label; disposal stage. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0715:2": {
    "fields": [
@@ -1905,9 +2165,10 @@
    "fields": [
     "picture.caption",
     "picture.items",
+    "picture.items.1.icon",
     "picture.kind"
    ],
-   "why": "Blind sweep (18 Dec): caption said two elements but showed three items."
+   "why": "Blind sweep (18 Dec): caption said two elements but showed three items. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0522:2": {
    "fields": [
@@ -1918,9 +2179,10 @@
   },
   "0917:3": {
    "fields": [
-    "deep"
+    "deep",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): randomisation controls group differences, not chance."
+   "why": "Blind sweep (18 Dec): randomisation controls group differences, not chance. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1041:7": {
    "fields": [
@@ -1930,39 +2192,51 @@
   },
   "0811:7": {
    "fields": [
-    "glossary.0"
+    "glossary.0",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): the lesson uses narrow-sense heritability."
+   "why": "Blind sweep (18 Dec): the lesson uses narrow-sense heritability. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "1013:8": {
    "fields": [
-    "deep"
+    "deep",
+    "picture.items.0.icon"
    ],
-   "why": "Blind sweep (18 Dec): loose wording on Rosen."
+   "why": "Blind sweep (18 Dec): loose wording on Rosen. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0716:5": {
    "fields": [
-    "glossary.2"
+    "glossary.2",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): the maker recommends a pressure."
+   "why": "Blind sweep (18 Dec): the maker recommends a pressure. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0222:5": {
    "fields": [
-    "glossary.1"
+    "glossary.1",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): capital of a name."
+   "why": "Blind sweep (18 Dec): capital of a name. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0021:4": {
    "fields": [
-    "mcq.wrong.0.why"
+    "mcq.wrong.0.why",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): initials can show agreement too."
+   "why": "Blind sweep (18 Dec): initials can show agreement too. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0415:1": {
    "fields": [
-    "example"
+    "example",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): the answer left out the reason and number."
+   "why": "Blind sweep (18 Dec): the answer left out the reason and number. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0721:7": {
    "fields": [
@@ -1973,9 +2247,11 @@
   },
   "0214:5": {
    "fields": [
-    "activity"
+    "activity",
+    "picture.items.0.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): plasticine does not shrink."
+   "why": "Blind sweep (18 Dec): plasticine does not shrink. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0214:7": {
    "fields": [
@@ -1992,9 +2268,10 @@
   },
   "0522:4": {
    "fields": [
-    "facts.0"
+    "facts.0",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): jargon alternative."
+   "why": "Blind sweep (18 Dec): jargon alternative. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0312:7": {
    "fields": [
@@ -2011,21 +2288,26 @@
   },
   "0221:3": {
    "fields": [
-    "body.1"
+    "body.1",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): Turner did not coin the term."
+   "why": "Blind sweep (18 Dec): Turner did not coin the term. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0922:3": {
    "fields": [
-    "body.0"
+    "body.0",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): the list was incomplete."
+   "why": "Blind sweep (18 Dec): the list was incomplete. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0922:8": {
    "fields": [
-    "body.1"
+    "body.1",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): muddled sentence."
+   "why": "Blind sweep (18 Dec): muddled sentence. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0611:8": {
    "fields": [
@@ -2037,32 +2319,42 @@
   "0011:7": {
    "fields": [
     "activity",
-    "deep"
+    "deep",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): content raised to master's level."
+   "why": "Blind sweep (18 Dec): content raised to master's level. | 'Wait a gap' was a sun; a clock shows time passing"
   },
   "0611:6": {
    "fields": [
     "activity",
     "body.1",
-    "deep"
+    "deep",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): content raised to bachelor's level. | Blind audit 791 (18 Dec), minor: level: mixed references and lookups now the main point."
+   "why": "Blind sweep (18 Dec): content raised to bachelor's level. | Blind audit 791 (18 Dec), minor: level: mixed references and lookups now the main point. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0214:6": {
    "fields": [
     "activity",
     "deep",
-    "example"
+    "example",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): content raised to bachelor's level. | Blind audit 791 (18 Dec), minor: thread count convention."
+   "why": "Blind sweep (18 Dec): content raised to bachelor's level. | Blind audit 791 (18 Dec), minor: thread count convention. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0215:7": {
    "fields": [
     "activity",
-    "deep"
+    "deep",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): content raised to master's level."
+   "why": "Blind sweep (18 Dec): content raised to master's level. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0723:7": {
    "fields": [
@@ -2080,16 +2372,20 @@
   },
   "0911:0": {
    "fields": [
-    "deep"
+    "deep",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind sweep (18 Dec): 32 is the full set; many adults have fewer."
+   "why": "Blind sweep (18 Dec): 32 is the full set; many adults have fewer. | 'Baby tooth' and 'Big tooth' were a smile and a star; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0511:5": {
    "fields": [
     "glossary.0",
-    "mcq.wrong.2.why"
+    "mcq.wrong.2.why",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 790 (18 Dec): the why-wrong said test tubes are never streaked (serious)."
+   "why": "Blind audit 790 (18 Dec): the why-wrong said test tubes are never streaked (serious). | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0223:3": {
    "fields": [
@@ -2100,15 +2396,18 @@
   "0521:8": {
    "fields": [
     "picture.caption",
-    "picture.items"
+    "picture.items",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): merged label."
+   "why": "Blind sweep (18 Dec): merged label. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0724:3": {
    "fields": [
-    "body.0"
+    "body.0",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind sweep (18 Dec): flotation is not a reaction."
+   "why": "Blind sweep (18 Dec): flotation is not a reaction. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0011:6": {
    "fields": [
@@ -2140,9 +2439,11 @@
   "0021:5": {
    "fields": [
     "activity",
-    "example"
+    "example",
+    "picture.items.0.icon",
+    "picture.items.1.icon"
    ],
-   "why": "Blind audit 791 (18 Dec), minor: level: compound conversions added."
+   "why": "Blind audit 791 (18 Dec), minor: level: compound conversions added. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0821:8": {
    "fields": [
@@ -2153,15 +2454,19 @@
   "0712:3": {
    "fields": [
     "easy",
-    "mistake"
+    "mistake",
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
    ],
-   "why": "Blind audit 791 (18 Dec), minor: loudness versus intensity."
+   "why": "Blind audit 791 (18 Dec), minor: loudness versus intensity. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0417:8": {
    "fields": [
-    "body.1"
+    "body.1",
+    "picture.items.1.icon"
    ],
-   "why": "Blind audit 791 (18 Dec), minor: job analysis taught in the body."
+   "why": "Blind audit 791 (18 Dec), minor: job analysis taught in the body. | blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
   },
   "0223:2": {
    "fields": [
@@ -2172,9 +2477,1462 @@
   "0912:0": {
    "fields": [
     "body.0",
-    "glossary.2"
+    "glossary.2",
+    "picture.items.2.icon"
    ],
-   "why": " | Blind audit 791 (18 Dec), minor: stethoscope taught in the body."
+   "why": " | Blind audit 791 (18 Dec), minor: stethoscope taught in the body. | 'See a doctor' was a heart; the first-aid cross means medical help"
+  },
+  "0111:2": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "'Wait days' was a sun; a clock shows time passing"
+  },
+  "0114:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "'Paint' was a star and 'Sing' a speech bubble; a brush and a music note show them; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0114:1": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "'Music' was a star"
+  },
+  "0211:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "'Pixel' was a star; a pixel is a dot of a screen; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0215:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "root, third and fifth were a star, a leaf and a tree, which mean nothing in music"
+  },
+  "0521:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "'Clouds' was a globe; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0612:4": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "'Computer' was a box"
+  },
+  "0613:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "'No exact test' was a red first-aid cross, which means medical help; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0716:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "'Engine' was a lightning bolt; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0716:3": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "'Ship weight' was a box"
+  },
+  "0721:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "'Sugar' was a seed; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
+  },
+  "0721:6": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "'Salt or sugar' was a box; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
+  },
+  "0841:3": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "'Animal host' was a fish"
+  },
+  "1022:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "red 'stop' signs were a first-aid cross and yellow 'take care' signs a lightning bolt; the no-entry and warning shapes are the real signs"
+  },
+  "1041:0": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "'Ride the bus' was a person"
+  },
+  "1041:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "'Read leaving' (a time) was a star; then blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1041:4": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "'Brake' was a grey bar"
+  },
+  "1041:6": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "'Time cost' was a sun"
+  },
+  "0212:3": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0215:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0215:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0221:5": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0221:7": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0232:6": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0322:3": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0413:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0415:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0416:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0532:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0611:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0612:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0713:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0722:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0724:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0821:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0841:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0914:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0915:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1015:3": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1015:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1021:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1022:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1022:8": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0011:2": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0011:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0031:2": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0114:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0213:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0231:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0531:5": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0542:5": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0711:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
+  },
+  "0712:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0712:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0715:3": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0723:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0732:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1031:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1031:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0211:1": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0232:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0322:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0322:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0322:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0415:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0415:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0421:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0511:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0533:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0722:0": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0915:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0314:7": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0232:4": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0421:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0314:5": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1013:5": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0921:5": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0923:5": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1032:4": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0417:7": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0114:3": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0211:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0213:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0414:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0512:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0612:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0912:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0914:1": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
+  },
+  "0917:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1022:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0214:2": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0223:7": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0412:5": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0521:7": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0531:3": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0531:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0612:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0613:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0613:5": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0711:0": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0711:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0711:5": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0712:5": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0712:8": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0713:5": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0723:0": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0724:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0724:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0731:5": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0732:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0732:3": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0732:6": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0732:7": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0831:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0911:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0914:5": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0916:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0916:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0917:5": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1011:2": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1015:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1031:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0311:4": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0311:5": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0413:5": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0533:4": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0113:3": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0312:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0312:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0421:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0612:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0912:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0921:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0313:0": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1012:0": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0215:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0416:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0512:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0721:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0722:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0811:3": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0723:5": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0712:2": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0612:5": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0231:5": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0111:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0112:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0716:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0716:8": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0721:1": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0731:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0831:3": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0921:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1013:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0231:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0612:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0923:7": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0011:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0031:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0221:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0812:6": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0916:6": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1014:5": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0313:2": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0114:8": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0213:5": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0214:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0214:4": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0314:8": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0541:4": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0715:0": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0715:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
+  },
+  "0715:6": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0724:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0721:5": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0411:4": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0713:4": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0714:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0911:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0712:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0811:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1012:3": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0311:0": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0611:0": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1031:1": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0521:3": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0811:6": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0911:6": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1012:2": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0723:1": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0212:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0522:7": {
+   "fields": [
+    "picture.items.1.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0714:7": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot; then blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
+  },
+  "0714:5": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0821:2": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0922:7": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0923:8": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1014:2": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1032:6": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0721:8": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0414:8": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "1015:8": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0231:8": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0542:8": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0714:6": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0313:7": {
+   "fields": [
+    "picture.items.1.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0011:4": {
+   "fields": [
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0211:4": {
+   "fields": [
+    "picture.items.0.icon",
+    "picture.items.2.icon"
+   ],
+   "why": "blind picture audit 792 (seed 792, all 613 pictures, FAILED with 30 serious) showed icons standing in for other things; every one of the 1,839 icons was then re-read with a strict rule: an icon shows its own label, or the neutral dot"
+  },
+  "0222:0": {
+   "fields": [
+    "picture.items.0.icon"
+   ],
+   "why": "blind picture audit 793 (seed 793, all 613 pictures, FAILED with 3 serious) and its clear minor findings"
   }
  },
  "dropped_alternatives": {

@@ -1384,6 +1384,28 @@ The fact checker looked for every new fact in the copies of trusted websites. It
 3 of the 1,226 facts, so none of the new lessons can be shown to learners yet. It also let none of the 600 deliberately wrong
 facts through. The new lessons stay in the app for reviewers until teachers or experts check them.
 
+### Addendum to D65 (2026-12-18, evening London): the lesson pictures
+**What was found.** Every added lesson has a picture: three cards, each an icon and a short label (`vidya/subjects/added.py`,
+icons drawn in `vidya/subjects/starters.py`). Machine checks passed for all 613 (valid SVG, text inside the frame, no overlap).
+But the blind lesson audits (seeds 786 to 791) showed graders the picture labels only, never the icons, and the drafting model
+could choose from 31 icons only, so it often used a hammer, a box, a bowl or a drop for things they do not show.
+**What was done.** (1) All 1,839 icon and label pairs were read and 56 icons in 42 lessons changed, with 21 new icons.
+(2) Blind picture audit seed 792: all 613 pictures rendered as images and graded by four AI graders (Claude subagents) with a fixed
+rubric (`runs/added/picture_audits/seed792/rubric.md`): **failed**, 30 serious (icons standing for other things). (3) Every pair was
+read again with a strict rule (an icon shows its own label, or the neutral "dot"); 103 more icons were drawn and about 600 icons changed.
+(4) Seed 793 on all 613: **failed**, 3 serious (a weighing scale that looked like a laptop, a cast drawn as a sticking plaster, a nut
+drawn as a bolt); 6 more icons drawn, those and 10 clear minor findings fixed. (5) Seed 794 on all 613: **passed**, 0 serious,
+147 minor (weak, generic or repeated icons; listed in the grade files and left as they are, so that the passed audit describes
+exactly what is published). Failed audits are kept; nothing was re-graded. Icon changes are the correction kind `icons` in
+`data/added/corrections/v1_icons.json` (358 lessons, each with its reason). The 0.1.0 packs and their icons are unchanged
+(the 0.1.0 icons are byte-identical; new icons were only added). Fingerprint of the corrections now:
+`540f3d736c31cb93d1d4d061df59706b4027db5718c1b2f3203c57ac998a096e` (same method as above).
+
+### In plain words
+Each new lesson has a small picture of three cards. Graders had never looked at the drawings, and many drawings showed the wrong
+thing, like a hammer for "Tighten". All 1,839 drawings were checked again, about 130 new drawings were made, and the pictures were
+graded blind three times. The first two gradings failed and are kept; the third found nothing serious.
+
 ## Decision D66 (2026-12-18): curriculum views for India, the USA and Singapore (plan 6e, E4; exploratory)
 **Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
 **What:** topic maps in `data/curricula/` (made by `scripts/curricula/*.py`), each with the source document, its SHA-256 and the

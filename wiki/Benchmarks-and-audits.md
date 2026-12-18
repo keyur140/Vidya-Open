@@ -32,6 +32,7 @@ A failed audit means the graders found at least one serious error in the sample.
 
 ## The 613 starter lessons added on 18 December 2026
 - Blind AI audits: 7 gradings, 6 failed and were kept, every finding fixed; the last one (seed 791) passed with 0 serious findings in 90 lessons. Every one of the 613 lessons was graded at least once.
+- Blind audits of the lesson pictures (all 613 pictures as images each time): seed 792 failed (30 serious), seed 793 failed (3 serious), seed 794 passed (0 serious, 147 minor). Failed audits are kept.
 - 3-source fact check (frozen verifier, publisher copies rebuilt on 18 December 2026): 3 of 1,226 facts confirmed, so 0 of 613 lessons are shown to learners yet; 0 of 600 planted wrong facts were confirmed.
 - Details: [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) and decision D65 in [DECISIONS.md](https://github.com/keyur140/Vidya-Open/blob/main/DECISIONS.md).
 

@@ -59,7 +59,7 @@ def main(paths: list[str]) -> dict:
     # further corrections, one file per round of the own review: data/added/corrections/*.json (same keys; "replace" and "patch")
     for part in sorted((ROOT / "data" / "added" / "corrections").glob("*.json")):
         pd = json.loads(part.read_text(encoding="utf-8"))
-        for kind in ("replace", "patch", "retitle", "map_goal_exceptions", "drop_alternatives", "patch_late"):
+        for kind in ("replace", "patch", "retitle", "map_goal_exceptions", "drop_alternatives", "patch_late", "icons"):
             for key, v in pd.get(kind, {}).items():
                 assert key not in corrections.setdefault(kind, {}), f"{part.name}: {kind} {key} is given twice"
                 corrections[kind][key] = v
@@ -124,6 +124,16 @@ def main(paths: list[str]) -> dict:
         l["_run"] = l["_run"] + ("+late" if "+late" not in l["_run"] else "")
         patched.setdefault(key, {"fields": [], "why": ""})
         patched[key] = {"fields": sorted(set(patched[key]["fields"]) | {k for k in fields if k != "_why"}), "why": (patched[key]["why"] + " | " if patched[key]["why"] else "") + fields.get("_why", "")}
+    for key, spec in corrections.get("icons", {}).items():          # picture icons only, applied last (18 Dec 2026 icon review)
+        f, lv = key.split(":")
+        l = chosen[(f, int(lv))]
+        for idx, icon in spec["items"].items():
+            assert icon in g.ICONS, f"{key}: unknown icon {icon}"
+            l["picture"]["items"][int(idx)]["icon"] = icon
+        l["_run"] = l["_run"] + ("+icons" if "+icons" not in l["_run"] else "")
+        patched.setdefault(key, {"fields": [], "why": ""})
+        patched[key] = {"fields": sorted(set(patched[key]["fields"]) | {f"picture.items.{i}.icon" for i in spec["items"]}),
+                        "why": (patched[key]["why"] + " | " if patched[key]["why"] else "") + spec.get("_why", "")}
     # ids: unique among the new lessons and against version 0.1.0
     seen: Counter = Counter()
     for (f, lv) in sorted(chosen):

@@ -52,6 +52,20 @@ def added_audits():
     return out
 
 
+def picture_audits():
+    """Blind audits of the pictures of the added lessons, as rendered images (runs/added/picture_audits/<seed>/grade_*.json)."""
+    out = []
+    for d in sorted(glob.glob('runs/added/picture_audits/*/')):
+        c = collections.Counter(); boxes = []
+        for f in sorted(glob.glob(d + 'grade_*.json')):
+            for x in J(f)['cells']:
+                c[x['verdict']] += 1
+                if x['verdict'] == 'SERIOUS': boxes.append(x['id'])
+        out.append({'name': 'seed ' + os.path.basename(d.rstrip('/'))[4:], 'n': sum(c.values()), 'pass': c['OK'],
+                    'minor': c['MINOR'], 'serious': c['SERIOUS'], 'boxes': sorted(boxes)})
+    return out
+
+
 def last_pass(iso):
     ms = sorted(glob.glob(f'runs/translate/manifests/{iso}-pass*.json'), key=lambda p: int(re.search(r'pass(\d+)', p).group(1)))
     for p in reversed(ms):
@@ -128,6 +142,23 @@ def main():
         w(f'\nIn all: {len(AD)} gradings, {len(AD) - fl} passed, **{fl} failed**; every one of the 613 lessons was graded at least once. '
           'Grading is by AI, not by subject experts.\n')
         json.dump(AD, open('runs/benchmarks/added_audits.json', 'w'), indent=1)
+    PA = picture_audits()
+    if PA:
+        w('## Blind audits of the pictures of the added lessons (after registration)\n')
+        w('Each added lesson has a picture of three cards (an icon and a short label). The lesson audits above showed graders the '
+          'labels only, never the icons, so on 18 December 2026 all 613 pictures were rendered as images and graded blind by four '
+          'AI graders per audit (Claude subagents, about 150 pictures each, a new random order per seed). "Serious" means an icon '
+          'that shows a different thing than its label, a wrong label, a wrong order, unreadable text or anything unsuitable for the '
+          'age. One serious finding fails the audit; failed audits are kept, everything serious is fixed and all 613 are graded '
+          'again with a new seed. Minor findings (a weak or repeated icon) are listed in the grade files. '
+          'Files: `runs/added/picture_audits/`.\n')
+        w('| Audit | Pictures graded | No finding | Minor | Serious | Result | Lessons with a serious finding |')
+        w('|---|---|---|---|---|---|---|')
+        for a in PA:
+            w(f"| {a['name']} | {a['n']} | {a['pass']} | {a['minor']} | {a['serious']} | {'PASS' if not a['serious'] else '**FAIL**'} | {', '.join(a['boxes']) or 'none'} |")
+        fl = sum(bool(a['serious']) for a in PA)
+        w(f'\nIn all: {len(PA)} picture audits, {len(PA) - fl} passed, **{fl} failed**. Grading is by AI, not by subject experts.\n')
+        json.dump(PA, open('runs/benchmarks/picture_audits.json', 'w'), indent=1)
     # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
     if os.path.exists('runs/verify3_added/summary.json'):
         S = J('runs/verify3_added/summary.json')
