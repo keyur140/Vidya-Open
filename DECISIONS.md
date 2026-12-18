@@ -1464,3 +1464,19 @@ language arts, 8 of 70) means the app has few lessons there, and the unlinked to
 ### In plain words
 The same lessons can now be lined up against school plans of the USA, Singapore and India. Where a country's topic has no matching
 lesson yet, the list says so. France and the US science standards could not be read by the computer and wait for a person to download them.
+
+## Decision D67 (2026-12-18, 21:20 London): the registered tutor-verifier test, run once (written before any result)
+**Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
+**What:** Study 2 Part A as registered (preregistration 5.2 and 5.5): the frozen `vidya.study.tutor_eval.gate_test()` on the frozen
+maths pack with the confirmatory seed 20261112, run once by `scripts/confirmatory/study2a_confirmatory.py run` (it refuses a second
+run). `packs/maths-en.json`, `vidya/verifier.py`, `vidya/study/tutor_eval.py`, `vidya/study/confirmatory.py` and
+`vidya/study/stats.py` are unchanged since the registered commit 7bdf0c5 (checked with `git diff`); their SHA-256 are written into
+the result file. **Counting:** P2 = genuine lines wrongly rejected (H4) against 5%; H3 = planted errors caught in the seven
+detectable categories against 95%. Both go, with the counts of the fact-check run (D64, file unchanged), to the frozen
+`vidya.study.confirmatory.analyse()` (`study2a_confirmatory.py analyse`, tested only on made-up counts). P2 is decided now (P1 holds,
+fixed order D52). H3 belongs to one Holm family with HaluEval and H5; until H5 is run the Holm thresholds are interim and are
+reported as such. No deviation from the plan is needed for this part.
+
+### In plain words
+The plan also tests the tutor's checker: does it let good lines through and stop bad ones? That test is run once now, with code and
+data that have not changed since the plan was registered.
