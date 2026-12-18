@@ -308,3 +308,11 @@ The little pictures on the new lessons now show what their words say. Three blin
 ### In plain words
 The planned safety test of the fact checker was run once. It let through 2 of 1,405 wrong facts (both scrambled sentences) and none
 of 349 wrong science answers, which is what the plan required. The tutor test is still to come.
+
+## 18 Dec 2026 (night): the registered tutor test, once
+- `scripts/confirmatory/study2a_confirmatory.py` and D67 pushed before the run (commit 71c34ca); result `runs/confirmatory/study2a/result.json`,
+  decisions `runs/confirmatory/results_confirmatory_2a.json`. P2 holds (0 of 481 genuine lines rejected); H3 holds at the interim Holm
+  threshold (2,010 of 2,023 planted errors caught). BENCHMARKS table, README, wiki and D67 addendum updated.
+
+### In plain words
+The tutor's checker was tested once as planned: it let all good lines through and stopped almost every planted mistake.

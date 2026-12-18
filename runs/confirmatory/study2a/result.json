@@ -1,0 +1,134 @@
+{
+ "study": "Study 2 Part A (tutor verifier, planted errors), confirmatory",
+ "seed": 20261112,
+ "started_utc": "2026-12-18T21:03:36Z",
+ "ended_utc": "2026-12-18T21:03:37Z",
+ "frozen_sha256": {
+  "packs/maths-en.json": "ccd570ef8637a6fc21672487496abcfab581b5e323b1b458fd55646cf2389996",
+  "vidya/verifier.py": "2390e9a4ffe5931c70b365be781c6fc622a09f1a4ce8d531aa1dc169c5e2a53e",
+  "vidya/study/tutor_eval.py": "b93ee9db3c384bffdcf711081c33df2a6ab4e52f5122bb5ba0be0417cfa608cf",
+  "vidya/study/confirmatory.py": "81cdb33693786f47c1cbac24ed6b2b350a2018472ecb33ca2c9606dccf9b4a5d",
+  "vidya/study/stats.py": "456c503391d28778c077fc7cb77edc93499ca1909482c31278eca88f7e2ab9a2"
+ },
+ "result": {
+  "n_sources": 338,
+  "n_cases": 2842,
+  "per_category_correct_verdict": {
+   "chat_claim_no_digits": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   },
+   "chat_with_number": {
+    "k": 173,
+    "n": 173,
+    "p": 1.0,
+    "ci95": [
+     0.9789027253493151,
+     1.0
+    ]
+   },
+   "drift": {
+    "k": 336,
+    "n": 338,
+    "p": 0.9940828402366864,
+    "ci95": [
+     0.9787897505515737,
+     0.9992825994821413
+    ]
+   },
+   "fabricated_quote": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   },
+   "genuine_exact": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   },
+   "genuine_sentence": {
+    "k": 143,
+    "n": 143,
+    "p": 1.0,
+    "ci95": [
+     0.9745335235866526,
+     1.0
+    ]
+   },
+   "invented_source": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   },
+   "number_swap": {
+    "k": 160,
+    "n": 160,
+    "p": 1.0,
+    "ci95": [
+     0.9772082505445334,
+     1.0
+    ]
+   },
+   "short_quote": {
+    "k": 327,
+    "n": 338,
+    "p": 0.9674556213017751,
+    "ci95": [
+     0.9425162458912066,
+     0.9836441780631842
+    ]
+   },
+   "wrong_source": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   }
+  },
+  "H3_detection": {
+   "k": 2010,
+   "n": 2023,
+   "p": 0.9935739001482946,
+   "ci95": [
+    0.9890362423425645,
+    0.996574067225836
+   ],
+   "p0": 0.95,
+   "alternative": "greater",
+   "p_value": 3.421481002340505e-29
+  },
+  "H4_false_rejection": {
+   "k": 0,
+   "n": 481,
+   "p": 0.0,
+   "ci95": [
+    0.0,
+    0.007639854866728525
+   ],
+   "p0": 0.05,
+   "alternative": "less",
+   "p_value": 1.9277652346670172e-11
+  },
+  "known_limit_chat_claims_leak_rate": 0.0
+ }
+}

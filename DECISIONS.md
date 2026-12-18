@@ -1465,7 +1465,7 @@ language arts, 8 of 70) means the app has few lessons there, and the unlinked to
 The same lessons can now be lined up against school plans of the USA, Singapore and India. Where a country's topic has no matching
 lesson yet, the list says so. France and the US science standards could not be read by the computer and wait for a person to download them.
 
-## Decision D67 (2026-12-18, 21:20 London): the registered tutor-verifier test, run once (written before any result)
+## Decision D67 (2026-12-18, 21:03 London): the registered tutor-verifier test, run once (written before any result)
 **Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
 **What:** Study 2 Part A as registered (preregistration 5.2 and 5.5): the frozen `vidya.study.tutor_eval.gate_test()` on the frozen
 maths pack with the confirmatory seed 20261112, run once by `scripts/confirmatory/study2a_confirmatory.py run` (it refuses a second
@@ -1480,3 +1480,20 @@ reported as such. No deviation from the plan is needed for this part.
 ### In plain words
 The plan also tests the tutor's checker: does it let good lines through and stop bad ones? That test is run once now, with code and
 data that have not changed since the plan was registered.
+
+### Addendum to D67 (2026-12-18): result of the tutor-verifier test
+Pushed as commit 71c34ca at 21:03:29 UTC; the run started at 21:03:36 UTC and took one second (`runs/confirmatory/study2a/result.json`;
+decisions in `runs/confirmatory/results_confirmatory_2a.json`). (The time in the heading above was first written as 21:20 by mistake; the
+commit time is the record.) 338 passages, 2,842 cases.
+- **P2 (primary, usability; H4):** 0 of 481 genuine lines wrongly rejected (95% interval 0% to 0.76%); one-sided p against 5% = 1.9e-11;
+  **P2 holds** (tested because P1 holds, fixed order D52).
+- **H3 (secondary):** 2,010 of 2,023 planted errors caught in the seven detectable categories (99.36%); p against 95% = 3.4e-29;
+  holds at the interim Holm threshold 0.025, and would hold at any threshold of the full family (smallest possible 0.05/6).
+- Misses: drift 2 of 338, short quote 11 of 338; every other category caught in full. Non-numeric chat claims (the known limit): 338 of 338 caught.
+- **Note on the plan text:** section 5.2 says "315 passages"; the frozen maths pack gives 338, as in the development run (reports/RESULTS.md).
+  The method is unchanged; the number in the plan text was out of date.
+- Still to run, once: H5 and Study 3 (small models).
+
+### In plain words
+The tutor's checker let every one of 481 good lines through and stopped 2,010 of 2,023 planted mistakes. Both main hypotheses of the
+plan now hold. Only the small-model part is left.

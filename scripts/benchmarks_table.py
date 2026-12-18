@@ -162,20 +162,26 @@ def main():
     # the registered confirmatory fact-check run (D64), from its result file
     if os.path.exists('runs/confirmatory/results_confirmatory.json'):
         R = J('runs/confirmatory/results_confirmatory.json'); c, d, s4 = R['counts'], R['decisions'], R['study4']
-        w('## Registered confirmatory fact-check run (18 December 2026, run once)\n')
-        w('Decisions by the frozen `vidya.study.confirmatory.analyse()`; deviations DEV-1 to DEV-4 written before the run (DECISIONS.md D64). '
-          'File: `runs/confirmatory/results_confirmatory.json`.\n')
-        w('| Test | Wrongly confirmed | p | Decision |')
+        R2 = J('runs/confirmatory/results_confirmatory_2a.json') if os.path.exists('runs/confirmatory/results_confirmatory_2a.json') else None
+        if R2: c, d = R2['counts'], R2['decisions']
+        w('## Registered confirmatory runs (18 December 2026, each run once)\n')
+        w('Decisions by the frozen `vidya.study.confirmatory.analyse()`; deviations DEV-1 to DEV-4 written before the run (DECISIONS.md D64; tutor test D67). '
+          'Files: `runs/confirmatory/results_confirmatory.json`, `runs/confirmatory/results_confirmatory_2a.json`.\n')
+        w('| Test | Count | p | Decision |')
         w('|---|---|---|---|')
         P = d['P1_parts']
         w(f"| P1(a) planted false facts | {c['P1a']['k']} of {c['P1a']['n']:,} | {P['P1a_planted']:.2g} | part of P1 |")
         w(f"| P1(b) sealed ARC false answers | {c['P1b']['k']} of {c['P1b']['n']} | {P['P1b_sealed_ARC']:.3f} | part of P1 |")
         w(f"| **P1 (primary, safety)** | | {d['primary']['P1']['p']:.3f} | {'**holds**' if d['primary']['P1']['reject_h0'] else '**does not hold**'} |")
-        w(f"| P2 (primary, tutor) | | | {d['primary']['P2']['status']} |")
+        if 'P2' in c:
+            w(f"| **P2 (primary, tutor: genuine lines wrongly rejected)** | {c['P2']['k']} of {c['P2']['n']} | {d['primary']['P2']['p']:.2g} | {'**holds**' if d['primary']['P2']['reject_h0'] else '**does not hold**'} |")
+            w(f"| H3 planted tutor errors caught (secondary) | {c['H3']['k']:,} of {c['H3']['n']:,} caught | {d['secondary']['H3']['p']:.2g} | {'holds' if d['secondary']['H3']['reject_h0'] else 'does not hold'} (interim Holm) |")
+        else:
+            w(f"| P2 (primary, tutor) | | | {d['primary']['P2']['status']} |")
         w(f"| HaluEval false claims (secondary) | {c['halueval']['k']} of {c['halueval']['n']} | {d['secondary']['halueval']['p']:.2g} | {'holds' if d['secondary']['halueval']['reject_h0'] else 'does not hold'} |")
         w(f"| PubHealth false claims (descriptive) | {c['pubhealth']['k']} of {c['pubhealth']['n']} | | no test |")
         w(f"\nTrue facts confirmed (sensitivity, no test): {s4['true_facts']['verified']} of {s4['true_facts']['n']}. Planted facts never seen in development: "
-          f"{s4['planted_unseen_in_development']['verified']} of {s4['planted_unseen_in_development']['n']} confirmed. H3 and H5: not run.\n")
+          f"{s4['planted_unseen_in_development']['verified']} of {s4['planted_unseen_in_development']['n']} confirmed. {'H5: not run.' if 'P2' in c else 'H3 and H5: not run.'}\n")
     # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
     if os.path.exists('runs/verify3_added/summary.json'):
         S = J('runs/verify3_added/summary.json')

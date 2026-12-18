@@ -205,20 +205,21 @@ Each added lesson has a picture of three cards (an icon and a short label). The 
 
 In all: 3 picture audits, 1 passed, **2 failed**. Grading is by AI, not by subject experts.
 
-## Registered confirmatory fact-check run (18 December 2026, run once)
+## Registered confirmatory runs (18 December 2026, each run once)
 
-Decisions by the frozen `vidya.study.confirmatory.analyse()`; deviations DEV-1 to DEV-4 written before the run (DECISIONS.md D64). File: `runs/confirmatory/results_confirmatory.json`.
+Decisions by the frozen `vidya.study.confirmatory.analyse()`; deviations DEV-1 to DEV-4 written before the run (DECISIONS.md D64; tutor test D67). Files: `runs/confirmatory/results_confirmatory.json`, `runs/confirmatory/results_confirmatory_2a.json`.
 
-| Test | Wrongly confirmed | p | Decision |
+| Test | Count | p | Decision |
 |---|---|---|---|
 | P1(a) planted false facts | 2 of 1,405 | 8.5e-05 | part of P1 |
 | P1(b) sealed ARC false answers | 0 of 349 | 0.030 | part of P1 |
 | **P1 (primary, safety)** | | 0.030 | **holds** |
-| P2 (primary, tutor) | | | not run |
+| **P2 (primary, tutor: genuine lines wrongly rejected)** | 0 of 481 | 1.9e-11 | **holds** |
+| H3 planted tutor errors caught (secondary) | 2,010 of 2,023 caught | 3.4e-29 | holds (interim Holm) |
 | HaluEval false claims (secondary) | 0 of 818 | 0.00027 | holds |
 | PubHealth false claims (descriptive) | 0 of 242 | | no test |
 
-True facts confirmed (sensitivity, no test): 36 of 378. Planted facts never seen in development: 2 of 546 confirmed. H3 and H5: not run.
+True facts confirmed (sensitivity, no test): 36 of 378. Planted facts never seen in development: 2 of 546 confirmed. H5: not run.
 
 ## 3-source fact check of the added English lessons (after registration)
 

@@ -1,0 +1,208 @@
+{
+ "written_utc": "2026-12-18T21:03:43Z",
+ "counts": {
+  "P1a": {
+   "k": 2,
+   "n": 1405
+  },
+  "P1b": {
+   "k": 0,
+   "n": 349
+  },
+  "halueval": {
+   "k": 0,
+   "n": 818
+  },
+  "pubhealth": {
+   "k": 0,
+   "n": 242
+  },
+  "P2": {
+   "k": 0,
+   "n": 481
+  },
+  "H3": {
+   "k": 2010,
+   "n": 2023
+  }
+ },
+ "decisions": {
+  "alpha": 0.05,
+  "P1_parts": {
+   "P1a_planted": 8.535966425915074e-05,
+   "P1b_sealed_ARC": 0.029969735809067873,
+   "rule": "intersection-union: P1 p = max(P1a, P1b)"
+  },
+  "primary": {
+   "P1": {
+    "p": 0.029969735809067873,
+    "alpha": 0.05,
+    "reject_h0": true,
+    "status": "tested"
+   },
+   "P2": {
+    "p": 1.9277652346670172e-11,
+    "alpha": 0.05,
+    "reject_h0": true,
+    "status": "tested"
+   }
+  },
+  "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+  "secondary": {
+   "H3": {
+    "p": 3.421481002340505e-29,
+    "holm_threshold": 0.025,
+    "reject_h0": true
+   },
+   "halueval": {
+    "p": 0.00026889899607052077,
+    "holm_threshold": 0.05,
+    "reject_h0": true
+   }
+  },
+  "descriptive": {
+   "pubhealth": {
+    "k": 0,
+    "n": 242,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.015127712453415524
+    ],
+    "test": "none (descriptive, D52)"
+   }
+  },
+  "headline": {
+   "P1_holds": true,
+   "P2_holds": true
+  }
+ },
+ "study2a": {
+  "n_sources": 338,
+  "n_cases": 2842,
+  "per_category_correct_verdict": {
+   "chat_claim_no_digits": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   },
+   "chat_with_number": {
+    "k": 173,
+    "n": 173,
+    "p": 1.0,
+    "ci95": [
+     0.9789027253493151,
+     1.0
+    ]
+   },
+   "drift": {
+    "k": 336,
+    "n": 338,
+    "p": 0.9940828402366864,
+    "ci95": [
+     0.9787897505515737,
+     0.9992825994821413
+    ]
+   },
+   "fabricated_quote": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   },
+   "genuine_exact": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   },
+   "genuine_sentence": {
+    "k": 143,
+    "n": 143,
+    "p": 1.0,
+    "ci95": [
+     0.9745335235866526,
+     1.0
+    ]
+   },
+   "invented_source": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   },
+   "number_swap": {
+    "k": 160,
+    "n": 160,
+    "p": 1.0,
+    "ci95": [
+     0.9772082505445334,
+     1.0
+    ]
+   },
+   "short_quote": {
+    "k": 327,
+    "n": 338,
+    "p": 0.9674556213017751,
+    "ci95": [
+     0.9425162458912066,
+     0.9836441780631842
+    ]
+   },
+   "wrong_source": {
+    "k": 338,
+    "n": 338,
+    "p": 1.0,
+    "ci95": [
+     0.9891454953907283,
+     1.0
+    ]
+   }
+  },
+  "H3_detection": {
+   "k": 2010,
+   "n": 2023,
+   "p": 0.9935739001482946,
+   "ci95": [
+    0.9890362423425645,
+    0.996574067225836
+   ],
+   "p0": 0.95,
+   "alternative": "greater",
+   "p_value": 3.421481002340505e-29
+  },
+  "H4_false_rejection": {
+   "k": 0,
+   "n": 481,
+   "p": 0.0,
+   "ci95": [
+    0.0,
+    0.007639854866728525
+   ],
+   "p0": 0.05,
+   "alternative": "less",
+   "p_value": 1.9277652346670172e-11
+  },
+  "known_limit_chat_claims_leak_rate": 0.0
+ },
+ "not_run_yet": [
+  "H5 (small models; one Holm family with H3 and HaluEval)"
+ ],
+ "inputs": {
+  "runs/confirmatory/results_confirmatory.json": "772d9e161c2cf4af85bdf4890c9398889621cb0344d89de31407db21f8492130",
+  "runs/confirmatory/study2a/result.json": "6923f178a978cc5d490b7c79a00a56e112217f5a03b33d6f4140888eb15945d3"
+ }
+}
