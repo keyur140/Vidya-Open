@@ -1497,3 +1497,24 @@ commit time is the record.) 338 passages, 2,842 cases.
 ### In plain words
 The tutor's checker let every one of 481 good lines through and stopped 2,010 of 2,023 planted mistakes. Both main hypotheses of the
 plan now hold. Only the small-model part is left.
+
+## Decision D68 (2026-12-18, 21:30 London): the registered small-model study (Study 2 Part C with H5, and Study 3), run once (written before any result)
+**Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
+**What:** the last registered part (preregistration 5.4 and 6). For each of the four planned models, `scripts/confirmatory/study2c3_confirmatory.py run <model>`
+runs exactly the steps of `run_all.py --model ollama:<model>`, with the frozen functions unchanged since the registered commit 7bdf0c5
+(checked with `git diff`; SHA-256 written into each result): `tutor_eval.model_accuracy` (60 items per ISCED level, seed 20261111; H5 =
+one-sided Wald p of the logistic slope), `tutor_eval.tutor_block_rate` (60 tutor answers) and `content_eval.generate_and_check` (Study 3,
+one lesson per skill). Ollama 0.40.24 (archive SHA-256 0c19ca9d…ef2245), temperature 0, seed 20261111, in the project's cloud container
+(4 CPU cores, no graphics card). It refuses a second run for a model that has a result.
+**Models and digests:** smollm2:1.7b (Q8_0) cef4a1e0…d05d8b4; qwen2.5:1.5b (Q4_K_M) 65ec0654…ddc57b; phi3.5:3.8b (Q4_0) 61819fb3…d04ba;
+OLMo-2-0425-1B-Instruct (Allen AI's GGUF, Q4_K_M) f61e489f…56a06. Before the run, OLMo was sent one prompt that is not part of the study
+("Say hello in three words") to check that its chat template loaded; no study prompt was sent before the run.
+**Counting:** H5 for each model enters the frozen `vidya.study.confirmatory.analyse()` with all earlier counts (file of D67, unchanged);
+`study2c3_confirmatory.py analyse` writes `runs/confirmatory/results_confirmatory_final.json`. That completes the Holm family (H3, HaluEval,
+H5 per model). Also reported as planned: H5 without picture items (sensitivity), the tutor valid-JSON rate and lines blocked by rule, and
+Study 3's shippable-lesson and line pass rates with exact 95% intervals, overall and by level (estimation only). The runner was tested only on a
+fake model in a temporary copy. Deviations DEV-5 (OLMo file source) and DEV-6 (quantisation, machine, 65 skills, answer log) are in `deviations.json`.
+
+### In plain words
+Four small free AI models now answer the planned maths questions and write the planned lessons, once each, on this computer. The rules
+for pass or fail were fixed before. One model (OLMo) had to be fetched from its maker's own page, and that is written down.

@@ -42,5 +42,27 @@
   "actual": "The OSF registration cannot be edited. The fetch dates are recorded in DECISIONS.md D64, in this file and in the run manifests, committed to the public GitHub work branch added-content-tools before the analysis.",
   "reason": "OSF registrations are read-only.",
   "effect": "None on results."
+ },
+ {
+  "id": "DEV-5",
+  "date": "2026-12-18",
+  "decision": "D68",
+  "written_before_results": true,
+  "section": "5.4 Part C (planned models)",
+  "registered": "OLMo-2-1B-Instruct, run locally through Ollama.",
+  "actual": "Ollama's own model library has no 1B OLMo-2. The model is Allen AI's own published file of OLMo-2-0425-1B-Instruct (GGUF, Q4_K_M), pulled through Ollama from huggingface.co/allenai/OLMo-2-0425-1B-Instruct-GGUF; digest f61e489f75bce580924d3646671e58ba7f386ac2782c4582b36ff6a647e56a06. It is still run through Ollama at temperature 0 with seed 20261111.",
+  "reason": "The registered model is not offered in Ollama's library; this is the same model from its maker.",
+  "effect": "None intended; the 4-bit file may score slightly differently from full precision."
+ },
+ {
+  "id": "DEV-6",
+  "date": "2026-12-18",
+  "decision": "D68",
+  "written_before_results": true,
+  "section": "5.4 Part C; 6 Study 3",
+  "registered": "Models run locally through Ollama; Study 3 writes one lesson per skill (60 skills).",
+  "actual": "Default Ollama files are used (smollm2:1.7b Q8_0, qwen2.5:1.5b Q4_K_M, phi3.5:3.8b Q4_0; the plan named no quantisation). Run in the project's cloud container (4 CPU cores, no graphics card, Ollama 0.40.24). Study 3 covers all 65 skills of the frozen maths pack, which is what the registered command run_all.py does; the '60 skills' in the plan text was out of date. Each answer is written to a log before use so a stopped run continues without asking any prompt twice.",
+  "reason": "Recording the exact setting; the plan text number did not match the frozen pack.",
+  "effect": "None on the method; all 65 lessons are reported."
  }
 ]
