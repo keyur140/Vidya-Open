@@ -128,7 +128,7 @@ def save_rows(rows: dict, by: dict, taken: set) -> dict:
     bad = {k: v for k, v in ((k, judge(r, by[k], taken)) for k, r in rows.items()) if v}
     spent = sum(G.cost(r["usage"], r.get("via") == "batch") for r in rows.values()) + sum(x for r in rows.values() for x in r.get("earlier_usd", []))
     st = state()
-    spent += (st.get("pilot") or {}).get("usd_direct", 0)
+    spent += 0 if (st.get("pilot") or {}).get("note") else (st.get("pilot") or {}).get("usd_direct", 0)   # rounds 2+: own spend only
     s = {"model": G.MODEL, "requests": len(rows), "lessons_asked": sum(len(by[k]["topics"]) for k in rows), "requests_passing": len(rows) - len(bad),
          "requests_failing": bad, "estimated_usd_total_incl_pilot": round(spent, 2)}
     (OUTDIR / "summary.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -150,11 +150,53 @@ def main() -> None:
     ap.add_argument("cmd", choices=["show", "pilot", "submit", "status", "fetch", "retry", "check"])
     ap.add_argument("--env-file")
     ap.add_argument("--max-usd", type=float, default=50.0, help="limit for the whole job: pilot + batch + retries")
+    ap.add_argument("--round", type=int, default=1, help="2 or more: a further batch with what is left of the same limit")
     a = ap.parse_args()
     req = json.loads(REQ.read_text(encoding="utf-8"))
     reqs = req["requests"]
     by = {r["rid"]: r for r in reqs}
     taken = set(req["taken_ids"])
+    if a.round > 1:
+        global OUTDIR
+        first = OUTDIR
+        OUTDIR = first / f"r{a.round}"
+        OUTDIR.mkdir(parents=True, exist_ok=True)
+        spent, asked = 0.0, 0                                  # money of all earlier rounds counts against the same limit
+        for k in range(1, a.round):
+            sj = json.loads(((first if k == 1 else first / f"r{k}") / "summary.json").read_text(encoding="utf-8"))
+            spent += sj["estimated_usd_total_incl_pilot"]      # each round's summary holds its own spend (round 1 with its pilot)
+            asked += sj["lessons_asked"]
+        st = state()
+        if "pilot" not in st:                                  # no new pilot: price per lesson measured in earlier rounds, plus 25 %
+            p1 = json.loads((first / "batch_state.json").read_text())["pilot"]  # for the longer lists of written lessons
+            per = (spent - p1["usd_direct"]) / max(asked, 1) * 1.25
+            st["pilot"] = {**p1, "usd_direct": round(spent, 2), "batch_usd_per_lesson": round(per, 5),
+                           "note": f"spend of rounds 1..{a.round - 1} counted here; no new pilot; price per lesson from those rounds x 1.25"}
+            put_state(st)
+        # lessons written so far (earlier rounds and the cloud session) join each field's lists, so the new lessons
+        # neither repeat their titles nor reuse their key terms and ids
+        done = []
+        for k in range(1, a.round):
+            f = (first if k == 1 else first / f"r{k}") / "results.jsonl"
+            for x in f.read_text(encoding="utf-8").splitlines():
+                if x.strip():
+                    row = json.loads(x)
+                    try:
+                        d = json.loads(row["text"])
+                    except Exception:                          # noqa: BLE001
+                        continue
+                    done += [(d.get("field") or row["rid"].split("-")[1], l) for l in d.get("lessons") or []]
+        cl = first / "cloud_lessons.jsonl"
+        if cl.exists():
+            done += [(x["field"], x["lesson"]) for x in (json.loads(y) for y in cl.read_text(encoding="utf-8").splitlines() if y.strip())]
+        extra_t, extra_k = {}, {}
+        for fld, l in done:
+            extra_t.setdefault(fld, []).append(f"level {l.get('level')}: {l.get('title')}")
+            extra_k.setdefault(fld, set()).update(m[0].strip().lower() for m in G.GAP.findall(" ".join(l.get("facts") or [])))
+            taken.add(l.get("id"))
+        for r in reqs:
+            r["existing"] = r["existing"] + extra_t.get(r["field"], [])
+            r["taught"] = sorted(set(r["taught"]) | extra_k.get(r["field"], set()))
     st = state()
     if a.cmd == "show":
         r = reqs[0]
