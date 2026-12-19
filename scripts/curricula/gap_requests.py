@@ -70,9 +70,8 @@ def main() -> None:
         with (store.parent / "cloud_lessons_set_aside.jsonl").open("a", encoding="utf-8") as fo:
             fo.writelines(json.dumps({**x, "set_aside": "topic changed field or level, or was joined with another, in a rebuild of the gap list"}, ensure_ascii=False) + "\n" for x in aside)
     # Topics sent to the API batch (runs/gaps/batch_sent.json, by source codes) are left out as well.
-    bs = store.parent / "batch_sent.json"
     in_batch = set()
-    if bs.exists():
+    for bs in sorted(store.parent.glob("batch_sent*.json")):   # one file per API batch round
         for t in json.loads(bs.read_text(encoding="utf-8"))["topics"]:
             in_batch |= {src_of[sc]["id"] for sc in t["sources"] if sc in src_of}
     by = defaultdict(list)

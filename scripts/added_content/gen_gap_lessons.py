@@ -270,7 +270,8 @@ def main() -> None:
             if not errs:
                 continue
             s = save_rows(rows, by, taken)
-            if s["estimated_usd_total_incl_pilot"] > a.max_usd * 0.98:
+            earlier = (st.get("pilot") or {}).get("usd_direct", 0) if (st.get("pilot") or {}).get("note") else 0   # rounds 2+
+            if s["estimated_usd_total_incl_pilot"] + earlier > a.max_usd * 0.98:
                 sys.exit(f"Stopped: about ${s['estimated_usd_total_incl_pilot']} spent; the limit is ${a.max_usd}. The rest goes to the cloud session.")
             if row and row["stop_reason"] == "refusal":
                 print(rid, "declined by the model; left for the cloud session")
