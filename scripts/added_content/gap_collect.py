@@ -1,0 +1,148 @@
+# Vidya Open: collect every gap lesson (API batch rounds + cloud) into one list and check it as a whole (decision D69)
+# Author: KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X)
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science,
+#   Brunel University London, UK; (2) KP26 Research Lab, London, UK
+# Conducted independently; not an official Brunel University London project.
+# Licence: AGPL-3.0-only (code) · Ethical Charter: ETHICAL_CHARTER.md — made for learning, never against learners.
+"""Writes runs/gaps/all_gap_lessons.jsonl (one line per lesson: field, level, source codes, writer, lesson) and
+runs/gaps/gap_check.json. Batch rounds are read with the request file they were sent from (batch_sent*.json names it;
+the (rid, topic number) pairs map to source codes). Checks across ALL gap lessons and the existing lessons:
+  ids        an id used by two lessons, or by an existing lesson
+  titles     the same title (case-insensitive) twice in one field
+  terms      a key term (first form, term-gate spelling) taught by two lessons of one field, or by an existing lesson
+  near       two lessons of one field whose title+body sentence embeddings have cosine >= NEAR (MiniLM)
+  shape      gen_lessons.check_lesson errors
+Hand fixes (scripts/added_content/gap_fix.py, runs/gaps/gap_fixes.jsonl, keyed by the lesson's original reference
+writer:rid:id) are applied before the checks.
+"""
+from __future__ import annotations
+
+import json
+import os
+import subprocess
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(HERE))
+import gen_lessons as G                                         # noqa: E402
+from term_check import norm                                     # noqa: E402
+
+GAPS = HERE / "runs" / "gaps"
+NEAR = 0.90
+
+
+def request_file(commit: str) -> dict:
+    repo = ROOT if (ROOT / ".git").exists() else Path(os.environ.get("VIDYA_GIT", "/home/user/vidya-open"))   # work copy: the clone
+    out = subprocess.run(["git", "-C", str(repo), "show", f"{commit}:scripts/added_content/gap_requests.json"],
+                         capture_output=True, text=True, check=True).stdout
+    return {r["rid"]: r for r in json.loads(out)["requests"]}
+
+
+def fixes() -> dict:
+    f = GAPS / "gap_fixes.jsonl"
+    out = {}
+    if f.exists():
+        for x in f.read_text(encoding="utf-8").splitlines():
+            if x.strip():
+                d = json.loads(x)
+                out[d["ref"]] = d                               # the last fix of a lesson counts
+    return out
+
+
+def collect(apply_fixes: bool = True) -> list[dict]:
+    rows = _collect()
+    fx = fixes() if apply_fixes else {}
+    for r in rows:
+        r["ref"] = f"{r['writer']}:{r['rid']}:{r['lesson'].get('id')}"
+        if r["ref"] in fx:
+            r["lesson"], r["fixed"] = fx[r["ref"]]["lesson"], fx[r["ref"]].get("why", "fixed")
+    return rows
+
+
+def _collect() -> list[dict]:
+    rows = []
+    for bs, res in ((GAPS / "batch_sent.json", GAPS / "results.jsonl"), (GAPS / "batch_sent_r2.json", GAPS / "r2" / "results.jsonl")):
+        if not (bs.exists() and res.exists()):
+            continue
+        b = json.loads(bs.read_text(encoding="utf-8"))
+        src = {(t["rid"], t["n"]): t["sources"] for t in b["topics"]}
+        reqs = request_file(b["request_file_commit"])
+        for x in res.read_text(encoding="utf-8").splitlines():
+            if not x.strip():
+                continue
+            row = json.loads(x)
+            r = reqs[row["rid"]]
+            for l in json.loads(row["text"])["lessons"]:
+                rows.append({"writer": f"api_round{b.get('round', 1)}", "rid": row["rid"], "field": r["field"], "level": r["level"],
+                             "sources": src.get((row["rid"], l["topic"]), []), "lesson": l})
+    cl = GAPS / "cloud_lessons.jsonl"
+    for x in cl.read_text(encoding="utf-8").splitlines():
+        if x.strip():
+            c = json.loads(x)
+            rows.append({"writer": "cloud", "rid": c.get("rid") or c.get("rid_v1"), "field": c["field"], "level": c["level"], "sources": c["sources"], "lesson": c["lesson"]})
+    return rows
+
+
+def keys(l: dict) -> list[str]:
+    return [norm(m[0]) for f in l.get("facts") or [] for m in G.GAP.findall(f)]
+
+
+def main() -> None:
+    rows = collect()
+    (GAPS / "all_gap_lessons.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    idx = json.loads((ROOT / "runs" / "added" / "term_index.json").read_text(encoding="utf-8"))
+    old_ids = {l["id"] for l in idx}
+    old_terms = defaultdict(dict)
+    for l in idx:
+        for t in l.get("keys") or []:
+            old_terms[l["field"]][t] = l["id"]
+    ref = lambda r: r["ref"]                                     # noqa: E731
+    ids, titles, terms = defaultdict(list), defaultdict(list), defaultdict(list)
+    shape = {}
+    for r in rows:
+        l = r["lesson"]
+        ids[l.get("id")].append(ref(r))
+        titles[(r["field"], (l.get("title") or "").strip().lower())].append(ref(r))
+        for k in keys(l):
+            terms[(r["field"], k)].append(ref(r))
+        e = G.check_lesson(l)
+        if e:
+            shape[ref(r)] = e
+    out = {
+        "lessons": len(rows), "fixed": sum(1 for r in rows if r.get("fixed")), "by_writer": {w: sum(r["writer"] == w for r in rows) for w in sorted({r["writer"] for r in rows})},
+        "ids_twice": {k: v for k, v in ids.items() if len(v) > 1},
+        "ids_existing": sorted(k for k in ids if k in old_ids),
+        "titles_twice": {f"{f}|{t}": v for (f, t), v in titles.items() if len(v) > 1},
+        "terms_twice": {f"{f}|{t}": v for (f, t), v in terms.items() if len(v) > 1},
+        "terms_existing": {f"{f}|{t}": v + [old_terms[f][t]] for (f, t), v in terms.items() if t in old_terms[f]},
+        "shape": shape,
+    }
+    if "--no-near" not in sys.argv:
+        os.environ.setdefault("HF_HUB_OFFLINE", "1")
+        from sentence_transformers import SentenceTransformer
+        import numpy as np
+        model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
+        byf = defaultdict(list)
+        for r in rows:
+            byf[r["field"]].append(r)
+        near = []
+        for f, rs in sorted(byf.items()):
+            if len(rs) < 2:
+                continue
+            e = model.encode([r["lesson"].get("title", "") + ". " + " ".join(r["lesson"].get("body") or []) for r in rs],
+                             normalize_embeddings=True, batch_size=64)
+            s = e @ e.T
+            ii, jj = np.where(np.triu(s, 1) >= NEAR)
+            near += [{"field": f, "a": ref(rs[i]), "b": ref(rs[j]), "a_title": rs[i]["lesson"].get("title"), "b_title": rs[j]["lesson"].get("title"),
+                      "a_level": rs[i]["level"], "b_level": rs[j]["level"], "cos": round(float(s[i, j]), 3)} for i, j in zip(ii, jj)]
+        out["near"] = sorted(near, key=lambda x: -x["cos"])
+        out["near_min"] = NEAR
+    (GAPS / "gap_check.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps({k: (len(v) if isinstance(v, (dict, list)) else v) for k, v in out.items()}, indent=1))
+
+
+if __name__ == "__main__":
+    main()
