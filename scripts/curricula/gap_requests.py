@@ -15,6 +15,7 @@ whose licence is not confirmed is never put in a request.
 from __future__ import annotations
 
 import json
+import sys
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -47,6 +48,18 @@ def main() -> None:
         existing[l["field"]].append(f"level {l['level']}: {l['title']}")
         taught[l["field"]] |= {t.lower() for t in (l.get("terms") or [])}   # readable terms (keys are normalised stems)
         ids.add(l["id"])
+    # Lessons written so far (API batch rounds with hand fixes, and the cloud session) join each field's titles, taught
+    # terms and ids.
+    sys.path.insert(0, str(ROOT / "scripts" / "added_content"))
+    try:
+        import gap_collect
+        for x in gap_collect.collect():
+            if True:
+                existing[x["field"]].append(f"level {x['level']}: {x['lesson'].get('title')}")
+                taught[x["field"]] |= {m[0].strip().lower() for fct in x["lesson"].get("facts") or [] for m in gap_collect.G.GAP.findall(fct)}
+                ids.add(x["lesson"].get("id"))
+    except FileNotFoundError:
+        pass
     # Topics that already have a lesson written in the cloud session (scripts/added_content/cloud_write.py) are left out.
     # A stored lesson counts for a group when they share a source code and have the same field and level; a stored lesson
     # that no longer matches any group (its topic moved field or level in a rebuild) is set aside, not used.

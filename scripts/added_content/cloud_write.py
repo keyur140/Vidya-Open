@@ -98,6 +98,12 @@ def main() -> None:
         rest = [x for x in old if x.get("rid") != rid]
         errs = W.check(r, data, taken | {x["lesson"]["id"] for x in rest})
         other = {}                                               # key terms of stored lessons of the same field
+        import gap_collect                                       # and of the API-batch lessons (with their hand fixes)
+        for x in gap_collect.collect():
+            if x["writer"] != "cloud" and x["field"] == r["field"]:
+                for fct in x["lesson"].get("facts") or []:
+                    for k in W.G.GAP.findall(fct):
+                        other[tnorm(k[0])] = x["lesson"]["id"]
         for x in rest:
             if x["field"] == r["field"]:
                 for fct in x["lesson"].get("facts") or []:
