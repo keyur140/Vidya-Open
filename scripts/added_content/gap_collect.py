@@ -127,12 +127,27 @@ def moves() -> dict:
     return {(m["rid"], m["topic"]): m["to"] for m in map(json.loads, filter(str.strip, f.read_text(encoding="utf-8").splitlines()))}
 
 
-ABBR = re.compile(r"\b(e\.g|i\.e|etc|vs|Dr|Mr|Mrs|Ms|St|No|approx|c|cf|Fig|U\.S|U\.K)\.", re.I)
+ABBR = re.compile(r"\b(e\.g|i\.e|etc|vs|Dr|Mr|Mrs|Ms|St|Jr|Sr|Prof|approx|cf|Fig|U\.S|U\.K)\.|\bNo\.(?=\s\d)|\bc\.(?=\s\d)")
+VERSUS = re.compile(r"(\b[A-Z][\w'\u2019]+[.\u2027]?\s)v\.(?=\s[A-Z])")           # Brown v. Board of Education
+COMPANY = re.compile(r"(\b[A-Z][a-z]+\s)(Co|Inc|Corp)\.")                  # New York Times Co. v. Sullivan
+INITIALS = re.compile(r"(?:\b[A-Z]\.\s?){2,}")                           # H. G. Wells, W. E. B. Du Bois
+MIDDLE = re.compile(r"(\b[A-Z][a-z]+\s)([A-Z])\.(?=\s[A-Z][a-z])")        # George H. Bush
+FIRST = re.compile(r"(^|[.!?]\s+)([A-Z])\.(?=\s[A-Z])|\b([A-Z])\.(?=\s[A-Z][a-z]+\s[A-Z][a-z])")   # C. Wright Mills
 
 
 def sentences(text: str) -> int:
-    """How many sentences a text has (full stop, ! or ? followed by a space and a capital letter or digit; common abbreviations kept whole)."""
-    t = ABBR.sub(lambda m: m.group(0).replace(".", "\u00b7"), (text or "").strip())
+    """How many sentences a text has: a full stop, ! or ? followed by a space and a capital letter or digit ends one.
+    Common abbreviations, initials of names and the "v." of case names do not (the first version of 22 Dec 15:20 UTC
+    counted initials as sentence ends and took every "c." and "v." for an abbreviation; corrected the same day,
+    D69 addendum 6). A count, not a parser: a text it flags is read by a person before it is changed."""
+    dot = "\u2027"
+    t = (text or "").strip()
+    t = ABBR.sub(lambda m: m.group(0).replace(".", dot), t)
+    t = COMPANY.sub(lambda m: m.group(1) + m.group(2) + dot, t)
+    t = VERSUS.sub(lambda m: m.group(1) + "v" + dot, t)
+    t = INITIALS.sub(lambda m: m.group(0).replace(".", dot), t)
+    t = MIDDLE.sub(lambda m: m.group(1) + m.group(2) + dot, t)
+    t = FIRST.sub(lambda m: m.group(0).replace(".", dot) if m.group(3) else (m.group(1) or "") + m.group(2) + dot, t)
     return len([x for x in re.split(r"(?<=[.!?])[\"'\u2019\u201d)\]]*\s+(?=[\"'\u2018\u201c(\[]*[A-Z0-9])", t) if x.strip()])
 
 

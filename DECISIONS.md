@@ -1756,3 +1756,41 @@ first one out. One section had been shown to the readers with the wrong lesson b
 three new readers read that section again, they said it needs no lesson, and the lesson already written for it was put aside. There are
 now 17,715 new lessons. Moving 868 lessons to their right subject made 611 key terms appear twice in a subject and 71 clash with older
 lessons. These lessons are corrected by hand next, and the check is repeated until nothing is left.
+
+**Addendum 6 (2026-12-22, 15:50 London; the fixing after the moves, written after it was done).**
+*First round.* 20 fixers (claude-opus-5-6, each with `gap_fix.py` and the same brief) worked from 15:09 to 15:20 UTC on the 592 lessons
+of addendum 5 and changed 591 of them; the tool accepted a change only when the lesson kept its shape and no repeat was left or newly
+made. Full check at 15:24 UTC: no id, title or key term twice, no near copy at 0.90, no shape error; 52 key terms that one of the first
+613 lessons already teaches were still there.
+*Two additions to the tools, made after that round (not planned before it):* (1) `gap_fix.py` had shown a fixer only the repeats
+between gap lessons; a key term taught by an existing lesson was refused at submit but never listed, so lessons nobody opened kept it.
+It is now listed like every other repeat. (2) The writing prompt limits each of the two body paragraphs to 2 or 3 sentences and `easy`
+and `deep` to 1 or 2; `check_lesson` does not test that, and a fixer reported that a paragraph of 4 sentences was accepted.
+`gap_collect.py` now counts sentences (`length`), and `gap_fix.py` lists a text outside the limits. The limits are those of the prompt
+that every writer had; nothing new is asked of a lesson. The first count flagged 186 lessons.
+*Second round.* 10 fixers, 15:25 to 15:37 UTC, 233 lessons (the 52 key terms and the length limits). Full check at 15:41 UTC: every
+count 0.
+*An error of the new count, found from the fixers' reports, and its correction.* The first sentence count took the initials of names
+("H. G. Wells", "C. Wright Mills"), the "v." of case names and every "c." for something else than they were, so it counted some texts
+as too long and a few as too short, and fixers had reworded texts that were within the limits (for example a name written without its
+initials). The count was corrected the same hour (initials, case names and company abbreviations no longer end a sentence; "c." counts
+as "circa" only before a number). Every lesson changed in the second round was then compared with its version before that round: where
+that earlier version has no fault under the corrected count and no repeat, it was put back. That is the case for 54 lessons; the other
+179 keep their second-round version. Two real overruns that the corrected count shows were fixed by hand (two sentences joined in
+each). The count remains a count and not a parser: it can still be wrong on unusual abbreviations.
+*Check that nothing was lost.* One fixer reported that stored fixes seemed to be missing for a moment. All 780 fixes in the fixers'
+own files were compared with the store: none is missing.
+*Final full check, 15:47 UTC, corrected count* (`runs/gaps/gap_check.json`): 17,715 lessons; ids twice 0, ids of existing lessons 0,
+titles twice 0, key terms twice in a field 0, key terms of existing lessons 0, shape errors 0, texts outside the length limits 0, near
+copies at 0.90 or more 0. 1921 lessons differ from the version first written (1,190 of them from the fixing of 19 December).
+*Limits, stated plainly.* The new facts of both rounds come from the model's own knowledge and were not looked up; like every gap
+lesson they stay held until three publisher families verify their facts, and the blind audits come after this step. The key-term check
+compares spellings: fixers listed pairs it treats as different terms (for example "LED" and "light emitting diode", "bycatch" and "by
+catch", "linearisability" and "linearizability"); these go to the term gate. Fixers also named six pairs of lessons that look alike
+below the 0.90 line; they are read by hand next, with the writers' list of small faults.
+
+### In plain words (addendum 6)
+Thirty fixers corrected 824 lessons in two rounds, and the full check now finds nothing: no repeated id, title or key term, no clash
+with older lessons, no near copies, no paragraph over the length rule. I added two checks on the way. One of them, a sentence counter,
+was wrong at first: it took initials in names for sentence ends. I corrected it and put back 54 lessons that had been reworded without
+need. The new facts have not been looked up in sources yet; that check and the blind audits come later.
