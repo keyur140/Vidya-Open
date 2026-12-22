@@ -7,7 +7,7 @@
 """Same requests, rules and checks as gen_gap_lessons.py; the writer is the cloud session (Claude, through workers that
 each take one request at a time) instead of the API batch. An answer is stored only when it passes check() unchanged.
 
-  python3 cloud_write.py claim [--from-end] [--worker NAME]   -> prints the next free request id and claims it
+  python3 cloud_write.py claim [--from-end] [--level L5] [--worker NAME]   -> prints the next free request id and claims it
   python3 cloud_write.py prompt RID                             -> prints the full instructions + request for RID
   python3 cloud_write.py prompt RID --short                     -> the request only (for a writer that has read the instructions)
   python3 cloud_write.py submit RID FILE.json                   -> runs the checks; stores the answer if it passes
@@ -57,6 +57,9 @@ def main() -> None:
     if cmd == "claim":
         done = done_ids()
         order = list(reversed(reqs)) if "--from-end" in sys.argv else reqs
+        if "--level" in sys.argv:                               # for example --level L5: only that level, so that writers spread over fields
+            lv = sys.argv[sys.argv.index("--level") + 1]
+            order = [r for r in order if r["rid"].startswith(lv + "-")]
         for r in order:
             c = CLAIMS / r["rid"]
             if r["rid"] in done:

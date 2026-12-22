@@ -1556,6 +1556,35 @@ The last and largest of the four small models got stuck repeating one word. The 
 that stopped our test. As with the earlier rule for answers that take longer than ten minutes, such an answer now counts as no answer (a wrong
 answer), and we report how often it happens. This was written down before any score of this model was looked at.
 
+### Addendum 3 to D68 (2026-12-22, 09:30 London, during the run of the fourth model, before any result of that model was counted): the run is paused while many lesson writers work, and what was measured about speed
+
+**What happened.** The fourth model (phi3.5:3.8b) ran on the same 4-core machine as the lesson writers of D69. Each writer runs short checking scripts on that machine. From 08:43 to 09:11 five writers ran at once instead of three. The server log of Ollama gives the speed of every finished answer. For answers of 150 to 1,200 tokens the speed was:
+
+| Time (London, 22 December) | Writers at once | Answers | Tokens per second |
+|---|---|---|---|
+| 04:48 to 05:50 | 3 | 64 | 14.4 |
+| 05:50 to 07:38 | 3 | 63 | 11.6 |
+| 08:12 to 08:43 | 3 | 7 | 10.7 |
+| 08:43 to 09:11 | 5 | 7 | 8.4 |
+| 09:11 to 09:22 | 3 | 3 | 9.2 |
+
+The parts of the study differ in the length of their prompts, so only neighbouring rows compare well. Three of the thirteen prompts of this model that got no answer within 600 s (DEV-7) fell into the half hour with five writers. The numbers of answers are small, so this is an observation, not a test.
+
+**Decided now.**
+
+1. The run of the fourth model was stopped by hand at 09:25, after 351 of 448 prompts had been logged (13 without an answer within 600 s, 2 ended by Ollama), because the author asked for ten or more writers at once. The runner logs a prompt only when its answer is complete, so the stop loses nothing; the prompt in flight is asked again after the restart (temperature 0).
+2. The run continues only while no round of writers runs. A small watch script restarts it when no round has started for 20 minutes, and it is stopped again before a round. No logged answer is changed and no logged prompt is asked again.
+3. The rules stay as registered, with DEV-7 and DEV-8: a prompt without an answer within 600 s, or ended by Ollama, counts as an empty answer.
+4. The results addendum will state these speeds, the pauses, and the number of 600 s cases and ended answers for every model. It will say that the 600 s limit depends on the speed of the machine, which other jobs shared at times during all four models.
+
+**The author's answer on the card of addendum 2.** On 22 December at 09:18 the author wrote on the card: "What ever is best if we can go max we go otherwise we stick to the plan so". This was taken as the first option: an answer that is cut off counts as no answer, and all four models stay in the report. The card was closed with that option.
+
+**What had been seen when this was written.** Timing and counts only: seconds per prompt, tokens per second, and how many prompts had no answer. No answer of the fourth model had been scored.
+
+### In plain words (addendum 3)
+
+The last small model shares its computer with the programs that write lessons. When more writers ran, the model answered more slowly, and a slow answer can run into the 10-minute limit. So the model is paused while many writers work and goes on when the computer is quiet. Nothing that was already stored is changed, and the report will say all of this.
+
 ## Decision D69 (2026-12-18, 22:25 London): new English lessons for every open-curriculum topic no lesson teaches (written before any lesson was drafted)
 **Goal (the author's request, 18 Dec 21:31-21:58):** English first, at the level of the 0.1.0 lessons: a starter lesson for every topic of every
 open curriculum or open topic list that can be read, at all nine levels, with no duplicates; translation only afterwards.
