@@ -27,6 +27,10 @@ ROOT = HERE.parents[1]
 GAPS = HERE / "runs" / "gaps"
 DIR = GAPS / "split"
 CHUNK = 6
+# Items judged SAME where readers reported that the lesson teaches the further title and NOT the first title (for example
+# first title "C#", lesson on C++). Then the first title has no lesson; it gets one. Listed by hand from the readers'
+# reports (D69 addendum 5 gives the list and why).
+FIRST = DIR / "first_title_untaught.json"
 
 
 def items() -> list[dict]:
@@ -51,7 +55,7 @@ def items() -> list[dict]:
                 if lab == kept:
                     continue
                 out.append({"gid": g["id"], "level": g["level"], "field": g["field"], "curriculum": cur, "kept_title": kept,
-                            "section_title": lab, "section_codes": sorted(labels[lab]),
+                            "section_title": lab, "section_codes": sorted(labels[lab]), "kept_codes": sorted(labels[kept]),
                             "lesson_ref": row["ref"] if row else None, "lesson_title": row["lesson"].get("title") if row else None,
                             "lesson_summary": (row["lesson"].get("summary") or (row["lesson"].get("body") or [""])[0]) if row else None})
     return out
@@ -78,6 +82,7 @@ def main() -> None:
         if len(ans) != 3:
             sys.exit(f"need 3 answer files, found {len(ans)}")
         dec, own = [], []
+        first = set(json.loads(FIRST.read_text(encoding="utf-8"))["items"]) if FIRST.exists() else set()
         for item, it in sorted(key.items()):
             votes = [str(a.get(item, "")).strip().upper() for a in ans]
             if any(v not in ("OWN", "SAME") for v in votes):
@@ -86,6 +91,9 @@ def main() -> None:
             dec.append({**it, "item": item, "votes": votes, "result": res})
             if res == "OWN":
                 own.append({**it, "item": item})
+            elif item in first:                                  # the lesson teaches this further title, not the first one (see FIRST)
+                dec[-1]["first_title_untaught"] = True
+                own.append({**it, "item": item + "F", "section_title": it["kept_title"], "kept_title": it["section_title"], "section_codes": it["kept_codes"]})
         (GAPS / "gap_split.json").write_text(json.dumps({"rule": __doc__.split("\n\n")[0], "items": len(dec), "own": len(own),
                                                          "votes": dict(Counter("".join(sorted(d["votes"])) for d in dec)),
                                                          "own_by_source": dict(Counter(d["curriculum"] for d in own).most_common()),
@@ -118,8 +126,9 @@ def main() -> None:
                     gid = f"{o['gid']}+{o['item']}"
                     groups.append({"id": gid, "level": lv, "field": f, "title_hint": o["section_title"], "split_from": o["gid"],
                                    "sources": [{"curriculum": o["curriculum"], "code": c, "label": o["section_title"]} for c in o["section_codes"]]})
-                    topics.append({"n": n, "gid": gid, "hint": o["section_title"][:120],
-                                   "labels": [f"NOT the same as the existing lesson '{o['lesson_title']}' (topic '{o['kept_title'][:80]}'): teach what is different here"]})
+                    topics.append({"n": n, "gid": gid, "hint": o["section_title"][:120], "labels": [],
+                                   "detail": f"This section only. The field already has the lesson '{o['lesson_title']}', written for the section "
+                                             f"'{o['kept_title'][:90]}': teach what is different in this section, not the same content again."})
                 reqs.append({"rid": f"S{lv}-{f}-{k // CHUNK + 1:03d}", "field": f, "level": lv, **b,
                              "existing": existing[f], "taught": sorted(taught[f]), "topics": topics})
         (HERE / "gap_requests_split.json").write_text(json.dumps({"made_from": "runs/gaps/gap_split.json", "chunk": CHUNK, "requests": reqs, "groups": groups,

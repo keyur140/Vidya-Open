@@ -35,8 +35,14 @@ CLAIMS = W.OUTDIR / "claims"
 GAPS = HERE.parents[1] / "runs" / "curricula" / "gap_list.json"
 
 
+def req_file() -> Path:
+    # VIDYA_GAP_REQ names another request file of the same shape (gap_requests_split.json: sections that the gap list
+    # had joined, D69 addendum 4). Its request ids start with S, so they never meet the ids of the main file.
+    return Path(os.environ["VIDYA_GAP_REQ"]) if os.environ.get("VIDYA_GAP_REQ") else W.REQ
+
+
 def load():
-    req = json.loads(W.REQ.read_text(encoding="utf-8"))
+    req = json.loads(req_file().read_text(encoding="utf-8"))
     return req["requests"], {r["rid"]: r for r in req["requests"]}, set(req["taken_ids"])
 
 
@@ -143,6 +149,7 @@ def main() -> None:
             print("FAIL\n" + "\n".join("- " + e for e in errs[:40]))
             return
         groups = {g["id"]: g for g in json.loads(GAPS.read_text(encoding="utf-8"))["groups"]}
+        groups.update({g["id"]: g for g in json.loads(req_file().read_text(encoding="utf-8")).get("groups") or []})
         tp = {t["n"]: t for t in r["topics"]}
         now = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
         recs = [{"rid": rid, "field": r["field"], "level": r["level"], "hint": tp[l["topic"]]["hint"],
