@@ -13,6 +13,8 @@ the (rid, topic number) pairs map to source codes). Checks across ALL gap lesson
   near       two lessons of one field whose title+body sentence embeddings have cosine >= NEAR (MiniLM)
   shape      gen_lessons.check_lesson errors
 Moves to another field (gap_refile.py, runs/gaps/gap_refile.jsonl; D69 addendum 3) are applied first.
+A joined section that got a lesson of its own (gap_split.py, request ids S...; D69 addendum 4) takes its source codes with it:
+the lesson it was joined to keeps only the other codes (the removed ones stay visible as sources_split_off).
 Hand fixes (scripts/added_content/gap_fix.py, runs/gaps/gap_fixes.jsonl, keyed by the lesson's original reference
 writer:rid:id) are applied before the checks.
 """
@@ -60,7 +62,31 @@ def collect(apply_fixes: bool = True) -> list[dict]:
         r["ref"] = f"{r['writer']}:{r['rid']}:{r['lesson'].get('id')}"
         if r["ref"] in fx:
             r["lesson"], r["fixed"] = fx[r["ref"]]["lesson"], fx[r["ref"]].get("why", "fixed")
+    split_sources(rows)
     return rows
+
+
+def split_sources(rows: list[dict]) -> None:
+    """D69 addendum 4: a joined section that got a lesson of its own takes its source codes with it. The lesson it was
+    joined to (named by gap_split.json) loses one entry per code (some sources use one code for several statements)."""
+    sp, dec = HERE / "gap_requests_split.json", GAPS / "gap_split.json"
+    for r in rows:
+        if str(r["rid"]).startswith("S"):
+            r["split"] = True
+    if not (sp.exists() and dec.exists()):
+        return
+    by_ref = {r["ref"]: r for r in rows}
+    was = {d["item"]: d["lesson_ref"] for d in json.loads(dec.read_text(encoding="utf-8"))["decisions"]}
+    for g in json.loads(sp.read_text(encoding="utf-8"))["groups"]:
+        r = by_ref[was[g["id"].split("+")[1].rstrip("F")]]
+        for s in g["sources"]:
+            code = f"{s['curriculum']}:{s['code']}"
+            if code in r["sources"]:
+                r["sources"] = list(r["sources"])
+                r["sources"].remove(code)
+                r.setdefault("sources_split_off", []).append(code)
+            else:
+                r.setdefault("split_code_not_found", []).append(code)
 
 
 def _collect() -> list[dict]:
@@ -125,7 +151,7 @@ def main() -> None:
         if e:
             shape[ref(r)] = e
     out = {
-        "lessons": len(rows), "fixed": sum(1 for r in rows if r.get("fixed")), "moved": sum(1 for r in rows if r.get("filed_as")), "by_writer": {w: sum(r["writer"] == w for r in rows) for w in sorted({r["writer"] for r in rows})},
+        "lessons": len(rows), "fixed": sum(1 for r in rows if r.get("fixed")), "moved": sum(1 for r in rows if r.get("filed_as")), "split": sum(1 for r in rows if r.get("split")), "lessons_that_gave_sources_to_a_split": sum(1 for r in rows if r.get("sources_split_off")), "without_sources": [r["ref"] for r in rows if not r["sources"]], "split_code_not_found": sum(len(r.get("split_code_not_found") or []) for r in rows), "by_writer": {w: sum(r["writer"] == w for r in rows) for w in sorted({r["writer"] for r in rows})},
         "ids_twice": {k: v for k, v in ids.items() if len(v) > 1},
         "ids_existing": sorted(k for k in ids if k in old_ids),
         "titles_twice": {f"{f}|{t}": v for (f, t), v in titles.items() if len(v) > 1},

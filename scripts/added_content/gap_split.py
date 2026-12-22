@@ -31,14 +31,21 @@ CHUNK = 6
 # first title "C#", lesson on C++). Then the first title has no lesson; it gets one. Listed by hand from the readers'
 # reports (D69 addendum 5 gives the list and why).
 FIRST = DIR / "first_title_untaught.json"
+# Items whose first reading showed the wrong lesson (a source code carried by two lessons); three new readers judged them
+# again with the right lesson shown. Their votes replace the first ones; the first ones stay in the record.
+REREAD = DIR / "reread.json"
 
 
 def items() -> list[dict]:
     sys.path.insert(0, str(HERE))
     import gap_collect
-    lesson_of = {}
+    lesson_of, exact = {}, {}
     for r in gap_collect.collect():
-        for sc in r["sources"]:
+        if r.get("split"):
+            continue
+        both = r["sources"] + (r.get("sources_split_off") or [])
+        exact[tuple(sorted(both))] = r                          # the lesson written for exactly this group's sources
+        for sc in both:
             lesson_of[sc] = r
     out = []
     for g in json.loads((ROOT / "runs" / "curricula" / "gap_list.json").read_text(encoding="utf-8"))["groups"]:
@@ -49,7 +56,8 @@ def items() -> list[dict]:
             if len(labels) < 2:
                 continue
             kept = g["title_hint"] if g["title_hint"] in labels else sorted(labels)[0]
-            row = next((lesson_of[f"{cur}:{c}"] for c in labels[kept] if f"{cur}:{c}" in lesson_of), None) \
+            row = exact.get(tuple(sorted(f"{s['curriculum']}:{s['code']}" for s in g["sources"]))) \
+                or next((lesson_of[f"{cur}:{c}"] for c in labels[kept] if f"{cur}:{c}" in lesson_of), None) \
                 or next((lesson_of[f"{s['curriculum']}:{s['code']}"] for s in g["sources"] if f"{s['curriculum']}:{s['code']}" in lesson_of), None)
             for lab in sorted(labels):
                 if lab == kept:
@@ -83,12 +91,18 @@ def main() -> None:
             sys.exit(f"need 3 answer files, found {len(ans)}")
         dec, own = [], []
         first = set(json.loads(FIRST.read_text(encoding="utf-8"))["items"]) if FIRST.exists() else set()
+        again = json.loads(REREAD.read_text(encoding="utf-8"))["items"] if REREAD.exists() else {}
         for item, it in sorted(key.items()):
             votes = [str(a.get(item, "")).strip().upper() for a in ans]
             if any(v not in ("OWN", "SAME") for v in votes):
                 sys.exit(f"{item}: an answer is missing or not OWN/SAME: {votes}")
+            more = {}
+            if item in again:                                    # read again with the right lesson shown (see REREAD)
+                more = {"votes_first_reading": votes, "lesson_ref_first_reading": it["lesson_ref"]}
+                it = {**it, **{k: v for k, v in again[item].items() if k != "votes"}}
+                votes = again[item]["votes"]
             res = "OWN" if votes.count("OWN") >= 2 else "SAME"
-            dec.append({**it, "item": item, "votes": votes, "result": res})
+            dec.append({**it, "item": item, "votes": votes, "result": res, **more})
             if res == "OWN":
                 own.append({**it, "item": item})
             elif item in first:                                  # the lesson teaches this further title, not the first one (see FIRST)

@@ -1709,3 +1709,50 @@ In some places the topic list had joined two sections of one source into one top
 separate readers now look at each such section. If at least two of them say the section teaches something the lesson does not, the
 section gets a lesson of its own. Of the 966 lessons that writers thought were under the wrong subject, 868 move, because a second
 reader named the same subject without knowing the writer's choice.
+
+**Addendum 5 (2026-12-22, 15:10 London; after the reading and writing of the joined sections, before any fixing).**
+*Result of the three readings (rule of addendum 4).* 948 further section titles, three readers each (nine reader agents: three parts
+of the list, three readers per part; no reader saw another's answers). First reading: all three OWN 272, two OWN 21, one OWN 32, all
+three SAME 623, so 293 sections had at least two OWN votes.
+*Addition made after the reading, from readers' reports (not part of the rule fixed in addendum 4):* in three items readers 2 and 3
+reported that the lesson written teaches the further title and not the first title (first title "C#", lesson on C++; first title
+"Active Transport", lesson on passive transport; first title "Eukaryotic Transcription", lesson on prokaryotic transcription). All three
+items were voted SAME, which is right for the further title, but it leaves the first title without a lesson. These three first titles
+(items S0635, S0786, S0790; `runs/gaps/split/first_title_untaught.json`) therefore get a lesson. Only these three were reported; no
+separate search for more such cases was made, and that is a limit of this step.
+*Tool error found at 15:01, after the section lessons were written, and its correction.* `gap_split.py` found the lesson of a joined
+topic by source code and took the last lesson carrying that code. Nineteen source codes are carried by more than one statement in the
+source maps (South African table rows and a few Scottish outcomes), so a code alone does not always name one lesson. The lookup now
+takes the lesson written for exactly the topic's sources. Compared over all 948 items, the old and the new lookup differ in one item:
+S0085 (Scotland, TCH 1-06a, conservation of materials) had been shown with the lesson "Finding information safely online" instead of
+"Saving resources with technology", and all three readers had answered OWN. Three new readers (4, 5 and 6) judged that one item again
+with the right lesson shown, under the same brief: SAME three times. Their votes replace the first ones, which stay in the record
+(`votes_first_reading`; `runs/gaps/split/reread.json`, `part_4.json`, `raw/answers_{4,5,6}_part_4.json`). The lesson already written
+for S0085 (request S1-0613-001, "Using materials without waste") is set aside in `cloud_lessons_set_aside.jsonl`, not deleted and not
+published. The re-reading could not be blind to the fact that the item had been singled out.
+*Final counts.* All three OWN 271, two OWN 21, one OWN 32, all three SAME 624: 292 sections with a lesson of their own, plus the three
+first titles, 295 lessons in 92 requests (ids starting with S; `gap_requests_split.json` is kept as the writers saw it, minus the
+withdrawn request). By source: openstax_sections 149, za_caps 70, ab_pos 40, esco_knowledge 12, scot_cfe 10, mit_ocw 6, no_lk20 4, se_gy 4. They were written on 22 Dec 2026 between 14:54 and 15:00 UTC by 19 writers (claude-opus-5-6)
+with the same tool and checks as every other gap lesson (`cloud_write.py` reads the request file named in `VIDYA_GAP_REQ`); each
+request told the writer which lesson exists and to teach what is different in this section. All 92 requests passed the format check.
+`gap_collect.py` now gives the source codes of each such section to its new lesson and takes them from the lesson it was joined to:
+of 19,534 source entries, 305 went to the 295 new lessons, taken from 263 lessons; no lesson is left without a source.
+*Not checked in this round:* writers named seven section lessons that may fit another field better (for example sheet-metal duct
+making under electricity, outdoor cooking under wildlife). No second reading was made for them, so by the rule of addendum 3 they stay.
+*Full check over all 17,715 gap lessons with the 868 moves and the section lessons* (`runs/gaps/gap_check.json`): no id used twice or
+used by one of the first 613 lessons, no shape error; 1 title twice in a field; 611 key terms taught by two lessons of one field; 71
+key terms that one of the first 613 lessons already teaches; 8 near copies at cosine 0.90 or more. The same check with the moves and
+without the section lessons gave the same numbers, and the check before the moves gave 0 key terms twice (addendum 4), so the repeats
+come from the moves: the writing tool compared key terms inside the field a lesson was written in, and a moved lesson meets the key
+terms of its new field only now. 592 lessons are to be changed. They are changed by hand under the rule already in force for the gap
+lessons (`gap_fix.py`: the keeper of a repeat is the lowest level, then API round 1, API round 2, cloud writing; every other lesson
+gets another true fact on another key term, or a new title, or for a near copy a new angle on its own topic), and the full check is
+run again until every count is 0.
+
+### In plain words (addendum 5)
+Three readers looked at 948 sections that had been joined to another topic. 292 of them teach something their lesson did not, so each
+got a lesson of its own. Three more lessons were added because readers saw that a lesson taught the second title of a pair and left the
+first one out. One section had been shown to the readers with the wrong lesson because of a mistake in my tool. I corrected the tool,
+three new readers read that section again, they said it needs no lesson, and the lesson already written for it was put aside. There are
+now 17,715 new lessons. Moving 868 lessons to their right subject made 611 key terms appear twice in a subject and 71 clash with older
+lessons. These lessons are corrected by hand next, and the check is repeated until nothing is left.
