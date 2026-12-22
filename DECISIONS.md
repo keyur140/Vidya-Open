@@ -1795,7 +1795,7 @@ with older lessons, no near copies, no paragraph over the length rule. I added t
 was wrong at first: it took initials in names for sentence ends. I corrected it and put back 54 lessons that had been reworded without
 need. The new facts have not been looked up in sources yet; that check and the blind audits come later.
 
-**Addendum 7 (2026-12-22, 15:58 London; rule fixed before any of the changes it causes).**
+**Addendum 7 (2026-12-22, 15:57 London; rule fixed before any of the changes it causes).**
 *The term rule of the first 613 lessons (D65) compared every accepted answer of a blank and whole sentences. The check of the gap lessons
 compared only the first form of each key term.* Counted now, inside one field, over the 17,715 gap lessons (after the fixing of
 addendum 6): in 346 cases an accepted alternative of one lesson is the key term of another gap lesson; in 11 it is the key term of one
@@ -1822,3 +1822,31 @@ A blank in a lesson can accept several answers. Until now the check only looked 
 lessons had passed a stricter check that looks at every accepted answer and at whole sentences, so the new lessons now get the same one.
 Where a blank accepts a word that another lesson of the subject teaches, that extra answer is removed. Where two lessons teach the same
 thing under two names, or share a sentence word for word, one of them is rewritten by hand.
+
+**Addendum 8 (2026-12-22, 16:37 London; result of the rule of addendum 7 and of the hand fixes).**
+*Hand fixes made before the rule was applied (19 lessons, each stored with its reason in `runs/gaps/gap_fixes.jsonl`):* six lessons
+named a game-making product in one body sentence and now use a general sentence; a comma example was wrong ("3 May, 2020"); a quiz
+answer was not the key term of its fact; a body never used its key term "tonne"; a fact gave its key term away ("scans"); the Tokyo
+lesson said the emperor lived in Tokyo from 1868 (the move was final in 1869); an off-topic sentence on dental veneers; an unclear
+activity; a picture label ("odds" for chance); and four lessons that fixers had named as looking like another lesson got a new example
+or a second paragraph on their own subject. Three further pairs named by fixers were read and left: their content differs.
+*Rules 1 and 2 (tool, 15:57 and 16:31 UTC):* 444 accepted alternatives removed in 418 lessons (441 in the first run, 3 more that the
+third round had brought in); in one lesson the quiz answer was the removed alternative and became the key term. The 448 counted in
+addendum 7 included alternatives listed twice in one lesson.
+*Rules 3 and 5 (third round, 10 fixers, claude-opus-5-6, 15:59 to 16:26 UTC):* 259 lessons changed: a new fact where two lessons
+taught one term under two names, a new "Some people think" sentence, example, `easy` text, quiz question or summary where one was word
+for word that of another lesson of the field. Rule 4 had no case.
+*Full check, 16:35 UTC* (`runs/gaps/gap_check.json`): 17,715 lessons; ids twice 0, ids of existing lessons 0, titles twice 0, key
+terms twice 0, key terms of existing lessons 0, shape errors 0, texts outside the length limits 0, accepted answers to remove 0, one
+term under two names 0, sentences twice in a field 0, near copies at 0.90 or more 0. 2,418 lessons differ from the version first
+written.
+*Reported by fixers and not changed, for the blind audits:* four lessons whose title and body still centre on a term that is no longer
+their key term (for example a lesson titled for insider trading whose blanks now ask for two other kinds of fraud); loose accepted
+answers ("money" for cash, "deduced reckoning"); school simplifications (oxygen debt and lactic acid; "germ" as a tiny living thing).
+As in addendum 6, the new facts of this round were not looked up in sources.
+
+### In plain words (addendum 8)
+The stricter check is done. The tool took 444 extra accepted answers out of blanks, fixers rewrote 259 lessons, and I corrected 19
+small faults by hand, for example six product names and one wrong date detail. The full check over all 17,715 lessons now finds
+nothing in any of its eleven counts. Next come the blind audits, where separate readers judge the lessons without knowing how they
+were made.
