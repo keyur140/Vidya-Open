@@ -72,6 +72,9 @@ def main() -> None:
             else:
                 os.write(fd, (sys.argv[sys.argv.index("--worker") + 1] if "--worker" in sys.argv else "worker").encode())
                 os.close(fd)
+            if r["rid"] in {x.get("rid") for x in stored()}:      # another writer stored it while this one was looking
+                c.unlink(missing_ok=True)
+                continue
             print(r["rid"])
             return
         print("NONE")
