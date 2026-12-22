@@ -1,0 +1,294 @@
+{
+"batch": 384,
+"reader": "R127",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:30Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L3-0811-015:planning_feed_for_the_whole_year",
+"sha": "32a2c94c3129d18e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2 and body",
+"what": "The body and summary teach this plan under the name 'feed flow plan', but the blank wants 'feed budget' and does not accept 'feed flow plan'. The term 'feed budget' never appears in the body. Use one term, or add 'feed flow plan' to the accepted answers."
+}
+]
+},
+{
+"n": 2,
+"ref": "cloud:L3-1041-006:how_a_paved_road_is_built",
+"sha": "a50771e124e47401",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L6-0223-006:what_gives_rulers_authority",
+"sha": "a612d94e87c452f3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "api_round2:L3-0311-004:economic_development",
+"sha": "1b2657477c1cbdab",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L3-0923-005:giving_a_talk_in_human_services",
+"sha": "7e6a379926103185",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'visual aids'",
+"what": "The blank follows 'is called a', so this alternative reads 'is called a visual aids'. Drop it; 'visual aid' is right."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:L5-0611-001:queries_across_linked_tables",
+"sha": "763e60f4fb5b496e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L5-0113-001:montessori_learning_with_materials",
+"sha": "645b7b63a8ca686d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Lecture hall, examination room and staff office are implausible names for a Montessori classroom, so the question can be answered without the lesson. Use nearer terms such as 'control of error', 'work cycle' or 'mixed-age group'."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L6-0722-002:testing_samples_in_the_lab",
+"sha": "daba5f9bb6899309",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Solubility and transparency are implausible at bachelor's level. Stiffness, toughness and strength, which the lesson itself separates, would be the useful wrong options."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L3-1012-007:stage_make_up_light_and_shadow",
+"sha": "73c4fb6e90f9fd54",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "api_round2:L3-0221-002:theories_in_religious_ethics",
+"sha": "ab2751539ed7ae5a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L8-0313-005:studying_culture_in_everyday_life",
+"sha": "8548fe48166a74e1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L8-0222-003:traditional_houses_mosques_and_conservat",
+"sha": "580ddd4cc0aec4e7",
+"verdict": "serious",
+"issues": [
+{
+"code": "S5",
+"where": "whole lesson, mainly body, facts and quiz",
+"what": "The lesson is marked doctoral, but it is general knowledge: what vernacular architecture is, that mosques vary, and what a mihrab is. There is no research method, debate or source work. It fits upper secondary; a doctoral lesson would need, for example, building survey and dating methods, or the debates on authenticity in conservation."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L8-0541-003:c_star_and_von_neumann_algebras",
+"sha": "7db9fbfdab61b27b",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "body, paragraph 2, first sentence",
+"what": "'Commutative C*-algebras are exactly algebras of continuous functions on compact Hausdorff spaces' is true only for unital algebras. In general they are C0(X), the functions vanishing at infinity on a locally compact Hausdorff space. The facts and quiz do say 'unital'; the body should too."
+},
+{
+"code": "M",
+"where": "picture caption",
+"what": "'c*-algebra' should be written 'C*-algebra'."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L4-0714-005:choosing_and_checking_hand_tools",
+"sha": "9e09357343e32f12",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0232-005:great_novels_on_page_and_screen",
+"sha": "9cd8e4ce7c77fc15",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L8-0222-015:stefan_zweig_memoir_as_history",
+"sha": "e7b3ec70a6569f42",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level, fact 1 and quiz",
+"what": "For a doctoral lesson the content is light: the quiz only asks who wrote the memoir. A question on using a memoir as evidence (for example memory, exile or date of writing) would suit the level."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L8-0722-012:magnesia_based_cements",
+"sha": "7f96180f68b137e0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L6-0321-004:sound_that_adds_to_a_real_place",
+"sha": "6d585b832ac0a72c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Word processing and data storage are implausible at bachelor's level. Options such as mixed-down stereo, telepresence or location tracking would be nearer rivals to augmented reality."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L8-0916-005:bee_venom_research_and_risk",
+"sha": "aa13aa33e8c77622",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L8-0413-002:warehouse_networks_and_cross_docking",
+"sha": "6606c6c2c460e016",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L6-0714-002:interviewing_users_with_respect",
+"sha": "69d6d883bf51960d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "A test score and a user manual are not agreements at all, so they are implausible at bachelor's level. Confidentiality, a non-disclosure agreement or implied consent would be better."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L3-0714-004:robot_arms_on_the_production_line",
+"sha": "ed085b7234a05580",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0711-005:froth_flotation_kinetics",
+"sha": "700d1ac6b1fd17f1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "api_round1:L1-0222-001:comparing_a_past_society_with_ours",
+"sha": "b981f7491be9aef9",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture label 2",
+"what": "The label 'Same and not' is unclear for a child; 'Same or different' says what is meant."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L5-0541-013:battery_lines_from_two_axis_points",
+"sha": "c5400f0b45514a11",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0512-015:oestrogen_receptors_and_modulators",
+"sha": "73174a9577b74fb6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "api_round2:L3-0314-001:socialisation_and_the_individual",
+"sha": "176aca8d14a4bd4e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L8-0313-009:gambling_disorder_thinking_and_treatment",
+"sha": "3f3a49d1218f6978",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'problem gambling'",
+"what": "'Is diagnosed as problem gambling' is loose: problem gambling is a broader, non-diagnostic term. The diagnosis is gambling disorder (formerly pathological gambling)."
+},
+{
+"code": "M",
+"where": "common mistake, fix",
+"what": "'In games of chance each round is independent' is too general. It holds for coins, dice and roulette, but not for card games dealt without reshuffling."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L3-0732-030:using_building_materials_without_waste",
+"sha": "576d242f179542a5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L7-0312-005:party_attachment_and_voting",
+"sha": "096bcde917622a95",
+"verdict": "pass",
+"issues": []
+}
+]
+}

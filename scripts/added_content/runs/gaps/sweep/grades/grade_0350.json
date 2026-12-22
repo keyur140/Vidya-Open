@@ -1,0 +1,290 @@
+{
+"batch": 350,
+"reader": "R133",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:29Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L3-0712-002:installing_a_system_correctly",
+"sha": "6c1ced24c0dc32f0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L5-0613-002:why_old_wireless_security_is_unsafe",
+"sha": "619ea7919dca8240",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L5-0912-001:skin_reactions_to_cosmetics",
+"sha": "14cd27012ae02eaf",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, alternative 'patch testing'",
+"what": "'The test ... is the patch testing' reads badly. Drop the alternative, or remove 'the' before the blank."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L4-0416-005:selling_household_appliances",
+"sha": "362503ae8ddd8f31",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L6-0312-011:leaders_in_the_us_house_and_senate",
+"sha": "02eab3623a286ab9",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, majority leader",
+"what": "Defined as 'the senator who guides business for the larger party', but the House also has a majority leader. Say 'in the Senate, the senator who ...' or use a wider definition."
+}
+]
+},
+{
+"n": 6,
+"ref": "api_round1:L1-0232-016:sami_texts_and_names",
+"sha": "0f21d01e59c0a653",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L4-1021-002:types_of_hazardous_waste",
+"sha": "515064df25cb37d3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0413-022:closed_loop_and_green_supply_chains",
+"sha": "3451cae1e3d49a89",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "Level is low for doctoral: mostly textbook definitions and a simple percentage calculation; the research content is one sentence in the deeper note. Bring a model or research problem into the body or worked example."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L5-0413-004:honest_and_polite_online_study",
+"sha": "1f07983e8965a3bf",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "Content (do your own work, be polite, 30 x 3 = 90) is at lower secondary level, not short-cycle tertiary. Add matter such as citation practice, paraphrase or moderation policy."
+}
+]
+},
+{
+"n": 10,
+"ref": "api_round1:L1-0312-003:equality_and_fair_chances",
+"sha": "295e1f5d6f341808",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'equal opportunity'",
+"what": "With this alternative the sentence reads 'there are equal opportunity', which is not grammatical. Remove the alternative or reword the sentence, e.g. 'this is called [[equal opportunities|equal opportunity]]'."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L3-0811-002:five_factors_that_shape_soil",
+"sha": "4874913867cddca0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L8-0731-002:photometry_in_lighting_design",
+"sha": "aac5c9d5c9c4bf0f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example and facts, level",
+"what": "Level is low for doctoral: definitions of illuminance and uniformity and a one-step inverse square calculation are at most bachelor level. Glare metrics and non-visual effects are only named, not explained."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L4-0811-008:controlling_pests_in_crops",
+"sha": "97de38d5aff45e02",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L6-0511-037:salt_pressure_and_microbial_growth",
+"sha": "15af44a5a81b9209",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "facts 1 and 2, singular alternatives",
+"what": "'Microbes ... are called osmophile' and 'Microbes ... are called barophile/piezophile' are not grammatical. Remove the singular alternatives or reword the sentences to the singular."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L6-0223-007:what_would_fair_rules_look_like",
+"sha": "f2bd7ec44b631f77",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L3-1014-004:styles_of_leading_in_sport",
+"sha": "284bcc3ecf06f695",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L8-0111-009:teaching_first_language_literature",
+"sha": "e40e604c269b0dae",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L5-0533-002:frequency_bands_and_their_uses",
+"sha": "ffc83f98b6caa7ac",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L3-1013-009:salads_and_salad_dressings",
+"sha": "7dc6ff62a867458d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L8-0511-037:rice_domestication_and_yield_breeding",
+"sha": "040e88ab913f0828",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "api_round1:L1-0215-003:music_through_history",
+"sha": "a5a81cf5cc2769eb",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2 and worked example, step 1",
+"what": "'Before sound recording was invented, people could only hear music when someone played it live' overlooks music boxes and barrel organs, which played tunes mechanically long before sound recording. Say 'people mostly heard music when someone sang or played it live'."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L3-0723-005:clothing_for_cold_and_wet_weather",
+"sha": "4815acf4edaf1ac9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L5-0031-002:doing_and_presenting_research",
+"sha": "3897befba289742b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary",
+"what": "Two of the three glossary entries (plagiarism, abstract) only repeat the two facts. Replace them with other words used in the lesson, such as 'method' or 'findings'."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L6-0311-018:why_budget_action_often_comes_late",
+"sha": "ee1fedd462233314",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0512-001:measuring_weak_signals_from_living_syste",
+"sha": "a2497fe6e697749b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L5-0915-006:checking_if_a_diet_is_adequate",
+"sha": "a0252255d27fa45a",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "facts 1 and 2, singular alternatives",
+"what": "'Vitamins and minerals ... are called micronutrient' and 'Carbohydrates, proteins and fats ... are called macronutrient' are not grammatical. Remove the singular alternatives."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L8-0111-016:student_ratings_teaching",
+"sha": "d935dfc8a10ce049",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "The surface approach to learning is not mentioned in the body or anywhere else in the lesson, so the learner meets it only in a blank, and its link to student ratings is not explained. Add a sentence in the body or use a fact about ratings."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0313-028:layout_of_the_human_brain",
+"sha": "b345dcd4dd0dda10",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The eardrum and the skull are not parts of the brain and are implausible options at bachelor level. Use brain structures such as the hippocampus, thalamus or occipital lobe."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L3-0732-012:measuring_and_testing_concrete",
+"sha": "0c87602ae318b3dc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L3-1014-009:how_you_affect_your_group",
+"sha": "88102087b3d8abcb",
+"verdict": "pass",
+"issues": []
+}
+]
+}

@@ -1,0 +1,300 @@
+{
+"batch": 406,
+"reader": "R134",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:30Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L3-1041-005:choosing_a_supplier",
+"sha": "70d56cec0f3d2a4a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L5-0611-008:finding_why_incidents_repeat",
+"sha": "08fd7a36486e1226",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "api_round1:L1-0532-004:countries_and_capital_cities",
+"sha": "5ad73902c87bd25b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1; fact 1; deeper note",
+"what": "It says without exception that the capital is where the government meets. This is not so everywhere: in the Netherlands the capital is Amsterdam, but the government meets in The Hague. Add 'usually'."
+},
+{
+"code": "M",
+"where": "glossary, 'country'",
+"what": "'An area of land with its own government and borders' does not fit England, which the lesson calls a country but which has no separate government of its own. Loosen the definition."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L4-0711-005:how_much_a_machine_can_lift",
+"sha": "2a17ec29735a71ed",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "field and heading",
+"what": "The lesson is filed under chemical engineering and processes, but it teaches crane and lifting safety, which belongs to construction, mechanics or machine operation."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0613-021:term_weighting_multilabel_text",
+"sha": "685c4f09f37a7332",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L6-0223-014:facts_values_and_the_word_ought",
+"sha": "344a53220b9c22e5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L8-0912-097:hyperhidrosis_and_sympathetic_nerves",
+"sha": "ab01a652121427bb",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "api_round1:L1-0532-001:caring_for_our_environment",
+"sha": "39a8c8f570e1113c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L8-0222-006:what_human_bones_can_tell_us",
+"sha": "504c15201d7c8210",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level (worked example and facts)",
+"what": "For doctoral level the content is introductory: the definition of osteology and the overlap of two age ranges, which also treats overlap as if it were a sound way to combine two estimates. An example on reference sample bias or error ranges would fit better."
+}
+]
+},
+{
+"n": 10,
+"ref": "api_round1:L1-1014-002:exploring_how_my_body_moves",
+"sha": "5823cf31f58e833c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L8-0314-015:replication_and_open_science",
+"sha": "fcbf43397b80b5c2",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'replication study'",
+"what": "With this alternative the sentence reads 'The repeating of a study ... is called replication study', which is not well-formed: it lacks an article and names a study, not the act of repeating. Remove the alternative."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L6-0311-005:how_labour_markets_set_wages",
+"sha": "c8cb3b05874a9ab2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L6-0731-010:mosque_architecture",
+"sha": "105b3e630ea02009",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L8-0715-008:thin_film_flow_and_dewetting",
+"sha": "6bc01d7d137fd808",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0533-003:measuring_turning_angle_and_turning_rate",
+"sha": "74a682c0259b9369",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternatives",
+"what": "'Angle' and 'angular displacement' are also right in the blank ('gives the angle in radians', which is how the body puts it) but are not accepted. Add them."
+}
+]
+},
+{
+"n": 16,
+"ref": "cloud:L4-1041-001:working_safely_near_runways",
+"sha": "633cf3fd9d199f05",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L8-0715-008:reconfigurable_manufacturing",
+"sha": "b29d49ba8276c0f4",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'RMS'",
+"what": "The sentence has 'is a' before the blank, so the alternative gives 'is a RMS' where 'an RMS' is needed. Reword so that no article stands before the blank."
+}
+]
+},
+{
+"n": 18,
+"ref": "cloud:L6-0215-005:composition_choosing_instruments",
+"sha": "95a6460247fbf748",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L8-0512-008:surgical_stress_and_tumour_immunity",
+"sha": "245198ea67f6ff71",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'natural killer'",
+"what": "With this alternative the sentence reads 'Lymphocytes ... without prior sensitisation are natural killer', which is not well-formed. Remove the alternative or put 'cells' after the blank."
+}
+]
+},
+{
+"n": 20,
+"ref": "api_round1:L2-0511-007:hypotheses_and_variables",
+"sha": "d09d48d4343c358f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 'a discrete variable', why wrong",
+"what": "'Can only take whole-number values' is too narrow: a discrete variable takes separate values, which need not be whole numbers (shoe sizes such as 5.5). Better: 'can only take certain separate values, such as the number of seeds'."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L3-0821-003:moving_logs_by_road",
+"sha": "bda6681b232d606d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'bolsters'",
+"what": "I doubt this alternative: a bolster is usually the crosswise beam that the logs rest on, or the whole cradle, not the upright post. Consider removing it."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L4-1032-003:matching_extinguisher_to_fire",
+"sha": "6c5268b962c6b4c4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0912-012:blood_rheology_and_fibrin_formation",
+"sha": "da9765e2c5200e55",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Honey is close to a Newtonian fluid, so stirring it faster does not show the shear-thinning that the lesson teaches. Ketchup or yoghurt, which get thinner when stirred fast, would show it."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L6-0313-033:stressors_and_stress_response",
+"sha": "ad74dddb5621ceb8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0511-019:how_seed_plants_evolved",
+"sha": "48c4fab8ccdb6095",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L7-0714-001:devices_for_community_health_care",
+"sha": "c7e2f19f3b91cb62",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L8-0912-073:weight_stigma_research",
+"sha": "0bdf8f24d3bc7cba",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2 and body, paragraph 2",
+"what": "It is stated as settled that reaction-time tasks measure automatic attitudes. The reliability of the Implicit Association Test and what it really measures are debated, and a doctoral lesson should say so, for example 'is designed to measure'."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L4-0211-009:offset_printing_with_plate_and_blanket",
+"sha": "05b8d7674461074b",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'blanket cylinder'",
+"what": "The word 'cylinder' already follows the blank, so this alternative gives 'is called the blanket cylinder cylinder'. Remove 'cylinder' after the blank or remove the alternative."
+},
+{
+"code": "M",
+"where": "quiz, all three wrong options",
+"what": "Gas, engine and measuring cylinders have nothing to do with printing, so the answer is obvious. Use printing parts such as the plate cylinder and the impression cylinder."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L6-0232-001:american_lives_in_their_own_words",
+"sha": "cae23c9709abcb08",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "api_round2:L3-0413-002:production_function",
+"sha": "5dee9903d3ba2abf",
+"verdict": "pass",
+"issues": []
+}
+]
+}
