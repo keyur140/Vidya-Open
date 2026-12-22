@@ -12,6 +12,7 @@ the (rid, topic number) pairs map to source codes). Checks across ALL gap lesson
   terms      a key term (first form, term-gate spelling) taught by two lessons of one field, or by an existing lesson
   near       two lessons of one field whose title+body sentence embeddings have cosine >= NEAR (MiniLM)
   shape      gen_lessons.check_lesson errors
+Moves to another field (gap_refile.py, runs/gaps/gap_refile.jsonl; D69 addendum 3) are applied first.
 Hand fixes (scripts/added_content/gap_fix.py, runs/gaps/gap_fixes.jsonl, keyed by the lesson's original reference
 writer:rid:id) are applied before the checks.
 """
@@ -79,11 +80,23 @@ def _collect() -> list[dict]:
                 rows.append({"writer": f"api_round{b.get('round', 1)}", "rid": row["rid"], "field": r["field"], "level": r["level"],
                              "sources": src.get((row["rid"], l["topic"]), []), "lesson": l})
     cl = GAPS / "cloud_lessons.jsonl"
+    mv = moves()
     for x in cl.read_text(encoding="utf-8").splitlines():
         if x.strip():
             c = json.loads(x)
-            rows.append({"writer": "cloud", "rid": c.get("rid") or c.get("rid_v1"), "field": c["field"], "level": c["level"], "sources": c["sources"], "lesson": c["lesson"]})
+            row = {"writer": "cloud", "rid": c.get("rid") or c.get("rid_v1"), "field": c["field"], "level": c["level"], "sources": c["sources"], "lesson": c["lesson"]}
+            to = mv.get((c.get("rid"), c["lesson"].get("topic")))
+            if to and to != c["field"]:                         # D69 addendum 3: two independent readings named the same other field
+                row["filed_as"], row["field"] = c["field"], to
+            rows.append(row)
     return rows
+
+
+def moves() -> dict:
+    f = GAPS / "gap_refile.jsonl"
+    if not f.exists() or "--no-moves" in sys.argv:
+        return {}
+    return {(m["rid"], m["topic"]): m["to"] for m in map(json.loads, filter(str.strip, f.read_text(encoding="utf-8").splitlines()))}
 
 
 def keys(l: dict) -> list[str]:
@@ -112,7 +125,7 @@ def main() -> None:
         if e:
             shape[ref(r)] = e
     out = {
-        "lessons": len(rows), "fixed": sum(1 for r in rows if r.get("fixed")), "by_writer": {w: sum(r["writer"] == w for r in rows) for w in sorted({r["writer"] for r in rows})},
+        "lessons": len(rows), "fixed": sum(1 for r in rows if r.get("fixed")), "moved": sum(1 for r in rows if r.get("filed_as")), "by_writer": {w: sum(r["writer"] == w for r in rows) for w in sorted({r["writer"] for r in rows})},
         "ids_twice": {k: v for k, v in ids.items() if len(v) > 1},
         "ids_existing": sorted(k for k in ids if k in old_ids),
         "titles_twice": {f"{f}|{t}": v for (f, t), v in titles.items() if len(v) > 1},

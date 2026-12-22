@@ -1682,3 +1682,30 @@ check. A first full check before the moves (`gap_collect.py`, started 14:42 UTC)
 All 17,420 planned lessons now exist. No more money was spent: the rest was written here. Some topics sit under the wrong subject in the
 source lists. A lesson is moved to another subject only if its writer and a second, separate reader both name the same subject without
 knowing of each other; otherwise it stays. After the moves, one check looks at all lessons together again, and every repeat is fixed by hand.
+
+**Addendum 4 (2026-12-22, 14:52 London; before any reading of the joined sections).**
+*Sections of one source that the gap list joined.* The gap rule joins topics with close names (complete linkage 0.70; inside one source
+only at 0.85 or more). Writers reported joins of sections that differ in one word and in content (for example viral and bacterial
+infections, active and passive transport, creating in 2D and in 3D). Counted on the final gap list: in 785 joined topics one source
+contributes two or more differently written section titles, 948 further titles in all (`gap_split.py sheets` lists each as one item;
+the 776 and 938 of addendum 3 came from a count that ignored upper and lower case). Only one lesson exists for
+each such topic. *Rule, fixed now:* three independent readers each see the lesson that was written (title and summary), the title it was
+written for and the further section title, and answer OWN (the title names subject content that the lesson does not teach: another thing,
+type, method or part) or SAME (the same content: reworded, cut off, "continued", or the same outcome for another grade, stage or numbered
+course level with nothing else different). A section gets a lesson of its own when at least two of the three answer OWN; then it is
+written like every other gap lesson (same tool, same checks), in the field and level of the joined topic, and the source codes of that
+section go to the new lesson. All votes are kept (`runs/gaps/gap_split.json`). The gap list itself and its rule are not changed.
+*Known limit, reported, not changed:* the same rule elsewhere left numbered courses of one name as separate topics (for example three
+"Farm Equipment" courses), and each of those has a lesson; here a title that differs only by its number counts as SAME, because it names
+no content of its own.
+*Result of the second reading of the filing (addendum 3), for the record:* 966 topics, 868 moved (both readings named the same other
+field), 75 stay because the two readings differ, 12 because the second reading names the present field, 11 because the writer's
+suggestion is not one of the 80 fields. *First full check before the moves* (`runs/gaps/gap_check_before_moves.json`): 17,420 lessons, no
+id twice, no key term twice in a field, no shape error, 1 title twice, 2 key terms that a lesson of the first 613 already teaches, 10
+near copies at cosine 0.90 or more.
+
+### In plain words (addendum 4)
+In some places the topic list had joined two sections of one source into one topic, so only one lesson was written for both. Three
+separate readers now look at each such section. If at least two of them say the section teaches something the lesson does not, the
+section gets a lesson of its own. Of the 966 lessons that writers thought were under the wrong subject, 868 move, because a second
+reader named the same subject without knowing the writer's choice.
