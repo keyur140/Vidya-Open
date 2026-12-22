@@ -1,0 +1,294 @@
+{
+"batch": 299,
+"reader": "R115",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:25Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L4-0212-002:designing_a_zoo_exhibit",
+"sha": "6078bd4eeec2e129",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L7-0731-016:negotiation_in_the_public_sector",
+"sha": "0333f9230310e05c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L8-0313-018:panel_studies_of_adolescent_adjustment",
+"sha": "72561f17b7ef86e1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L4-1013-001:mixing_doughs_for_bread_and_biscuits",
+"sha": "4dd90e717af7da96",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L8-0541-006:banach_and_brouwer_fixed_points",
+"sha": "ff63c06e344c1178",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative",
+"what": "The sentence reads 'by the [[...]]', so the alternative 'Brouwer's theorem' gives 'by the Brouwer's theorem', which is not well formed. Use 'Brouwer theorem' as the alternative or reword the sentence without 'the'."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:S6-0222-001:how_the_fighting_ended_in_1918",
+"sha": "f744965d2bc80b16",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Germany's allies made peace one after another' is loose: in autumn 1918 they signed armistices, not peace treaties, a difference the lesson's own common mistake stresses. 'Stopped fighting one after another' would be right."
+}
+]
+},
+{
+"n": 7,
+"ref": "cloud:L4-0714-009:how_good_is_a_measuring_instrument",
+"sha": "01b7438036c8e529",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'Its colour', 'its mass' and 'its power supply' are implausible answers and test nothing. Range, precision or response time would be real alternatives."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L3-0716-007:working_safely_with_heavy_machines",
+"sha": "647f8d3ab787db23",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative",
+"what": "The sentence ends 'is called an [[...]]', so the alternative 'digger' gives 'an digger', which is not well formed. Reword so the article fits both, for example put the article inside the blank or drop it."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L8-0512-024:sodium_pump_and_water_channels",
+"sha": "df53ca48a93e7c36",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L8-0912-065:period_pain_premenstrual_disorders",
+"sha": "45f15c2ab3b3a9a0",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example and body",
+"what": "Level is low for a doctoral lesson: the worked example only counts 28 days, and the body stays at health-leaflet level. A prevalence, trial or symptom-score calculation would fit better."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L7-0541-010:fourier_analysis_of_yes_or_no_functions",
+"sha": "ca72325cb9874742",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative",
+"what": "The alternative 'Parseval' alone gives 'The statement that ... is Parseval', which is not a well-formed, true sentence (Parseval is a person). Remove it or keep only the forms with identity, theorem or formula."
+},
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'The input's colour' and 'the input's length' are implausible for a master's level question; sensitivity, bias or degree would be better alternatives."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L8-0312-004:causal_inference_in_election_studies",
+"sha": "14ae720ff4ed6e2c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L8-0313-007:personal_epistemology",
+"sha": "41913b5b9a92a949",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:S6-0411-002:building_statements_in_the_right_order",
+"sha": "b71bb1c030a019a9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "api_round1:L1-0031-002:warming_up_before_play",
+"sha": "aa435c7cbbfe5626",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L4-0715-012:machines_that_press_oil_from_seeds",
+"sha": "c367bf9cadea9d93",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternatives",
+"what": "The sentence ends 'is called a [[...]]', so 'expeller' and 'oil expeller' give 'a expeller' and 'a oil expeller', which are not well formed. Reword so that the article fits every alternative."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L8-0912-102:trypanosome_diseases",
+"sha": "bbcf885872544dd8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L6-0313-030:forms_of_psychological_treatment",
+"sha": "2bddae72e36723cd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L5-0542-002:accepting_or_rejecting_a_lot",
+"sha": "c88fd6330cbe8743",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Both kinds of wrong decision have a small chance' is not true of every plan: in the lesson's own example a lot with 10% faulty items is accepted 81% of the time. Say that both kinds of wrong decision are possible and that a good plan keeps their chances small."
+}
+]
+},
+{
+"n": 20,
+"ref": "api_round2:L3-0533-006:photons_and_em_radiation",
+"sha": "075fabe1f72d785c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, term 1",
+"what": "'planck's constant' should have a capital letter: Planck's constant, as in the body."
+}
+]
+},
+{
+"n": 21,
+"ref": "api_round1:L1-0215-005:songs_from_now_and_long_ago",
+"sha": "fccc393eeb6b95e6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0533-084:net_work_and_change_of_speed",
+"sha": "4fe1540709969415",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0522-006:lake_baikal_basin",
+"sha": "ffe9ce2517faf02a",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1 and picture caption",
+"what": "Naming the deepest lake in the world is general knowledge, too easy for a doctoral lesson; a fact on residence time or endemism would fit better. The picture caption also writes 'baikal' without a capital."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L6-1014-001:physical_intelligence",
+"sha": "9ee2deeb7ac032cd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L8-0612-011:competency_based_computing_curricula",
+"sha": "14504207f50c99e3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0312-030:why_governments_need_bureaucracies",
+"sha": "304f7b7d125a3a74",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L3-0913-006:social_change_and_care_work",
+"sha": "644ee3991f90e68e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternative",
+"what": "'Ageing' alone normally means a person growing older; the rise in the share of older people is 'population ageing'."
+},
+{
+"code": "M",
+"where": "picture",
+"what": "The caption says 'three social changes', but 'New tools' is given in the body as a possibility that results from change, not as a social change. 'Smaller families' would fit."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L8-0541-002:partitions_and_q_series",
+"sha": "ddf654e0d65caf39",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L8-1041-001:energy_efficient_train_control",
+"sha": "010d6c8da19ebcad",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L4-0721-016:from_milk_mix_to_ice_cream",
+"sha": "d70a68f95ef25497",
+"verdict": "pass",
+"issues": []
+}
+]
+}

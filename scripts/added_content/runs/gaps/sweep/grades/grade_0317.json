@@ -1,0 +1,312 @@
+{
+"batch": 317,
+"reader": "R103",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:26Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round2:L3-0611-006:networks_and_subnets",
+"sha": "56fea02ea5f7bb36",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "api_round1:L2-0912-003:reviewing_work_and_feedback",
+"sha": "d60a4cc22adbc038",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L5-0232-002:annotating_a_problem_solution_text",
+"sha": "b150cb32430a4114",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L8-0612-005:spatial_indexing_and_queries",
+"sha": "3288c32d1e44c13f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2 and quiz question",
+"what": "The definition is loose for doctoral level: a point is dominated if another is at least as good in every attribute and strictly better in at least one. 'No other point beats in every attribute' would also admit points that are tied in one attribute and worse in another. State the exact dominance condition."
+},
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The question asks for a set of points, but all wrong options are named query types, so the answer stands out. Convex hull or Voronoi cell would be a closer contrast."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0912-026:rectal_cancer_surgery_tme",
+"sha": "5f007310d719876f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L6-0511-016:how_hormones_and_nerves_control_digestio",
+"sha": "bab615df10211126",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L5-0913-007:what_shapes_a_persons_health",
+"sha": "f95d0ce6f2670ef9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L6-0541-015:updating_a_probability_with_new_evidence",
+"sha": "817638247a93950d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L3-1013-001:meat_before_and_after_the_pan",
+"sha": "f04917e677107054",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L4-1031-001:cyber_security_for_every_worker",
+"sha": "c818f2d13c0728c5",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Filing, streaming and printing are implausible as names for deceptive messages. Real contrasts such as ransomware, a brute-force attack or spyware would test the idea."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L7-0731-019:estimating_effects_of_a_project",
+"sha": "ff667750c743208f",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'induced effect'",
+"what": "The singular alternative gives 'the effects ... are called induced effect', not a well-formed sentence. Only the grammar is wrong, not the content. Drop the singular or reword."
+}
+]
+},
+{
+"n": 12,
+"ref": "api_round2:L3-0533-003:wave_speed_amplitude_and_type",
+"sha": "7d05b77c0b26aa65",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "A water wave with a frequency of 50 Hz, a wavelength of 2 m and a speed of 100 m/s is physically unrealistic: surface water waves of 2 m wavelength move at about 2 m/s. The arithmetic is right. Use for example 0.5 Hz and 4 m (2 m/s), or a wave on a string."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L8-0223-002:christian_social_ethics",
+"sha": "d0744e02a88136b6",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "easy version",
+"what": "'Small groups should do what they can do well. Bigger groups should help.' states the teaching as plain fact. Attribute it, for example 'Some Christian thinkers say that ...'."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L8-0713-005:renewable_support_schemes",
+"sha": "bb06693eaf054cbf",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'tender'",
+"what": "The fixed text has the article 'an' before the blank, so the alternative gives 'is called an tender', not a well-formed sentence. Only the grammar is wrong, not the content. Reword so that no article stands before the blank, or drop the alternative."
+}
+]
+},
+{
+"n": 15,
+"ref": "api_round2:L3-0221-001:religion_as_a_whole",
+"sha": "f4d3e392a9e3ced5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L8-0712-005:microbial_cadmium_remediation",
+"sha": "346220202c5bd6a5",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'metallothionein'",
+"what": "The singular alternative gives 'Small cysteine-rich proteins ... are metallothionein', which does not agree in number. Only the grammar is wrong, not the content. Drop the singular or reword."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L6-0413-009:honest_accounts_and_money",
+"sha": "5a8f1a33cda3f5cb",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'financial audit'",
+"what": "The fixed text has the article 'an' before the blank, so the alternative gives 'is called an financial audit', not a well-formed sentence. Only the grammar is wrong, not the content. Reword so that no article stands before the blank, or drop the alternative."
+}
+]
+},
+{
+"n": 18,
+"ref": "api_round1:L3-0215-004:periods_of_western_music",
+"sha": "66fbb2b2f0a0e73c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "'western music' is in lower case, while the title and body write 'Western music'. Use the capital."
+}
+]
+},
+{
+"n": 19,
+"ref": "api_round1:L1-0541-012:solid_shapes_and_their_nets",
+"sha": "be7044c80069e3e7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L6-0511-009:sars_cov_2_and_how_it_enters_cells",
+"sha": "d871fa2c31e758d3",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Collagen, haemoglobin and amylase are human proteins that have nothing to do with a virus surface, so they are implausible at bachelor's level. The nucleocapsid, envelope or membrane protein would be real contrasts."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L8-0533-010:near_field_optical_microscopy",
+"sha": "e07df653405a9c4a",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternatives 'evanescent wave' and 'evanescent field'",
+"what": "The singular alternatives give 'Non-propagating fields ... are called evanescent wave / field', not a well-formed sentence. Only the grammar is wrong, not the content. Use the plurals 'evanescent waves|evanescent fields'."
+},
+{
+"code": "M",
+"where": "activity",
+"what": "A water drop on plastic acts as an ordinary magnifying lens, so its sharpness depends on focal length and not on a near field. I also doubt that detail looks sharper 'only when the drop is very close': a drop magnifies more when raised slightly. The activity can suggest a wrong idea of near-field imaging; say that it is only an analogy or replace it."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L6-0232-005:reading_a_play_for_the_stage",
+"sha": "807ce052cf575c85",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'stage direction'",
+"what": "The singular alternative gives 'Notes in a play's text that ... are called stage direction', not a well-formed sentence. Only the grammar is wrong, not the content. Drop the singular or reword."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L8-0911-003:gingival_overgrowth_research",
+"sha": "27d00c50dc53fd70",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The question asks 'Which anticonvulsant', but lidocaine, chlorhexidine and amoxicillin are not used here as anticonvulsants, so the answer is given away at doctoral level. Other anticonvulsants that are rarely linked to overgrowth would be better."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L3-0715-019:from_computer_drawing_to_machined_part",
+"sha": "136aa7f8de08f65d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L8-0714-029:thermal_rating_of_power_conductors",
+"sha": "273b8f18247803a7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0731-007:judging_learning_and_tests",
+"sha": "53c9fdaf3be2bcb0",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Difficulty, length and popularity are implausible at bachelor's level. Reliability, which the glossary defines and learners often confuse with validity, should be one of the options."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L8-0916-004:skullcap_flavonoids_baicalin",
+"sha": "b39cc38e244b0222",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L6-0412-009:ratios_that_show_operating_efficiency",
+"sha": "8b4c931c9959af1d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L8-0421-005:free_expression_and_defamation",
+"sha": "477fd07fac8a1dfd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0912-003:plan_of_the_nervous_system",
+"sha": "423ff0966185de7b",
+"verdict": "pass",
+"issues": []
+}
+]
+}

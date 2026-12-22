@@ -1,0 +1,321 @@
+{
+"batch": 247,
+"reader": "R97",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:23Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L4-0716-006:parts_of_a_welding_set",
+"sha": "1f66e3963c1a7f93",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0533-081:variable_stars_as_distance_markers",
+"sha": "3e41ce22693f820e",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'Cepheids'",
+"what": "The word 'stars' follows the blank, so this alternative gives 'studying Cepheids stars', which is not well formed. Remove 'Cepheids' or end the sentence at the blank."
+}
+]
+},
+{
+"n": 3,
+"ref": "cloud:L3-0913-006:healthy_choices_by_people_and_society",
+"sha": "f25e61cbd25efe08",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L6-0533-009:is_our_solar_system_typical",
+"sha": "d27982c8599181ff",
+"verdict": "serious",
+"issues": [
+{
+"code": "S3",
+"where": "quiz, wrong option 2 (free fall)",
+"what": "Two orbiting planets are in free fall whatever their periods, and the 'why wrong' text itself says it is 'true of any orbit'. So the option is also a true answer to 'What may two planets be in ...?'. Replace the option, or ask for the name of the period relationship."
+},
+{
+"code": "M",
+"where": "fact 2",
+"what": "'The eighth planet of the Solar System' is a roundabout way to say Neptune, used only to hide the answer."
+}
+]
+},
+{
+"n": 5,
+"ref": "api_round1:L2-0541-011:patterns_and_tables_of_values",
+"sha": "6afc93d9840f4283",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1 and quiz",
+"what": "'A pattern that changes by the same rule at each step' also covers shrinking patterns (20, 17, 14 ...). Say that it gets larger by the same rule at each step."
+}
+]
+},
+{
+"n": 6,
+"ref": "api_round1:L1-0231-009:speaking_in_full_sentences",
+"sha": "c348dd1d487554b3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "api_round1:L2-0541-021:four_ways_to_show_a_function",
+"sha": "d37a46f315409c5a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L6-0541-001:when_every_nonzero_number_has_an_inverse",
+"sha": "a40908ac68bc968f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "A vector, a polynomial and a permutation are not algebraic structures, so they are implausible; use for example a group, an integral domain or a vector space."
+}
+]
+},
+{
+"n": 9,
+"ref": "api_round2:L3-0611-003:technology_at_events",
+"sha": "80a8f1c4eae4af66",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L6-0541-010:smooth_cubic_curves_y_x_ax_b",
+"sha": "a6f11c08c6efdf51",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1, and deeper note",
+"what": "The lesson works over the real numbers, where a zero discriminant can also give an isolated point (for example y² = x³ − 3x − 2 at x = −1), not only a visible crossing or a cusp. Mention this case or say 'node or cusp over the complex numbers'."
+}
+]
+},
+{
+"n": 11,
+"ref": "api_round1:L1-0221-001:christian_times_of_the_year",
+"sha": "1b4acca2da526197",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, Easter",
+"what": "'Remembering that Jesus rose from the dead' states a belief as fact; the body rightly says 'they believe Jesus rose'. Use the same wording here."
+},
+{
+"code": "M",
+"where": "body and fact 1",
+"what": "Advent as 'the four weeks before Christmas' fits Western churches; many Eastern churches keep a longer fast of about 40 days. 'In many churches' would be more exact."
+},
+{
+"code": "M",
+"where": "picture caption",
+"what": "'christian year' should be 'Christian year'."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L4-0712-002:stopping_pollution_before_it_starts",
+"sha": "5f6c7fd8ef4ac908",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L8-0512-002:aptamers_and_dna_nanotechnology",
+"sha": "fd0406f0b50c3979",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'systematic evolution of ligands'",
+"what": "The name is cut short; the full form is 'systematic evolution of ligands by exponential enrichment'."
+},
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'staple strand'",
+"what": "The singular does not fit after 'many short'."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L8-0912-009:bariatric_metabolic_surgery",
+"sha": "1ee477592b8d8fd0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0533-010:charging_a_metal_without_contact",
+"sha": "0688935c5730c70e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L3-0713-012:generator_to_high_voltage",
+"sha": "0170ee9cb8d055c5",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'step-up transformer'",
+"what": "The word 'transformer' follows the blank, so this gives 'a step-up transformer transformer'. Keep only 'step-up'."
+}
+]
+},
+{
+"n": 17,
+"ref": "api_round2:L3-0222-002:residential_schools_in_canada",
+"sha": "9697d42cbd4699c9",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'residential school'",
+"what": "The singular does not agree with 'institutions ... were called'."
+},
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "The lesson speaks of neglect and abuse but does not say that thousands of children died at the schools, a central finding of the commission."
+}
+]
+},
+{
+"n": 18,
+"ref": "cloud:S6-0531-001:counting_carbon_nmr_lines",
+"sha": "29d5ffd8f635da1d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'regioisomer'",
+"what": "The singular does not agree with 'Reaction products ... are called'."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L6-0542-011:working_with_very_large_data_sets",
+"sha": "f93dd4e5eafd4c05",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L5-0612-015:choosing_where_to_keep_data",
+"sha": "42f697f4f16b53ab",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 3",
+"what": "A printed book is not a plausible answer to a question on data storage devices at this level; use for example an optical disc."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L5-0313-008:what_school_psychologists_do",
+"sha": "5de9d4583777ba51",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Asthma, insomnia and short sight are not learning difficulties, so the question answers itself; use for example dyscalculia or developmental language disorder."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L6-0533-018:one_theory_for_electricity_and_magnetism",
+"sha": "887a57d4e08bb349",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L5-0541-032:making_a_solution_weaker_by_adding_water",
+"sha": "4d2f2aaefd2de2b1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L6-0533-057:light_through_one_narrow_slit",
+"sha": "77ae86765348ce16",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L5-0031-005:your_personal_financial_picture",
+"sha": "01bd42d9d0cefaf2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0222-005:ideal_communities_in_the_early_usa",
+"sha": "f3581b9b23dc5d28",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L6-0314-015:who_are_indigenous_peoples",
+"sha": "9a76bd4ad0d301a6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L4-0732-005:how_a_spray_gun_makes_mist",
+"sha": "93591849abea5c94",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body",
+"what": "A vocational lesson on airless spraying should warn that the high-pressure jet can inject paint through the skin and that paint mist needs breathing protection and ventilation; no safety point is given."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L6-0311-024:when_earning_more_hardly_pays",
+"sha": "7623b6acbf82f631",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L8-0111-001:education_after_independence_in_africa",
+"sha": "2da21b7e506d9893",
+"verdict": "pass",
+"issues": []
+}
+]
+}

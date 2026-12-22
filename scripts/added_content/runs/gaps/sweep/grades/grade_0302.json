@@ -1,0 +1,335 @@
+{
+"batch": 302,
+"reader": "R114",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:25Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L7-0413-004:designing_fair_consumer_finance",
+"sha": "d6dff3af0910055b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, alternative 'credit scoring models'",
+"what": "'The use of statistical models ... is called credit scoring models' does not read well: a use is not a model. Drop the alternative or reword the fact."
+}
+]
+},
+{
+"n": 2,
+"ref": "cloud:L8-0714-007:least_squares_system_identification",
+"sha": "c158ff8cde8cbd20",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "facts 1 and 2, alternatives",
+"what": "'An input signal ... is called persistent excitation' names the property, not the signal, and '... is a Hammerstein' lacks its noun. Reword the facts or drop these alternatives."
+}
+]
+},
+{
+"n": 3,
+"ref": "cloud:L5-0915-007:planning_music_therapy_from_diagnosis",
+"sha": "87b8f217ecea4dab",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'receptive'",
+"what": "With this alternative the sentence reads 'Music therapy in which the person listens ... uses a receptive.', which is not a well-formed sentence. Put 'method' after the blank or drop the alternative."
+},
+{
+"code": "M",
+"where": "glossary, 'psychodynamics'",
+"what": "The term is not used anywhere in the lesson."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L6-0533-029:finding_the_force_in_a_brief_collision",
+"sha": "c29c80906b63cf94",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options 2 and 3",
+"what": "A rain gauge and a sundial are implausible options for a bachelor's physics quiz; use other mechanics devices, for example a torsion balance or Atwood machine."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0314-016:education_and_social_gradient_in_health",
+"sha": "fe0272f464c985ca",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, alternative 'health gradient'",
+"what": "It gives 'is called the health gradient in health', which repeats 'health'. Remove 'in health' after the blank or drop the alternative."
+}
+]
+},
+{
+"n": 6,
+"ref": "api_round1:L2-0215-003:depth_relationships_acting",
+"sha": "c3c4f0175bcf6d9e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L3-0811-002:cattle_breeds_and_their_uses",
+"sha": "2db3b7d18da91ab5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L6-0613-021:solving_smaller_copies",
+"sha": "e94cbd15f5d8d988",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz and fact 1",
+"what": "The lesson teaches recursion, but the quiz tests the definition of factorial, which the body never mentions. Options such as 'the half of n' are also implausible at bachelor's level. Test the base case or recursive case instead."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L6-0313-031:making_memories_stick",
+"sha": "0afa3e5a803eebf6",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Forgetting, daydreaming and guessing are implausible answers for a bachelor's psychology quiz; use other memory strategies such as rehearsal or the method of loci."
+}
+]
+},
+{
+"n": 10,
+"ref": "cloud:L5-0921-001:planning_disability_care",
+"sha": "e3c0835e671744d3",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 2",
+"what": "Dental care is an implausible option at tertiary level; day care or residential care would be a real test."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L7-0731-023:economic_growth_within_natural_limits",
+"sha": "c1f875178cfe3b78",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level",
+"what": "The body and the one-step percentage example are general knowledge, well below master's level; add a real analytical idea such as decoupling."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L8-0314-002:anarchism_theory_and_movements",
+"sha": "51b86f0f604c2d85",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L7-0314-005:freedom_and_industry_after_civil_war",
+"sha": "f286832bd7f2ae0f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'New laws promised citizenship and voting rights to Black men' is loose: citizenship (14th Amendment) covered all people born in the country, women included; only the vote was limited to men. These were also constitutional amendments, not only laws."
+},
+{
+"code": "M",
+"where": "quiz, wrong option 3",
+"what": "A bridge toll is an implausible option for master's level."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L7-0413-009:self_interest_hurts_both",
+"sha": "7e949ff81d4e31f7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "api_round1:L2-0541-016:bias_and_sample_size",
+"sha": "f3c7e9401c63e916",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L7-0413-018:when_the_best_answer_is_hidden",
+"sha": "75a9c0c8d9d0d95d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "Minimising (x − 3)² + 5 is a secondary-school exercise, has a single minimum and does not show the lesson's point about local optima. A function with two valleys would suit the topic and level."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L6-0542-006:statistics_and_probability_together",
+"sha": "ae76eb22e85bb9c0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L8-0731-001:collaborative_housing_models",
+"sha": "ea497e34ded81fb4",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level",
+"what": "The text is a general introduction with a simple percentage example; for doctoral level it names no finding, method or theory from the research it mentions."
+}
+]
+},
+{
+"n": 19,
+"ref": "api_round1:L2-0311-004:saving_money",
+"sha": "af38a4cc22940e1f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L3-1021-001:cleaning_surfaces_in_order",
+"sha": "7ae26e53646ed73a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L5-0531-007:removing_acid_gases_from_raw_gas",
+"sha": "7e00a858fb2cc64e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L5-0915-010:equipment_for_everyday_tasks",
+"sha": "2af2a5aa7af1c2a1",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 3",
+"what": "A hearing test is not a device, so it is an implausible answer to 'What is an artificial device...'; use 'hearing aid' or 'orthosis'."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L8-0413-014:collective_bargaining_works_councils",
+"sha": "2b6a021fa9418afd",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level",
+"what": "The definitions and the worked example are introductory and low for doctoral level; the comparative method appears only in the deeper note."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L8-0916-003:cholinesterase_inhibitors_in_dementia",
+"sha": "33ef2ce7b9fea79b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0223-001:what_makes_something_valuable",
+"sha": "53fb436ff8eb7b5c",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'intrinsic value'",
+"what": "The word 'value' already follows the blank, so this alternative gives 'is called intrinsic value value', not a well-formed sentence. Remove 'value' after the blank or drop the alternative."
+}
+]
+},
+{
+"n": 26,
+"ref": "cloud:L4-1032-001:daily_rules_inside_a_prison",
+"sha": "69b36092b6c85867",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L6-0531-031:hybrid_orbitals_on_n_o_p_and_s",
+"sha": "ee5f205d0e07908a",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted answers",
+"what": "Only 'sp3' is accepted, while the worked example writes 'sp³'; add 'sp³' as an alternative."
+},
+{
+"code": "M",
+"where": "deeper note",
+"what": "'Can form more than four bonds' in phosphates and sulfates depends on drawing P=O and S=O double bonds; modern descriptions use mostly single, polar bonds. Say 'are often drawn with more than four bonds'."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0511-021:why_cells_ferment_sugar",
+"sha": "50356c0c9bd4efbc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L5-0913-007:palliative_care_and_total_pain",
+"sha": "f3109c0066c08bfd",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 3",
+"what": "Cosmetic surgery is not a kind of care for serious illness and is an implausible option at tertiary level; use, for example, 'curative care'."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L3-0922-003:noticing_when_a_child_is_ill",
+"sha": "a085f36ed97cce30",
+"verdict": "pass",
+"issues": []
+}
+]
+}

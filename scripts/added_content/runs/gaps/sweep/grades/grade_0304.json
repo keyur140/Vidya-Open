@@ -1,0 +1,293 @@
+{
+"batch": 304,
+"reader": "R118",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:25Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round2:L3-0613-002:classes_and_objects",
+"sha": "0ed14e647b04619e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L8-0111-019:history_of_education_in_portugal",
+"sha": "30eef5238f165fbf",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, alternative 'Jesuit'",
+"what": "The accepted alternative 'Jesuit' gives '... was the Jesuit', which does not read as a well-formed sentence. Drop it, or reword the sentence so that it ends 'the [[Jesuit]] order'."
+},
+{
+"code": "M",
+"where": "body and activity, level",
+"what": "Light for doctoral level: general statements, no named reform, date of compulsory schooling, literacy figure or historiographical debate. The body also says only 'a powerful religious order'. Add specific evidence or debate."
+}
+]
+},
+{
+"n": 3,
+"ref": "cloud:L5-0031-007:physical_health_for_busy_students",
+"sha": "3b66858b8b8f79b4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L7-0314-001:understanding_environmental_conflict",
+"sha": "b65c06a307d6a63c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L6-0533-072:the_lorentz_transformation",
+"sha": "632a290aa7665205",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L4-0714-010:using_microwaves_to_send_signals",
+"sha": "24c7c0f399f51c93",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz question",
+"what": "'Which part carries microwaves inside a hollow metal pipe?' is badly put: the waveguide is the hollow pipe, not a part inside one. Better: 'What is a hollow metal pipe that carries microwaves called?'"
+}
+]
+},
+{
+"n": 7,
+"ref": "cloud:L6-0542-020:t_test_with_equal_variances",
+"sha": "8806043c001540d0",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "common mistake, fix",
+"what": "It says the pooled variance equals the simple average ONLY when the sample sizes are equal. It also equals it when the two sample variances are equal. Say 'in general only when the sample sizes are equal'."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L5-0611-017:a_go_between_for_web_requests",
+"sha": "48eb749dd6c67861",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Keyboard, cursor and invoice are implausible for a tertiary networking learner. Use related terms such as firewall, router or backup."
+},
+{
+"code": "M",
+"where": "body",
+"what": "The body describes the server but never names it as a proxy; the key term appears only in the fact. Name it in the body."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L8-0917-003:music_therapy_research",
+"sha": "1b52e49f37fe9fb7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L8-0511-005:antimicrobial_peptides_and_membranes",
+"sha": "db2b0ff128479e2c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L8-0533-014:decoherence_and_measurement",
+"sha": "ba8357123b002cc7",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 1, why wrong",
+"what": "Says dissipation can occur without loss of interference. This is doubtful for quantum systems, where energy relaxation normally also destroys coherence (T2 is at most 2 T1). The safe distinction is the reverse: decoherence can occur without energy loss."
+},
+{
+"code": "M",
+"where": "picture",
+"what": "The flow Superposition, Environment, One outcome suggests that decoherence produces a single outcome, which the common mistake says it does not explain. End with 'Interference lost' or 'Mixed state'."
+}
+]
+},
+{
+"n": 12,
+"ref": "api_round2:L3-0311-004:south_africa_economic_role",
+"sha": "1ae4ff618c26a937",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "'south africa' and 'africa' are proper names and need capitals: 'South Africa', 'Africa'."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L4-0721-003:main_kinds_of_alcoholic_drink",
+"sha": "3c021ddb7a132a05",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L5-0541-003:expanding_a_repeated_small_growth",
+"sha": "41d1f3b5661c9ec2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0511-048:how_new_species_form",
+"sha": "ddc12e6d79a682ff",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "api_round1:L1-0213-006:art_that_challenges_stereotypes",
+"sha": "fc8ad7a614bf0f5d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L6-0411-015:ideas_behind_adjusting_entries",
+"sha": "51edb87152f4a4e8",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternatives 'periodicity assumption' and 'time period assumption'",
+"what": "The sentence already has 'assumption' after the blank, so these alternatives give 'is the periodicity assumption assumption'. Remove these two alternatives, or remove the word after the blank."
+}
+]
+},
+{
+"n": 18,
+"ref": "cloud:L6-0613-023:linear_time_invariant_systems",
+"sha": "d0e45de8aa8f5380",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L4-0811-010:checking_quality_of_animal_feed",
+"sha": "2cf47fad1cc05587",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "api_round2:L3-0613-001:javascript_in_the_browser",
+"sha": "45328638a322ac3b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary",
+"what": "The headwords 'html' and 'css' are in lower case while the rest of the lesson has HTML and CSS. Use capitals."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L7-0731-015:lessons_from_hurricane_katrina",
+"sha": "73cf3cc992904932",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Lighthouses, aqueducts and canal boats are implausible at master's level. Use options such as pumping stations, upstream dams or the drinking-water system, checked so that none is also correct."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L6-0533-069:the_four_fundamental_forces",
+"sha": "a1dc1f612107622e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L5-0541-020:a_machine_that_loses_value_evenly",
+"sha": "f677f6283170612b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L6-0533-084:why_temperature_makes_sense",
+"sha": "5917f4851c204ad0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L5-0413-011:supplying_people_far_from_base",
+"sha": "3831ad15e1fcacb1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0531-051:making_aldehydes_and_ketones",
+"sha": "020b5a3f194b50a5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "api_round2:L3-0411-001:financial_statements_sole_trader",
+"sha": "98c8bcbaebb7ee8c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture items",
+"what": "The caption is 'the main statements of a sole trader', but 'Capital' is not a statement; it is part of the balance sheet. 'Income stmt' is also an unclear abbreviation."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L8-0913-004:two_stage_model_preeclampsia",
+"sha": "5bfb7190747639ac",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L8-1022-015:haddon_matrix_road_safety",
+"sha": "7ca3b14558a7dbb0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L4-0722-014:fibres_that_strengthen_plastics",
+"sha": "0edd35e75f764bdd",
+"verdict": "pass",
+"issues": []
+}
+]
+}

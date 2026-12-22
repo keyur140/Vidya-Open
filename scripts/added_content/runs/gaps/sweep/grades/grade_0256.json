@@ -1,0 +1,287 @@
+{
+"batch": 256,
+"reader": "R84",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:23Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round1:L1-0221-004:stories_beliefs_world_religions",
+"sha": "c3e42f4289857378",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "api_round1:L2-0531-007:telling_materials_apart",
+"sha": "accdef81430116d4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L8-0512-038:retroviruses_and_oncogenes",
+"sha": "72bfd2ae8d4c12fb",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L6-0531-026:which_alkene_forms_in_an_elimination",
+"sha": "081f73a1f197e67e",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'Hofmann product'",
+"what": "The word 'product' already follows the blank, so this alternative gives 'is called the Hofmann product product', which is not a well-formed sentence. Drop the alternative, or move 'product' into the blank."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L6-0222-023:three_ideas_that_shaped_europe",
+"sha": "9893e23ba3ce663d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L6-0314-036:how_societies_differ_in_making_a_living",
+"sha": "f73c40f71c876e68",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L8-0111-014:researching_social_media",
+"sha": "93eb92f521a4d48b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Handwriting, cost and chemical analysis are implausible for a question about links between people, above all at doctoral level. Better: content analysis, cluster analysis, discourse analysis."
+},
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "The body and the four-person density example are light for doctoral level; centrality, missing-tie bias or tie definition would raise it."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L8-0314-039:privacy_paradox_and_privacy_by_design",
+"sha": "0681e186d555cb8f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L6-0311-002:joining_short_run_and_long_run_views",
+"sha": "1e440f52b62ab04f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "api_round1:L1-0213-003:pictures_that_share_a_message",
+"sha": "298d3ed37f79b00a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L8-0311-017:family_farming_and_rural_policy",
+"sha": "e2d71a81fc298d4c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L3-0716-009:diesel_engines_that_drive_ships",
+"sha": "03025d174dd2ab92",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L8-0912-076:scaphoid_distal_radius_fractures",
+"sha": "74f0db1c373184ad",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L6-0223-006:the_ethics_of_food",
+"sha": "49dd9b140e195597",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L4-0811-005:limits_for_harmful_feed_substances",
+"sha": "057331e3b8a700ee",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Insulin, caffeine and lactose are not poisons in feed and are easy to rule out. Better: other mould or plant poisons, such as ergot alkaloids, or a heavy metal."
+},
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'heavy metal'",
+"what": "'A group of toxic elements called heavy metal' does not read correctly; the plural is needed."
+}
+]
+},
+{
+"n": 16,
+"ref": "cloud:L8-0521-008:cockroaches_as_mechanical_vectors",
+"sha": "d2e87beef1cf6908",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "The definition limits a mechanical vector to carrying pathogens on the body surface. Cockroaches also pass them on unchanged through the gut and droppings, so 'on or in its body' would be more accurate."
+}
+]
+},
+{
+"n": 17,
+"ref": "api_round1:L2-0542-001:single_events_probability_scale",
+"sha": "e2be9fba1571585b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "deeper note",
+"what": "'The probabilities of all outcomes of one event always add up to 1' conflicts with the glossary, where an event is a result or set of results. It should say all outcomes of one experiment or trial."
+}
+]
+},
+{
+"n": 18,
+"ref": "cloud:L7-0314-001:ethnography_seeing_from_the_inside",
+"sha": "51ad196db3f32453",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "api_round2:L3-0231-005:precise_coherent_expression",
+"sha": "e18103f935897a1f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L4-1022-005:storing_and_handling_medicines_safely",
+"sha": "1913a13b2380590a",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "An expiry date, a prescription and an allergy are not kinds of mistake, so the answer can be guessed. Better: a side effect, an overdose, an administration error."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L7-0716-005:control_when_measurements_are_uncertain",
+"sha": "ff44c7aa8af5feda",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "api_round2:L3-0421-001:environmental_law_basics",
+"sha": "813a00c71cbf3293",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L3-0732-029:a_tidy_site_is_a_safer_site",
+"sha": "50b82017e7774691",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L5-0511-007:genetics_in_health_care",
+"sha": "3bd96f4eb736a498",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "The text speaks of an 'inherited condition' and then lists a missing or extra chromosome as its cause, and the glossary defines inherited as passed on through genes. Most cases of an extra or missing chromosome, including most Down syndrome, are not inherited but arise anew. 'Genetic condition' would be right."
+}
+]
+},
+{
+"n": 25,
+"ref": "api_round2:L3-0533-010:wave_speed_and_the_wave_equation",
+"sha": "bd884055869b150d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "A water wave with frequency 50 Hz, wavelength 2 m and speed 100 m/s is not realistic: surface waves of 2 m length travel at roughly 2 m/s. Use a wave on a tight string, or realistic values."
+},
+{
+"code": "M",
+"where": "fact 2",
+"what": "In physics 'the wave equation' normally means the differential equation. At school level v = fλ is often given this name, but 'wave speed equation' would avoid confusion."
+}
+]
+},
+{
+"n": 26,
+"ref": "api_round1:L1-0312-006:when_people_meet",
+"sha": "a1684fbc42dbb9be",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L8-0421-007:law_of_political_parties",
+"sha": "93687e8ca4063bb8",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "I doubt that 'most constitutions' state the free mandate expressly; it is common in Europe, but elsewhere it may be only a convention or be limited. 'Many constitutions' would be safer."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L5-0542-002:from_probability_to_odds",
+"sha": "ca575ceb1888ca92",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L8-0412-002:garch_and_volatility_modelling",
+"sha": "7b6b92a61d862af1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "api_round1:L3-0214-004:presenting_craft_products",
+"sha": "0e1d8c28b8b73022",
+"verdict": "pass",
+"issues": []
+}
+]
+}

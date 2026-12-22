@@ -1,0 +1,305 @@
+{
+"batch": 279,
+"reader": "R99",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:24Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round1:L3-0215-002:classical_ballet_basics",
+"sha": "29f362119e6c2ed5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0511-002:algae_from_single_cells_to_seaweeds",
+"sha": "1423f42810ed9ae9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L3-0811-021:protecting_soil_from_being_squashed",
+"sha": "0c9729226baea6c3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L6-0613-007:storing_energy_in_fields",
+"sha": "fbb3bb64235520fa",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L8-0312-016:governing_outer_space",
+"sha": "7df4d3408f93d68a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L4-0811-001:space_and_housing_for_meat_chickens",
+"sha": "3b3468b151749d29",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L8-0512-006:pentraxins_crp_ptx3",
+"sha": "3ec1fdde1e9e0b59",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0531-012:organoboron_and_organosilicon",
+"sha": "0af9da3e6a24dccb",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'hydroboration'",
+"what": "'Hydroboration converts an alkene into an alcohol' is false: hydroboration alone gives an organoborane, and the separate oxidation step gives the alcohol, as the lesson's own body and picture say. Accept only 'hydroboration–oxidation'."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L8-0533-004:spin_precession_and_neutron_physics",
+"sha": "3f987afb0fec23ad",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L5-0613-011:checking_text_from_scanned_pages",
+"sha": "d513a8ff9a5763ee",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L5-0522-001:keeping_harmful_organisms_out",
+"sha": "9dd3aba1647bffd6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L5-0911-001:types_of_teeth_and_their_places",
+"sha": "4b8a702b56314685",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'incisor'",
+"what": "'The flat, sharp-edged front teeth that cut food are called incisor' does not agree in number. Only 'incisors' fits."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L8-0314-023:antisemitism_and_the_german_far_right",
+"sha": "addb56de9bfae4f8",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Persecution ended in the Holocaust' can be misread as persecution coming to an end. 'Persecution led to' or 'culminated in the Holocaust' is clear."
+},
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'November Pogrom'",
+"what": "'... are known as November Pogrom' lacks the article; the alternative should be 'the November Pogrom'."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L7-0413-002:comparing_returns_with_their_risk",
+"sha": "6648f886a5923f96",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0541-010:limits_from_tables_and_graphs",
+"sha": "9040f01ff13cd665",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L8-0511-020:smallholder_and_indigenous_chickens",
+"sha": "c323e99cfc59f927",
+"verdict": "serious",
+"issues": [
+{
+"code": "S5",
+"where": "whole lesson",
+"what": "The lesson is not doctoral. It gives general advice on village poultry (vaccinate, shelter, clean water), a one-step percentage, quiz options such as rabies and mastitis, and an activity to sketch a hen house. It names no research question, method, evidence or debate. It fits vocational or upper secondary level; a doctoral version would need, for example, population genetics of local breeds or trial evidence on Newcastle disease control."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L8-0722-010:hematite_photoanodes",
+"sha": "2b3f764aa9680501",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L4-0416-010:how_online_gambling_works",
+"sha": "0138d23d90ced2d1",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'The result of an online casino game is produced by software, so the player cannot see a real wheel or real cards' is too general: live-dealer games stream a real wheel or real cards by video. Say 'most online casino games'."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L3-0732-002:the_frames_inside_a_cabinet",
+"sha": "b26f1ecba23abc97",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Shelf, worktop and handle are not frame pieces, so the answer needs little knowledge. 'A rail', the piece taught in fact 2, would be a real test."
+}
+]
+},
+{
+"n": 20,
+"ref": "cloud:L8-0414-003:segmentation_targeting_positioning",
+"sha": "f729dad9d9141a60",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "common mistake, fix, against the deeper note",
+"what": "The fix states as fact that 'most firms do better by choosing segments', but the deeper note says that it is still debated whether brands grow by targeting segments or by reaching as many buyers as possible. The fix should be worded as one view."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L7-0613-003:speed_and_power_in_digital_chips",
+"sha": "d87fc75f9a3fb0fa",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L8-0714-030:ultra_wideband_impulse_radio",
+"sha": "ef8531f2ad301b4d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L5-0612-015:types_of_wire_mesh_and_how_they_differ",
+"sha": "8d1ce27fb2b52a37",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, first sentence",
+"what": "'Wire mesh is a metal sheet with regular openings' conflicts with the rest of the body, which sets mesh made of wires apart from products made from solid sheet. Say 'a material made of metal wires with regular openings between them'."
+},
+{
+"code": "M",
+"where": "quiz, wrong option 1",
+"what": "'The handle' has nothing to do with mesh and is implausible; 'the pitch' or 'the wire diameter' would test the term."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L6-0533-060:why_galaxies_have_spiral_arms",
+"sha": "c28332958a337163",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L3-0716-011:pushing_with_liquid_and_air",
+"sha": "9a449ea86c924020",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0533-046:plane_waves_of_light",
+"sha": "f8e86ec0caf8567f",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'wavefront'",
+"what": "'Surfaces that join all points of a wave with the same phase are called wavefront' does not agree in number. Only 'wavefronts' fits."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L4-0721-021:machines_in_a_starch_plant",
+"sha": "4391d08cb90bc6a1",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Colour, taste and price are implausible as causes of separation in a centrifuge, so the question tests nothing at this level."
+},
+{
+"code": "M",
+"where": "summary",
+"what": "The summary lists drying as a step, but the body, picture and facts never mention it. Add a sentence on dewatering and drying to the body."
+}
+]
+},
+{
+"n": 28,
+"ref": "api_round2:L3-0411-007:diversification_and_inflation",
+"sha": "760f74827e26e591",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L8-0731-006:land_use_regulation_effects",
+"sha": "3839c3f94f184648",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'discretionary system'",
+"what": "'A system in which planning permission is decided case by case ... is called discretionary system' is not well formed (the article is missing). Keep 'discretionary planning', or reword to 'is called a [[discretionary]] system'."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L6-0531-032:conjugation_and_ultraviolet_absorption",
+"sha": "0cd2d4cf95771ba8",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Ethene, cellulose and glucose are not pigments at all, so the question answers itself at bachelor's level. Other pigments, such as chlorophyll, indigo or an anthocyanin, would be plausible."
+}
+]
+}
+]
+}
