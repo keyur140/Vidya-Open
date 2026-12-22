@@ -1823,7 +1823,7 @@ lessons had passed a stricter check that looks at every accepted answer and at w
 Where a blank accepts a word that another lesson of the subject teaches, that extra answer is removed. Where two lessons teach the same
 thing under two names, or share a sentence word for word, one of them is rewritten by hand.
 
-**Addendum 8 (2026-12-22, 16:37 London; result of the rule of addendum 7 and of the hand fixes).**
+**Addendum 8 (2026-12-22, 16:36 London; result of the rule of addendum 7 and of the hand fixes).**
 *Hand fixes made before the rule was applied (19 lessons, each stored with its reason in `runs/gaps/gap_fixes.jsonl`):* six lessons
 named a game-making product in one body sentence and now use a general sentence; a comma example was wrong ("3 May, 2020"); a quiz
 answer was not the key term of its fact; a body never used its key term "tonne"; a fact gave its key term away ("scans"); the Tokyo
@@ -1850,3 +1850,32 @@ The stricter check is done. The tool took 444 extra accepted answers out of blan
 small faults by hand, for example six product names and one wrong date detail. The full check over all 17,715 lessons now finds
 nothing in any of its eleven counts. Next come the blind audits, where separate readers judge the lessons without knowing how they
 were made.
+
+**Addendum 9 (2026-12-22, 16:39 London; design of the blind reading, fixed before any grade exists).**
+*What.* Each of the 17,715 gap lessons is read once by a separate reader, as the first 613 added lessons were (18 Dec). The reader
+is an agent (claude-opus-5-6) started with one brief (`/home/user/work/gapnotes/sweep_brief.md`, scratch) and sees only the lesson,
+the name of its field and its level: not who wrote it, not its source, not that it was fixed, not its reference.
+*Order.* All lesson references sorted, then shuffled with seed 7950, in batches of 30: 591 batches (the last holds 15).
+`scripts/added_content/gap_sweep.py make` wrote `runs/gaps/sweep/order.json` at 16:38 UTC with a hash of each lesson's text, so a
+later change of a lesson can be told from the text that was graded.
+*Rubric.* `runs/gaps/sweep/rubric.md`. S1 to S5 and the minor class are those of the 18 Dec sweep. New: S6 (a religion, a people, a
+culture, a political position or a contested question treated in a one-sided or disrespectful way, or an opinion stated as fact) and
+two minor examples (a title that does not match what the lesson teaches; a named commercial product where a general word would do).
+S6 stands in for the separate reading of sensitive lessons that the writers' notes had asked for.
+*Rules.* The tool stores a batch's grades once and refuses a second set. Verdicts are kept as given; nobody grades again after
+seeing them. Every lesson with a serious or minor verdict then goes to a fixer with the reader's words. Where a fixer finds that
+following the reader would make the lesson false, the lesson's true statement stays, the fixer records why, and these cases are
+counted and reported; the reader's verdict stays in the record either way. After the fixes a sample audit with a fresh seed (795 or
+later) is run; its design is fixed in an addendum before it is drawn. It passes with 0 serious lessons; if it fails, everything
+found is fixed and a new sample with a new seed is drawn.
+*Limits, known now.* The readers are the same model as the writers of the 14,751 cloud lessons. They read without looking anything
+up, so this is a reading by a second reader and not a check against sources (the three-source check of facts is a separate step).
+Each lesson is read once. A reader grades several batches of 30 in one sitting.
+*Choice.* The user was asked at 16:36 UTC on a card: read every lesson once (recommended), samples only, or risky subjects in full
+and samples for the rest. Work starts on the full reading; if the user picks another option the reading stops there and the grades
+given so far are kept and reported.
+
+### In plain words (addendum 9)
+Until now only programs have checked the 17,715 new lessons. Now a separate reader, who is told nothing about how a lesson was made,
+reads each one and marks it pass, minor or serious by a list of rules that was fixed before the reading began. Everything the
+readers find is then corrected, and afterwards fresh random samples are audited until one has no serious fault.
