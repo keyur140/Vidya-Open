@@ -1,0 +1,311 @@
+{
+"batch": 127,
+"reader": "R56",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:16Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0531-007:electron_paramagnetic_resonance",
+"sha": "56bb229fe5ed2f04",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Testing a paper clip and foil with a fridge magnet shows ferromagnetism, not the paramagnetism of unpaired electrons, and is far below doctoral level. A task on reading a real three-line nitroxide spectrum or calculating a g-value would fit."
+}
+]
+},
+{
+"n": 2,
+"ref": "cloud:L6-0531-059:organic_logic_of_metabolism",
+"sha": "fa9618a770a6d573",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L5-0914-006:machines_in_the_medical_lab",
+"sha": "a492462d0b759175",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L6-0912-017:the_path_of_air_airways_and_lungs",
+"sha": "4b4b857033b973cd",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'cilium'",
+"what": "'The tiny hair-like structures ... are called cilium' is not well formed, because the subject is plural and 'cilium' is singular. Remove the alternative 'cilium'."
+}
+]
+},
+{
+"n": 5,
+"ref": "api_round1:L3-0213-002:art_from_cultural_encounters",
+"sha": "64082b0e200c4963",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L5-0612-002:key_pairs_and_digital_certificates",
+"sha": "38f95200905c2ef5",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'private'",
+"what": "With this alternative the sentence ends '... the one that the owner must keep secret is the private', which is not a well-formed sentence. Remove 'private' or put the word 'key' after the blank."
+}
+]
+},
+{
+"n": 7,
+"ref": "cloud:L4-0841-001:animals_that_help_in_therapy",
+"sha": "dc1edbc6daf4d38f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "api_round2:L3-0541-013:proving_theorems_with_similar_triangles",
+"sha": "8a13a2d2beb316d6",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "easy version",
+"what": "'Same-shape triangles have sides that grow by the same amount' is false and states the very error that the common-mistake section corrects: the sides are multiplied by the same factor, not increased by the same amount. Say 'sides that are all multiplied by the same number'."
+}
+]
+},
+{
+"n": 9,
+"ref": "api_round1:L2-0541-006:four_quadrant_coordinate_grids",
+"sha": "a96fe7ea8d3f1a0d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "common mistake",
+"what": "Moving up or down first is not an error: the same point is reached in either order. The real mistake is swapping the two numbers, that is using the first number for up/down. Reword the mistake and the fix."
+}
+]
+},
+{
+"n": 10,
+"ref": "cloud:L8-0912-070:newborn_brain_injury_cooling",
+"sha": "f8bfeccc2f025869",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "easy version",
+"what": "'Gentle cooling soon after birth can reduce the harm' does not say that this is a controlled hospital treatment. A simple-language reader could think of cooling a baby at home. Add 'by a specialist team in hospital'."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L6-0411-014:setting_a_standard_cost",
+"sha": "524c32ce1f080f33",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L8-0541-003:lie_algebras_and_enveloping",
+"sha": "1ecdf3a955d3fc37",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1 and quiz",
+"what": "The Killing form criterion (Cartan's criterion) is for finite-dimensional Lie algebras; at doctoral level 'finite-dimensional' should be stated."
+},
+{
+"code": "M",
+"where": "picture caption",
+"what": "'lie algebra' should be 'Lie algebra', as it is a person's name."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L7-0716-001:viscous_flow_close_to_a_surface",
+"sha": "f9a04ab42a9e88dc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L5-0542-001:why_words_need_exact_meanings",
+"sha": "a932f86c0f3adf25",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "api_round1:L1-0222-001:putting_important_events_in_order",
+"sha": "1e2de347c7708fc1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0412-006:what_share_history_shows",
+"sha": "63cbe849df57ecf4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "api_round2:L3-0531-007:amines_nitriles_and_diazonium_salts",
+"sha": "fe89675bd96813da",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "api_round1:L1-0221-001:beliefs_and_values_lead_to_actions",
+"sha": "f48afdc3c48250e6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L3-0821-001:estimating_the_volume_of_a_log",
+"sha": "5c97a6b172edae8b",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternatives 'callipers' and 'calipers'",
+"what": "'A measuring tool ... is called a callipers' (or 'a calipers') is not well formed, because the plural form does not follow 'a'. Remove the plural alternatives or drop the article before the blank."
+}
+]
+},
+{
+"n": 20,
+"ref": "api_round1:L1-0031-001:looking_at_art_and_reflecting",
+"sha": "2ac9743fe40ae23e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L6-0313-004:what_babies_and_toddlers_remember",
+"sha": "90d0d6414df20576",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0412-005:how_prices_absorb_news",
+"sha": "e688e93c9a359aaa",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'weak form'",
+"what": "The word 'form' already follows the blank, so this alternative gives 'is called the weak form form'. Remove the alternative or drop 'form' after the blank."
+}
+]
+},
+{
+"n": 23,
+"ref": "api_round1:L2-0613-006:choosing_materials_sustainably",
+"sha": "4ebcc716a47601fd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L8-0722-014:copper_alloys_and_dezincification",
+"sha": "720bcc2f41a3ee53",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example and activity",
+"what": "Subtracting 63 from 100 and sorting taps and keys by colour are far below doctoral level. Use for example a zinc equivalent, a dezincification depth or a choice of alloy for a given water."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L4-0715-008:parts_of_a_filing_machine",
+"sha": "704acb611c06409c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0531-009:enzyme_control_of_radical_addition",
+"sha": "1d4b08d6a6a9e71b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L3-0713-017:the_small_computer_in_a_robot",
+"sha": "91cac1e8da050077",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The question asks which single chip holds a processor and memory, but a loudspeaker, a light switch and a power cable are not chips, so the answer is given away. Use for example a memory chip, a motor driver chip or a sensor chip."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L8-0532-005:palaeoclimate_from_sediment_cores",
+"sha": "0eb364768eb1e26f",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'ice sheet'",
+"what": "'indicates colder water and larger ice sheet' is not well formed, because the singular count noun has no article. Remove 'ice sheet'."
+},
+{
+"code": "M",
+"where": "worked example",
+"what": "Conventional radiocarbon ages in 'radiocarbon years' are by agreement calculated with the Libby half-life of 5568 years, not 5730; 25% left gives about 11 140 radiocarbon years. Either use the Libby value or call the result a simple decay age."
+},
+{
+"code": "M",
+"where": "glossary",
+"what": "'holocene' should be written 'Holocene', as in the body."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L8-0413-023:workplace_bullying_and_incivility",
+"sha": "ec0a37afce98e642",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body and glossary, 'mobbing'",
+"what": "The body uses mobbing as another name for workplace bullying in general, but the glossary limits it to bullying of one person by a group. Make the two agree, for example by saying that some authors use the terms as synonyms."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L6-0314-010:water_energy_and_food_as_one_system",
+"sha": "3c0f225ab5c31623",
+"verdict": "pass",
+"issues": []
+}
+]
+}

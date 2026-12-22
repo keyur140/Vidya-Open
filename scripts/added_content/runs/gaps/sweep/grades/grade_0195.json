@@ -1,0 +1,300 @@
+{
+"batch": 195,
+"reader": "R66",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:20Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0313-016:hedonic_and_eudaimonic_well_being",
+"sha": "3300097f2d67b51b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "api_round2:L3-0416-004:culture_and_customer_communication",
+"sha": "e7e6e5bb91bc96a0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L5-0314-001:ideas_behind_steiner_schools",
+"sha": "d84a2a7420c8cb17",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2 answer and picture caption",
+"what": "Proper names lack capitals: the answer 'stuttgart' should be 'Stuttgart', and the caption 'in steiner's view' should be 'in Steiner's view'."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L5-0541-016:sensor_voltage_back_to_temperature",
+"sha": "79f620cd972c0441",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2 and quiz",
+"what": "The quiz tests the word 'decryption', which the body does not teach and which is off the lesson's topic (inverting a sensor's rule). Ask for the inverse function or an inverse calculation instead."
+},
+{
+"code": "M",
+"where": "fact 1, accepted alternatives",
+"what": "'is called an self-inverse function' and 'called an self-inverse' do not read correctly after 'an'. Reword the sentence so that all alternatives fit."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0531-011:pentacyclic_triterpenoids",
+"sha": "306136f9d538a55a",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "Oleanolic and ursolic acid are said to differ in 'the positions of two methyl groups'. Only one methyl group is placed differently: both are on C-20 in oleanolic acid, while ursolic acid has one on C-19 and one on C-20. Say 'the position of one methyl group' (also in the common mistake)."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:L4-0214-003:how_diamonds_are_graded",
+"sha": "72e58f4be6a25816",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L3-0713-020:sharing_out_power_inside_a_home",
+"sha": "57fdfa94321ad689",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "api_round1:L1-0215-005:playing_alone_and_together",
+"sha": "ae9ba7d63eea8176",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L8-0714-012:hdl_design_of_serial_interfaces",
+"sha": "e58e6b67781114ce",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, worked example and facts, level",
+"what": "Naming a UART or I2C and dividing a baud rate by 10 are introductory bachelor's material. Only the metastability remarks approach doctoral level; a synchroniser failure-time calculation or a formal property would fit better."
+}
+]
+},
+{
+"n": 10,
+"ref": "cloud:L4-1013-003:building_flavour_in_stocks_and_soups",
+"sha": "f99dc4609a91f0a0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L6-0232-017:spanish_culture_after_the_dictatorship",
+"sha": "e1f4697202bc7160",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'la Movida'",
+"what": "The sentence already has 'la' before the blank, so this alternative gives 'called la la Movida'. Move 'la' into the blank or drop the alternative."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L5-0421-020:legal_rules_for_moving_waste",
+"sha": "85c477466c8e7432",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L6-0531-020:corrosion_as_an_electrochemical_cell",
+"sha": "1a8a03bd2925ebe6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L3-0713-005:sending_messages_as_bits",
+"sha": "e6920c421ba7a220",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'fibre-optic cable'",
+"what": "A single strand is a fibre; a cable contains one or more fibres with a protective cover. The alternative also reads 'called an fibre-optic cable'. Drop it."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L6-0314-008:how_societies_define_drugs",
+"sha": "cd2e6e51bbc77bf8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0413-007:building_a_brand_from_nothing",
+"sha": "edc387557380c7a1",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Invoice and warranty are implausible answers for a memorable advertising phrase at bachelor's level. Use e.g. brand name, mission statement or value proposition."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L6-0222-011:what_makes_an_early_civilisation",
+"sha": "61b23009cda81798",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L6-0223-007:what_makes_a_belief_justified",
+"sha": "166ea642902c3129",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "api_round2:L3-0411-003:preparing_partnership_accounts",
+"sha": "add0d24e2be7404f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1 and quiz",
+"what": "The fact gives its own answer away: 'Interest paid to partners on the capital ... is called interest on capital'. Blank a different idea, e.g. that these amounts are shown in the appropriation account."
+},
+{
+"code": "M",
+"where": "picture",
+"what": "'Appropriation account' appears in the caption but is never explained in the lesson."
+}
+]
+},
+{
+"n": 20,
+"ref": "cloud:L3-0923-004:nurturing_children",
+"sha": "83b9b50581f7905d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L6-0314-016:how_groups_live_together_or_apart",
+"sha": "fda1114daaedb782",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0223-003:questioning_the_faith_in_reason",
+"sha": "a81245112cae4623",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Geometry and theology are not plausible as a method of tracing the history of ideas at bachelor's level. Use e.g. phenomenology, dialectic or hermeneutics."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L6-0312-017:political_culture_and_identity",
+"sha": "3c1ac1f272f37b40",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Public spending, election law and party membership are obviously not shared attitudes. Use nearer terms such as political ideology, public opinion or political socialisation."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L6-0541-023:adding_points_on_an_elliptic_curve",
+"sha": "855eba7d2f257194",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0511-031:lichen_forms_and_spread",
+"sha": "b65f5ef47fbbde9e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'soredium'",
+"what": "The sentence is plural ('particles ... are called'), so the singular 'soredium' does not fit. Drop it or reword."
+}
+]
+},
+{
+"n": 26,
+"ref": "api_round2:L3-0511-002:meiosis_genetic_code",
+"sha": "9ef5ff6c1e70f54f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L3-1014-008:caring_for_horse_riding_tracks",
+"sha": "c692b81f487a1202",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "api_round1:L1-0541-005:spending_and_saving_money",
+"sha": "f1ba39a02e7d5bab",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L3-0811-023:finding_your_way_with_map_and_compass",
+"sha": "0b3c899c4b4d4357",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L7-0722-001:making_and_shaping_metals_with_current",
+"sha": "fdf2c34d169c5bd6",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1 and quiz, level",
+"what": "That reduction happens at the cathode is upper-secondary or first-year knowledge, and 'the voltmeter' and 'the salt bridge' are not electrodes at all. For a master's lesson test overpotential, limiting current density or current efficiency."
+}
+]
+}
+]
+}

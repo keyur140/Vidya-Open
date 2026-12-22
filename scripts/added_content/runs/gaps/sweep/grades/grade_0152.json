@@ -1,0 +1,309 @@
+{
+"batch": 152,
+"reader": "R47",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:17Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0314-034:borders_and_censuses_as_state_tools",
+"sha": "444bfaeb8a4f0145",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'de facto'",
+"what": "The blank follows 'is called the', so the alternative gives 'is called the de facto', which is not a complete sentence. Remove it or put 'population' outside the blank. The main answer is fine."
+}
+]
+},
+{
+"n": 2,
+"ref": "cloud:L8-0531-013:phase_equilibria_supercritical_fluids",
+"sha": "adac4f4eba8265cf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L7-0532-001:how_sulfur_moves_through_the_sea",
+"sha": "a3f155f3688e2a60",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L5-0421-009:how_ships_avoid_hitting_each_other",
+"sha": "40d914447618fb38",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L8-0913-002:writing_research_protocols",
+"sha": "3f58e145821b864d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "api_round1:L3-0215-004:making_music_together",
+"sha": "45ef60b41bc76317",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "facts and quiz (level)",
+"what": "Knowing that piano means soft and forte means loud is primary or lower-secondary content. For upper secondary use terms such as mezzo-piano, rubato, articulation or cueing."
+}
+]
+},
+{
+"n": 7,
+"ref": "cloud:L6-0613-022:designing_hardware_that_keeps_secrets",
+"sha": "a59f4d34b1f40a92",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'side-channel'",
+"what": "It gives 'An attack that learns secrets ... is a side-channel', which is not true: the side channel is the physical path (timing, power use), not the attack. Remove it or put 'attack' outside the blank. The main answer is fine."
+},
+{
+"code": "M",
+"where": "quiz, wrong options 2 and 3",
+"what": "'Flooding attack' and 'message fraud' are not the usual terms; use 'denial-of-service attack' and 'phishing'."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L6-0222-035:byzantium_and_persia",
+"sha": "6d1eeb2136641127",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L3-1041-005:main_systems_of_a_rail_vehicle",
+"sha": "f0392a3e29c73a7a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L7-0413-005:turning_concepts_into_sound_measures",
+"sha": "a800a74410d9116d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L6-0533-022:working_back_from_acceleration_to_positi",
+"sha": "4d1155ea78e5bab7",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'primitive'",
+"what": "The blank follows 'is called an', so the alternative gives 'is called an primitive', which is not well formed (it needs 'a'). Reword so that no article stands before the blank. The main answer is fine."
+},
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'indefinite integral'",
+"what": "The indefinite integral of 3t² is the whole family t³ + C, as fact 1 itself implies; t³ alone is one antiderivative. Remove this alternative."
+},
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'The speed of light', 'coefficient of friction' and 'order of magnitude' are implausible at bachelor's level; use e.g. limit of integration, integrand, initial velocity."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L8-0912-082:teratogenic_risk_medicines_pregnancy",
+"sha": "4ae56cef8b48dc13",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Trials that expose pregnant women on purpose are not ethical' is too broad: trials of medicines in pregnancy are done and can be ethical when the expected benefit justifies the risk. What is not acceptable is exposing women only to test whether a medicine causes birth defects. Say this."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:S6-0411-001:accounting_with_information_systems",
+"sha": "b1bf9c831d52e378",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L8-0532-009:dinosaur_palaeontology_methods",
+"sha": "362a98cd0eaedb89",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "body, paragraph 1",
+"what": "'Most non-bird dinosaurs disappeared at the end of the Cretaceous' is wrong for this level. All non-bird dinosaurs still living then died out, so 'most' wrongly suggests that some survived; and most known non-bird species had already died out earlier in the Mesozoic. Say 'The last non-bird dinosaurs died out at the end of the Cretaceous'."
+},
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'theropod'",
+"what": "'Members of the dinosaur group theropod' reads badly; the group is Theropoda or the theropods."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L8-0511-038:precision_agriculture_machine_learning",
+"sha": "c807d13f86d5d8af",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0542-004:parts_of_a_time_series",
+"sha": "51b639185b15ac67",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'additive'",
+"what": "The blank follows 'is called an', so the alternative gives 'A time series model ... is called an additive', which is not a correct sentence. Put 'model' outside the blank or remove it. The main answer is fine."
+}
+]
+},
+{
+"n": 17,
+"ref": "api_round1:L1-0312-002:landscapes_of_norway",
+"sha": "05126119b5d4bbda",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L4-1041-002:transport_pulled_by_a_cable",
+"sha": "4fd1bc088cace093",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternatives 'aerial tramway', 'aerial ropeway', 'aerial lift'",
+"what": "The blank follows 'is called a', so these give 'a aerial tramway' and so on, which are not well formed (they need 'an'). Reword so that no article stands before the blank. The other answers are fine."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L8-0531-001:relaxation_and_solid_state_nmr",
+"sha": "c26ff783cdab2df5",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'Carbon-13 has a low natural abundance, so its spectra are usually recorded with proton decoupling' gives a loose cause. Decoupling is used because coupling to protons splits the carbon signals; collapsing the splitting, with the nuclear Overhauser gain, raises the weak signal. Low abundance explains the weak signal and the lack of visible carbon-carbon coupling."
+}
+]
+},
+{
+"n": 20,
+"ref": "cloud:L4-0713-003:the_market_for_home_appliances",
+"sha": "e09070d485b09ea4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L5-0541-030:the_price_where_supply_meets_demand",
+"sha": "bf453ff2c9e5f874",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L3-1013-011:how_the_body_digests_a_meal",
+"sha": "24674b33656e8621",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0722-012:core_loss_in_soft_magnetic_steels",
+"sha": "dce82ad15954f96f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L6-0533-004:what_asteroids_are_made_of",
+"sha": "4eed0f0d257e29ee",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'trojan'",
+"what": "The sentence is plural ('Asteroids ... are called'), so the singular alternative gives 'are called trojan', which is not well formed. Remove it. The main answer is fine."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L8-0714-006:data_converter_design",
+"sha": "2f71c93ade250305",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0613-016:multi_agent_negotiation",
+"sha": "abca2a62cdf4aa0c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L8-0111-003:cloud_based_learning_environments",
+"sha": "28cdc8a2fd30f331",
+"verdict": "serious",
+"issues": [
+{
+"code": "S5",
+"where": "whole lesson",
+"what": "For a doctoral lesson this is mostly general knowledge: what cloud computing is, that files are on real computers, and a simple confounding example. It names no theory, study design, evidence or debate from educational research. Either lower the level or add e.g. media-comparison research, design-based studies and learning-analytics validity."
+},
+{
+"code": "M",
+"where": "quiz, all wrong options",
+"what": "'Weather forecasting', 'desktop printing' and 'manual filing' are absurd at this level; use e.g. grid computing, edge computing, local hosting."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0511-042:saving_species_on_site_and_off_site",
+"sha": "999994ff735d1a8a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L6-0541-005:calculus_along_a_curve_in_space",
+"sha": "c9f32f38edc65d42",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0232-002:how_comedy_works",
+"sha": "fb7a024b706ed9cb",
+"verdict": "pass",
+"issues": []
+}
+]
+}

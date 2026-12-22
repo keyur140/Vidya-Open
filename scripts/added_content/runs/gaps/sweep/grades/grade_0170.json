@@ -1,0 +1,305 @@
+{
+"batch": 170,
+"reader": "R65",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:19Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0541-009:symbolic_computation_methods",
+"sha": "9e8e18ece88de676",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Integration in finite terms is decidable for elementary functions' is stated without its condition: the Risch procedure depends on being able to decide whether constants/expressions are zero, which is not decidable in general. Add 'given a way to decide whether expressions are zero'."
+},
+{
+"code": "M",
+"where": "worked example and objective 1",
+"what": "The example computes a divergence by hand, a vector-calculus topic the lesson never teaches and which shows nothing about symbolic computation. An exact antiderivative, a Gröbner basis step or an expression-swell example would fit."
+}
+]
+},
+{
+"n": 2,
+"ref": "api_round1:L2-0311-012:power_influence_and_culture",
+"sha": "534f17b0d4ceecfe",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 3",
+"what": "'recycling' is an implausible distractor for a question about one country ruling another; something like 'trade' or 'migration' would test more."
+}
+]
+},
+{
+"n": 3,
+"ref": "cloud:L8-0732-008:vibration_based_health_monitoring",
+"sha": "86a701dc2a1efa3c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L8-0312-002:bangladesh_state_formation",
+"sha": "cc02dc09f6bebc0c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "facts and quiz (level)",
+"what": "The quiz asks only which country was once East Pakistan, which is general knowledge and well below doctoral level. A question on process tracing or on competing explanations would fit the level."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L6-0313-017:rewards_and_inner_interest",
+"sha": "207449816cb6e5f7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L8-0311-004:measuring_returns_to_schooling",
+"sha": "6e4cbd1762f05b10",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L8-0413-014:bounded_rationality_and_satisficing",
+"sha": "4aca06941eee570f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0511-006:the_blood_brain_barrier",
+"sha": "75274a77473ccd66",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L8-0731-003:world_city_network",
+"sha": "1b6b7a195254cd6a",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'global city'",
+"what": "With this alternative the sentence reads 'Cities that act as command centres ... are called global city', which is not well formed (singular after a plural subject). Remove it or replace it with a plural; the main answer is fine."
+}
+]
+},
+{
+"n": 10,
+"ref": "cloud:L6-0412-005:main_types_of_financial_instrument",
+"sha": "e2948c92fbb2da85",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "The definition says the instrument gives 'another party a duty or an ownership claim'. For a share, it is the holder (the party with the asset) who has the ownership claim; the other party, the issuer, has issued equity. Reword: 'gives one party a financial asset and creates a debt or an equity share for the other'."
+},
+{
+"code": "M",
+"where": "quiz, wrong option 3",
+"what": "'a wage slip' is not a financial contract at all and is an implausible distractor; 'a share' or 'a bond' would be better."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L8-0222-007:writing_global_history",
+"sha": "204a71927fa2a111",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz and fact 1 (level)",
+"what": "The quiz asks for the everyday word 'globalisation', which is far below doctoral level. A question on Eurocentrism, determinism or choice of scale would fit better."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L8-0313-021:transactional_analysis_ego_states",
+"sha": "ef88025ccd338c5e",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'ego state'",
+"what": "With this alternative the sentence reads 'the three ego state are named Parent, Adult and Child', which is not well formed. Remove the singular alternative; the main answer is fine."
+},
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "An exchange is said to go smoothly when the reply comes from the ego state addressed. A complementary transaction also requires the reply to be directed back to the ego state that sent the message; add this."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L4-0811-009:seeds_cuttings_and_grafts",
+"sha": "f8a20f498b582e63",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'Cuttings and grafts give plants with the same genes as the parent' is not exact for grafts: only the part that grows from the shoot (scion) has the parent's genes, while the rootstock keeps its own."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L8-0322-002:adoption_of_digital_health_apps",
+"sha": "4218aee1ac7292e4",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1 and body, paragraph 2",
+"what": "'UTAUT' is the main answer but is never written out or introduced; the body only says 'a unified acceptance model', which is not its usual name. Give 'Unified Theory of Acceptance and Use of Technology (UTAUT)' in the body and accept the full name."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:S6-0613-001:ways_to_build_a_dictionary",
+"sha": "9151a95ee0e7271f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L8-0732-004:lime_stabilisation_geosynthetics",
+"sha": "f6ffdd05397c66ce",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L6-0222-009:two_visions_for_the_new_united_states",
+"sha": "40f48af669d70be3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L8-0732-001:envelope_heat_loss_and_energy_retrofit",
+"sha": "bb03549cc784d6e9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L8-0413-022:triple_helix_innovation_model",
+"sha": "11c08da67a95ed11",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L8-0533-017:traceability_expanded_uncertainty",
+"sha": "1a19537e8cfed740",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L8-0531-019:fischer_indole_synthesis",
+"sha": "89d8a579584ed3eb",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "api_round1:L1-0541-018:algorithms_variables_and_loops",
+"sha": "7dd9939e8d0f6599",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0531-002:asymmetric_synthesis_strategies",
+"sha": "213c464e468ce56f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L5-0414-004:why_market_prices_move",
+"sha": "2a54e220ca1daecc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L8-0311-005:digital_access_and_development",
+"sha": "28bc45c9b6289bf4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0313-002:two_routes_to_changing_a_mind",
+"sha": "c92366c90e1aac25",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 2",
+"what": "'scenic route' is a joke option that no bachelor-level learner would choose; use a real term from the field, such as 'social proof'."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L8-0521-009:methane_hydrates",
+"sha": "1e673c316f10960f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L8-0111-028:meaningful_learning_in_biology_teaching",
+"sha": "d69b744d1ed3bb5f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson (level)",
+"what": "Rote versus meaningful learning and the definition of a concept map are introductory teacher-training content; only the deeper note (two independent scorers) approaches doctoral level. Add a research question on validity or scoring of concept maps."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L6-0542-011:planning_a_data_project_as_a_group",
+"sha": "a45717a446f9ad41",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0533-073:our_nearest_stars",
+"sha": "4f073e02f7709f3d",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'red dwarfs'",
+"what": "With this alternative the sentence reads 'The most common type of star in our galaxy is the small, cool red dwarfs', which is not well formed. Remove the plural alternative; the main answer is fine."
+}
+]
+}
+]
+}

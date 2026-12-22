@@ -1,0 +1,299 @@
+{
+"batch": 108,
+"reader": "R51",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:16Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L7-0313-003:how_machines_recognise_patterns_in_image",
+"sha": "a079705a51bd6626",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body and worked example",
+"what": "Slightly below master's level: the text is an introductory overview (images are numbers, test on new data) with no method, model or metric beyond accuracy. Naming e.g. convolutional networks, recall and class imbalance would fit level 7."
+}
+]
+},
+{
+"n": 2,
+"ref": "cloud:L8-1041-002:shared_mobility_dial_a_ride",
+"sha": "489f298c7635f034",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "api_round1:L2-0311-005:income_and_spending_budget",
+"sha": "cec7e0259b6a787d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L8-0714-010:temperature_dependent_resistance",
+"sha": "9ed263cb2035daaa",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "api_round2:L3-0411-004:internal_control",
+"sha": "3cfee52c248fe434",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L4-0716-010:forces_that_move_and_stop_a_vehicle",
+"sha": "898140170a5b344a",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'newtons'",
+"what": "'The SI unit of force is the newtons' is not a well-formed sentence. Remove the alternative 'newtons' or reword the sentence."
+}
+]
+},
+{
+"n": 7,
+"ref": "cloud:L8-0533-017:quantum_wells_and_dots",
+"sha": "b3e3864a51e03193",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0413-011:governance_of_global_value_chains",
+"sha": "0d735f0e6f9b902b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L7-0311-005:nonlinear_models_effects",
+"sha": "1479f8c1acf080b1",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'probit model'",
+"what": "The word 'model' already follows the blank, so the alternative gives 'is called the probit model model'. Remove the alternative or the trailing word 'model'."
+}
+]
+},
+{
+"n": 10,
+"ref": "api_round1:L1-0213-004:clothing_traditions_and_heritage",
+"sha": "e7cb71121d668269",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L4-0732-011:using_lacquer_and_primer_safely",
+"sha": "6ed5c80e75c76cfe",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L7-0211-001:systems_that_hold_a_conversation",
+"sha": "f1139082409fd5bb",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body",
+"what": "Slightly below master's level: the steps of a dialogue system are described only in everyday words. Terms such as intent recognition, dialogue state tracking or dialogue policy would fit level 7."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L8-0912-032:diabetic_foot_ulcer_research",
+"sha": "8edbd9acedb3d16e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L6-0314-039:what_is_capitalism",
+"sha": "7c5fee3da75d4842",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternatives 'commoditisation/commoditization'",
+"what": "These are often used for a different idea: goods becoming interchangeable and competing only on price. The sociological term for becoming something bought and sold is 'commodification'; I doubt the alternatives should be taught as equal."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L5-0912-016:sport_and_exercise_medicine",
+"sha": "373603568ad87915",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0321-006:writing_about_nature",
+"sha": "6237aa6407cb67b7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "api_round1:L1-1013-003:recipes_and_portion_sizes",
+"sha": "d337f30806927764",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "common mistake, fix",
+"what": "'Every ingredient must be changed by the same amount' is false: adding the same amount to each ingredient spoils the recipe. Every ingredient must be multiplied by the same number, as the worked example and the deeper note say. This is the exact error children make when scaling."
+}
+]
+},
+{
+"n": 18,
+"ref": "cloud:L5-0511-007:studying_wild_mammals",
+"sha": "e6d091d47e01c5d2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "api_round1:L2-0613-007:designing_products_for_users",
+"sha": "7e206029ec35a7ad",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "field and whole lesson",
+"what": "The lesson is about designing food and textile products, but it is placed in the field Software and applications development; nothing in it concerns software."
+},
+{
+"code": "M",
+"where": "worked example, answer",
+"what": "The answer names a material (waterproof fabric), which is a design solution, rather than the need itself. 'The bag must keep its contents dry in rain' would be a better requirement."
+}
+]
+},
+{
+"n": 20,
+"ref": "cloud:L6-0541-009:long_division_with_polynomials",
+"sha": "390ebe217cf6c115",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'leading terms'",
+"what": "'dividing the leading terms of what remains by that of the divisor' is not well formed ('that' needs a singular) and is wrong, since only one leading term is divided. Remove the plural alternative."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L6-0531-066:e1_and_e1cb_eliminations",
+"sha": "84223881f9068e88",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternatives 'Zaitsev' and 'Zaitsev rule'",
+"what": "'The rule that ... is Zaitsev' does not make a well-formed sentence: the rule is not the person. 'is Zaitsev rule' also lacks an article. Reword as 'is known as ... rule' with the blank for the name, or drop these alternatives."
+},
+{
+"code": "M",
+"where": "common mistake, fix",
+"what": "'Only the E2 path is a single step' overstates: thermal syn eliminations (Ei, such as ester pyrolysis or the Cope elimination) are also single-step. Say 'Of E1, E2 and E1cB, only E2 is a single step'."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L6-0533-055:the_energy_of_an_orbiting_satellite",
+"sha": "1bc477ed74322684",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'geostationary'",
+"what": "'A satellite ... is in a geostationary' is not a complete sentence. Remove the alternative or put 'orbit' after the blank."
+},
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "The symbol m (the satellite's mass) in -GMm/(2r) is never defined."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L5-0912-018:naming_the_types_of_squint",
+"sha": "f8e437255d51beba",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L8-0732-009:life_cycle_assessment_design",
+"sha": "fda5d65ef3a71edc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L4-0416-010:knowing_a_product_well",
+"sha": "4a41e4e11c87eb4e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L3-0713-013:treating_water_in_a_plant",
+"sha": "53f8b31f6440c7be",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L8-0912-013:botulinum_toxin_neurology",
+"sha": "f90ec07d0987ebbe",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Making a fist slowly and quickly is active movement and does not show muscle tone or its dependence on speed. Tone is the resistance felt when someone else moves a relaxed limb, so the activity should use gentle passive movement at slow and faster speed."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0613-018:classes_with_several_parents",
+"sha": "5661684412fa294c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "api_round2:L3-0521-001:consumerism_and_the_environment",
+"sha": "c16bf5bfbdd5266b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L5-0923-002:social_contexts_and_health",
+"sha": "5120ed1f2cb4de6e",
+"verdict": "pass",
+"issues": []
+}
+]
+}

@@ -1,0 +1,287 @@
+{
+"batch": 225,
+"reader": "R79",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:21Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round2:L3-0413-009:human_rights_inclusion_environment",
+"sha": "208641a008a7c8be",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L5-0541-044:finding_a_concentration_from_a_graph",
+"sha": "36a333eedea488a2",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "'The light absorbed by a dilute solution is proportional to its concentration' is loose: it is the absorbance (a logarithmic measure) that is proportional, not the amount or fraction of light absorbed. Say 'the absorbance of a dilute solution'."
+}
+]
+},
+{
+"n": 3,
+"ref": "api_round1:L1-0311-002:fair_trade_and_basic_needs",
+"sha": "3d414924729fcf35",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L8-0541-014:tensor_decompositions",
+"sha": "f5c2f5a63ca5369e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L6-0222-022:china_from_empire_to_people_s_republic",
+"sha": "12d9391bdc63ffe0",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'Nanjing'",
+"what": "It gives 'The treaty that ended the First Opium War in 1842 was the Nanjing', which is not well formed and names the city, not the treaty. Remove it, or change the stem to 'the Treaty of ___'."
+},
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'May Fourth'",
+"what": "'grew into the May Fourth' is incomplete without 'Movement'."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:L8-0521-006:technology_and_decoupling",
+"sha": "9102a75b4cfc9c39",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L6-0542-024:kinds_of_machine_learning",
+"sha": "72d5856ca25eda77",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L4-1022-001:managing_anger_at_work",
+"sha": "eb6e2fddffbbbfb9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "api_round2:L3-0411-001:sole_trader_records_double_entry",
+"sha": "e2bf3eeca5873c94",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L3-0715-019:plan_do_and_record_a_maintenance_task",
+"sha": "6f4e494d42552b1b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L5-0533-005:radiation_physics_in_medical_imaging",
+"sha": "b08d0a3ce72cc7e5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L6-0411-003:stock_cost_at_the_period_end",
+"sha": "83de67de01db51da",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L5-0914-004:strengths_limits_of_imaging",
+"sha": "bead9567018fa34a",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Radiation dose, scan time and image storage are not abilities to show detail and are easy to rule out. The real confusions are temporal resolution (fact 2 of the lesson) and contrast resolution."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L8-0912-104:vascular_tumours_vs_malformations",
+"sha": "0cc3268f9ed8fcb5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0511-062:reading_a_whole_genome_in_pieces",
+"sha": "2f165ed790fc3af9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "api_round1:L2-0311-005:history_of_money",
+"sha": "8939cf52d3cdca51",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1, and summary",
+"what": "'Long ago, people swapped goods directly' and 'Money replaced barter' give the textbook story as plain history. Many anthropologists and historians dispute that whole economies ran on barter before money; credit and gift exchange were common. Say 'one common explanation is' or add this in the deeper note."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L8-0722-001:monolayer_semiconductors_mos2",
+"sha": "40d2f343e96432c7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:S6-0314-001:media_and_technology_across_borders",
+"sha": "dc96139c12545c77",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L8-0912-053:glucose_control_critical_illness",
+"sha": "2205ad37d7cb8f0c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L5-0612-005:how_open_source_software_works",
+"sha": "ad35981096749fcf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L8-0223-003:evolution_religion_and_the_classroom",
+"sha": "48b3ae345b86d8dd",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'This claim cannot be tested by scientific methods' is stated flatly, but at doctoral level it is a debated point in the demarcation literature: specific creationist claims, such as a young Earth, are testable and have been refuted. Separate the untestable claim of divine action from the testable claims."
+},
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'Scopes'",
+"what": "'The 1925 trial ... was the Scopes' is incomplete without 'trial'."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:S1-0221-001:ideas_about_life_after_death",
+"sha": "e3e63b7e782e71c2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0731-001:modern_architecture_historiography",
+"sha": "32098f49bef7e840",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "facts and quiz",
+"what": "'Form follows function' and the name International Style are introductory knowledge, and the quiz only completes a well-known phrase. For doctoral level, test a historiographical idea, such as canon formation or the criticism of the 1932 exhibition."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L6-0414-005:ethics_in_shops_and_wholesale_trade",
+"sha": "ce41b424268048ad",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'May press small suppliers for late payment' can be read as demanding that the supplier pays late. Say 'may make small suppliers accept late payment or pay extra fees'."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L8-0511-014:pulse_crops_genotype_and_environment",
+"sha": "241d08c3ad72acf3",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'crop wild relative'",
+"what": "'Wild species ... are called crop wild relative' is not a well-formed sentence (singular in a plural frame). The meaning is right; remove the singular or rewrite the stem in the singular."
+},
+{
+"code": "M",
+"where": "fact 1",
+"what": "A change in ranking is only one kind of genotype-by-environment interaction (crossover interaction); differences between cultivars can also change in size without a change of rank. At doctoral level say 'crossover' or define the interaction as a change in the differences between cultivars."
+}
+]
+},
+{
+"n": 26,
+"ref": "cloud:L8-0533-005:tipping_points_and_resilience",
+"sha": "74bbcac9f5ea306d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L6-0533-028:images_made_by_one_surface",
+"sha": "eaf291ac67830039",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L6-0732-001:statics_forces_in_balance",
+"sha": "40c98fb2564cd93c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "A bar chart and a flow chart are implausible at bachelor's level; use for example a shear force diagram, a bending moment diagram or a force polygon."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L3-1014-001:signals_and_paces_in_horse_riding",
+"sha": "59cdcf0d37bfdf4e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0531-038:naming_aldehydes_and_ketones",
+"sha": "5d50dfe2ba45bac7",
+"verdict": "pass",
+"issues": []
+}
+]
+}

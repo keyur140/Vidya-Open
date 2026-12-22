@@ -1,0 +1,305 @@
+{
+"batch": 176,
+"reader": "R73",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:19Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0715-011:high_entropy_alloy_design",
+"sha": "1156b623c71d57a0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L3-1032-002:what_prisons_and_probation_do",
+"sha": "867e65d1f67f635f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L5-0912-017:how_transplants_work",
+"sha": "fd3565f45280afad",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L5-0613-010:objects_and_memory_in_objective_c",
+"sha": "352d5e67de6fdfa6",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options 1 and 3",
+"what": "'Screen painting' and 'word counting' are not ways of managing memory, so they are implausible. Use real alternatives such as tracing garbage collection, manual malloc/free or stack allocation."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0533-011:opinion_dynamics_models",
+"sha": "af3c5f6ba183c800",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternatives",
+"what": "With the accepted answers 'bounded confidence model' or 'bounded confidence' the sentence reads 'Models in which ... are called bounded confidence model / bounded confidence', which is not well formed. Reword so that all fit, e.g. 'A model in which ... is called a [[bounded confidence]] model', and drop the others."
+},
+{
+"code": "M",
+"where": "activity",
+"what": "If everyone takes the full group average, consensus is reached in one round, so 'repeat and record' shows nothing. Let each person average only with one or two chosen others, or give unequal weights."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:L8-0916-009:saffron_quality_analysis",
+"sha": "19376667f224967a",
+"verdict": "serious",
+"issues": [
+{
+"code": "S5",
+"where": "facts, quiz, worked example, activity",
+"what": "For a doctoral lesson nearly everything tested is general knowledge: saffron is the stigma of a flower, the worked example is 120 000 x 3, and the activity is watching a spice colour water. Only the deeper note is technical. Use e.g. a calculation of colouring strength from absorbance at 440 nm and extract concentration, and a quiz on spectrophotometric or chromatographic detection of fraud."
+}
+]
+},
+{
+"n": 7,
+"ref": "cloud:L4-1012-006:texturising_a_haircut",
+"sha": "a33bd6144aacbda8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0612-006:parallel_speedup_and_scheduling",
+"sha": "d81bf488bc703ac6",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Minimise the total completion time' is a technical term for the sum of job completion times, which on identical machines is solved in polynomial time by shortest-processing-time order. The quantity meant is the makespan (finish time of the last job), as in the glossary and deeper note; say 'minimise the makespan'."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L3-0732-024:pipe_joints_you_can_and_cannot_undo",
+"sha": "7653b189e5127886",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L4-1032-005:rules_that_guide_security_work",
+"sha": "443c5b5bc35b2ef3",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, all wrong options",
+"what": "'Annual leave', 'job title' and 'sales target' are not legal obligations and are implausible. Use e.g. proportionality, confidentiality or right of access."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L6-0732-003:stress_and_strain_in_solids",
+"sha": "0264721e03be5151",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L3-0923-003:nature_and_wellbeing",
+"sha": "cd6ce7dbea406882",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "A warehouse, a factory and a car park are obviously not areas of grass and trees, so the quiz tests nothing at upper secondary level. Use e.g. brownfield site, pedestrian zone or nature reserve outside a town."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L4-0723-007:looking_after_leather_products",
+"sha": "6d5fe16dc0627247",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'leather conditioner'",
+"what": "The word 'leather' already stands before the blank, so this answer gives 'is a leather leather conditioner'. Remove 'leather' before the blank ('is called a [[leather conditioner|conditioner]]') or drop the alternative."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L8-0413-013:job_demands_resources_model",
+"sha": "dc5c1b3544543f3c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "api_round2:L3-0541-009:sinusoidal_amplitude_and_period",
+"sha": "4627fb2e597c3cc3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L5-0522-001:running_a_wildlife_project",
+"sha": "cc83c35fd2150527",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L3-0613-001:server_side_scripting",
+"sha": "f4786dec6f03c265",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L6-0533-059:space_weather_from_the_sun",
+"sha": "ea0437d5891cf66a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L6-0533-039:when_one_coil_drives_a_voltage_in_anothe",
+"sha": "4d3ec529d0869e96",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L6-0215-007:popular_musics_of_the_world",
+"sha": "5b5181e4e00196f9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:S3-0811-003:branches_of_horticulture",
+"sha": "a4bd9ff127161437",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L8-0716-002:battery_state_estimation",
+"sha": "ccccbe2769d314d0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "api_round1:L1-0511-010:technology_helps_and_hard_choices",
+"sha": "1ae20d71f6c33683",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L8-0111-008:how_schools_build_a_shared_culture",
+"sha": "2222e6f4eae5e318",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Financial auditing, crisis management and public relations are not leadership approaches and are implausible for doctoral learners. Use e.g. transformational, distributed or transactional leadership."
+},
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "The body and worked example are close to general knowledge for a doctoral lesson. Add research content, such as how culture is measured or evidence on the effects of instructional leadership."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L3-0714-005:hydraulics_in_mobile_machines",
+"sha": "c59fd43c513897a8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0811-001:intercropping_and_land_equivalent_ratio",
+"sha": "a139a68aa0c122eb",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'Often yield more in total than the same crops grown alone on the same area' is loose: total intercrop yield is often above the average of the sole crops but below the best sole crop. State it as needing less land for the same yields (LER above 1)."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L3-0713-026:handling_materials_in_control_work",
+"sha": "9285cde958c042bb",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options 1 and 3",
+"what": "A sales receipt and a work timetable are implausible as documents about chemical dangers. Use e.g. a technical data sheet, waste transfer note or maintenance log."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0511-029:how_fungi_help_and_harm_people",
+"sha": "f3053e64923a8d05",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "The blank does not have a single answer: mycophenolate (mycophenolic acid) also was first obtained from a fungus and is used to prevent transplant rejection, but it is not accepted. Add a detail unique to ciclosporin, e.g. that it blocks calcineurin or was found in Tolypocladium inflatum."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L8-0912-036:emergency_medicine_training_research",
+"sha": "24c182da9d27571f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L8-0111-018:what_employability_means",
+"sha": "7ae9c5a7b6666a58",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Retirement and promotion are implausible for doctoral learners. Use e.g. skills mismatch, undereducation or horizontal (field-of-study) mismatch."
+},
+{
+"code": "M",
+"where": "worked example, level",
+"what": "5 / 50 = 10% is school arithmetic and the lesson as a whole stays introductory for doctoral level. Use e.g. an adjusted comparison of two universities' graduate employment rates."
+}
+]
+}
+]
+}
