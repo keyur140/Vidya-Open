@@ -12,6 +12,7 @@ the (rid, topic number) pairs map to source codes). Checks across ALL gap lesson
   terms      a key term (first form, term-gate spelling) taught by two lessons of one field, or by an existing lesson
   near       two lessons of one field whose title+body sentence embeddings have cosine >= NEAR (MiniLM)
   shape      gen_lessons.check_lesson errors
+  length     limits of the writing prompt that check_lesson does not test: body paragraphs of 2 or 3 sentences, easy and deep of 1 or 2
 Moves to another field (gap_refile.py, runs/gaps/gap_refile.jsonl; D69 addendum 3) are applied first.
 A joined section that got a lesson of its own (gap_split.py, request ids S...; D69 addendum 4) takes its source codes with it:
 the lesson it was joined to keeps only the other codes (the removed ones stay visible as sources_split_off).
@@ -22,6 +23,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import sys
 from collections import defaultdict
@@ -125,6 +127,29 @@ def moves() -> dict:
     return {(m["rid"], m["topic"]): m["to"] for m in map(json.loads, filter(str.strip, f.read_text(encoding="utf-8").splitlines()))}
 
 
+ABBR = re.compile(r"\b(e\.g|i\.e|etc|vs|Dr|Mr|Mrs|Ms|St|No|approx|c|cf|Fig|U\.S|U\.K)\.", re.I)
+
+
+def sentences(text: str) -> int:
+    """How many sentences a text has (full stop, ! or ? followed by a space and a capital letter or digit; common abbreviations kept whole)."""
+    t = ABBR.sub(lambda m: m.group(0).replace(".", "\u00b7"), (text or "").strip())
+    return len([x for x in re.split(r"(?<=[.!?])[\"'\u2019\u201d)\]]*\s+(?=[\"'\u2018\u201c(\[]*[A-Z0-9])", t) if x.strip()])
+
+
+def length(l: dict) -> list[str]:
+    """The length limits of the writing prompt that gen_lessons.check_lesson does not check (D69 addendum 6)."""
+    out = []
+    body = l.get("body") or []
+    for i, p in enumerate(body, 1):
+        n = sentences(p)
+        if not 2 <= n <= 3:
+            out.append(f"body paragraph {i} has {n} sentences: each of the 2 paragraphs has 2 or 3")
+    for k in ("easy", "deep"):
+        if sentences(l.get(k) or "") > 2:
+            out.append(f"'{k}' has {sentences(l.get(k) or '')} sentences: 1 or 2")
+    return out
+
+
 def keys(l: dict) -> list[str]:
     return [norm(m[0]) for f in l.get("facts") or [] for m in G.GAP.findall(f)]
 
@@ -158,6 +183,7 @@ def main() -> None:
         "terms_twice": {f"{f}|{t}": v for (f, t), v in terms.items() if len(v) > 1},
         "terms_existing": {f"{f}|{t}": v + [old_terms[f][t]] for (f, t), v in terms.items() if t in old_terms[f]},
         "shape": shape,
+        "length": {ref(r): m for r in rows for m in [length(r["lesson"])] if m},
     }
     if "--no-near" not in sys.argv:
         os.environ.setdefault("HF_HUB_OFFLINE", "1")

@@ -19,6 +19,7 @@ Stored in runs/gaps/gap_fixes.jsonl; gap_collect.py applies them.
 from __future__ import annotations
 
 import fcntl
+import functools
 import json
 import os
 import sys
@@ -39,6 +40,7 @@ def rank(r: dict) -> tuple:
     return (r["level"], ORDER.get(r["writer"], 9), r["rid"], r["lesson"].get("id", ""))
 
 
+@functools.lru_cache(maxsize=1)
 def existing() -> tuple[dict, set, dict]:
     idx = json.loads((C.ROOT / "runs" / "added" / "term_index.json").read_text(encoding="utf-8"))
     terms, titles = defaultdict(set), defaultdict(set)
@@ -69,6 +71,15 @@ def problems(rows: list[dict], near: list | None = None) -> dict:
             for r in sorted(rs, key=rank)[1:]:
                 if r["ref"] != keep["ref"]:
                     out[r["ref"]].append(f"key term {t!r} is taught by {keep['ref']} ({keep['lesson'].get('title')}): replace this fact with another true fact on another key term")
+    old_terms, old_ids, _ = existing()                          # the first 613 lessons and the lessons of 0.1.0 keep their terms and ids
+    for r in rows:
+        for k in C.keys(r["lesson"]):
+            if k in old_terms[r["field"]]:
+                out[r["ref"]].append(f"key term {k!r} is taught by an existing lesson of this field: replace this fact with another true fact on another key term")
+        if r["lesson"].get("id") in old_ids:
+            out[r["ref"]].append(f"id {r['lesson'].get('id')!r} is used by an existing lesson: choose a new id")
+        for m in C.length(r["lesson"]):
+            out[r["ref"]].append(m + " (rewrite that text to the limit; keep the meaning)")
     for n in near or []:
         a, b = n["a"], n["b"]
         ra = next(r for r in rows if r["ref"] == a)

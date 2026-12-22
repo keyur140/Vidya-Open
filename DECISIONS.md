@@ -1710,7 +1710,7 @@ separate readers now look at each such section. If at least two of them say the 
 section gets a lesson of its own. Of the 966 lessons that writers thought were under the wrong subject, 868 move, because a second
 reader named the same subject without knowing the writer's choice.
 
-**Addendum 5 (2026-12-22, 15:10 London; after the reading and writing of the joined sections, before any fixing).**
+**Addendum 5 (2026-12-22, 15:08 London; after the reading and writing of the joined sections, before any fixing).**
 *Result of the three readings (rule of addendum 4).* 948 further section titles, three readers each (nine reader agents: three parts
 of the list, three readers per part; no reader saw another's answers). First reading: all three OWN 272, two OWN 21, one OWN 32, all
 three SAME 623, so 293 sections had at least two OWN votes.
