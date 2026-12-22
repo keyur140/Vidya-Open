@@ -1652,3 +1652,33 @@ lessons written (2,964 by the API, 3,724 in the cloud), 10,732 to write.
 The first two paid rounds wrote 2,964 lessons for $47.29. One check then looked at all new lessons together and found repeats, mostly because
 requests for the same subject ran side by side; 1,190 lessons were changed by hand until no repeat was left. The author has now allowed $20
 more for the AI service, which pays for about 850 further lessons. All the others are still written here, under the same checks.
+
+**Addendum 3 (2026-12-22, 14:45 London; after the last lesson was written, before any second reading of the filing and before the second
+round of hand fixes).**
+*No third paid round.* The round of about US$16.90 that addendum 2 prepared was never sent: on 22 Dec 09:07 the author wrote that the laptop
+is not available ("Have no laptop so do it here"). The key of the AI service is refused inside the cloud session on purpose and that was not
+worked around, also not when the author asked on 22 Dec 14:31 to use it from the cloud. The paid total stays at about US$47.29.
+*Writing is complete.* 17,420 planned lessons: 2,964 by the API (rounds 1 and 2), 14,456 in the cloud session (`runs/gaps/cloud_lessons.jsonl`;
+all 1,865 requests of the last request file have every topic written; no id of a request and topic is stored twice). Cloud writers from
+22 Dec 04:10 UTC state the model id `claude-opus-5-6` (10,732 lessons); 405 state `claude-fable-5-2`; 3,319 older ones carry no model name
+(addendum 2). From 09:43 UTC the cloud work ran as rounds of 20 writers with 5 requests each. The usage allowance stopped the work once more
+(22 Dec 10:42 to 14:13 UTC; two writers were cut off, their requests were written by later writers).
+*Filing under the wrong subject: rule fixed now.* The source lists file some topics under a subject that does not fit (addendum 2 kept
+them as filed). While writing, each writer could list such a topic with the field it suggests (`runs/gaps/misfiled_suggestions.tsv`, 972
+lines for 966 topics of levels 3 to 7; writers of earlier rounds were not asked, so levels 8 and the API rounds have no list). A lesson moves
+only when two independent judgments name the same other field: the writer's suggestion, and a second reader who sees the topic, the lesson
+title and summary and the list of all ISCED-F detailed fields, but neither the field the topic is filed under nor the suggestion
+(`scripts/added_content/gap_refile.py`; sheets without request ids). Every other case stays as filed and is counted by reason
+(`runs/gaps/gap_refile_report.json`). The level never changes. Moves are stored apart (`runs/gaps/gap_refile.jsonl`) and applied by
+`gap_collect.py`, so a move can be undone by deleting its line.
+*Order of the remaining work.* (1) second reading and moves; (2) one full check of all 17,420 lessons after the moves (ids, titles, key
+terms per field, near copies at cosine 0.90, shape); (3) hand fixes under the unchanged rule of the first round (`gap_fix.py`: keeper is
+the lowest level, then API round 1, API round 2, cloud); (4) the topics where the merge rule joined sections of one source that differ
+(776 groups with 938 further section titles, counted on 22 Dec) are read, and a lesson is written for each section that needs its own;
+(5) the single errors the writers reported are corrected; (6) packs, term gates, blind audits with fresh seeds, the three-source fact
+check. A first full check before the moves (`gap_collect.py`, started 14:42 UTC) is kept only as the count of repeats before fixing.
+
+### In plain words (addendum 3)
+All 17,420 planned lessons now exist. No more money was spent: the rest was written here. Some topics sit under the wrong subject in the
+source lists. A lesson is moved to another subject only if its writer and a second, separate reader both name the same subject without
+knowing of each other; otherwise it stays. After the moves, one check looks at all lessons together again, and every repeat is fixed by hand.
