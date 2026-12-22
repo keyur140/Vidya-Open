@@ -1,0 +1,324 @@
+{
+"batch": 409,
+"reader": "R144",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:32Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L5-0613-007:finding_out_what_users_need",
+"sha": "22f9051329b9d105",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0011-004:translating_poetry_choices_and_losses",
+"sha": "2702f4bbb960804b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Plot, dialogue and spelling are implausible for a bachelor's-level question about verse pattern. Use nearby terms such as rhyme scheme, stanza or alliteration."
+}
+]
+},
+{
+"n": 3,
+"ref": "api_round1:L2-0531-002:solvents_and_solubility",
+"sha": "c44c3d9cc70aac10",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture",
+"what": "The caption says 'the parts of a solution' but the third item is 'Solution', which is the whole, not a part. Change the caption (e.g. 'solute and solvent make a solution') or use a flow picture."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L4-0713-010:towers_that_carry_power_lines",
+"sha": "3025c64ba74f9b79",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L5-0232-015:finding_or_creating_your_sources",
+"sha": "5db9ebe22f913c8d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "File extensions, page numbers and passwords are not plausible names for search words at level 5. Use options such as wildcards, truncation symbols or subject headings."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:L3-0732-017:why_cold_pipes_need_wrapping",
+"sha": "1068dbc8eb4b3504",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L6-0541-020:choosing_a_way_to_integrate",
+"sha": "d1b2771765a80b62",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1",
+"what": "The sentence names the act of 'writing a rational function as a sum' but the answer 'partial fractions' names the result; the usual name of the act, 'partial fraction decomposition', is not accepted. Reword the fact or add that alternative."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L4-0722-003:raw_and_pre_melted_ceramic_glazes",
+"sha": "3c3d2d75d4645b35",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L4-0722-012:how_semiconductors_are_made_useful",
+"sha": "19148cfc86abf92c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L6-0531-007:two_sides_of_metabolism_and_the_role_of",
+"sha": "6d0416e1a3b3dfa7",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "'atp' is written in lower case; it should be 'ATP' as in the rest of the lesson."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L8-0531-016:nir_spectroscopy_chemometrics",
+"sha": "b328d9ccc0b8e244",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'PLS regression'",
+"what": "The word 'regression' already follows the blank, so this alternative gives 'PLS regression regression relates spectra...', which is not well formed. Remove that alternative."
+},
+{
+"code": "M",
+"where": "activity",
+"what": "Sorting fruit by colour is far below doctoral level and does not practise calibration or chemometrics."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L6-0511-005:bacterial_disease_through_human_history",
+"sha": "91768791f6c2b2db",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level",
+"what": "The body is general knowledge (most bacteria are harmless, clean water and vaccines help) and is thin for a bachelor's biology lesson; it could add mechanisms or named historical examples."
+}
+]
+},
+{
+"n": 13,
+"ref": "api_round1:L2-0613-001:graphic_techniques_sketch_to_cad",
+"sha": "0dc9938ebe34a212",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L6-0223-013:the_brain_as_a_guessing_machine",
+"sha": "d7a2cb5373c442e2",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Reaction time, memory loss and colour blindness are implausible for a bachelor's-level question. Use options such as prior expectation, sensory adaptation or attention."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L8-0532-004:alpine_nappe_tectonics",
+"sha": "8c09dabf7d6e2760",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Penninic units, which appear only where erosion has cut through' is too strong: Penninic rocks of the Eastern Alps also crop out along the northern front (Rhenodanubian flysch zone) and at the western edge. Say 'appear in the interior mainly where erosion has cut through'."
+}
+]
+},
+{
+"n": 16,
+"ref": "api_round1:L1-0541-020:calendars_and_clocks",
+"sha": "7be1579fb0b0f219",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "deeper note",
+"what": "It says afternoon hours go from 12 to 23, so you take away 12. For the hour 12 this is false: 12:30 would become 0:30, but it is 12:30 in the afternoon. The rule holds for hours 13 to 23 only; 12 stays 12."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L8-0912-089:forensic_signs_mechanical_asphyxia",
+"sha": "d5c9f73b1fc8062d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "api_round2:L3-0411-001:using_accounting_software",
+"sha": "e3d17ef5a983570a",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "A 50 difference between the bank statement and the software need not be a missing or wrong entry; it is often only timing, such as a payment not yet cleared. The steps should say to check for timing differences before correcting anything."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L8-0511-009:circadian_clock_and_melatonin",
+"sha": "c01aa87f4f221f3f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L8-0511-017:testing_insecticides_lc50",
+"sha": "1b88f223ddbd43e0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L6-0531-066:nucleophilic_acyl_substitution",
+"sha": "ee396bc34bfa5fef",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0732-001:dynamics_forces_and_motion",
+"sha": "2bd810105ddf7c28",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "common mistake, fix",
+"what": "'A force is needed only to change the motion, for example to overcome friction' is muddled: a force that balances friction at steady speed does not change the motion. Say that a net force is needed only to change motion, and that a push balances friction."
+},
+{
+"code": "M",
+"where": "level",
+"what": "Newton's second law and the definition of impulse are upper secondary content; this is light for a bachelor's lesson in civil engineering."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L5-0613-011:making_web_pages_with_php",
+"sha": "0df65d4df84d3010",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Hand-drawn, battery-powered and full-screen are not believable descriptions of code. Use client-side, compiled or offline."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L3-0913-008:ergonomics_and_safe_working",
+"sha": "fb4c3577da0d74e2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L5-0421-006:rules_that_make_elections_fair",
+"sha": "5cf83a66f80d397e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L3-0713-004:parts_of_a_communication_system",
+"sha": "72a2aa8b4ede02f4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "api_round1:L3-0211-006:black_and_white_digital_photos",
+"sha": "d5191fdeecb918fe",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "objectives",
+"what": "The objective 'Read a histogram to judge contrast' is not taught: the lesson only defines a histogram and never shows how contrast appears in it."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0311-009:how_unemployment_is_counted",
+"sha": "97918dc528a25c77",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Students, retired people ... are normally left out' is loose: a student or pensioner who works or is looking for work is counted in the labour force. Say 'students and retired people who are not looking for work'."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L8-0711-003:wellbore_pressure_and_well_control",
+"sha": "2a9ad5931dd1ac6d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "'Water spurts furthest from the lowest hole' is true only if the water falls well below the bottle. If the bottle stands on the sink floor, the hole at about half the water height reaches furthest. Say the water leaves fastest from the lowest hole, or tell the learner to hold the bottle high."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L4-0723-010:matching_fabric_properties_to_use",
+"sha": "0b3c3de9501d5697",
+"verdict": "pass",
+"issues": []
+}
+]
+}

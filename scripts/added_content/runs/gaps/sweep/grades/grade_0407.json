@@ -1,0 +1,296 @@
+{
+"batch": 407,
+"reader": "R146",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:32Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L5-0111-002:metrology_measuring_with_confidence",
+"sha": "f434b4357f492b8d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L8-0912-081:peripheral_artery_disease_abi",
+"sha": "4784c2a3cbd0247a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L8-0531-014:inorganic_pigments_and_light_scattering",
+"sha": "940da549eb8ed0d9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L7-0533-003:fields_particles_and_feynman_diagrams",
+"sha": "26280cfea74b51a9",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'Feynman diagram'",
+"what": "The singular alternative gives 'The pictures ... are called Feynman diagram', which is not well formed (number mismatch only; the main answer is fine). Remove it or reword the sentence."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0912-080:paediatric_pain_assessment",
+"sha": "05ec1fbca31e664f",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "body, paragraph 2",
+"what": "Topical anaesthetic creams are listed among 'Non-drug methods'. They contain a local anaesthetic drug (such as lidocaine), so they are a drug method. Move them out of the list, e.g. 'Topical anaesthetic creams can be added'."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:L8-0413-013:patents_and_licensing",
+"sha": "6cc470ee500c7254",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'non-obviousness'",
+"what": "It gives 'involves an non-obviousness', which is not well formed. Reword the sentence (e.g. 'meets the requirement of ...') or remove the alternative."
+}
+]
+},
+{
+"n": 7,
+"ref": "api_round2:L3-0232-007:interpreting_and_comparing",
+"sha": "571abb768fed5608",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "api_round1:L1-0232-011:blending_sounds",
+"sha": "31929f41f619ebf0",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, sentence 1",
+"what": "'Every letter or group of letters makes a sound' is too broad: some letters are silent (the e in 'cake') and many letter groups are not one sound. Say 'Letters and some groups of letters stand for sounds'."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L8-0111-026:psychodrama_in_health_education",
+"sha": "259fe597b2fae5f0",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'sandfly'",
+"what": "It gives 'by the bites of infected female sandfly', which is not well formed (number mismatch only; the main answer is fine). Remove the singular."
+}
+]
+},
+{
+"n": 10,
+"ref": "api_round2:L3-0611-001:building_solutions_with_apps",
+"sha": "8eb41e8edd6d1235",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "api_round1:L1-0531-001:will_it_dissolve_test_and_see",
+"sha": "205e5165b8375e4e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L4-0731-004:comparing_types_of_ceiling",
+"sha": "7689f3fd3eeda494",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'coffers'",
+"what": "It gives 'A sunken decorative panel in a ceiling is called a coffers', which is not well formed (number mismatch only; the main answer is fine). Remove the plural."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L8-0511-004:assessing_animal_welfare",
+"sha": "6d0d595055ca58be",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:S5-0541-001:which_row_has_how_many_seats",
+"sha": "28b9ed163ddd1a61",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level and quiz, wrong option 1",
+"what": "The nth term of an arithmetic sequence is secondary-school content, slightly low for short-cycle tertiary. The option 'a geometric pattern of ratios' is also not a real term; 'a geometric progression' would be a better wrong option."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L6-0912-016:muscle_tissue_and_motion",
+"sha": "e6adf7198ec3f8ce",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'intercalated disc'",
+"what": "It gives 'The specialised junctions ... are the intercalated disc', which is not well formed (number mismatch only; the main answer is fine). Remove the singular or reword."
+}
+]
+},
+{
+"n": 16,
+"ref": "cloud:L6-0531-031:two_opposite_ways_to_turn_alkenes_to_alc",
+"sha": "f697886b1f2af5ef",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'mercurinium ion'",
+"what": "The word 'ion' already follows the blank, so this alternative gives 'called a mercurinium ion ion'. Remove the alternative or the word after the blank."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L6-0411-009:three_parts_of_a_jobs_cost",
+"sha": "3b6644e841229284",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L4-1041-010:pipeline_safety_basics",
+"sha": "c9fc7e719c8bcb28",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L3-0713-021:speed_and_frequency_of_an_ac_generator",
+"sha": "cee848a77e883628",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L8-0314-047:primary_secondary_effects_of_origin",
+"sha": "b4243fa46dce5005",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L3-0713-013:electricity_from_falling_water",
+"sha": "ff548e239bc96985",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0731-002:design_ideas_from_tiny_machines",
+"sha": "c51d0c3035efdd94",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, all wrong options",
+"what": "Bookkeeping, demolition and surveying are implausible for a bachelor-level question about imitating nature. Use nearby ideas such as biophilic design, parametric design or modular design."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L8-1022-012:power_distribution_reliability",
+"sha": "91ffa1ade9fa5a61",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L6-0541-017:limits_by_comparing_derivatives",
+"sha": "054478264b12f2ca",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L4-1015-002:finding_new_tourism_possibilities",
+"sha": "1b7a72fc0510c9b3",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, all wrong options",
+"what": "A stock count, a weather forecast and a seating plan are not planning methods, so the question answers itself. Use real methods such as a visitor survey, a cost-benefit analysis or a risk assessment."
+}
+]
+},
+{
+"n": 26,
+"ref": "cloud:L6-0711-002:feedback_and_process_response",
+"sha": "2cdb59834af302d7",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'feedback control'",
+"what": "The word 'control' already follows the blank, so this alternative gives 'is called feedback control control'. Remove the alternative or the word after the blank."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L6-0223-015:does_knowledge_begin_with_the_senses",
+"sha": "d55dda47555b3439",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L8-0314-038:stone_tools_and_pleistocene_hominins",
+"sha": "d58c9f553a2874f8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L8-0612-010:ict_for_development_research",
+"sha": "6a5611b9717ec9a1",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "Multiplying 30 users by 20 days is primary-school arithmetic and does not support a doctoral lesson. An example on judging a project's sustainability or evaluating outcomes would fit the level."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L6-0312-021:african_american_equality_struggle",
+"sha": "096ef406b63e15d6",
+"verdict": "pass",
+"issues": []
+}
+]
+}

@@ -1,0 +1,310 @@
+{
+"batch": 440,
+"reader": "R153",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:33Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round1:L1-0541-009:bank_cards_and_budgeting",
+"sha": "af673a350690c2f1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0222-047:paying_for_trade_across_oceans",
+"sha": "829e1da1afef2d6d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, 'insurance'",
+"what": "'In return for a regular fee' does not fit the lesson: marine insurance of this period was normally paid per voyage. Say 'in return for a fee'."
+}
+]
+},
+{
+"n": 3,
+"ref": "cloud:L8-0715-016:numerical_methods_for_fracture",
+"sha": "a3a9fd46c31aad48",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "summary and objectives",
+"what": "The abbreviation XFEM is used without being introduced; the body only says 'extended finite element method'. Add '(XFEM)' there."
+},
+{
+"code": "M",
+"where": "worked example",
+"what": "'A 10 mm crack band region' is confusing, because with a length scale of 0.1 mm the crack band itself is only a fraction of a millimetre wide. Say 'a 10 mm long refined region along the crack path'."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L6-0532-003:observing_the_night_sky",
+"sha": "af394c24c732c783",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Colour blindness and eclipse are implausible for bachelor's level. Better: e.g. light accommodation, averted vision, seeing."
+},
+{
+"code": "M",
+"where": "level",
+"what": "Most of the content is a beginner's stargazing guide, light for a bachelor's physics lesson."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L3-0714-001:industrial_controllers_and_screens",
+"sha": "813426dd93302a7b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L6-0312-006:keeping_the_bureaucracy_in_check",
+"sha": "4c348ec74f70a651",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L6-0542-010:chance_of_a_long_wait",
+"sha": "6353777859c2a42f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L6-0533-063:how_old_is_the_universe",
+"sha": "9aee766dfb11e185",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "api_round1:L2-0232-004:clauses_and_complex_sentences",
+"sha": "80048f91bde5a6e1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L5-0612-008:how_a_phone_call_finds_its_path",
+"sha": "e66e9f79f1bfd2d8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L8-0322-004:citation_indicators_and_h_index",
+"sha": "740a0dae2247a4b8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L8-0421-010:burden_and_standard_of_proof",
+"sha": "8e513258bc3a5c1a",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'inquisitorial system'",
+"what": "'A court process ... is called inquisitorial system' lacks an article and is not well formed (it is also a system, not a process). Remove the alternative or reword the sentence."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L8-0533-013:superconductivity_and_cuprates",
+"sha": "8021154821b94f08",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'Cooper pair'",
+"what": "'electrons bound into Cooper pair by an attraction' is not well formed; only the plural fits. Remove the singular."
+},
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "It reads as if all cuprates have critical temperatures above 77 K. Many do, but some do not (La2-xSrxCuO4 is near 40 K). Say 'Many cuprate superconductors'."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L4-0211-001:lighting_a_3d_scene",
+"sha": "63b67978c630c821",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L8-0721-002:fish_freshness_and_surimi",
+"sha": "183243b23c62480c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1, and worked example step 1",
+"what": "The denominator of the K value is ATP plus all its breakdown products, not only the breakdown products. The example is unaffected because no ATP is left, but the definition should say 'ATP and its breakdown products'."
+}
+]
+},
+{
+"n": 16,
+"ref": "cloud:L8-0721-006:sensory_analysis_methods",
+"sha": "de0d7e16c3118e4a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L6-0511-048:sponges_and_cnidarians",
+"sha": "ac4dbddaaa9d37b0",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "facts 1 and 2, accepted alternatives 'choanocyte' and 'nematocyst'",
+"what": "'The flagellated cells ... are called choanocyte' and 'structures ... are called nematocyst' are not well formed; the sentences need plurals. Remove the singular alternatives."
+}
+]
+},
+{
+"n": 18,
+"ref": "cloud:L6-0311-016:what_a_weaker_currency_does_to_an_econom",
+"sha": "e6db7275509405ab",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L7-0731-018:statistical_reasoning_for_planners",
+"sha": "141dc7fc86e7fa79",
+"verdict": "serious",
+"issues": [
+{
+"code": "S5",
+"where": "whole lesson",
+"what": "Median, mean, standard deviation and outliers, with a five-number worked example and a quiz on the median, are secondary-school content, not master's level. Raise it, e.g. sampling design, spatial autocorrelation, confidence intervals or regression with planning data, or move the lesson to a lower level."
+}
+]
+},
+{
+"n": 20,
+"ref": "api_round1:L2-0231-004:varieties_of_english",
+"sha": "ac3396deacfcd70c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "common mistake, fix",
+"what": "'Speakers with different accents can understand each other' is too absolute and does not fit the body, which advises asking when unsure. Say 'can usually understand each other', as the deeper note does."
+},
+{
+"code": "M",
+"where": "picture caption",
+"what": "'english' needs a capital letter."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L6-0912-016:control_of_muscle_tension",
+"sha": "c1c266a84fdd3a9f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "api_round2:L3-0413-010:market_environment",
+"sha": "44d4e33fea2adbe8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L6-0533-039:net_force_mass_and_acceleration",
+"sha": "0557b2eff276a8eb",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L8-0714-007:independent_component_analysis",
+"sha": "931ca94d86c9274e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L4-0713-005:chips_you_can_rewire_with_code",
+"sha": "6ad2ad86fc72d9eb",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L4-0722-010:what_porcelain_is_made_from",
+"sha": "c90627f981369440",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L6-0411-011:major_sustainability_initiatives",
+"sha": "f02ac18e1d8d6317",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "title and level",
+"what": "The title 'Large efforts to make business sustainable' is awkward (perhaps 'Global and company efforts for sustainable business'). The simple payback example and general definitions are light for a bachelor's accounting lesson."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L8-0512-023:immunotoxicology_principles",
+"sha": "050101c4257f9f1f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "api_round2:L3-0411-003:accounts_of_a_sole_trader",
+"sha": "968930b73b84fca3",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'sole proprietor'",
+"what": "The sentence defines a business, but a sole proprietor is the person who owns it; the business is a sole proprietorship. The body's 'a sole trader is a business' has the same looseness."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L6-0223-013:socrates_as_a_model_philosopher",
+"sha": "57c7ca7d76286b15",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "'socrates' needs a capital letter."
+}
+]
+}
+]
+}
