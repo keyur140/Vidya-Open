@@ -21,6 +21,10 @@ run: exactly the steps of `run_all.py --model ollama:<tag>` (preregistration 5.4
      If the model gives no answer within the frozen client's 600-second limit (a small model can repeat itself without
      stopping), the prompt counts as answered with an empty answer: wrong for a maths item, invalid for a tutor answer, not
      shippable for a lesson. The error is logged and counted (deviation DEV-7, written during the run, before any result).
+     If Ollama itself ends an answer because the model repeats one token without end (HTTP 500 with the text "prediction
+     aborted, token repeat limit reached"), the prompt is recorded the same way: an empty answer, the error text logged,
+     counted apart from the 600-second cases (deviation DEV-8, written on 22 December 2026 after the fourth model stopped
+     on such a prompt and before any result of that model was counted). Any other failure still stops the run.
      Also reported (pre-stated in 5.4): a sensitivity analysis of H5 without the picture-based items.
 analyse: H5 p for each model enters the frozen vidya.study.confirmatory.analyse() together with all earlier counts
      (runs/confirmatory/results_confirmatory_2a.json, unchanged). Writes runs/confirmatory/results_confirmatory_final.json.
@@ -57,17 +61,34 @@ def _slug(tag: str) -> str:
     return tag.replace("/", "_").replace(":", "_")
 
 
+REPEAT_GUARD = "token repeat limit reached"   # text of Ollama's own error when it ends an answer that repeats one token
+
+
+def _ended_by_ollama(e: Exception) -> str | None:
+    """D68 DEV-8: the error text if Ollama itself ended the answer because the model repeated one token without end, else None."""
+    import urllib.error
+    if not isinstance(e, urllib.error.HTTPError) or e.code != 500:
+        return None
+    try:
+        body = e.read().decode("utf-8", "replace").strip()
+    except Exception:  # noqa: BLE001
+        return None
+    return f"no answer, ended by Ollama: {body}"[:300] if REPEAT_GUARD in body else None
+
+
 class LoggedOllama(OllamaLLM):
     """The frozen Ollama client; each answer is written to a log first, and a prompt already in the log is not asked again."""
 
     def __init__(self, tag: str, log: Path):
         super().__init__(tag)
-        self.log, self.seen, self.asked, self.reused, self.no_answer = log, {}, 0, 0, 0
+        self.log, self.seen, self.asked, self.reused, self.no_answer, self.ended = log, {}, 0, 0, 0, 0
         if log.exists():
             for line in log.read_text(encoding="utf-8").splitlines():
                 r = json.loads(line)
                 self.seen[r["key"]] = r["answer"]
-                self.no_answer += bool(r.get("error"))
+                guard = REPEAT_GUARD in (r.get("error") or "")
+                self.ended += guard
+                self.no_answer += bool(r.get("error")) and not guard
 
     def chat(self, system: str, user: str) -> str:
         key = hashlib.sha256(json.dumps([self.model, self.digest, system, user]).encode()).hexdigest()
@@ -79,10 +100,15 @@ class LoggedOllama(OllamaLLM):
         try:
             ans = super().chat(system, user)
         except Exception as e:   # D68 DEV-7: no answer within the frozen client's 600 s = an empty answer
-            if not (isinstance(e, TimeoutError) or isinstance(getattr(e, "reason", None), TimeoutError)):
+            guard = _ended_by_ollama(e)   # D68 DEV-8: Ollama ended an answer that repeated one token = an empty answer
+            if guard:
+                ans, err = "", guard
+                self.ended += 1
+            elif isinstance(e, TimeoutError) or isinstance(getattr(e, "reason", None), TimeoutError):
+                ans, err = "", f"no answer within 600 s: {type(e).__name__}: {e}"[:300]
+                self.no_answer += 1
+            else:
                 raise            # any other failure (for example Ollama not running) stops the run; nothing is logged
-            ans, err = "", f"no answer within 600 s: {type(e).__name__}: {e}"[:300]
-            self.no_answer += 1
         with self.log.open("a", encoding="utf-8") as f:
             f.write(json.dumps({"key": key, "seconds": round(time.time() - t0, 2), "answer": ans, **({"error": err} if err else {})},
                                ensure_ascii=False) + "\n")
@@ -129,6 +155,7 @@ def run(tag: str) -> None:
     out = {"study": "Study 2 Part C (H5) and Study 3, confirmatory", "model_tag": tag, "model": m.name, "model_digest": m.digest,
            "seed": m.seed, "temperature": 0, "started_utc": started, "ended_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
            "prompts_asked": m.asked, "answers_reused_from_log": m.reused, "prompts_without_an_answer_in_600_s": m.no_answer,
+           "prompts_ended_by_ollama_repeat_guard": m.ended,
            "frozen_sha256": {f: _sha(f) for f in FROZEN},
            "study2c_accuracy": acc, "study2c_h5_without_picture_items": _h5_without_pictures(rows, T.load_pack()),
            "study2c_tutor_block_rate": block, "study3_ai_written_lessons": s3}

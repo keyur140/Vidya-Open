@@ -75,5 +75,16 @@
   "actual": "During the run (21:32 London, before any result was counted) a small model repeated itself without stopping on one prompt; the frozen client would end the whole run after 600 s. The runner now records such a prompt as an empty answer (wrong for a maths item, invalid for a tutor answer, not shippable for a lesson), logs the error and reports the count. Other failures still stop the run.",
   "reason": "Without it one looping prompt would stop the registered run for every model.",
   "effect": "Can only lower a model's scores; the count of such prompts is reported per model."
+ },
+ {
+  "id": "DEV-8",
+  "date": "2026-12-22",
+  "decision": "D68",
+  "written_before_results": true,
+  "section": "5.4 Part C; 6 Study 3",
+  "registered": "Models run through Ollama at temperature 0 (frozen client vidya/study/llm.py, 600-second read limit, no output-length limit).",
+  "actual": "On 22 December 2026 (07:38 London) the fourth model, phi3.5:3.8b, repeated one token without end on prompt 328 of its 448 (a tutor question). Ollama 0.40.24 ends such an answer itself and returns HTTP 500 with the text 'prediction aborted, token repeat limit reached' (here after 8 min 10 s and 2,906 generated tokens, before the client's 600 s limit). The runner stops on any failure other than the 600 s limit, so the run stopped; a restart with the unchanged runner gave the same error at the same place. Before any result of this model was counted, the runner was changed to record a prompt that Ollama ends with exactly this error as an empty answer, as in DEV-7 (wrong for a maths item, invalid for a tutor answer, not shippable for a lesson), to log the error text and to report the count apart from the 600 s count. Any other failure still stops the run.",
+  "reason": "The same event as DEV-7 (a small model repeating itself), ended by Ollama's own guard instead of the client's time limit. Without the rule the registered run of this model cannot finish.",
+  "effect": "Can only lower a model's scores; the count of such prompts is reported per model. The three models finished earlier have only 600 s cases in their logs and their results are unchanged."
  }
 ]

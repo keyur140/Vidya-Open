@@ -1530,6 +1530,32 @@ This can only lower a model's scores.
 One small model got stuck repeating itself. Instead of letting that stop the whole test, a stuck answer now counts as a wrong answer, and we
 report how often it happened.
 
+### Addendum 2 to D68 (2026-12-22, 08:15 London, during the run of the fourth model, before any result of that model was counted): an answer that Ollama ends itself
+**What happened.** The fourth model, phi3.5:3.8b (started 04:47 London on 22 December), stopped at 07:38 on prompt 328 of its 448, a tutor
+question. The model repeated one token without end. Ollama 0.40.24 ends such an answer itself and returns HTTP 500 with the text
+`prediction aborted, token repeat limit reached` (here after 8 min 10 s and 2,906 generated tokens, so before the client's 600-second limit of
+DEV-7). The runner stops on every failure that is not the 600-second limit, so the run stopped. The 327 answers given so far are in the answer
+log and are kept. A restart at 07:53 with the unchanged runner, plus a printout of the error text (a helper outside the repository), gave the
+same error at the same place (temperature 0, fixed seed), so repeating the prompt cannot give an answer.
+**Decided now, before any count for this model:** a prompt that Ollama ends with exactly this error is recorded as an empty answer, the same as
+DEV-7 (wrong for a maths item, invalid for a tutor answer, not shippable for a lesson). The error text is written to the answer log, and such
+prompts are counted apart from the 600-second ones (`prompts_ended_by_ollama_repeat_guard` in the result). Any other failure still stops the
+run. Deviation DEV-8 in `deviations.json`. This can only lower the model's scores. The changed runner was checked on a fake model in a temporary
+folder (the new error gives an empty logged answer, a different HTTP 500 still stops the run, a restart reads the counts back from the log).
+**What had been seen when this was written.** No result file of this model exists and none of its answers was scored. While looking for the
+cause, the time each answer took and the first 60 characters of six maths answers were printed; they were not checked for correctness. The
+three models finished earlier (results written on 19 and 22 December) have only 600-second cases in their logs (SmolLM2 21, Qwen2.5 12,
+OLMo 7); their results are not touched. phi3.5 had 8 such cases in its first 327 prompts.
+**Speed.** On this machine (4 CPU cores) phi3.5 writes about 6 to 8 tokens a second, and Ollama gave it a context window of 4,096 tokens, so
+a very long answer cannot end within 600 seconds.
+**Left to the author** (asked on 22 December): keep this rule, under which the run continues, or report phi3.5 as not completed and analyse
+three models. The answer log keeps the reason for every empty answer, so either reading can be computed from the same files.
+
+### In plain words (addendum 2)
+The last and largest of the four small models got stuck repeating one word. The model program noticed, ended that answer with an error, and
+that stopped our test. As with the earlier rule for answers that take longer than ten minutes, such an answer now counts as no answer (a wrong
+answer), and we report how often it happens. This was written down before any score of this model was looked at.
+
 ## Decision D69 (2026-12-18, 22:25 London): new English lessons for every open-curriculum topic no lesson teaches (written before any lesson was drafted)
 **Goal (the author's request, 18 Dec 21:31-21:58):** English first, at the level of the 0.1.0 lessons: a starter lesson for every topic of every
 open curriculum or open topic list that can be read, at all nine levels, with no duplicates; translation only afterwards.
