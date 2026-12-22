@@ -9,9 +9,11 @@ each take one request at a time) instead of the API batch. An answer is stored o
 
   python3 cloud_write.py claim [--from-end] [--worker NAME]   -> prints the next free request id and claims it
   python3 cloud_write.py prompt RID                             -> prints the full instructions + request for RID
+  python3 cloud_write.py prompt RID --short                     -> the request only (for a writer that has read the instructions)
   python3 cloud_write.py submit RID FILE.json                   -> runs the checks; stores the answer if it passes
   python3 cloud_write.py status                                 -> counts
   python3 cloud_write.py submit RID FILE.json --replace         -> puts a corrected answer in place of the stored one
+  python3 cloud_write.py submit RID FILE.json --model NAME      -> also stores the model name the writer states it runs on
 Results: runs/gaps/cloud_lessons.jsonl (one line per passing lesson, with the source codes of its topic, so stored lessons
 survive a rebuild of the request list: gap_requests.py leaves out topics that already have a stored lesson). A key term
 must also differ from the key terms of stored lessons of the same field.
@@ -76,7 +78,8 @@ def main() -> None:
     elif cmd == "prompt":
         r = by[sys.argv[2]]
         ex = json.dumps({"field": "0000", "lessons": [{**e, "topic": i + 1} for i, e in enumerate(W.G.EXAMPLES)]}, ensure_ascii=False)
-        print(W.SYSTEM + ex + "\n\n=== REQUEST ===\n" + W.user_prompt(r)
+        head = "" if "--short" in sys.argv else W.SYSTEM + ex + "\n\n"
+        print(head + "=== REQUEST ===\n" + W.user_prompt(r)
               + "\nAnswer with the JSON object only. Allowed picture icons are exactly those in the list above.")
     elif cmd == "submit":                                       # submit RID FILE [--replace]
         rid, f = sys.argv[2], Path(sys.argv[3])
@@ -123,6 +126,9 @@ def main() -> None:
         recs = [{"rid": rid, "field": r["field"], "level": r["level"], "hint": tp[l["topic"]]["hint"],
                  "sources": [f"{s['curriculum']}:{s['code']}" for s in groups[tp[l["topic"]]["gid"]]["sources"]],
                  "lesson": l, "via": "cloud", "written_utc": now} for l in data["lessons"]]
+        if "--model" in sys.argv:                               # the writer's own statement; records before 21 Dec 2026 have none
+            for x in recs:
+                x["writer_model"] = sys.argv[sys.argv.index("--model") + 1]
         tmp = OUT.with_suffix(".tmp")
         tmp.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rest + recs), encoding="utf-8")
         tmp.replace(OUT)

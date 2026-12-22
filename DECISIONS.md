@@ -1571,3 +1571,29 @@ the lowest level, and a field tie goes to the field whose ISCED name is closest 
 characters; taught terms are listed as written and compared with the term gate's spelling rule; (6) lessons written in the cloud are stored one
 per line with their topics' source codes, so they survive a rebuild; a stored lesson whose topic moved field or level is set aside, not used
 (63 set aside, 120 kept). Result: 19,534 uncovered topics, 17,420 planned lessons, no repeated title hint; 17,300 still to write.
+
+**Addendum 2 (2026-12-22, 04:45 London; before API round 3 is sent).**
+*What happened since the first addendum.* API round 1 was sent on 18 Dec at 23:33 (350 requests, 1,887 lessons, every request passed the format
+checks, US$27.21 with the pilot). Round 2 was sent on 19 Dec at 00:45 from the request file of commit 9c077a8 (193 requests, 1,077 lessons,
+US$20.08), so US$47.29 of the US$50 was spent. A further round (`gen_gap_lessons.py --round N`) has no new pilot: its price per lesson is the
+earlier rounds' measured rate times 1.25, and the earlier rounds' spend counts against the same limit. Results: `scripts/added_content/runs/gaps/`
+and `r2/` (commit f618258). One check across every written gap lesson (`gap_collect.py`: ids, titles, key terms inside a field, near copies at
+MiniLM cosine >= 0.90, shape) found, in the first 5,760 lessons, 56 ids used twice, 51 titles used twice, 969 key terms used more than once and
+54 near copies, almost all between parallel API requests of one field; none clashed with an existing lesson. 1,190 lessons were changed by hand
+under the D65 term rule (`gap_fix.py`; keeper = lowest level, then API round 1, round 2, cloud; record `runs/gaps/gap_fixes.jsonl`), after which
+the same check shows 0 in every row (commit 43a8df9).
+*Limit raised by the author* (21 Dec 2026, 23:59 London: "Also use api for about another 20dollers may be for speed so"): US$20.00 of new
+spending, so the limit for the whole job is now **US$67.29** (US$47.29 spent plus US$20.00). Round 3 is sent with `--round 3 --max-usd 67.29`
+from the request file of this commit; by the script's arithmetic that is 147 requests and 849 lessons (L3-0613-001 to L3-0821-001), estimated
+US$16.90, with 15 % of the new money kept for retries. Everything beyond it is still written in the cloud session under the same checks.
+*Who writes in the cloud.* The writers are workers of the cloud session. By the session's record they ran on claude-opus-5-5 until 19 Dec
+07:10 UTC (3,238 stored lessons). From 21 Dec the session runs on claude-fable-5-2. 81 lessons stored on 21 Dec between 23:14 and 23:35 UTC
+carry no model name (the worker was not asked for it); from 23:37 UTC each stored lesson carries `writer_model`, the model id the worker itself
+states (`cloud_write.py submit --model`). The session's usage allowance stopped the cloud work three times (19 Dec 03:33 to 05:40 UTC; 19 Dec
+07:10 UTC to 21 Dec 23:13 UTC; 22 Dec 00:23 to 04:10 UTC); stored lessons were not affected. State at this addendum: 6,688 of 17,420 planned
+lessons written (2,964 by the API, 3,724 in the cloud), 10,732 to write.
+
+### In plain words (addendum 2)
+The first two paid rounds wrote 2,964 lessons for $47.29. One check then looked at all new lessons together and found repeats, mostly because
+requests for the same subject ran side by side; 1,190 lessons were changed by hand until no repeat was left. The author has now allowed $20
+more for the AI service, which pays for about 850 further lessons. All the others are still written here, under the same checks.

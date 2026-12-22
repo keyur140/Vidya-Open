@@ -194,8 +194,9 @@ def main() -> None:
             extra_t.setdefault(fld, []).append(f"level {l.get('level')}: {l.get('title')}")
             extra_k.setdefault(fld, set()).update(m[0].strip().lower() for m in G.GAP.findall(" ".join(l.get("facts") or [])))
             taken.add(l.get("id"))
-        for r in reqs:
-            r["existing"] = r["existing"] + extra_t.get(r["field"], [])
+        for r in reqs:                                         # a request file built after 19 Dec already lists written lessons:
+            have = set(r["existing"])                          # a title is listed once
+            r["existing"] = r["existing"] + [t for t in extra_t.get(r["field"], []) if t not in have]
             r["taught"] = sorted(set(r["taught"]) | extra_k.get(r["field"], set()))
     st = state()
     if a.cmd == "show":
