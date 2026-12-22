@@ -1,0 +1,294 @@
+{
+"batch": 512,
+"reader": "R176",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:36Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0512-003:antimicrobial_surfaces",
+"sha": "f0c955d2ac9f70ba",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L8-0916-004:drug_induced_liver_injury",
+"sha": "981f744e4de84697",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "api_round2:L3-0541-024:sine_cosine_rules_triangle_area",
+"sha": "f1d46b2c2ef26fec",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "The sine rule and the cosine rule are named and the activity asks the learner to use the cosine rule, but neither formula is ever given. Add a/sin A = b/sin B = c/sin C and a² = b² + c² − 2bc cos A (Heron's formula is also only named)."
+}
+]
+},
+{
+"n": 4,
+"ref": "api_round1:L2-0533-007:refraction_and_lenses",
+"sha": "8b902eb95966b74a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L5-0421-002:how_law_protects_animals_in_human_care",
+"sha": "8cc1dc95ddca65d0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L3-1032-003:how_buildings_limit_fire",
+"sha": "4b86172b200fad16",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L6-0531-055:four_reactions_of_acids",
+"sha": "23ba8b4dbce742d8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "api_round2:L3-0215-001:romantic_and_modern_western_music",
+"sha": "e2554c9ac0fed64d",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "facts 1 and 2, alternatives 'Romanticism' and 'atonality'",
+"what": "With these accepted alternatives the sentences read '... is the Romanticism period' and 'Music that avoids having a home key is called atonality music', which are not well formed. Remove both alternatives and keep 'Romantic' and 'atonal'."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L4-0211-007:creating_mood_with_stage_lights",
+"sha": "a81b28919ef0ad57",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L4-0416-003:knowing_the_drinks_you_sell",
+"sha": "197a031336dde2cf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L8-0714-002:metasurfaces_and_reflectarrays",
+"sha": "f8747fa576da256c",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'high-impedance surface'",
+"what": "With this accepted alternative the sentence reads '... is an high-impedance surface', which is not well formed. Reword so that the article is not fixed, or remove the alternative."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L8-0511-036:biology_and_control_of_scale_insects",
+"sha": "9e931a1eba4e0b4c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L8-0722-011:rare_earth_phosphors_and_upconversion",
+"sha": "d8c340502eb4e15d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "'white led' should be 'white LED'; in lower case it reads as the verb 'led'."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L5-0915-005:movement_techniques_and_posture",
+"sha": "1b5e9a646a33dcac",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, alternative 'static'",
+"what": "'... holding the position still for a time is called static' is incomplete; the name is 'static stretching'. Remove 'static' alone."
+},
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The calf muscle, triceps and tongue are implausible as breathing muscles; use the intercostal or abdominal muscles, with a fitting explanation."
+}
+]
+},
+{
+"n": 15,
+"ref": "api_round1:L1-0541-004:estimate_then_measure",
+"sha": "4efedd6f004b9a8a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0414-002:managing_customer_relationships",
+"sha": "cb9511992100f6bd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L8-0314-042:religion_and_politics_in_nigeria",
+"sha": "1ae81854496ab7bc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "api_round1:L1-0613-007:finding_and_fixing_errors",
+"sha": "fdc5afd8d037facf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L4-0732-010:checking_the_ground_for_an_airport",
+"sha": "cac525dffea6e2d3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L6-0613-008:file_locations_and_csv_data_in_python",
+"sha": "646acde3cea752ef",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz and body",
+"what": "The key contrast, an absolute path, is never named and is missing from the options; 'web address' and 'file size' are easy to rule out for a bachelor's learner. Name absolute and relative paths in the body and use 'absolute path' as a wrong option."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L8-1022-004:safety_evaluation_index_systems",
+"sha": "4e99bf02aa250ba7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "api_round1:L1-0232-010:taking_turns_when_we_talk",
+"sha": "fb12abcadfe853ab",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'A good listener looks at the speaker' is stated as a general rule, but in some cultures, and for some children such as some autistic children, looking away is normal and respectful. Say 'pays attention to the speaker'."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L6-0531-019:from_pyruvate_to_acetyl_coa",
+"sha": "24dd428a4429b20a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L5-0613-018:software_built_into_devices",
+"sha": "433e1a01546f2794",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "A web page, a spreadsheet and a video file are implausible as software that controls hardware. Use options such as an application program or an operating system, with clear explanations."
+}
+]
+},
+{
+"n": 25,
+"ref": "api_round1:L2-0222-004:reading_history_sources",
+"sha": "3c5b52f14be0d5f7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0533-068:how_the_eye_forms_an_image",
+"sha": "38bf02c004523426",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "facts, quiz and worked example, level",
+"what": "Naming the retina and cornea, with a worked example that needs no calculation, is lower-secondary content in a bachelor's physics lesson. Use lens power in dioptres or the thin-lens equation for near and far focus."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L5-0612-002:how_routers_compare_paths",
+"sha": "50710f22bdd067bf",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'static'",
+"what": "With this accepted alternative the sentence reads 'A network path that an administrator enters by hand is called a static', which lacks its noun. Remove 'static' alone and keep 'static route'."
+},
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "A password, a file name and a serial number are implausible; use terms such as bandwidth, hop limit or port number."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0312-005:living_together_with_different_beliefs",
+"sha": "48b18ee3b6a61fda",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'Absolute monarchy' and 'class struggle' are plainly not Rawls's terms for agreement. Use closer ones such as 'original position' or 'veil of ignorance'."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L4-0711-003:cleaning_natural_gas",
+"sha": "495465630911076f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L5-0541-033:making_a_square_to_solve_an_equation",
+"sha": "7ed9452dcb829cb3",
+"verdict": "pass",
+"issues": []
+}
+]
+}

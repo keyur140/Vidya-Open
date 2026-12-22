@@ -1,0 +1,282 @@
+{
+"batch": 506,
+"reader": "R179",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:36Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0232-011:literature_and_music_together",
+"sha": "54f25d7e87102605",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0511-027:how_bacteria_share_genes",
+"sha": "85f3aa6cdc277b36",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L4-0721-003:stopping_disease_in_animal_products",
+"sha": "0b134e1d0ef8490b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "api_round2:L3-0511-003:how_scientific_ideas_change",
+"sha": "6d9e0ae30d97e292",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example, answer",
+"what": "The answer 'Living things come from other living things' is wider than the evidence and than step 2. The jar experiment shows that maggots come from flies, not from the meat; say that, and add that it counts against spontaneous generation."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0715-020:bilateral_teleoperation",
+"sha": "7af34c4b6af44381",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L3-0811-002:how_soil_layers_develop",
+"sha": "28dc08e803bd1797",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "api_round2:L3-0215-003:romantic_and_modern_music",
+"sha": "52f367ed80eece71",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, 'romantic period'",
+"what": "Written in lower case here but 'Romantic period' in the body and worked example; use the capital throughout."
+}
+]
+},
+{
+"n": 8,
+"ref": "api_round1:L2-0511-004:fertilisation_and_growing_embryo",
+"sha": "81bd4e24a9011f60",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L6-0321-004:fair_reports_on_the_environment",
+"sha": "a581add9d3507cd1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L4-0722-007:coatings_that_give_glass_new_abilities",
+"sha": "a3ab1c8547af4a3f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L6-0533-031:what_stays_the_same_between_viewpoints",
+"sha": "cff7308db6670567",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L8-0714-021:parallel_speedup_and_roofline_model",
+"sha": "877f0fdb31342fb6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "api_round2:L3-0541-014:similarity_through_enlargement",
+"sha": "82a88a6ca5b06be8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L3-0732-004:planning_before_you_build",
+"sha": "264d149722250c85",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'Guest list', 'price tag' and 'timetable' are not plausible for upper secondary learners, so the quiz tests little. Options such as 'working drawing', 'order of work' or 'risk assessment' would be better."
+}
+]
+},
+{
+"n": 15,
+"ref": "api_round1:L2-0541-002:inequalities_and_modelling",
+"sha": "f5f2246ded709db0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0313-027:when_use_becomes_addiction",
+"sha": "1acdf2df6e85df1f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "api_round2:L3-0312-005:who_can_see_your_data",
+"sha": "a1d5e3b0344daa6f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L8-0111-006:school_and_teacher_policy_in_brazil",
+"sha": "3df0c18c9b1b7de7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L8-0912-026:clusterin_extracellular_chaperone",
+"sha": "ce5ce51853a1f3fe",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'extracellular chaperone'",
+"what": "'Proteins that bind ... are called extracellular chaperone' is not well formed. The main answer in the plural is right; drop the singular alternative or reword the sentence."
+},
+{
+"code": "M",
+"where": "quiz, wrong options 2 and 3",
+"what": "The question asks 'which apolipoprotein?', but albumin and transferrin are not apolipoproteins, so they can be ruled out from the wording. Use for example apolipoprotein B and apolipoprotein A-I."
+}
+]
+},
+{
+"n": 20,
+"ref": "cloud:L8-0521-001:stochastic_hydrology_simulation",
+"sha": "c628cdad78da710d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 2, why wrong",
+"what": "Says sensitivity analysis changes one input at a time and is not random sampling of many inputs. That describes only local (one-at-a-time) analysis; global sensitivity analysis varies many inputs together, often by Monte Carlo sampling. Say that its aim is to find which inputs matter most."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L3-0713-023:lights_and_heating_that_follow_demand",
+"sha": "296eac8612816b4e",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'smart home'",
+"what": "'The automatic control of lighting, heating and appliances in a house is called smart home' is not true or well formed: a smart home is the house that has such control, not the control itself. Drop the alternative."
+},
+{
+"code": "M",
+"where": "body and deeper note, 'programme'",
+"what": "For instructions that run a control system the usual spelling is 'program', also in British English."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L5-0541-026:shortening_polynomial_fraction",
+"sha": "794182acef1c4aa8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0312-014:robust_governance_in_turbulent_times",
+"sha": "191d45d90683e6ea",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "Calls polycentric 'Elinor Ostrom's term'. She made it well known, but it was used earlier by Michael Polanyi and, for government, by Vincent Ostrom, Tiebout and Warren (1961). Say 'the term used by Elinor Ostrom and others'."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L8-0722-023:phonon_thermal_transport",
+"sha": "8833238ea99d4c8c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L8-0314-042:risk_perception_and_the_risk_society",
+"sha": "a32578f1fcfde370",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0533-040:allowed_notes_of_open_and_closed_pipes",
+"sha": "21da9d85cb2c0cd7",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "A bottle with a neck acts mainly as a Helmholtz resonator, whose note depends on the air volume and the neck, not as a simple closed pipe. Saying 'the shorter air column gives a higher note' misleads at bachelor level; use a straight tube or test tube, or explain the difference."
+}
+]
+},
+{
+"n": 27,
+"ref": "api_round1:L2-0715-001:design_user_needs_specifications",
+"sha": "bfd7701c4ff5e5cc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L8-0222-013:memory_after_state_violence",
+"sha": "1edc07fe0039bfb7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L6-0542-019:setting_out_a_hypothesis_test",
+"sha": "eb0a3ab71c30fe85",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "The clue 'number calculated from sample data and used to decide whether to reject the null hypothesis' also fits the p-value, so a learner with a correct answer could be marked wrong. Add for example 'such as z or t'."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L8-0732-002:site_layout_planning",
+"sha": "ee60437a87b3b8d1",
+"verdict": "pass",
+"issues": []
+}
+]
+}

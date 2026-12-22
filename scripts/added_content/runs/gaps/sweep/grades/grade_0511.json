@@ -1,0 +1,295 @@
+{
+"batch": 511,
+"reader": "R170",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:36Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L6-0413-020:structured_tools_for_new_ideas",
+"sha": "47fda0486c6e8232",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'Bookkeeping', 'stocktaking' and 'line management' are not approaches to creative problem solving, so a bachelor's student can rule them out at once. Methods such as 'brainstorming', 'Six Sigma' or 'SWOT analysis' would be real alternatives."
+}
+]
+},
+{
+"n": 2,
+"ref": "cloud:L8-0111-002:reasoning_in_organic_chemistry",
+"sha": "c5a6a9e2db3682cf",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The quiz tests a school-chemistry symbol with 'equals sign', 'plus sign' and 'state symbol' as alternatives, which is far too easy for a doctoral lesson. Test fact 2 (threshold concept) instead, or use symbols such as the equilibrium, resonance and fishhook (single-electron) arrows."
+}
+]
+},
+{
+"n": 3,
+"ref": "cloud:L3-1014-001:building_endurance_step_by_step",
+"sha": "5f20f2bca6fbba9b",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'capillary'",
+"what": "The sentence is plural: 'The smallest blood vessels ... are the capillary' is not well-formed. Keep only 'capillaries'."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L8-0421-001:in_house_counsel_and_compliance",
+"sha": "ed71d73985047071",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'in-house lawyer'",
+"what": "With this alternative the sentence reads 'A lawyer employed by a company ... is in-house lawyer', which lacks the article 'an'. Only the uncountable-style 'in-house counsel' and 'corporate counsel' fit; reword the sentence or remove the alternative."
+},
+{
+"code": "M",
+"where": "worked example",
+"what": "A share of 120 000 out of 300 000 is a school percentage exercise and does not test any idea about in-house counsel or compliance at doctoral level."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0311-008:from_school_to_first_job",
+"sha": "9de2707378f8ddcd",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'scarring effect'",
+"what": "'... is called scarring effect' lacks an article ('the scarring effect' or 'a scarring effect'). Reword the sentence or put the article into the alternative."
+}
+]
+},
+{
+"n": 6,
+"ref": "api_round2:L3-0521-003:integrated_resource_management",
+"sha": "345710fdcca498b8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L6-0613-013:networks_with_many_layers",
+"sha": "77e5ae7b3b0cef58",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'hidden layer'",
+"what": "The sentence is plural: 'The layers of a neural network that lie between ... are called hidden layer' is not well-formed. Keep only 'hidden layers'."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L8-0732-007:passive_solar_heating_and_ventilation",
+"sha": "4c7d92a4ed75acfa",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "api_round1:L1-0511-008:systems_made_of_parts",
+"sha": "c8510340efa8ec21",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "api_round2:L3-0312-005:forms_of_government_around_the_world",
+"sha": "ff1f8907fee2b9f6",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'dictatorship'",
+"what": "The sentence is '... is called an [[...]]', so this alternative gives 'an dictatorship', which is not well-formed. Move the article into the blank or remove the alternative."
+}
+]
+},
+{
+"n": 11,
+"ref": "api_round1:L3-0211-005:choosing_charts_visualise_data",
+"sha": "f516373feb4eddd0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L8-0314-014:discourse_analysis_of_pandemic_language",
+"sha": "5b896718e56dfc04",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L6-0313-024:presenting_the_self",
+"sha": "32b58b34a665ae99",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "api_round1:L2-0511-001:analysing_science_in_the_news",
+"sha": "dccf4cc26a65cea9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L5-0231-003:lipspeaking_clear_message",
+"sha": "6c3a984e677234f1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L8-0421-012:insider_trading_and_investment_fraud",
+"sha": "ac1d84a894666bc1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L6-0715-005:pressure_and_salt_in_the_sea",
+"sha": "d6864d9d25a421dd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L8-0314-049:measuring_stalking_and_cyberstalking",
+"sha": "9facaacf7288f565",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L8-0715-002:error_estimates_and_solvers",
+"sha": "0ffb2535d06bd03d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'multigrid'",
+"what": "'An iterative solver ... is the multigrid' reads badly; it should be 'the multigrid method' or 'multigrid' without the article."
+}
+]
+},
+{
+"n": 20,
+"ref": "cloud:L5-0914-002:finding_the_microbe_behind_illness",
+"sha": "4b10b389586fb7a2",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'Blood pressure test', 'X-ray imaging' and 'pH paper' do not colour bacteria at all, so they are implausible for a tertiary diagnostics student. Other staining methods, such as acid-fast or spore staining, would be real alternatives."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L5-0322-001:linking_it_controls_to_business_goals",
+"sha": "47ec1e1b74e7e03a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L7-0716-002:filling_seats_and_planning_routes",
+"sha": "91bad6633379460e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz and worked example",
+"what": "The level is low for a master's lesson: 'exchange rate' and 'climb rate' are easy to rule out, and the example is a single break-even division. Options such as 'yield' or 'unit revenue', and an example with seat kilometres or fare classes, would fit better."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L8-0916-007:nanocarriers_for_herbal_compounds",
+"sha": "5d22f09fac23675e",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'liposomes'",
+"what": "The sentence is 'A spherical vesicle ... is called a [[...]]', so this alternative gives 'a liposomes', which is not well-formed. Keep only 'liposome'."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L8-0541-013:prime_ideals_and_noetherian_rings",
+"sha": "06164a9b78c16a4b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L4-0416-012:from_goods_supply_to_payment",
+"sha": "102b7090ef287cc6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L6-0541-007:ways_of_writing_a_derivative",
+"sha": "4e6ae81b2c3dcdca",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "api_round2:L3-0413-008:business_plan_to_action_plan",
+"sha": "2ac5ae01acecb744",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L4-0211-012:setting_up_and_placing_a_projector",
+"sha": "2a554728966cc65f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L6-0533-041:handling_very_large_numbers_in_astronomy",
+"sha": "0e9e68a724f4f3ef",
+"verdict": "serious",
+"issues": [
+{
+"code": "S5",
+"where": "whole lesson",
+"what": "Writing numbers as powers of ten, naming the exponent and defining a million are lower-secondary content, not bachelor's physics. A bachelor's lesson would need, for example, the parsec and parallax, astronomical magnitudes, logarithmic scales or error propagation in order-of-magnitude estimates; otherwise the lesson belongs at level 2 or 3."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L6-0312-013:people_groups_and_rules_among_states",
+"sha": "d1bcfce6fad63d6b",
+"verdict": "pass",
+"issues": []
+}
+]
+}
