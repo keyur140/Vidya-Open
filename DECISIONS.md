@@ -1879,3 +1879,54 @@ given so far are kept and reported.
 Until now only programs have checked the 17,715 new lessons. Now a separate reader, who is told nothing about how a lesson was made,
 reads each one and marks it pass, minor or serious by a list of rules that was fixed before the reading began. Everything the
 readers find is then corrected, and afterwards fresh random samples are audited until one has no serious fault.
+
+**Addendum 10 (2026-12-22, 19:52 London; result of the blind reading, and the design of the corrections, fixed before any correction is stored).**
+*Result of the reading.* 590 of the 591 batches were graded between 16:40 and 19:41 UTC by 202 reader runs (claude-opus-5-6); no
+reader ran between 16:44 and 19:13 UTC (usage allowance used up). 17,685 lessons were read: 11,404 pass (64.5%), 4,940 minor
+(27.9%), 1,341 serious (7.6%). Lessons by code (a lesson can carry several): S4 1,180; S5 77; S1 75; S3 12; S2 3; S6 2; minor 5,307.
+The grades are in `runs/gaps/sweep/grades/` (commit 079df27) and are not changed by anything below.
+*Not read.* Batch 566 (30 lessons). Its reader run was ended by the model's safeguards (category "general_harms") before it gave
+any grade. The batch was not sent again and nobody else read it. The user was asked on a card at 19:42 UTC: hold the 30 back, try
+once with another model, or remove them. Until the user answers, no rule and no fixer touches these 30 lessons and they are not
+offered to learners.
+*What the readers reported about their own grading.* Many readers wrote, after their grades were stored, that they had marked the
+same fault (an accepted answer that does not fit its sentence: wrong article, wrong number, a doubled word) serious in some lessons
+and had passed it in others. The grades stay as given. Two consequences: the S4 count above is not a full count of that fault, and
+the two mechanical rules below run over every read lesson, not only over the lessons a reader marked.
+*Step 1, by rule (`scripts/added_content/gap_sweep_fix.py auto`).* An accepted alternative of a blank is removed; the key term
+stays; where the removed alternative was the stored quiz answer, the quiz answer becomes the key term.
+Rule 1: an alternative that a reader's finding quotes as not fitting or as wrong. A quoted word is left where the reader's sentence
+says to accept or keep it, or calls it fine. Rule 2: "a" or "an" stands before the blank and the alternative takes the other one
+(initials read letter by letter are decided by their first letter; cases the rule cannot tell, such as "NATO" or "herb", are left).
+Rule 3: the alternative repeats the word that stands directly after or before the blank.
+The rules were tried without storing anything, and samples of what they would remove were read (the proposed removals, not the
+grades). Two things were changed after that: the "accept or keep" exception of rule 1 was added, and a planned rule on number (the
+alternative is the key term in the other number while the words before the blank fix the number) was dropped as a rule, because
+its cases need judgment ("are called kelp" and "a request for proposals" read well, "are called intron" does not). These cases go
+to a fixer as a note instead. Trial result of the final rules: 1,989 lessons changed; removals by rule 1 2,049, rule 2 328, rule 3
+1; 34 quiz answers set to the key term; for 1,062 lessons these removals cover every finding of the reader.
+*Consequence for learners.* The app accepts a typed answer that equals the key term or a listed alternative (case, spaces,
+punctuation and a leading article are ignored). After a removal, a learner who types the removed form is marked wrong, for example
+the singular where the key term is plural. This is the rule the first 613 added lessons were held to (addendum 7). Whether the app
+itself should accept the other number of a key term is a separate decision about the app and is not taken here.
+*Step 2, by fixers (`gap_sweep_fix.py claim / show / submit`).* 5,315 lessons in 254 units of up to 25 lessons of one field,
+serious first: 5,219 with findings that step 1 does not cover, and 96 that no reader marked but that carry a note of the tool (the
+key term itself takes the other article: 1 note; number cases to judge: 141 notes). A fixer is an agent (claude-opus-5-6) started
+with one brief (`/home/user/work/gapnotes/sweep_fix_brief.md`, scratch). It sees the lesson, the reader's words, the tool's notes
+and the key terms and titles already used in the field. It checks the reader's claim, corrects what the finding requires and
+leaves the rest of the lesson as it is. Where following the reader would make the lesson false, the lesson stays, the fixer
+records why, and these cases are counted and reported (`runs/gaps/sweep/fix_done.jsonl`, kind "reader_not_followed"). The tool
+stores a correction only if the lesson's id, level and topic are unchanged, shape and length rules hold, no blank mark stands
+outside the facts, rules 2 and 3 find nothing, and the field's checks (ids, titles, key terms, near-repeats) are not worse than
+before. Every correction is stored as a new line in `runs/gaps/gap_fixes.jsonl` with its reason; earlier versions stay in the file.
+*Limits, known now.* The fixers are the same model as the writers of the cloud lessons and as the readers. They look nothing up.
+A corrected lesson is not read again by a reader, except where it falls into the sample audit that follows (its design is fixed
+in the next addendum before the sample is drawn). The check of facts against three sources is a separate, later step.
+*After the corrections.* The full check (`gap_collect.py`) is run again and must show 0 in every count.
+
+### In plain words (addendum 10)
+The readers read 17,685 of the 17,715 lessons. About two in three passed, about one in four had a small fault and about one in
+thirteen a serious one. Most serious marks are about extra accepted answers that do not fit their sentence, such as "a argument".
+Those are removed by fixed rules; a learner must then type the main answer or one of the answers that still fit. Every other fault
+goes to a fixer together with the reader's words. One batch of 30 lessons was not read, because the model's safety filter stopped
+its reader; those lessons wait for the user's decision and are not shown to learners.
