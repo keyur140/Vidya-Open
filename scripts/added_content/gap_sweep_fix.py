@@ -23,6 +23,9 @@ changed), and an accepted answer is the key term in the other number while the w
   python3 gap_sweep_fix.py show UNIT            -> the lessons of the unit with the readers' findings
   python3 gap_sweep_fix.py terms UNIT           -> key terms and titles already used in the unit's field
   python3 gap_sweep_fix.py submit UNIT FILE     -> checks and stores
+      FILE: {"fixes": [{"ref", "set": {"dotted.path": value}, "why"} | {"ref", "lesson": {...}, "why"} | {"ref", "unchanged": true, "why"}]}
+      "not_followed" (optional, with "set" or "lesson"): which finding of the reader was not followed, and why
+  python3 gap_sweep_fix.py render OUTDIR        -> OUTDIR/UNIT.txt (as `show`) and OUTDIR/FIELD.terms.txt (as `terms`) for every open unit
   python3 gap_sweep_fix.py status
 """
 from __future__ import annotations
@@ -57,6 +60,8 @@ SINGULAR_CUE = {"a", "an", "one", "each", "every", "another"}
 PLURAL_CUE = re.compile(r"\b(?:are|were)(?: often| also| sometimes| usually| commonly| collectively| together)? (?:called|known as|termed|named)(?: the)?\s*$", re.I)
 PLURAL_WORD = {"these", "those", "many", "several", "two", "three", "four", "five", "six", "both", "various", "multiple"}
 STOP = {"the", "and", "for", "its", "his", "her", "are", "was", "not", "that", "this", "with", "from"}
+LV = {0: "early childhood, ages 3 to 5", 1: "primary, ages 6 to 11", 2: "lower secondary", 3: "upper secondary", 4: "post-secondary vocational",
+      5: "short-cycle tertiary", 6: "bachelor's degree", 7: "master's degree", 8: "doctoral"}      # as shown to the readers (gap_sweep.py)
 
 
 def article(form: str) -> str | None:
@@ -215,6 +220,24 @@ def stray(l: dict) -> list[str]:
     return ["'[[' or ']]' stands outside the facts"] if "[[" in rest or "]]" in rest else []
 
 
+def terms_text(f: str, rows: list[dict], terms: dict, titles: dict) -> str:
+    return (f"Titles already used in field {f}:\n" + "; ".join(sorted(titles[f] | {r['lesson'].get('title', '').lower() for r in rows}))
+            + f"\n\nKey terms already used in field {f} (normalised):\n" + ", ".join(sorted(terms[f] | {k for r in rows for k in C.keys(r['lesson'])})) + "\n")
+
+
+def unit_text(u: str, f: str, todo: list[str], q: dict, by: dict) -> str:
+    out = [f"UNIT {u}: {len(todo)} lessons to correct (field {f})."]
+    for ref in todo:
+        it, r = q["items"][ref], by[ref]
+        out.append(f"\nREF {ref} (level {r['level']} = {LV.get(r['level'], '')}; reader's verdict: {it['verdict']})")
+        out += [f"  - [{iss['code']}] {iss['where']}: {iss['what']}" for iss in it["issues"]]
+        out += [f"  - [rule] {m}" for m in it["tool"]]
+        if it["removed_by_tool"]:
+            out.append("  (already done by rule, nothing to do: removed alternative " + "; ".join(it["removed_by_tool"]) + ")")
+        out.append(json.dumps(r["lesson"], ensure_ascii=False))
+    return "\n".join(out) + "\n"
+
+
 def main() -> None:
     cmd = sys.argv[1]
     CLAIMS.mkdir(parents=True, exist_ok=True)
@@ -317,28 +340,33 @@ def main() -> None:
             print(u)
             return
         print("NONE")
+    elif cmd == "render":
+        out = Path(sys.argv[2])
+        out.mkdir(parents=True, exist_ok=True)
+        rows = C.collect()
+        by = {r["ref"]: r for r in rows}
+        terms, _, titles = F.existing()
+        n = 0
+        for u, refs in q["units"].items():
+            todo = [x for x in refs if x not in dn]
+            if not todo:
+                continue
+            f = u.split("-")[0]
+            (out / f"{u}.txt").write_text(unit_text(u, f, todo, q, by), encoding="utf-8")
+            if not (out / f"{f}.terms.txt").exists() or u.endswith("-01"):
+                (out / f"{f}.terms.txt").write_text(terms_text(f, [r for r in rows if r["field"] == f], terms, titles), encoding="utf-8")
+            n += 1
+        print(f"{n} units written to {out}")
     elif cmd in ("show", "terms"):
         u = sys.argv[2]
         f = u.split("-")[0]
         rows = [r for r in C.collect() if r["field"] == f]
         if cmd == "terms":
             terms, _, titles = F.existing()
-            print(f"Titles already used in field {f}:\n" + "; ".join(sorted(titles[f] | {r['lesson'].get('title', '').lower() for r in rows})))
-            print(f"\nKey terms already used in field {f} (normalised):\n" + ", ".join(sorted(terms[f] | {k for r in rows for k in C.keys(r['lesson'])})))
+            print(terms_text(f, rows, terms, titles))
             return
         by = {r["ref"]: r for r in rows}
-        todo = [x for x in q["units"][u] if x not in dn]
-        print(f"UNIT {u}: {len(todo)} lessons to correct (field {f}).")
-        for ref in todo:
-            it, r = q["items"][ref], by[ref]
-            print(f"\nREF {ref} (level {r['level']}; reader's verdict: {it['verdict']})")
-            for iss in it["issues"]:
-                print(f"  - [{iss['code']}] {iss['where']}: {iss['what']}")
-            for m in it["tool"]:
-                print(f"  - [rule] {m}")
-            if it["removed_by_tool"]:
-                print("  (already done by rule, nothing to do: removed alternative " + "; ".join(it["removed_by_tool"]) + ")")
-            print(json.dumps(r["lesson"], ensure_ascii=False))
+        print(unit_text(u, f, [x for x in q["units"][u] if x not in dn], q, by))
     elif cmd == "submit":
         u, file = sys.argv[2], Path(sys.argv[3])
         f = u.split("-")[0]
@@ -396,12 +424,14 @@ def main() -> None:
             return
         stamp = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
         why_of = {x.get("ref"): str(x.get("why", "")).strip() for x in data["fixes"]}
+        part = {x.get("ref"): str(x["not_followed"]).strip() for x in data["fixes"] if str(x.get("not_followed") or "").strip()}
         with F.FIX.open("a", encoding="utf-8") as fo:
             for ref, r in new.items():
                 fo.write(json.dumps({"ref": ref, "field": f, "lesson": r["lesson"], "why": "blind reading (D69 addendum 10): " + why_of[ref], "written_utc": stamp}, ensure_ascii=False) + "\n")
         with DONE.open("a", encoding="utf-8") as fo:
             for ref in new:
-                fo.write(json.dumps({"ref": ref, "unit": u, "kind": "corrected", "why": why_of[ref], "written_utc": stamp}, ensure_ascii=False) + "\n")
+                fo.write(json.dumps({"ref": ref, "unit": u, "kind": "corrected", "why": why_of[ref], **({"not_followed": part[ref]} if ref in part else {}),
+                                     "written_utc": stamp}, ensure_ascii=False) + "\n")
             for ref, why in keep.items():
                 fo.write(json.dumps({"ref": ref, "unit": u, "kind": "reader_not_followed", "why": why, "written_utc": stamp}, ensure_ascii=False) + "\n")
         print(f"PASS: {len(new)} corrected, {len(keep)} left as they are with a reason." + (f" STILL OPEN in this unit: {len(missing)} ({', '.join(missing[:5])}...)" if missing else " The unit is complete."))

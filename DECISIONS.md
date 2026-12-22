@@ -1880,7 +1880,7 @@ Until now only programs have checked the 17,715 new lessons. Now a separate read
 reads each one and marks it pass, minor or serious by a list of rules that was fixed before the reading began. Everything the
 readers find is then corrected, and afterwards fresh random samples are audited until one has no serious fault.
 
-**Addendum 10 (2026-12-22, 19:52 London; result of the blind reading, and the design of the corrections, fixed before any correction is stored).**
+**Addendum 10 (2026-12-22, 19:50 London; result of the blind reading, and the design of the corrections, fixed before any correction is stored).**
 *Result of the reading.* 590 of the 591 batches were graded between 16:40 and 19:41 UTC by 202 reader runs (claude-opus-5-6); no
 reader ran between 16:44 and 19:13 UTC (usage allowance used up). 17,685 lessons were read: 11,404 pass (64.5%), 4,940 minor
 (27.9%), 1,341 serious (7.6%). Lessons by code (a lesson can carry several): S4 1,180; S5 77; S1 75; S3 12; S2 3; S6 2; minor 5,307.
@@ -1917,8 +1917,9 @@ and the key terms and titles already used in the field. It checks the reader's c
 leaves the rest of the lesson as it is. Where following the reader would make the lesson false, the lesson stays, the fixer
 records why, and these cases are counted and reported (`runs/gaps/sweep/fix_done.jsonl`, kind "reader_not_followed"). The tool
 stores a correction only if the lesson's id, level and topic are unchanged, shape and length rules hold, no blank mark stands
-outside the facts, rules 2 and 3 find nothing, and the field's checks (ids, titles, key terms, near-repeats) are not worse than
-before. Every correction is stored as a new line in `runs/gaps/gap_fixes.jsonl` with its reason; earlier versions stay in the file.
+outside the facts, rules 2 and 3 find nothing, and the field's checks (titles, key terms, repeated sentences) are not worse than
+before; near-repeats are measured in the full check afterwards. Every correction is stored as a new line in
+`runs/gaps/gap_fixes.jsonl` with its reason; earlier versions stay in the file.
 *Limits, known now.* The fixers are the same model as the writers of the cloud lessons and as the readers. They look nothing up.
 A corrected lesson is not read again by a reader, except where it falls into the sample audit that follows (its design is fixed
 in the next addendum before the sample is drawn). The check of facts against three sources is a separate, later step.
