@@ -23,8 +23,11 @@ changed), and an accepted answer is the key term in the other number while the w
   python3 gap_sweep_fix.py show UNIT            -> the lessons of the unit with the readers' findings
   python3 gap_sweep_fix.py terms UNIT           -> key terms and titles already used in the unit's field
   python3 gap_sweep_fix.py submit UNIT FILE     -> checks and stores
-      FILE: {"fixes": [{"ref", "set": {"dotted.path": value}, "why"} | {"ref", "lesson": {...}, "why"} | {"ref", "unchanged": true, "why"}]}
+      FILE: {"fixes": [{"ref", "set": {"dotted.path": value}, "why"} | {"ref", "lesson": {...}, "why"} | {"ref", "unchanged": true, "because", "why"}]}
+      "because" (with "unchanged"): done_by_rule | reader_wrong | cannot_be_done_here
       "not_followed" (optional, with "set" or "lesson"): which finding of the reader was not followed, and why
+      "wrong_field" (optional): the 4-digit field the fixer suggests when the lesson sits in the wrong field (no lesson is moved here)
+      Records of round 1 (22 Dec 19:56 to 20:00 UTC) have kind "reader_not_followed" for every unchanged lesson and no "because".
   python3 gap_sweep_fix.py render OUTDIR        -> OUTDIR/UNIT.txt (as `show`) and OUTDIR/FIELD.terms.txt (as `terms`) for every open unit
   python3 gap_sweep_fix.py status
 """
@@ -48,6 +51,7 @@ DIR = C.GAPS / "sweep"
 FIND, QUEUE, AUTO = DIR / "findings.json", DIR / "fix_queue.json", DIR / "auto_removed.json"
 DONE, CLAIMS = DIR / "fix_done.jsonl", DIR / "fix_claims"
 UNIT = 25
+BECAUSE = ("done_by_rule", "reader_wrong", "cannot_be_done_here")   # why a fixer left a lesson as it is
 GAP = C.G.GAP
 QUOTED = re.compile(r"'([^']{2,80})'|\"([^\"]{2,80})\"|\u2018([^\u2019]{2,80})\u2019|\u201c([^\u201d]{2,80})\u201d")
 PARTS = re.compile(r"quiz|body|example|glossary|picture|summary|title|easy|deeper|activity|mistake|objective|level|whole|caption")
@@ -319,10 +323,13 @@ def main() -> None:
     q = json.loads(QUEUE.read_text(encoding="utf-8"))
     dn = done()
     if cmd == "status":
-        c = Counter(d["kind"] for d in dn.values())
+        c = Counter(d["kind"] + (":" + d["because"] if d.get("because") else "") for d in dn.values())
+        c["suggested_another_field"] = sum(1 for d in dn.values() if d.get("wrong_field"))
         print(json.dumps({"lessons_for_fixers": len(q["items"]), "units": len(q["units"]), "units_open": sum(any(x not in dn for x in v) for v in q["units"].values()), **dict(c)}))
     elif cmd == "claim":
-        w = sys.argv[sys.argv.index("--worker") + 1] if "--worker" in sys.argv else "fixer"
+        if "--worker" not in sys.argv or "--help" in sys.argv or "-h" in sys.argv:
+            sys.exit("usage: gap_sweep_fix.py claim --worker NAME   (prints a unit, or NONE)")
+        w = sys.argv[sys.argv.index("--worker") + 1]
         ser = lambda u: -sum(q["items"][x]["verdict"] == "serious" for x in q["units"][u])     # noqa: E731
         for u in sorted(q["units"], key=lambda u: (ser(u), u)):
             c = CLAIMS / u
@@ -390,7 +397,11 @@ def main() -> None:
             why = str(fx.get("why", "")).strip()
             if len(why) < 20:
                 errs.append(f"{ref}: 'why' must say in a sentence what was changed, or why nothing was")
+            if str(fx.get("wrong_field") or "") and not re.fullmatch(r"\d{4}", str(fx["wrong_field"])):
+                errs.append(f"{ref}: 'wrong_field' is the 4-digit code of the field you suggest, for example \"0811\"")
             if fx.get("unchanged"):
+                if fx.get("because") not in BECAUSE:
+                    errs.append(f"{ref}: an unchanged lesson needs \"because\": one of {', '.join(BECAUSE)}")
                 keep[ref] = why
                 continue
             r = by[ref]
@@ -414,6 +425,9 @@ def main() -> None:
         if not errs and new:
             after = [new.get(r["ref"], r) for r in rows]
             left, before = F.problems(after, []), F.problems(rows, [])
+            drop, drop0 = C.answers(after)["drop"], C.answers(rows)["drop"]
+            for ref in new:
+                errs += [f"{ref}: accepted alternative {a!r} must go ({why_}): remove it" for a, why_ in (drop.get(ref) or {}).items() if a not in (drop0.get(ref) or {})]
             for ref in new:
                 errs += [f"{ref}: {p}" for p in left.get(ref, [])]
             for other, ps in left.items():
@@ -425,15 +439,16 @@ def main() -> None:
         stamp = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
         why_of = {x.get("ref"): str(x.get("why", "")).strip() for x in data["fixes"]}
         part = {x.get("ref"): str(x["not_followed"]).strip() for x in data["fixes"] if str(x.get("not_followed") or "").strip()}
+        more = {x.get("ref"): {k: x[k] for k in ("because", "wrong_field") if x.get(k)} for x in data["fixes"]}
         with F.FIX.open("a", encoding="utf-8") as fo:
             for ref, r in new.items():
                 fo.write(json.dumps({"ref": ref, "field": f, "lesson": r["lesson"], "why": "blind reading (D69 addendum 10): " + why_of[ref], "written_utc": stamp}, ensure_ascii=False) + "\n")
         with DONE.open("a", encoding="utf-8") as fo:
             for ref in new:
                 fo.write(json.dumps({"ref": ref, "unit": u, "kind": "corrected", "why": why_of[ref], **({"not_followed": part[ref]} if ref in part else {}),
-                                     "written_utc": stamp}, ensure_ascii=False) + "\n")
+                                     **{k: v for k, v in more.get(ref, {}).items() if k == "wrong_field"}, "written_utc": stamp}, ensure_ascii=False) + "\n")
             for ref, why in keep.items():
-                fo.write(json.dumps({"ref": ref, "unit": u, "kind": "reader_not_followed", "why": why, "written_utc": stamp}, ensure_ascii=False) + "\n")
+                fo.write(json.dumps({"ref": ref, "unit": u, "kind": "unchanged", "why": why, **more.get(ref, {}), "written_utc": stamp}, ensure_ascii=False) + "\n")
         print(f"PASS: {len(new)} corrected, {len(keep)} left as they are with a reason." + (f" STILL OPEN in this unit: {len(missing)} ({', '.join(missing[:5])}...)" if missing else " The unit is complete."))
 
 
