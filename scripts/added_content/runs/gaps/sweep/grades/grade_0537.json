@@ -1,0 +1,294 @@
+{
+"batch": 537,
+"reader": "R192",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:39Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L6-0313-004:the_voltage_across_a_nerve_cell_membrane",
+"sha": "501d6df67760077f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L5-0532-005:choosing_a_remote_sensing_method",
+"sha": "a96919ce5097b814",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L3-1014-008:training_the_core_muscles",
+"sha": "ac7447c7d1e329cc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "api_round1:L2-0531-001:compounds_unlike_elements",
+"sha": "605c7b078b27dc93",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L6-0511-027:how_hormones_adjust_water_and_salt",
+"sha": "bb45ea566dc2a0e1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "api_round2:L3-0533-009:pitch_loudness_and_hearing",
+"sha": "67ca44ef8d967e7c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2 and title",
+"what": "The title calls it 'hearing range', but the blank does not accept 'hearing range', only 'audible range' and 'range of hearing'. Add 'hearing range' as an accepted answer."
+},
+{
+"code": "M",
+"where": "activity",
+"what": "'pluck it gently and softly' says the same thing twice; probably a gentle pluck and then a harder pluck was meant, to compare loudness, before tightening the band."
+}
+]
+},
+{
+"n": 7,
+"ref": "cloud:L6-0223-004:are_tools_ever_neutral",
+"sha": "c144c9d70908f676",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L6-0011-003:testing_ideas_in_education",
+"sha": "080c036d476c21dc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "api_round1:L1-0232-005:reading_with_understanding",
+"sha": "80d3f481e6b60dae",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L5-0541-019:kilograms_to_load_on_hook",
+"sha": "1c682411528bb3f8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L7-0613-014:what_quantum_computers_can_solve",
+"sha": "355dc1f1778a10c7",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, question wording and wrong options PSPACE and EXPTIME",
+"what": "'Which class holds decision problems solvable by a quantum computer...' is loose: PSPACE and EXPTIME contain BQP (the body says so for PSPACE), so they also hold these problems. Ask 'Which class is defined as exactly the decision problems...'."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L5-0914-001:analysis_of_body_fluids",
+"sha": "1cc2b0b1f4fd0086",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L6-0411-007:how_companies_use_variances",
+"sha": "458900ff1065892e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The question asks 'which gap', but sales volume, tax rate and stock level are not gaps at all, so the answer is obvious at bachelor level. Use other variances, such as usage variance, labour rate variance or sales volume variance."
+}
+]
+},
+{
+"n": 14,
+"ref": "cloud:L6-0542-023:forecasting_from_past_values",
+"sha": "83af5464f8dece16",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:S3-0811-002:rights_to_farmland_and_land_reform",
+"sha": "f33a5426061535d0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0531-017:cis_and_trans_groups_on_a_ring",
+"sha": "9fdd55f375f136e5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L6-0542-002:how_a_network_learns_from_mistakes",
+"sha": "500c1ffd12b832dd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "api_round1:L2-0533-004:particles_in_a_gas",
+"sha": "e6703f581a2f9c8d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "common mistake, fix",
+"what": "'they move faster and spread further apart' is not true in general: in the closed rigid box used in the body and picture, the average distance stays the same. Say they spread further apart only if the gas can expand."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L8-0512-016:ferroptosis_lipid_peroxidation",
+"sha": "18942d54b0929cd9",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "The worked example is a plain subtraction (85 - 30) and does not need doctoral knowledge; a task on interpreting inhibitor rescue (ferrostatin-1 against a caspase inhibitor) would fit the level."
+}
+]
+},
+{
+"n": 20,
+"ref": "api_round2:L3-0541-022:formulas_in_society_and_work",
+"sha": "8035a667adabf915",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L8-0715-011:hydraulic_actuator_dynamics",
+"sha": "fc49fdf9a75eb3a8",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "Force = pressure x area is upper-secondary work in a doctoral lesson and does not touch the dynamics in the title; a calculation of hydraulic stiffness or natural frequency from the bulk modulus would fit."
+}
+]
+},
+{
+"n": 22,
+"ref": "api_round2:L3-0416-003:sustainable_business_concept",
+"sha": "b19bae51ffb61da7",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example, answer",
+"what": "'Yes, if all three parts are met, especially profit' goes against the lesson's own point that the three parts are balanced; delete 'especially profit'."
+},
+{
+"code": "M",
+"where": "deeper note",
+"what": "A minimum viable product is the simplest version of a product that can be tested with customers, not the small trial itself."
+}
+]
+},
+{
+"n": 23,
+"ref": "api_round2:L3-0541-001:proof_by_mathematical_induction",
+"sha": "853a87bbd67a4620",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:S5-0613-001:one_app_many_phone_models",
+"sha": "a9ae125913d17199",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:S6-0312-002:what_public_opinion_changes",
+"sha": "54d34f7ad27898ec",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options 1 and 2",
+"what": "The greenhouse effect and the placebo effect have nothing to do with voting and are implausible at bachelor level; the underdog effect, which the lesson teaches, would be a real alternative."
+}
+]
+},
+{
+"n": 26,
+"ref": "cloud:L6-0011-005:reading_women_s_novels_in_a_book_club",
+"sha": "419d9fd4f37a9505",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz and fact 1",
+"what": "The meaning of 'heroine' is far below bachelor level, and 'publisher' and 'critic' are not characters, so they are implausible options. Test 'triple-decker' or a literary term instead."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L5-0231-003:lip_reading_methods",
+"sha": "e2ee375a7d4623ec",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options 2 and 3",
+"what": "A paragraph and a prefix are not units of visible speech and are implausible at this level; 'phoneme' would be the natural wrong option."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0533-044:why_fluids_can_multiply_a_force",
+"sha": "385bee2571f303a3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L5-0421-018:two_ways_to_fund_social_benefits",
+"sha": "0a0ae6e5999bb32e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0215-003:musical_time_across_disciplines",
+"sha": "2a9184596be70b49",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example, question",
+"what": "Four taps have only three gaps between them, but four gaps are listed. Say 'five taps', or 'four gaps between a listener's taps'."
+}
+]
+}
+]
+}

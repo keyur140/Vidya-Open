@@ -1,0 +1,286 @@
+{
+"batch": 528,
+"reader": "R181",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T19:39Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L3-0732-010:how_window_glass_is_made_and_used",
+"sha": "8ce840b119acc054",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L8-0312-009:caliphates_and_political_thought",
+"sha": "71ea03a0868ef9f2",
+"verdict": "serious",
+"issues": [
+{
+"code": "S5",
+"where": "whole lesson",
+"what": "Marked doctoral, but the content is school-level general knowledge: the order of the early dynasties, the words 'caliph' and 'shura', a quiz against zakat/hajj/hijra and an encyclopaedia timeline. A doctoral lesson would name thinkers and texts (e.g. al-Mawardi, Ibn Khaldun) and historiographical debates."
+},
+{
+"code": "M",
+"where": "body, paragraph 1 and fact 1",
+"what": "The dispute over succession is reduced to 'faced the question of who should lead'; the differing Sunni caliphate and Shia imamate views, central to Islamic political thought, are never mentioned."
+}
+]
+},
+{
+"n": 3,
+"ref": "cloud:L6-0531-003:comparing_acidity_of_organic_compounds",
+"sha": "ff4527d4fa73c1d0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L8-0721-002:testing_essential_oil_activity",
+"sha": "e338d92b0b04431a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L8-0512-013:protein_dna_target_search",
+"sha": "725348e5a6ffb0cf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L6-0531-023:waves_particles_and_the_quantum_atom",
+"sha": "887995ac2b3c74ab",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "api_round2:L3-0533-008:planning_a_formal_experiment",
+"sha": "aa174b5d849f23ab",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0111-024:non_formal_adult_literacy",
+"sha": "7a450f62a36c76e3",
+"verdict": "serious",
+"issues": [
+{
+"code": "S5",
+"where": "whole lesson",
+"what": "Marked doctoral, but it only defines non-formal education and lifelong learning and makes the everyday point that volunteers may differ from non-volunteers. No theory, named study, assessment framework or method (e.g. PIAAC scales, selection models) at research level; it suits upper secondary or early bachelor's level."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L6-0511-044:proteobacteria_a_diverse_phylum",
+"sha": "c90a94f5245829c3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L5-0541-038:the_oval_cut_across_a_round_pipe",
+"sha": "5f48bb630908a27d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "Kepler's first law of planetary motion has nothing to do with the pipe-cut lesson and is not mentioned in the body; the body never mentions a focus either. A fact on the major axis or on the area πab would fit."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L8-0541-015:semigroups_and_finite_automata",
+"sha": "c78250b8fe83fc54",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L6-0912-018:physical_features_of_urine",
+"sha": "0736be89b1a1c409",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L8-0714-014:environmental_impact_of_computing",
+"sha": "3255ff223299e8dd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L6-0414-015:measuring_new_product_success",
+"sha": "25699f4c53d666e6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0533-063:finding_the_final_temperature",
+"sha": "5cfe820be8d05205",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternative 'diathermanous'",
+"what": "'Diathermanous' normally means transparent to radiant heat (infrared), not a wall that allows thermal contact in general; 'diathermal' or 'diathermic' is the right term. The idea is also not taught in the body."
+}
+]
+},
+{
+"n": 16,
+"ref": "cloud:L6-0511-044:protists_eukaryotes_of_many_kinds",
+"sha": "36ef12e9c04ae224",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L8-0612-013:offline_first_apps_and_crdts",
+"sha": "a3cff8a5960f6024",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "common mistake, fix",
+"what": "'Last-writer-wins can silently drop changes; CRDTs merge so every update is kept' is false in general. The last-writer-wins register is itself a standard CRDT and discards concurrent writes. CRDTs guarantee convergence, not that every update's effect survives."
+},
+{
+"code": "M",
+"where": "fact 1",
+"what": "Only 'CRDT' is accepted; the full name 'conflict-free replicated data type', used in the body, should be accepted too."
+},
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "A commutative, associative, idempotent merge describes state-based CRDTs only; operation-based CRDTs need commuting concurrent operations and suitable delivery instead."
+}
+]
+},
+{
+"n": 18,
+"ref": "cloud:L5-0413-007:talking_with_a_client",
+"sha": "44b382c8fed562be",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L4-1012-007:healthy_salon_workplace",
+"sha": "731a3622c2357487",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L6-0222-024:north_africa_connections",
+"sha": "0fbd0e37dd729668",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L8-0722-003:carbon_dots_sensing",
+"sha": "d574aea5df22d686",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'Stern–Volmer'",
+"what": "With this alternative the sentence reads 'The relation ... is the Stern–Volmer', which is incomplete. Put 'equation' after the blank or drop the alternative."
+},
+{
+"code": "M",
+"where": "activity",
+"what": "An ordinary torch, especially a white LED one, gives almost no ultraviolet, so the quinine in tonic water will not visibly glow. An ultraviolet (black light) lamp or sunlight is needed."
+}
+]
+},
+{
+"n": 22,
+"ref": "cloud:L5-0613-009:queries_inside_program_code",
+"sha": "ea10c4b2e0ff44b1",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, all wrong options",
+"what": "Data encryption, file compression and manual testing have nothing to do with when a query runs, so the answer is obvious. 'Immediate execution' or 'projection' would be plausible options."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L5-0532-003:describing_a_rock_sample",
+"sha": "b23fffcc1c294da5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L3-1012-008:less_waste_in_hair_and_beauty_work",
+"sha": "dd87e54aaaa3ecf7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0731-001:cities_in_the_united_states_after_1900",
+"sha": "eed8cbb1bde6becf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0721-001:extracting_natural_food_pigments",
+"sha": "2d61655cc8cf1335",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L8-0912-056:spinal_cns_tuberculosis",
+"sha": "287edb47ef96f32f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "easy version",
+"what": "'Early treatment prevents lasting damage' overstates certainty; early treatment can prevent or reduce it, and the body itself says only that it greatly improves outcomes."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L5-0541-018:how_many_matches_does_a_contest_need",
+"sha": "24f4555e32c4f1be",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L4-0711-001:packaging_for_dangerous_goods",
+"sha": "d585e9b7a28a1706",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:S6-0413-001:loyalty_between_a_brand_and_its_buyers",
+"sha": "0218f3c1f5483093",
+"verdict": "pass",
+"issues": []
+}
+]
+}
