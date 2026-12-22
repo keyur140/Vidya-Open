@@ -14,12 +14,14 @@ copy, a new angle on its own topic. Field, level and topic stay the same.
   python3 gap_fix.py show UNIT [--limit 25]     -> rules, the lessons to change and why, the field's taught terms and titles
   python3 gap_fix.py submit UNIT FILE           -> FILE = {"fixes": [{"ref": ..., "lesson": {...}, "why": "..."}]}; checks, stores
   python3 gap_fix.py status
+  python3 gap_fix.py alternatives               -> removes accepted alternatives that belong to another lesson (D69 addendum 7, rules 1 and 2)
 Stored in runs/gaps/gap_fixes.jsonl; gap_collect.py applies them.
 """
 from __future__ import annotations
 
 import fcntl
 import functools
+import re
 import json
 import os
 import sys
@@ -33,11 +35,7 @@ import gap_collect as C                                         # noqa: E402
 
 FIX = C.GAPS / "gap_fixes.jsonl"
 CLAIMS = C.GAPS / "fix_claims"
-ORDER = {"api_round1": 0, "api_round2": 1, "cloud": 2}
-
-
-def rank(r: dict) -> tuple:
-    return (r["level"], ORDER.get(r["writer"], 9), r["rid"], r["lesson"].get("id", ""))
+ORDER, rank = C.ORDER, C.rank
 
 
 @functools.lru_cache(maxsize=1)
@@ -80,6 +78,10 @@ def problems(rows: list[dict], near: list | None = None) -> dict:
             out[r["ref"]].append(f"id {r['lesson'].get('id')!r} is used by an existing lesson: choose a new id")
         for m in C.length(r["lesson"]):
             out[r["ref"]].append(m + " (rewrite that text to the limit; keep the meaning)")
+    for ref, ms in C.answers(rows)["same_term"].items():
+        out[ref] += ms
+    for ref, ms in C.sentences_twice(rows).items():
+        out[ref] += ms
     for n in near or []:
         a, b = n["a"], n["b"]
         ra = next(r for r in rows if r["ref"] == a)
@@ -108,6 +110,32 @@ def main() -> None:
     if cmd == "status":
         print(json.dumps({"lessons": len(rows), "lessons_to_change": len(probs), "fields": len(fields),
                           "by_field": {f: len(v) for f, v in sorted(fields.items(), key=lambda x: -len(x[1]))[:30]}}, indent=1))
+    elif cmd == "alternatives":                                  # D69 addendum 7, rules 1 and 2: applied by the tool, every removal stored
+        todo = C.answers(rows)["drop"]
+        byref = {r["ref"]: r for r in rows}
+        lock = open(C.GAPS / "gap_fixes.lock", "w")
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        n = quiz = 0
+        with FIX.open("a", encoding="utf-8") as fo:
+            for ref, gone in sorted(todo.items()):
+                r = byref[ref]
+                l = json.loads(json.dumps(r["lesson"]))
+
+                def cut(m):
+                    keep = [m.group(1)] + [a for a in (m.group(2) or "").split("|") if a.strip() and C.norm(a) not in gone]
+                    return "[[" + "|".join(keep) + "]]"
+                l["facts"] = [C.G.GAP.sub(cut, f) for f in l["facts"]]
+                q = l.get("mcq") or {}
+                bare = C.norm(re.sub(r"^(a|an|the)\s+", "", str(q.get("correct", "")).strip(), flags=re.I))
+                if bare in gone:                                 # the quiz answer was the removed alternative: it becomes the key term
+                    key = C.G.GAP.findall(l["facts"][q.get("fact", 0)])[0][0]
+                    q["correct"], quiz = key, quiz + 1
+                if C.G.check_lesson(l):
+                    sys.exit(f"{ref}: {C.G.check_lesson(l)}")
+                fo.write(json.dumps({"ref": ref, "field": r["field"], "lesson": l, "written_utc": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()),
+                                     "why": "accepted answer removed (D69 addendum 7): " + "; ".join(f"{a!r}: {w}" for a, w in sorted(gone.items()))}, ensure_ascii=False) + "\n")
+                n += 1
+        print(json.dumps({"lessons_changed": n, "answers_removed": sum(len(v) for v in todo.values()), "quiz_answers_set_to_key_term": quiz}))
     elif cmd == "claim":
         w = sys.argv[sys.argv.index("--worker") + 1] if "--worker" in sys.argv else "worker"
         for f in sorted(fields, key=lambda f: -len(fields[f])):

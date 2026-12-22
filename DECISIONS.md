@@ -1757,7 +1757,7 @@ three new readers read that section again, they said it needs no lesson, and the
 now 17,715 new lessons. Moving 868 lessons to their right subject made 611 key terms appear twice in a subject and 71 clash with older
 lessons. These lessons are corrected by hand next, and the check is repeated until nothing is left.
 
-**Addendum 6 (2026-12-22, 15:50 London; the fixing after the moves, written after it was done).**
+**Addendum 6 (2026-12-22, 15:48 London; the fixing after the moves, written after it was done).**
 *First round.* 20 fixers (claude-opus-5-6, each with `gap_fix.py` and the same brief) worked from 15:09 to 15:20 UTC on the 592 lessons
 of addendum 5 and changed 591 of them; the tool accepted a change only when the lesson kept its shape and no repeat was left or newly
 made. Full check at 15:24 UTC: no id, title or key term twice, no near copy at 0.90, no shape error; 52 key terms that one of the first
@@ -1794,3 +1794,31 @@ Thirty fixers corrected 824 lessons in two rounds, and the full check now finds 
 with older lessons, no near copies, no paragraph over the length rule. I added two checks on the way. One of them, a sentence counter,
 was wrong at first: it took initials in names for sentence ends. I corrected it and put back 54 lessons that had been reworded without
 need. The new facts have not been looked up in sources yet; that check and the blind audits come later.
+
+**Addendum 7 (2026-12-22, 15:58 London; rule fixed before any of the changes it causes).**
+*The term rule of the first 613 lessons (D65) compared every accepted answer of a blank and whole sentences. The check of the gap lessons
+compared only the first form of each key term.* Counted now, inside one field, over the 17,715 gap lessons (after the fixing of
+addendum 6): in 346 cases an accepted alternative of one lesson is the key term of another gap lesson; in 11 it is the key term of one
+of the first 780 lessons; in 91 two lessons accept the same alternative; in 81 pairs two lessons teach one term under two names (each
+accepts the other's key term, for example "shock absorber" and "damper"). Word-for-word identical inside one field: the "Some people
+think" sentence of 141 groups of lessons, 15 example questions, 9 `easy` texts, 5 facts, 1 quiz question, 1 summary.
+*Rule, the D65 rule applied to the gap lessons inside one field (the scope D69 set):*
+1. An accepted alternative that is the key term of another lesson of the field (gap or existing) is removed from the list of accepted
+   answers. The lesson keeps its own key term and its other alternatives. No text of the lesson changes.
+2. An alternative that two lessons accept and that is no lesson's key term stays with the keeper and is removed from the other lesson.
+3. Two lessons that each accept the other's key term teach the same term: this is a repeated key term. The keeper stays as it is;
+   the other lesson gets another true fact on another key term, by hand, as in the fixing before.
+4. A key term that an existing lesson accepts as an alternative is a repeat as well (none counted now).
+5. A fact, example question, "Some people think" sentence, quiz question, `easy` text, summary or body paragraph that is word for
+   word the same in two lessons of one field is written anew in the lesson that is not the keeper.
+Keeper as before: the lowest level, then API round 1, API round 2, cloud, then request id. Numbers, and the recorded exceptions of D65
+(`data/added/term_exceptions.json`), are not compared. Rules 1 and 2 are applied by the tool (`gap_fix.py alternatives`), each removal
+stored as a fix with its reason; where the quiz answer was the removed alternative it becomes the key term. Rules 3 to 5 go to fixers,
+and `gap_collect.py` reports all of it (`answers`, `sentences`) so the full check has to reach 0 there too. Not compared, as before:
+terms across different fields, and spellings the comparison does not see as one term (addendum 6).
+
+### In plain words (addendum 7)
+A blank in a lesson can accept several answers. Until now the check only looked at the first answer of each blank. The first 613
+lessons had passed a stricter check that looks at every accepted answer and at whole sentences, so the new lessons now get the same one.
+Where a blank accepts a word that another lesson of the subject teaches, that extra answer is removed. Where two lessons teach the same
+thing under two names, or share a sentence word for word, one of them is rewritten by hand.

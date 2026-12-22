@@ -12,6 +12,8 @@ the (rid, topic number) pairs map to source codes). Checks across ALL gap lesson
   terms      a key term (first form, term-gate spelling) taught by two lessons of one field, or by an existing lesson
   near       two lessons of one field whose title+body sentence embeddings have cosine >= NEAR (MiniLM)
   shape      gen_lessons.check_lesson errors
+  answers    an accepted alternative that is another lesson's key term or accepted answer; two lessons that teach one term under two names
+  sentences  a text that is word for word the same in two lessons of one field (D69 addendum 7)
   length     limits of the writing prompt that check_lesson does not test: body paragraphs of 2 or 3 sentences, easy and deep of 1 or 2
 Moves to another field (gap_refile.py, runs/gaps/gap_refile.jsonl; D69 addendum 3) are applied first.
 A joined section that got a lesson of its own (gap_split.py, request ids S...; D69 addendum 4) takes its source codes with it:
@@ -165,6 +167,93 @@ def length(l: dict) -> list[str]:
     return out
 
 
+ORDER = {"api_round1": 0, "api_round2": 1, "cloud": 2}
+NUMBER = re.compile(r"^[0-9 .,%\u00b0/-]+$")
+
+
+def rank(r: dict) -> tuple:
+    """Keeper order of a repeat: the lowest level, then API round 1, API round 2, cloud, then request id."""
+    return (r["level"], ORDER.get(r["writer"], 9), r["rid"], r["lesson"].get("id", ""))
+
+
+def forms(l: dict) -> list[list[str]]:
+    """Every accepted answer of each blank, normalised; the key term first."""
+    return [[norm(m[0])] + [norm(a) for a in m[1].split("|") if a.strip()] for f in l.get("facts") or [] for m in G.GAP.findall(f)]
+
+
+def answers(rows: list[dict]) -> dict:
+    """D69 addendum 7, rules 1 to 4. Returns drop (ref -> alternatives to remove, with the reason) and same_term (ref -> reason)."""
+    idx = json.loads((ROOT / "runs" / "added" / "term_index.json").read_text(encoding="utf-8"))
+    exc = {k for k, v in json.loads((ROOT / "data" / "added" / "term_exceptions.json").read_text(encoding="utf-8"))["keys"].items() if v.get("all")}
+    old_key, old_any = defaultdict(dict), defaultdict(dict)
+    for l in idx:
+        for k in l.get("keys") or []:
+            old_key[l["field"]][k] = l["id"]
+        for t in l.get("terms") or []:
+            old_any[l["field"]].setdefault(norm(t), l["id"])
+    skip = lambda t: bool(NUMBER.match(t)) or t in exc              # noqa: E731
+    byf = defaultdict(list)
+    for r in rows:
+        byf[r["field"]].append(r)
+    drop, same = defaultdict(dict), defaultdict(list)
+    for f, rs in byf.items():
+        rs = sorted(rs, key=rank)
+        key_of = {}
+        for r in rs:
+            for fs in forms(r["lesson"]):
+                key_of.setdefault(fs[0], (r, fs))
+        alt_seen = {}
+        for r in rs:
+            for fs in forms(r["lesson"]):
+                k = fs[0]
+                if skip(k):
+                    continue
+                if k in old_any[f] and k not in old_key[f]:
+                    same[r["ref"]].append(f"key term {k!r} is accepted as another name by the existing lesson {old_any[f][k]}: replace this fact with another true fact on another key term")
+                for a in fs[1:]:
+                    if a == k or skip(a):
+                        continue
+                    if a in old_key[f]:
+                        drop[r["ref"]][a] = f"key term of the existing lesson {old_key[f][a]}"
+                    elif a in key_of and key_of[a][0]["ref"] != r["ref"]:
+                        other, of = key_of[a]
+                        if k in of:                             # each accepts the other's key term: one term, two names
+                            if rank(r) > rank(other):
+                                same[r["ref"]].append(f"key term {k!r} is the same term as {a!r} of {other['ref']} ({other['lesson'].get('title')}; each lesson accepts the other's key term): replace this fact with another true fact on another key term")
+                        else:
+                            drop[r["ref"]][a] = f"key term of {other['ref']}"
+                    elif a in old_any[f]:
+                        drop[r["ref"]][a] = f"accepted answer of the existing lesson {old_any[f][a]}"
+                    elif a in alt_seen and alt_seen[a] != r["ref"]:
+                        drop[r["ref"]][a] = f"accepted answer of {alt_seen[a]}"
+                    else:
+                        alt_seen.setdefault(a, r["ref"])
+    return {"drop": {k: v for k, v in drop.items()}, "same_term": dict(same)}
+
+
+PARTS = (("fact", lambda l: l.get("facts") or []), ("example question", lambda l: [(l.get("example") or {}).get("q", "")]),
+         ("'Some people think' sentence", lambda l: [(l.get("mistake") or {}).get("mistake", "")]), ("quiz question", lambda l: [(l.get("mcq") or {}).get("q", "")]),
+         ("'easy' text", lambda l: [l.get("easy", "")]), ("summary", lambda l: [l.get("summary", "")]), ("body paragraph", lambda l: l.get("body") or []))
+
+
+def sentences_twice(rows: list[dict]) -> dict:
+    """D69 addendum 7, rule 5: ref -> texts that are word for word those of the keeper in the same field."""
+    from term_check import sent
+    seen, out = defaultdict(list), defaultdict(list)
+    for r in rows:
+        for kind, get in PARTS:
+            for t in get(r["lesson"]):
+                if sent(t):
+                    seen[(r["field"], kind, sent(t))].append(r)
+    for (f, kind, t), rs in seen.items():
+        if len({r["ref"] for r in rs}) > 1:
+            keep = min(rs, key=rank)
+            for r in rs:
+                if r["ref"] != keep["ref"]:
+                    out[r["ref"]].append(f"its {kind} is word for word that of {keep['ref']} ({keep['lesson'].get('title')}): write a different one that fits this lesson" + (" (another true fact on another key term)" if kind == "fact" else ""))
+    return dict(out)
+
+
 def keys(l: dict) -> list[str]:
     return [norm(m[0]) for f in l.get("facts") or [] for m in G.GAP.findall(f)]
 
@@ -200,6 +289,10 @@ def main() -> None:
         "shape": shape,
         "length": {ref(r): m for r in rows for m in [length(r["lesson"])] if m},
     }
+    ans = answers(rows)
+    out["answers_to_remove"] = ans["drop"]
+    out["same_term_two_names"] = ans["same_term"]
+    out["sentences_twice"] = sentences_twice(rows)
     if "--no-near" not in sys.argv:
         os.environ.setdefault("HF_HUB_OFFLINE", "1")
         from sentence_transformers import SentenceTransformer
