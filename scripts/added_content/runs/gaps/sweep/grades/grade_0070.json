@@ -1,0 +1,331 @@
+{
+"batch": 70,
+"reader": "R40",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T16:44Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L5-0532-005:water_depth_for_ships_in_port",
+"sha": "55952e05561117f2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0533-015:swirling_currents_that_slow_a_moving_met",
+"sha": "38ac85cb6d6eade0",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1 and glossary",
+"what": "The standard name 'eddy currents' never appears in the lesson text (only inside an accepted alternative), although the whole bachelor-level lesson is about them. Name them where the loops of current are described."
+}
+]
+},
+{
+"n": 3,
+"ref": "cloud:L6-0511-023:how_fungi_attack_plants_and_animals",
+"sha": "941cece14a8f65d1",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'mycoses'",
+"what": "'An infection ... is called a mycoses' is not well formed: mycoses is the plural. Remove the alternative."
+}
+]
+},
+{
+"n": 4,
+"ref": "api_round1:L1-0215-002:playing_a_role_in_drama",
+"sha": "54267d2f113cf74d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L3-0732-026:covering_a_roof",
+"sha": "c73b26ebc974a163",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'batten'",
+"what": "'The narrow wooden strips ... are called batten' is not well formed: the sentence needs the plural. Remove the singular alternative."
+}
+]
+},
+{
+"n": 6,
+"ref": "api_round2:L3-0533-002:ideal_gases_and_kinetic_theory",
+"sha": "999a758341ae26ee",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L8-0912-087:kidney_transplant_rejection_outcomes",
+"sha": "af751cdba6c57e79",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'donor-specific antibody'",
+"what": "'Recipient antibodies that bind ... are called donor-specific antibody' is not well formed: the plural is needed. Remove the singular alternative."
+},
+{
+"code": "M",
+"where": "fact 1",
+"what": "Ciclosporin (cyclosporine) also suppresses T cells by inhibiting calcineurin, so it is an equally true answer that is not accepted. Add a detail that singles out tacrolimus, such as binding to FKBP12."
+}
+]
+},
+{
+"n": 8,
+"ref": "api_round1:L1-0511-002:life_cycles_of_plants_and_animals",
+"sha": "76e9f3069ff52601",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "api_round2:L3-0411-008:small_business_taxation",
+"sha": "cf5b27885f607d15",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L8-0232-003:fiction_that_questions_fiction",
+"sha": "8af2228117b08b38",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L8-0511-029:insect_vectored_plant_bacteria",
+"sha": "8fc4fdf4b034efb0",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'Diaphorina citri'",
+"what": "The blank follows 'the Asian citrus', so the sentence becomes 'spread by the Asian citrus Diaphorina citri', which is not well formed. Remove the alternative or reword the sentence."
+},
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'live only in the plant's vascular tissue' is too strong: these bacteria also live in their insect vectors (phytoplasmas and Liberibacter multiply there; Xylella colonises the foregut). Say that within the plant they are restricted to vascular tissue."
+}
+]
+},
+{
+"n": 12,
+"ref": "api_round1:L1-0312-002:making_decisions_together",
+"sha": "41d58abcb0ca5aca",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'choice'",
+"what": "The article before the blank is 'an', so the sentence becomes 'is called an choice', which is not well formed. Move the article into the blank or remove the alternative."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L5-0031-006:tracking_expenses_and_saving",
+"sha": "401de3acc52799be",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L5-0031-011:principles_of_good_teamwork",
+"sha": "1ad2d05642d5bf82",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L3-0613-001:testing_ideas_by_hand",
+"sha": "6a91ad1093562f42",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "api_round2:L3-0533-004:magnetic_fields_induction",
+"sha": "314870fd8013ac94",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "The field around 'a magnet or a wire carrying current' is said to be shown by lines from north to south. That holds outside a magnet; around a straight wire the lines are closed circles with no poles."
+},
+{
+"code": "M",
+"where": "worked example and body, paragraph 2",
+"what": "Ohm's law is added to a lesson on magnetic fields and induction, and the only worked example practises Ohm's law instead of the lesson's topic."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L7-0311-003:why_similar_countries_trade",
+"sha": "1cdd6e460f21bf6d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "api_round2:L3-0531-001:basic_ideas_of_chemistry",
+"sha": "fe4726908386f9e1",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'Early laws of chemical combination showed that matter is made of atoms' overstates: they supported Dalton's atomic theory, but did not by themselves prove that atoms exist."
+},
+{
+"code": "M",
+"where": "title",
+"what": "'Basic ideas of chemistry' is much broader than what is taught (definite proportions, relative masses and moles)."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L3-0913-008:activities_that_build_mastery",
+"sha": "a8f672410e0c38c9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L8-0917-004:ashwagandha_and_withanolides",
+"sha": "c49fba54e11e5579",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'steroidal lactone'",
+"what": "'Withanolides are a group of naturally occurring steroidal lactone' is not well formed: the plural is needed. Remove the singular alternative."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L7-0731-026:observing_and_mapping_the_city",
+"sha": "98ca619621c196b8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0511-039:photosynthesis_without_plants",
+"sha": "9cc5c493f43b877f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L5-0912-006:common_foot_problems",
+"sha": "ad1efc287e3d9837",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level",
+"what": "Athlete's foot, verrucas and washing and drying the feet are everyday knowledge, slightly low for short-cycle tertiary medicine."
+},
+{
+"code": "M",
+"where": "activity",
+"what": "Stepping with wet feet on a dry floor can cause a slip; use paper only and hold on to something."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L8-1022-015:job_strain_workplace_wellbeing",
+"sha": "849f8f2d8f1f062f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0731-005:how_buildings_lose_heat",
+"sha": "bdf76bb3a41177d3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0532-007:marine_molluscs_and_polychaetes",
+"sha": "aadd8a96a701bade",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'bivalve' (also fact 1, 'gastropod')",
+"what": "'belong to the class bivalve' and 'The largest class of molluscs ... is the gastropod' are not well formed. Remove the singular alternatives."
+},
+{
+"code": "S5",
+"where": "level, whole lesson",
+"what": "The heading says doctoral, but the facts, quiz and worked example only ask what snails and clams are called and a simple percentage. This is general school knowledge; only the deeper note goes further."
+},
+{
+"code": "M",
+"where": "deeper note",
+"what": "The oxygen isotope ratio of shell carbonate depends on the isotopic composition of the seawater as well as temperature; only temperature is named."
+}
+]
+},
+{
+"n": 27,
+"ref": "api_round1:L1-0541-019:writing_number_sentences",
+"sha": "904159dfdd93a639",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, glossary and caption",
+"what": "'Number sentence' and 'expression' are used for the same thing, 3 × 4 + 2. A number sentence normally has a sign such as =, as in 3 × 4 + 2 = 14; without it, it is an expression."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L5-0541-029:steady_change_from_two_readings",
+"sha": "8324caa9ed1aedbe",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "api_round2:L3-0414-002:what_is_e_commerce",
+"sha": "288f6bf13a8c1228",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L8-0714-014:partial_discharge_in_insulation",
+"sha": "384faec074d62702",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, alternative 'electrical treeing'",
+"what": "Treeing is the process by which the channels grow, not the channels, so 'channels ... are called electrical treeing' reads loosely. Keep only 'electrical trees'."
+}
+]
+}
+]
+}

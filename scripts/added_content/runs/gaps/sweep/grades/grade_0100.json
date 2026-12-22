@@ -1,0 +1,282 @@
+{
+"batch": 100,
+"reader": "R31",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T16:45Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round1:L1-0613-007:predicting_what_a_program_will_do",
+"sha": "fa742f367548d3c1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L3-0613-002:new_technology_and_online_privacy",
+"sha": "7461ba856c6fdc11",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "api_round2:L3-0531-011:structure_of_the_atom",
+"sha": "c7adc218561c99c8",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative \"proton\"",
+"what": "With the alternative the sentence reads \"The number of proton in the nucleus of an atom is called its atomic number\", which is not well formed. Accept only \"protons\"."
+},
+{
+"code": "M",
+"where": "easy version",
+"what": "\"Electrons sit in set places called orbitals\" works against the lesson's own point that an orbital is a region where an electron is likely to be found, not a fixed place."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L3-0716-006:keeping_a_petrol_engine_in_tune",
+"sha": "f4dc4a7a3eaef79b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "api_round2:L3-0541-012:standard_deviation_and_spread",
+"sha": "c6314437e693a773",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L8-0731-007:cittaslow_slow_city_movement",
+"sha": "44bbc1f1d4452310",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level fit, worked example and body",
+"what": "For a doctoral lesson the content is mostly general description, and the worked example (is 18 000 below 50 000?) is primary-level arithmetic. An example on judging evidence for the effects of membership would fit."
+}
+]
+},
+{
+"n": 7,
+"ref": "cloud:L6-0412-008:ways_to_solve_time_value_problems",
+"sha": "7be254ac73526e7c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0511-004:persistence_latency_animal_viruses",
+"sha": "b4afabb414082e5d",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative \"persistent infection\"",
+"what": "With the alternative the sentence reads \"Calves ... can be born persistent infection and shed virus for life\", which is not well formed. Remove this alternative."
+},
+{
+"code": "M",
+"where": "fact 2, accepted alternative \"latent infection\"",
+"what": "\"The ability ... to stay dormant ... is called latent infection\" is loose: a latent infection is a state, not an ability. Reword the sentence or drop the alternative."
+}
+]
+},
+{
+"n": 9,
+"ref": "api_round1:L1-1014-003:attacking_and_defending",
+"sha": "109a9fd19cd99a03",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative \"attack\"",
+"what": "With the alternative the sentence reads \"When your side has the ball and tries to score, you are attack\", which is not well formed. Accept only \"attacking\"."
+}
+]
+},
+{
+"n": 10,
+"ref": "cloud:L3-0714-004:how_dependable_is_a_machine",
+"sha": "eee9dfa02394af55",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L6-0531-050:using_pka_to_predict_proton_transfer",
+"sha": "99c1b3fd182a80c1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L8-0915-002:enteral_and_parenteral_nutrition",
+"sha": "75afd2b7a9abe7b4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L4-0211-001:how_games_copy_real_physics",
+"sha": "6c6bb8838760d307",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "api_round1:L1-0541-022:sorting_shapes_around_us",
+"sha": "c300cf3382842413",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0222-039:filibusters_and_new_slave_states",
+"sha": "2fa238f18e8c9168",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L4-0713-007:cracking_deep_rock_for_gas",
+"sha": "28ed606445a224d7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "api_round1:L1-0541-011:picture_bar_graphs_line_plots",
+"sha": "e203c0500b84e86d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L6-0222-049:how_communism_spread_after_1917",
+"sha": "07398228bb218a6c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "Cuba is listed with China and Vietnam as a place where a \"communist movement\" won support. Castro's 26 July Movement was not openly communist when it took power in 1959; it was declared socialist in 1961. The sentence should say so."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L8-0314-036:third_sector_and_why_people_volunteer",
+"sha": "f319cea7cbf7419f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L6-0542-024:what_data_science_is",
+"sha": "b205a01d534e4e8a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L3-1012-004:parts_of_the_nail_and_how_it_grows",
+"sha": "bd26263c7e41fc79",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "api_round1:L2-0232-006:taking_part_in_group_discussion",
+"sha": "b22d5845ca68a755",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0714-027:false_data_injection_attacks",
+"sha": "2b8991d911072ce6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L6-0912-018:patterns_of_inheritance",
+"sha": "1c1c13a665cb1d6d",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative \"heterozygote\"",
+"what": "With the alternative the sentence reads \"A person ... is described as heterozygote for that gene\", which lacks an article and is not well formed. Keep \"heterozygous\" and \"a heterozygote\"."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L8-0533-008:ancient_eclipses_and_earths_rotation",
+"sha": "95bf972f815ed1e6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0522-003:litterfall_forest_nutrient_cycling",
+"sha": "ad5b999c504da5a5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L8-0712-004:contaminant_transport_in_aquifers",
+"sha": "7573f18836cc1805",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternative \"hydrodynamic dispersion\"",
+"what": "Spreading caused by velocity variations is mechanical dispersion. Hydrodynamic dispersion is mechanical dispersion plus molecular diffusion, so it is not an exact synonym at doctoral level."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L5-0414-002:attracting_customers_with_content",
+"sha": "8a9b027768207f21",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "api_round1:L3-0213-002:analysing_an_artwork_step_by_step",
+"sha": "813898f920346143",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body",
+"what": "The body names four stages but explains only description, analysis and interpretation; judgement is never explained, and the quiz calls it \"evaluation\" instead. Add a sentence on judgement and use one name."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L6-0321-004:choosing_detail_for_new_readers",
+"sha": "41b4db20ef958c3e",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative \"lay readers\"",
+"what": "The sentence has \"are called a ___\", so the alternative gives \"are called a lay readers\", which is not well formed. Remove the alternative or take the article out of the sentence."
+}
+]
+}
+]
+}

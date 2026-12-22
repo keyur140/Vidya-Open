@@ -1,0 +1,253 @@
+{
+"batch": 7,
+"reader": "R16",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T16:40Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round2:L3-0511-001:anatomy_and_physiology",
+"sha": "d5caebc2680a5008",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L4-0721-023:main_types_of_tobacco_leaf",
+"sha": "85b1b06369547f3f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L7-0731-023:how_technology_and_politics_shape_places",
+"sha": "6ab928db052177a1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L5-0917-003:play_therapy_basics",
+"sha": "9d20923d9e866b31",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternatives",
+"what": "The word 'play' already follows the blank, so the accepted alternatives 'symbolic play' and 'pretend play' give 'is called symbolic play play'. Remove those two alternatives or drop 'play' after the blank."
+},
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Team sport, a board game and a running race are implausible at this level; other play types such as parallel, constructive or rough-and-tumble play would test the idea."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L8-0413-020:discrete_event_simulation_methods",
+"sha": "eed85960c720ec12",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L8-0921-001:older_drivers_fitness",
+"sha": "c3b96bf433c1ca53",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L7-0542-001:studying_leadership_with_data",
+"sha": "2557981aaf5251c4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L6-0411-006:first_steps_in_the_cycle",
+"sha": "d7f97bae8c3b3822",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L8-0912-055:airborne_infection_ventilation",
+"sha": "5aac2f44f18a115c",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "deeper note",
+"what": "Says that in the Wells-Riley model risk falls exponentially as ventilation rises. The model is P = 1 - exp(-Iqpt/Q), with ventilation Q in the denominator of the exponent, so at low risk P falls roughly in proportion to 1/Q, with diminishing returns, not exponentially. Risk is exponential in the inhaled dose, not in ventilation."
+}
+]
+},
+{
+"n": 10,
+"ref": "cloud:S3-0811-009:using_groundwater_without_running_dry",
+"sha": "db178fb293a218c1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L8-0512-016:galectins_in_cancer",
+"sha": "32b1d7fd8c2bd822",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L8-0411-001:fair_value_and_its_hierarchy",
+"sha": "73d62bf3406dc2e9",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, why wrong for Level 2 inputs; body, paragraph 2",
+"what": "Level 2 is described as data other than quoted prices for identical assets, but quoted prices for identical assets in markets that are not active are Level 2. Say 'other than quoted prices in active markets for identical assets', and add 'in active markets' to Level 1 in the body."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L5-0613-021:measuring_software_quality",
+"sha": "13ad31162c5534a8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L8-0533-013:photocathodes_and_microchannel_plates",
+"sha": "69b208a1db8c1d07",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "api_round1:L1-0532-001:living_things_and_their_habitats",
+"sha": "f3823deb6496fe6d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0232-012:how_to_read_a_cookbook",
+"sha": "13763d731fb4f9b4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L5-0611-016:preparing_a_page_for_print",
+"sha": "a665c13382a9c53d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L5-0611-003:writing_and_publishing_a_web_page",
+"sha": "d2730da11edb9ac9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L6-0312-009:equal_protection_for_more_groups",
+"sha": "f7d6403ecd9216b6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L6-0313-028:self_in_early_adulthood",
+"sha": "98109a565ab578b8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L6-0511-057:levels_of_ecological_study",
+"sha": "bc6aa72fdc678ae3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0732-003:limit_state_design",
+"sha": "b6616c98749497dd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L6-0411-013:using_scarce_resources_well",
+"sha": "e8b4733de327ca67",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L4-0731-001:balance_and_proportion_in_design",
+"sha": "a36ed2f8a32045ce",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0731-004:opening_up_and_narrowing_down",
+"sha": "060e035ddb6e1cc6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0215-001:history_of_musical_theatre_genres",
+"sha": "e3d88bdb6a6d472e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "facts and quiz",
+"what": "For doctoral level the tested content (zarzuela and operetta defined in one line) is general knowledge; a fact about source or version study would suit the level and the lesson's theme better."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L6-0312-015:israel_state_society_and_debate",
+"sha": "ee8b3f450cf173b4",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, 'zionism'",
+"what": "The name of the movement is a proper noun and should be written 'Zionism'."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L5-0913-008:patient_autonomy",
+"sha": "cae96a393131e8cd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L6-0411-017:reports_that_fit_a_managers_task",
+"sha": "97afc32560f34b00",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L8-0541-009:chaos_and_fractal_dimension",
+"sha": "5eb6c5d6fe6a07c6",
+"verdict": "pass",
+"issues": []
+}
+]
+}

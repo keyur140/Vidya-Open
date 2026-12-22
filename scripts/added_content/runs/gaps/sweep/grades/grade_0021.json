@@ -1,0 +1,278 @@
+{
+"batch": 21,
+"reader": "R16",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T16:41Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0912-039:fibromyalgia_chronic_fatigue",
+"sha": "8e3bf24f79bd8525",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "api_round1:L2-0312-005:judging_sources_of_information",
+"sha": "1411e888677906b7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L7-0715-005:robots_that_sense_and_talk_under_water",
+"sha": "8517eef3f820ac1c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "api_round1:L1-0231-003:polite_questions_and_instructions",
+"sha": "861afbc3cfdbcf60",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "api_round1:L2-0213-003:controlling_paint_and_brushes",
+"sha": "b1e0c25358d80e76",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L5-0533-004:how_a_satellite_reaches_orbit",
+"sha": "0f39f4ac911b1287",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:S5-0611-001:charts_that_follow_a_summary_table",
+"sha": "c0e383a5c6495080",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0311-009:farm_price_cycles",
+"sha": "b1dc73c2bcabb8ed",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'futures'",
+"what": "Gives '... on a later date is a futures', which is not a well-formed sentence. Remove 'futures' ('futures contract' and 'future' are fine)."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L8-0712-007:pesticide_sorption_and_leaching",
+"sha": "40814ecba96c7cb8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L4-0732-003:hand_and_power_tools_for_pipe_work",
+"sha": "c45a2a2f9c249399",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L7-0311-002:recursive_choice_over_time",
+"sha": "55bfa607d65c1dbf",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, accepted alternative 'Bellman'",
+"what": "Gives 'The equation that ... is the Bellman', which is not well formed. Move the word 'equation' after the blank or remove the alternative."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L7-0713-001:energy_carried_by_electromagnetic_fields",
+"sha": "82bcf76d5d228065",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2, and picture caption",
+"what": "Say that a good conductor turns the wave's energy into heat; in fact a good conductor reflects most of an arriving wave and turns only the small part that enters into heat. The summary mentions reflection but the body and picture do not."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L4-0214-005:knowing_watches_and_jewellery",
+"sha": "ba1c2e365a60f58e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L3-0713-005:cells_and_batteries_as_power_sources",
+"sha": "5c6b85cb6e35eda0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L6-0711-002:polymer_heating_tests",
+"sha": "8feccf85d72c384e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L8-0613-007:image_filtering_and_sampling",
+"sha": "d18ab42905a4070b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'Detail finer than half the sampling rate' compares a size with a frequency. Say 'spatial frequencies above half the sampling rate cannot be represented'."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L4-0214-004:processing_precious_metals",
+"sha": "9eb5c1b86875bbf4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L4-0711-007:oils_for_drilling_metal",
+"sha": "2e0c13110c62495b",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'flute'",
+"what": "Gives 'The spiral grooves ... are called flute', singular after a plural subject. Remove 'flute'."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L4-1041-010:inside_a_railway_signal_box",
+"sha": "036fbbaf656aa1bf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "api_round2:L3-0312-002:how_power_affects_people",
+"sha": "cce4b3d4adb51ecf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L4-1014-002:key_rules_in_ball_games",
+"sha": "0509d43889a524b6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L8-0533-008:laser_plasmas_and_inertial_fusion",
+"sha": "c315deb57dc187a8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L8-0314-010:orientalism_and_its_critics",
+"sha": "d36f3a962bce3a23",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "easy version",
+"what": "States as plain fact that European books showed Asian people as strange and backward and that this helped empires rule; the body presents this as Said's argument, with critics. Say 'Edward Said argued that many books ...'."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L6-0511-008:how_the_chest_moves_air_in_and_out",
+"sha": "a388589a4b5eaaf7",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'intercostal'",
+"what": "Gives 'The muscles between the ribs ... are the intercostal', which is not well formed. Remove 'intercostal' or put 'muscles' after the blank."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L4-0732-007:choosing_and_testing_asphalt_mixes",
+"sha": "3931052f23823ab9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L5-0313-004:giving_and_scoring_a_psychological_test",
+"sha": "292d4db45fcf9fb7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "api_round2:L3-0541-020:shape_measure_farms_forests",
+"sha": "e2e8393c2e21f4ef",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2; worked example",
+"what": "Fact 2 (the word 'timber') is vocabulary and not mathematics, and the only calculation is a rectangle's area in hectares, which is low for upper secondary. A fact on cylinder volume or similar triangles would fit better."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0541-031:vectors_from_the_plane_to_space",
+"sha": "babd5444ce961edf",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'octant'",
+"what": "Gives 'eight regions called octant', singular after a plural. Remove 'octant'."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L8-0912-065:meningioma_vestibular_schwannoma",
+"sha": "d4e1e6c2a62bddda",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1 and quiz",
+"what": "At doctoral level the current name should appear: since the 2022 consensus revision the condition is called NF2-related schwannomatosis. Add it as an accepted answer or mention it in the deeper note."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L5-0613-022:systems_development_life_cycle",
+"sha": "e6f0f0dfe7c7d63b",
+"verdict": "pass",
+"issues": []
+}
+]
+}

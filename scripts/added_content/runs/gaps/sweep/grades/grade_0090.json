@@ -1,0 +1,260 @@
+{
+"batch": 90,
+"reader": "R30",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T16:44Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round1:L1-0231-009:polite_words_to_get_help",
+"sha": "031b171b5f3c164e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L4-0416-001:helping_related_goods_sell",
+"sha": "44d2eedfc2489e9f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L5-0613-011:releasing_software_in_safe_steps",
+"sha": "b294d5f4836f38e3",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'A sign-up' and 'a survey' are not release methods and are implausible at this level. Use for example a blue-green deployment, a rollback or a full (big-bang) release, with matching explanations."
+}
+]
+},
+{
+"n": 4,
+"ref": "api_round1:L1-0541-011:thousandths_and_rounding_decimals",
+"sha": "9941bccb6581016c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "title and body",
+"what": "The title and an objective promise rounding, but the body never explains it; it only appears in the worked example. The body instead teaches multiplying and dividing by 10, 100 and 1000, which the title and objectives do not mention. Add the rounding rule to the body or change the title and objectives."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L7-0731-005:community_owned_enterprise_and_civic_lif",
+"sha": "523d76a84eb79952",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson, against the field",
+"what": "The field is architecture and town planning, but the lesson teaches cooperative ownership and governance with no link to buildings, land or planning. Add such a link, for example community land trusts or community ownership of buildings."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:L6-0222-007:charles_ii_and_the_restoration_colonies",
+"sha": "1fd64868dc0a62c4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "api_round1:L3-0213-003:line_and_tone_in_drawing",
+"sha": "c7ccdf2d7248d470",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L7-0713-001:how_a_nuclear_reactor_is_engineered",
+"sha": "3f4617ccc7cfcc0c",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "The content (parts of a reactor, 3000 × 0.33) is slight for a master's degree. Add quantitative engineering content such as the multiplication factor, reactivity feedback, heat flux limits or decay heat."
+}
+]
+},
+{
+"n": 9,
+"ref": "api_round1:L1-0232-003:writing_for_different_purposes",
+"sha": "a7aaf000534fd122",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L3-0811-020:greenhouses_and_shade_houses",
+"sha": "41c245dc2a1c697f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L6-0541-008:measuring_curved_surfaces",
+"sha": "83b2e9d5f161c95f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L4-0712-002:rules_for_discharge_into_the_sea",
+"sha": "e2b7d7ae2a349f5c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L7-0311-004:revealing_hidden_information",
+"sha": "69d1c6e6354dc24b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L6-0531-005:adding_carbon_chains_to_enolate_ions",
+"sha": "5f4bb80ac1d76f65",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'acetoacetic ester synthesis'",
+"what": "The blank is followed by the word 'synthesis', so this alternative gives '... is the acetoacetic ester synthesis synthesis', which is not well formed. Remove the alternative, or delete 'synthesis' after the blank and keep the full name as the answer."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L3-0714-004:finding_the_slowest_step",
+"sha": "b6e512e82555b248",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "api_round1:L2-0541-008:plotting_straight_line_graphs",
+"sha": "557776f8544edb73",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L5-0541-012:draw_line_from_three_points",
+"sha": "02f8c1c33feea574",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L8-0421-011:law_and_images_of_justice",
+"sha": "056be62d27588258",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L6-0313-022:development_before_birth",
+"sha": "30bcb22ea34a7bbd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L3-1021-001:healthy_water_and_air_in_buildings",
+"sha": "a0717b615ca0aebc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "api_round1:L2-0311-008:sectors_of_the_economy",
+"sha": "b6507fef910071d0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L8-0414-002:influencers_and_ewom",
+"sha": "023ef5c089e589e6",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "The content is mostly general marketing knowledge and the worked example is a simple percentage, which is slight for a doctoral lesson. Add research issues such as endogeneity of reviews, fake reviews, selection of influencers or how causal effects on sales are identified."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L7-0413-003:showing_data_so_people_can_decide",
+"sha": "226c66eb358fdfb6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L3-0732-001:buildings_for_farms",
+"sha": "ab7538801e7dc423",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options 2 and 3",
+"what": "'A well' and 'a fence' are not stores at all and are easy to rule out at upper secondary level. Use for example a hay barn or a cold store."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L5-0313-006:steps_in_psychological_diagnosis",
+"sha": "8cee9bee928ee7f3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L4-0714-001:two_kinds_of_current_ac_and_dc",
+"sha": "b40b79b43e389e61",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L5-0541-003:from_records_to_averages_and_chance",
+"sha": "1306a64450ba65fc",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L6-0314-008:weighing_principles_in_medical_ethics",
+"sha": "29f5ab9ba380eb3a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L6-0222-009:many_peoples_in_the_modern_middle_east",
+"sha": "e008a667453da622",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0215-004:studying_musics_of_the_world",
+"sha": "3e14edb123dfd351",
+"verdict": "pass",
+"issues": []
+}
+]
+}

@@ -1,0 +1,344 @@
+{
+"batch": 8,
+"reader": "R20",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T16:41Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L6-0314-007:what_places_a_fossil_in_the_genus_homo",
+"sha": "f5fc150b288f8d4c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0011-005:what_research_says_about_happiness",
+"sha": "201ae8590d2f0f5e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L6-0531-006:halogens_next_to_a_carbonyl_group",
+"sha": "c45a7defe6cdc793",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L6-0912-022:what_the_skeletal_system_does",
+"sha": "a11300fe809efab4",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "The content (skeleton supports, protects, moves, stores minerals, makes blood) is closer to upper-secondary biology than a bachelor's lesson in medicine. Naming parathyroid hormone, osteoclasts or endocrine roles of bone would fit the level."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L7-0731-002:perception_in_the_design_process",
+"sha": "f8cbec99ca7ddbec",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L6-0713-001:radioactive_decay_law",
+"sha": "8616d579ef36a1b4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L7-0613-001:fields_described_by_potentials",
+"sha": "c8ab66ca174b263d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "common mistake",
+"what": "\"Some people think a current must always be moving charge to make a magnetic field\" is garbled. Better: \"Some people think only moving charge can make a magnetic field.\""
+},
+{
+"code": "M",
+"where": "fact 2",
+"what": "\"The condition on the helper quantities that makes both obey...\" is vague; say \"the condition on the scalar and vector potentials\"."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L4-0721-012:how_ingredients_behave_in_food",
+"sha": "80dff9285043cff7",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "easy version",
+"what": "\"Some foods melt into water\" confuses melting with dissolving, which is a term the lesson teaches. Say \"Some foods dissolve in water\"."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L8-0612-001:flash_and_distributed_storage",
+"sha": "aa1df14bf025018b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L8-0512-040:sensing_viruses_and_type_i_interferon",
+"sha": "f38a85927cf59c06",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "worked example",
+"what": "The formula is given as fold change = 2^(ΔΔCt), so ΔΔCt = 3 gives an 8-fold increase. The standard formula is 2^(−ΔΔCt): with the usual definition a ΔΔCt of +3 means an 8-fold decrease. Use ΔΔCt = −3 and 2^(−ΔΔCt) = 2³ = 8."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L6-0414-007:major_types_of_retailers",
+"sha": "d3d7ee40777c2115",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:L3-0732-005:finishing_the_inside_of_a_building",
+"sha": "4ee84b2df3e8ec32",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative \"casing\"",
+"what": "The blank follows \"is called an\", so the accepted alternative reads \"is called an casing\", which is not well formed. The content is right; reword so that no article stands before the blank."
+}
+]
+},
+{
+"n": 13,
+"ref": "cloud:L4-0812-003:structures_that_protect_plants",
+"sha": "0a850b36b1cc77ae",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L4-0722-013:how_synthetic_resins_harden",
+"sha": "4293e720b1bdc4e7",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative \"cross-link\"",
+"what": "\"The chemical bonds that join one polymer chain to another are called cross-link\" is not well formed (singular after a plural). Drop the singular alternative or reword. The content is right."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L6-0412-011:alpha_and_residuals_in_regression",
+"sha": "610e4e0f32d4d6a9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L8-0531-004:catalytic_ch_functionalisation",
+"sha": "81453b945c574a6a",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "\"c–h bond\" is written in lower case; it should be \"C–H bond\", as in the rest of the lesson."
+}
+]
+},
+{
+"n": 17,
+"ref": "api_round1:L1-0541-017:column_methods_for_big_numbers",
+"sha": "e9f36ba41cac3eba",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Calendars do not normally hold five-digit numbers, and few receipts do. Suggest making up two numbers or using digit cards."
+},
+{
+"code": "M",
+"where": "fact 2",
+"what": "Only \"exchanging\" is accepted, although \"regrouping\" and \"borrowing\" are common names for the same step; add them as alternatives."
+}
+]
+},
+{
+"n": 18,
+"ref": "api_round1:L2-0215-001:time_signatures_and_bars",
+"sha": "5b818fb404d0dca2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "api_round1:L2-0312-005:investigating_a_social_issue",
+"sha": "03d480860c92dfc3",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:S3-0811-005:will_guest_rooms_on_a_farm_pay",
+"sha": "3fd5cc134761f7a6",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative \"fixed cost\"",
+"what": "\"Costs that stay the same whatever the level of output are called fixed cost\" is not well formed. Drop the singular alternative or reword the fact."
+},
+{
+"code": "M",
+"where": "fact 2, alternative \"overheads\"",
+"what": "Overheads are indirect costs, and some of them vary with output, so the word is not an exact synonym of fixed costs."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L3-0923-003:mental_health_and_stigma",
+"sha": "7897c5bddb7ca6c4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0531-017:collision_theory_energy_and_direction",
+"sha": "c3a23752db51f660",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture label 3",
+"what": "\"Right angle\" reads as an angle of 90 degrees, but the meaning is a suitable orientation. Use \"Right position\" or \"Good orientation\"."
+}
+]
+},
+{
+"n": 23,
+"ref": "api_round2:L3-0414-004:sales_techniques",
+"sha": "4c7eb013e42fbd88",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "api_round1:L3-0214-001:harness_racing_basics",
+"sha": "9a832bcb8d7dde9a",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "title and field",
+"what": "The lesson is filed under handicrafts, but the title, both facts and the worked example are about a horse sport; harness making gets only a few sentences. Teach the leatherwork or retitle and refile."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L3-0811-006:growing_crops_to_feed_animals",
+"sha": "fd6dad83e6c29f4b",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Sunburn, lameness and moulting are implausible answers for gas in the rumen. Other digestive disorders, such as acidosis or constipation, would test more."
+}
+]
+},
+{
+"n": 26,
+"ref": "cloud:L8-0111-012:analysing_language_textbooks",
+"sha": "9743da0c92048ed8",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "The body is general and the worked example is a simple percentage (40 of 50), which is low for doctoral level. Calculating Cohen's kappa itself would fit both the fact and the level."
+},
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The median, the range and the sample size are clearly not agreement statistics. Percentage agreement or Pearson's correlation would be stronger options."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L4-1022-004:how_safety_equipment_is_made",
+"sha": "5e540ab4ef1768b4",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative \"aramids\"",
+"what": "\"are called aramids fibres\" is not well formed. Drop \"aramids\" or end the sentence at the blank."
+},
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Window glass, candle wax and table salt are implausible as gas filter materials, so the question can be answered without learning."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L6-0511-034:how_infections_pass_between_hosts",
+"sha": "7f02406fc750e544",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Vaccine, predator and symptom are too easy to rule out at bachelor's level. Reservoir, fomite or definitive host would be better."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L5-0215-003:music_signs_old_and_new",
+"sha": "1c70f39da4a71062",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative \"whole note\"",
+"what": "The fact says \"In British terms, the note ... is the [[whole note]]\", but whole note is the American term; the British one is semibreve. Remove \"In British terms\" or the alternative."
+},
+{
+"code": "S4",
+"where": "fact 1, alternative \"neume\"",
+"what": "\"The signs ... are called neume\" is not well formed (singular after a plural). Drop the alternative or reword."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L8-0512-028:dystrophin_and_muscle_regeneration",
+"sha": "a6b54b8c1c915d24",
+"verdict": "pass",
+"issues": []
+}
+]
+}

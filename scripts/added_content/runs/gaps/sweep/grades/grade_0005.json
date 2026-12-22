@@ -1,0 +1,305 @@
+{
+"batch": 5,
+"reader": "R7",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T16:40Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L4-0723-009:making_a_first_sample_garment",
+"sha": "d490cfb3b68ebc2e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L8-0912-079:parkinsons_disease_mechanisms",
+"sha": "4c3b514af5aed91a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L6-0541-023:studying_primes_with_infinite_sums",
+"sha": "c0cc4b6682e8a19b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L6-0533-026:bound_or_free_the_total_energy_test",
+"sha": "c653a9dd49235c43",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "deeper note",
+"what": "'Elliptical orbits have the same formula, with r replaced by half the longest diameter' follows both the kinetic and the total energy formula. It holds only for the total energy, −GMm/(2a); the kinetic energy on an ellipse varies along the orbit. Say 'the same formula for the total energy'."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L6-0511-009:moving_large_loads_in_and_out_of_cells",
+"sha": "1a3b79bc05ca7a45",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L8-0321-004:transmedia_storytelling_and_fans",
+"sha": "057c3f1a0e0f7260",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson",
+"what": "Slightly off level: definitions of transmedia, adaptation and fan fiction with a simple sorting example are introductory undergraduate material, not doctoral. A named theory, method or research debate would fit better."
+}
+]
+},
+{
+"n": 7,
+"ref": "api_round1:L0-0232-001:marks_pictures_and_writing",
+"sha": "4a3d0054fd95d74e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L6-0211-001:telling_climate_stories_with_data",
+"sha": "c02accb9bb465b84",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L3-1012-009:showing_your_ideas_in_pictures",
+"sha": "8b2b87d9c46a14f8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L3-0716-012:systems_that_protect_people_in_a_crash",
+"sha": "2d7611c44643ee6d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "api_round2:L3-0411-007:personal_budgets_net_worth",
+"sha": "d45d1b770fb6b9c1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "cloud:S6-0314-002:choosing_a_level_of_analysis",
+"sha": "7220734a811a03cf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L6-0531-008:why_some_amines_are_stronger_bases",
+"sha": "4ee9d8e510988bd7",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, alternative 'substituted ammonium'",
+"what": "Put in the blank it gives 'is an substituted ammonium ion': the article 'an' does not fit. Remove the alternative or reword the sentence."
+}
+]
+},
+{
+"n": 14,
+"ref": "api_round1:L2-0532-003:how_towns_and_cities_grow",
+"sha": "0f75017a996bbc1d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L7-0731-011:health_effects_of_city_plans",
+"sha": "7508b16b8e1d063d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L6-0314-018:debating_a_global_economy",
+"sha": "e32dcc774fd51650",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L6-0511-040:counting_and_limiting_populations",
+"sha": "e1da553e1420b296",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L3-1013-013:how_yeast_makes_dough_rise",
+"sha": "3aa693c59d0f2e53",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L3-0811-002:energy_and_power_on_the_farm",
+"sha": "9eb33eb5bd63b185",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L6-0542-018:vehicle_mass_and_fuel_efficiency",
+"sha": "f26aac84f6ca4af0",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternatives 'influential point' and 'influential observation'",
+"what": "The word 'point' already follows the blank, so these give 'an influential point point' and 'an influential observation point'. Drop the word 'point' after the blank and make 'influential point' the answer, or keep only 'influential'."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L8-0912-034:diverticulitis_staging_surgery",
+"sha": "74da51af7a6e53d0",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, alternative 'Hinchey'",
+"what": "'is commonly staged with the Hinchey' is an incomplete phrase. Put 'classification' after the blank, with 'Hinchey' as the answer."
+}
+]
+},
+{
+"n": 22,
+"ref": "api_round2:L3-0541-006:forms_of_a_linear_equation",
+"sha": "bec4d613ec6e5a6f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, general form",
+"what": "'whole-number values for A, B and C' is loose: the coefficients may be negative integers, and in general any real numbers (A and B not both zero). Say 'integers', or 'usually written with integers'."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L3-0714-005:relays_and_step_by_step_control",
+"sha": "105a11311dc559b6",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'sequence'",
+"what": "'Control in which each step starts only after the previous step is complete is called sequence' is not a well-formed or true sentence; the term is sequence control or sequential control. Remove 'sequence'."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L3-0713-001:frequency_modulation_and_receivers",
+"sha": "d2798c904a1d8b4a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L8-0712-008:electronic_waste_metal_recovery",
+"sha": "604c1d93e190c2d5",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson",
+"what": "Slightly off level for doctoral: a general overview, two definitions and a one-line percentage calculation. Recovery chemistry (for example leaching agents or selectivity) would fit the level better."
+}
+]
+},
+{
+"n": 26,
+"ref": "api_round1:L2-0531-006:physical_and_chemical_changes",
+"sha": "9c8a4660bfe11288",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "Cutting paper is given as an example next to 'the change is often easy to reverse', but cut paper cannot easily be made whole again. Use an example such as dissolving salt or say that some physical changes are hard to reverse."
+},
+{
+"code": "M",
+"where": "fact 2, alternative 'reactant'",
+"what": "'The starting substances ... are called reactant' does not agree in number. The singular does not fit the sentence."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L3-0713-025:controlling_motor_speed_and_direction",
+"sha": "9a55a8b7822b14b5",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1",
+"what": "'by changing the hertz value of its supply' is awkward wording; the normal term is 'frequency'."
+}
+]
+},
+{
+"n": 28,
+"ref": "cloud:L7-0541-010:mirror_pairs_of_curved_spaces",
+"sha": "b15f6255ab85312e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Prime numbers, square numbers and page numbers are implausible at master's level. Use for example Betti numbers, Chern numbers or intersection numbers."
+},
+{
+"code": "M",
+"where": "body and facts",
+"what": "The facts ask for Calabi–Yau manifold and Hodge numbers, but the body never names or explains them; it says only 'special curved spaces'."
+}
+]
+},
+{
+"n": 29,
+"ref": "cloud:L8-0712-001:caesium_and_strontium_sorbents",
+"sha": "5c23853b2ca9a113",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1",
+"what": "'ions of the same charge' is loose: the ions have the same sign of charge, not the same size of charge (one Sr²⁺ replaces two Na⁺). Say 'the same sign of charge'."
+},
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'long-lived fission products' is loose: Cs-137 and Sr-90 have half-lives of about 30 and 29 years and are usually called medium-lived; 'long-lived fission products' normally means nuclides such as Tc-99 and I-129."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L8-0915-007:enzymatic_prebiotic_oligosaccharides",
+"sha": "bdf06ef93b341ef0",
+"verdict": "pass",
+"issues": []
+}
+]
+}

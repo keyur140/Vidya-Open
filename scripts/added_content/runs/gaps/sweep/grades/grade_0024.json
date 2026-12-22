@@ -1,0 +1,295 @@
+{
+"batch": 24,
+"reader": "R1",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-22T16:41Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L6-0222-051:us_wars_abroad_after_september_2001",
+"sha": "60d54ddbf650d782",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0412-010:dupont_profitability_analysis",
+"sha": "da6a7025223672db",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L3-0811-009:farm_poisons_and_health_law",
+"sha": "b43574052384fb62",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, alternative 'notifiable diseases'",
+"what": "The word 'diseases' already follows the blank, so this alternative gives 'are called notifiable diseases diseases'. Remove the alternative or move 'diseases' into the blank."
+}
+]
+},
+{
+"n": 4,
+"ref": "api_round1:L1-0232-015:playing_with_sounds_and_words",
+"sha": "3604ed401214bdcb",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L7-0912-003:digital_systems_in_future_health_care",
+"sha": "aa47a3f56426b90d",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The wrong options (a search engine, a hospital map, a staff timetable) are implausible for a master's-level learner. Use neighbours such as a disease registry, an order-entry system or a claims database."
+}
+]
+},
+{
+"n": 6,
+"ref": "cloud:L3-0716-008:machines_that_work_the_land",
+"sha": "8d562e8a6baa09aa",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L6-0313-032:cognition_organising_knowledge",
+"sha": "b3c444f201a0f214",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L8-0914-006:capillary_electrophoresis_on_chip",
+"sha": "1aa1d4d93b00e020",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example, question",
+"what": "'A field of 20 000 V' is wrong wording: 20 000 V is the voltage, and the field is 40 000 V/m as step 1 shows. Write 'A voltage of 20 000 V is applied over 0.5 m'."
+}
+]
+},
+{
+"n": 9,
+"ref": "cloud:L8-0541-008:graph_algorithms_at_scale",
+"sha": "03330de536330277",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "api_round1:L1-0541-005:planning_with_a_calendar",
+"sha": "1dda66a961e7ac86",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, 'week'",
+"what": "A week is defined as running 'from Monday to Sunday', but many calendars start the week on Sunday or another day. Write 'Seven days in a row' or 'for example from Monday to Sunday'."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L8-0521-008:artificial_light_at_night",
+"sha": "86ac332648bb4137",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "objectives and body",
+"what": "The objective promises 'ecological and health effects', but no health effect is explained; melatonin appears only in a fact. Add a sentence on sleep and body rhythms."
+},
+{
+"code": "M",
+"where": "worked example",
+"what": "Taking 30% of 1 000 is far below doctoral level; a sky-brightness or magnitude calculation would fit."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L6-0731-004:how_economies_learn_technology",
+"sha": "24459ae908b75c35",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "api_round1:L1-0715-001:making_with_tools_and_materials",
+"sha": "105aa2237b951d15",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L3-0715-011:folding_sheet_metal_without_cracks",
+"sha": "6b34fb03eda9e7b7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:L5-0413-009:moving_goods_with_less_harm",
+"sha": "6c49ea19b3fde7cb",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "cloud:L3-0732-003:taking_away_dirty_water_sewerage",
+"sha": "e8057d6b44009e3f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L8-0222-008:independence_revolution_latin_america",
+"sha": "509dc69f1ea93791",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level (facts, quiz, worked example)",
+"what": "The facts (Bolívar, Díaz) and the quiz are school-level general knowledge for a doctoral lesson; only the deeper note touches the historical debate. Test a research concept such as the 1808 sovereignty crisis or the Cádiz constitution."
+}
+]
+},
+{
+"n": 18,
+"ref": "cloud:L6-0533-057:using_newtons_laws_step_by_step",
+"sha": "06c58661a11fb23b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L5-0314-002:reading_human_bones_for_the_law",
+"sha": "4b37224e98506d10",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L6-0511-027:same_genes_but_different_cells",
+"sha": "72d34ad3913d0086",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'transcription factor'",
+"what": "With the singular alternative the sentence reads 'Proteins that bind ... are called transcription factor', which is not well formed. Keep only the plural."
+}
+]
+},
+{
+"n": 21,
+"ref": "cloud:L5-0913-003:the_heel_prick_test_for_babies",
+"sha": "c952f7f79a8abe9b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0533-018:how_meters_are_connected_in_a_circuit",
+"sha": "69e46e18c2636511",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "Thermometer, speedometer and barometer are implausible for a bachelor's-level learner. Use ammeter, voltmeter, oscilloscope or similar."
+}
+]
+},
+{
+"n": 23,
+"ref": "cloud:L8-0714-023:substation_automation_systems",
+"sha": "057ced4ce458e680",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "objectives and body",
+"what": "The first objective asks for the roles of the station bus and process bus, but the station bus is never named or explained in the body or glossary. Add a sentence on it; naming the standard (IEC 61850) would also help at this level."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L7-0413-005:designing_a_growing_entrepreneurial_firm",
+"sha": "190130b15685ddc0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L3-0923-004:ways_to_view_relationships",
+"sha": "244f9f670fb89a82",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0223-003:free_will_and_the_libet_experiments",
+"sha": "debd1c0fdb241085",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "The resting heart rate, the blind spot and the knee-jerk reflex are not plausible at doctoral level. Use options such as the P300 or the contingent negative variation."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L3-0732-012:how_fresh_concrete_pushes_on_moulds",
+"sha": "40bb7c18a0b02c61",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternative 'form tie'; fact 2, alternative 'slipform'",
+"what": "'The rods ... are called form tie' is not well formed, because the subject is plural. 'Building a tall concrete structure ... is called slipform' is also wrong, since a slipform is the mould and not the process. Remove both alternatives."
+}
+]
+},
+{
+"n": 28,
+"ref": "api_round1:L0-0541-004:two_matching_halves",
+"sha": "abd763c0fe9cb3ef",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "api_round2:L3-0541-001:derivatives_from_limits",
+"sha": "3b1b187792c993b9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0411-007:ideas_that_support_the_accounts",
+"sha": "be1b432240ea81ab",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, alternatives 'cost principle' and 'historical cost principle'",
+"what": "The word 'principle' already follows the blank, so these give 'is the cost principle principle'. Remove the word 'principle' from the alternatives or from the sentence after the blank."
+}
+]
+}
+]
+}
