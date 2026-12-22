@@ -76,7 +76,23 @@ def main() -> None:
             return
         print("NONE")
     elif cmd == "prompt":
-        r = by[sys.argv[2]]
+        r = dict(by[sys.argv[2]])
+        seen_t, seen_k = set(r["existing"]), {tnorm(t) for t in r["taught"]}
+        more_t, more_k = [], []                                 # lessons stored since the request list was built: their titles and
+        for x in stored():                                      # key terms join the lists, so a writer does not choose them again
+            if x["field"] != r["field"]:
+                continue
+            t = f"level {x['lesson'].get('level')}: {x['lesson'].get('title')}"
+            if t not in seen_t:
+                seen_t.add(t)
+                more_t.append(t)
+            for fct in x["lesson"].get("facts") or []:
+                for k in W.G.GAP.findall(fct):
+                    if tnorm(k[0]) not in seen_k:
+                        seen_k.add(tnorm(k[0]))
+                        more_k.append(k[0].strip().lower())
+        r["existing"] = r["existing"] + more_t
+        r["taught"] = sorted(set(r["taught"]) | set(more_k))
         ex = json.dumps({"field": "0000", "lessons": [{**e, "topic": i + 1} for i, e in enumerate(W.G.EXAMPLES)]}, ensure_ascii=False)
         head = "" if "--short" in sys.argv else W.SYSTEM + ex + "\n\n"
         print(head + "=== REQUEST ===\n" + W.user_prompt(r)
