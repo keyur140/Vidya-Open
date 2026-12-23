@@ -2088,3 +2088,69 @@ Those were corrected, and the check for repeated ids, titles and key terms is ba
 lessons are drawn by a fixed random seed and read by fresh readers. 450 of them are drawn from all lessons; the rest are lessons
 changed most recently and lessons that touch on safety. If no lesson is marked serious, the audit passes. If one is, everything
 found is corrected, the same kind of fault is looked for in all lessons, and a new sample is drawn.
+
+**Addendum 14 (2026-12-23, 01:36 London; result of sample audit 795, which failed, and what follows, written before it runs).**
+*Result of audit 795.* The sample was drawn at 01:24 UTC with seed 795 and committed before a reader started (commit 758b4de):
+703 lessons, part A 450, part B 150, part C 103 (the safety pool had 111 lessons; 8 were already in A or B). 8 reader runs
+(claude-opus-5-6, three batches each) graded the 24 batches between 01:25 and 01:27 UTC; the grades were committed as given
+before any correction (commit 343c892). 623 pass, 76 minor, 4 serious. By part: A 393 pass, 54 minor, 3 serious; B 136 pass,
+13 minor, 1 serious; C 94 pass, 9 minor, 0 serious. **The audit fails.** Part A: 3 of 450 serious, 0.67% (95% interval by
+Clopper and Pearson 0.14% to 1.94%). The four lessons:
+- cloud:L8-0111-019:history_of_schooling_methods (part A, S4): the accepted answer "mutual instruction" does not fit after
+  "is the". First reading minor, corrected by a fixer, second reading pass.
+- cloud:L6-0541-016:explaining_linear_maps_clearly (part A, S4): the accepted answer "rank–nullity" lacks the noun "theorem".
+  First reading pass; never changed.
+- cloud:L8-0912-013:antiresorptive_drugs_jaw_osteonecrosis (part A, S3): a quiz option's explanation says that fluorapatite is
+  found mainly in tooth enamel, which is false. First reading pass; never changed.
+- api_round2:L3-0533-005:momentum_and_impulse (part B, S4): the accepted answer "rebound" beside "rebounds" after "it". The
+  fact was written at 01:06 UTC by a fixer of the repeat round, after the lesson's only reading.
+One reader (R267) first sent two of its batches without the audit's setting; the tool refused them, because grades of the first
+reading are never replaced, and the reader then sent them to the audit. No file was changed by the slip.
+*What the result shows.* Three of the four are of one kind, an accepted answer that does not make a well-formed sentence: two
+stood in lessons that one or two readers had passed, one was written by a fixer after the lesson's last reading. The fourth is
+a false statement in a part of a lesson that only a reader checks.
+
+*What follows (fixed here, before any of it runs; addendum 13 gave the frame).*
+1. *The audit's findings are corrected* as after a reading: the rules of addendum 10 on the 703 lessons, then fixers. The
+fixers' brief is the one of the second pass with one sentence added: whoever writes or changes a fact writes the key term and
+each accepted answer into the blank and reads the whole sentence. The brief of the repeat fixers gets the same sentence.
+2. *Third blind reading* (`VIDYA_SWEEP=sweep3`, seed 7952). For a false statement no rule can be written, so the lessons read
+only once so far are read again, as addendum 13 says: 12,218 lessons (offered lessons with one grade over both readings and
+the audit). Added to them: the 647 lessons changed by a fixer after their last reading that the audit did not draw (14 are in
+both groups), because part B showed that such changes carry faults. Counted at 01:33 UTC: 12,851 lessons, 429 batches of 30.
+Same rubric (sha256 f66b45bbd4f81f21…), same reader brief (paths changed), new reader runs. The grades are committed before any
+correction. Corrections as in addenda 10 and 11: rules, then fixers; every finding, minor ones too.
+3. *What fixers change is read again.* Each lesson a fixer changes in steps 1 and 2, or changes to settle a repeat, is read once
+more by a new reader (`sweep3b`, seed 7953), and its findings are corrected in the same way; then `sweep3c` (7954) and
+`sweep3d` (7955). This ends when a round leaves fewer than 50 lessons that no reader has seen as they are, and after
+`sweep3d` at the latest. The full repeat check runs after the corrections of the third reading and again at the end.
+4. *Check of every accepted answer* (`scripts/added_content/gap_alts.py`), after steps 1 to 3 and over all offered lessons,
+however often they were read. Every fact that lists accepted answers beside its key term (about 14,400 facts with 19,400
+answers at 01:33 UTC) is shown to two readers, each answer written into the sentence: sheets of 400 items in two different
+seeded orders (seed 7956), and a reader sees the lesson's title, its level and the sentences only. The reader marks a line that
+is not a well-formed sentence or is not true. What follows from a mark is fixed: an accepted answer marked by at least one of
+its two readers is removed and the key term stays; a marked sentence with the key term itself goes to a fixer with the reader's
+words. This is the rule for the first kind of fault: the judgment is a reader's, the consequence is not open.
+5. *Final full check, then audit 796:* all three parts drawn afresh, A 450 of all offered lessons, B 150 of the lessons changed
+after their last reading (all of them if fewer), C every lesson with a safety matter not in A or B. It passes when no lesson is
+marked serious. If audit 796 fails as well, it is reported, the same procedure applies, and the user is asked whether to go on
+with further rounds or to report the measured rate as it stands.
+*Tools.* `gap_audit.py`: the pool of part B is now counted lesson by lesson (a change other than the removal of an accepted
+answer was stored at or after the time of the lesson's last grade in any reading or audit; audit 795 counted it by the time the
+second reading's order was made, commit 352f26b), and the new command `reread` writes the list for a further reading.
+`gap_sweep_fix.py`: the stored reason names the round. `gap_alts.py` is new.
+*Limits, known now.* Those of addendum 13 hold. Removing an accepted answer on one reader's mark will also remove answers that
+were acceptable; a learner who types one is then shown the key term, and the lesson stays true (the number removed is
+reported). The check of accepted answers judges a sentence without the rest of its lesson. The re-reading in step 3 ends by a
+fixed rule, so the lessons changed last are seen by no reader before audit 796; they are the pool of its part B. Each reading
+is one reader's judgment per lesson. If audit 796 passes, that says that new readers found no serious fault in its sample: with
+450 lessons in part A and none serious the share among all offered lessons is below 0.67% with 95% confidence, not zero.
+The 55 lessons that wait are in none of these steps.
+
+### In plain words (addendum 14)
+The audit did not pass. New readers read 703 lessons and marked 4 as serious: in three, one of the extra accepted answers does
+not fit its sentence, and in one a quiz explanation says something false. Nothing is argued away: the grades stay as given.
+Now every finding is corrected. Then all lessons that had been read only once, about 12,850 with the ones changed since, are
+read again by new readers, and what the fixers change after that is read once more. After that, two readers look at every
+accepted answer written into its sentence, and an answer that either of them marks is removed. Then a new sample is drawn and
+read. The rules for all of this were written down here before any of it started.

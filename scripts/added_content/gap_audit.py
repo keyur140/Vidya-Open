@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sample audits of the gap lessons after the two blind readings (decision D69, addendum 13).
+"""Sample audits of the gap lessons after the blind readings (decision D69, addenda 13 and 14).
 
 An audit is a fresh blind reading of a seeded sample by new readers with the unchanged rubric
 (runs/gaps/sweep/rubric.md) and the tools of the reading (gap_sweep.py with VIDYA_SWEEP=auditSEED).
@@ -8,14 +8,18 @@ is corrected, and a new audit is drawn with the next seed.
 
 The sample has three parts, drawn in this order (a lesson is in one part only):
   A  simple random sample of all lessons that are offered (every gap lesson except the ones set aside)
-  B  random sample of the lessons changed after their last blind reading (corrected after the second
-     reading, or changed to settle a repeat), which no reader has seen in their present form
+  B  random sample of the lessons changed after their last blind reading, which no reader has seen in
+     their present form. From addendum 14 on this is counted lesson by lesson: a change other than the
+     removal of an accepted answer was stored at or after the time of the lesson's last grade in any
+     reading or audit. (Audit 795 counted it by the time the second reading's order was made: commit 352f26b.)
   C  every lesson where a reader marked unsafe content (S2) or a correction's reason speaks of a safety
      matter (all of them that are not already in A or B)
 
   python3 gap_audit.py pools                 -> sizes of the pools (nothing is written)
   python3 gap_audit.py draw SEED [A B C]     -> runs/gaps/audit<SEED>/refs.json and strata.json (made once)
   python3 gap_audit.py result SEED           -> verdicts by part, from runs/gaps/audit<SEED>/grades
+  python3 gap_audit.py reread OUT [--once]   -> OUT = the lessons no reader has seen as they now are (with --once: and
+                                                the lessons read only once), for a further blind reading (addendum 14)
 """
 from __future__ import annotations
 
@@ -24,7 +28,7 @@ import random
 import re
 import sys
 import time
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -54,23 +58,42 @@ def held() -> set:
     return out
 
 
+def readings() -> dict:
+    """ref -> the times (UTC, to the minute) at which a blind reader graded the lesson, over every reading and audit."""
+    out = defaultdict(list)
+    for d in sorted(C.GAPS.iterdir()):
+        if d.is_dir() and re.fullmatch(r"sweep\d*[a-z]?|audit\d+", d.name) and (d / "grades").is_dir():
+            for g in sorted((d / "grades").glob("grade_*.json")):
+                j = json.loads(g.read_text(encoding="utf-8"))
+                for l in j["lessons"]:
+                    out[l["ref"]].append(j["written_utc"])
+    return out
+
+
+def changed(fixes: list) -> dict:
+    """ref -> time of the last stored change that is more than the removal of an accepted answer."""
+    out = {}
+    for f in fixes:
+        if not f.get("why", "").startswith("accepted answer removed"):
+            out[f["ref"]] = max(out.get(f["ref"], ""), f.get("written_utc", ""))
+    return out
+
+
 def pools() -> dict:
     rows = C.collect()
     out = held()
     offered = sorted(r["ref"] for r in rows if r["ref"] not in out)
-    s2 = C.GAPS / "sweep2"
-    read2 = {x["ref"] for b in json.loads((s2 / "order.json").read_text(encoding="utf-8"))["batches"] for x in b}
-    t2 = json.loads((s2 / "order.json").read_text(encoding="utf-8"))["made_utc"]
     fixes = lines(C.GAPS / "gap_fixes.jsonl")
-    after = {f["ref"] for f in fixes if f.get("written_utc", "") >= t2}                 # corrected by rule or fixer after the second reading began, or for a repeat
-    unseen = sorted((after | {d["ref"] for d in lines(s2 / "fix_done.jsonl") if d.get("kind") == "corrected"}) - out)
+    read, last = readings(), changed(fixes)
+    unseen = sorted(x for x in offered if last.get(x, "") >= max(read.get(x) or ["9"]))     # never read: not here (it is in `held`)
+    once = sorted(x for x in offered if len(read.get(x) or []) == 1)
     safety = set()
-    for d in (C.GAPS / "sweep", s2):
+    for d in sorted(C.GAPS.iterdir()):
         f = d / "findings.json"
-        if f.exists():
+        if d.is_dir() and re.fullmatch(r"sweep\d*[a-z]?|audit\d+", d.name) and f.exists():
             safety |= {ref for ref, v in json.loads(f.read_text(encoding="utf-8")).items() if any(i.get("code") == "S2" for i in v["issues"])}
     safety |= {f["ref"] for f in fixes if f.get("why", "").startswith("blind reading") and SAFETY.search(f["why"])}
-    return {"offered": offered, "unseen": unseen, "safety": sorted(safety - out), "held": sorted(out), "second_reading": sorted(read2)}
+    return {"offered": offered, "unseen": unseen, "safety": sorted(safety - out), "held": sorted(out), "read_once": once}
 
 
 def main() -> None:
@@ -78,6 +101,12 @@ def main() -> None:
     if cmd == "pools":
         p = pools()
         print(json.dumps({k: len(v) for k, v in p.items()}))
+        return
+    if cmd == "reread":
+        p = pools()
+        refs = sorted(set(p["unseen"]) | (set(p["read_once"]) if "--once" in sys.argv else set()))
+        Path(sys.argv[2]).write_text(json.dumps(refs, ensure_ascii=False, indent=0), encoding="utf-8")
+        print(json.dumps({"lessons": len(refs), "unseen": len(p["unseen"]), "read_once": len(p["read_once"])}))
         return
     seed = int(sys.argv[2])
     d = C.GAPS / f"audit{seed}"
