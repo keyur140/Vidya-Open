@@ -1931,3 +1931,73 @@ thirteen a serious one. Most serious marks are about extra accepted answers that
 Those are removed by fixed rules; a learner must then type the main answer or one of the answers that still fit. Every other fault
 goes to a fixer together with the reader's words. One batch of 30 lessons was not read, because the model's safety filter stopped
 its reader; those lessons wait for the user's decision and are not shown to learners.
+
+**Addendum 11 (2026-12-23, 00:35 London; result of the corrections, and the three steps that follow, fixed before any of them is run).**
+*Result of step 2 (fixers).* 144 fixer runs (claude-opus-5-6) were launched in five rounds: 19:56 to 20:00 UTC on 22 December
+(24 runs), 20:02 to 20:07 (30), from 20:07 until the usage allowance ran out at 20:10 (37 launched, of which 5 never started
+because 32 can run at once; 847 corrections were stored before the cut), then after the allowance came back 00:16 to 00:22 UTC on
+23 December (32) and 00:24 to 00:27 (21). Of the 5,315 lessons in the queue 5,071 were corrected, 219 were left as they are with
+a written reason, and 25 were set aside (next paragraph). The 219: 27 "the reader is wrong", 14 "already done by the rule", 30
+"cannot be done here" (mostly: the lesson stands in the wrong field), and 148 from round 1, when the tool recorded every unchanged
+lesson under one kind ("reader_not_followed"); by the fixers' reports most of those 148 were already done by the rule. The round 1
+records are kept as written. Of the 1,341 lessons a reader marked serious, 720 were settled by the rules of step 1 alone and 621
+went to fixers: 473 corrected, 148 left unchanged (137 round 1 records, 10 already done by the rule, 1 reader wrong). The records
+are `runs/gaps/sweep/fix_done.jsonl` (commit 17eed40); the coordinator's notes from the fixers' closing reports are
+`runs/gaps/sweep/fixer_reports_notes.md`.
+*Set aside.* Unit 0716-03 (25 master's and doctoral lessons on motor vehicles, ships and aircraft; 24 with minor findings, 1 with
+a note of the tool only). The fixer run that held it was ended by the model's safeguards (category "general_harms") during round 4.
+The unit was not given to another fixer and the coordinator did not read or correct it. With batch 566 of addendum 10 this makes
+55 lessons that wait for the user's decision (card revised 00:23 UTC on 23 December: hold back, try once with another model, or
+remove). Until then no rule, reader or fixer touches them and they are not offered to learners. The same is done with any later
+reader or fixer run that the safeguards end.
+*What changed between the rounds (each change was made before the round it applied to).* (a) In round 1 some fixers answered a
+reader's finding "this lesson does not belong to its field" by adding a sentence that ties the lesson to the field (7 lessons are
+known from the reports). From round 2 the brief said not to bend a lesson and to record a suggestion of another field; 80 lessons
+carry one. (b) From round 2 a fixer may add an accepted answer where a finding asks for a full synonym. The tool refuses one that
+is the key term or an accepted answer of another lesson of the field; the reports name about 20 such refusals (for example
+"potential difference" next to "voltage"). This follows from the rule that a term is taught by one lesson per field. (c) From
+round 3 the brief names the fixed shape of the worked example (two steps). (d) The fixers wrote from what they know and looked
+nothing up; their reports name lessons where they added a figure, a date or a name from memory.
+*Lessons changed by rule only.* 1,428 lessons were changed in step 1 and by no fixer.
+
+*Step 3, field (`scripts/added_content/gap_refile.py sheets2 / apply2`).* A lesson is a candidate when a reader's finding speaks
+of its field (the finding's "where" names the field or the filing, or its text says "is filed", "stands under", "placed under",
+"does not fit the field" and the like; the patterns are in the tool) or when a fixer recorded a suggestion of another field.
+That gives 100 lessons: 69 by a reader, 80 by a fixer, 49 by both. Each candidate is classified by two readers who work apart
+(two runs, sheets A and B, each in an order of its own, seeds 7961 and 7962). A reader sees the level, the title, the summary,
+the objectives and the two facts with their blanks filled, and the list of the 80 detailed fields of ISCED-F 2013. A reader does
+not see the field the lesson stands under, the first reader's finding or the fixer's suggestion. The brief is the one of
+addendum 3 with the item description changed. **A lesson moves only when both readers name the same field and that field is not
+the one it stands under.** Where the two differ, or both name the present field, the lesson stays; the reader's or fixer's
+remark then stands as not followed. The fixer's suggestion has no vote; the report says how often the move agrees with it. The
+level never changes. Moves are stored by lesson reference in `runs/gaps/gap_refile2.jsonl` (so lessons of the API rounds can move
+too) and applied by `gap_collect.py` after the corrections; the report is `runs/gaps/gap_refile2_report.json` with both answers
+for every candidate. A move can make a lesson clash in its new field (id, title, key term, near-repeat): the full check shows
+that and the clash goes to a fixer unit as after addendum 3.
+
+*Step 4, second blind reading (`gap_sweep.py` and `gap_sweep_fix.py` with `VIDYA_SWEEP=sweep2`).* Read again: every lesson a
+fixer corrected (5,071) and every lesson moved in step 3. Not read again: the lessons that passed, the 1,428 changed by rule only
+(the rule takes out an accepted answer and changes nothing else; the form check ran on each), the 219 left as they are, and the
+55 that wait. The reading uses the same rubric file unchanged (sha256 begins f66b45bbd4f81f21), the same brief with only the file
+paths changed, batches of 30, shuffle seed 7951, and new reader runs (claude-opus-5-6). The readers are not told that the lessons
+were corrected or read before. Grades go to `runs/gaps/sweep2/grades/` and are kept as given. Afterwards the three rules of
+addendum 10 run over the lessons read, and every other finding goes to a fixer with the brief of step 2 (paths changed). With
+the findings the fixer gets the coordinator's notes for named lessons (`runs/gaps/sweep2/extra_notes.json`, committed before the
+fixers start): a moved lesson with a round 1 sentence that ties it to its old field (take the sentence out), and
+cloud:L8-0722-016:nanocarrier_tumour_targeting (the worked example's figures are made up and should say so). There is no third
+reading. What is left after this pass is measured by the sample audit.
+*Step 5.* The full check (`gap_collect.py`) is run and brought to 0 in every count. Then the sample audit with a fresh seed
+(795 or later); its design is fixed in the next addendum before the sample is drawn.
+*Limits, known now.* Readers, fixers and writers of the cloud lessons are the same model family; a fault all of them share is
+not found by this. The readers said of the first reading that they marked ill-fitting accepted answers unevenly; the rubric is
+unchanged, so the same holds for the second. Nothing in steps 3 to 5 checks a statement against a source; that is the later
+three-source check, and until it is done the lessons stay "held" and are not shown to learners as verified.
+
+### In plain words (addendum 11)
+The fixers corrected 5,071 lessons and left 219 as they were, each with a reason. Twenty-five more wait with the 30 from before,
+because the model's safety filter stopped the fixer that had them; the user decides what happens to those 55. Next, three things,
+written down here before they start. First, 100 lessons that a reader or a fixer thought stand under the wrong subject get two
+fresh opinions from readers who cannot see where the lesson stands now; it moves only if both name the same other subject.
+Second, every corrected lesson is read again by a reader who does not know it was corrected, and what that reader finds is
+corrected once more. Third, the check for repeated ids, titles and key terms is run again until it shows none, and then a random
+sample is audited.

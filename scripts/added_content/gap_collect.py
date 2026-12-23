@@ -66,8 +66,21 @@ def collect(apply_fixes: bool = True) -> list[dict]:
         r["ref"] = f"{r['writer']}:{r['rid']}:{r['lesson'].get('id')}"
         if r["ref"] in fx:
             r["lesson"], r["fixed"] = fx[r["ref"]]["lesson"], fx[r["ref"]].get("why", "fixed")
+    mv = moves2()
+    for r in rows:
+        to = mv.get(r["ref"])
+        if to and to != r["field"]:                             # D69 addendum 11: two blind readers named the same other field
+            r["filed_as"], r["field"] = r.get("filed_as") or r["field"], to
     split_sources(rows)
     return rows
+
+
+def moves2() -> dict:
+    """Moves decided after the blind reading (gap_refile.py apply2, runs/gaps/gap_refile2.jsonl): lesson reference -> field."""
+    f = GAPS / "gap_refile2.jsonl"
+    if not f.exists() or "--no-moves" in sys.argv:
+        return {}
+    return {m["ref"]: m["to"] for m in map(json.loads, filter(str.strip, f.read_text(encoding="utf-8").splitlines()))}
 
 
 def split_sources(rows: list[dict]) -> None:

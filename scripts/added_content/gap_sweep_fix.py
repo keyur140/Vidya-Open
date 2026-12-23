@@ -47,7 +47,8 @@ sys.path.insert(0, str(HERE))
 import gap_collect as C                                         # noqa: E402
 import gap_fix as F                                             # noqa: E402
 
-DIR = C.GAPS / "sweep"
+DIR = C.GAPS / os.environ.get("VIDYA_SWEEP", "sweep")           # "sweep" = after the first reading; "sweep2" = after the second (addendum 11)
+ROUND = "addendum 10" if DIR.name == "sweep" else "addendum 11, second reading"
 FIND, QUEUE, AUTO = DIR / "findings.json", DIR / "fix_queue.json", DIR / "auto_removed.json"
 DONE, CLAIMS = DIR / "fix_done.jsonl", DIR / "fix_claims"
 UNIT = 25
@@ -250,6 +251,7 @@ def main() -> None:
         rows = C.collect()
         find = json.loads(FIND.read_text(encoding="utf-8"))
         auto, items, n = {}, {}, Counter()
+        extra = json.loads((DIR / "extra_notes.json").read_text(encoding="utf-8")) if (DIR / "extra_notes.json").exists() else {}   # ref -> notes of the coordinator
         lock = open(C.GAPS / "gap_fixes.lock", "w")
         fcntl.flock(lock, fcntl.LOCK_EX)
         fo = None if dry else F.FIX.open("a", encoding="utf-8")
@@ -289,7 +291,8 @@ def main() -> None:
                     n[f"removed_rule_{x['rule']}"] += 1
                 if fo:
                     fo.write(json.dumps({"ref": ref, "field": r["field"], "lesson": new, "written_utc": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()),
-                                         "why": "accepted answer removed (D69 addendum 10): " + "; ".join(f"rule {x['rule']}: {x['alt']!r} ({x['why'][:80]})" for x in rem)}, ensure_ascii=False) + "\n")
+                                         "why": f"accepted answer removed (D69 {ROUND}): " + "; ".join(f"rule {x['rule']}: {x['alt']!r} ({x['why'][:80]})" for x in rem)}, ensure_ascii=False) + "\n")
+            gmsg = gmsg + list(extra.get(ref) or [])
             if rem or gmsg:
                 auto[ref] = {"removed": rem, "issues_handled": done_issue, "for_writer": gmsg}
             left = [dict(iss, n=k) for k, iss in enumerate(issues) if k not in done_issue]
@@ -445,7 +448,7 @@ def main() -> None:
         more = {x.get("ref"): {k: x[k] for k in ("because", "wrong_field") if x.get(k)} for x in data["fixes"]}
         with F.FIX.open("a", encoding="utf-8") as fo:
             for ref, r in new.items():
-                fo.write(json.dumps({"ref": ref, "field": f, "lesson": r["lesson"], "why": "blind reading (D69 addendum 10): " + why_of[ref], "written_utc": stamp}, ensure_ascii=False) + "\n")
+                fo.write(json.dumps({"ref": ref, "field": f, "lesson": r["lesson"], "why": f"blind reading (D69 {ROUND}): " + why_of[ref], "written_utc": stamp}, ensure_ascii=False) + "\n")
         with DONE.open("a", encoding="utf-8") as fo:
             for ref in new:
                 fo.write(json.dumps({"ref": ref, "unit": u, "kind": "corrected", "why": why_of[ref], **({"not_followed": part[ref]} if ref in part else {}),

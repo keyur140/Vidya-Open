@@ -12,11 +12,22 @@ is and is reported. The level never changes. A moved lesson is checked again for
 
   python3 gap_refile.py sheets [N]     -> runs/gaps/refile/sheet_K.json (blind items) and fields.txt
   python3 gap_refile.py apply          -> reads runs/gaps/refile/answers_K.json, writes runs/gaps/gap_refile.jsonl + report
+
+After the blind reading (D69 addendum 11, fixed before any second opinion): a lesson is a candidate when a reader's
+finding speaks of its field or a fixer suggested another field. Two readers, each with a sheet of its own in an order
+of its own, see the lesson's level, title, summary, objectives and facts and the list of all fields, but not the field
+the lesson is filed under and not anybody's suggestion. The lesson moves only when both name the same field and that
+field is not the current one. The level never changes. Lessons no reader or fixer finished are not candidates.
+
+  python3 gap_refile.py sheets2        -> runs/gaps/refile2/sheet_A.json, sheet_B.json, key.json, fields.txt
+  python3 gap_refile.py apply2         -> reads runs/gaps/refile2/answers_A.json and answers_B.json,
+                                          writes runs/gaps/gap_refile2.jsonl (lesson reference, from, to) and gap_refile2_report.json
 """
 from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -55,8 +66,98 @@ def stored() -> dict:
     return out
 
 
+WHERE = re.compile(r"\bfield\b|\bfiling\b|subject heading", re.I)                    # searched in the finding's "where", quoted words left out
+WHAT = re.compile(r"filed under|is filed|placed under|stands under|listed under|filed in|wrong (?:field|subject)"
+                  r"|does not (?:fit|belong|match) (?:in |to |under |with )?(?:the |this |its )?(?:stated |given )?(?:field|subject)", re.I)
+QUOTED = re.compile(r"'[^']*'|\"[^\"]*\"")
+
+
+def about_field(issue: dict) -> bool:
+    return bool(WHERE.search(QUOTED.sub("", issue.get("where", ""))) or WHAT.search(issue.get("what", "")))
+
+
+DIR2 = GAPS / "refile2"
+OUT2 = GAPS / "gap_refile2.jsonl"
+
+
+def second_round(cmd: str) -> None:
+    sys.path.insert(0, str(HERE))
+    import random
+
+    import gap_collect as C
+    F = fields()
+    sw = GAPS / "sweep"
+    find = json.loads((sw / "findings.json").read_text(encoding="utf-8"))
+    done = {}
+    for x in (sw / "fix_done.jsonl").read_text(encoding="utf-8").splitlines():
+        if x.strip():
+            d = json.loads(x)
+            done[d["ref"]] = d
+    queue = json.loads((sw / "fix_queue.json").read_text(encoding="utf-8"))["items"]
+    rows = {r["ref"]: r for r in C.collect()}
+    DIR2.mkdir(parents=True, exist_ok=True)
+    if cmd == "sheets2":
+        if (DIR2 / "key.json").exists():
+            sys.exit("key.json exists: the sheets are made once")
+        cand = {}
+        for ref, v in find.items():
+            if any(about_field(i) for i in v["issues"]):
+                cand.setdefault(ref, []).append("reader")
+        for ref, d in done.items():
+            if d.get("wrong_field"):
+                cand.setdefault(ref, []).append("fixer")
+        cand = {ref: who for ref, who in cand.items() if not (ref in queue and ref not in done)}     # a lesson whose fixer was stopped stays out
+        key = {"candidates": {ref: {"named_by": who, "fixer_suggestion": (done.get(ref) or {}).get("wrong_field"), "field_then": rows[ref]["field"]}
+                              for ref, who in sorted(cand.items())}, "sheets": {}}
+        for sheet, seed in (("A", 7961), ("B", 7962)):
+            refs = sorted(cand)
+            random.Random(seed).shuffle(refs)
+            items, k = [], {}
+            for i, ref in enumerate(refs, 1):
+                l = rows[ref]["lesson"]
+                k[f"{sheet}{i:04d}"] = ref
+                items.append({"item": f"{sheet}{i:04d}", "level": rows[ref]["level"], "lesson_title": l.get("title"), "lesson_summary": l.get("summary"),
+                              "objectives": l.get("objectives"), "facts": [C.G.GAP.sub(lambda m: m.group(1), f) for f in l.get("facts") or []]})
+            key["sheets"][sheet] = k
+            (DIR2 / f"sheet_{sheet}.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+        (DIR2 / "key.json").write_text(json.dumps(key, ensure_ascii=False, indent=0), encoding="utf-8")
+        (DIR2 / "fields.txt").write_text("\n".join(f"{k}  {v}" for k, v in sorted(F.items())) + "\n", encoding="utf-8")
+        print(json.dumps({"candidates": len(cand), "named_by_reader": sum("reader" in w for w in cand.values()),
+                          "named_by_fixer": sum("fixer" in w for w in cand.values())}))
+        return
+    key = json.loads((DIR2 / "key.json").read_text(encoding="utf-8"))
+    ans = {}
+    for sheet, k in key["sheets"].items():
+        a = json.loads((DIR2 / f"answers_{sheet}.json").read_text(encoding="utf-8"))
+        ans[sheet] = {ref: str(a.get(item, "")).strip() for item, ref in k.items()}
+    moves, rep, detail = [], Counter(), []
+    for ref, c in sorted(key["candidates"].items()):
+        cur, a, b = c["field_then"], ans["A"].get(ref, ""), ans["B"].get(ref, "")
+        if a not in F or b not in F:
+            why = "an_answer_is_missing_or_not_a_field"
+        elif a != b:
+            why = "the_two_readers_differ"
+        elif a == cur:
+            why = "both_readers_keep_the_field"
+        else:
+            why = "moved"
+            moves.append({"ref": ref, "id": rows[ref]["lesson"].get("id"), "level": rows[ref]["level"], "from": cur, "to": a,
+                          "named_by": c["named_by"], "fixer_suggestion": c["fixer_suggestion"]})
+        rep[why] += 1
+        detail.append({"ref": ref, "current": cur, "reader_A": a, "reader_B": b, "named_by": c["named_by"], "fixer_suggestion": c["fixer_suggestion"], "result": why})
+    OUT2.write_text("".join(json.dumps(m, ensure_ascii=False) + "\n" for m in moves), encoding="utf-8")
+    rep["moved_to_the_field_the_fixer_suggested"] = sum(1 for m in moves if m["fixer_suggestion"] == m["to"])
+    rep["moved_with_a_fixer_suggestion_of_another_field"] = sum(1 for m in moves if m["fixer_suggestion"] and m["fixer_suggestion"] != m["to"])
+    (GAPS / "gap_refile2_report.json").write_text(json.dumps({"counts": dict(rep), "moves_by_target": dict(Counter(m["to"] for m in moves).most_common()),
+                                                              "items": detail}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(dict(rep), indent=1))
+
+
 def main() -> None:
     cmd = sys.argv[1]
+    if cmd in ("sheets2", "apply2"):
+        second_round(cmd)
+        return
     F, S, L = fields(), suggestions(), stored()
     R = {r["rid"]: {x["n"]: x.get("labels") or [] for x in r["topics"]}
          for r in json.loads((HERE / "gap_requests.json").read_text(encoding="utf-8"))["requests"]}

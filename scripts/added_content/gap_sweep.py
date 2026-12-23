@@ -31,10 +31,10 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import gap_collect as C                                         # noqa: E402
 
-DIR = C.GAPS / "sweep"
+DIR = C.GAPS / os.environ.get("VIDYA_SWEEP", "sweep")           # "sweep" = the first reading; "sweep2" = the second reading (addendum 11)
 GRADES = DIR / "grades"
 CLAIMS = DIR / "claims"
-SEED, SIZE = 7950, 30
+SEED, SIZE = int(os.environ.get("VIDYA_SWEEP_SEED", "7950")), 30
 LV = {0: "early childhood, ages 3 to 5", 1: "primary, ages 6 to 11", 2: "lower secondary", 3: "upper secondary", 4: "post-secondary vocational",
       5: "short-cycle tertiary", 6: "bachelor's degree", 7: "master's degree", 8: "doctoral"}
 VERDICTS = ("pass", "minor", "serious")
@@ -87,6 +87,11 @@ def main() -> None:
             sys.exit("order.json exists: the order is made once")
         rows = C.collect()
         refs = sorted(r["ref"] for r in rows)
+        if os.environ.get("VIDYA_SWEEP_REFS"):                  # a reading of part of the lessons: a JSON list of references
+            want = set(json.loads(Path(os.environ["VIDYA_SWEEP_REFS"]).read_text(encoding="utf-8")))
+            if want - set(refs):
+                sys.exit(f"unknown references: {sorted(want - set(refs))[:5]}")
+            refs = [x for x in refs if x in want]
         random.Random(SEED).shuffle(refs)
         by = {r["ref"]: r for r in rows}
         batches = [[{"ref": x, "sha": digest(by[x]["lesson"])} for x in refs[i:i + SIZE]] for i in range(0, len(refs), SIZE)]
