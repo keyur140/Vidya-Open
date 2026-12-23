@@ -1,0 +1,281 @@
+{
+"batch": 3,
+"reader": "R278",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-23T01:38Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L6-0311-025:banks_between_savers_and_borrowers",
+"sha": "a2e4b1217634544b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L4-0732-012:building_and_repairing_railway_track",
+"sha": "47871e369a4eedff",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L6-0533-016:is_kinetic_energy_kept_in_a_collision",
+"sha": "30875d5181152503",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L6-0511-056:basic_and_applied_biology",
+"sha": "36b338b1470788b9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L6-0222-001:us_civil_war_1863",
+"sha": "40a62cf96a61ea78",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "api_round1:L2-0215-003:music_technology_making_music",
+"sha": "24b9ff15ae23b2fa",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L6-0222-053:how_the_war_in_europe_ended_1944_1945",
+"sha": "f5fc1646716c2d06",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "api_round1:L1-0541-022:sorting_numbers_different_ways",
+"sha": "46f4d81daa9c5dab",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "api_round2:L3-0411-004:fixed_assets_and_depreciation",
+"sha": "3da2390dfef5ea1a",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "fact 2, accepted alternative 'straight-line'",
+"what": "With this alternative the sentence reads 'The method ... is the straight-line', which is not well formed because the noun is missing. Remove the alternative, or write '... is the [[straight-line]] method'. The main answer is fine."
+}
+]
+},
+{
+"n": 10,
+"ref": "cloud:L8-0912-095:spinal_cord_injury_research_models",
+"sha": "149c2414cb13d159",
+"verdict": "serious",
+"issues": [
+{
+"code": "S1",
+"where": "body, paragraph 1",
+"what": "'Level and completeness are graded on the ASIA Impairment Scale' is false for level: the A to E scale grades only completeness/severity. The neurological level (e.g. C5) is determined separately by the motor and sensory examination of the International Standards (ISNCSCI). Say 'Completeness is graded on the ASIA Impairment Scale from A to E; the level is found by motor and sensory testing'."
+},
+{
+"code": "M",
+"where": "worked example",
+"what": "BBB is an ordinal scale, so subtracting gains as if points were equal steps is loose at doctoral level; a short caution would help."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L8-0511-042:evolution_of_herbicide_resistance",
+"sha": "2626952eb2011981",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "api_round2:L3-0413-012:leadership_styles_and_structure",
+"sha": "0d534d31c4d8fb19",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L4-0722-011:where_perfume_scents_come_from",
+"sha": "61c892a76f9c4e21",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "cloud:L8-0715-016:mine_hoisting_and_longwall",
+"sha": "d0b5695708e15898",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture",
+"what": "A 'flow' picture is used for 'the main parts of a friction hoist', which are parts, not steps. Use a parts picture."
+},
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "The longwall paragraph is general description, light for doctoral level; name a concrete research question or method, e.g. magnetic rope testing for broken wires."
+}
+]
+},
+{
+"n": 15,
+"ref": "cloud:L6-0222-031:slavery_in_the_roman_empire",
+"sha": "b9000610efc135ee",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "'rome' should be 'Rome'."
+}
+]
+},
+{
+"n": 16,
+"ref": "cloud:L8-0511-006:bamboo_growth_and_material_properties",
+"sha": "2baf747623c8dfcd",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary, 'functionally graded material'",
+"what": "The term is defined but never used in the lesson. Use it in paragraph 2, where the radial fibre gradient is described."
+},
+{
+"code": "M",
+"where": "body and worked example",
+"what": "The content is mostly general or undergraduate knowledge, light for doctoral level; add quantitative or research content such as the fibre volume fraction gradient or hypotheses for synchronised flowering."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L6-0542-013:straight_lines_as_models",
+"sha": "f84cdca1c44f5cc2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "cloud:L5-0222-004:sport_history_from_games_to_rules",
+"sha": "070acc39cd59bfcf",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L7-0731-013:design_as_a_form_of_inquiry",
+"sha": "f8f17a72bf32297e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "whole lesson, level",
+"what": "The body stays very general for a master's level lesson, and abduction (fact 1) is never linked to the design process in the body. Explain in the body how a design proposal works as an abductive hypothesis."
+}
+]
+},
+{
+"n": 20,
+"ref": "cloud:L6-0541-030:arrows_at_every_point",
+"sha": "2b94d2109573c9a0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:S3-0715-001:tools_and_materials_on_a_building_site",
+"sha": "3c4d04d7ad895438",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L6-0541-008:measuring_curved_surfaces",
+"sha": "83b2e9d5f161c95f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "api_round1:L1-0231-001:roles_and_paraphrasing_in_talks",
+"sha": "d137b8521e64d2d3",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example, answer",
+"what": "The model paraphrase 'Ana likes rain because plants need it to grow' keeps almost all of the original words, although the lesson says to use your own words. Better: 'Ana enjoys wet weather because it is good for plants.'"
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L8-0314-048:youth_political_socialisation_russia",
+"sha": "4536556c58b37cc7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0541-024:linking_a_surface_to_its_boundary_curve",
+"sha": "be7ab6e317f530a6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "cloud:L8-0111-031:measuring_the_social_role_of_universitie",
+"sha": "78b272ae2f457e9c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "api_round1:L2-0232-001:listening_for_purpose_and_inference",
+"sha": "00f3099b33bbc9ce",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L6-0531-012:making_new_glucose_from_small_molecules",
+"sha": "2e4c5cb333cc248f",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 3 (photosynthesis)",
+"what": "Photosynthesis also makes sugar from a non-carbohydrate molecule (carbon dioxide), so the option arguably fits the question, and the 'why wrong' does not rule it out. Ask about the pathway in the liver, or replace the option, e.g. with glycogenolysis."
+}
+]
+},
+{
+"n": 29,
+"ref": "api_round1:L2-1014-004:helping_others_improve",
+"sha": "d904a16dc0ce48f2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0711-002:clear_science_figures",
+"sha": "a97e6ce5effe7e3c",
+"verdict": "pass",
+"issues": []
+}
+]
+}
