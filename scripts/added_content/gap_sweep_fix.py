@@ -49,7 +49,8 @@ import gap_fix as F                                             # noqa: E402
 
 DIR = C.GAPS / os.environ.get("VIDYA_SWEEP", "sweep")           # "sweep" = after the first reading; "sweep2" = after the second (addendum 11)
 ROUND = {"sweep": "addendum 10", "sweep2": "addendum 11, second reading", "audit795": "addendum 13, sample audit 795", "sweep3": "addendum 14, third reading",
-         "altsfix": "addendum 14, check of accepted answers"}.get(DIR.name) or os.environ.get("VIDYA_SWEEP_ROUND") or f"addendum 14, reading {DIR.name}"
+         "altsfix": "addendum 14, check of accepted answers", "fix566": "addendum 15, batch 566 of the first reading",
+         "sweep3h": "addendum 15, second reading of the 55 lessons"}.get(DIR.name) or os.environ.get("VIDYA_SWEEP_ROUND") or f"addendum 14, reading {DIR.name}"
 FIND, QUEUE, AUTO = DIR / "findings.json", DIR / "fix_queue.json", DIR / "auto_removed.json"
 DONE, CLAIMS = DIR / "fix_done.jsonl", DIR / "fix_claims"
 UNIT = 25
