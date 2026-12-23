@@ -325,6 +325,7 @@ def main() -> None:
     if cmd == "status":
         c = Counter(d["kind"] + (":" + d["because"] if d.get("because") else "") for d in dn.values())
         c["suggested_another_field"] = sum(1 for d in dn.values() if d.get("wrong_field"))
+        c["units_set_aside"] = sum(1 for f in CLAIMS.iterdir() if f.read_text(encoding="utf-8").startswith("HELD"))
         print(json.dumps({"lessons_for_fixers": len(q["items"]), "units": len(q["units"]), "units_open": sum(any(x not in dn for x in v) for v in q["units"].values()), **dict(c)}))
     elif cmd == "claim":
         if "--worker" not in sys.argv or "--help" in sys.argv or "-h" in sys.argv:
@@ -334,6 +335,8 @@ def main() -> None:
         for u in sorted(q["units"], key=lambda u: (ser(u), u)):
             c = CLAIMS / u
             if all(x in dn for x in q["units"][u]) or (c.exists() and time.time() - c.stat().st_mtime < 3600):
+                continue
+            if c.exists() and c.read_text(encoding="utf-8").startswith("HELD"):   # set aside by the coordinator: nobody takes it
                 continue
             try:
                 fd = os.open(c, os.O_CREAT | os.O_EXCL | os.O_WRONLY) if not c.exists() else None
