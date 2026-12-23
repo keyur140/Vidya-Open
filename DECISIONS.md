@@ -2154,3 +2154,31 @@ Now every finding is corrected. Then all lessons that had been read only once, a
 read again by new readers, and what the fixers change after that is read once more. After that, two readers look at every
 accepted answer written into its sentence, and an answer that either of them marks is removed. Then a new sample is drawn and
 read. The rules for all of this were written down here before any of it started.
+
+**Addendum 15 (2026-12-23, 05:13 London; the 55 lessons that waited: the user's decision, written before the try runs; and the pause of the third reading).**
+*The user's decision.* The card of 00:23 asked what to do with the 55 lessons on which a reader run (batch 566 of the first
+reading, 30 lessons, never read) and a fixer run (unit 0716-03, 25 lessons with findings of the first reading) had been ended by
+the model's safeguards. On 23 December at 01:47 the user wrote on the card: "We try with another model !!? Or ask me i will try
+to get ans maybe". The coordinator read this as the card's option "Try once, another model" and closed the card with it at
+05:13; that reading of the user's words is the coordinator's.
+*What is done, once.* (a) Batch 566 is read by one reader run of another model (Claude Sonnet as the agent tool offers it; the
+run states its exact model id in its grade file), with the rubric and the brief of the first reading. The batch's text is
+written out afresh by the tool, as the lessons now are. (b) Unit 0716-03 goes to one fixer run of that model, with the fixer
+brief as it stands since addendum 14. (c) What the reader finds in batch 566 is handled like every other finding: rules, then a
+fixer run of that model. (d) The 55 lessons are then read a second time in batches of their own (`sweep3h`, seed 7957), again by
+runs of that model, so that a stop could not take other lessons with it; findings are corrected in the same way. After that the
+lessons are offered and are in the pools of audit 796.
+*If a run is ended by the safeguards again,* nothing further is tried: the lessons that run did not finish stay set aside, are
+not offered, and the user is told. In every later step (re-reading, check of accepted answers, audit) a batch or sheet on which
+a run is ended by the safeguards is given once to a run of the other model, and this is reported with the step.
+The coordinator still does not read these 55 lessons itself.
+*Limit.* These 55 lessons are read and corrected by another model than the other 17,660; the results say so.
+*Pause of the third reading.* It stopped at 01:41 UTC, when the usage limit of the 5-hour window was reached: 149 of 429 batches
+were graded by then (4,470 lessons: 3,786 pass, 668 minor, 16 serious). The 32 reader runs of the second round were ended by
+the limit; batches they had claimed and not graded are claimed again by new runs (a claim lapses after an hour). The machine
+was restarted in between; grades are stored at submit, and none was lost. The reading goes on from 05:15 UTC.
+
+### In plain words (addendum 15)
+For 55 lessons the safety filter of the model had stopped the work. The user was asked and answered: try once with another
+model. So one reader and one fixer of another model now do these lessons; if they are stopped as well, the lessons stay out of
+the app. The big third reading was interrupted for three and a half hours by the usage limit and continues now.

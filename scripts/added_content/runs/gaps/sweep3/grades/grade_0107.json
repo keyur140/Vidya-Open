@@ -1,0 +1,260 @@
+{
+"batch": 107,
+"reader": "R325",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-23T01:42Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L7-0732-006:travel_demand_and_economic_benefit",
+"sha": "430d4e89e64421b7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "api_round1:L2-0613-007:how_computers_store_and_run_data",
+"sha": "b221411c0bccfeee",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L5-0215-002:telling_music_genres_apart",
+"sha": "86a3bee3bb744b28",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "api_round1:L2-0541-021:solving_linear_inequalities",
+"sha": "5e0025f555523639",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted alternatives",
+"what": "Only 'at most' is accepted, but 'no more than' and 'less than or equal to' fill the blank just as correctly. Add them as alternatives."
+}
+]
+},
+{
+"n": 5,
+"ref": "cloud:L3-0715-017:products_for_today_and_tomorrow",
+"sha": "a9847c176d11d8e1",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L6-0411-003:project_tests_with_and_without_time",
+"sha": "5c1de146b0364d4e",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L8-0713-005:renewable_support_schemes",
+"sha": "398cf38df1bc36d6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 8,
+"ref": "cloud:L6-0223-009:what_do_we_mean_by_wrong",
+"sha": "3c3ea63c6810eaf5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L3-0811-005:choosing_a_chicken_breed",
+"sha": "b82e7b4a174ffe17",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L6-0541-021:writing_functions_as_power_series",
+"sha": "a2c1d70813f3d873",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 11,
+"ref": "cloud:L3-0713-011:checking_the_health_of_machines",
+"sha": "c05dc9958885588a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 12,
+"ref": "api_round2:L3-0611-002:computer_networks_and_data_transfer",
+"sha": "ca319f770c2a1fee",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "cloud:L6-0314-035:road_to_scientific_revolution",
+"sha": "c39f6e23c4eafff6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "api_round2:L3-0533-007:electric_field_between_plates",
+"sha": "8aefbab6e86284d5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:S5-0541-004:making_fraction_coefficients_whole",
+"sha": "4af287eb61ff38fe",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level",
+"what": "Clearing fractions in a one-step linear equation is lower-secondary algebra; for short-cycle tertiary (level 5) it is too basic. Use harder cases, for example brackets, unknowns on both sides or an applied formula."
+}
+]
+},
+{
+"n": 16,
+"ref": "cloud:L8-0312-009:regional_integration_in_latin_america",
+"sha": "58f6611466405001",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level, facts and worked example",
+"what": "The tested content (what a customs union is, the name of the 1991 treaty) is introductory for a doctoral lesson. Theory or research debate on integration (for example neofunctionalism versus intergovernmentalism, measuring depth) would fit level 8."
+}
+]
+},
+{
+"n": 17,
+"ref": "cloud:L6-0222-011:what_makes_an_early_civilisation",
+"sha": "61b23009cda81798",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "api_round1:L2-0541-020:mathematical_modelling",
+"sha": "1e7f6c22cf4d8552",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 19,
+"ref": "cloud:L8-0511-038:slime_moulds_as_model_organisms",
+"sha": "dff15d14cb297b7d",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L5-0421-016:checking_a_decision_by_an_authority",
+"sha": "4bf2d063ebefd2c8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L6-0512-002:controls_how_to_trust_a_lab_result",
+"sha": "24d6113509d22ef4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "api_round1:L0-0312-001:finding_out_with_clues",
+"sha": "237ffb0a780b04de",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L6-0511-052:extinction_rates_and_hotspots",
+"sha": "c3f9d88d61885e48",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 24,
+"ref": "cloud:L8-0541-011:simulation_based_optimisation",
+"sha": "e105fdabaefa839f",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 25,
+"ref": "cloud:L6-0541-004:functions_built_from_two_exponentials",
+"sha": "7c0c9defff9eb3a1",
+"verdict": "serious",
+"issues": [
+{
+"code": "S4",
+"where": "facts 1 and 2, accepted alternatives 'cosh x' and 'sinh x'",
+"what": "Placed in the blank they give 'is called the cosh x of x' and 'is called the sinh x of x', which is not well formed. Remove these two alternatives or drop 'of x' (and 'the') from the sentences."
+}
+]
+},
+{
+"n": 26,
+"ref": "cloud:L4-0211-003:building_game_objects_from_small_parts",
+"sha": "6d3b85849bfa75bf",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "The opening 'The same game software' and 'tools like this' point to something not introduced. Say 'One game engine can often be used to make both 2D and 3D games' and 'In many such tools'."
+}
+]
+},
+{
+"n": 27,
+"ref": "cloud:L4-0416-006:selling_glassware_and_china",
+"sha": "7e5f594afde372c2",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "cloud:L4-0721-005:what_chocolate_is_made_of",
+"sha": "7647c11b03da0923",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L8-0314-045:demographic_change_in_germany",
+"sha": "6e7e6ef37c25e7cb",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "level, facts and worked example",
+"what": "Mostly general knowledge for a doctoral lesson: the facts ask for 'guest workers' and 'reunification' and the calculation is 30 ÷ 60. Fact or example should test a research idea, for example tempo effects in fertility or selective east-west migration."
+}
+]
+},
+{
+"n": 30,
+"ref": "cloud:L6-0222-023:new_voices_for_equal_rights",
+"sha": "3f7b8647ecb11373",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2, accepted alternatives",
+"what": "Only 'NAACP' is accepted. The full name, 'National Association for the Advancement of Colored People', is equally right and should be accepted; the lesson also never spells out the abbreviation."
+}
+]
+}
+]
+}
