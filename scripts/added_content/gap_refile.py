@@ -20,7 +20,9 @@ the lesson is filed under and not anybody's suggestion. The lesson moves only wh
 field is not the current one. The level never changes. Lessons no reader or fixer finished are not candidates.
 
   python3 gap_refile.py sheets2        -> runs/gaps/refile2/sheet_A.json, sheet_B.json, key.json, fields.txt
-  python3 gap_refile.py apply2         -> reads runs/gaps/refile2/answers_A.json and answers_B.json,
+  python3 gap_refile.py sheets2 b      -> the same in runs/gaps/refile2b/ (sheets C and D) for the lessons listed in
+                                          runs/gaps/refile2b/candidates.json (addendum 12: candidates the patterns missed)
+  python3 gap_refile.py apply2         -> reads the answers of every such folder,
                                           writes runs/gaps/gap_refile2.jsonl (lesson reference, from, to) and gap_refile2_report.json
 """
 from __future__ import annotations
@@ -80,7 +82,10 @@ DIR2 = GAPS / "refile2"
 OUT2 = GAPS / "gap_refile2.jsonl"
 
 
-def second_round(cmd: str) -> None:
+ROUNDS = {"": ("refile2", (("A", 7961), ("B", 7962))), "b": ("refile2b", (("C", 7963), ("D", 7964)))}
+
+
+def second_round(cmd: str, which: str = "") -> None:
     sys.path.insert(0, str(HERE))
     import random
 
@@ -94,22 +99,29 @@ def second_round(cmd: str) -> None:
             d = json.loads(x)
             done[d["ref"]] = d
     queue = json.loads((sw / "fix_queue.json").read_text(encoding="utf-8"))["items"]
-    rows = {r["ref"]: r for r in C.collect()}
-    DIR2.mkdir(parents=True, exist_ok=True)
     if cmd == "sheets2":
-        if (DIR2 / "key.json").exists():
+        sys.argv.append("--no-moves2")                           # the field a candidate stands under before this step
+        rows = {r["ref"]: r for r in C.collect()}
+        name, sheets = ROUNDS[which]
+        d2 = GAPS / name
+        d2.mkdir(parents=True, exist_ok=True)
+        if (d2 / "key.json").exists():
             sys.exit("key.json exists: the sheets are made once")
         cand = {}
-        for ref, v in find.items():
-            if any(about_field(i) for i in v["issues"]):
-                cand.setdefault(ref, []).append("reader")
-        for ref, d in done.items():
-            if d.get("wrong_field"):
-                cand.setdefault(ref, []).append("fixer")
+        if which:                                               # a list written down before the readers see it
+            for c in json.loads((d2 / "candidates.json").read_text(encoding="utf-8"))["candidates"]:
+                cand[c["ref"]] = [c["named_by"]]
+        else:
+            for ref, v in find.items():
+                if any(about_field(i) for i in v["issues"]):
+                    cand.setdefault(ref, []).append("reader")
+            for ref, d in done.items():
+                if d.get("wrong_field"):
+                    cand.setdefault(ref, []).append("fixer")
         cand = {ref: who for ref, who in cand.items() if not (ref in queue and ref not in done)}     # a lesson whose fixer was stopped stays out
         key = {"candidates": {ref: {"named_by": who, "fixer_suggestion": (done.get(ref) or {}).get("wrong_field"), "field_then": rows[ref]["field"]}
                               for ref, who in sorted(cand.items())}, "sheets": {}}
-        for sheet, seed in (("A", 7961), ("B", 7962)):
+        for sheet, seed in sheets:
             refs = sorted(cand)
             random.Random(seed).shuffle(refs)
             items, k = [], {}
@@ -119,32 +131,40 @@ def second_round(cmd: str) -> None:
                 items.append({"item": f"{sheet}{i:04d}", "level": rows[ref]["level"], "lesson_title": l.get("title"), "lesson_summary": l.get("summary"),
                               "objectives": l.get("objectives"), "facts": [C.G.GAP.sub(lambda m: m.group(1), f) for f in l.get("facts") or []]})
             key["sheets"][sheet] = k
-            (DIR2 / f"sheet_{sheet}.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
-        (DIR2 / "key.json").write_text(json.dumps(key, ensure_ascii=False, indent=0), encoding="utf-8")
-        (DIR2 / "fields.txt").write_text("\n".join(f"{k}  {v}" for k, v in sorted(F.items())) + "\n", encoding="utf-8")
+            (d2 / f"sheet_{sheet}.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+        (d2 / "key.json").write_text(json.dumps(key, ensure_ascii=False, indent=0), encoding="utf-8")
+        (d2 / "fields.txt").write_text("\n".join(f"{k}  {v}" for k, v in sorted(F.items())) + "\n", encoding="utf-8")
         print(json.dumps({"candidates": len(cand), "named_by_reader": sum("reader" in w for w in cand.values()),
                           "named_by_fixer": sum("fixer" in w for w in cand.values())}))
         return
-    key = json.loads((DIR2 / "key.json").read_text(encoding="utf-8"))
-    ans = {}
-    for sheet, k in key["sheets"].items():
-        a = json.loads((DIR2 / f"answers_{sheet}.json").read_text(encoding="utf-8"))
-        ans[sheet] = {ref: str(a.get(item, "")).strip() for item, ref in k.items()}
+    sys.argv.append("--no-moves2")
+    rows = {r["ref"]: r for r in C.collect()}
     moves, rep, detail = [], Counter(), []
-    for ref, c in sorted(key["candidates"].items()):
-        cur, a, b = c["field_then"], ans["A"].get(ref, ""), ans["B"].get(ref, "")
-        if a not in F or b not in F:
-            why = "an_answer_is_missing_or_not_a_field"
-        elif a != b:
-            why = "the_two_readers_differ"
-        elif a == cur:
-            why = "both_readers_keep_the_field"
-        else:
-            why = "moved"
-            moves.append({"ref": ref, "id": rows[ref]["lesson"].get("id"), "level": rows[ref]["level"], "from": cur, "to": a,
-                          "named_by": c["named_by"], "fixer_suggestion": c["fixer_suggestion"]})
-        rep[why] += 1
-        detail.append({"ref": ref, "current": cur, "reader_A": a, "reader_B": b, "named_by": c["named_by"], "fixer_suggestion": c["fixer_suggestion"], "result": why})
+    for which, (name, sheets) in ROUNDS.items():
+        d2 = GAPS / name
+        if not (d2 / "key.json").exists():
+            continue
+        key = json.loads((d2 / "key.json").read_text(encoding="utf-8"))
+        (s1, _), (s2, _) = sheets
+        ans = {}
+        for sheet, k in key["sheets"].items():
+            a = json.loads((d2 / f"answers_{sheet}.json").read_text(encoding="utf-8"))
+            ans[sheet] = {ref: str(a.get(item, "")).strip() for item, ref in k.items()}
+        for ref, c in sorted(key["candidates"].items()):
+            cur, a, b = c["field_then"], ans[s1].get(ref, ""), ans[s2].get(ref, "")
+            if a not in F or b not in F:
+                why = "an_answer_is_missing_or_not_a_field"
+            elif a != b:
+                why = "the_two_readers_differ"
+            elif a == cur:
+                why = "both_readers_keep_the_field"
+            else:
+                why = "moved"
+                moves.append({"ref": ref, "id": rows[ref]["lesson"].get("id"), "level": rows[ref]["level"], "from": cur, "to": a,
+                              "named_by": c["named_by"], "fixer_suggestion": c["fixer_suggestion"], "sheets": s1 + s2})
+            rep[why] += 1
+            detail.append({"ref": ref, "current": cur, f"reader_{s1}": a, f"reader_{s2}": b, "named_by": c["named_by"],
+                           "fixer_suggestion": c["fixer_suggestion"], "result": why})
     OUT2.write_text("".join(json.dumps(m, ensure_ascii=False) + "\n" for m in moves), encoding="utf-8")
     rep["moved_to_the_field_the_fixer_suggested"] = sum(1 for m in moves if m["fixer_suggestion"] == m["to"])
     rep["moved_with_a_fixer_suggestion_of_another_field"] = sum(1 for m in moves if m["fixer_suggestion"] and m["fixer_suggestion"] != m["to"])
@@ -156,7 +176,7 @@ def second_round(cmd: str) -> None:
 def main() -> None:
     cmd = sys.argv[1]
     if cmd in ("sheets2", "apply2"):
-        second_round(cmd)
+        second_round(cmd, sys.argv[2] if len(sys.argv) > 2 else "")
         return
     F, S, L = fields(), suggestions(), stored()
     R = {r["rid"]: {x["n"]: x.get("labels") or [] for x in r["topics"]}

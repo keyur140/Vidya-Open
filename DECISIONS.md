@@ -2001,3 +2001,30 @@ fresh opinions from readers who cannot see where the lesson stands now; it moves
 Second, every corrected lesson is read again by a reader who does not know it was corrected, and what that reader finds is
 corrected once more. Third, the check for repeated ids, titles and key terms is run again until it shows none, and then a random
 sample is audited.
+
+**Addendum 12 (2026-12-23, 00:39 London; result of the field step, and six more candidates, listed before any reader sees them).**
+*Result of step 3.* The two readers (claude-opus-5-6, one run each, 00:35 to 00:36 UTC on 23 December) answered all 100 items.
+Both named the same field, other than the present one, for 96 lessons: these move. For 4 the two differed: these stay
+(products_and_sustainability, judging_technology_for_sustainability, training_in_agroforestry, projection_geometry_in_drawing).
+In no case did both name the present field. Of the 96, 60 are cloud lessons and 36 are lessons of the API rounds. They leave
+0613 (33), 0511 (13), 0715 (10), 0731 (8), 0531 (7), 0533 (4) and six other fields; the most frequent new fields are 0714 (11),
+0533 (10), 0311 (8), 0511 (6) and 0811 (6). Of the 77 moved lessons that carried a fixer's suggestion, 65 went to the field the
+fixer had suggested and 12 to another. Both answers for every candidate are in `runs/gaps/gap_refile2_report.json`; the moves are
+`runs/gaps/gap_refile2.jsonl`. For the time of the reading the key (which names the present fields) was taken out of the readers'
+folder and parked in the coordinator's notes folder. Both readers reported that they listed that folder while looking for their
+brief and saw the key's file name, and that they did not open it.
+*Six candidates the patterns did not catch.* Checking the result against the notes from round 1 showed four lessons that a
+round 1 fixer had called misfiled and that were not among the 100: for two the reader's finding speaks of the field in words
+the patterns of addendum 11 do not match ("has nothing to do with its field", "sits in the field"), and two were named only in
+a fixer's closing report, written when the tool had no place to record a suggestion. A second search of all findings for the
+word "field", read by the coordinator, gave two more findings about a lesson's fit to its field. The six are listed with the
+reason in `runs/gaps/refile2b/candidates.json`. They get the same treatment under the same rule: two new readers (sheets C and
+D, seeds 7963 and 7964), who see the same parts of the lesson and not its field; a move only where both name the same other
+field. This time the key is parked where the readers' brief gives them no reason to look.
+*Second reading.* Its list of lessons is made after these six are decided. A list and batches made at 00:37 UTC, before this
+check, were deleted unread; no reader had started.
+
+### In plain words (addendum 12)
+Two readers who could not see where a lesson stood were asked for its subject. For 96 of the 100 doubtful lessons both named
+the same other subject, so those 96 move; for 4 they disagreed, so those stay. Six more doubtful lessons had been missed by the
+search and are now put to two new readers in the same way.

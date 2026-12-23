@@ -78,7 +78,7 @@ def collect(apply_fixes: bool = True) -> list[dict]:
 def moves2() -> dict:
     """Moves decided after the blind reading (gap_refile.py apply2, runs/gaps/gap_refile2.jsonl): lesson reference -> field."""
     f = GAPS / "gap_refile2.jsonl"
-    if not f.exists() or "--no-moves" in sys.argv:
+    if not f.exists() or "--no-moves2" in sys.argv:
         return {}
     return {m["ref"]: m["to"] for m in map(json.loads, filter(str.strip, f.read_text(encoding="utf-8").splitlines()))}
 
