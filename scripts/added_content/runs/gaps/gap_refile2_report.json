@@ -1,13 +1,14 @@
 {
  "counts": {
-  "moved": 96,
-  "the_two_readers_differ": 4,
+  "moved": 100,
+  "the_two_readers_differ": 5,
+  "both_readers_keep_the_field": 1,
   "moved_to_the_field_the_fixer_suggested": 65,
   "moved_with_a_fixer_suggestion_of_another_field": 12
  },
  "moves_by_target": {
+  "0533": 11,
   "0714": 11,
-  "0533": 10,
   "0311": 8,
   "0511": 6,
   "0811": 6,
@@ -19,10 +20,10 @@
   "0713": 3,
   "0915": 3,
   "1014": 3,
+  "0031": 3,
   "0521": 2,
   "0212": 2,
   "0715": 2,
-  "0031": 2,
   "0612": 2,
   "0312": 2,
   "0613": 1,
@@ -39,7 +40,9 @@
   "1041": 1,
   "0532": 1,
   "0413": 1,
-  "0841": 1
+  "0841": 1,
+  "1013": 1,
+  "0541": 1
  },
  "items": [
   {
@@ -1189,6 +1192,72 @@
     "fixer"
    ],
    "fixer_suggestion": "0841",
+   "result": "moved"
+  },
+  {
+   "ref": "api_round1:L1-0715-002:making_a_healthy_dish",
+   "current": "0715",
+   "reader_C": "1013",
+   "reader_D": "1013",
+   "named_by": [
+    "fixer"
+   ],
+   "fixer_suggestion": null,
+   "result": "moved"
+  },
+  {
+   "ref": "api_round1:L1-0912-005:my_skills_and_goals",
+   "current": "0912",
+   "reader_C": "0031",
+   "reader_D": "0031",
+   "named_by": [
+    "reader"
+   ],
+   "fixer_suggestion": null,
+   "result": "moved"
+  },
+  {
+   "ref": "cloud:L3-0713-005:how_a_final_mark_is_weighted",
+   "current": "0713",
+   "reader_C": "0541",
+   "reader_D": "0541",
+   "named_by": [
+    "reader"
+   ],
+   "fixer_suggestion": null,
+   "result": "moved"
+  },
+  {
+   "ref": "cloud:L3-0922-003:disability_and_barriers",
+   "current": "0921",
+   "reader_C": "0921",
+   "reader_D": "0921",
+   "named_by": [
+    "reader"
+   ],
+   "fixer_suggestion": null,
+   "result": "both_readers_keep_the_field"
+  },
+  {
+   "ref": "cloud:L7-0613-016:how_engineering_fields_change",
+   "current": "0613",
+   "reader_C": "0314",
+   "reader_D": "0223",
+   "named_by": [
+    "reader"
+   ],
+   "fixer_suggestion": null,
+   "result": "the_two_readers_differ"
+  },
+  {
+   "ref": "cloud:L8-0914-005:bow_mechanics_and_biomechanics_history",
+   "current": "0914",
+   "reader_C": "0533",
+   "reader_D": "0533",
+   "named_by": [
+    "fixer"
+   ],
+   "fixer_suggestion": null,
    "result": "moved"
   }
  ]

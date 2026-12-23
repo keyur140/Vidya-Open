@@ -2023,8 +2023,16 @@ D, seeds 7963 and 7964), who see the same parts of the lesson and not its field;
 field. This time the key is parked where the readers' brief gives them no reason to look.
 *Second reading.* Its list of lessons is made after these six are decided. A list and batches made at 00:37 UTC, before this
 check, were deleted unread; no reader had started.
+*Result for the six (00:40 London).* Both readers named the same other field for 4 (making_a_healthy_dish to 1013,
+my_skills_and_goals to 0031, how_a_final_mark_is_weighted to 0541, bow_mechanics_and_biomechanics_history to 0533): these move.
+For disability_and_barriers both named the present field and for how_engineering_fields_change the two differed: these stay.
+Both readers reported that they opened only the brief, the field list, their sheet and their answers. In all, 100 lessons move
+and 6 candidates stay. The second reading then covers 5,107 lessons (5,071 corrected, plus 36 moved lessons no fixer had
+corrected) in 171 batches; its order (seed 7951) is `runs/gaps/sweep2/order.json`, and the notes for the later fixer pass
+(`runs/gaps/sweep2/extra_notes.json`, 8 lessons) are committed with it, before any reader starts.
 
 ### In plain words (addendum 12)
 Two readers who could not see where a lesson stood were asked for its subject. For 96 of the 100 doubtful lessons both named
 the same other subject, so those 96 move; for 4 they disagreed, so those stay. Six more doubtful lessons had been missed by the
-search and are now put to two new readers in the same way.
+search and were put to two new readers in the same way: 4 of them move and 2 stay. In all 100 lessons move. Next, 5,107
+lessons are read again by readers who are not told the lessons were corrected.
