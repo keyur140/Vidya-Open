@@ -2036,3 +2036,55 @@ Two readers who could not see where a lesson stood were asked for its subject. F
 the same other subject, so those 96 move; for 4 they disagreed, so those stay. Six more doubtful lessons had been missed by the
 search and were put to two new readers in the same way: 4 of them move and 2 stay. In all 100 lessons move. Next, 5,107
 lessons are read again by readers who are not told the lessons were corrected.
+
+**Addendum 13 (2026-12-23, 01:24 London; result of the second reading, of its corrections and of the repeat check, and the design of the sample audit, fixed before the sample is drawn).**
+*Result of the second reading.* 57 reader runs (claude-opus-5-6, three batches each) graded all 171 batches between 00:41 and
+00:46 UTC on 23 December: 5,107 lessons, 4,304 pass (84.3%), 795 minor (15.6%), 8 serious (0.16%). Lessons by code: minor 796,
+S4 6, S3 1, S1 1. The grades are in `runs/gaps/sweep2/grades/` (commit 2dfbc3d, before any correction).
+*Corrections after it.* Rule 1 of addendum 10 removed 37 accepted answers in 32 lessons (rules 2 and 3 found nothing). 780
+lessons went to fixers (773 with a reader's findings, 7 with a note only) in 77 units; 26 fixer runs between 00:48 and 00:53 UTC
+corrected 775 and left 5 as they are (3 "the reader is wrong", 2 "cannot be done here"). No run was ended by the safeguards. Of the
+8 serious lessons 4 were settled by the rule and 4 by a fixer. The fixers again could not add some answers a reader had asked
+for, because the word is the key term of another lesson of the field (16 such words are named in the notes file), and they
+replaced key terms in about 25 lessons, mostly in lessons that had moved into a field where their term was already taught.
+*Two repairs by hand.* Two fixers reported, after their submit, a slip in a lesson they had stored: a rounding in a worked
+example (cloud:L8-0414-003:segmentation_targeting_positioning) and a picture icon that no longer matched its new label
+(cloud:L8-0522-005:forest_soils_and_plant_feedbacks). The coordinator corrected these two through the fix store, with the form
+check; each entry says so in its reason.
+*Repeat check.* The full check at 01:00 UTC showed what the moves and the rewrites had brought: key terms taught twice 64, key
+terms of older lessons 11, accepted answers that belong to another lesson 22, sentences used twice 8, near-copies 1; ids and
+titles 0. The rule of addendum 7 removed 25 accepted answers in 22 lessons, and 8 fixer runs (01:01 to 01:18 UTC, brief and tool
+of the earlier repeat rounds) changed 67 lessons. The full check at 01:23 UTC shows 0 in every count except 3 accepted answers
+that the new key terms had made clash; the rule removed those 3, and a recount shows 0. The full check is run once more after
+the audit's corrections, as the last step.
+*The study next door.* While reader and fixer runs worked, the small-model study on the same machine slowed down (D68; reported
+there). It is paused during every such round from 00:54 UTC on.
+
+*Sample audit (`scripts/added_content/gap_audit.py`, then the tools of the reading with `VIDYA_SWEEP=audit<seed>`).* An audit
+is a fresh blind reading of a seeded sample by new reader runs with the unchanged rubric and the brief of the readings (paths
+changed), in batches of 30 shuffled so that a reader cannot tell the parts apart. Seed 795 (792 to 794 were picture audits).
+The sample has three parts, drawn in this order; a lesson is in one part only.
+Part A: a simple random sample of 450 of the 17,660 lessons that are offered (all gap lessons except the 55 that wait).
+Part B: a random sample of 150 of the lessons changed after their last blind reading, which no reader has seen as they now are
+(corrected after the second reading, changed to settle a repeat, or repaired by hand; the pool is counted at the draw).
+Part C: every lesson where a reader marked unsafe content (S2) or where a correction's stored reason speaks of a safety matter
+(a word list in the tool), as far as it is not already in A or B (pool: 111 at 00:57 UTC).
+**The audit passes when no lesson in any part is marked serious.** With 450 lessons in part A and none serious, the share of
+serious lessons among all offered lessons is below 0.67% with 95% confidence (one-sided); part A alone carries that statement,
+parts B and C are looked at because they are where a fault is most likely.
+If the audit passes, its minor findings are still corrected (rules, then fixers), and the full check is run.
+If it fails, its grades are kept and reported; every finding is corrected; and each kind of serious fault it found is then looked
+for in all lessons, by a rule where one can be written and otherwise by a blind reading of the lessons read only once so far.
+That step is written down in an addendum before it runs. Then a new audit is drawn with the next seed (796, ...), all three
+parts afresh. Every audit is reported, the failed ones too.
+*Limits, known now.* The audit's readers are the same model family as the writers and fixers. A reader's "serious" is one
+reader's judgment; the first reading showed that readers mark ill-fitting accepted answers unevenly, so a lesson that passed its
+first reader can be marked serious by an auditor, and the other way round. The audit does not check statements against
+sources. The 55 lessons that wait are in no pool.
+
+### In plain words (addendum 13)
+The second reading found far fewer faults: 8 serious ones in 5,107 lessons, against 1,341 in the first reading of all lessons.
+Those were corrected, and the check for repeated ids, titles and key terms is back to none. Now comes the audit: about 700
+lessons are drawn by a fixed random seed and read by fresh readers. 450 of them are drawn from all lessons; the rest are lessons
+changed most recently and lessons that touch on safety. If no lesson is marked serious, the audit passes. If one is, everything
+found is corrected, the same kind of fault is looked for in all lessons, and a new sample is drawn.
