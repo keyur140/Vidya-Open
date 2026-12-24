@@ -61,11 +61,17 @@ def held() -> set:
     return out
 
 
+def special() -> set:
+    """The lessons of D69 addendum 15 that another model reads in every step (addendum 16), without those set aside."""
+    f = C.GAPS / "sweep3h" / "refs.json"
+    return (set(json.loads(f.read_text(encoding="utf-8"))) if f.exists() else set()) - held()
+
+
 def readings() -> dict:
     """ref -> the times (UTC, to the minute) at which a blind reader graded the lesson, over every reading and audit."""
     out = defaultdict(list)
     for d in sorted(C.GAPS.iterdir()):
-        if d.is_dir() and re.fullmatch(r"sweep\d*[a-z]?|audit\d+", d.name) and (d / "grades").is_dir():
+        if d.is_dir() and re.fullmatch(r"sweep\d*[a-z]?|audit\d+d?", d.name) and (d / "grades").is_dir():
             for g in sorted((d / "grades").glob("grade_*.json")):
                 j = json.loads(g.read_text(encoding="utf-8"))
                 for l in j["lessons"]:
@@ -93,7 +99,7 @@ def pools() -> dict:
     safety = set()
     for d in sorted(C.GAPS.iterdir()):
         f = d / "findings.json"
-        if d.is_dir() and re.fullmatch(r"sweep\d*[a-z]?|audit\d+", d.name) and f.exists():
+        if d.is_dir() and re.fullmatch(r"sweep\d*[a-z]?|audit\d+d?", d.name) and f.exists():
             safety |= {ref for ref, v in json.loads(f.read_text(encoding="utf-8")).items() if any(i.get("code") == "S2" for i in v["issues"])}
     safety |= {f["ref"] for f in fixes if f.get("why", "").startswith("blind reading") and SAFETY.search(f["why"])}
     return {"offered": offered, "unseen": unseen, "safety": sorted(safety - out), "held": sorted(out), "read_once": once}
@@ -118,6 +124,8 @@ def main() -> None:
             sys.exit("refs.json exists: a sample is drawn once")
         na, nb, nc = (int(x) for x in sys.argv[3:6]) if len(sys.argv) >= 6 else SIZES
         p = pools()
+        sp = special()                                          # addendum 16: part D, all of them, read by the other model
+        p = {k: [x for x in v if x not in sp] if k in ("offered", "unseen", "safety") else v for k, v in p.items()}
         a = random.Random(seed).sample(p["offered"], na)
         pb = [x for x in p["unseen"] if x not in set(a)]
         b = random.Random(seed + 1000).sample(pb, min(nb, len(pb)))
@@ -125,16 +133,19 @@ def main() -> None:
         c = random.Random(seed + 2000).sample(pc, min(nc, len(pc)))
         d.mkdir(parents=True, exist_ok=True)
         (d / "strata.json").write_text(json.dumps({"seed": seed, "drawn_utc": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()),
-                                                   "pools": {k: len(v) for k, v in p.items()}, "A": sorted(a), "B": sorted(b), "C": sorted(c)},
+                                                   "pools": {k: len(v) for k, v in p.items()}, "A": sorted(a), "B": sorted(b), "C": sorted(c), "D": sorted(sp)},
                                                   ensure_ascii=False, indent=0), encoding="utf-8")
         (d / "refs.json").write_text(json.dumps(sorted(a + b + c), ensure_ascii=False, indent=0), encoding="utf-8")
-        print(json.dumps({"A": len(a), "B": len(b), "C": len(c), "lessons": len(a) + len(b) + len(c), "pools": {k: len(v) for k, v in p.items()}}))
+        dd = d.with_name(d.name + "d")
+        dd.mkdir(parents=True, exist_ok=True)
+        (dd / "refs.json").write_text(json.dumps(sorted(sp), ensure_ascii=False, indent=0), encoding="utf-8")
+        print(json.dumps({"A": len(a), "B": len(b), "C": len(c), "D": len(sp), "lessons": len(a) + len(b) + len(c) + len(sp), "pools": {k: len(v) for k, v in p.items()}}))
     elif cmd == "result":
         st = json.loads((d / "strata.json").read_text(encoding="utf-8"))
-        part = {ref: k for k in "ABC" for ref in st[k]}
-        got, codes = {k: Counter() for k in "ABC"}, Counter()
+        part = {ref: k for k in "ABCD" for ref in st.get(k, [])}
+        got, codes = {k: Counter() for k in "ABCD"}, Counter()
         serious = []
-        for f in sorted((d / "grades").glob("grade_*.json")):
+        for f in sorted((d / "grades").glob("grade_*.json")) + sorted((d.with_name(d.name + "d") / "grades").glob("grade_*.json")):
             for l in json.loads(f.read_text(encoding="utf-8"))["lessons"]:
                 got[part[l["ref"]]][l["verdict"]] += 1
                 if l["verdict"] == "serious":

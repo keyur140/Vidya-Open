@@ -70,12 +70,12 @@ def main() -> None:
                 fm = forms(f)
                 if len(fm) > 1 and len(fm) <= len(LETTERS):
                     items.append({"item": len(items) + 1, "ref": r["ref"], "fact": i, "text": f, "title": r["lesson"].get("title", ""), "level": r["level"]})
-        order = {}
+        order, sp = {}, A.special()                             # addendum 16: items of these lessons stand on sheets of their own (XS, YS)
         for k, name in enumerate("XY"):
-            ids = [x["item"] for x in items]
-            random.Random(seed + k).shuffle(ids)
-            for n, i in enumerate(range(0, len(ids), SIZE), 1):
-                order[f"{name}_{n:03d}"] = ids[i:i + SIZE]
+            for tag, ids in (("", [x["item"] for x in items if x["ref"] not in sp]), ("S", [x["item"] for x in items if x["ref"] in sp])):
+                random.Random(seed + k).shuffle(ids)
+                for n, i in enumerate(range(0, len(ids), SIZE), 1):
+                    order[f"{name}{tag}_{n:03d}"] = ids[i:i + SIZE]
         ITEMS.write_text(json.dumps(items, ensure_ascii=False, indent=0), encoding="utf-8")
         ORDER.write_text(json.dumps({"seed": seed, "made_utc": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()), "size": SIZE, "sheets": order}, ensure_ascii=False), encoding="utf-8")
         print(json.dumps({"facts_with_accepted_answers": len(items), "accepted_answers": sum(len(forms(x["text"])) - 1 for x in items),
@@ -104,6 +104,8 @@ def main() -> None:
         fcntl.flock(lk, fcntl.LOCK_EX)
         for s in sorted(order):
             c = CLAIMS / s
+            if (s[1] == "S") != ("--special" in sys.argv):      # the sheets XS and YS go only to a run started with --special
+                continue
             if (ANS / f"{s}.json").exists() or (c.exists() and time.time() - c.stat().st_mtime < 1800):
                 continue
             try:
