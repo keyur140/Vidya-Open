@@ -2291,3 +2291,53 @@ now. Asked what to do with the 25, the user said to try once with the model Fabl
 stopped as well the 25 stay out. Some files about the 55 lessons were missing from earlier commits by a mistake in a copy script
 and are added now. Next: 19 lessons are checked for their subject field, changed lessons are read once more, every accepted
 answer is checked by two readers, and then the new audit is drawn.
+
+**Addendum 17 (2026-12-24, 18:12 London; what was done after addendum 16 and before audit 796 is drawn).**
+*The one Fable 5.2 run (the user's decision, addendum 16).* Run F283 corrected all 25 lessons of unit 0511-04 and was not
+stopped. It reported the model id claude-fable-5-2 at its start and claude-opus-5 later; both are recorded as reported, and
+which model wrote each correction cannot be told from here. Final numbers of the third reading's fixers: 1,908 corrected, 33
+unchanged with a reason (19 reader wrong, 12 cannot be done here, 2 done by rule), 18 field suggestions.
+*Field step, round c.* Two readers (seeds 7965, 7966; claude-opus-5-6) named the same other field for all 19 candidates; 19
+lessons moved (gap_refile2.jsonl has 119 lines).
+*Re-readings (rule of addendum 14).* `sweep3b` (seed 7953): 1,968 changed lessons, 1,731 pass, 236 minor, 1 serious (S4); 6
+accepted answers removed by rule; fixers corrected 236, 1 unchanged (reader wrong). `sweep3i` (seed 7958; the 25 biology
+lessons, read by the other model): 12 pass, 13 minor, 0 serious.
+*Second stop by the safeguards on the biology lessons.* The fixer run for these 13 lessons (F284, the Fable call) was ended
+by the safeguards; nothing was stored. By the rule of addendum 16 nobody else was given the work and the 13 were set aside.
+Told of it, the user wrote at 13:55 "We try to make them perfect if not no meaning to have them in i guess", asked at 13:57
+for a zip with the lessons and the instructions, and at 14:00 sent two files of corrections of their own: one for the 13
+biology lessons and one for the one lesson of the 55 that was still open (cloud:L8-0716-005:weapon_target_assignment). Both
+files were read by the coordinator (small edits of wording and level), stored unchanged in `runs/gaps/user_fixes/` and
+entered with the tool at 14:11. The corrections of these 14 lessons are therefore the user's, not a model's. The one lesson
+of the 55 was seen by the coordinator only as that one-entry file. No lesson is set aside now.
+*Repeat check and last re-readings.* Full check after the moves: titles twice 1, terms twice 16, term against an existing
+lesson 1, accepted answers to remove 5, sentences twice 1, near 1; fixers F301 and F302 corrected 16 lessons. `sweep3c` (seed
+7954): 252 lessons, 217 pass, 35 minor, 0 serious. `sweep3j` (seed 7959; the 13 biology lessons with the user's
+corrections): 8 pass, 5 minor, 0 serious. Fixers F303 to F308 (claude-opus-5-6; F308, an ordinary run, did the 5 biology
+lessons and was not stopped): 40 corrected, 1 unchanged (reader wrong). Fewer than 50 lessons were then unseen in their
+last form, so the loop ended by its rule; these lessons are in pool B of the audit. Full check at 14:21 UTC: every count 0.
+*Check of every accepted answer (addendum 14; seed 7956).* 19,431 accepted answers on 14,445 facts in 11,060 lessons, 74
+sheets, each item read by two readers in different orders: 72 sheets by claude-opus-5-6 and the two sheets with the 57
+items of the 55 lessons of addendum 15 by claude-sonnet-5-6. The usage limit paused the readers from 14:24 to 18:05 UTC; 62 sheets were
+answered before and 12 after. No sheet was lost and no run was stopped by the safeguards. Lines marked by both readers 821,
+by one reader 269. Removed: 1,087 accepted answers in 959 lessons (5.6% of all accepted answers). 3 lessons had a marked
+main sentence; fixer F309 corrected them. Its report: in one of them the rule had only removed an answer while the main
+sentence itself read badly ("carboxylases enzymes"), so main sentences with the same fault may remain elsewhere; the audit
+measures this.
+*What follows.* A full check, which must show 0 everywhere; then audit 796 as fixed in addendum 16 (parts A, B, C and part
+D = the lessons of addendum 15, read by the other model; pass = no serious finding in A to D). Full check at 18:13 UTC:
+every count 0. Drawn with seed 796 at 18:14 UTC: A 450 of 17,660 offered lessons, B 42 (the pool of lessons not read in their
+last form has 43; one of them fell into A), C 142 of the safety pool of 150, D 55 (all 55 are offered now, since the user
+corrected the last one); 689 lessons, 22 batches for A to C and 2 for D. The lists are committed before a reader
+starts and the grades before any correction.
+*Limits, known now.* Those of addenda 13 to 16 hold. The 269 lines marked by one reader only show that the two readers
+agree on about three of four marks; an answer no reader marked can still be wrong. Lessons changed by F309 and by the
+removals are not read again before the audit; they can be drawn in it.
+
+### In plain words (addendum 17)
+The 25 biology lessons were corrected by the one Fable 5.2 run. When they were read again, 13 still had small faults, and
+the run that should fix those was stopped by the safety filter. The user then corrected these 13 lessons, and one more
+lesson that had been stopped earlier, by hand; those corrections are stored as the user sent them. All 19 lessons checked
+for their subject field were moved. Changed lessons were read again twice more (2,258 readings, 1 serious fault, all
+findings corrected). Then two readers checked each of the 19,431 extra accepted answers; 1,087 that did not fit were
+removed. No lesson is out of the app. Next is the full check and then audit 796.
