@@ -2370,7 +2370,7 @@ fault. 92 had a small fault, which is about 1 lesson in 8. So serious faults are
 roughly 2,200 of the 17,715 lessons probably still have a small fault. The first audit (795) failed and that stays written
 down. The facts still have to be checked against three sources before learners see the lessons.
 
-**Addendum 19 (2026-12-24, 18:45 London; design of the three-source fact check of the gap lessons, fixed before any result).**
+**Addendum 19 (2026-12-24, 18:38 London; design of the three-source fact check of the gap lessons, fixed before any result).**
 The user closed the question of addendum 18 on 24 Dec at 18:28 and 18:33: no fourth reading; the audit rule (0 serious)
 is met, the small faults are reported as a limit, and the fact check follows.
 *Design.* `scripts/added_content/verify_gaps.py` runs the frozen verifier (`vidya/verify3.py`, unchanged) with the
