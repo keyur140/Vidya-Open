@@ -1,0 +1,642 @@
+{
+"made_utc": "2026-12-24T14:14Z",
+"units": {
+"0011-01": [
+"cloud:L6-0011-004:passing_and_social_categories"
+],
+"0111-01": [
+"cloud:L8-0111-026:psychodrama_in_health_education"
+],
+"0221-01": [
+"cloud:L8-0221-004:jewish_christian_relations_in_history"
+],
+"0232-01": [
+"api_round1:L0-0232-002:who_is_in_the_story"
+],
+"0312-01": [
+"cloud:L8-0312-003:cyber_conflict_and_attribution",
+"cloud:L8-0312-010:dependency_import_substitution"
+],
+"0314-01": [
+"cloud:L8-0314-036:kanak_identity_and_self_determination"
+],
+"0411-01": [
+"cloud:L8-0411-001:environmental_management_accounting"
+],
+"0413-01": [
+"cloud:L8-0413-003:system_dynamics_and_feedback"
+],
+"0421-01": [
+"cloud:L6-0421-004:rights_for_designs_and_small_inventions",
+"cloud:L6-0731-009:law_social_movements_and_policy",
+"cloud:L8-0421-006:social_charter_and_foreigners_rights"
+],
+"0512-01": [
+"cloud:L8-0512-002:gourd_family_biochemistry",
+"cloud:L8-0512-012:dna_repair_pathways",
+"cloud:L8-0512-026:metabolomics_mass_spectrometry",
+"cloud:L8-0512-036:s100_proteins_and_annexins"
+],
+"0521-01": [
+"cloud:L8-0521-001:environmental_dna_methods",
+"cloud:L8-0521-003:solar_and_carbon_geoengineering"
+],
+"0522-01": [
+"cloud:L8-0522-004:sharks_rays_and_chimaeras"
+],
+"0531-01": [
+"cloud:L8-0531-011:nmr_relaxometry_porous_media"
+],
+"0532-01": [
+"cloud:L7-0532-004:what_drives_the_motion_of_plates"
+],
+"0533-01": [
+"api_round2:L3-0533-008:ohmic_conductors_and_ohms_law"
+],
+"0542-01": [
+"cloud:L6-0542-015:using_a_statistics_calculator_well"
+],
+"0612-01": [
+"cloud:L5-0612-002:key_pairs_and_digital_certificates",
+"cloud:L6-0613-005:linked_tables_and_safe_changes"
+],
+"0715-01": [
+"cloud:L8-0715-009:roadway_stability_in_deep_mines"
+],
+"0722-01": [
+"cloud:L7-0722-002:stress_around_holes_and_notches"
+],
+"0731-01": [
+"cloud:L8-0731-008:informal_settlements_upgrading"
+],
+"0732-01": [
+"cloud:S3-0715-001:tools_and_materials_on_a_building_site"
+],
+"0811-01": [
+"cloud:S3-0811-009:genes_and_chromosomes_in_farm_life"
+],
+"0911-01": [
+"cloud:L8-0911-001:oral_health_care_utilisation"
+],
+"0912-01": [
+"cloud:L8-0912-006:antifungal_targets_resistance",
+"cloud:L8-0912-013:antiresorptive_drugs_jaw_osteonecrosis",
+"cloud:L8-0912-054:kisspeptin_gnrh_pulse_generator",
+"cloud:L8-0912-090:retinal_artery_occlusion"
+],
+"0916-01": [
+"cloud:L8-0916-004:drug_induced_liver_injury"
+]
+},
+"items": {
+"api_round1:L0-0232-002:who_is_in_the_story": {
+"field": "0232",
+"level": 0,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "common mistake against body, glossary and summary",
+"what": "The body, glossary and summary define a character as a person or animal, but the fix says toys can be characters too. Make the definition wider, for example 'people, animals or toys', or drop the toys.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"api_round2:L3-0533-008:ohmic_conductors_and_ohms_law": {
+"field": "0533",
+"level": 3,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "objectives and worked example",
+"what": "Objective 2 is 'Calculate resistance from a graph gradient', but the worked example only divides one voltage by one current. Use two points on the V against I line, for example (0.1 A, 2 V) and (0.3 A, 6 V): gradient = 4 ÷ 0.2 = 20 Ω.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0916-004:drug_induced_liver_injury": {
+"field": "0916",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1, and deeper note",
+"what": "The body says the liver is 'often harmed by drugs', while the deeper note calls most drug-induced liver injury rare; better: 'The liver is vulnerable to harm from drugs'. The note also overstates: most drugs that injure the liver do so idiosyncratically, but I doubt that most cases are idiosyncratic, since paracetamol overdose (dose-related) is a leading cause of acute liver failure in several countries.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0912-090:retinal_artery_occlusion": {
+"field": "0912",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Making an emergency card is a public-information task, not a doctoral one, and does not practise the signs or the management reasoning in the objectives.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0912-054:kisspeptin_gnrh_pulse_generator": {
+"field": "0912",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "Dividing 480 minutes by 6 is primary arithmetic and teaches nothing about the GnRH pulse generator. A doctoral example would interpret, for instance, pulsatile versus continuous GnRH or a kisspeptin receptor fault.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0912-013:antiresorptive_drugs_jaw_osteonecrosis": {
+"field": "0912",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Listing questions to ask a dentist is a patient-level task, not doctoral. A task on comparing risk by dose, indication and dental trigger would fit the objectives.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0912-006:antifungal_targets_resistance": {
+"field": "0912",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'Echinocandins block a cell wall polymer' is loose: they block the synthesis of the polymer (beta-1,3-glucan, by inhibiting glucan synthase), as fact 2 says. Write 'block the synthesis of a cell wall polymer'.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0911-001:oral_health_care_utilisation": {
+"field": "0911",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "'Its M component counts only teeth missing because of caries' is too absolute for doctoral level: as I recall the WHO survey method, this holds for people under 30, while for people aged 30 and over teeth missing for any reason are counted in M. Add this age rule or say 'in children and young adults'.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0731-008:informal_settlements_upgrading": {
+"field": "0731",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Listing the services in one's own home is primary-school level and does not practise the objectives. Comparing evidence on upgrading and relocation, or criticising a study design, would fit a doctoral lesson.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0715-009:roadway_stability_in_deep_mines": {
+"field": "0715",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'How support stiffens as it is loaded' is inaccurate: the support characteristic curve shows how support pressure rises as the support is deformed; its stiffness is normally taken as constant until yield.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0531-011:nmr_relaxometry_porous_media": {
+"field": "0531",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Shaking a jar of beads and imagining the water is a loose analogy far below doctoral level; calculating pore size from a T₂ value or checking the fast-diffusion condition would fit.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0522-004:sharks_rays_and_chimaeras": {
+"field": "0522",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "The question takes R0 = 3.0 for a population 'that is not fished' and calls the result the intrinsic rate of increase. An unfished population near carrying capacity would have R0 near 1; the intrinsic rate applies at low density. Say 'a shark population at low density with no fishing'.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0521-003:solar_and_carbon_geoengineering": {
+"field": "0521",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "One benefit, one risk and 'who should decide' is a school-level list, not doctoral. A task such as estimating the reflection needed for another forcing and assessing termination risk or governance options would fit.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0521-001:environmental_dna_methods": {
+"field": "0521",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body and worked example",
+"what": "The level is slightly low for doctoral: the body is a general introduction and the worked example is a school-level 1 − 0.5³ calculation. Add research-level content, for example imperfect detection and occupancy models, primer bias or inhibition.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0512-036:s100_proteins_and_annexins": {
+"field": "0512",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 2",
+"what": "'Exposed on the outer membrane of apoptotic cells' is loose: phosphatidylserine is exposed on the outer leaflet of the plasma membrane. 'Outer membrane' names a different structure.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0512-026:metabolomics_mass_spectrometry": {
+"field": "0512",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "The blank accepts only 'authentic standard', but the lesson itself says 'pure reference compound' and 'reference standards'. Accept 'reference standard', 'pure standard' and 'authentic reference standard' too.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0512-012:dna_repair_pathways": {
+"field": "0512",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "The paper strip activity is well below doctoral level and its link to the lesson is unclear: a jagged tear often shows exactly how the pieces refit, so the learner cannot tell which edge stands for which break or pathway. Better: compare end joining and homologous recombination for a given break before and after DNA replication.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0512-002:gourd_family_biochemistry": {
+"field": "0512",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "Multiplying 6 by 5 is primary arithmetic, and the answer (30 carbons) is already given in the glossary. A doctoral example should interpret, for instance, a regulatory-gene or cyclase result.",
+"n": 0
+},
+{
+"code": "M",
+"where": "activity",
+"what": "Tasting the ends of a cucumber is far below doctoral level, and asking people to taste for bitterness sits awkwardly with the lesson's warning about very bitter fruit. A data or pathway task would be better.",
+"n": 1
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0421-006:social_charter_and_foreigners_rights": {
+"field": "0421",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 1, accepted answers",
+"what": "The only accepted answer is the abbreviation ECSR. The full name given in the body, 'European Committee of Social Rights', is an equally correct answer and should be accepted.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0413-003:system_dynamics_and_feedback": {
+"field": "0413",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body and worked example",
+"what": "Thin for doctoral level: only the basic vocabulary of stocks, flows and loops with a two-step sum. Add model formulation, delays, validation or a link between simulation and problem structuring at research depth.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0411-001:environmental_management_accounting": {
+"field": "0411",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "The body says material flow cost accounting values losses at the full cost of the inputs, and the common mistake names energy and labour, but the worked example only multiplies waste mass by material price (200 × 2 = 400). That is too simple for doctoral level and does not show the method. Add processing and disposal costs, for example 20% of energy and labour costs shared to the waste plus the disposal fee.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0314-036:kanak_identity_and_self_determination": {
+"field": "0314",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Finding New Caledonia on a map and noting its neighbours is a primary-school task, not doctoral, and does not practise analysing how voting rules shape self-determination.",
+"n": 0
+}
+],
+"tool": [
+"fact 1: the words before the blank read as plural but the key term 'Kanak' is singular and 'Kanaks' is accepted too: check that every accepted answer makes a well-formed sentence (make the plural the key term, or reword, or remove what does not fit)"
+],
+"removed_by_tool": []
+},
+"cloud:L8-0312-010:dependency_import_substitution": {
+"field": "0312",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Listing five things at home and where they were made is far below doctoral level. A task such as designing a comparison of two countries' import-substitution results, or testing terms-of-trade data, would fit.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0312-003:cyber_conflict_and_attribution": {
+"field": "0312",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Listing three daily services that use computers and managing without them is far below doctoral level and does not practise attribution or judging data limits. A task such as assessing the evidence in a public attribution would fit.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0221-004:jewish_christian_relations_in_history": {
+"field": "0221",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "glossary and deeper note",
+"what": "The glossary term 'emancipation' is not used anywhere else in the lesson, and the sentence on Pope Pius XII stands without any explanation of what is being studied. Use a term the lesson needs (for example 'anti-Judaism') and either explain the debate over his public silence and actions during the Holocaust or drop the sentence.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0111-026:psychodrama_in_health_education": {
+"field": "0111",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz",
+"what": "The quiz tests which insect spreads leishmaniasis, a side detail, not psychodrama in education, which is the topic and both objectives. Test psychodrama, sociodrama or the evidence of learning.",
+"n": 0
+},
+{
+"code": "M",
+"where": "activity",
+"what": "Acting out a shopkeeper and customer chat is well below doctoral level; designing an evaluation of a sociodrama session would fit.",
+"n": 1
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L7-0722-002:stress_around_holes_and_notches": {
+"field": "0722",
+"level": 7,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "The Poisson's ratio fact is not mentioned in the body and has nothing to do with stress around holes and notches; replace it with a fact from the lesson, for example the factor of 3 for a round hole.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L7-0532-004:what_drives_the_motion_of_plates": {
+"field": "0532",
+"level": 7,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 1 (tidal force), why wrong",
+"what": "'This comes from the difference in gravity of the Moon and Sun' can be read as the Moon's gravity minus the Sun's. A tidal force comes from the pull of the Moon or the Sun being different at different places across the Earth.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L6-0731-009:law_social_movements_and_policy": {
+"field": "0421",
+"level": 6,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "Judicial review is defined only as checking agreement with the constitution. In many countries, and especially in planning cases, it means courts checking that official decisions are lawful. The term is also not introduced in the body.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L6-0613-005:linked_tables_and_safe_changes": {
+"field": "0612",
+"level": 6,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "A backup, a query and an index are not data-change problems at all, so they are implausible at bachelor level. Use other concurrency problems such as a dirty read, a deadlock or a phantom read.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L6-0542-015:using_a_statistics_calculator_well": {
+"field": "0542",
+"level": 6,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "objectives",
+"what": "Objective 2, 'Check a calculator result with a rough estimate', is not taught anywhere: the body, worked example and activity show no way to estimate a mean or standard deviation. Add a rule, for example that the standard deviation can never be larger than the range and is often about a quarter of it for bell-shaped data, or change the objective.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L6-0421-004:rights_for_designs_and_small_inventions": {
+"field": "0421",
+"level": 6,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong option 'a trade mark'",
+"what": "In many systems a distinctive product shape can also be registered as a trade mark, so this option is not cleanly wrong. The question ('As what can the appearance ... be registered') is also awkward; ask which right is meant specifically for the appearance of a product.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L6-0011-004:passing_and_social_categories": {
+"field": "0011",
+"level": 6,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "worked example",
+"what": "The answer only repeats steps 1 and 2 as a question, so nothing is worked out. Let the steps apply the idea (the job rule closed to her group; she gains work, gives up openness about her family) and let the answer state what this shows about social categories.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L5-0612-002:key_pairs_and_digital_certificates": {
+"field": "0612",
+"level": 5,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture labels",
+"what": "The flow runs 'Send file, Lock it, Open it', which puts sending before encrypting. The right order is lock it, send it, open it.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:S3-0715-001:tools_and_materials_on_a_building_site": {
+"field": "0732",
+"level": 3,
+"verdict": "not flagged by a reader",
+"issues": [],
+"tool": [
+"fact 1: the words before the blank read as plural but the key term 'aggregate' is singular and 'aggregates' is accepted too: check that every accepted answer makes a well-formed sentence (make the plural the key term, or reword, or remove what does not fit)"
+],
+"removed_by_tool": []
+},
+"cloud:S3-0811-009:genes_and_chromosomes_in_farm_life": {
+"field": "0811",
+"level": 3,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body",
+"what": "The title, fact 1, the quiz, the worked example and the first objective are about chromosomes, but the body never mentions them or says how genes, DNA and chromosomes are related. The body is also simple for upper secondary. Add a sentence such as 'Genes are lengths of DNA, carried on chromosomes in the cell nucleus; egg and sperm cells carry half the usual number.'",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+}
+}
+}
