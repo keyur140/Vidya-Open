@@ -1,0 +1,42 @@
+{
+"batch": 22,
+"reader": "R463",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-24T18:16Z",
+"lessons": [
+{
+"n": 1,
+"ref": "cloud:L8-0715-011:hydraulic_actuator_dynamics",
+"sha": "b5b69a181fadf4fd",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L8-0512-035:rabies_control_and_prevention",
+"sha": "23a2df602b89b9e6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L8-0314-011:television_audiences_encoding_decoding",
+"sha": "a92e5f5e789a7ea6",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 4,
+"ref": "cloud:L8-0912-009:bacterial_identification_susceptibility",
+"sha": "164c3359a5aba9b7",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "Inconsistent spelling: the main answer is \"disk diffusion\", while the same sentence, the body, the summary and the activity write \"disc\". Make \"disc diffusion\" the main answer and keep \"disk diffusion\" as an accepted alternative."
+}
+]
+}
+]
+}
