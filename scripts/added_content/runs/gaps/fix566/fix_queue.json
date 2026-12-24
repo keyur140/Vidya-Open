@@ -1,0 +1,213 @@
+{
+"made_utc": "2026-12-23T05:17Z",
+"units": {
+"0211-01": [
+"api_round1:L3-0211-009:vector_graphics"
+],
+"0221-01": [
+"cloud:L8-0221-002:reading_christian_muslim_debate_texts"
+],
+"0312-01": [
+"cloud:L5-0311-001:how_a_foreign_policy_proposal_is"
+],
+"0314-01": [
+"cloud:L8-0314-034:immigrant_and_ethnic_entrepreneurship"
+],
+"0421-01": [
+"cloud:L5-0421-015:how_the_law_controls_new_medicines"
+],
+"0511-01": [
+"cloud:L6-0511-053:how_acidity_limits_microbes"
+],
+"0532-01": [
+"cloud:L6-0532-006:feedback_loops_in_the_earth_system"
+],
+"0612-01": [
+"cloud:L5-0612-005:joins_and_views_in_relational_tables",
+"cloud:L8-0612-003:mapreduce_and_big_data"
+],
+"0613-01": [
+"cloud:L5-0612-003:page_styles_that_react"
+],
+"0716-01": [
+"cloud:L8-0716-004:proportional_navigation_guidance"
+],
+"0722-01": [
+"cloud:L8-0722-015:multiferroics_and_magnetoelectric"
+]
+},
+"items": {
+"api_round1:L3-0211-009:vector_graphics": {
+"field": "0211",
+"level": 3,
+"verdict": "not flagged by a reader",
+"issues": [],
+"tool": [
+"fact 1: the words before the blank read as plural and the accepted answer 'anchor point' looks singular: read the sentence with it; remove it if the sentence is not well formed, keep it if it is (a mass noun, as in 'are called kelp')"
+],
+"removed_by_tool": []
+},
+"cloud:L8-0722-015:multiferroics_and_magnetoelectric": {
+"field": "0722",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "activity",
+"what": "Holding a magnet near a rubbed plastic comb shows nothing, and the instruction to note which field each responds to is muddled for comparing electric and magnetic order. Say to bring a magnet and then a charged comb to small paper scraps or similar, and compare.",
+"n": 0
+},
+{
+"code": "M",
+"where": "deeper note",
+"what": "It gives bismuth ferrite weak ferromagnetism without saying this appears only when the spin cycloid is suppressed; in bulk the cycloid cancels net magnetisation, as the body says.",
+"n": 1
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0716-004:proportional_navigation_guidance": {
+"field": "0716",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "body, paragraph 1",
+"what": "A non-rotating line of sight means a collision course only while the range is also closing. Add that condition.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0612-003:mapreduce_and_big_data": {
+"field": "0612",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "deeper note",
+"what": "It states that map and reduce functions are deterministic. The framework does not guarantee this; say that re-running a failed task gives the same result provided the functions are deterministic.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0314-034:immigrant_and_ethnic_entrepreneurship": {
+"field": "0314",
+"level": 8,
+"verdict": "not flagged by a reader",
+"issues": [],
+"tool": [
+"fact 2: 'a' stands before the blank and the accepted answer 'middleman minorities' looks plural: read the sentence with it; remove it if the sentence is not well formed, keep it if it is (as in 'a request for proposals')"
+],
+"removed_by_tool": []
+},
+"cloud:L8-0221-002:reading_christian_muslim_debate_texts": {
+"field": "0221",
+"level": 8,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "lesson level",
+"what": "The content (apologetics, polemic, reading a text for its author's aims) is introductory for a doctoral lesson.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L6-0532-006:feedback_loops_in_the_earth_system": {
+"field": "0532",
+"level": 6,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "lesson level",
+"what": "Positive and negative feedback as presented is school-level material, light for a bachelor's lesson.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L6-0511-053:how_acidity_limits_microbes": {
+"field": "0511",
+"level": 6,
+"verdict": "not flagged by a reader",
+"issues": [],
+"tool": [
+"fact 1: the words before the blank read as plural and the accepted answer 'acidophile' looks singular: read the sentence with it; remove it if the sentence is not well formed, keep it if it is (a mass noun, as in 'are called kelp')",
+"fact 2: the words before the blank read as plural and the accepted answer 'alkaliphile' looks singular: read the sentence with it; remove it if the sentence is not well formed, keep it if it is (a mass noun, as in 'are called kelp')"
+],
+"removed_by_tool": []
+},
+"cloud:L5-0311-001:how_a_foreign_policy_proposal_is": {
+"field": "0312",
+"level": 5,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'Receipt' and 'timetable' are obviously wrong. Use nearer documents such as a treaty, a press release or meeting minutes.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L5-0612-005:joins_and_views_in_relational_tables": {
+"field": "0612",
+"level": 5,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'A backup', 'a user account' and 'a comment' are implausible. Use options such as a temporary table, an index or a join.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L5-0612-003:page_styles_that_react": {
+"field": "0613",
+"level": 5,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'A comment', 'a page title' and 'a colour code' are implausible at this level. Use options such as a pseudo-element, a media query or a class selector.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L5-0421-015:how_the_law_controls_new_medicines": {
+"field": "0421",
+"level": 5,
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'Physiotherapy', 'photography' and 'pasteurisation' are obviously wrong. Use related terms such as clinical trial, marketing authorisation or quality control.",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+}
+}
+}

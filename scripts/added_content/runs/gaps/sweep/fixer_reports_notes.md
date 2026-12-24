@@ -86,3 +86,65 @@ Every lesson a fixer corrected is read again (not a subset chosen by key term, s
 - 67 lessons changed (new key terms, a few new examples and "easy" texts); the stored near-copy api_round1:L3-0212-002:introduction_to_cad was rewritten ("Drawing faster with CAD tools").
 - For the audit and later reading: api_round2:L3-0533-005:momentum_and_impulse and api_round2:L3-0533-007:momentum_and_collisions still share nearly the same activity and "easy" text (the tool does not compare those parts); cloud:L8-0311-007:finance_and_small_firm_growth has an example and an objective on "unexplained growth" that no fact backs any more; cloud:L4-1032-001:how_buyers_are_protected teaches "redress" in a field that also teaches "remedy"; "contact time" is now a key term in 0533 and in 1011 with different meanings (different fields).
 - Tool: with eight workers one submit or show call took a minute or more.
+
+## Corrections of audit 795 (F231 to F236, 23 December) and of the third reading (F240 to F281, 24 December)
+
+From the fixers' final reports, kept as the coordinator received them (not checked against sources).
+
+**Audit 795.** Key terms replaced: liquidation -> common-pool problem (cloud:L8-0311-008), antisemitism -> secondary antisemitism
+(cloud:L8-0314-023), rebounds -> change in momentum (api_round2:L3-0533-005), decibels -> confounder, projector -> latency,
+volunteer -> safeguarding. Larger rewrites from memory: cloud:L8-0213-001, L8-0213-003, L8-0421-004, L8-0111-019, L8-0111-020,
+L5-0541-006, L5-0541-013, L6-0413-006, L8-0413-012, L6-0613-010, L8-0714-016, L8-0533-010. Safety wording changed in
+cloud:L8-0512-002:gourd_family_biochemistry.
+
+**Third reading: runs ended by the safeguards.** F251 (claude-opus-5-6), unit 0511-04, nothing stored (25 lessons).
+F240 (claude-sonnet-5-6), unit 0716-01 of the 55 lessons, last lesson not stored (cloud:L8-0716-005:weapon_target_assignment).
+
+**Accepted answers the tool refused** (the word is the key term or an accepted answer of another lesson of the field, so a
+learner who types it is still shown the key term): articulation (api_round1:L2-0215-001), mita (cloud:L6-0222-033),
+retrieval practice (api_round1:L2-0031-002), floor plan, vertex, congruent, equal (0541: scale_on_maps_and_plans,
+quadratic_graphs, surface_area_and_saving_material), slope, zeros, excluded value, standard form (0541: L3-0541-003,
+L3-0541-006, cloud:L5-0541-009), highest common factor, HCF, y-intercept, coefficient, mantissa (cloud:L5-0541-014, -017, -028),
+excuse me (L1-0231-009:polite_words_to_get_help), feedback (api_round2:L3-0613-005), personal protective equipment, PPE
+(cloud:L4-0812-002), amphiprotic (cloud:L6-0531-003), vomeronasal organ (cloud:L5-0511-006), root, style, time (0232 and
+0533: word_parts_root_prefix_suffix, writing_for_audience_and_purpose, change_of_position_along_a_line), Q-Q plot
+(cloud:L6-0542-015), capacity (cloud:L8-0612-009), variation (cloud:L6-0532-004), probability (cloud:L8-0713-003).
+In cloud:L5-0541-023:solving_a_cubic_by_factorising the key term is now "null factor law" and the sentence names the
+zero-product property. "Cashpoint" was not added in two lessons (a fixer took it for a bank's trade name, from memory).
+
+**Living people and products.** Names a reader asked for were left out: a former US president (cloud:L6-0222-017, unchanged),
+the philosopher of cloud:L8-0223-002 (finding not settled), two philosophers taken out of cloud:L8-0223-008, the theorists of
+cloud:L8-0213-003, the author of the 2007 book in cloud:L8-0314-019, a scholar in explaining_change_in_post_war_britain, and
+one each in cloud:L8-0232-003, cloud:L8-0232-016 and learning_theories_medical_education. Still named, for the next round:
+a scholar who may be living in cloud:L7-0312-001:social_capital_and_the_state; a product in
+cloud:L8-0613-021:research_on_learning_to_program.
+
+**Errors the fixers reported in their own stored work (notes of the coordinator for the next round).**
+api_round2:L3-0533-003:main_features_of_the_solar_system (body, second paragraph, first sentence can be read as "most comets
+are in the asteroid belt"); cloud:L8-0413-003:system_dynamics_and_feedback (example answer says "on average");
+cloud:L8-0913-002:handover_communication_research (glossary entries "bedside handover" and "fatigue" no longer in the body).
+To watch in the full check: "keystone correction" in cloud:L4-0211-004 beside "keystone" in the field's list; "power supply" in
+cloud:L8-0713-003.
+
+**Key terms replaced after a level finding** (new facts from the fixer's memory): the reports name them lesson by lesson, among
+them fields 0111, 0211, 0221, 0222, 0223, 0232, 0311, 0312, 0314, 0412, 0414, 0511, 0512, 0531, 0532, 0533, 0541, 0542, 0612,
+0613, 0712, 0713, 0722, 0731, 0811, 0841, 0912, 1012 and 1022. Titles changed (ids unchanged) in about ten lessons, for example
+thinkers_who_rejected_ideology, noun_groups_and_verb_endings, fair_counterclaims_and_complex_stories, dry_heat_and_hot_fat,
+skills_learning_life_work, impact_investing_and_social_bonds. Two lessons were narrowed (verb endings and subplots are no
+longer covered by L1-0231-009:noun_groups_and_verb_endings and L3-0231-001:fair_counterclaims_and_complex_stories).
+
+**Facts added from memory that the fixers themselves marked for a second look.** Trial names and results in
+peripheral_artery_disease_abi, obstetric_haemorrhage and palliative_advance_care_planning; court rulings, treaty articles and
+EU definitions in the level 8 lessons of 0421 and 0722; carbon isotope figures in chemical_analysis_of_honey; the copper to
+molybdenum limit in cobalt_and_molybdenum_in_ruminants; the 2015 mission, the abstention limit and the replies named in three
+lessons of 0312; the alpha particle distance in how_the_idea_of_the_atom_changed; nigella_sativa_research (general statement
+on small trials). Invented figures in new worked examples are labelled hypothetical in most lessons; one fixer said that one
+case (resynchronisation_defibrillator_trials) is illustrative without that label.
+
+**Safety wording changed by fixers.** identity_self_image_boundaries (tell a trusted adult, do not keep or share the photo);
+nonlinear_and_parametric_vibration (watch a swing, do not stand on it); candle play for ages 3 to 5 (paper candle); a
+boiling-water activity (now a walking task); raw_and_pre_melted_ceramic_glazes (extraction and a respirator);
+food_water_and_waste_in_the_body (when to get medical help for a baby); three salon lessons (clippers off, gloves, eye
+protection).
+
+**Wrong field suggested by fixers (18):** candidates of the field step of addendum 16.

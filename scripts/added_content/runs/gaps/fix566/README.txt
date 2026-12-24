@@ -1,0 +1,1 @@
+Not a reading of its own: batch 566 of the first reading (grade file copied from ../sweep/grades), kept apart so that its findings can be corrected without running the rules of the first reading over all lessons again (D69 addendum 15).

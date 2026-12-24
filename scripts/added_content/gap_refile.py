@@ -22,6 +22,8 @@ field is not the current one. The level never changes. Lessons no reader or fixe
   python3 gap_refile.py sheets2        -> runs/gaps/refile2/sheet_A.json, sheet_B.json, key.json, fields.txt
   python3 gap_refile.py sheets2 b      -> the same in runs/gaps/refile2b/ (sheets C and D) for the lessons listed in
                                           runs/gaps/refile2b/candidates.json (addendum 12: candidates the patterns missed)
+  python3 gap_refile.py sheets2 c      -> the same in runs/gaps/refile3/ (sheets E and F) for the candidates of the third
+                                          reading, of audit 795 and of the 55 lessons (addendum 16); their present field counts
   python3 gap_refile.py apply2         -> reads the answers of every such folder,
                                           writes runs/gaps/gap_refile2.jsonl (lesson reference, from, to) and gap_refile2_report.json
 """
@@ -82,7 +84,8 @@ DIR2 = GAPS / "refile2"
 OUT2 = GAPS / "gap_refile2.jsonl"
 
 
-ROUNDS = {"": ("refile2", (("A", 7961), ("B", 7962))), "b": ("refile2b", (("C", 7963), ("D", 7964)))}
+ROUNDS = {"": ("refile2", (("A", 7961), ("B", 7962))), "b": ("refile2b", (("C", 7963), ("D", 7964))),
+          "c": ("refile3", (("E", 7965), ("F", 7966)))}       # c: candidates of the third reading and of audit 795 (D69 addendum 16)
 
 
 def second_round(cmd: str, which: str = "") -> None:
@@ -100,17 +103,19 @@ def second_round(cmd: str, which: str = "") -> None:
             done[d["ref"]] = d
     queue = json.loads((sw / "fix_queue.json").read_text(encoding="utf-8"))["items"]
     if cmd == "sheets2":
-        sys.argv.append("--no-moves2")                           # the field a candidate stands under before this step
-        rows = {r["ref"]: r for r in C.collect()}
+        if which != "c":
+            sys.argv.append("--no-moves2")                       # the field a candidate stands under before this step
+        rows = {r["ref"]: r for r in C.collect()}                # round c: the field as it is after the moves of the earlier rounds
         name, sheets = ROUNDS[which]
         d2 = GAPS / name
         d2.mkdir(parents=True, exist_ok=True)
         if (d2 / "key.json").exists():
             sys.exit("key.json exists: the sheets are made once")
-        cand = {}
+        cand, sugg = {}, {}
         if which:                                               # a list written down before the readers see it
             for c in json.loads((d2 / "candidates.json").read_text(encoding="utf-8"))["candidates"]:
-                cand[c["ref"]] = [c["named_by"]]
+                cand[c["ref"]] = c["named_by"] if isinstance(c["named_by"], list) else [c["named_by"]]
+                sugg[c["ref"]] = c.get("fixer_suggestion")
         else:
             for ref, v in find.items():
                 if any(about_field(i) for i in v["issues"]):
@@ -119,7 +124,7 @@ def second_round(cmd: str, which: str = "") -> None:
                 if d.get("wrong_field"):
                     cand.setdefault(ref, []).append("fixer")
         cand = {ref: who for ref, who in cand.items() if not (ref in queue and ref not in done)}     # a lesson whose fixer was stopped stays out
-        key = {"candidates": {ref: {"named_by": who, "fixer_suggestion": (done.get(ref) or {}).get("wrong_field"), "field_then": rows[ref]["field"]}
+        key = {"candidates": {ref: {"named_by": who, "fixer_suggestion": sugg.get(ref) if which == "c" else (done.get(ref) or {}).get("wrong_field"), "field_then": rows[ref]["field"]}
                               for ref, who in sorted(cand.items())}, "sheets": {}}
         for sheet, seed in sheets:
             refs = sorted(cand)

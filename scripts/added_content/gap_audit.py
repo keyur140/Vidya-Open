@@ -55,6 +55,9 @@ def held() -> set:
     q = json.loads((sw / "fix_queue.json").read_text(encoding="utf-8"))
     done = {d["ref"] for d in lines(sw / "fix_done.jsonl")}
     out |= {ref for ref in q["items"] if ref not in done}
+    sa = C.GAPS / "set_aside.json"                          # D69 addendum 15: a run of the second model was stopped as well
+    if sa.exists():
+        out |= {x["ref"] for x in json.loads(sa.read_text(encoding="utf-8"))["lessons"]}
     return out
 
 
