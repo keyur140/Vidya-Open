@@ -2341,3 +2341,31 @@ lesson that had been stopped earlier, by hand; those corrections are stored as t
 for their subject field were moved. Changed lessons were read again twice more (2,258 readings, 1 serious fault, all
 findings corrected). Then two readers checked each of the 19,431 extra accepted answers; 1,087 that did not fit were
 removed. No lesson is out of the app. Next is the full check and then audit 796.
+
+**Addendum 18 (2026-12-24, 18:18 London; result of audit 796: PASS).**
+Audit 796 (seed 796; design of addenda 13 and 16; lists committed in ff89663 before a reader started, grades in b343b29
+before any correction). 689 lessons were read, all of them: no batch was lost and no run was ended by the safeguards.
+| part | lessons | pass | minor | serious |
+|---|---|---|---|---|
+| A, drawn from the 17,660 offered lessons | 450 | 394 | 56 | 0 |
+| B, lessons not read in their last form | 42 | 34 | 8 | 0 |
+| C, safety pool | 142 | 126 | 16 | 0 |
+| D, the 55 lessons of addendum 15 (reader claude-sonnet-5-6) | 55 | 43 | 12 | 0 |
+| all | 689 | 597 | 92 | 0 |
+Result by the rule fixed beforehand: PASS (no serious finding in A to D). Audit 795 had failed; that result stays in the
+record (addendum 13).
+*What the numbers say and do not say.* With 0 serious findings in 450 lessons drawn at random, the share of lessons with a
+serious fault in the offered pool is below 0.67% with 95% confidence (rule of three), by the judgement of these readers.
+It is not shown to be 0. The share with a minor finding in part A is 56 of 450 = 12.4%; over 17,660 lessons that is an
+estimate of about 2,200 lessons with a small fault (wording, level, an example) that no step has corrected. The readers
+are models and judge from memory; no human expert has read the lessons, and facts are not yet checked against three
+sources (that step follows).
+*What follows.* The 92 minor findings of the audit are corrected by fixers. Whether the estimated 2,200 lessons with small
+faults get a further reading is the user's decision. Then: packs, the three-source fact check, the D69 results addendum,
+documents with every result including audit 795, and one merge after the user is told.
+
+### In plain words (addendum 18)
+The new audit passed. 689 lessons were read by readers who knew nothing about how they were made, and none had a serious
+fault. 92 had a small fault, which is about 1 lesson in 8. So serious faults are rare (under 7 in 1,000 by this test), but
+roughly 2,200 of the 17,715 lessons probably still have a small fault. The first audit (795) failed and that stays written
+down. The facts still have to be checked against three sources before learners see the lessons.
