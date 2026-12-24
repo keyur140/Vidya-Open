@@ -100,6 +100,8 @@ def main() -> None:
         if "--worker" not in sys.argv:
             sys.exit("usage: gap_alts.py claim --worker NAME   (prints a sheet, or NONE)")
         w = sys.argv[sys.argv.index("--worker") + 1]
+        lk = open(DIR / "claims.lock", "w")                     # one claim at a time
+        fcntl.flock(lk, fcntl.LOCK_EX)
         for s in sorted(order):
             c = CLAIMS / s
             if (ANS / f"{s}.json").exists() or (c.exists() and time.time() - c.stat().st_mtime < 1800):

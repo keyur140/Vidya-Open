@@ -18,6 +18,7 @@ The rubric is runs/gaps/sweep/rubric.md. Grades are kept as given; a batch that 
 """
 from __future__ import annotations
 
+import fcntl
 import hashlib
 import json
 import os
@@ -100,6 +101,8 @@ def main() -> None:
         print(json.dumps({"lessons": len(refs), "batches": len(batches)}))
     elif cmd == "claim":
         w = sys.argv[sys.argv.index("--worker") + 1] if "--worker" in sys.argv else "reader"
+        lk = open(DIR / "claims.lock", "w")                     # one claim at a time: two runs could otherwise take the same lapsed claim
+        fcntl.flock(lk, fcntl.LOCK_EX)
         for n in range(1, len(order()["batches"]) + 1):
             c = CLAIMS / f"{n:04d}"
             if gfile(n).exists() or (c.exists() and time.time() - c.stat().st_mtime < 3600):
@@ -133,7 +136,7 @@ def main() -> None:
     elif cmd == "submit":
         n, file = int(sys.argv[2]), Path(sys.argv[3])
         if gfile(n).exists():
-            sys.exit(f"FAIL\n- batch {n} already has grades; grades are not replaced")
+            sys.exit(f"FAIL\n- batch {n} already has grades in the reading '{DIR.name}'; grades are not replaced. If you read for another round, your command lacks VIDYA_SWEEP=<round> from your brief: run it again with that")
         batch = order()["batches"][n - 1]
         try:
             data = json.loads(file.read_text(encoding="utf-8"))

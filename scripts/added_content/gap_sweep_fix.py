@@ -337,6 +337,8 @@ def main() -> None:
             sys.exit("usage: gap_sweep_fix.py claim --worker NAME   (prints a unit, or NONE)")
         w = sys.argv[sys.argv.index("--worker") + 1]
         ser = lambda u: -sum(q["items"][x]["verdict"] == "serious" for x in q["units"][u])     # noqa: E731
+        lk = open(DIR / "fix_claims.lock", "w")                 # one claim at a time: two runs could otherwise take the same lapsed claim
+        fcntl.flock(lk, fcntl.LOCK_EX)
         for u in sorted(q["units"], key=lambda u: (ser(u), u)):
             c = CLAIMS / u
             if all(x in dn for x in q["units"][u]) or (c.exists() and time.time() - c.stat().st_mtime < 3600):

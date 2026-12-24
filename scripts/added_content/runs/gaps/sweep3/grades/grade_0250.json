@@ -1,0 +1,276 @@
+{
+"batch": 250,
+"reader": "R368",
+"model": "claude-opus-5-6",
+"written_utc": "2026-12-23T05:19Z",
+"lessons": [
+{
+"n": 1,
+"ref": "api_round2:L3-0421-001:indigenous_peoples_and_law",
+"sha": "5f99088ce2cd3ab8",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 2,
+"ref": "cloud:L6-0411-010:career_paths_in_accounting",
+"sha": "74b39b2fb353c001",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 3,
+"ref": "cloud:L7-0312-001:social_capital_and_the_state",
+"sha": "9a525e4033774221",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "The free rider is asked for in a blank but never introduced or linked to social capital in the body or glossary. Add a sentence, for example that trust and shared norms can reduce free riding."
+}
+]
+},
+{
+"n": 4,
+"ref": "cloud:L6-0311-023:pollution_that_fades_pollution_that_stay",
+"sha": "e0d062a7a8d3e887",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 5,
+"ref": "cloud:L5-0912-007:haematology_medicine_of_blood",
+"sha": "31d246caa2db36d0",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 6,
+"ref": "cloud:L8-0811-002:maize_nitrogen_timing_yield",
+"sha": "471fb215b7d86bf7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 7,
+"ref": "cloud:L3-0913-003:a_nurse_through_the_day",
+"sha": "f775015766e212cd",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "quiz, wrong options",
+"what": "'Food groups', 'family history' and 'side effects' are implausible names for a set of body measurements, so the answer is given away at upper-secondary level. Closer options would be 'symptoms' or 'reflexes'."
+}
+]
+},
+{
+"n": 8,
+"ref": "cloud:L6-0222-050:trans_saharan_slave_trade",
+"sha": "daf88bb5561bc259",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 9,
+"ref": "cloud:L8-0722-002:porous_anodic_alumina",
+"sha": "9a0fe2e0b02cf43a",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 10,
+"ref": "cloud:L8-0522-001:lake_victoria_cichlids_nile_perch",
+"sha": "fea2dcce2d5ffc52",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "The proper name is in lower case: 'lake victoria' should be 'Lake Victoria'."
+}
+]
+},
+{
+"n": 11,
+"ref": "cloud:L8-0613-003:model_checking_and_state_explosion",
+"sha": "58affd5cb0499e47",
+"verdict": "serious",
+"issues": [
+{
+"code": "S3",
+"where": "quiz, wrong option 2 (curse of dimensionality)",
+"what": "The explanation says the term is about sparse data in learning, 'not state counts'. That is false: Bellman coined it in dynamic programming for the exponential growth of the state space with the number of state variables, so the option is close to a correct answer. Replace it with a clearly different term, such as 'the halting problem'."
+}
+]
+},
+{
+"n": 12,
+"ref": "cloud:L7-0731-001:how_old_structures_stand_and_age",
+"sha": "71d6104c0087a473",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 13,
+"ref": "api_round1:L2-0222-003:impacts_of_technological_change",
+"sha": "68a313f52990fa2b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 14,
+"ref": "api_round1:L3-0213-003:the_changing_role_of_the_artist",
+"sha": "58d376c48636ad9b",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 15,
+"ref": "cloud:S3-0716-001:when_is_a_machine_due_for_service",
+"sha": "db31cc56fb6b2eec",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 16,
+"ref": "api_round1:L2-0542-001:frequency_tables_and_outliers",
+"sha": "f6061906d6b10aff",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 17,
+"ref": "cloud:L4-0417-001:checking_data_quality",
+"sha": "6906ec89c18a3005",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 18,
+"ref": "api_round1:L1-0533-001:energy_sources_and_waste",
+"sha": "bc91b920826cfc5e",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "fact 2",
+"what": "The learner must supply 'chemical' energy, but the body and glossary never mention chemical energy, which is a hard word for primary age. Introduce it in the body, for example 'A battery stores chemical energy'."
+}
+]
+},
+{
+"n": 19,
+"ref": "cloud:L8-0613-003:product_lines_and_aspects",
+"sha": "31240f19924a2a36",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 20,
+"ref": "cloud:L8-0912-049:bone_marrow_aspirate_trephine",
+"sha": "274b88b06b514d26",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 21,
+"ref": "cloud:L5-0913-007:ethical_principles_in_nursing",
+"sha": "ece0364096ce838c",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 22,
+"ref": "cloud:L4-0711-007:types_of_cylindrical_grinding",
+"sha": "a829717b9201ba21",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 23,
+"ref": "cloud:L6-0533-074:the_schrodinger_equation",
+"sha": "8b986d469df1e6f6",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "deeper note",
+"what": "'It holds for particles moving much more slowly than light' is loose: the general form given in the body, iħ ∂Ψ/∂t = ĤΨ, also holds in relativistic quantum theory. The limit applies to the usual Hamiltonian with kinetic energy p²/2m; say so."
+}
+]
+},
+{
+"n": 24,
+"ref": "cloud:L8-0912-015:car_t_cell_therapy_research",
+"sha": "dabed8afe10147b2",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture caption",
+"what": "'car-t cells' should be written 'CAR-T cells'."
+},
+{
+"code": "M",
+"where": "common mistake, fix",
+"what": "'They are the patient's own living T cells' is too absolute at doctoral level: donor-derived (allogeneic) CAR-T cells are also studied. Say 'usually the patient's own'."
+}
+]
+},
+{
+"n": 25,
+"ref": "cloud:L6-0541-011:limits_by_algebra",
+"sha": "5bb01d70bb19d0f7",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 26,
+"ref": "api_round1:L2-0311-008:levels_and_functions_of_management",
+"sha": "e0323511564016c9",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 27,
+"ref": "cloud:L8-0714-005:ofdma_resource_scheduling",
+"sha": "609af7e1abd06bd4",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 28,
+"ref": "api_round1:L2-0031-005:planning_your_weekly_hours",
+"sha": "21bcf240efe6f0a5",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 29,
+"ref": "cloud:L8-0313-007:dynamic_assessment_of_learning",
+"sha": "353cc5384d734a42",
+"verdict": "pass",
+"issues": []
+},
+{
+"n": 30,
+"ref": "cloud:L6-0533-006:what_holds_crystals_together",
+"sha": "00fd0ba162426618",
+"verdict": "minor",
+"issues": [
+{
+"code": "M",
+"where": "picture labels",
+"what": "'Shared: gem' is unclear; it should name the bond and a real covalent crystal, such as 'Covalent: diamond'."
+},
+{
+"code": "M",
+"where": "fact 1, accepted alternative 'metallic bond'",
+"what": "'... is called metallic bond' lacks an article; the other two alternatives read correctly."
+}
+]
+}
+]
+}
