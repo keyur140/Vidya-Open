@@ -2369,3 +2369,29 @@ The new audit passed. 689 lessons were read by readers who knew nothing about ho
 fault. 92 had a small fault, which is about 1 lesson in 8. So serious faults are rare (under 7 in 1,000 by this test), but
 roughly 2,200 of the 17,715 lessons probably still have a small fault. The first audit (795) failed and that stays written
 down. The facts still have to be checked against three sources before learners see the lessons.
+
+**Addendum 19 (2026-12-24, 18:45 London; design of the three-source fact check of the gap lessons, fixed before any result).**
+The user closed the question of addendum 18 on 24 Dec at 18:28 and 18:33: no fourth reading; the audit rule (0 serious)
+is met, the small faults are reported as a limit, and the fact check follows.
+*Design.* `scripts/added_content/verify_gaps.py` runs the frozen verifier (`vidya/verify3.py`, unchanged) with the
+registered settings (VIDYA_MATCH=meaning, VIDYA_G4=1, publishers = `verify3.DEFAULT_ENABLED`) and the run loop of
+`verify_added.py` over all 35,430 facts of the 17,715 gap lessons, as `gap_collect.py` wrote them at 18:25 UTC on 24 Dec
+(SHA-256 of the list starts cbb5b1e5bfb9cf43; the full value goes into the manifest). Source snapshots are those rebuilt
+on 18 Dec 2026 (`runs/sources3/rebuild_20261218.md`); no new source is read. A lesson is offered to learners only when
+three publisher families verify all its facts (plan rule 6d-5, D45); every other lesson stays held. Planted false facts:
+the generators of `verify_added.py`, seed MASTER_SEED + 796, a seeded sample of 600; they measure false acceptance and are
+reported apart. No fact is reworded and no setting is changed after results are seen; a lesson changed later is checked
+again in full.
+*What is expected, stated beforehand.* On the 613 added lessons (D65) the same check verified 3 of 1,226 facts and no
+lesson in full. The gap lessons were written the same way, so a low share of verified lessons is expected. Whatever the
+numbers are, they are reported.
+*Order and time.* One process, resumable; at the rate of the D65 run (about 2 seconds a fact) about 21 hours. It starts
+when the small-model study (D68) has finished its last answers, because other load on the 4 cores slows that study's
+model and causes 600-second cases (D68 addendum 3). This run is not part of the registered confirmatory analysis.
+
+### In plain words (addendum 19)
+Next, every one of the 35,430 facts in the new lessons is checked by the same fixed program against the saved copies of
+trusted sources. A lesson is shown to learners only if three independent publishers confirm all its facts. The rules for
+this run are written down now, before any result. When the same check ran on 613 lessons last week, it confirmed almost
+nothing, so few lessons may pass; the real numbers will be reported either way. The run takes about a day and starts
+after the small-model study finishes tonight.
