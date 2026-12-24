@@ -1,0 +1,61 @@
+{
+"made_utc": "2026-12-24T18:08Z",
+"units": {
+"0512-01": [
+"cloud:L8-0512-006:biotin_proximity_labelling",
+"cloud:L8-0512-028:canonical_and_non_canonical_nf_kb"
+],
+"0541-01": [
+"api_round1:L1-0541-005:twelve_and_24_hour_clocks"
+]
+},
+"items": {
+"api_round1:L1-0541-005:twelve_and_24_hour_clocks": {
+"field": "0541",
+"level": 1,
+"verdict": "marked in the check of accepted answers",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, main answer",
+"what": "The sentence with its main answer 'a.m.' was marked in the check of accepted answers: X: doubled full stop: 'a.m..' / Y: doubled full stop: 'a.m..'",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0512-028:canonical_and_non_canonical_nf_kb": {
+"field": "0512",
+"level": 8,
+"verdict": "marked in the check of accepted answers",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, main answer",
+"what": "The sentence with its main answer 'IκBα' was marked in the check of accepted answers: X: verb form: 'phosphorylation and degradation ... frees' should be 'free'",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": []
+},
+"cloud:L8-0512-006:biotin_proximity_labelling": {
+"field": "0512",
+"level": 8,
+"verdict": "marked in the check of accepted answers",
+"issues": [
+{
+"code": "S4",
+"where": "fact 1, main answer",
+"what": "The sentence with its main answer 'carboxylases' was marked in the check of accepted answers: X: wrong number: 'carboxylases enzymes' / Y: wrong number: 'carboxylases enzymes', needs 'carboxylase enzymes'",
+"n": 0
+}
+],
+"tool": [],
+"removed_by_tool": [
+"fact 1: carboxylase"
+]
+}
+}
+}
