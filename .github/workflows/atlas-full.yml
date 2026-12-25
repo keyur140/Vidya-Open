@@ -9,7 +9,7 @@ on:
         description: "checks: robots.txt, then one request to each address that passed"
         required: true
         type: choice
-        options: [checks, wikimedia, sites, otl, discover, readers, readers2]
+        options: [checks, wikimedia, sites, otl, discover, readers, readers2, wmdiag]
 permissions:
   contents: write
 concurrency:

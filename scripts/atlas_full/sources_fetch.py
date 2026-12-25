@@ -524,12 +524,34 @@ def readers2(out: Path) -> int:
     return 0
 
 
+
+def wmdiag(out: Path) -> int:
+    """Why the Wikimedia reader found no books (D75 addendum 5): the form of the four tables of one small edition, with
+    every letter replaced by 'a' and every digit by '0', so that no text of the pages is kept."""
+    log, res = [], {}
+    for t in ("page", "categorylinks", "linktarget", "langlinks"):
+        raw = _get_slow(D.format(db="afwikibooks", t=t), log)
+        if not raw:
+            continue
+        text = gzip.decompress(raw).decode("utf-8", "replace")
+        lines = text.split("\n")
+        ins = [l for l in lines if l.startswith("INSERT")]
+        cols, rows = sql_rows(raw)
+        mask = lambda x: re.sub(r"[0-9]", "0", re.sub(r"[^\W\d_]", "a", x))
+        res[t] = {"lines": len(lines), "insert_lines": len(ins), "columns": cols, "rows_read": len(rows),
+                  "create_table": mask(text[text.find("CREATE TABLE"):text.find("CREATE TABLE") + 900]) if "CREATE TABLE" in text else None,
+                  "line_starts": sorted({mask(l[:30]) for l in lines if l.strip()})[:40],
+                  "first_insert_form": mask(ins[0][:400]) if ins else None}
+    F.write(out / "wmdiag.json", res)
+    return 0
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl", "discover", "readers", "readers2"])
+    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl", "discover", "readers", "readers2", "wmdiag"])
     ap.add_argument("--out", type=Path, required=True)
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     if a.stage == "index":
         sys.exit(index(a.out, a.out / "robots.json"))
-    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl, "discover": discover, "readers": readers, "readers2": readers2}[a.stage](a.out))
+    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl, "discover": discover, "readers": readers, "readers2": readers2, "wmdiag": wmdiag}[a.stage](a.out))
