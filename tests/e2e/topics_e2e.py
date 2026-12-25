@@ -27,6 +27,9 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from vidya.apply_verification import lesson_fingerprint  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 APP, RUN = ROOT / "app", ROOT / "runs" / "topics_e2e"
 
@@ -168,6 +171,8 @@ def main(chrome="/usr/bin/google-chrome"):
             const ok = !!S.packs[a] && S._test.vis(S.packs[a]).some((s) => s.id === b); S.prefs.reviewer = was; return ok; }"""
         r["review__approved_topic_lesson_is_visible_to_learners"] = pg.evaluate(as_learner, [hid, sid])
         approvals = pg.evaluate("() => JSON.stringify(Object.values(window.VidyaStore.data.reviews))")
+        sent, src = json.loads(approvals)[0], next(s for s in json.loads((ROOT / "packs" / f"{hid}.json").read_text(encoding="utf-8"))["skills"] if s["id"] == sid)
+        r["review__exported_fingerprint_is_the_one_the_build_checks"] = sent["lesson_sha256"] == lesson_fingerprint(src) and sent["pack"] == hid and sent["lesson"] == sid and sent["kind"] == "facts"
         pg.click("#btn-settings"); pg.uncheck("[data-k='reviewer']")
         pg.reload(); pg.wait_for_selector("#switch, #add"); pg.wait_for_timeout(500)
         if pg.locator("#add").count() and not pg.locator("#switch").count():
