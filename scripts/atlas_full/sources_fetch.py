@@ -297,12 +297,92 @@ def otl(out: Path) -> int:
     return 0
 
 
+
+_ROBOTS: dict = {}
+
+
+def _allowed(url: str) -> bool:
+    import urllib.robotparser
+    host = re.match(r"https?://[^/]+", url).group(0)
+    if host not in _ROBOTS:
+        v = F.robots_verdict(host + "/robots.txt", url, UA)
+        rp = None
+        if v.get("status") == 200:
+            st, body, _ = F.get(host + "/robots.txt", UA)
+            rp = urllib.robotparser.RobotFileParser()
+            rp.parse(body.decode("utf-8", "replace").splitlines())
+        _ROBOTS[host] = (v, rp)
+        time.sleep(PAUSE)
+    v, rp = _ROBOTS[host]
+    if v["ai_crawlers_refused_by_name"]:
+        return False
+    return True if rp is None and v.get("allowed_for_our_agent") else bool(rp and rp.can_fetch(F.AGENT, url))
+
+
+def _tokens(t: str) -> dict:
+    C = __import__("collections").Counter
+    return {"json_keys": [k for k, _ in C(re.findall(r'"([A-Za-z_][A-Za-z0-9_]{1,30})"\s*:', t)).most_common(50)],
+            "js_keys": [k for k, _ in C(re.findall(r"\b([A-Za-z_][A-Za-z0-9_]{1,30})\s*:", t)).most_common(30)],
+            "addresses": sorted(set(re.findall(r"https?://[A-Za-z0-9.-]+[A-Za-z0-9_./?=&-]*", t)))[:80],
+            "api_paths": sorted(set(re.findall(r"[\"'`](/[A-Za-z0-9_./-]*(?:api|parse|graphql|search|books|catalog|language)[A-Za-z0-9_./-]*)", t)))[:80]}
+
+
+def discover(out: Path) -> int:
+    """How each source that needs its own reader gives its data: keys, addresses and API paths found in its answers
+    and in its own scripts (only these words are kept, never the files)."""
+    log, res = [], {}
+    asks = {
+        "storyweaver": ["https://storyweaver.org.in/api/v1/languages", "https://storyweaver.org.in/api/v1/books/filters?languages=true"],
+        "phet": ["https://phet.colorado.edu/services/metadata/1.3/simulations?format=json"],
+        "african_storybook": ["https://www.africanstorybook.org/booklist.php"],
+        "bloom_library": ["https://bloomlibrary.org/static/index-sbwrm9D5.js"],
+        "libretexts": ["https://commons.libretexts.org/assets/index-D3rGApsi.js", "https://commons.libretexts.org/env.js?v=2.162.2"],
+        "global_digital_library": ["https://digitallibrary.io/_next/static/immutable/chunks/" + c for c in (
+            "00z4pmesk2f4f.js", "01n8_z9y9qaj9.js", "0c0hxoamwjsbw.js", "0h0x62hq9dqhe.js", "0k46l0-jsw7tw.js", "196ie6subltr7.js",
+            "19fmdmpn891rk.js", "2-qk6wn3pw9-g.js", "378n7f_8ly-6m.js", "3pm23-e5mmnk_.js")],
+    }
+    for sid, urls in asks.items():
+        res[sid] = []
+        for u in urls:
+            if not _allowed(u):
+                res[sid].append({"address": u, "read": False, "why": "robots.txt (rule D33)"})
+                continue
+            b = _get_slow(u, log)
+            if b is None:
+                res[sid].append({"address": u, "read": True, "status": log[-1].get("status")})
+                continue
+            t = b.decode("utf-8", "replace")
+            rec = {"address": u, "read": True, "bytes": len(b), **_tokens(t)}
+            if sid == "phet":
+                j = json.loads(b)
+                rec["top_keys"] = sorted(j.keys())
+                sim = j["projects"][0]["simulations"][0]
+                ls = sim.get("localizedSimulations")
+                rec["localized_type"] = type(ls).__name__
+                rec["localized_sample"] = (sorted(ls[0].keys()) if isinstance(ls, list) and ls else (list(ls.keys())[:5] if isinstance(ls, dict) else None))
+                rec["subjects_sample"] = sim.get("subjects")
+                rec["common_keys"] = sorted(j.get("common", {}).keys())
+            if sid == "storyweaver":
+                try:
+                    j = json.loads(b)
+                    d = j.get("data", j)
+                    rec["shape"] = {k: (type(v).__name__, len(v) if isinstance(v, (list, dict)) else None) for k, v in (d.items() if isinstance(d, dict) else [])}
+                    if isinstance(d, list):
+                        rec["n"], rec["sample_keys"] = len(d), sorted(d[0].keys()) if d and isinstance(d[0], dict) else None
+                except Exception as ex:
+                    rec["json"] = str(ex)[:100]
+            res[sid].append(rec)
+    F.write(out / "discover.json", res)
+    F.write(out / "discover_log.json", log)
+    return 0
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl"])
+    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl", "discover"])
     ap.add_argument("--out", type=Path, required=True)
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     if a.stage == "index":
         sys.exit(index(a.out, a.out / "robots.json"))
-    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl}[a.stage](a.out))
+    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl, "discover": discover}[a.stage](a.out))
