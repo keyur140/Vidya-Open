@@ -137,6 +137,34 @@ def search_card() -> str:
     E = json.loads((ROOT / "runs" / "search" / "dev_eval.json").read_text(encoding="utf-8")) if (ROOT / "runs" / "search" / "dev_eval.json").exists() else {}
     a = (E.get("right_lesson_in_top_3") or {}).get("all", {})
     ec = E.get("england_course_group") or {}
+
+    def _res(name):                       # a result file of the registered check on new searches (D72 addenda 1 and 2), if it exists
+        f = ROOT / "runs" / "search" / name
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    new, dev0, new_now = _res("confirmatory_eval.json"), _res("dev_eval_frozen_build.json"), _res("confirmatory_eval_this_build.json")
+    ci = lambda v: f"{round(100 * v['finder_ci95'][0])}% to {round(100 * v['finder_ci95'][1])}%"   # noqa: E731
+    rows = ""
+    if dev0:
+        d = dev0["right_lesson_in_top_3"]["all"]
+        rows += (f"| The same development set on the registered build ({dev0['lessons']} lessons) | finder {d['finder']}/{d['n']}; without this word list "
+                 f"{d['no_word_list']}/{d['n']}; old exact-word search {d['old']}/{d['n']} |\n")
+    if new:
+        r = new["right_lesson_in_top_3"]; n = r["all"]
+        rows += ("| Registered check on new searches (plan section 6d-3; decisions D72 addenda 1 and 2) | 80 searches written after the freeze by a separate AI "
+                 "writer that had not seen the finder, for lessons drawn by seed (`data/search/confirmatory_queries.json`); the finder was not changed |\n")
+        rows += (f"| New searches, right lesson in the top 3, registered build ({new['lessons']} lessons) | finder {n['finder']}/{n['n']} (exact 95% interval {ci(n)}); "
+                 f"without this word list {n['no_word_list']}/{n['n']}; old exact-word search {n['old']}/{n['n']}. Spelling slips {r['typo']['finder']}/{r['typo']['n']}, "
+                 f"everyday words {r['everyday']['finder']}/{r['everyday']['n']}, questions {r['question']['finder']}/{r['question']['n']}, "
+                 f"partial words {r['prefix']['finder']}/{r['prefix']['n']} |\n")
+    if new_now:
+        n = new_now["right_lesson_in_top_3"]["all"]
+        rows += (f"| New searches on this build ({new_now['lessons']:,} lessons; not the registered measure) | finder {n['finder']}/{n['n']} (exact 95% interval {ci(n)}) |\n")
+    limits = ("The development set was used while building the finder, so it flatters it. A fresh set of 80 searches is written after the "
+              "preregistration freeze and scored without changing the finder. English only so far")
+    if new and dev0:
+        limits = (f"The development set was used while building the finder, and its figure did not hold on new searches: "
+                  f"{dev0['right_lesson_in_top_3']['all']['finder']}/80 became {new['right_lesson_in_top_3']['all']['finder']}/80 on the registered build. "
+                  "The new searches were written by an AI, not collected from learners. English only so far")
     return f"""# Data card: the lesson finder's everyday-word list, `app/data/search_words.json` (decisions D27, D38)
 
 {HEAD}
@@ -152,10 +180,10 @@ lessons. It is checked by code: a phrase is kept only if its target word is in a
 | Language | {S.get('language', 'eng')} |
 | How it was made | Drafted with AI help, then code-checked against the lesson packs (`vidya/search_words.py`); any phrase whose target is not in a lesson is dropped |
 | Development test set | {a.get('n', '?')} searches written before the finder was built (`data/search/dev_queries.json`) |
-| Right lesson in the top 3 | finder {a.get('finder', '?')}/{a.get('n', '?')}; without this word list {a.get('no_word_list', '?')}/{a.get('n', '?')}; old exact-word search {a.get('old', '?')}/{a.get('n', '?')} |
-| England-curriculum course lessons searchable before download | {ec.get('course_lessons_searchable', 0):,}, shown in a second group (D38) |
+| Development set, right lesson in the top 3, this build ({E.get('lessons', '?')} lessons) | finder {a.get('finder', '?')}/{a.get('n', '?')}; without this word list {a.get('no_word_list', '?')}/{a.get('n', '?')}; old exact-word search {a.get('old', '?')}/{a.get('n', '?')} |
+{rows}| England-curriculum course lessons searchable before download | {ec.get('course_lessons_searchable', 0):,}, shown in a second group (D38) |
 | Finding a named course lesson | of {ec.get('sampled_course_lessons', 0)} sampled: first hit for {ec.get('found_from_own_words_with_one_typo_first', 0)}, in the top 8 for {ec.get('found_from_own_words_with_one_typo_in_8', 0)} when typing the lesson's own words with one letter-swap |
-| Known limits | The development set was used while building the finder, so it flatters it. A fresh set of 80 searches is written after the preregistration freeze and scored without changing the finder. English only so far |
+| Known limits | {limits} |
 """
 
 

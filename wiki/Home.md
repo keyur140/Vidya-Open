@@ -28,7 +28,7 @@ Vidya Open is a learning app. You open it once with internet, and after that it 
 | Lesson sentences passing all checks, per language | 6,379 of 6,379 | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Interface texts translated, per language | 1,575 to 1,580 of 1,580 (the rest are the same as in English) | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Blind translation audits | 136 run, 60 failed, every one listed | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
-| Automated tests | 135 passed, and 7 browser tests at every push | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
+| Automated tests | 143 passed, and 7 browser tests at every push | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
 | Files with a SHA-256 fingerprint | all of them | [SHA256SUMS.txt](https://github.com/keyur140/Vidya-Open/blob/main/SHA256SUMS.txt) |
 
 ![Every blind translation audit per language: 136 run, 60 failed, all on record](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f11_audits_by_language.png)

@@ -3187,3 +3187,109 @@ registered program once, exactly as registered, and say openly that this is an e
 from Wikimedia's official data files, if their robots.txt lets a program read them, to compare the two. Before
 anything is downloaded the run reads the robots.txt of the sites and stops if Kiwix or Project Gutenberg refuses. How
 the numbers will be analysed is fixed in code now, before any number exists.
+
+### D72 addendum 2 (2026-12-25, 14:50 London): the lesson finder on the 80 new searches: the result
+
+**What was done, in this order, each step public before the next.** The design (addendum 1) was pushed at 14:30 London
+(commit 15e0ef8). The lessons were drawn at 14:30 with seed 7967: 104 tasks on 85 different lessons (commit 7133362).
+A separate AI writer (Claude Fable 5.2, started with an empty context and given the stored instructions word for word)
+then wrote one search for each task; it finished at 14:46 after three tool calls: two readings, of the lesson
+descriptions and of the tasks, and one writing of its file. Its file is kept byte for byte
+(`data/search/confirmatory_writer_output.json`, SHA-256 `03bea7e7…e531`). The fixed rules kept 80 searches: 20
+spelling slips, 38 everyday wordings, 10 questions and 12 partial words, for 69 different lessons. 24 were left out:
+22 spares, and 2 that were word for word a development search ("cuts and burns" for first aid, "where does rain come
+from" for the water cycle). The writer gave a search for every task, no kind was short, and no further lessons were
+drawn. Nothing was reworded. The set was pushed at 14:48 (commit d038341), and only then was the finder run on it.
+
+**Result on the registered build** (167 lessons; the finder and its word list unchanged; right lesson among the first
+3; `runs/search/confirmatory_eval.json`):
+
+| | Old search | Finder without the word list | Finder |
+|---|---|---|---|
+| **All 80** | 13 (16%) | 60 (75%) | **65 (81%)** |
+| Spelling slips (20) | 1 | 20 | 20 |
+| Everyday words (38) | 2 | 23 | 26 |
+| Questions (10) | 0 | 7 | 9 |
+| Partial words (12) | 10 | 10 | 10 |
+
+The exact 95% interval for the finder is 71% to 89%. On the development searches the same program gives 78 of 80 on
+the registered build (old search 29, without the word list 67), the figures of D27, so the scoring program counts as
+the frozen one does (`runs/search/dev_eval_frozen_build.json`).
+
+**The 15 searches for which the drawn lesson was not among the first 3** (what was typed; the lesson of the draw; what
+the finder showed):
+
+- everyday words: "ones and zeros"; drawn lesson `binary`; shown: `sub_100`, `place_value`, `add_100`
+- everyday words: "counting with my baby"; drawn lesson `first_numbers`; shown: `child_development`, `count_20`, `count_10`
+- everyday words: "updating odds with new evidence"; drawn lesson `bayes`; shown: `paragraphs`, `traditional_medicine_history`, `integration`
+- everyday words: "adding numbers that keep halving"; drawn lesson `series`; shown: `first_numbers`, `count_20`, `add_10`
+- everyday words: "making learning stick for students"; drawn lesson `how_people_learn`; shown: `memory_learning`, `stock_control`, `budget`
+- everyday words: "body fighting off illness"; drawn lesson `microbes`; shown: `movement_exercise`, `nutrition`, `paragraphs`
+- everyday words: "finding the missing power"; drawn lesson `logs`; shown: `indices`, `powers`, `pythagoras`
+- everyday words: "getting x on its own"; drawn lesson `linear_eq`; shown: `taylor`, `expectation`, `plants`
+- everyday words: "a squared plus b squared"; drawn lesson `pythagoras`; shown: `add_10`, `powers`, `add_100`
+- everyday words: "tiny building blocks of everything"; drawn lesson `atoms`; shown: `alphabet`, `famous_buildings`, `construction_safety`
+- everyday words: "keeping a class under control"; drawn lesson `classroom_management`; shown: `stock_control`, `integration`, `interest`
+- everyday words: "average winnings per game"; drawn lesson `expectation`; shown: `averages`, `percent`, `moving_playing`
+- question: "how do you divide fractions"; drawn lesson `frac_ops`; shown: `long_div`, `division_facts`, `equiv_fractions`
+- partial word: "fract"; drawn lesson `fractions_intro`; shown: `news_facts`, `division_facts`, `equiv_fractions`
+- partial word: "takeaw"; drawn lesson `sub_10`; shown: nothing
+
+12 of the 15 are everyday wordings. 14 of the 15 are also missed without the word list; 6 searches are found only with
+the word list, and 1 is found without it and missed with it. As fixed in addendum 1, a search that the finder answered
+with another fitting lesson counts as a miss, and nobody judged afterwards whether a shown lesson fits.
+
+**Apart, not the registered measure: the same 80 searches on today's build** (780 English lessons in the starter and
+added packs; `runs/search/confirmatory_eval_this_build.json`). Finder 54 of 80 (68%; exact 95% interval 56% to 78%),
+without the word list 50, old search 12. By kind: spelling slips 17 of 20, everyday words 22 of 38, questions 9 of 10,
+partial words 6 of 12. 11 searches that are found among 167 lessons are not found among 780, and none the other way
+round.
+
+**What this says.** The development figure did not hold on new searches: 78 of 80 on the searches that the finder's
+author had written, 65 of 80 on searches from a writer that had not seen the finder, for lessons drawn by lot. All 20
+spelling slips were found. The finder was not changed for this check and is not changed after it; the misses above are
+the list for later work, and a finder changed later needs a new set of searches before a new figure is given.
+
+**Limits, as known before, and what the run added.** The searches were written by an AI, not collected from learners,
+and for lessons drawn by lot, not for the lessons that learners look for most. The writer saw each lesson's summary
+and aims. English only. Two of the writer's 104 searches were word for word development searches; the rules left them
+out. While the writer worked, the workspace was restarted once; the writer finished and its file holds all 104 rows.
+Deviations from addendum 1: none.
+
+#### In plain words (D72 addendum 2)
+The app's search box was tested on 80 new searches that a separate AI wrote without ever seeing how the search works,
+for lessons picked by lottery. The search showed the right lesson among its first three results for 65 of the 80
+(81%). In November, on test searches written by the same person who built the search, it was 78 of 80 (98%). All 20
+misspelled searches were found. Most of the 15 misses were everyday wordings, for example "ones and zeros" for the
+lesson on binary numbers. The search was not changed, before or after.
+
+### D72 addendum 3 (2026-12-25, 14:56 London): Study 4b: one interruption, and a second brake for the request rate (no result was looked at)
+
+**The interruption.** At 14:35:38 London the workspace in which the cross-check runs was restarted by its host while
+another task was waiting for an answer. The four processes ended with it. 2,200 key point texts were stored by then,
+every line whole. The run was started again at 14:47:06 with the same command; as designed, each process goes on with
+the texts it has not stored, and the first new line was stored at 14:48:13. A text that was being checked at the
+moment of the restart was not stored and is checked from the start. The live answers that such a text had already
+received stay in the cache and are used; the test for searches without a stored answer (D72, as in D69 addendum 21)
+runs at the end as planned.
+
+**The rate after the restart.** One live publisher, MedlinePlus, allows 85 searches a minute, and a key point sends at
+most one. The governor of D72 puts all four processes on one processor core when 66 key points were stored in the last
+60 seconds. Before the restart that kept the highest count in any 60 seconds at 77. The machine after the restart is
+faster: with all four processes on one core the count reached 84 in the 60 seconds before 14:54:53 (83 in the clock
+minute 14:54), 1 under the limit, and the governor has no further step. The limit was not passed; whether every search
+of those minutes was answered is shown by the planned test at the end.
+
+**The second brake** (`scripts/confirmatory/study4b_governor2.py`, started at 14:54:58, as soon as the count was
+seen). It counts in the same way. From 70 key points in the last 60 seconds on it starts one more process that does
+idle work on that one core, at most four, so that the checking processes get a smaller share of the core; at 60 or
+fewer it ends one; after each change it waits 30 seconds. Nothing is stopped and no web request is cut. In its first
+30 seconds the count fell from 80 to 59, and in the first minutes after its start the highest count in any 60 seconds
+was 73. The verifier, its settings, the texts and their order within each process are unchanged; the brake reads only
+the time stamps of the stored lines. The highest counts are reported with the results, as planned.
+
+#### In plain words (D72 addendum 3)
+The long check of England's lessons was interrupted once for eleven minutes when the workspace restarted. It went on
+where it had stopped and nothing stored was lost. The new machine is faster, and the check came close to the number of
+searches per minute that one publisher allows: 84 in one minute, where 85 are allowed. A second brake now slows the
+check when it gets near that number. The brake changes how fast the check runs, not what it checks.

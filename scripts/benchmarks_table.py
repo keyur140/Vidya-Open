@@ -218,6 +218,33 @@ def main():
             ns = sum(1 for r in M if d['secondary']['H5:' + r['model']]['reject_h0'])
             w(f"\nH5 is supported for {ns} of {len(M)} models and not supported for {len(M) - ns}. One machine, one run for each model; "
               'nothing here says how other small models or other hardware behave.\n')
+    # the registered check of the lesson finder on new searches (plan 6d-3; D72 addenda 1 and 2), from its result files
+    if os.path.exists('runs/search/confirmatory_eval.json'):
+        FA = J('runs/search/confirmatory_eval.json'); fa = FA['right_lesson_in_top_3']
+        pct = lambda v: f"{round(100 * v[0])}% to {round(100 * v[1])}%"
+        w('## Registered check of the lesson finder on new searches (25 December 2026, run once)\n')
+        w('Plan section 6d-3: 80 searches written after the freeze, the finder not changed before scoring. The lessons were drawn by seed, '
+          'a separate AI writer that had not seen the finder wrote the searches, fixed rules decided which were kept, and the set was '
+          'committed before the finder was run on it (DECISIONS.md D72 addenda 1 and 2). Measure: the lesson that the search was written '
+          f"for is among the first 3 results, on the {FA['lessons']} lessons of the registered build. Files: `data/search/confirmatory_queries.json`, "
+          '`runs/search/confirmatory_eval.json`.\n')
+        w('| Searches | Old search | Finder without its word list | Finder |')
+        w('|---|---|---|---|')
+        for k, nm in (('all', 'All'), ('typo', 'Spelling slips'), ('everyday', 'Everyday words'), ('question', 'Questions'), ('prefix', 'Partial words')):
+            v = fa[k]
+            fin = f"{v['finder']} of {v['n']}" + (f" (exact 95% interval {pct(v['finder_ci95'])})" if k == 'all' else '')
+            w(f"| {'**' + nm + '**' if k == 'all' else nm} ({v['n']}) | {v['old']} | {v['no_word_list']} | {'**' + fin + '**' if k == 'all' else fin} |")
+        tail = []
+        if os.path.exists('runs/search/dev_eval_frozen_build.json'):
+            dv = J('runs/search/dev_eval_frozen_build.json')['right_lesson_in_top_3']['all']
+            tail.append(f"The development searches, which the finder's author wrote in November, give {dv['finder']} of {dv['n']} on the same build "
+                        f"(old search {dv['old']}, without the word list {dv['no_word_list']}).")
+        if os.path.exists('runs/search/confirmatory_eval_this_build.json'):
+            FT = J('runs/search/confirmatory_eval_this_build.json'); ft = FT['right_lesson_in_top_3']['all']
+            tail.append(f"Not the registered measure: the same new searches on the {FT['lessons']:,} English lessons of the starter and added packs of this build "
+                        f"give {ft['finder']} of {ft['n']} (exact 95% interval {pct(ft['finder_ci95'])}).")
+        tail.append(f"Every miss is listed in the result file ({len(FA['finder_misses'])} on the registered build). The searches were written by an AI, not collected from learners.")
+        w('\n' + ' '.join(tail) + '\n')
     # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
     if os.path.exists('runs/verify3_added/summary.json'):
         S = J('runs/verify3_added/summary.json')
@@ -418,8 +445,9 @@ def main():
             row('Files saved at install, kept for use without internet (D71)', '<br>'.join(parts), '', 'runs/perf/install_list.json')
     except (OSError, KeyError): pass
     try:
-        s = J('runs/search/dev_eval.json')['right_lesson_in_top_3']['all']
-        row('Search: right lesson in the top 3 (80 test queries)', f"{s['finder']} of {s['n']} (old search {s['old']})", '', 'runs/search/dev_eval.json')
+        sd = J('runs/search/dev_eval.json'); s = sd['right_lesson_in_top_3']['all']
+        row(f"Search, development set: right lesson in the top 3 (80 searches written by the finder's author; this build, {sd['lessons']:,} lessons)",
+            f"{s['finder']} of {s['n']} (old search {s['old']}). New searches: see the registered check above", '', 'runs/search/dev_eval.json')
     except (OSError, KeyError): pass
     w('\n![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png)\n')
     w('\nCharts are drawn from the same result files by `python3 scripts/benchmark_charts.py`.\n')

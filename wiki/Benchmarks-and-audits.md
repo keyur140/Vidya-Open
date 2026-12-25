@@ -18,7 +18,8 @@ Every test that was run is listed, also the ones that failed. The table file is 
 | Speed on a simulated low-cost phone | first screen 4,991 ms, lesson 151 ms, first visit 259,250 bytes (25 December 2026; release 0.1.0 as stored: 5,050 ms, 183 ms, 274,722 bytes) | [runs/perf/current.json](https://github.com/keyur140/Vidya-Open/blob/main/runs/perf/current.json) |
 | Files saved at install | 54 files, 574,811 bytes compressed (release 0.1.0: 54 files, 560,104 bytes; from 18 to 25 December 2026 the live app saved 65 files, 1,500,849 bytes, a fault corrected by decision D71) | [runs/perf/install_list.json](https://github.com/keyur140/Vidya-Open/blob/main/runs/perf/install_list.json) |
 | Maths answers | 2,486 of 2,486 agree between two separate solvers | [reports/RESULTS.md](https://github.com/keyur140/Vidya-Open/blob/main/reports/RESULTS.md) |
-| Automated tests | 135 passed, and 7 browser tests at every push | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
+| Lesson finder, registered check on 80 new searches (25 December 2026) | right lesson in the top 3 for 65 of 80 (exact 95% interval 71% to 89%); on the searches used while building the finder it was 78 of 80 | [confirmatory_eval.json](https://github.com/keyur140/Vidya-Open/blob/main/runs/search/confirmatory_eval.json) |
+| Automated tests | 143 passed, and 7 browser tests at every push | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
 
 ![Blind audits per language](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f11_audits_by_language.png)
 

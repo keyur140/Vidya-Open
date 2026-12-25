@@ -241,6 +241,20 @@ Four small open models on Ollama, temperature 0, one fixed seed, every prompt as
 
 H5 is supported for 2 of 4 models and not supported for 2. One machine, one run for each model; nothing here says how other small models or other hardware behave.
 
+## Registered check of the lesson finder on new searches (25 December 2026, run once)
+
+Plan section 6d-3: 80 searches written after the freeze, the finder not changed before scoring. The lessons were drawn by seed, a separate AI writer that had not seen the finder wrote the searches, fixed rules decided which were kept, and the set was committed before the finder was run on it (DECISIONS.md D72 addenda 1 and 2). Measure: the lesson that the search was written for is among the first 3 results, on the 167 lessons of the registered build. Files: `data/search/confirmatory_queries.json`, `runs/search/confirmatory_eval.json`.
+
+| Searches | Old search | Finder without its word list | Finder |
+|---|---|---|---|
+| **All** (80) | 13 | 60 | **65 of 80 (exact 95% interval 71% to 89%)** |
+| Spelling slips (20) | 1 | 20 | 20 of 20 |
+| Everyday words (38) | 2 | 23 | 26 of 38 |
+| Questions (10) | 0 | 7 | 9 of 10 |
+| Partial words (12) | 10 | 10 | 10 of 12 |
+
+The development searches, which the finder's author wrote in November, give 78 of 80 on the same build (old search 29, without the word list 67). Not the registered measure: the same new searches on the 780 English lessons of the starter and added packs of this build give 54 of 80 (exact 95% interval 56% to 78%). Every miss is listed in the result file (15 on the registered build). The searches were written by an AI, not collected from learners.
+
 ## 3-source fact check of the added English lessons (after registration)
 
 The frozen verifier (`vidya/verify3.py`, unchanged) with the registered settings, on publisher copies rebuilt on 18 December 2026 (`runs/sources3/`). A fact counts as confirmed only when three independent publisher families support it and none contradicts it. Reported apart from the registered run (plan rule 6d-5). Files: `runs/verify3_added/`.
@@ -344,7 +358,7 @@ A confirmed fact has support from three publisher families. "Held" does not mean
 | Speed (simulated: CPU 6x slower, 360x640, slow network, first visit) | first screen 4,991 ms, lesson 151 ms, 259,250 bytes |  | `runs/perf/current.json` |
 | First visit until a lesson is open, three builds (same simulated phone) | this build: first screen 4,991 ms, 259,250 bytes in 24 requests on the slow network; 427,102 bytes in 44 requests with no network limit<br>release 0.1.0, measured again on the same day: first screen 4,983 ms, 258,142 bytes in 26 requests on the slow network; 412,395 bytes in 44 requests with no network limit<br>the app on `main` from 18 Dec 2026: first screen 4,972 ms, 269,300 bytes in 27 requests on the slow network; 1,353,140 bytes in 55 requests with no network limit<br>release 0.1.0 as stored on 17 Dec 2026: first screen 5,050 ms, 274,722 bytes in 28 requests on the slow network; 412,395 bytes in 44 requests with no network limit |  | `runs/perf/` |
 | Files saved at install, kept for use without internet (D71) | this build: 54 files, 3,961,763 bytes, 574,811 compressed<br>the app on `main` from 18 Dec 2026: 65 files, 9,590,877 bytes, 1,500,849 compressed<br>release 0.1.0: 54 files, 3,795,291 bytes, 560,104 compressed |  | `runs/perf/install_list.json` |
-| Search: right lesson in the top 3 (80 test queries) | 76 of 80 (old search 29) |  | `runs/search/dev_eval.json` |
+| Search, development set: right lesson in the top 3 (80 searches written by the finder's author; this build, 780 lessons) | 76 of 80 (old search 29). New searches: see the registered check above |  | `runs/search/dev_eval.json` |
 
 ![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png)
 
