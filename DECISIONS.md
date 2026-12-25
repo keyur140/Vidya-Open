@@ -3504,6 +3504,21 @@ Of the 7,078 living languages, we found open textbooks, courses or simulations f
 together, some open material exists for 2.3% of the combinations. The counting is generous, because one package counts for all subjects. The editions that Wikimedia did not let us count
 make almost no difference to these totals; we checked that with its official files.
 
+### D74 addendum 1 (2026-12-25, 22:50 London): Study 5: one stop for lack of memory, and the restart (no score was looked at)
+
+Between 20:41 and 20:46 London the machine ran out of memory while Study 4b (four processes) and Study 5 ran side by side,
+and the system stopped the Study 5 process. Ten of the 200 languages were finished and stored by then (Gujarati, Amharic,
+Arabic, Bengali, Chinese, French, Hausa, Hindi, Indonesian and Dari); the eleventh was being translated and was not
+stored. Study 4b was not touched. To keep the two from stopping each other, Study 5 was started again only after Study 4b
+had ended, at 22:22:13 London, with the same command, as the run rule of D74 says: the ten finished languages are not run
+again, and the eleventh starts from the beginning. The program, its settings, the sample and the order of the languages
+are unchanged. I had not looked at any score, and I will not until the run is complete.
+
+#### In plain words (D74 addendum 1)
+The translation check stopped once, because the machine ran short of memory while two long checks ran at the same time.
+The ten languages that were finished are kept. The check started again when the other one was done, and it goes on with
+the languages that are left.
+
 ## D75 (2026-12-25, 17:00 London): the full Atlas: the design, written before any count
 
 **Why.** The registered Atlas (D73) counts one Kiwix package for all 80 subjects at several levels. For 47 of the 119 languages with
