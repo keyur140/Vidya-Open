@@ -3556,3 +3556,18 @@ for no subject. Every name that gets no subject or no language is listed in the 
 #### In plain words (D75 addendum 3)
 Some sites keep their lists in a form our first reader could not see, so a second reader goes to the right addresses. How subject names become
 the 80 subjects is written down before counting.
+
+### D75 addendum 4 (2026-12-25, 18:01 London): what the second readers found, and the last counting rules, written before the count
+
+Second readers (run 51824357677): **PhET** gives 255 simulations, translated into 133 locales, each with PhET's own categories. **Global Digital
+Library** gives a list of 171 languages with their number of books (12,477 in all). **LibreTexts** has a public master catalogue of 4,208 books
+(library, subject, licence). **Bloom Library**'s data interface answers "401 Unauthorized": it needs a key, so Bloom Library is not read and is named
+as not read. **StoryWeaver**'s search gives at most 2,000 books (20 pages of 100) and its filter list holds no languages, so a third reader asks for the
+number of books of each language name seen in those 2,000 books or in the Global Digital Library's list; languages that neither list names are not
+seen. **African Storybook** gives 13,449 books with language numbers; the third reader looks for the names of these numbers. Third readers: run 51825799271.
+
+Rules added before the count (`full_atlas.py`): PhET categories map to fields by a fixed table (physics and its parts, chemistry, biology, earth and
+space, maths and statistics), and PhET's level categories give the levels (elementary school 1, middle school 2, high school 3, university 5 and 6);
+LibreTexts books count by subject (else by library) in English, Spanish (library "espanol") or Ukrainian ("ukrayinska"), non-commercial books only in
+the sensitivity analysis, and they replace the LibreTexts packages of step 1; language names go through a short list of names that the code tables
+do not know (for example "Bahasa Indonesia", "Bangla", "isiZulu"), and a macrolanguage keeps its macrolanguage code, as in the registered table.

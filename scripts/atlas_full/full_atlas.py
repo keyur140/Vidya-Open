@@ -123,11 +123,36 @@ def _latest(stage: str) -> Path | None:
     return c[-1] if c else None
 
 
+# PhET's own categories (readers stage): subject categories and level categories; device and format categories say nothing
+PHET_SUBJECT = {"physics": ["0533"], "motion": ["0533"], "sound-and-waves": ["0533"], "work-energy-and-power": ["0533"],
+                "heat-and-thermodynamics": ["0533"], "quantum-phenomena": ["0533"], "light-and-radiation": ["0533"],
+                "electricity-magnets-and-circuits": ["0533"], "quantum": ["0533"], "biology": ["0511"], "chemistry": ["0531"],
+                "earth-and-space": ["0532"], "math-and-statistics": ["0541", "0542"], "mathconcepts": ["0541"], "mathapplications": ["0541"]}
+PHET_LEVEL = {"elementary-school": [1], "middle-school": [2], "high-school": [3], "university": [5, 6]}
+# language names of the storybook sites that the code tables do not know (written before the count, D75 addendum 4);
+# a macrolanguage keeps its macrolanguage code, as the registered code table gives it (for example "ar" is ara)
+NAME_ALIAS = {"bahasa indonesia": "ind", "bangla": "ben", "afaan oromo": "orm", "odia": "ory", "oriya": "ory", "kiswahili": "swa",
+              "isizulu": "zul", "isixhosa": "xho", "sesotho": "sot", "setswana": "tsn", "sepedi": "nso", "tshivenda": "ven",
+              "xitsonga": "tso", "siswati": "ssw", "isindebele": "nbl", "chichewa": "nya", "chinyanja": "nya", "luganda": "lug",
+              "kinyarwanda": "kin", "kirundi": "run", "dari": "prs", "farsi": "fas", "filipino": "fil", "myanmar": "mya",
+              "burmese": "mya", "nepali": "nep", "punjabi": "pan", "konkani": "kok", "chinese (simplified)": "zho",
+              "chinese (traditional)": "zho", "chinese": "zho", "malay": "msa", "persian": "fas", "swahili": "swa", "arabic": "ara",
+              "kurdish": "kur", "pashto": "pus", "uzbek": "uzb", "oromo": "orm", "quechua": "que", "azerbaijani": "aze"}
+LOCALE_ALIAS = {"in": "ind", "iw": "heb", "ji": "yid"}
+
+
 def lang_code(x: str) -> str | None:
     import pycountry
     if not x:
         return None
-    c = S.to_iso639_3(x.replace("_", "-"))
+    k = x.strip().lower()
+    if k in LOCALE_ALIAS:
+        return LOCALE_ALIAS[k]
+    if k in NAME_ALIAS:
+        return NAME_ALIAS[k]
+    if k.split("(")[0].strip() in NAME_ALIAS:
+        return NAME_ALIAS[k.split("(")[0].strip()]
+    c = S.to_iso639_3(x.replace("_", "-")) if len(k) <= 8 else None
     if c:
         return c
     try:
@@ -167,7 +192,9 @@ def source_records(unmatched: dict) -> tuple[list[dict], dict]:
         read["phet"] = True
         cats = rd.get("phet_categories", {})
         for sim in rd["phet_simulations"]:
-            fs = sorted({f for sid in (sim.get("subjects") or []) for f in M.subject_fields(str(cats.get(str(sid), "")))})
+            names = [str(cats.get(str(sid), "")) for sid in (sim.get("subjects") or [])]
+            fs = sorted({f for n in names for f in PHET_SUBJECT.get(n, [])})
+            lv = sorted({L for n in names for L in PHET_LEVEL.get(n, [])}) or [1, 2, 3, 5, 6]
             if not fs:
                 miss("field", "phet", sim["name"])
             for loc in sim["locales"]:
@@ -175,7 +202,7 @@ def source_records(unmatched: dict) -> tuple[list[dict], dict]:
                 if not lg:
                     miss("language", "phet", loc)
                 elif fs:
-                    recs.append({"source": "phet", "language": lg, "field": None, "fields": fs, "levels": [1, 2, 3, 5, 6],
+                    recs.append({"source": "phet", "language": lg, "field": None, "fields": fs, "levels": lv,
                                  "kind": "structured", "d75": "phet"})
     else:
         read["phet"] = False
@@ -207,15 +234,40 @@ def source_records(unmatched: dict) -> tuple[list[dict], dict]:
             if fs and lg:
                 recs.append({"source": "open_textbook_library", "language": lg, "field": None, "fields": fs, "levels": [5, 6, 7],
                              "kind": "structured", "nc": bool(NC.search(lic)) or not OPEN_LICENCES.search(lic), "d75": "otl"})
+    r2 = _latest("readers2")
+    rd2 = json.loads((r2 / "readers2.json").read_text()) if r2 else {}
+    LIB_LANG = {"espanol": "spa", "ukrayinska": "ukr"}
+    read["libretexts"] = bool(rd2.get("libretexts"))
+    for b in rd2.get("libretexts", []):
+        lic = str(b.get("license") or "")
+        fs = M.subject_fields(str(b.get("subject") or "")) or M.fields(f"libretexts.org_en_{b.get('library')}")[0]
+        fs = fs if isinstance(fs, list) else []
+        if not fs:
+            miss("field", "libretexts", f"{b.get('library')}: {b.get('subject')}")
+            continue
+        recs.append({"source": "libretexts", "language": LIB_LANG.get(str(b.get("library")), "eng"), "field": None, "fields": fs,
+                     "levels": [5, 6, 7], "kind": "structured", "nc": bool(NC.search(lic)) or not OPEN_LICENCES.search(lic.replace("cc", "cc ")), "d75": "libretexts"})
     # storybook sites: literacy, language acquisition and literature at levels 0 and 1
     story = {}
     if rd.get("storyweaver", {}).get("languages"):
         story["storyweaver"] = rd["storyweaver"]["languages"]
-    if rd.get("african_storybook", {}).get("lang_values"):
-        story["african_storybook"] = rd["african_storybook"]["lang_values"]
+    if rd2.get("storyweaver_by_language"):
+        story["storyweaver"] = {k: v for k, v in rd2["storyweaver_by_language"].items() if v}
+    names = rd2.get("african_storybook_language_names", {})
+    if rd.get("african_storybook", {}).get("lang_values") and names:
+        asb = {}
+        for v, n in rd["african_storybook"]["lang_values"].items():
+            for i in [x.strip() for x in v.split(",") if x.strip()]:
+                for nm in names.get(i, [])[:1]:
+                    asb[nm] = asb.get(nm, 0) + n
+        story["african_storybook"] = asb
     g = rd.get("global_digital_library", {}).get("data")
     if isinstance(g, list):
-        story["global_digital_library"] = {str((x.get("code") or x.get("name")) if isinstance(x, dict) else x): 1 for x in g}
+        story["global_digital_library"] = {}
+        for x in g:
+            if isinstance(x, dict) and x.get("count"):
+                key = x.get("slug") if lang_code(x.get("slug") or "") else x.get("name")
+                story["global_digital_library"][key] = x["count"]
     for src in ("storyweaver", "african_storybook", "bloom_library", "global_digital_library"):
         read[src] = src in story
         for name, n in story.get(src, {}).items():
@@ -250,6 +302,10 @@ def full() -> dict:
         if r["source"] == "openstax" and read.get("openstax"):
             return False
         if r["source"] == "open_textbook_library" and read.get("open_textbook_library"):
+            return False
+        if r["source"] == "libretexts" and read.get("libretexts"):
+            return False
+        if r["source"] == "kiwix_library" and M.parse(r["url"])[0] == "libretexts.org" and read.get("libretexts"):
             return False
         return True
     base = [r for r in ev if keep(r)]
