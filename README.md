@@ -200,7 +200,7 @@ After the first visit the app works fully offline. To share it without internet,
 ```bash
 pip install -r requirements.txt
 python run_all.py                    # offline: build + all gates + studies that need no internet or model
-python -m pytest tests               # 159 unit and parity tests
+python -m pytest tests               # 161 unit and parity tests
 python verify.py                     # checks every file hash and rebuilds the pack byte-for-byte
 # Study 1 was downloaded once on 25 Dec 2026; repeat its analysis from the stored tables:
 python scripts/confirmatory/study1_atlas.py --no-manifest --out /tmp/atlas
