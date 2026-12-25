@@ -2490,3 +2490,42 @@ from its partial files after each stop.
 The fact check turned out to be about half as fast as expected, which would have meant about 40 hours. It now runs as
 four copies of the same program side by side, each taking every fourth fact. Each fact is still judged alone by the same
 fixed program with the same settings, so the answers are the same as with one copy; only the waiting time is shorter.
+
+**Addendum 21 (2026-12-25, 03:20 London; the two live publishers of the fact check, their request limit, and a rule for dropped requests, fixed before the run's results are counted).**
+*Correction of addendum 19.* Addendum 19 said the fact check reads "the source snapshots rebuilt on 18 Dec 2026". That
+holds for 27 of the 30 publishers (local snapshots) and for OpenStax (a local index). The other two, NASA
+(science.nasa.gov) and MedlinePlus (wsearch.nlm.nih.gov, US National Library of Medicine), are asked over the web at
+run time, one search for each fact, as the frozen verifier has always done (also in the registered run, D64). Their
+answers are cached for 24 hours and are not snapshots. No source is read that the verifier did not already use.
+*The request limit.* The US National Library of Medicine asks users of the MedlinePlus web service to send no more than 85
+requests a minute from one address; requests above that are not served, and service comes back after 5 minutes. The
+verifier treats a failed search as "0 documents" and records no error. Measured on 25 Dec from 02:59 to 03:07 UTC the
+four processes together checked 55 to 72 facts a minute, each with one such search. For this reason the number of
+processes stays at four, although the author asked at 03:06 to check faster, in bigger batches. At 03:08 UTC both
+services answered a single test search with HTTP 200.
+*A governor (since 03:13 UTC).* The rate rose to 77 facts a minute at 03:10. A small script outside the verifier
+(`scripts/added_content/gap_factcheck_governor.py`) counts every 3 seconds the facts stamped in the current clock minute; from 72 on
+it puts the four processes on one core until the minute ends and then gives them all four cores again. No process is
+stopped, so no request is cut. Its actions are logged.
+*Rule for dropped requests (mechanical, fixed now; about 4,100 of 35,430 facts were stored when it was written, and
+their counts by status had been seen: at 03:13 UTC 4,029 held, 26 verified, 10 conflict).* The verifier caches every
+answer it receives from the two services, one file for each URL, and caches nothing when a request fails.
+`scripts/added_content/gap_factcheck_dropped.py` builds the search URL of every stored fact with the verifier's own
+functions (`parse_fact`, `query_for`) and looks for its cached answer, written at most 24 hours before the fact was
+checked (the verifier's reuse limit) and at most 2 minutes after; for NASA it also looks for the cached pages of the first
+two hits. A fact without such an answer had a failed request. After the run every such fact is checked again once, in
+one process; the second result replaces the first for these facts only, both are kept, and the number is reported. No
+other fact is checked again. The highest number of facts checked in one clock minute is reported as well.
+*A first draft of this rule was dropped before it was committed.* It marked every stretch of 250 facts in a row with
+"0 documents" from MedlinePlus. Tried on the stored facts it showed a stretch of 568, because the facts are checked field
+by field and whole fields have no health topic. The cache test above was written instead and run at 03:14 UTC on the
+4,116 facts stored then: no failed request for MedlinePlus, for the NASA search or for a NASA page.
+*Limit.* The address of this machine is shared with other users of the same cloud, whose requests to the same services
+cannot be seen from here. A request dropped singly is not found by these rules.
+
+### In plain words (addendum 21)
+Two of the thirty publishers are asked live over the web for every fact. One of them, the US National Library of
+Medicine, allows 85 questions a minute and silently drops the rest, and the checking program would count a dropped
+question as "found nothing". So the check is not made faster than it is now (about 65 facts a minute), and a simple rule
+is written down beforehand: the program keeps a copy of every answer it gets, so afterwards one can see exactly which
+questions got no answer, and those facts are checked a second time. So far every question was answered.
