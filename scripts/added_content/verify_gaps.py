@@ -13,6 +13,12 @@ verify_added.py, seed MASTER_SEED + 796, a seeded sample of 600, both fixed befo
 This run is NOT part of the registered confirmatory analysis.
 
 Usage: VIDYA_MATCH=meaning VIDYA_G4=1 python3 scripts/added_content/verify_gaps.py real|planted|count   (resumable)
+       ... verify_gaps.py shard K N    one of N processes side by side: the facts whose position in the list leaves the
+                                       remainder K when divided by N and that are not yet in a partial file (D69 addendum 20)
+       ... verify_gaps.py merge        joins the partial files of the shards into partial_real.jsonl; then run `real`,
+                                       which finds every fact done and writes fact_verification.json and the manifest
+The verifier decides each fact by itself, so the order and the number of processes do not change a result. Each shard
+loads the shared judgment caches and saves its own copy (<cache>.shardKofN.json), so no process overwrites another's file.
 """
 from __future__ import annotations
 
@@ -71,9 +77,66 @@ def planted_rows(rows):
     return out
 
 
+def _partials():
+    return sorted(OUT.glob("partial_real*.jsonl"))
+
+
+def _done():
+    done = {}
+    for f in _partials():
+        for l in f.read_text(encoding="utf-8").splitlines():
+            if l.strip():
+                try:
+                    o = json.loads(l)
+                except ValueError:      # a line cut off by a stop of the machine: the fact is checked again
+                    continue
+                done[o["fact_id"]] = o
+    return done
+
+
+def shard(rows, k: int, n: int):
+    """verify_added._run for one shard: same call of the frozen verifier, own partial file, own copy of the caches."""
+    enabled = [p for p in V.DEFAULT_ENABLED if p not in set(os.environ.get("VIDYA_DROP", "").split(","))]
+    done = _done()
+    todo = [r for i, r in enumerate(rows) if i % n == k and not (r["fact_id"] in done and done[r["fact_id"]]["raw"] == r["raw"])]
+    print(f"shard {k} of {n}: {len(todo)} facts to do", flush=True)
+    from vidya.nli import judge, judge2, judge3
+    js = [judge(), judge2(), judge3()]
+    for j in js:
+        j.cache_path = j.cache_path.with_name(j.cache_path.stem + f".shard{k}of{n}.json")
+    ox = V.OpenStaxIndex()
+    OUT.mkdir(parents=True, exist_ok=True)
+    with (OUT / f"partial_real.shard{k}of{n}.jsonl").open("a", encoding="utf-8") as pf:
+        for i, r in enumerate(todo, 1):
+            o = {**r, **V.verify_fact(r["raw"], ox, set(enabled))}
+            pf.write(json.dumps(o) + "\n"); pf.flush()
+            if i % 20 == 0:
+                print(f"  verified {i}/{len(todo)}", flush=True)
+                for j in js:
+                    j.save()
+    for j in js:
+        j.save()
+    print("shard done", flush=True)
+
+
+def merge(rows):
+    done = _done()
+    ok = [done[r["fact_id"]] for r in rows if r["fact_id"] in done and done[r["fact_id"]]["raw"] == r["raw"]]
+    tmp = OUT / "partial_real.jsonl.tmp"
+    tmp.write_text("".join(json.dumps(o) + "\n" for o in ok), encoding="utf-8")
+    tmp.replace(OUT / "partial_real.jsonl")
+    print(json.dumps({"facts": len(rows), "done": len(ok), "left": len(rows) - len(ok)}))
+
+
 def main(argv):
     what = argv[0] if argv else "real"
     real = real_rows()
+    if what == "merge":
+        return merge(real)
+    if what == "shard":
+        if os.environ.get("VIDYA_MATCH") != "meaning" or os.environ.get("VIDYA_G4") != "1":
+            sys.exit("set VIDYA_MATCH=meaning and VIDYA_G4=1 (registered settings)")
+        return shard(real, int(argv[1]), int(argv[2]))
     if what == "count":
         print(json.dumps({"lessons": len({r["ref"] for r in real}), "facts": len(real)}))
         return None

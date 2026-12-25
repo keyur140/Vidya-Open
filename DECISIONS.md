@@ -2454,3 +2454,28 @@ trusted sources. A lesson is shown to learners only if three independent publish
 this run are written down now, before any result. When the same check ran on 613 lessons last week, it confirmed almost
 nothing, so few lessons may pass; the real numbers will be reported either way. The run takes about a day and starts
 after the small-model study finishes tonight.
+
+**Addendum 20 (2026-12-25, 02:05 London; the fact check of the gap lessons runs in four processes; no rule of addendum 19 changes).**
+The fact check started on 25 Dec at 01:37 UTC as one process. Measured from 01:43 to 01:54 it checked about 13 to 16 facts
+a minute, not the 30 a minute assumed in addendum 19 from the D65 run; at that rate 35,430 facts take about 40 hours. The
+process spent most of its time reading the source databases and used about a third of one of the 4 cores.
+*Change.* At 01:55 the single process was stopped after 192 facts were stored. `verify_gaps.py` got two commands:
+`shard K N` checks the facts whose position in the list leaves the remainder K when divided by N and that no partial file
+holds yet, with the same call of the frozen verifier (`V.verify_fact`, unchanged) and the same settings; `merge` joins
+the partial files. Four shards run side by side; then `merge`, then `real`, which finds every fact done and writes
+`fact_verification.json` and the manifest; then the planted control as fixed in addendum 19. The 192 stored facts are kept
+and not checked again.
+*Why this changes no result.* The verifier decides each fact from the fact and the source snapshots alone, so neither the
+order nor the number of processes enters a decision. The judgment caches only save time: each shard loads the shared
+cache files and saves its additions to its own copy (`<cache>.shardKof4.json` in data/_cache/nli), so that no process
+overwrites another's file; a judgment missing from a cache is computed again by the same model.
+*What had been seen before the change.* The statuses of the first 20 facts (all held; 5 of them with one publisher, 15
+with none). No setting, source, fact or rule was changed on seeing them.
+*Limit.* The caches are not committed (as before), so a re-derivation needs the four shard copies together with the
+shared files. The time of the run still depends on this machine, which stops when the session is idle; the run continues
+from its partial files after each stop.
+
+### In plain words (addendum 20)
+The fact check turned out to be about half as fast as expected, which would have meant about 40 hours. It now runs as
+four copies of the same program side by side, each taking every fourth fact. Each fact is still judged alone by the same
+fixed program with the same settings, so the answers are the same as with one copy; only the waiting time is shorter.
