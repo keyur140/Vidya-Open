@@ -3294,6 +3294,57 @@ where it had stopped and nothing stored was lost. The new machine is faster, and
 searches per minute that one publisher allows: 84 in one minute, where 85 are allowed. A second brake now slows the
 check when it gets near that number. The brake changes how fast the check runs, not what it checks.
 
+### D72 addendum 4 (2026-12-25, 22:30 London): Study 4b: the result
+
+**The run.** The 28,921 key point texts without a result were checked from 13:46 to 22:20 London, in four processes, as
+D72 fixes. Interruptions: one, from 14:35:38 to 14:47:06 (addendum 3). A restart of the worker that holds this session at
+about 18:10 did not stop the processes; no gap between two stored lines is longer than two minutes outside the
+interruption. Highest number of key points stored in any 60 seconds: 84, at 14:54:53, before the second brake started;
+after it, at most 78 (21:40:37) and at most 76 in one clock minute. MedlinePlus allows 85. The two brakes slowed the run
+as their logs show (`runs/oak/study4b/governor_log.txt`, `runs/oak/study4b/governor2_log.txt`).
+
+**Searches without a stored answer (the test of D69 addendum 21).** After the run, 16 different texts had a live search
+without a stored answer (15 MedlinePlus searches and 3 NASA searches). Each was checked once more in one process at
+22:23 London; both results are kept in `runs/oak/study4b/recheck.json` and the second counts. For all 16 the second
+result is the same as the first in every field except the time. After the recheck, 12 MedlinePlus searches and 1 NASA
+search still have no stored answer: for these texts the two live publishers could not vote, which can only make the
+count of other families lower, never higher.
+
+**FOLDOC.** As D72 says, FOLDOC was left out of the rebuilt snapshots (DEV-2). The checker records "source not available"
+for it on each of the 28,921 new texts. In November it could vote.
+
+**The result** (`runs/oak/study4b/summary.json`; table in BENCHMARKS.md). Every one of the 41,079 key points of the
+10,119 lessons now has a result.
+- At least one other publisher family states the same: 743 of 41,079 key points, 1.81% (exact 95% interval 1.68% to
+  1.94%). At least three other families: 56, 0.14% (0.10% to 0.18%). For the 35,663 different texts: 578, 1.62%
+  (1.49% to 1.76%), and 47, 0.13%.
+- By key stage, at least one other family: Key Stage 1 2.16%, Key Stage 2 1.72%, Key Stage 3 1.64%, Key Stage 4 1.88%.
+- By period: checked in November 2026 (before registration) 146 of 7,237, 2.02% (1.71% to 2.37%); checked from 25
+  December 2026 (after registration, with the rebuilt snapshots and without FOLDOC) 597 of 33,842, 1.76% (1.63% to
+  1.91%). The intervals overlap.
+- Contradictions: 0. No other publisher family contradicts any key point.
+- Lessons in which every key point has at least one other family ("official-confirmed", D36): 2 of 10,119. They are
+  "Where could my money come from?" (`oak-finance-ks2`, 3 key points) and "Solve problems involving converting between
+  units of time" (`oak-maths-ks2`, 4 key points).
+- Families that support the most texts: Wikimedia 288, Rice University (OpenStax) 258, US Government 89, Math is Fun 74,
+  Princeton University 72.
+
+**What it changes.** Nothing in a registered result: the study is descriptive. For the release the England lesson labels
+are rebuilt from this file, as D72 says (two lessons become "official-confirmed"; every other lesson stays
+"official-source", shown on Oak's authority). `data_cards/oak_courses.md` is rebuilt with `vidya.phase3_cards.oak_card()`;
+the rebuild also corrects its count of quiz questions removed in the app, from 13 to 17, which had not been brought up to
+date when `runs/levels/hidden_questions.json` changed on 25 December (commit 407bf2f).
+
+**Limits.** As in D72: two source states in one file; a key point that no other family states is not shown to be wrong;
+the 13 searches without an answer. I did not judge or reword any key point after seeing the result.
+
+#### In plain words (D72 addendum 4)
+The check of England's lessons is finished. For each of the 41,079 key points of Oak's 10,119 lessons, the checker asked
+publishers outside the UK government whether they say the same. About 2 in 100 key points are also stated by at least
+one of them, and none is contradicted by any. Only 2 lessons have every key point confirmed elsewhere. This does not mean
+the others are wrong: most key points are sentences written for teaching, which other publishers do not write in the same
+words.
+
 ## D74 (2026-12-25, 15:39 London): Study 5, translation check on FLORES-200: the design, written before any sentence is translated
 
 This entry fixes how section 6f of the registered plan is run. When it was written, no FLORES-200 sentence had been read

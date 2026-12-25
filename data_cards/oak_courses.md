@@ -18,11 +18,11 @@ key points other, unrelated publishers also confirm.
 | Licence | Open Government Licence v3.0 for Oak's text. Notice: "Contains public sector information licensed under the Open Government Licence v3.0. Source: Oak National Academy (www.thenational.academy). Adapted for Vidya Open." |
 | What is left out | Pictures, videos, slide decks and worksheets (not all are openly licensed); quiz questions that need a picture or have more than one right answer; 905 lessons below the Vidya lesson standard (fewer than 3 usable questions, or no key points) |
 | Trust rule | Decision D36: shown on Oak's authority (`official-source`); `official-confirmed` only if every key point has at least one other family |
-| Cross-check so far | 7,064 key points checked against other publisher families (Oak and all other UK government sites switched off); 134 confirmed by at least one other family |
+| Cross-check so far | 41,079 key points checked against other publisher families (Oak and all other UK government sites switched off); 743 confirmed by at least one other family |
 | How it is loaded | Downloaded only when a learner opens the course; SHA-256 checked on open |
 | Fingerprint of the extracted lessons | `26bd3f91f16f8a2ba4b8d860d392359a3d4ec02d3300eae40e8be9b50250b11e` |
 | Key points by kind (exploratory) | statement 36,046, classroom 8,324 |
-| Removed in the app (D59) | 13 quiz questions that point at something the app cannot show (12 a bold word lost in extraction, 1 a picture "below" that is not included); listed in `runs/levels/hidden_questions.json`. Questions whose bold word is marked are kept and drawn in bold |
+| Removed in the app (D59) | 17 quiz questions that point at something the app cannot show (13 a bold word lost in extraction, 4 a picture "below" that is not included); listed in `runs/levels/hidden_questions.json`. Questions whose bold word is marked are kept and drawn in bold |
 | Known limits | England's curriculum only; English only (not yet translated); no teacher outside Oak has reviewed Vidya's adaptation; sensitive lessons carry Oak's own content guidance |
 
 | Pack | Lessons | Questions | Dropped (below standard) |

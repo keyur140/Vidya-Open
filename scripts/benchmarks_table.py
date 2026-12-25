@@ -272,6 +272,29 @@ def main():
         if not full:
             w('The added check from Wikimedia\'s data files is not available (DECISIONS.md D73 addenda).\n')
         w('Existing material is not the same as good material, and H1 and H2 are descriptive, without a significance claim (plan 2b, 4.6, 4.7).\n')
+    # Study 4b of the registered plan (cross-check of the England lessons, plan 6d-2; D72), from its summary file
+    if os.path.exists('runs/oak/study4b/summary.json'):
+        SB = J('runs/oak/study4b/summary.json')
+        pc4 = lambda x: f"{100 * x:.2f}%"
+        row = lambda nm, v: (f"| {nm} | {v['key_points']:,} | {v['with_1_or_more_other_families']:,} ({pc4(v['share_1_or_more'])}; {pc4(v['ci95_1_or_more'][0])} to "
+                             f"{pc4(v['ci95_1_or_more'][1])}) | {v['with_3_or_more_other_families']:,} ({pc4(v['share_3_or_more'])}; {pc4(v['ci95_3_or_more'][0])} to "
+                             f"{pc4(v['ci95_3_or_more'][1])}) | {v['with_a_contradiction']:,} |")
+        w('## Registered study: cross-check of the England lessons (Study 4b; finished 25 December 2026)\n')
+        w('Plan section 6d-2, descriptive: no hypothesis is tested. Each key point of the Oak National Academy lessons was given to the frozen three-source '
+          'checker with every source of Oak\'s own family (UK public sector) switched off; the table counts the other publisher families that state the same. '
+          f"Key points with a result: {SB['key_points_with_a_result']:,} of {SB['key_points_in_the_lessons']:,}. Brackets: exact 95% intervals. "
+          'Files: `runs/oak/crosscheck.jsonl`, `runs/oak/study4b/` (DECISIONS.md D72 and its addenda).\n')
+        w('| Key points | Number | At least 1 other family | At least 3 other families | Contradicted |')
+        w('|---|---|---|---|---|')
+        w(row('All key points', SB['all_key_points']))
+        w(row('Different texts', SB['different_texts']))
+        for k in sorted(SB['by_key_stage']):
+            w(row(k, SB['by_key_stage'][k]))
+        for k, v in sorted(SB['by_period'].items()):
+            w(row(k[0].upper() + k[1:], v))
+        w(f"\nLessons in which every key point has at least one other family (\"official-confirmed\"): {SB['lessons_official_confirmed']:,} of "
+          f"{SB['lessons_with_every_key_point_checked']:,}. Lessons with a contradiction: {SB['lessons_with_a_contradiction']:,}. "
+          'A key point that no other family states is not shown to be wrong: most key points are teaching sentences that other publishers do not write in the same form.\n')
     # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
     if os.path.exists('runs/verify3_added/summary.json'):
         S = J('runs/verify3_added/summary.json')

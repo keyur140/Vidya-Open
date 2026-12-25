@@ -36,7 +36,8 @@ Blue means an audit passed with 0 serious errors; orange means it failed. The wa
 - **Small models** (18 to 25 December 2026): accuracy on maths items fell as the level rose for 2 of 4 models (H5 supported for qwen2.5:1.5b and OLMo-2 1B, not supported for smollm2:1.7b and phi3.5:3.8b). Lessons fit to ship: 13 of 65 for qwen2.5:1.5b, 0 of 65 for each of the other three.
 - **Lesson finder** (25 December 2026): right lesson in the top 3 for 65 of 80 new searches.
 - **The Atlas** (25 December 2026): structured open material (textbooks, courses, simulations) was found for 119 of 7,078 living languages, any open material for 2.30% of the 5,096,160 cells of field, level and language. The counting rule is generous: one Kiwix package counts for all 80 fields at several levels.
-- **Running on 25 December 2026:** the cross-check of every England key point (Study 4b) and the translation check on FLORES-200 (Study 5).
+- **Registered cross-check of the England lessons (Study 4b, finished 25 December 2026):** 743 of 41,079 key points (1.81%; exact 95% interval 1.68% to 1.94%) are also stated by at least one publisher family outside the UK public sector, 56 by at least three; 0 are contradicted. 2 of 10,119 lessons have every key point confirmed elsewhere (D72 addendum 4).
+- **Running on 25 December 2026:** the translation check on FLORES-200 (Study 5).
 - Tables with every count and p-value: [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md). Record of each run and of every deviation: [DECISIONS.md](https://github.com/keyur140/Vidya-Open/blob/main/DECISIONS.md) and `deviations.json`.
 
 ## How to read a failed audit

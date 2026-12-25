@@ -271,6 +271,23 @@ The same measure, "cells with any open material", with one rule changed (plan 4.
 
 Existing material is not the same as good material, and H1 and H2 are descriptive, without a significance claim (plan 2b, 4.6, 4.7).
 
+## Registered study: cross-check of the England lessons (Study 4b; finished 25 December 2026)
+
+Plan section 6d-2, descriptive: no hypothesis is tested. Each key point of the Oak National Academy lessons was given to the frozen three-source checker with every source of Oak's own family (UK public sector) switched off; the table counts the other publisher families that state the same. Key points with a result: 41,079 of 41,079. Brackets: exact 95% intervals. Files: `runs/oak/crosscheck.jsonl`, `runs/oak/study4b/` (DECISIONS.md D72 and its addenda).
+
+| Key points | Number | At least 1 other family | At least 3 other families | Contradicted |
+|---|---|---|---|---|
+| All key points | 41,079 | 743 (1.81%; 1.68% to 1.94%) | 56 (0.14%; 0.10% to 0.18%) | 0 |
+| Different texts | 35,663 | 578 (1.62%; 1.49% to 1.76%) | 47 (0.13%; 0.10% to 0.18%) | 0 |
+| Key Stage 1 | 4,259 | 92 (2.16%; 1.74% to 2.64%) | 7 (0.16%; 0.07% to 0.34%) | 0 |
+| Key Stage 2 | 11,932 | 205 (1.72%; 1.49% to 1.97%) | 28 (0.23%; 0.16% to 0.34%) | 0 |
+| Key Stage 3 | 9,284 | 152 (1.64%; 1.39% to 1.92%) | 6 (0.06%; 0.02% to 0.14%) | 0 |
+| Key Stage 4 | 15,604 | 294 (1.88%; 1.68% to 2.11%) | 15 (0.10%; 0.05% to 0.16%) | 0 |
+| Checked from 25 December 2026 (after registration) | 33,842 | 597 (1.76%; 1.63% to 1.91%) | 38 (0.11%; 0.08% to 0.15%) | 0 |
+| Checked in November 2026 (before registration) | 7,237 | 146 (2.02%; 1.71% to 2.37%) | 18 (0.25%; 0.15% to 0.39%) | 0 |
+
+Lessons in which every key point has at least one other family ("official-confirmed"): 2 of 10,119. Lessons with a contradiction: 0. A key point that no other family states is not shown to be wrong: most key points are teaching sentences that other publishers do not write in the same form.
+
 ## 3-source fact check of the added English lessons (after registration)
 
 The frozen verifier (`vidya/verify3.py`, unchanged) with the registered settings, on publisher copies rebuilt on 18 December 2026 (`runs/sources3/`). A fact counts as confirmed only when three independent publisher families support it and none contradicts it. Reported apart from the registered run (plan rule 6d-5). Files: `runs/verify3_added/`.
