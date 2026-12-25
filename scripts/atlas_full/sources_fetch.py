@@ -134,10 +134,10 @@ def sql_rows(gz: bytes):
     m = re.search(r"CREATE TABLE `[^`]+` \((.*?)\n\)", text, re.S)
     cols = re.findall(r"^\s*`([^`]+)`", m.group(1), re.M) if m else []
     rows = []
-    for line in text.splitlines():
-        if not line.startswith("INSERT INTO"):
-            continue
-        body = line[line.index("VALUES") + 6:]
+    # each INSERT statement runs from its VALUES to the ";" that ends a line; the rows may stand on lines of their own
+    # (the dumps of December 2026 put one row on each line: D75 addendum 5)
+    for m in re.finditer(r"INSERT INTO `[^`]+`(?:\s*\([^)]*\))?\s+VALUES\s*(.*?);\s*$", text, re.S | re.M):
+        body = m.group(1)
         for t in _TUPLE.finditer(body):
             row = []
             for f in _FIELD.finditer(t.group(0)[1:-1]):

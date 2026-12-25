@@ -3571,3 +3571,11 @@ space, maths and statistics), and PhET's level categories give the levels (eleme
 LibreTexts books count by subject (else by library) in English, Spanish (library "espanol") or Ukrainian ("ukrayinska"), non-commercial books only in
 the sensitivity analysis, and they replace the LibreTexts packages of step 1; language names go through a short list of names that the code tables
 do not know (for example "Bahasa Indonesia", "Bangla", "isiZulu"), and a macrolanguage keeps its macrolanguage code, as in the registered table.
+
+### D75 addendum 5 (2026-12-25, 18:17 London): a fault in my Wikimedia reader, the same as in D73 addendum 2
+
+The `wikimedia` stage (run 51822150941) read all 380 data files (77 Wikibooks and 18 Wikiversity editions, four tables each; every answer 200),
+but found no book in any edition. A check of one small edition (run 51827711203; the form of its tables with every letter and digit masked) shows
+why: the files put each row on a line of its own after `VALUES`, and my reader read only the line that holds `VALUES`. This is the same fault as
+in the first cross-check reader of Study 1 (D73 addendum 2); I did not carry that lesson over. The reader now takes every row of a statement up to
+its closing semicolon, and is tested on both forms. Because raw files are not kept, the stage runs once more. No count had been made.
