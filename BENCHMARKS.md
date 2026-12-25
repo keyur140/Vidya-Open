@@ -255,6 +255,22 @@ Plan section 6d-3: 80 searches written after the freeze, the finder not changed 
 
 The development searches, which the finder's author wrote in November, give 78 of 80 on the same build (old search 29, without the word list 67). Not the registered measure: the same new searches on the 780 English lessons of the starter and added packs of this build give 54 of 80 (exact 95% interval 56% to 78%). Every miss is listed in the result file (15 on the registered build). The searches were written by an AI, not collected from learners.
 
+## Registered study: the Free Education Atlas (Study 1; downloaded once and analysed once, 25 December 2026)
+
+Plan section 4. Every field, level and living language is one cell: 5,096,160 cells. **The registered result is too low for part of the languages:** 294 of the 612 open Wikimedia editions asked for their article count were refused with "429 Too Many Requests" and count as missing, as the plan says. The registered download program also reads an address that Wikimedia's robots.txt disallows; the author allowed this as an exception for this one program (DECISIONS.md D73 and its addenda). Brackets: exact 95% intervals. Files: `runs/confirmatory/study1/`.
+
+| Measure | Registered result | Added check: Wikimedia part from its data files |
+|---|---|---|
+| Cells with structured open material | 48,320 of 5,096,160 (0.95%; 0.94% to 0.96%) | 48,480 of 5,096,160 (0.95%; 0.94% to 0.96%) |
+| Cells with any open material | 117,429 of 5,096,160 (2.30%; 2.29% to 2.32%) | 117,761 of 5,096,160 (2.31%; 2.30% to 2.32%) |
+| Living languages with no structured open material | 6,959 of 7,078 (98.32%; 97.99% to 98.61%) | 6,959 of 7,078 (98.32%; 97.99% to 98.61%) |
+| Living languages with structured material in at least 25% of their cells (H1) | 119 of 7,078 (1.68%; 1.39% to 2.01%) | 119 of 7,078 (1.68%; 1.39% to 2.01%) |
+| Languages with structured material for early years only, against bachelor's level only (H2, exploratory) | 0 against 0 | 0 against 0 |
+
+The same measure, "cells with any open material", with one rule changed (plan 4.8): non-commercial material included 117,861 of 5,096,160 (2.31%; 2.30% to 2.33%); Wikimedia editions from 1,000 articles 121,367 of 5,096,160 (2.38%; 2.37% to 2.39%); from 100,000 articles 117,425 of 5,096,160 (2.30%; 2.29% to 2.32%); without Project Gutenberg 117,407 of 5,096,160 (2.30%; 2.29% to 2.32%).
+
+Existing material is not the same as good material, and H1 and H2 are descriptive, without a significance claim (plan 2b, 4.6, 4.7).
+
 ## 3-source fact check of the added English lessons (after registration)
 
 The frozen verifier (`vidya/verify3.py`, unchanged) with the registered settings, on publisher copies rebuilt on 18 December 2026 (`runs/sources3/`). A fact counts as confirmed only when three independent publisher families support it and none contradicts it. Reported apart from the registered run (plan rule 6d-5). Files: `runs/verify3_added/`.

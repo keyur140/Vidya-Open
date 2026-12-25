@@ -1,0 +1,2386 @@
+{
+ "H2_label": "exploratory (plan section 4.7: data/catalog/manual_evidence.csv holds no language-level evidence for StoryWeaver, African Storybook and Bloom Library)",
+ "analysis_files": {
+  "data/catalog/catalog.yaml": "identical to the registered commit",
+  "data/catalog/manual_evidence.csv": "identical to the registered commit",
+  "data/taxonomy/isced_f_2013.json": "identical to the registered commit",
+  "data/taxonomy/languages_iso639_3.json": "identical to the registered commit",
+  "vidya/catalog.py": "identical to the registered commit",
+  "vidya/fetch/sources.py": "identical to the registered commit",
+  "vidya/study/atlas.py": "identical to the registered commit",
+  "vidya/study/stats.py": "identical to the registered commit"
+ },
+ "cross_check_data_files": {
+  "comparison": {
+   "closed_in_one_list_only": [],
+   "counts_different": 241,
+   "counts_equal": 77,
+   "data_file_count_missing": [],
+   "editions_in_the_data_file_lists": 705,
+   "editions_in_the_live_list": 701,
+   "in_both": 701,
+   "largest_relative_differences": [
+    {
+     "data_file": 727288,
+     "edition": "wikipedia:enwiki",
+     "live": 7280841,
+     "relative": 0.9001
+    },
+    {
+     "data_file": 725,
+     "edition": "wikibooks:arwikibooks",
+     "live": 1714,
+     "relative": 0.577
+    },
+    {
+     "data_file": 7719,
+     "edition": "wiktionary:blkwiktionary",
+     "live": 5500,
+     "relative": 0.2875
+    },
+    {
+     "data_file": 90407,
+     "edition": "wikipedia:kaawiki",
+     "live": 107730,
+     "relative": 0.1608
+    },
+    {
+     "data_file": 146,
+     "edition": "wikibooks:kkwikibooks",
+     "live": 167,
+     "relative": 0.1257
+    },
+    {
+     "data_file": 77645,
+     "edition": "wikipedia:kywiki",
+     "live": 83081,
+     "relative": 0.0654
+    },
+    {
+     "data_file": 26603,
+     "edition": "wikipedia:aswiki",
+     "live": 28105,
+     "relative": 0.0534
+    },
+    {
+     "data_file": 13101,
+     "edition": "wikipedia:kmwiki",
+     "live": 13809,
+     "relative": 0.0513
+    },
+    {
+     "data_file": 148,
+     "edition": "wikibooks:etwikibooks",
+     "live": 155,
+     "relative": 0.0452
+    },
+    {
+     "data_file": 1467,
+     "edition": "wikipedia:eewiki",
+     "live": 1536,
+     "relative": 0.0449
+    },
+    {
+     "data_file": 322,
+     "edition": "wikipedia:bdrwiki",
+     "live": 337,
+     "relative": 0.0445
+    },
+    {
+     "data_file": 46000,
+     "edition": "wikipedia:diqwiki",
+     "live": 48060,
+     "relative": 0.0429
+    },
+    {
+     "data_file": 2506,
+     "edition": "wiktionary:iawiktionary",
+     "live": 2604,
+     "relative": 0.0376
+    },
+    {
+     "data_file": 35227,
+     "edition": "wikipedia:knwiki",
+     "live": 36533,
+     "relative": 0.0357
+    },
+    {
+     "data_file": 931,
+     "edition": "wikiversity:arwikiversity",
+     "live": 898,
+     "relative": 0.0354
+    },
+    {
+     "data_file": 3048,
+     "edition": "wikipedia:kiwiki",
+     "live": 3158,
+     "relative": 0.0348
+    },
+    {
+     "data_file": 5981,
+     "edition": "wikipedia:gpewiki",
+     "live": 6159,
+     "relative": 0.0289
+    },
+    {
+     "data_file": 49936,
+     "edition": "wikibooks:huwikibooks",
+     "live": 51419,
+     "relative": 0.0288
+    },
+    {
+     "data_file": 502634,
+     "edition": "wikipedia:euwiki",
+     "live": 516604,
+     "relative": 0.027
+    },
+    {
+     "data_file": 9050,
+     "edition": "wiktionary:diqwiktionary",
+     "live": 9301,
+     "relative": 0.027
+    }
+   ],
+   "live_count_missing": [
+    "wikibooks:ltwikibooks",
+    "wikibooks:mgwikibooks",
+    "wikibooks:minwikibooks",
+    "wikibooks:mkwikibooks",
+    "wikibooks:mlwikibooks",
+    "wikibooks:mrwikibooks",
+    "wikibooks:mswikibooks",
+    "wikibooks:newikibooks",
+    "wikibooks:nlwikibooks",
+    "wikibooks:nowikibooks",
+    "wikibooks:ocwikibooks",
+    "wikibooks:pawikibooks",
+    "wikibooks:plwikibooks",
+    "wikibooks:ptwikibooks",
+    "wikibooks:rowikibooks",
+    "wikibooks:ruwikibooks",
+    "wikibooks:sawikibooks",
+    "wikibooks:shnwikibooks",
+    "wikibooks:siwikibooks",
+    "wikibooks:skwikibooks",
+    "wikibooks:slwikibooks",
+    "wikibooks:sqwikibooks",
+    "wikibooks:srwikibooks",
+    "wikibooks:svwikibooks",
+    "wikibooks:tawikibooks",
+    "wikibooks:tewikibooks",
+    "wikibooks:tgwikibooks",
+    "wikibooks:thwikibooks",
+    "wikibooks:tlwikibooks",
+    "wikibooks:trwikibooks",
+    "wikibooks:ttwikibooks",
+    "wikibooks:ukwikibooks",
+    "wikibooks:urwikibooks",
+    "wikibooks:viwikibooks",
+    "wikibooks:zhwikibooks",
+    "wikipedia:bhwiki",
+    "wikipedia:lmowiki",
+    "wikipedia:lnwiki",
+    "wikipedia:lowiki",
+    "wikipedia:ltgwiki",
+    "wikipedia:ltwiki",
+    "wikipedia:lvwiki",
+    "wikipedia:madwiki",
+    "wikipedia:magwiki",
+    "wikipedia:maiwiki",
+    "wikipedia:map_bmswiki",
+    "wikipedia:mdfwiki",
+    "wikipedia:mgwiki",
+    "wikipedia:mhrwiki",
+    "wikipedia:minwiki",
+    "wikipedia:miwiki",
+    "wikipedia:mkwiki",
+    "wikipedia:mlwiki",
+    "wikipedia:mniwiki",
+    "wikipedia:mnwiki",
+    "wikipedia:mnwwiki",
+    "wikipedia:moswiki",
+    "wikipedia:mrjwiki",
+    "wikipedia:mrwiki",
+    "wikipedia:mswiki",
+    "wikipedia:mtwiki",
+    "wikipedia:mwlwiki",
+    "wikipedia:myvwiki",
+    "wikipedia:mywiki",
+    "wikipedia:mznwiki",
+    "wikipedia:nahwiki",
+    "wikipedia:napwiki",
+    "wikipedia:nds_nlwiki",
+    "wikipedia:ndswiki",
+    "wikipedia:newiki",
+    "wikipedia:newwiki",
+    "wikipedia:niawiki",
+    "wikipedia:nlwiki",
+    "wikipedia:nnwiki",
+    "wikipedia:novwiki",
+    "wikipedia:nowiki",
+    "wikipedia:nqowiki",
+    "wikipedia:nrmwiki",
+    "wikipedia:nrwiki",
+    "wikipedia:nsowiki",
+    "wikipedia:nupwiki",
+    "wikipedia:nvwiki",
+    "wikipedia:nywiki",
+    "wikipedia:ocwiki",
+    "wikipedia:olowiki",
+    "wikipedia:omwiki",
+    "wikipedia:orwiki",
+    "wikipedia:oswiki",
+    "wikipedia:pagwiki",
+    "wikipedia:pamwiki",
+    "wikipedia:papwiki",
+    "wikipedia:pawiki",
+    "wikipedia:pcdwiki",
+    "wikipedia:pcmwiki",
+    "wikipedia:pdcwiki",
+    "wikipedia:pflwiki",
+    "wikipedia:piwiki",
+    "wikipedia:plwiki",
+    "wikipedia:pmswiki",
+    "wikipedia:pnbwiki",
+    "wikipedia:pntwiki",
+    "wikipedia:pplwiki",
+    "wikipedia:pswiki",
+    "wikipedia:ptwiki",
+    "wikipedia:pwnwiki",
+    "wikipedia:quwiki",
+    "wikipedia:rkiwiki",
+    "wikipedia:rmwiki",
+    "wikipedia:rmywiki",
+    "wikipedia:rnwiki",
+    "wikipedia:roa_rupwiki",
+    "wikipedia:roa_tarawiki",
+    "wikipedia:rowiki",
+    "wikipedia:rskwiki",
+    "wikipedia:ruewiki",
+    "wikipedia:ruwiki",
+    "wikipedia:rwwiki",
+    "wikipedia:sahwiki",
+    "wikipedia:satwiki",
+    "wikipedia:sawiki",
+    "wikipedia:scnwiki",
+    "wikipedia:scowiki",
+    "wikipedia:scwiki",
+    "wikipedia:sdwiki",
+    "wikipedia:sewiki",
+    "wikipedia:sgwiki",
+    "wikipedia:shiwiki",
+    "wikipedia:shnwiki",
+    "wikipedia:shwiki",
+    "wikipedia:simplewiki",
+    "wikipedia:siwiki",
+    "wikipedia:skrwiki",
+    "wikipedia:skwiki",
+    "wikipedia:slwiki",
+    "wikipedia:smnwiki",
+    "wikipedia:smwiki",
+    "wikipedia:snwiki",
+    "wikipedia:sowiki",
+    "wikipedia:sqwiki",
+    "wikipedia:srnwiki",
+    "wikipedia:srwiki",
+    "wikipedia:sswiki",
+    "wikipedia:stqwiki",
+    "wikipedia:stwiki",
+    "wikipedia:suwiki",
+    "wikipedia:svwiki",
+    "wikipedia:swwiki",
+    "wikipedia:sylwiki",
+    "wikipedia:szlwiki",
+    "wikipedia:szywiki",
+    "wikipedia:tawiki",
+    "wikipedia:taywiki",
+    "wikipedia:tcywiki",
+    "wikipedia:tddwiki",
+    "wikipedia:tetwiki",
+    "wikipedia:tewiki",
+    "wikipedia:tgwiki",
+    "wikipedia:thwiki",
+    "wikipedia:tigwiki",
+    "wikipedia:tiwiki",
+    "wikipedia:tkwiki",
+    "wikipedia:tlwiki",
+    "wikipedia:tlywiki",
+    "wikipedia:tnwiki",
+    "wikipedia:tokwiki",
+    "wikipedia:towiki",
+    "wikipedia:tpiwiki",
+    "wikipedia:trvwiki",
+    "wikipedia:trwiki",
+    "wikipedia:tswiki",
+    "wikipedia:ttwiki",
+    "wikipedia:tumwiki",
+    "wikipedia:twwiki",
+    "wikipedia:tyvwiki",
+    "wikipedia:tywiki",
+    "wikipedia:udmwiki",
+    "wikipedia:ugwiki",
+    "wikipedia:ukwiki",
+    "wikipedia:urwiki",
+    "wikipedia:uzwiki",
+    "wikipedia:vecwiki",
+    "wikipedia:vepwiki",
+    "wikipedia:vewiki",
+    "wikipedia:viwiki",
+    "wikipedia:vlswiki",
+    "wikipedia:vowiki",
+    "wikipedia:warwiki",
+    "wikipedia:wawiki",
+    "wikipedia:wowiki",
+    "wikipedia:wuuwiki",
+    "wikipedia:xalwiki",
+    "wikipedia:xhwiki",
+    "wikipedia:xmfwiki",
+    "wikipedia:yiwiki",
+    "wikipedia:yowiki",
+    "wikipedia:zawiki",
+    "wikipedia:zeawiki",
+    "wikipedia:zghwiki",
+    "wikipedia:zh_classicalwiki",
+    "wikipedia:zh_min_nanwiki",
+    "wikipedia:zh_yuewiki",
+    "wikipedia:zhwiki",
+    "wikipedia:zuwiki",
+    "wikiversity:ptwikiversity",
+    "wikiversity:ruwikiversity",
+    "wikiversity:slwikiversity",
+    "wikiversity:svwikiversity",
+    "wikiversity:zhwikiversity",
+    "wiktionary:lmowiktionary",
+    "wiktionary:lnwiktionary",
+    "wiktionary:lowiktionary",
+    "wiktionary:ltwiktionary",
+    "wiktionary:lvwiktionary",
+    "wiktionary:madwiktionary",
+    "wiktionary:mgwiktionary",
+    "wiktionary:minwiktionary",
+    "wiktionary:miwiktionary",
+    "wiktionary:mkwiktionary",
+    "wiktionary:mlwiktionary",
+    "wiktionary:mniwiktionary",
+    "wiktionary:mnwiktionary",
+    "wiktionary:mnwwiktionary",
+    "wiktionary:mrwiktionary",
+    "wiktionary:mswiktionary",
+    "wiktionary:mtwiktionary",
+    "wiktionary:mywiktionary",
+    "wiktionary:nahwiktionary",
+    "wiktionary:nawiktionary",
+    "wiktionary:ndswiktionary",
+    "wiktionary:newiktionary",
+    "wiktionary:niawiktionary",
+    "wiktionary:nlwiktionary",
+    "wiktionary:nnwiktionary",
+    "wiktionary:nowiktionary",
+    "wiktionary:ocwiktionary",
+    "wiktionary:omwiktionary",
+    "wiktionary:orwiktionary",
+    "wiktionary:pawiktionary",
+    "wiktionary:plwiktionary",
+    "wiktionary:pnbwiktionary",
+    "wiktionary:pswiktionary",
+    "wiktionary:ptwiktionary",
+    "wiktionary:quwiktionary",
+    "wiktionary:roa_rupwiktionary",
+    "wiktionary:rowiktionary",
+    "wiktionary:ruwiktionary",
+    "wiktionary:rwwiktionary",
+    "wiktionary:satwiktionary",
+    "wiktionary:sawiktionary",
+    "wiktionary:scnwiktionary",
+    "wiktionary:sdwiktionary",
+    "wiktionary:sgwiktionary",
+    "wiktionary:shnwiktionary",
+    "wiktionary:shwiktionary",
+    "wiktionary:shywiktionary",
+    "wiktionary:simplewiktionary",
+    "wiktionary:siwiktionary",
+    "wiktionary:skrwiktionary",
+    "wiktionary:skwiktionary",
+    "wiktionary:slwiktionary",
+    "wiktionary:smwiktionary",
+    "wiktionary:sowiktionary",
+    "wiktionary:sqwiktionary",
+    "wiktionary:srwiktionary",
+    "wiktionary:sswiktionary",
+    "wiktionary:stwiktionary",
+    "wiktionary:suwiktionary",
+    "wiktionary:svwiktionary",
+    "wiktionary:swwiktionary",
+    "wiktionary:tawiktionary",
+    "wiktionary:tcywiktionary",
+    "wiktionary:tewiktionary",
+    "wiktionary:tgwiktionary",
+    "wiktionary:thwiktionary",
+    "wiktionary:tiwiktionary",
+    "wiktionary:tkwiktionary",
+    "wiktionary:tlwiktionary",
+    "wiktionary:tnwiktionary",
+    "wiktionary:tpiwiktionary",
+    "wiktionary:trwiktionary",
+    "wiktionary:tswiktionary",
+    "wiktionary:ttwiktionary",
+    "wiktionary:ugwiktionary",
+    "wiktionary:ukwiktionary",
+    "wiktionary:urwiktionary",
+    "wiktionary:uzwiktionary",
+    "wiktionary:vecwiktionary",
+    "wiktionary:viwiktionary",
+    "wiktionary:vowiktionary",
+    "wiktionary:wawiktionary",
+    "wiktionary:wowiktionary",
+    "wiktionary:yiwiktionary",
+    "wiktionary:yuewiktionary",
+    "wiktionary:zghwiktionary",
+    "wiktionary:zh_min_nanwiktionary",
+    "wiktionary:zhwiktionary",
+    "wiktionary:zuwiktionary"
+   ],
+   "median_relative_difference_of_the_different": 0.002185505121413109,
+   "on_different_sides_of_10000_articles": [],
+   "only_in_the_data_file_lists": [
+    "wikipedia:tenwiki",
+    "wikipedia:test2wiki",
+    "wikipedia:testwiki",
+    "wikiversity:betawikiversity"
+   ],
+   "only_in_the_live_list": [],
+   "open_in_both": 615,
+   "open_in_both_with_two_counts": 318
+  },
+  "note": "added by decision D73, not part of the registered plan: the Wikimedia part from Wikimedia's official data files",
+  "unmapped_language_codes": [
+   "beta",
+   "bh",
+   "nah",
+   "test",
+   "test2"
+  ],
+  "wikimedia_from_100000_articles": {
+   "n_cells_total": 5096160,
+   "n_living_languages": 7078,
+   "per_level_languages_with_structured": {
+    "0": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "1": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "2": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "3": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "4": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "5": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "6": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "7": {
+     "ci95": [
+      3.576965626419671e-06,
+      0.0007869234778551177
+     ],
+     "k": 1,
+     "n": 7078,
+     "p": 0.00014128284826222097
+    },
+    "8": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    }
+   },
+   "primary": {
+    "gini_structured_coverage_across_languages": 0.9832153131643377,
+    "languages_with_structured_ge_25pct": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "languages_with_zero_structured_open": {
+     "ci95": [
+      0.9799145054107987,
+      0.9860528999190993
+     ],
+     "k": 6959,
+     "n": 7078,
+     "p": 0.9831873410567957
+    },
+    "median_language_structured_coverage": 0.0,
+    "share_cells_any_open": {
+     "ci95": [
+      0.022912550943293846,
+      0.023173279108942773
+     ],
+     "k": 117429,
+     "n": 5096160,
+     "p": 0.023042643873033813
+    },
+    "share_cells_structured_open": {
+     "ci95": [
+      0.009272659199589351,
+      0.009440027326805772
+     ],
+     "k": 47680,
+     "n": 5096160,
+     "p": 0.0093560641738093
+    }
+   },
+   "sensitivity_including_non_commercial": {
+    "cells_added_by_nc_only": 432,
+    "share_cells_any": {
+     "ci95": [
+      0.022997086873800362,
+      0.023258282498997744
+     ],
+     "k": 117861,
+     "n": 5096160,
+     "p": 0.023127413581991146
+    }
+   },
+   "tests": {
+    "H1": {
+     "alternative": "less",
+     "holm_threshold": 0.025,
+     "k": 119,
+     "n": 7078,
+     "p": 4.0363694164777935e-177,
+     "p0": 0.1,
+     "reject_h0": true
+    },
+    "H2": {
+     "alternative": "early > tertiary",
+     "early_only": 0,
+     "holm_threshold": 0.05,
+     "p": 1.0,
+     "reject_h0": false,
+     "tertiary_only": 0
+    }
+   }
+  },
+  "wikimedia_from_10000_articles": {
+   "n_cells_total": 5096160,
+   "n_living_languages": 7078,
+   "per_level_languages_with_structured": {
+    "0": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "1": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "2": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "3": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "4": {
+     "ci95": [
+      0.00048808954259491245,
+      0.002225847071348003
+     ],
+     "k": 8,
+     "n": 7078,
+     "p": 0.0011302627860977678
+    },
+    "5": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "6": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "7": {
+     "ci95": [
+      8.74162902705797e-05,
+      0.001238160757912534
+     ],
+     "k": 3,
+     "n": 7078,
+     "p": 0.0004238485447866629
+    },
+    "8": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    }
+   },
+   "primary": {
+    "gini_structured_coverage_across_languages": 0.983475502113648,
+    "languages_with_structured_ge_25pct": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "languages_with_zero_structured_open": {
+     "ci95": [
+      0.9799145054107987,
+      0.9860528999190993
+     ],
+     "k": 6959,
+     "n": 7078,
+     "p": 0.9831873410567957
+    },
+    "median_language_structured_coverage": 0.0,
+    "share_cells_any_open": {
+     "ci95": [
+      0.022977518330423382,
+      0.02323860582928128
+     ],
+     "k": 117761,
+     "n": 5096160,
+     "p": 0.02310779096417695
+    },
+    "share_cells_structured_open": {
+     "ci95": [
+      0.009428948424779237,
+      0.00959769980094049
+     ],
+     "k": 48480,
+     "n": 5096160,
+     "p": 0.009513045116322878
+    }
+   },
+   "sensitivity_including_non_commercial": {
+    "cells_added_by_nc_only": 432,
+    "share_cells_any": {
+     "ci95": [
+      0.023062054614134943,
+      0.0233236088661356
+     ],
+     "k": 118193,
+     "n": 5096160,
+     "p": 0.023192560673134282
+    }
+   },
+   "tests": {
+    "H1": {
+     "alternative": "less",
+     "holm_threshold": 0.025,
+     "k": 119,
+     "n": 7078,
+     "p": 4.0363694164777935e-177,
+     "p0": 0.1,
+     "reject_h0": true
+    },
+    "H2": {
+     "alternative": "early > tertiary",
+     "early_only": 0,
+     "holm_threshold": 0.05,
+     "p": 1.0,
+     "reject_h0": false,
+     "tertiary_only": 0
+    }
+   }
+  },
+  "wikimedia_from_1000_articles": {
+   "n_cells_total": 5096160,
+   "n_living_languages": 7078,
+   "per_level_languages_with_structured": {
+    "0": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "1": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "2": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "3": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "4": {
+     "ci95": [
+      0.003564766735865616,
+      0.007034532842648421
+     ],
+     "k": 36,
+     "n": 7078,
+     "p": 0.005086182537439954
+    },
+    "5": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "6": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "7": {
+     "ci95": [
+      0.0005815912688218504,
+      0.002412411247829646
+     ],
+     "k": 9,
+     "n": 7078,
+     "p": 0.0012715456343599886
+    },
+    "8": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    }
+   },
+   "primary": {
+    "gini_structured_coverage_across_languages": 0.9840655022605264,
+    "languages_with_structured_ge_25pct": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "languages_with_zero_structured_open": {
+     "ci95": [
+      0.9799145054107987,
+      0.9860528999190993
+     ],
+     "k": 6959,
+     "n": 7078,
+     "p": 0.9831873410567957
+    },
+    "median_language_structured_coverage": 0.0,
+    "share_cells_any_open": {
+     "ci95": [
+      0.02412642825500393,
+      0.024393782365914655
+     ],
+     "k": 123632,
+     "n": 5096160,
+     "p": 0.024259834856048476
+    },
+    "share_cells_structured_open": {
+     "ci95": [
+      0.00996037470833672,
+      0.010133743296383089
+     ],
+     "k": 51200,
+     "n": 5096160,
+     "p": 0.010046780320869047
+    }
+   },
+   "sensitivity_including_non_commercial": {
+    "cells_added_by_nc_only": 432,
+    "share_cells_any": {
+     "ci95": [
+      0.024210970553688857,
+      0.024478779387868372
+     ],
+     "k": 124064,
+     "n": 5096160,
+     "p": 0.02434460456500581
+    }
+   },
+   "tests": {
+    "H1": {
+     "alternative": "less",
+     "holm_threshold": 0.025,
+     "k": 119,
+     "n": 7078,
+     "p": 4.0363694164777935e-177,
+     "p0": 0.1,
+     "reject_h0": true
+    },
+    "H2": {
+     "alternative": "early > tertiary",
+     "early_only": 0,
+     "holm_threshold": 0.05,
+     "p": 1.0,
+     "reject_h0": false,
+     "tertiary_only": 0
+    }
+   }
+  }
+ },
+ "download": {
+  "datafiles_summary": {
+   "closed": 87,
+   "data_file_asked_for": 618,
+   "editions_listed": 705,
+   "finished_utc": "2026-12-25T16:45:36Z",
+   "pause_seconds": 5.0,
+   "special_private_or_fishbowl": 0,
+   "unmapped_language_codes": [
+    "beta",
+    "bh",
+    "nah",
+    "test",
+    "test2"
+   ],
+   "with_an_article_count": 618,
+   "without_a_data_file_or_count": 0
+  },
+  "environment": {
+   "commit_of_this_workflow": "d03834162314b780f76826619c59f7cacc2b4840",
+   "machine": "Linux 7.0.0-1021-aws / ubuntu26 20261214.36.1",
+   "pycountry": "26.2.16",
+   "python": "Python 3.13.18",
+   "registered_commit": "7bdf0c53c00d3276236d79a870f73befb7158b68",
+   "run_id": "51803312222",
+   "run_url": "https://github.com/keyur140/Vidya-Open/actions/runs/51803312222",
+   "sha256_of_the_registered_program": "c52a11c7e9f984175ab90eb5f692de849ce99eaff767030ddce135ea383b485e",
+   "started_utc": "2026-12-25T14:58:27Z"
+  },
+  "fetch_report": {
+   "gutenberg_catalog": {
+    "records": 528
+   },
+   "kiwix_opds": {
+    "records": 10348
+   },
+   "wiki_stat_errors": [
+    "https://lmo.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://lmo.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://ln.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://ln.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://lo.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://lo.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://lt.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://lt.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://lt.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://ltg.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://lv.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://lv.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mad.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mad.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mag.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mai.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://map-bms.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mdf.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mg.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://mg.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mg.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mhr.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mi.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mi.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://min.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://min.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://min.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mk.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://mk.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mk.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://ml.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://ml.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://ml.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mn.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mn.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mni.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mni.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mnw.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mnw.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mos.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mr.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://mr.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mr.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mrj.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://ms.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://ms.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://ms.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mt.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mt.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://mwl.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://my.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://my.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://myv.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://mzn.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://na.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://nap.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nds-nl.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nds.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nds.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://ne.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://ne.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://ne.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://new.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nia.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nia.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://nl.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://nl.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nl.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://nn.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nn.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://no.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://no.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://no.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://nov.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nqo.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nr.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nrm.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nso.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nup.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://nv.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://ny.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://oc.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://oc.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://oc.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://olo.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://om.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://om.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://or.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://or.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://os.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pa.wikibooks.org: HTTP Error 429: Too Many Requests",
+    "https://pa.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pa.wiktionary.org: HTTP Error 429: Too Many Requests",
+    "https://pag.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pam.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pap.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pcd.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pcm.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pdc.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pfl.wikipedia.org: HTTP Error 429: Too Many Requests",
+    "https://pi.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pl.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pl.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pl.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pms.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pnb.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pnb.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pnt.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ppl.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ps.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ps.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pt.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pt.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pt.wikiversity.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pt.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://pwn.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://qu.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://qu.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://rki.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://rm.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://rmy.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://rn.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ro.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ro.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ro.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://roa-rup.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://roa-rup.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://roa-tara.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://rsk.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ru.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ru.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ru.wikiversity.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ru.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://rue.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://rw.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://rw.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sa.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sa.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sa.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sah.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sat.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sat.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sc.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://scn.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://scn.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sco.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sd.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sd.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://se.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sg.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sg.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sh.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sh.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://shi.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://shn.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://shn.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://shn.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://shy.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://si.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://si.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://si.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://simple.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://simple.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sk.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sk.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sk.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://skr.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://skr.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sl.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sl.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sl.wikiversity.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sl.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sm.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sm.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://smn.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sn.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://so.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://so.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sq.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sq.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sq.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sr.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sr.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sr.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://srn.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ss.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ss.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://st.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://st.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://stq.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://su.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://su.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sv.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sv.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sv.wikiversity.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sv.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sw.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://sw.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://syl.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://szl.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://szy.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ta.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ta.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ta.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tay.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tcy.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tcy.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tdd.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://te.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://te.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://te.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tet.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tg.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tg.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tg.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://th.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://th.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://th.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ti.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ti.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tig.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tk.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tk.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tl.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tl.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tl.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tly.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tn.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tn.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://to.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tok.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tpi.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tpi.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tr.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tr.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tr.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://trv.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ts.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ts.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tt.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tt.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tt.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tum.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tw.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ty.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://tyv.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://udm.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ug.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ug.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://uk.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://uk.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://uk.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ur.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ur.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ur.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://uz.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://uz.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://ve.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vec.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vec.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vep.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vi.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vi.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vi.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vls.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vo.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://vo.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://wa.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://wa.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://war.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://wo.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://wo.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://wuu.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://xal.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://xh.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://xmf.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://yi.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://yi.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://yo.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://yue.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://za.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zea.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zgh.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zgh.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zh-classical.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zh-min-nan.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zh-min-nan.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zh-yue.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zh.wikibooks.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zh.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zh.wikiversity.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zh.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zu.wikipedia.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)",
+    "https://zu.wiktionary.org: HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+   ],
+   "wikimedia": {
+    "kept_after_threshold": 150,
+    "projects": 612,
+    "unmapped_codes": [
+     "bh",
+     "nah"
+    ]
+   }
+  },
+  "robots": {
+   "decision": {
+    "data_files_may_be_read": true,
+    "gutenberg_catalogue_may_be_read": true,
+    "kiwix_catalogue_may_be_read": true,
+    "registered_program_is_started": true,
+    "user_agent": "VidyaOpen/0.1 (open-science research; https://orcid.org/0009-0008-5261-043X)",
+    "wikimedia_live_interface_allowed_by_robots_txt": false,
+    "wikimedia_refuses_ai_crawlers_by_name": false
+   },
+   "sites": {
+    "gutenberg_catalogue": {
+     "ai_crawlers_refused_by_name": [],
+     "allowed_for_our_agent": true,
+     "bytes": 92,
+     "checked_utc": "2026-12-25T14:58:27Z",
+     "crawl_delay_seconds": null,
+     "robots_url": "https://www.gutenberg.org/robots.txt",
+     "sha256": "a1e35bb1a3344223bb406d3ead75b7e30e09e3463ea638ae580bc7ac5e7a744d",
+     "status": 200,
+     "target_url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
+    },
+    "kiwix_catalogue": {
+     "ai_crawlers_refused_by_name": [],
+     "allowed_for_our_agent": true,
+     "bytes": 4100,
+     "checked_utc": "2026-12-25T14:58:27Z",
+     "crawl_delay_seconds": null,
+     "robots_url": "https://library.kiwix.org/robots.txt",
+     "sha256": "84ef7c470aad06f16cfcd294c67646057d02046a251a2b9dba3c28f18bce77a9",
+     "status": 200,
+     "target_url": "https://library.kiwix.org/catalog/v2/entries?count=-1"
+    },
+    "wikimedia_data_files": {
+     "ai_crawlers_refused_by_name": [],
+     "allowed_for_our_agent": true,
+     "checked_utc": "2026-12-25T14:58:27Z",
+     "note": "no robots.txt: nothing is disallowed",
+     "robots_url": "https://dumps.wikimedia.org/robots.txt",
+     "status": 404,
+     "target_url": "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-site_stats.sql.gz"
+    },
+    "wikimedia_live_interface": {
+     "ai_crawlers_refused_by_name": [],
+     "allowed_for_our_agent": false,
+     "bytes": 17445,
+     "checked_utc": "2026-12-25T14:58:27Z",
+     "crawl_delay_seconds": null,
+     "robots_url": "https://meta.wikimedia.org/robots.txt",
+     "sha256": "8fade68ce6bf16c4086e8a8a15d898a29c853e8e831f88e38057c88f1399063f",
+     "status": 200,
+     "target_url": "https://meta.wikimedia.org/w/api.php?action=sitematrix&format=json&smtype=language"
+    },
+    "wikimedia_site_lists": {
+     "ai_crawlers_refused_by_name": [],
+     "allowed_for_our_agent": true,
+     "checked_utc": "2026-12-25T14:58:27Z",
+     "note": "no robots.txt: nothing is disallowed",
+     "robots_url": "https://noc.wikimedia.org/robots.txt",
+     "status": 404,
+     "target_url": "https://noc.wikimedia.org/conf/dblists/closed.dblist"
+    }
+   }
+  },
+  "snapshots": {
+   "gutenberg_catalog": {
+    "bytes": 21303820,
+    "retrieved_utc": "2026-12-25T15:00:30Z",
+    "sha256": "585d9527f0e569be358c8941a811431c62794e22773bbb8088c1c464073c2841",
+    "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
+   },
+   "kiwix_opds": {
+    "bytes": 4448732,
+    "retrieved_utc": "2026-12-25T14:59:57Z",
+    "sha256": "9c6fc63391ccdba5600219a4bfb0323de5520601a4d79baa14225fb3be10fb6a",
+    "url": "https://library.kiwix.org/catalog/v2/entries?count=-1"
+   },
+   "wikimedia_sitematrix": {
+    "bytes": 144107,
+    "retrieved_utc": "2026-12-25T14:58:28Z",
+    "sha256": "d77f5bde7770e16bbf24cb1a14e7f1285f9e6420ee6b9a4b7010964037798815",
+    "url": "https://meta.wikimedia.org/w/api.php?action=sitematrix&format=json&smtype=language"
+   }
+  },
+  "source_tallies": {
+   "gutenberg": {
+    "rows": 79823,
+    "rows_of_type_text": 78572
+   },
+   "kiwix": {
+    "entries": 3706,
+    "entries_without_a_language": 0
+   },
+   "wikimedia": {
+    "of_these_closed": 86,
+    "records_before_threshold": 612,
+    "sites_in_the_four_projects": 701,
+    "sites_with_an_article_count": 318
+   }
+  }
+ },
+ "evidence": {
+  "by_source": {
+   "ck12": 2,
+   "gutenberg": 528,
+   "khan_academy": 8,
+   "kiwix_library": 10348,
+   "libretexts": 1,
+   "mit_ocw": 1,
+   "open_textbook_library": 1,
+   "openstax": 3,
+   "siyavula": 2,
+   "uis_data": 2,
+   "wikibooks": 6,
+   "wikipedia": 95,
+   "wikiversity": 3,
+   "wiktionary": 46
+  },
+  "evidence_rebuilt_from_the_stored_tables_is_the_registered_evidence": true,
+  "fetched_sources_included": true,
+  "records": 11046,
+  "status": "CONFIRMATORY-ELIGIBLE (after OSF freeze)"
+ },
+ "primary": {
+  "evidence": {
+   "fetched_sources_included": true,
+   "records": 11046,
+   "status": "CONFIRMATORY-ELIGIBLE (after OSF freeze)"
+  },
+  "n_cells_total": 5096160,
+  "n_fields": 80,
+  "n_levels": 9,
+  "n_living_languages": 7078,
+  "per_field_languages_with_structured": {
+   "0011": 119,
+   "0021": 119,
+   "0031": 119,
+   "0111": 119,
+   "0112": 119,
+   "0113": 119,
+   "0114": 119,
+   "0211": 119,
+   "0212": 119,
+   "0213": 119,
+   "0214": 119,
+   "0215": 119,
+   "0221": 119,
+   "0222": 119,
+   "0223": 119,
+   "0231": 119,
+   "0232": 119,
+   "0311": 119,
+   "0312": 119,
+   "0313": 119,
+   "0314": 119,
+   "0321": 119,
+   "0322": 119,
+   "0411": 119,
+   "0412": 119,
+   "0413": 119,
+   "0414": 119,
+   "0415": 119,
+   "0416": 119,
+   "0417": 119,
+   "0421": 119,
+   "0511": 119,
+   "0512": 119,
+   "0521": 119,
+   "0522": 119,
+   "0531": 119,
+   "0532": 119,
+   "0533": 119,
+   "0541": 119,
+   "0542": 119,
+   "0611": 119,
+   "0612": 119,
+   "0613": 119,
+   "0711": 119,
+   "0712": 119,
+   "0713": 119,
+   "0714": 119,
+   "0715": 119,
+   "0716": 119,
+   "0721": 119,
+   "0722": 119,
+   "0723": 119,
+   "0724": 119,
+   "0731": 119,
+   "0732": 119,
+   "0811": 119,
+   "0812": 119,
+   "0821": 119,
+   "0831": 119,
+   "0841": 119,
+   "0911": 119,
+   "0912": 119,
+   "0913": 119,
+   "0914": 119,
+   "0915": 119,
+   "0916": 119,
+   "0917": 119,
+   "0921": 119,
+   "0922": 119,
+   "0923": 119,
+   "1011": 119,
+   "1012": 119,
+   "1013": 119,
+   "1014": 119,
+   "1015": 119,
+   "1021": 119,
+   "1022": 119,
+   "1031": 119,
+   "1032": 119,
+   "1041": 119
+  },
+  "per_level_languages_with_structured": {
+   "0": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   },
+   "1": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "2": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "3": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "4": {
+    "ci95": [
+     0.0003111514039691396,
+     0.0018441596908065918
+    ],
+    "k": 6,
+    "n": 7078,
+    "p": 0.0008476970895733258
+   },
+   "5": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "6": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "7": {
+    "ci95": [
+     8.74162902705797e-05,
+     0.001238160757912534
+    ],
+    "k": 3,
+    "n": 7078,
+    "p": 0.0004238485447866629
+   },
+   "8": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   }
+  },
+  "primary": {
+   "gini_structured_coverage_across_languages": 0.9834273347692417,
+   "languages_with_structured_ge_25pct": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "languages_with_zero_structured_open": {
+    "ci95": [
+     0.9799145054107987,
+     0.9860528999190993
+    ],
+    "k": 6959,
+    "n": 7078,
+    "p": 0.9831873410567957
+   },
+   "median_language_structured_coverage": 0.0,
+   "share_cells_any_open": {
+    "ci95": [
+     0.022912550943293846,
+     0.023173279108942773
+    ],
+    "k": 117429,
+    "n": 5096160,
+    "p": 0.023042643873033813
+   },
+   "share_cells_structured_open": {
+    "ci95": [
+     0.009397690107261238,
+     0.009566165778579017
+    ],
+    "k": 48320,
+    "n": 5096160,
+    "p": 0.009481648927820163
+   }
+  },
+  "sensitivity_including_non_commercial": {
+   "cells_added_by_nc_only": 432,
+   "share_cells_any": {
+    "ci95": [
+     0.022997086873800362,
+     0.023258282498997744
+    ],
+    "k": 117861,
+    "n": 5096160,
+    "p": 0.023127413581991146
+   }
+  },
+  "tests": {
+   "H1": {
+    "alternative": "less",
+    "holm_threshold": 0.025,
+    "k": 119,
+    "n": 7078,
+    "p": 4.0363694164777935e-177,
+    "p0": 0.1,
+    "reject_h0": true
+   },
+   "H2": {
+    "alternative": "early > tertiary",
+    "early_only": 0,
+    "holm_threshold": 0.05,
+    "p": 1.0,
+    "reject_h0": false,
+    "tertiary_only": 0
+   }
+  },
+  "top_languages": [
+   {
+    "any": 0.7778,
+    "code": "deu",
+    "structured": 0.7778
+   },
+   {
+    "any": 0.7778,
+    "code": "eng",
+    "structured": 0.7778
+   },
+   {
+    "any": 0.7778,
+    "code": "fra",
+    "structured": 0.7778
+   },
+   {
+    "any": 0.6667,
+    "code": "hun",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.7778,
+    "code": "ita",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.7778,
+    "code": "jpn",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6667,
+    "code": "afr",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.5556,
+    "code": "aka",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "amh",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "ara",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "aym",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "aze",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "bak",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "bel",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "ben",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "bis",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "bod",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "bos",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "bul",
+    "structured": 0.5556
+   },
+   {
+    "any": 0.6667,
+    "code": "cat",
+    "structured": 0.5556
+   }
+  ]
+ },
+ "sensitivity": {
+  "excluding_gutenberg": {
+   "n_cells_total": 5096160,
+   "n_living_languages": 7078,
+   "per_level_languages_with_structured": {
+    "0": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "1": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "2": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "3": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "4": {
+     "ci95": [
+      0.0003111514039691396,
+      0.0018441596908065918
+     ],
+     "k": 6,
+     "n": 7078,
+     "p": 0.0008476970895733258
+    },
+    "5": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "6": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "7": {
+     "ci95": [
+      8.74162902705797e-05,
+      0.001238160757912534
+     ],
+     "k": 3,
+     "n": 7078,
+     "p": 0.0004238485447866629
+    },
+    "8": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    }
+   },
+   "primary": {
+    "gini_structured_coverage_across_languages": 0.9834273347692417,
+    "languages_with_structured_ge_25pct": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "languages_with_zero_structured_open": {
+     "ci95": [
+      0.9799145054107987,
+      0.9860528999190993
+     ],
+     "k": 6959,
+     "n": 7078,
+     "p": 0.9831873410567957
+    },
+    "median_language_structured_coverage": 0.0,
+    "share_cells_any_open": {
+     "ci95": [
+      0.022908245885094918,
+      0.02316895022026141
+     ],
+     "k": 117407,
+     "n": 5096160,
+     "p": 0.02303832689711469
+    },
+    "share_cells_structured_open": {
+     "ci95": [
+      0.009397690107261238,
+      0.009566165778579017
+     ],
+     "k": 48320,
+     "n": 5096160,
+     "p": 0.009481648927820163
+    }
+   },
+   "sensitivity_including_non_commercial": {
+    "cells_added_by_nc_only": 432,
+    "share_cells_any": {
+     "ci95": [
+      0.022992781792144718,
+      0.023253953633772816
+     ],
+     "k": 117839,
+     "n": 5096160,
+     "p": 0.02312309660607202
+    }
+   },
+   "tests": {
+    "H1": {
+     "alternative": "less",
+     "holm_threshold": 0.025,
+     "k": 119,
+     "n": 7078,
+     "p": 4.0363694164777935e-177,
+     "p0": 0.1,
+     "reject_h0": true
+    },
+    "H2": {
+     "alternative": "early > tertiary",
+     "early_only": 0,
+     "holm_threshold": 0.05,
+     "p": 1.0,
+     "reject_h0": false,
+     "tertiary_only": 0
+    }
+   }
+  },
+  "including_non_commercial": {
+   "n_cells_total": 5096160,
+   "n_living_languages": 7078,
+   "per_level_languages_with_structured": {
+    "0": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "1": {
+     "ci95": [
+      0.01407597647572301,
+      0.020239015577325742
+     ],
+     "k": 120,
+     "n": 7078,
+     "p": 0.016953941791466517
+    },
+    "2": {
+     "ci95": [
+      0.01407597647572301,
+      0.020239015577325742
+     ],
+     "k": 120,
+     "n": 7078,
+     "p": 0.016953941791466517
+    },
+    "3": {
+     "ci95": [
+      0.01407597647572301,
+      0.020239015577325742
+     ],
+     "k": 120,
+     "n": 7078,
+     "p": 0.016953941791466517
+    },
+    "4": {
+     "ci95": [
+      0.0003111514039691396,
+      0.0018441596908065918
+     ],
+     "k": 6,
+     "n": 7078,
+     "p": 0.0008476970895733258
+    },
+    "5": {
+     "ci95": [
+      0.01407597647572301,
+      0.020239015577325742
+     ],
+     "k": 120,
+     "n": 7078,
+     "p": 0.016953941791466517
+    },
+    "6": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "7": {
+     "ci95": [
+      8.74162902705797e-05,
+      0.001238160757912534
+     ],
+     "k": 3,
+     "n": 7078,
+     "p": 0.0004238485447866629
+    },
+    "8": {
+     "ci95": [
+      3.576965626419671e-06,
+      0.0007869234778551177
+     ],
+     "k": 1,
+     "n": 7078,
+     "p": 0.00014128284826222097
+    }
+   },
+   "primary": {
+    "gini_structured_coverage_across_languages": 0.9834431157540139,
+    "languages_with_structured_ge_25pct": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "languages_with_zero_structured_open": {
+     "ci95": [
+      0.9797609844226742,
+      0.985924023524277
+     ],
+     "k": 6958,
+     "n": 7078,
+     "p": 0.9830460582085335
+    },
+    "median_language_structured_coverage": 0.0,
+    "share_cells_any_open": {
+     "ci95": [
+      0.022997086873800362,
+      0.023258282498997744
+     ],
+     "k": 117861,
+     "n": 5096160,
+     "p": 0.023127413581991146
+    },
+    "share_cells_structured_open": {
+     "ci95": [
+      0.009419570904909781,
+      0.009588239618845354
+     ],
+     "k": 48432,
+     "n": 5096160,
+     "p": 0.009503626259772064
+    }
+   },
+   "sensitivity_including_non_commercial": {
+    "cells_added_by_nc_only": 0,
+    "share_cells_any": {
+     "ci95": [
+      0.022997086873800362,
+      0.023258282498997744
+     ],
+     "k": 117861,
+     "n": 5096160,
+     "p": 0.023127413581991146
+    }
+   },
+   "tests": {
+    "H1": {
+     "alternative": "less",
+     "holm_threshold": 0.025,
+     "k": 119,
+     "n": 7078,
+     "p": 4.0363694164777935e-177,
+     "p0": 0.1,
+     "reject_h0": true
+    },
+    "H2": {
+     "alternative": "early > tertiary",
+     "early_only": 1,
+     "holm_threshold": 0.05,
+     "p": 0.5,
+     "reject_h0": false,
+     "tertiary_only": 0
+    }
+   }
+  },
+  "wikimedia_from_100000_articles": {
+   "n_cells_total": 5096160,
+   "n_living_languages": 7078,
+   "per_level_languages_with_structured": {
+    "0": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "1": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "2": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "3": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "4": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "5": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "6": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "7": {
+     "ci95": [
+      3.576965626419671e-06,
+      0.0007869234778551177
+     ],
+     "k": 1,
+     "n": 7078,
+     "p": 0.00014128284826222097
+    },
+    "8": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    }
+   },
+   "primary": {
+    "gini_structured_coverage_across_languages": 0.9832153131643377,
+    "languages_with_structured_ge_25pct": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "languages_with_zero_structured_open": {
+     "ci95": [
+      0.9799145054107987,
+      0.9860528999190993
+     ],
+     "k": 6959,
+     "n": 7078,
+     "p": 0.9831873410567957
+    },
+    "median_language_structured_coverage": 0.0,
+    "share_cells_any_open": {
+     "ci95": [
+      0.02291176820535041,
+      0.02317249203836252
+     ],
+     "k": 117425,
+     "n": 5096160,
+     "p": 0.023041858968321244
+    },
+    "share_cells_structured_open": {
+     "ci95": [
+      0.009272659199589351,
+      0.009440027326805772
+     ],
+     "k": 47680,
+     "n": 5096160,
+     "p": 0.0093560641738093
+    }
+   },
+   "sensitivity_including_non_commercial": {
+    "cells_added_by_nc_only": 432,
+    "share_cells_any": {
+     "ci95": [
+      0.02299630413159254,
+      0.023257495432681817
+     ],
+     "k": 117857,
+     "n": 5096160,
+     "p": 0.023126628677278577
+    }
+   },
+   "tests": {
+    "H1": {
+     "alternative": "less",
+     "holm_threshold": 0.025,
+     "k": 119,
+     "n": 7078,
+     "p": 4.0363694164777935e-177,
+     "p0": 0.1,
+     "reject_h0": true
+    },
+    "H2": {
+     "alternative": "early > tertiary",
+     "early_only": 0,
+     "holm_threshold": 0.05,
+     "p": 1.0,
+     "reject_h0": false,
+     "tertiary_only": 0
+    }
+   }
+  },
+  "wikimedia_from_1000_articles": {
+   "n_cells_total": 5096160,
+   "n_living_languages": 7078,
+   "per_level_languages_with_structured": {
+    "0": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    },
+    "1": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "2": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "3": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "4": {
+     "ci95": [
+      0.0019489002279367215,
+      0.004702126501896016
+     ],
+     "k": 22,
+     "n": 7078,
+     "p": 0.0031082226617688614
+    },
+    "5": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "6": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "7": {
+     "ci95": [
+      0.0003111514039691396,
+      0.0018441596908065918
+     ],
+     "k": 6,
+     "n": 7078,
+     "p": 0.0008476970895733258
+    },
+    "8": {
+     "ci95": [
+      0.0,
+      0.0005210396078672814
+     ],
+     "k": 0,
+     "n": 7078,
+     "p": 0.0
+    }
+   },
+   "primary": {
+    "gini_structured_coverage_across_languages": 0.983825041489081,
+    "languages_with_structured_ge_25pct": {
+     "ci95": [
+      0.013947100080900724,
+      0.0200854945892013
+     ],
+     "k": 119,
+     "n": 7078,
+     "p": 0.016812658943204294
+    },
+    "languages_with_zero_structured_open": {
+     "ci95": [
+      0.9799145054107987,
+      0.9860528999190993
+     ],
+     "k": 6959,
+     "n": 7078,
+     "p": 0.9831873410567957
+    },
+    "median_language_structured_coverage": 0.0,
+    "share_cells_any_open": {
+     "ci95": [
+      0.023683175346666224,
+      0.0239481311973767
+     ],
+     "k": 121367,
+     "n": 5096160,
+     "p": 0.023815382562556907
+    },
+    "share_cells_structured_open": {
+     "ci95": [
+      0.009694653454515036,
+      0.009865729660463333
+     ],
+     "k": 49840,
+     "n": 5096160,
+     "p": 0.009779912718595962
+    }
+   },
+   "sensitivity_including_non_commercial": {
+    "cells_added_by_nc_only": 432,
+    "share_cells_any": {
+     "ci95": [
+      0.023767715375221956,
+      0.024033130489432564
+     ],
+     "k": 121799,
+     "n": 5096160,
+     "p": 0.02390015227151424
+    }
+   },
+   "tests": {
+    "H1": {
+     "alternative": "less",
+     "holm_threshold": 0.025,
+     "k": 119,
+     "n": 7078,
+     "p": 4.0363694164777935e-177,
+     "p0": 0.1,
+     "reject_h0": true
+    },
+    "H2": {
+     "alternative": "early > tertiary",
+     "early_only": 0,
+     "holm_threshold": 0.05,
+     "p": 1.0,
+     "reject_h0": false,
+     "tertiary_only": 0
+    }
+   }
+  }
+ },
+ "study": "Study 1, Free Education Atlas (registered plan, section 4; decision D73)"
+}

@@ -96,6 +96,16 @@ def compare(live_sites, live_counts, df_sites, threshold) -> dict:
     }
 
 
+def write_manifest(evidence_path: Path, fetch: Path, out: Path) -> None:
+    """SHA-256 of every input table and of the result (the first run stopped here, after result.json was written: D73 addendum 3)."""
+    tables = {f"fetch/{f.name}": f for f in sorted(fetch.iterdir()) if f.is_file()}
+    write_json(out / "manifest.json", run_manifest(
+        "confirmatory_study1_atlas", inputs={"evidence": evidence_path, "snapshots": evidence_path.with_name("snapshots.json"), **tables},
+        outputs={"result": out / "result.json"},
+        params={"registered_commit": REGISTERED_COMMIT, "wikimedia_article_threshold": S.WIKI_ARTICLE_THRESHOLD, "sensitivity_thresholds": [1_000, 100_000]},
+        notes="Study 1 of the registered plan: analysis of the single download (decision D73)."))
+
+
 def main(evidence_path: Path, fetch: Path, out: Path, manifest: bool = True) -> dict:
     fields, langs = A.load_taxonomy()
     catalog = load_catalog()
@@ -146,10 +156,7 @@ def main(evidence_path: Path, fetch: Path, out: Path, manifest: bool = True) -> 
     out.mkdir(parents=True, exist_ok=True)
     write_json(out / "result.json", res)
     if manifest:
-        run_manifest("confirmatory_study1_atlas", inputs={"evidence": str(evidence_path.relative_to(ROOT)), "tables": str(fetch.relative_to(ROOT))},
-                     outputs={"result": str((out / "result.json").relative_to(ROOT))}, params={"registered_commit": REGISTERED_COMMIT,
-                     "wikimedia_article_threshold": S.WIKI_ARTICLE_THRESHOLD, "sensitivity_thresholds": [1_000, 100_000]},
-                     notes="Study 1 of the registered plan: analysis of the single download (decision D73).")
+        write_manifest(evidence_path, fetch, out)
     p = primary["primary"]
     print(json.dumps({"primary": {k: (v if not isinstance(v, dict) else {x: v[x] for x in ("k", "n", "p", "ci95") if x in v}) for k, v in p.items()},
                       "H1": primary["tests"]["H1"], "H2": primary["tests"]["H2"], "H2_label": res["H2_label"]}, indent=1, default=str))
@@ -162,5 +169,9 @@ if __name__ == "__main__":
     ap.add_argument("--fetch", type=Path, default=ROOT / "runs" / "confirmatory" / "study1" / "fetch")
     ap.add_argument("--out", type=Path, default=ROOT / "runs" / "confirmatory" / "study1")
     ap.add_argument("--no-manifest", action="store_true", help="for a trial on made-up evidence outside the repository")
+    ap.add_argument("--manifest-only", action="store_true", help="write the manifest of a stored result; no analysis")
     a = ap.parse_args()
+    if a.manifest_only:
+        write_manifest(a.evidence, a.fetch, a.out)
+        sys.exit(0)
     main(a.evidence, a.fetch, a.out, manifest=not a.no_manifest)

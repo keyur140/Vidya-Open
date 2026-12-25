@@ -3411,3 +3411,44 @@ The cross-check is started again with the rules of addendum 1. (By a slip I firs
 #### In plain words (D73 addendum 2)
 The check beside the Atlas result did not work because my small program could not read the files, not because Wikimedia said no. The program is
 corrected and reads them again, slowly.
+
+### D73 addendum 3 (2026-12-25, 16:48 London): Study 1: the result
+
+**The cross-check could be read.** Run [51810143089](https://github.com/keyur140/Vidya-Open/actions/runs/51810143089), 15:52 to 16:45 UTC, 5 seconds
+between requests: all 618 data files answered and every one gave a count. The tables were committed (23e6c1d) before the analysis was run at 16:47.
+The author had been given the sentence for OSF at 15:49 and had not said by then whether it was entered. The date is on record here and on GitHub, as D73 and
+DEV-4 say.
+
+**Registered result** (`runs/confirmatory/study1/result.json`, SHA-256 `3936eafd50f3e5257b1b86c69ffce780423a5d646c068579831d242d2b0fea83`; the eight analysis files are
+identical to the registered commit). 5,096,160 cells: 80 fields, 9 levels, 7,078 living languages.
+
+| Measure | Registered | With Wikimedia's data files (added check) |
+|---|---|---|
+| Cells with structured open material | 48,320 (0.95%) | 48,480 (0.95%) |
+| Cells with any open material | 117,429 (2.30%) | 117,761 (2.31%) |
+| Languages with no structured open material | 6,959 (98.32%) | 6,959 (98.32%) |
+| Languages with structured material in at least 25% of their cells (H1) | 119 (1.68%; exact 95% interval 1.39% to 2.01%) | 119 (1.68%) |
+| Gini index across languages; median | 0.983; 0 | 0.983; 0 |
+
+- **H1** (fewer than 10% of living languages reach 25%): the estimate is 1.68%. Descriptive, no claim of significance (plan 4.6).
+- **H2** (early years more widespread than bachelor's level): 0 languages have early-years material only and 0 bachelor's level only, so the data say
+  nothing about it. Exploratory, as the plan requires: the manual evidence file is empty.
+- **Sensitivity** (cells with any open material): 2.31% with non-commercial material, 2.38% with Wikimedia editions from 1,000 articles, 2.30% from 100,000
+  articles, 2.30% without Project Gutenberg.
+
+**The missing Wikimedia editions.** Addendum 1 said that the result will be too low for 164 languages. That is so for single languages, but it changes the
+totals very little: 332 more cells with any material and 160 more with structured material when all editions are counted. One reason: the added check finds 86 more languages with a Wikipedia of at least 10,000 articles, and 85 of them have a Wikipedia package in the Kiwix catalogue. Where
+both readings have a count (318 editions), 77 are equal and half of the others differ by at most 0.22%. No edition lies on different sides of 10,000 articles. One data file is far off: the
+English Wikipedia has 7,280,841 articles in the live answer and 727,288 in the data file. I do not know why; both are above every limit used here.
+
+**How to read the numbers.** The registered mapping is generous. A Kiwix package named PhET, Wikibooks, Wikiversity or LibreTexts counts as structured material for all 80 fields at levels
+1, 2, 3, 5 and 6. For 47 of the 119 languages the only such package is PhET, a set of physics and mathematics simulations. So "at least 25% of the cells" means in practice
+"at least one such package exists". The share of covered cells is an upper estimate for the fields of these languages. On the other side, sources that no catalogue lists are not seen at all.
+
+**A fault in my program.** The analysis wrote its result and then stopped while writing the manifest, because it was given a folder where a file was expected. Only that step
+was repaired. The analysis repeated afterwards in a scratch folder gives the same file, byte for byte.
+
+#### In plain words (D73 addendum 3)
+Of the 7,078 living languages, we found open textbooks, courses or simulations for 119. For 6,959 we found none. If you take every subject, level and language
+together, some open material exists for 2.3% of the combinations. The counting is generous, because one package counts for all subjects. The editions that Wikimedia did not let us count
+make almost no difference to these totals; we checked that with its official files.

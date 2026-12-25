@@ -41,7 +41,7 @@ timeline
     17 Dec 2026 : First public release 0.1.0 on GitHub : Live app page and wiki : Research plan registered on OSF (doi 10.17605/OSF.IO/2GE6C)
     18 Dec 2026 : A starter lesson for every field and level : Registered runs done once: P1 and P2 hold
     18 to 25 Dec 2026 : Small-model part of the plan done once, as registered: H5 holds for 2 of 4 models : 17,715 lessons for open-curriculum topics written, read blind and audited : Their 35,430 facts put to the 3-source check, 1 of 17,715 lessons confirmed in full
-    25 Dec 2026 : Lesson finder checked once on 80 new searches, as registered: right lesson in the first three for 65 : Registered cross-check of every England key point started
+    25 Dec 2026 : Lesson finder checked once on 80 new searches, as registered: right lesson in the first three for 65 : The Atlas downloaded and analysed once, as registered: structured open material for 119 of 7,078 living languages : Registered cross-check of every England key point and translation check on FLORES-200 started
     Next : Native-speaker review
 ```
 
@@ -87,7 +87,7 @@ timeline
 
 **Is it up to date?** The rule is that facts are re-checked on every new version, any time on demand, and whenever a source page changes (decision D10). Each lesson shows the date it was last checked, and a lesson not re-checked for 30 days is marked 're-check due'. Today the starter lessons in the app carry the check of 13 November 2026, so they show 're-check due'; they were checked again in the registered run of 18 December 2026, and that result comes into the app with the next release.
 
-**How sure can we be?** The final tests were written down in advance in an OSF preregistration (registered on 17 December 2026, https://doi.org/10.17605/OSF.IO/2GE6C), so the rules cannot be changed after seeing results. Each registered test is run once and reported whatever it shows, in [BENCHMARKS.md](BENCHMARKS.md) and [DECISIONS.md](DECISIONS.md), with every departure from the plan listed in `deviations.json`. Done so far: the fact-checker safety test, the outside tests, the AI teacher tests, the small-model study and the lesson finder check. Still open on 25 December 2026: the Atlas (Study 1), the full England cross-check (running) and the translation check on FLORES-200 (Study 5). Numbers marked as practice or development on this page come from before the freeze and guided the design. Every file has a SHA-256 fingerprint, so anyone can re-run everything and check that nothing was altered.
+**How sure can we be?** The final tests were written down in advance in an OSF preregistration (registered on 17 December 2026, https://doi.org/10.17605/OSF.IO/2GE6C), so the rules cannot be changed after seeing results. Each registered test is run once and reported whatever it shows, in [BENCHMARKS.md](BENCHMARKS.md) and [DECISIONS.md](DECISIONS.md), with every departure from the plan listed in `deviations.json`. Done so far: the fact-checker safety test, the outside tests, the AI teacher tests, the small-model study, the lesson finder check and the Atlas (Study 1). Still running on 25 December 2026: the full England cross-check and the translation check on FLORES-200 (Study 5). Numbers marked as practice or development on this page come from before the freeze and guided the design. Every file has a SHA-256 fingerprint, so anyone can re-run everything and check that nothing was altered.
 
 <details><summary><b>Word list</b> (what the technical words mean)</summary>
 
@@ -154,7 +154,7 @@ Every chart is drawn by code from the result files in this repository (`scripts/
 | **Offline app (PWA)** | Lessons, practice, read-aloud, picture lessons for small children, encrypted local profiles, parent/teacher view, safety mode (opens as a working calculator), large text and high contrast, lesson packs added from a file or SD card (direct phone-to-phone sharing is not built yet) | ✅ Built, tested in headless Chrome (39/39 checks, including offline) |
 | **Mathematics pack** | 65 lessons from first numbers (age 0–2, with a grown-up) to Master's level, 2,486 exercises, a picture in every lesson | ✅ Every answer key independently re-checked |
 | **Verified tutor** | Sums are worked out by exact code. Explanations may only quote verified lesson text; any sentence that fails the check is blocked. Optional on-device AI (WebGPU). | ✅ Verifier tested; on-device AI is experimental |
-| **Study 1: Free Education Atlas** | Measures how much of the world's education exists free and openly licensed, per field × level × language | 🟡 Pipeline validated on synthetic data; real run needs one internet fetch |
+| **Study 1: Free Education Atlas** | Measures how much of the world's education exists free and openly licensed, per field × level × language | ✅ Registered run done (25 Dec 2026, downloaded once, analysed once). Structured open material was found for 119 of 7,078 living languages (1.68%); for 6,959 none was found. Any open material: 2.30% of 5,096,160 cells. Wikimedia refused 294 of 612 requests for an article count, which count as missing; an added check from its data files gives nearly the same shares. The counting rule is generous (one Kiwix package counts for all fields at several levels), and existing is not the same as good. [BENCHMARKS.md](BENCHMARKS.md), D73 |
 | **Study 2: Verified tutor** | Planted-error test of the verifier; small free models' accuracy by level | ✅ Registered runs done (18 to 25 Dec 2026, each once). Tutor: 0 of 481 genuine lesson lines wrongly rejected (P2 holds) and 2,010 of 2,023 planted errors caught (H3 holds). Small models: accuracy fell as the level rose for 2 of 4 (H5 supported for qwen2.5:1.5b and OLMo-2 1B, not supported for smollm2:1.7b and phi3.5:3.8b). [BENCHMARKS.md](BENCHMARKS.md) |
 | **Study 3: AI-written lessons** | What share of lessons written by a small open model pass the strict citation gate | ✅ Registered run done (estimation only): lessons fit to ship 0 of 65 (smollm2:1.7b), 13 of 65 (qwen2.5:1.5b), 0 of 65 (OLMo-2 1B) and 0 of 65 (phi3.5:3.8b). [BENCHMARKS.md](BENCHMARKS.md) |
 | **Exploratory E1: synthetic learners** | Simulated learners (Bayesian Knowledge Tracing) test whether "mastered" really means mastered | ✅ Done. It found lucky-streak "mastery" on yes/no questions (5.8%). Fix (decision D5): those questions are now typed, the rule is guess-aware, and failed reviews withdraw mastery. Typed answers: 0/3,809 false; remaining 2-choice picture questions: 0.3% |
@@ -200,9 +200,10 @@ After the first visit the app works fully offline. To share it without internet,
 ```bash
 pip install -r requirements.txt
 python run_all.py                    # offline: build + all gates + studies that need no internet or model
-python -m pytest tests               # 143 unit and parity tests
+python -m pytest tests               # 157 unit and parity tests
 python verify.py                     # checks every file hash and rebuilds the pack byte-for-byte
-python run_all.py --fetch            # Study 1 for real (downloads public catalogues once)
+# Study 1 was downloaded once on 25 Dec 2026; repeat its analysis from the stored tables:
+python scripts/confirmatory/study1_atlas.py --no-manifest --out /tmp/atlas
 python run_all.py --model ollama:smollm2:1.7b   # Studies 2C and 3 with a free local model (install Ollama first)
 ```
 Results go to `reports/RESULTS.md` and `reports/results.json`; each step's record goes to `runs/<step>/manifest.json`.
@@ -233,7 +234,7 @@ Results go to `reports/RESULTS.md` and `reports/results.json`; each step's recor
 - **From age 0 to Master's level.** Vidi the owl, cartoon pictures, tap-to-count and read-aloud for small children; real university and Master's maths for older learners.
 - **Every language has a place.** All 7,078 living languages (ISO 639-3) have a slot. Communities can add packs without changing any code.
 - **Answers you can trust.** Exercise answers are checked twice by code. The tutor cannot make things up without being blocked.
-- **A map of the world's education gaps.** The Atlas will show, field by field and language by language, where free education is missing. Teachers, translators, charities and governments can then put effort where it is needed most.
+- **A map of the world's education gaps.** The Atlas shows, field by field and language by language, where free education is missing. Teachers, translators, charities and governments can then put effort where it is needed most.
 
 **How big could the impact be?** It depends on what gets built and used next. The honest picture:
 - **Today:** a learner can open 10,186 English lessons: 65 maths lessons and 1 geography lesson of the 19 starter subjects, the 10,119 lessons of the 51 England-curriculum courses from Oak National Academy, and 1 of the 17,715 lessons written for open-curriculum topics. Waiting until their facts are confirmed or a named expert approves them: the other 101 starter lessons, the 613 starter lessons added on 18 December 2026 and 17,714 of the 17,715 (28,614 English lessons exist in all). In each of 16 more languages there are 161 translated lessons, of which a learner can open the same 66: machine translation, then an AI review of every sentence and blind AI audits (all listed in BENCHMARKS.md). No native speaker has checked the translations yet, and no teacher or subject expert has read the lessons written by AI.
@@ -336,7 +337,7 @@ Improvement happens in three checkable ways.
 ## Roadmap
 
 1. Finish the registered cross-check of every Oak National Academy key point against other publishers (Study 4b, D72; running since 25 December 2026; all 11,030 lesson pages are read; D35, D36).
-2. Done on 17 December 2026: the research plan is registered on OSF (https://doi.org/10.17605/OSF.IO/2GE6C). Done since, each once: the fact-checker safety test and the sealed outside test (18 December), the AI teacher tests and the small-model study (Studies 2 and 3; 18 to 25 December), the lesson finder check (25 December). Open: the Atlas (Study 1) and the translation check on FLORES-200 (Study 5).
+2. Done on 17 December 2026: the research plan is registered on OSF (https://doi.org/10.17605/OSF.IO/2GE6C). Done since, each once: the fact-checker safety test and the sealed outside test (18 December), the AI teacher tests and the small-model study (Studies 2 and 3; 18 to 25 December), the lesson finder check and the Atlas (Study 1; both 25 December). Running: the translation check on FLORES-200 (Study 5).
 3. One release with the registered results and the English lessons of all nine levels, after the open parts of the plan are finished.
 4. Raise 3-source coverage: add more trusted publishers, and test a meaning-based matcher against the same planted false facts
    (today 3 publishers confirm very few facts, so subject lessons are held; maths is checked by code and is available).

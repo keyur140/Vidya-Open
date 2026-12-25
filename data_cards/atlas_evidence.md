@@ -7,12 +7,16 @@
 
 This card describes the list of places where free learning material exists, for each subject, level and language.
 It tells you where the data came from, its licence, and its weak points (for example: "material exists" does not mean "material is good").
+The list was downloaded once, on 25 December 2026. Wikipedia's owner stopped answering halfway because the program asked too fast, so part of
+its language editions is missing. We read the same numbers again from its official files; the overall result hardly changes.
 
 | | |
 |---|---|
-| What it is | Records saying "open learning material exists for field F, level L, language ℓ". They come from the catalog, three fetchers (Wikimedia sitematrix with article counts, Kiwix OPDS, Project Gutenberg CSV) and a team-recorded manual file |
-| Files | `catalog.yaml` (sources and licences), `snapshots.json` (SHA-256 of each download), `evidence.json` (parsed records), `manual_evidence.csv` |
-| Licence rules | Primary outcomes use only open licences. NC material appears only in a sensitivity analysis. |
-| Status in this release | Fetchers are built and unit-tested on fixtures, but **not yet run** (no internet in the build environment). Run `python run_all.py --fetch` once. |
-| Known biases | Existence is not quality. One Wikipedia edition can mark many cells. Sources listing "many" languages need manual evidence. Gutenberg levels are a fixed rule, not judged per book. |
+| What it is | 11,026 downloaded records saying "open learning material exists for field F, level L, language ℓ", from Wikimedia (150), the Kiwix catalogue (10,348) and Project Gutenberg (528, one for each language, field and level group), plus the 20 records that the catalogue file gives |
+| Files | `catalog.yaml` (sources and licences), `snapshots.json` (SHA-256, size and time of each download), `evidence.json` (parsed records), `manual_evidence.csv` (for records entered by the author; it holds none). Tables of the download and of the cross-check: `runs/confirmatory/study1/fetch/` |
+| When and how | 25 December 2026, 14:58 to 15:04 UTC, once, with the registered program, on a GitHub machine. The raw downloads are not kept |
+| Missing | 294 of the 612 open Wikimedia editions asked for their article count ("429 Too Many Requests"). They count as missing. An added check read all 618 editions from Wikimedia's data files on the same day |
+| Rule not kept | The registered program reads an address that Wikimedia's robots.txt disallows. The author allowed this once, as an exception (DECISIONS.md D73) |
+| Licence rules | Primary outcomes use only open licences. Non-commercial material appears only in a sensitivity analysis |
+| Known biases | Existence is not quality. One record can mark many cells: a Kiwix package such as the PhET simulations counts for all 80 fields at five levels, although it covers physics and mathematics; for 47 of the 119 living languages with structured material it is the only structured record. One Wikipedia edition also marks all fields. Sources listing "many" languages need manual evidence, and there is none, so material for the early years is undercounted. Gutenberg levels are a fixed rule, not judged per book |
 | Personal data | None |
