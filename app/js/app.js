@@ -251,6 +251,7 @@
     S.waitingPacks = S.prefs.reviewer ? [] : ids.slice(1).filter((id) => waitsOnly(id) && !approvedHere.has(id));
     for (let i = 0; i < S.waitingPacks.length; i++) tick();
     await Promise.all(ids.slice(1).filter((id) => !S.waitingPacks.includes(id)).map((id) => loadOne(id).then(put)));
+    if (S.prefs.reviewer) S.waitingPacks = ids.slice(1).filter((id) => waitsOnly(id) && !S.packs[id]);   // a reviewer's start without a connection and without copies: asked for again, and said, when the review list is opened
     S.packOrder = ids; orderPacks();
     await fingerprintLessons();
     await loadLanguagePacks(S.prefs.lang);
@@ -283,12 +284,12 @@
     } catch (e) { /* the copies stay; nothing depends on their removal */ }
   };
   function loadWaitingPacks(only) {
-    const run = async () => {
-      if (S.packsReady) await S.packsReady;                           // never beside the packs of the start
-      const ids = (S.waitingPacks || []).filter((id) => !S.packs[id] && (!only || only.includes(id)));
-      if (!ids.length) return 0;
-      S.waitingBusy = true; S.loading = { done: 0, total: ids.length };
+    const run = async () => {                                       // never fails: a screen that waits for it must always go on
       try {
+        if (S.packsReady) await S.packsReady;                         // never beside the packs of the start
+        const ids = (S.waitingPacks || []).filter((id) => !S.packs[id] && (!only || only.includes(id)));
+        if (!ids.length) return 0;
+        S.waitingBusy = true; S.loading = { done: 0, total: ids.length };
         const got = await Promise.all(ids.map(async (id) => {
           try {
             const p = await getJSON(`packs/${id}.json`); p._integrity = await verifyPack(p);
@@ -300,7 +301,7 @@
         if (n) { orderPacks(); S.finder = null; await fingerprintLessons(); }
         if (n && !S.prefs.reviewerPacks) { notePref("reviewerPacks"); }   // this device's copies are a reviewer's: never removed
         return n;
-      } finally { S.waitingBusy = false; }
+      } catch (e) { console.warn("waiting packs", e); return 0; } finally { S.waitingBusy = false; }
     };
     return (S.waitingLoad = (S.waitingLoad || Promise.resolve()).then(run, run));   // one fetch at a time: a second caller waits for the first
   }

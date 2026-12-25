@@ -17,7 +17,8 @@ number is worked out from app/data/packs_index.json, app/version.json and the pa
    a restart (only that pack is fetched at start).
 5. Service worker: the first visit does not save such a pack. A device that holds copies from the install list of
    18 to 25 Dec 2026 (put there by the test) removes them once. Offline, a reviewer is told that the list could not be
-   loaded and the app goes on. Online again, the review list fetches the packs, they are saved, and they are still there
+   loaded and the app goes on; after a restart in reviewer mode, still offline, the review list says it again and the
+   About page still counts the waiting lessons. Online again, the review list fetches the packs, they are saved, and they are still there
    after a restart without a connection. With reviewer mode switched off again the copies stay on the device, and they
    are read from it when reviewer mode is switched on without a connection.
 When the app holds no such pack, every check is reported as not applicable and the test passes."""
@@ -212,6 +213,14 @@ def main(chrome="/usr/bin/google-chrome"):
         pg.click("#btn-home"); pg.wait_for_selector(f"main [data-broad='{broad}']", timeout=30000)
         r["offline__a_reviewer_is_told_and_the_app_goes_on"] = told.startswith("The lesson list could not be loaded.") and pg.evaluate(loaded, ids) == 0
         notes["offline_message"] = told
+        again(pg, "Learner two")                                    # a reviewer's start, still without a connection and without copies
+        pg.evaluate("() => window.__vidya._test.viewReviewList()"); pg.wait_for_selector("#revpack")
+        pg.wait_for_selector(".toast", timeout=30000)
+        r["offline__a_reviewers_start_without_copies_is_told_at_the_review_list"] = (
+            " ".join(pg.inner_text(".toast").split()).startswith("The lesson list could not be loaded.") and pg.evaluate(loaded, ids) == 0)
+        pg.evaluate("() => window.__vidya._test.viewAbout()"); pg.wait_for_selector("#livecount")
+        r["offline__the_about_page_still_counts_the_waiting_lessons"] = [int(x.replace(",", "")) for x in pg.evaluate(
+            "() => [...document.querySelectorAll('#livecount bdi')].map((b) => b.innerText)")][1:2] == [all_waiting]
         pg.context.set_offline(False)                                 # online again: the review list fetches them
         pg.evaluate("() => window.__vidya._test.viewReviewList()"); pg.wait_for_selector("#revpack")
         r["offline__back_online_the_review_list_fetches_them"] = pg.evaluate(loaded, ids) == len(ids)

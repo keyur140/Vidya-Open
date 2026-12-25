@@ -2806,3 +2806,25 @@ Since 18 December the app made every phone download eleven files of lessons that
 facts are not confirmed. That was most of the first download. Now only a device with reviewer mode on fetches them.
 Learners see the same numbers as before, and the app is again as small to install as at release. The live app gets this
 with the merge.
+
+**Addendum 1 to D71 (2026-12-25, 07:50 London): a reviewer's start without a connection, and a fetch that cannot stop a screen.**
+Reading every change of the app since the live version once more, I found two gaps in D71 itself. Before D71 neither could
+happen, because the 11 packs were saved at install.
+1. When the app starts in reviewer mode without a connection, on a device that holds no copies of the 11 packs, the start
+   cannot fetch them. D71 then forgot them: the review list showed 101 waiting lessons where 714 wait, and said nothing.
+   The app now remembers which of these packs are missing after such a start. The review list asks for them again and
+   tells the reviewer when they still cannot be had, and the About page counts their waiting lessons from the index.
+2. The function that fetches these packs for a reviewer could end with an error if something in it failed unexpectedly,
+   and a screen that waited for it would then have stayed on the progress bar. It now always ends (with 0 packs in that
+   case). No such case was seen; this is a precaution.
+
+Tests: `waiting_packs_e2e` has 33 checks (2 new: such a start gets the message at the review list, and the About page
+still counts 714 waiting lessons), all pass. The 14 other short browser tests and the 125 unit tests pass on this build
+(install list 54 files, 3,814,877 bytes, 565,002 compressed). In the trial copy with topic packs the new test (33),
+`topics_e2e` (31) and review (22) pass. The accessibility, screen-size and answers tests were not run again for this
+addendum; they are run on the final build.
+
+### In plain words (D71, addendum 1)
+A teacher who opens the app in reviewer mode with no internet, on a device that never fetched the waiting lessons, is now
+told that part of the list is missing. Before this the list was just shorter. And a rare error can no longer leave a
+screen stuck on the progress bar.

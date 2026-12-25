@@ -411,9 +411,11 @@ click-through tests now run by themselves on GitHub.
 - A device that already holds the 11 packs fetches them once more at its first update (the old update code brings along what the
   device had). The new version then removes these copies once from a device that never used reviewer mode. A reviewer's copies are
   never removed.
+- A reviewer who starts the app without a connection, on a device without copies of these packs, is told at the review list that
+  lessons are missing (D71 addendum 1).
 - Found on the way: the subject tiles of an area followed the order in which the downloads arrived and could change places from
   one start to the next. They now keep the order of the list.
-- Tests: new browser test `tests/e2e/waiting_packs_e2e.py` (31 checks), now the seventh test of the GitHub job `browser-tests`;
+- Tests: new browser test `tests/e2e/waiting_packs_e2e.py` (33 checks), now the seventh test of the GitHub job `browser-tests`;
   3 new unit tests in `tests/test_added.py`; the navigation test no longer skips its right-to-left check when the packs of the
   language arrive late; `ISSUES.md` row 58.
 
