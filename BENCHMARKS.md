@@ -324,4 +324,5 @@ Side-by-side facts with Kolibri and Kiwix (no ranking): `runs/benchmarks/offline
 
 - All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.
 - Benchmarks with an older date were measured before all 16 languages were finished and are re-run before each release.
+- The lessons for open-curriculum topics were drafted, read and corrected by AI models of one family; no subject expert has read them. In the last sample audit 56 of 450 randomly drawn lessons still had a small fault.
 - Open problems and their state: `ISSUES.md`.

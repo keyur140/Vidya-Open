@@ -369,3 +369,28 @@ For every topic of the open school plans and course lists we could read, there i
 AI readers read every lesson, faults were corrected, and the reading was repeated. A first random check failed and is kept on record; the
 second one found no serious fault in 689 lessons, and small faults in about 1 in 8. These lessons stay hidden from learners until their
 facts are confirmed by three publishers or a named expert approves them.
+
+## 25 Dec 2026: the new lessons in the app, the review list repaired, browser tests on GitHub (D70)
+On the work branch. The lesson packs themselves follow when the three-source check has ended.
+- Packs: one pack for each detailed field and level (`vidya/subjects/topics.py`, `scripts/added_content/build_topics.py`). They are not
+  loaded when the app starts; a pack is downloaded the first time it is opened and checked against its fingerprint.
+- The rule for learners is unchanged: a lesson is shown only when three publishers confirmed every fact or a named expert approved
+  exactly that text. With reviewer mode on, every waiting lesson can be read and approved by name.
+- The app says plainly that these lessons were drafted by an AI model and that about 1 lesson in 8 still had a small fault in our own
+  sample check. Facts that are not confirmed are headed "Facts to check", not "Checked facts". The review screen can open the whole
+  lesson. 18 new interface texts, English only until the translation step.
+- **Fault repaired:** the review list showed only the first 120 waiting lessons, and a lesson that a teacher approved dropped off the
+  list (it stayed approved). In the app since 18 Dec 2026; two browser tests had failed since then without being seen. The list now
+  shows pages of 120 with a choice of subject and always lists approved lessons. The live app gets this with the merge.
+- Tests: `tests/test_topics.py` (10 tests) and `tests/e2e/topics_e2e.py` (31 checks); the accessibility and screen-size tests cover the
+  new screens. Six browser tests now run on GitHub at every push (job `browser-tests` in `.github/workflows/tests.yml`).
+- Tools for the end of the fact check (D69 addenda 23 and 24): a second check of a fact whose web search got no answer, the same for
+  the planted wrong facts, a second check of lessons changed after the run, and a gzip copy of the result file, which would be over
+  the 100 MB that GitHub accepts for one file.
+- Found on the way and listed in `ISSUES.md` (rows 53 to 57): 7 pictures with a number the lesson does not state; the strict language
+  test had not been run on the final interface of release 0.1.0 and finds left-over English on 34 screens in 10 languages (open).
+
+### In plain words
+The app can now carry the 17,715 new lessons in small sets that are fetched only when opened, and it still hides a lesson until its
+facts are confirmed or a named expert approves it. A fault in the teachers' review list was found and repaired, and the main
+click-through tests now run by themselves on GitHub.

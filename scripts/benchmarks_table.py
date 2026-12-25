@@ -123,7 +123,7 @@ def main():
     w('|---|---|---|---|---|---|---|---|')
     for a in A:
         w(f"| {LANG.get(a['language'], a['language'])} | {a['seed']} | {a['part']} | {a['n']:,} | {a['ok']:,} | {a['minor']:,} | {a['serious']} | {'PASS' if a['pass'] else '**FAIL**'} |")
-    tot = len(A); fl = sum(not a['pass'] for a in A)
+    tot = len(A); fl = sum(not a['pass'] for a in A); fl_translation = fl    # fl is used again for other tables below
     w(f'\nIn all: {tot} audits, {tot - fl} passed, **{fl} failed**; {sum(a["n"] for a in A):,} items graded.\n')
     # blind audits of the English lessons added after the registration (reported apart from the registered studies)
     AD = added_audits()
@@ -407,9 +407,19 @@ def main():
     w('## Known limits\n')
     w('- All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.')
     w('- Benchmarks with an older date were measured before all 16 languages were finished and are re-run before each release.')
+    if os.path.exists('runs/benchmarks/gap_lesson_readings.json'):
+        ga = [r for r in J('runs/benchmarks/gap_lesson_readings.json')['audits'] if r['part'] == 'A']
+        if ga:
+            w('- The lessons for open-curriculum topics were drafted, read and corrected by AI models of one family; no subject expert has '
+              f"read them. In the last sample audit {ga[-1]['minor']} of {ga[-1]['n']} randomly drawn lessons still had a small fault.")
+    if os.path.exists('runs/verify3_gaps/summary.json'):
+        S2 = J('runs/verify3_gaps/summary.json')
+        w(f"- The three-source check confirmed {S2['facts']['verified']:,} of {S2['facts']['n']:,} facts of those lessons. A fact that is held "
+          'is not shown to be wrong: the saved sources did not state it in words the verifier could match. '
+          f"{S2['lessons']['verified_all_facts']:,} of {S2['lessons']['n']:,} of those lessons are shown to learners; the others wait for a named expert.")
     w('- Open problems and their state: `ISSUES.md`.')
     open('BENCHMARKS.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
-    print('BENCHMARKS.md:', tot, 'audits,', fl, 'failed')
+    print('BENCHMARKS.md:', tot, 'translation audits,', fl_translation, 'failed')
 
 
 if __name__ == '__main__':
