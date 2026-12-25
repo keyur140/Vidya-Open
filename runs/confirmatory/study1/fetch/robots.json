@@ -1,0 +1,64 @@
+{
+ "decision": {
+  "data_files_may_be_read": true,
+  "gutenberg_catalogue_may_be_read": true,
+  "kiwix_catalogue_may_be_read": true,
+  "registered_program_is_started": true,
+  "user_agent": "VidyaOpen/0.1 (open-science research; https://orcid.org/0009-0008-5261-043X)",
+  "wikimedia_live_interface_allowed_by_robots_txt": false,
+  "wikimedia_refuses_ai_crawlers_by_name": false
+ },
+ "sites": {
+  "gutenberg_catalogue": {
+   "ai_crawlers_refused_by_name": [],
+   "allowed_for_our_agent": true,
+   "bytes": 92,
+   "checked_utc": "2026-12-25T14:58:27Z",
+   "crawl_delay_seconds": null,
+   "robots_url": "https://www.gutenberg.org/robots.txt",
+   "sha256": "a1e35bb1a3344223bb406d3ead75b7e30e09e3463ea638ae580bc7ac5e7a744d",
+   "status": 200,
+   "target_url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
+  },
+  "kiwix_catalogue": {
+   "ai_crawlers_refused_by_name": [],
+   "allowed_for_our_agent": true,
+   "bytes": 4100,
+   "checked_utc": "2026-12-25T14:58:27Z",
+   "crawl_delay_seconds": null,
+   "robots_url": "https://library.kiwix.org/robots.txt",
+   "sha256": "84ef7c470aad06f16cfcd294c67646057d02046a251a2b9dba3c28f18bce77a9",
+   "status": 200,
+   "target_url": "https://library.kiwix.org/catalog/v2/entries?count=-1"
+  },
+  "wikimedia_data_files": {
+   "ai_crawlers_refused_by_name": [],
+   "allowed_for_our_agent": true,
+   "checked_utc": "2026-12-25T14:58:27Z",
+   "note": "no robots.txt: nothing is disallowed",
+   "robots_url": "https://dumps.wikimedia.org/robots.txt",
+   "status": 404,
+   "target_url": "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-site_stats.sql.gz"
+  },
+  "wikimedia_live_interface": {
+   "ai_crawlers_refused_by_name": [],
+   "allowed_for_our_agent": false,
+   "bytes": 17445,
+   "checked_utc": "2026-12-25T14:58:27Z",
+   "crawl_delay_seconds": null,
+   "robots_url": "https://meta.wikimedia.org/robots.txt",
+   "sha256": "8fade68ce6bf16c4086e8a8a15d898a29c853e8e831f88e38057c88f1399063f",
+   "status": 200,
+   "target_url": "https://meta.wikimedia.org/w/api.php?action=sitematrix&format=json&smtype=language"
+  },
+  "wikimedia_site_lists": {
+   "ai_crawlers_refused_by_name": [],
+   "allowed_for_our_agent": true,
+   "checked_utc": "2026-12-25T14:58:27Z",
+   "note": "no robots.txt: nothing is disallowed",
+   "robots_url": "https://noc.wikimedia.org/robots.txt",
+   "status": 404,
+   "target_url": "https://noc.wikimedia.org/conf/dblists/closed.dblist"
+  }
+ }
+}
