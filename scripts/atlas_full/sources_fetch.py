@@ -478,12 +478,58 @@ def readers(out: Path) -> int:
     return 0
 
 
+
+def readers2(out: Path) -> int:
+    """Third readers (D75 addendum 4): LibreTexts' master catalogue, African Storybook's language names, StoryWeaver by language."""
+    log, res = [], {}
+    j = _json("https://commons.libretexts.org/api/v1/commons/mastercatalog", log)
+    if isinstance(j, dict):
+        res["libretexts"] = [{"library": b.get("library"), "subject": b.get("subject"), "license": b.get("license"),
+                              "tags": b.get("libraryTags"), "id": b.get("bookID")} for b in j.get("books", [])]
+    # African Storybook: the names of its language numbers, from the pairs of number and name in the book list page
+    rd = json.loads(sorted(ROOT.glob("runs/atlas_full/readers_*/readers.json"))[-1].read_text())
+    ids = {x.strip() for v in rd.get("african_storybook", {}).get("lang_values", {}) for x in v.split(",") if x.strip()}
+    if _allowed("https://www.africanstorybook.org/booklist.php"):
+        b = _get_slow("https://www.africanstorybook.org/booklist.php", log)
+        if b:
+            t = b.decode("utf-8", "replace")
+            pairs = {}
+            for m in re.finditer(r"['\"]?(\d{2,6})['\"]?\s*[:,=]\s*\{?\s*(?:name|title|label|lang(?:uage)?_?name)?\s*:?\s*['\"]([^'\"<>{}]{2,60})['\"]", t):
+                if m.group(1) in ids:
+                    pairs.setdefault(m.group(1), set()).add(m.group(2))
+            for m in re.finditer(r"value=['\"](\d{2,6})['\"][^>]*>\s*([^<]{2,60})<", t):
+                if m.group(1) in ids:
+                    pairs.setdefault(m.group(1), set()).add(m.group(2).strip())
+            res["african_storybook_language_names"] = {k: sorted(v)[:5] for k, v in pairs.items()}
+            res["african_storybook_ids_without_name"] = sorted(ids - set(pairs))
+        for u in ("https://www.africanstorybook.org/languages.php", "https://www.africanstorybook.org/api/languages"):
+            jj = _json(u, log)
+            res.setdefault("african_storybook_language_pages", {})[u] = {"status": log[-1].get("status"), "shape": _shape(jj) if isinstance(jj, (list, dict)) else (len(jj) if isinstance(jj, bytes) else None)}
+            if isinstance(jj, bytes):
+                t2 = jj.decode("utf-8", "replace")
+                for m in re.finditer(r"value=['\"](\d{2,6})['\"][^>]*>\s*([^<]{2,60})<", t2):
+                    if m.group(1) in ids:
+                        res.setdefault("african_storybook_language_names", {}).setdefault(m.group(1), []).append(m.group(2).strip())
+    # StoryWeaver: the number of books for each candidate language name (names seen in its first 2,000 books and in the
+    # Global Digital Library's list; the site's own filter list holds no languages)
+    cands = sorted(set(rd.get("storyweaver", {}).get("languages", {})) |
+                   {x["name"] for x in (rd.get("global_digital_library", {}).get("data") or []) if isinstance(x, dict) and x.get("name")})
+    res["storyweaver_by_language"] = {}
+    for nm in cands:
+        jj = _json(f"https://storyweaver.org.in/api/v1/books-search?language={urllib.parse.quote(nm)}&page=1&per_page=1", log)
+        if isinstance(jj, dict):
+            res["storyweaver_by_language"][nm] = jj.get("metadata", {}).get("hits")
+    F.write(out / "readers2.json", res)
+    F.write(out / "readers2_log.json", log)
+    return 0
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl", "discover", "readers"])
+    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl", "discover", "readers", "readers2"])
     ap.add_argument("--out", type=Path, required=True)
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     if a.stage == "index":
         sys.exit(index(a.out, a.out / "robots.json"))
-    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl, "discover": discover, "readers": readers}[a.stage](a.out))
+    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl, "discover": discover, "readers": readers, "readers2": readers2}[a.stage](a.out))
