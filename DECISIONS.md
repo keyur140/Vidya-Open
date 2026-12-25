@@ -3579,3 +3579,14 @@ but found no book in any edition. A check of one small edition (run 51827711203;
 why: the files put each row on a line of its own after `VALUES`, and my reader read only the line that holds `VALUES`. This is the same fault as
 in the first cross-check reader of Study 1 (D73 addendum 2); I did not carry that lesson over. The reader now takes every row of a statement up to
 its closing semicolon, and is tested on both forms. Because raw files are not kept, the stage runs once more. No count had been made.
+
+### D75 addendum 6 (2026-12-25, 19:03 London): the Wikibooks and Wikiversity tables, one storing fault, one name rule, before the count
+
+The `wikimedia` stage ran again with the fixed reader (run 51828426846, 380 files, all 200): 95 editions, 116,710 books, 66,293 categories.
+48,275 categories of the non-English editions have no link to an English category; they count only when their own name matches the table, which
+for most languages it does not. So the full Atlas sees fewer Wikibooks and Wikiversity subjects outside English than there are. Before any count,
+one rule was added to the name table: English Wikibooks names its subjects "Subject:Science/all books"; the ending "/all books" is now removed
+before matching, so that such a name counts for its subject and not as a list of books.
+
+The third readers (run 51825799271) finished, but GitHub refused to store their tables, because the branch carried the workflow file. The workflow
+now stores tables on a branch that holds only them; the stage runs again (the earlier tables are lost, nothing was counted from them).

@@ -257,6 +257,7 @@ def subject_fields(name: str) -> list[str]:
     the package table; names about book status or maintenance count for no subject; [] when nothing matches."""
     n = (name or "").lower().replace("_", " ")
     n = re.sub(r"^(subject|shelf|department|school|topic|portal):\s*", "", n)
+    n = re.sub(r"/all ?books$", "", n)              # English Wikibooks: "Subject:Science/all books" names the subject Science
     n = re.sub(r"\s+(text)?books?$", "", n)
     if _NO_SUBJECT.search(n):
         return []
