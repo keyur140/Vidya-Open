@@ -3001,3 +3001,189 @@ The research plan that was registered on OSF has four parts that are not finishe
 finished first and that one release follows. The first part asks other publishers whether they say the same as each
 key point of England's school lessons. About a sixth was done in November. The rest starts now, with the same checker,
 unchanged, in four processes side by side so that it takes hours and not days.
+
+### D72 addendum 1 (2026-12-25, 14:29 London): how the lesson finder is checked on new searches (written before any new search exists)
+
+**What the plan says** (section 6d-3). The share of the 80 development searches with the right lesson in the top 3 is
+reported, and: "Because the development set was used to tune the finder, a new set of 80 searches is written after the
+freeze (same kinds: spelling slips, everyday words, partial words, questions) and the finder is not changed before it
+is scored." The new set did not exist until today.
+
+**The finder is unchanged.** `app/js/search.js` (SHA-256 `5d76191b…c4fb`) and `app/data/search_words.json`
+(`519a400e…a186`) are byte-identical in the registered commit 7bdf0c5 and in today's build.
+
+**Who writes the searches.** In D27 the same author wrote the test searches and the finder's word list. This time a
+separate AI agent writes them, started with an empty context. It gets the descriptions of the 167 lessons of the
+frozen build (id, subject, ages, title, the lesson's one-sentence summary and its aims) and the instructions stored
+word for word in `data/search/confirmatory_writer_prompt.txt`. It does not get the finder's code, the word list, the
+lesson texts or the development searches. One agent, for writing only; as for the blind readings, its use is written
+down here first.
+
+**Which lesson each search is for.** Nobody chooses. The lessons are drawn with seed 7967 from the 167 lessons, for
+each kind without drawing a lesson twice, before any search is written (`scripts/confirmatory/finder_check.py draw`,
+stored in `data/search/confirmatory_draw.json`). In the development set the writer of the searches also chose the
+lessons, 56 of them.
+
+**How many.** As in the development set: 20 spelling slips, 38 everyday wordings, 10 questions and 12 partial words.
+24 spare tasks are drawn with them (6, 10, 4 and 4), 104 tasks in all.
+
+**Fixed rules for what is kept** (`finder_check.py assemble`). In the order of the draw, the first valid searches of
+each kind are kept, in lower case and without spaces at the ends, otherwise as written. A search is left out, and the
+reason stored, when the writer's row does not fit the task, when the writer gave no search for that lesson, when it is
+empty or longer than 60 characters, when it equals a development search or an earlier search of the set, or when a
+partial word is not one word of 3 to 6 letters. Nobody rewords a search. If a kind still ends short of its number,
+twice the missing number of further lessons is drawn for that kind with seed 7968 from the lessons not yet drawn for
+it (`finder_check.py extra`), a second agent of the same kind writes for them under the same instructions (only the
+file names and the number of tasks differ), and the rules are applied again. There is no third round: if a kind is
+short even then, nothing is scored and the author is asked. The set, with the SHA-256 of the writer's file, is
+committed before the finder is run on it.
+
+**Scoring** (`finder_check.py score`, `tests/js/search_eval_set.js`). The lines of the development evaluation
+(`tests/js/search_eval.js`, D27) are used unchanged; only the folder of the build, the file of searches and the result
+file are arguments. Check made before this entry: on the frozen build the new program gives the development figures of
+the frozen one (old search 29, finder without its word list 67, finder 78 of 80). The measure is the registered one:
+the lesson that the search was written for is among the first 3 results, on the 167 lessons of the frozen build.
+Reported: the count of 80 with its exact 95% interval, by kind, beside the old search and the finder without its word
+list, and every miss with what the finder returned instead. Apart from this, and labelled as not the registered
+measure: the same 80 searches on the 780 English lessons of the starter and added packs of today's build, where the
+finder has more lessons to tell apart.
+
+**No judging after the result.** The lesson of the draw is the only right answer. A search that the finder answers
+with another fitting lesson counts as a miss. The finder and its word list are not changed afterwards either; what the
+misses show is listed for later work.
+
+**Limits.** (1) The searches are written by an AI, not collected from learners. (2) The writer sees each lesson's
+summary and aims, which the finder also searches, though not the lesson text or its key words. (3) English only. (4)
+Lessons drawn by lot include lessons that learners look for less often than those chosen for the development set, so
+the two figures are not the same measure. (5) The programs were tried before this entry on invented searches with
+another seed, to see that they run (`tests/test_finder_check.py` keeps three such trials); no real search and no real
+draw existed then. (6) The finder's list of everyday phrases was drafted by an AI assistant (D27), and the new
+searches are written by an AI as well. Two AI systems may choose the same everyday wordings more often than learners
+would, which can raise the count.
+
+#### In plain words (D72 addendum 1)
+The app has a search box that finds lessons even when a word is misspelled or everyday words are used. In November it
+found the right lesson for 78 of 80 test searches, but the person who built the search had also written those test
+searches. The registered plan therefore asks for 80 new searches, written after the plan was frozen, with the search
+left unchanged. Here a separate AI that has never seen the search writes them, for lessons picked by lottery. Whatever
+number comes out is reported.
+
+## Decision D73 (2026-12-25, 14:29 London): Study 1, the Atlas: the single download, where it runs, and its analysis (written before anything is downloaded)
+
+**What the plan says** (section 4). Open learning material is counted for every subject field, level and language from
+the sources of the catalogue that are marked for the Atlas "plus three fetched sources": the Wikimedia sitematrix
+(which language editions of Wikipedia, Wikibooks, Wikiversity and Wiktionary are open; the registered program also
+asks every open edition for its article count), the Kiwix catalogue and the Project Gutenberg catalogue file. "Each
+fetched snapshot is SHA-256 hashed in `data/catalog/snapshots.json`. *Data cut-off:* the date of the single
+confirmatory fetch, which will be recorded on OSF before analysis." H1 and H2 are descriptive estimates with exact 95%
+intervals (section 2b). Nothing had been downloaded when this entry was written.
+
+**What was found before the download.** The registered download program (`vidya/fetch/sources.py`, byte-identical to
+the registered commit) reads Wikimedia through its live programming interface: one request for the list of sites, then
+one request for the statistics of every open edition whose language code it can map, several hundred sites in all. The
+project's own note of D61 (`vidya/engine/wd_lexemes.py`) says of Wikimedia: "the live API and SPARQL are disallowed by
+robots.txt, so they are never used." Wikimedia's own rules for programs that use this interface (a User-Agent that
+names the project and a contact, requests one after another) are a different matter, and the registered program keeps
+them. The project's rule since D14 and D33 is that robots.txt is respected for every site. The registered plan names
+the three downloads and says nothing of robots.txt for them; its robots.txt rule (section 6d-5) is for content added
+after the freeze. So the conflict is with the project's own rule, not with the plan. The download program was written
+before the note of D61, and the two were never set side by side until today.
+
+**The author's decision.** The question went to the author on a card with three options: read the same numbers from
+Wikimedia's official data files instead; run the registered program as written; leave the Atlas out. The card named
+the sites that would be read. It said of the second option that it breaks the project's robots.txt rule for Wikimedia,
+that it must run on GitHub's machines, and that the documents would have to say that the rule was not kept. The author
+answered at 13:59 London: "We try our max as we can A & B both i guess haa", and at 14:00: "Coz we have to maxx
+perfect in it haa so". So both are done.
+
+1. **The registered program is run once, as written.** It gives the registered result. This is an exception to the
+   project's robots.txt rule, made by the author for this one program and this one publisher, and said here and in the
+   documents: one request to each open edition, one after another with the program's own pause of 0.2 seconds, under
+   the program's User-Agent `VidyaOpen/0.1 (open-science research; https://orcid.org/0009-0008-5261-043X)`.
+2. **The same counters are read from Wikimedia's official data files**, as a cross-check that this decision adds (it
+   is not registered). The lists of sites come from `noc.wikimedia.org/conf/dblists/` (the lists of the four projects
+   and the list of closed sites; sites on the lists of special, private and fishbowl sites are not language editions).
+   For every open edition the article counter comes from the table `site_stats` in
+   `dumps.wikimedia.org/<site>/latest/<site>-latest-site_stats.sql.gz`, one request after another with a pause of 0.5
+   seconds (longer if the site's robots.txt asks for it), under the same User-Agent. It is the same counter: the live
+   interface reports the column `ss_good_articles` as `statistics.articles`. The data files are some days or weeks
+   older than the live answer; the date of each is stored.
+
+**Rules that hold for every site, checked by the run itself before anything is downloaded**
+(`scripts/confirmatory/study1_fetch.py robots`). The robots.txt of five sites is read with the project's User-Agent
+and judged as D33 judges it: our agent is allowed for the address we read; no well-known AI crawler is refused by
+name; a robots.txt that cannot be read counts as a refusal. The five are the Kiwix catalogue, the Gutenberg catalogue,
+Wikimedia's data files, Wikimedia's site lists, and for the live interface meta.wikimedia.org. Wikimedia's several
+hundred language sites are not asked for their robots.txt one by one. If the Kiwix catalogue or the Gutenberg
+catalogue may not be read, the run stops before any download and the author is asked. If Wikimedia's file refuses AI
+crawlers by name, which the author did not know when deciding, the run stops as well and the author is asked. If the
+data files or the site lists may not be read, only the cross-check is left out. Every verdict is stored, also the one
+for the live interface.
+
+**Where it runs, and why.** On a machine of GitHub's, started by hand, once (`.github/workflows/atlas-fetch.yml`). The
+workspace in which this project is built reaches only sites that the author has allowed one by one, and the registered
+program needs several hundred sites whose names are known only from its first answer. The card named this and the
+author chose it. The job checks out the registered commit beside the current one and runs `python -m
+vidya.fetch.sources` in it, with Python 3.13 and pycountry 26.2.16, the versions of the workspace in which the project
+is built and tested (the registered requirements file asks for pycountry 24.6 or later). The job refuses to start when
+the branch `atlas-evidence` exists: the registered download is made once. The registered program has a time limit of
+60 minutes there.
+
+**What is stored.** On the branch `atlas-evidence`, and from there in the repository: `data/catalog/evidence.json` and
+`data/catalog/snapshots.json` (the registered program's own outputs: the records, and the SHA-256, size, address and
+time of each download) and, in `runs/confirmatory/study1/fetch/`, the program's report, the robots.txt verdicts, the
+list of sites with their closed marks, the article count of every edition, the records before the article threshold,
+tallies of the two catalogues, the tables of the cross-check and the details of the machine. These files hold names,
+addresses and counts. The raw downloads are third-party files. As the project's rule says, they are not committed, and
+here they are not kept at all: they end with the machine. That is a limit. The parse cannot be repeated on the same
+bytes; a person who downloaded on the same day can compare the stored SHA-256.
+
+**If something fails.** A site that the registered program cannot read is recorded by the program and is missing from
+the evidence; an edition without a count is dropped, as the program says ("conservative"). As written, the program
+pauses after an answered request and not after a failed one. The result is reported as it is, and no second registered
+download is made without the author. If the program cannot read the list of sites at all, or the time limit ends it,
+there is no evidence: what the job stored goes to a branch of its own and the author is asked. A technical fault in
+the cross-check, for example a data file in an unexpected form, is corrected and the cross-check alone is read again;
+it is not the registered download.
+
+**The date on OSF.** The plan says that the date of the download is recorded on OSF before the analysis. This
+workspace cannot reach OSF: on 25 December every request, with or without the author's token, was answered "403
+Forbidden". The date is therefore recorded by the branch on GitHub, with GitHub's time stamp, and in this file, before
+the analysis is run, and the author is given the sentence to enter on OSF by hand. Deviation DEV-4 (18 December)
+already says that such dates are kept in the repository. One sentence of DEV-4, "The OSF registration cannot be
+edited", is made more exact here: the registered text cannot be changed, but OSF lets the author add an update with a
+reason.
+
+**The analysis, fixed now** (`scripts/confirmatory/study1_atlas.py`, committed with this entry and tried on made-up
+evidence only).
+- *Primary:* `vidya.study.atlas.run()` as written: the share of the 5,096,160 cells with structured open material and
+  with any open material; the share of languages with none and with at least 25% of their cells; the Gini index and
+  the median across languages; each share with its exact 95% interval; the statistics of H1 and H2 as the registered
+  code gives them, with no claim of significance (plan 4.6).
+- *H2* is labelled exploratory, as plan 4.7 requires: the manual evidence file holds no language-level evidence for
+  StoryWeaver, African Storybook and Bloom Library, and held none at the freeze.
+- *Sensitivity (plan 4.8):* non-commercial material included; a Wikimedia edition counted from 1,000 and from 100,000
+  articles; Project Gutenberg left out. Each is the registered function `analyse()` on changed evidence; no part of
+  the analysis is written a second time.
+- *Cross-check (added):* the Wikimedia part from the data files, at 10,000, 1,000 and 100,000 articles, and a
+  comparison edition by edition: editions in one list only, closed in one list only, the number of equal counts, the
+  largest differences, and the editions that fall on different sides of 10,000 articles.
+- The program compares the eight files of the analysis with the registered commit and stores the outcome.
+
+**Limits known before the run.** (1) One exception to the robots.txt rule, by the author's decision, for the
+registered program. (2) The download runs outside the build workspace and the raw files are not kept. (3) The
+cross-check is not independent in every part: both readings come from Wikimedia's own databases, and the two
+catalogues are read once and used in both. (4) "Material exists" does not mean "material is good" (data card). (5) H2
+is exploratory. (6) GitHub's machines share their internet addresses with many other users; if Wikimedia answers such
+an address more slowly or refuses it, editions are missing, and the report says how many.
+
+### In plain words (D73)
+The Atlas counts, for every subject, level and language, whether free learning material exists. For that it needs
+three downloads, made once: Wikimedia's list of language editions with their article counts, the Kiwix catalogue and
+the Project Gutenberg catalogue. The program that was registered for this asks Wikimedia through a door that
+Wikimedia's robots.txt file closes to crawlers, although Wikimedia lets programs like ours use it under its own rules.
+The project had promised to respect robots.txt everywhere. The author was asked and decided to do both: run the
+registered program once, exactly as registered, and say openly that this is an exception; and read the same numbers
+from Wikimedia's official data files, if their robots.txt lets a program read them, to compare the two. Before
+anything is downloaded the run reads the robots.txt of the sites and stops if Kiwix or Project Gutenberg refuses. How
+the numbers will be analysed is fixed in code now, before any number exists.

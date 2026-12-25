@@ -4,7 +4,7 @@
 Things went wrong while this was built, and some things are not done. They are all written down, with what was done about each one.
 
 ## The list
-[ISSUES.md](https://github.com/keyur140/Vidya-Open/blob/main/ISSUES.md) has 58 entries on 25 December 2026: what was wrong, how it was found, what was done, and whether it is fixed or open.
+[ISSUES.md](https://github.com/keyur140/Vidya-Open/blob/main/ISSUES.md) has 59 entries on 25 December 2026: what was wrong, how it was found, what was done, and whether it is fixed or open.
 
 ## Open on the day of release
 - **No native-speaker review.** Every translation is AI-checked only. The words to check first are listed per language in [review/native/](https://github.com/keyur140/Vidya-Open/tree/main/review/native).

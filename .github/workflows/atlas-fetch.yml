@@ -1,0 +1,114 @@
+# Vidya Open: Study 1 (the Free Education Atlas), the single download of the registered plan (section 4.2).
+# Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
+# Started by hand, once. Decision D73 in DECISIONS.md says what is read, from where, and why it runs here.
+# The registered program (vidya/fetch/sources.py at the registered commit) is run as written. The tables it gives go to
+# the branch atlas-evidence. Raw downloads are not kept: their SHA-256 is recorded and they end with this machine.
+name: atlas-fetch
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type: single download'
+        required: true
+        type: string
+      cross_check_only:
+        description: "Only read Wikimedia's data files again (after a technical fault in that step)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: atlas-fetch
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      REGISTERED_COMMIT: 7bdf0c53c00d3276236d79a870f73befb7158b68
+      CONFIRM: ${{ inputs.confirm }}
+      CROSS_ONLY: ${{ inputs.cross_check_only }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: The download is made once
+        run: |
+          set -eu
+          [ "$CONFIRM" = "single download" ] || { echo "::error::Type the words: single download"; exit 1; }
+          if git ls-remote --exit-code origin refs/heads/atlas-evidence > /dev/null; then
+            [ "$CROSS_ONLY" = "true" ] || { echo "::error::The branch atlas-evidence exists: the single download was already made."; exit 1; }
+          else
+            [ "$CROSS_ONLY" != "true" ] || { echo "::error::No registered download yet: nothing to cross-check."; exit 1; }
+          fi
+          echo "OUT=$RUNNER_TEMP/out" >> "$GITHUB_ENV"
+          echo "RAW=$RUNNER_TEMP/raw" >> "$GITHUB_ENV"
+          echo "FROZEN=$RUNNER_TEMP/frozen" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/out" "$RUNNER_TEMP/raw"
+      - name: Install what the registered program imports
+        run: pip install pycountry==26.2.16
+      - name: Check out the registered commit beside this one
+        run: |
+          set -eu
+          git worktree add --detach "$FROZEN" "$REGISTERED_COMMIT"
+          {
+            echo "{"
+            echo " \"run_id\": \"$GITHUB_RUN_ID\", \"run_url\": \"$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID\","
+            echo " \"commit_of_this_workflow\": \"$GITHUB_SHA\", \"registered_commit\": \"$REGISTERED_COMMIT\","
+            echo " \"python\": \"$(python --version 2>&1)\", \"pycountry\": \"$(pip show pycountry | sed -n 's/^Version: //p')\","
+            echo " \"machine\": \"$(uname -sr) / ${ImageOS:-} ${ImageVersion:-}\", \"started_utc\": \"$(date -u +%Y-%m-%dT%H:%M:%SZ)\","
+            echo " \"sha256_of_the_registered_program\": \"$(sha256sum "$FROZEN/vidya/fetch/sources.py" | cut -d' ' -f1)\""
+            echo "}"
+          } > "$OUT/environment.json"
+          cat "$OUT/environment.json"
+      - name: robots.txt of every site, before anything is downloaded
+        run: python scripts/confirmatory/study1_fetch.py robots --frozen "$FROZEN" --out "$OUT"
+      - name: The registered program, as written
+        if: ${{ !inputs.cross_check_only }}
+        timeout-minutes: 60
+        run: |
+          set -eu
+          cd "$FROZEN"
+          date -u +%Y-%m-%dT%H:%M:%SZ > "$OUT/registered_program_started_utc.txt"
+          python -m vidya.fetch.sources > "$OUT/fetch_report.json" 2> "$OUT/registered_program_stderr.txt" || { cat "$OUT/registered_program_stderr.txt"; exit 1; }
+          date -u +%Y-%m-%dT%H:%M:%SZ > "$OUT/registered_program_finished_utc.txt"
+          cat "$OUT/fetch_report.json" | head -c 3000
+      - name: Tables from the registered download (names, addresses and counts only)
+        if: ${{ !inputs.cross_check_only }}
+        run: python scripts/confirmatory/study1_fetch.py derive --frozen "$FROZEN" --out "$OUT"
+      - name: Cross-check, the same counters from Wikimedia's official data files
+        id: datafiles
+        continue-on-error: true
+        timeout-minutes: 40
+        run: |
+          set -eu
+          python scripts/confirmatory/study1_fetch.py datafiles --frozen "$FROZEN" --out "$OUT" --raw "$RAW" > "$OUT/datafiles_log.txt" 2>&1 || { tail -40 "$OUT/datafiles_log.txt"; exit 1; }
+          tail -20 "$OUT/datafiles_log.txt"
+      - name: Store the tables on a branch
+        if: always()
+        env:
+          DATAFILES: ${{ steps.datafiles.outcome }}
+        run: |
+          set -eu
+          [ -n "${OUT:-}" ] && [ -d "$OUT" ] || exit 0
+          echo "$DATAFILES" > "$OUT/datafiles_step_outcome.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$CROSS_ONLY" = "true" ]; then
+            BR="atlas-datafiles-$GITHUB_RUN_ID"; DEST="runs/confirmatory/study1/fetch_datafiles_again"
+          elif [ -f "$FROZEN/data/catalog/evidence.json" ] && [ -f "$OUT/wiki_sites.json" ]; then
+            BR="atlas-evidence"; DEST="runs/confirmatory/study1/fetch"
+            cp "$FROZEN/data/catalog/evidence.json" "$FROZEN/data/catalog/snapshots.json" data/catalog/
+          else
+            BR="atlas-fetch-log-$GITHUB_RUN_ID"; DEST="runs/confirmatory/study1/fetch_not_made_$GITHUB_RUN_ID"
+          fi
+          mkdir -p "$DEST"
+          cp -r "$OUT"/. "$DEST"/
+          git checkout -q -b "$BR"
+          git add -A data/catalog "$DEST"
+          git commit -q -m "Study 1 (the Atlas): tables of download run $GITHUB_RUN_ID (decision D73)"
+          git push -q origin "$BR"
+          echo "Stored on the branch $BR." >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,15 @@
+You are writing test searches for the lesson finder of a free learning app. You have not seen the finder and you must not look at it. Open only the two files named below. Do not open, list or search any other file or folder, do not use the web, and do not start other agents.
+
+1. Read /home/user/work/gapnotes/finder/lessons.json. It lists the app's 167 lessons: id, subject, ages, title, what the lesson teaches, and its aims.
+2. Read /home/user/work/gapnotes/finder/tasks.json. It lists 104 tasks. Each task has a number, a kind, and the id of one lesson.
+
+For each task write ONE search that a learner might type into the app's search box when the lesson they are looking for is the task's lesson. The learner has not opened the lesson, types in English, and is of the lesson's age (for the youngest lessons, a parent types). The four kinds:
+
+- typo: the right word or words for the topic, with a spelling slip of the kind people really make (a letter missing, two letters swapped, a sound-alike spelling). One to three words.
+- everyday: plain everyday words for the topic, not the textbook term. One to five words.
+- question: a short question about the topic, as the learner would ask a person. No question mark is needed.
+- prefix: the learner has typed only the first 3 to 6 letters of ONE word they are looking for and then stopped. Letters a to z only.
+
+Rules: lower-case; at most 60 characters; no two searches the same. Write for the lesson's real topic, so that a person who knows the 167 lessons would agree that the task's lesson is the right one to show. If no sensible search of the task's kind exists for the lesson, give null and a reason of a few words.
+
+Write the result to /home/user/work/gapnotes/finder/writer_output.json: a JSON list of 104 objects in task order, each {"task": number, "kind": kind, "lesson": id, "query": text or null, "reason": text, only when query is null}. Then answer with the one word: done.
