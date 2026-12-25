@@ -49,6 +49,7 @@ def test_article_counter_is_read_by_column_name():
     moved = SQL.replace("  `ss_total_edits` bigint(20) unsigned DEFAULT NULL,\n", "").replace("(1,1234567,54321,", "(1,54321,")
     assert SF.parse_site_stats(moved) == 54321                      # the place in the row follows the table's own column list
     assert SF.parse_site_stats(SQL.replace(",54321,", ",NULL,")) is None
+    assert SF.parse_site_stats(SQL.replace("VALUES (1,", "VALUES\n(1,")) == 54321      # newer dump programs put the row on its own line
     with pytest.raises(ValueError):
         SF.parse_site_stats("no table here")
     with pytest.raises(ValueError):

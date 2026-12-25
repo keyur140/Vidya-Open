@@ -3393,3 +3393,21 @@ the cross-check exists.
 The one download for the Atlas was made on 25 December 2026. Wikimedia told our program that it was asking too fast and stopped answering
 halfway through the alphabet, so the languages from "lmo" on have no Wikipedia count in the registered result. The result will be too low for
 them, and we say so wherever we show it. A second, much slower reading of Wikimedia's public data files is meant to show the full picture beside it.
+
+### D73 addendum 2 (2026-12-25, 15:52 London): the cross-check failed because of my own reader, not because of Wikimedia
+
+The second reading (run [51809692916](https://github.com/keyur140/Vidya-Open/actions/runs/51809692916)) wrote down its errors. All five data files that it
+asked for arrived; my reader found no table row in any of them ("no site_stats table or row in the data file") and stopped after five failures in
+a row, as fixed in addendum 1. So Wikimedia's data files did not refuse us. This also explains the first reading: the program took
+its own reading error for a fault of the site, waited two minutes and asked for the same file again, edition after edition. Addendum 1 left
+the cause open; this is the cause as far as the log shows.
+
+**The fault.** The reader expected the row on the same line as the word VALUES. Newer versions of the program that writes such files put it on
+a new line. That this is the form of these files is my reading of the error; I have not seen a file. The reader now accepts both
+forms, and if it still finds no row it reports the few characters in question. Nothing else is changed. No count had been read when this was written.
+The cross-check is started again with the rules of addendum 1. (By a slip I first started it at 15:51 with the uncorrected reader, run
+51810062276, and cancelled that run.)
+
+#### In plain words (D73 addendum 2)
+The check beside the Atlas result did not work because my small program could not read the files, not because Wikimedia said no. The program is
+corrected and reads them again, slowly.

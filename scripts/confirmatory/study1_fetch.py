@@ -189,9 +189,10 @@ def parse_site_stats(sql: str) -> int | None:
     """The article counter (column ss_good_articles) of the one row of the table site_stats in a MediaWiki table dump.
     This is the counter that the live interface reports as statistics.articles."""
     m = re.search(r"CREATE TABLE `site_stats` \((.*?)\n\)", sql, re.S)
-    v = re.search(r"INSERT INTO `site_stats` VALUES \(([^)]*)\)", sql)
+    v = re.search(r"INSERT INTO `site_stats`(?:\s*\([^)]*\))?\s+VALUES\s*\(([^)]*)\)", sql)
     if not m or not v:
-        raise ValueError("no site_stats table or row in the data file")
+        at = sql.find("INSERT INTO")
+        raise ValueError(f"no site_stats table or row in the data file; {len(sql)} characters, table found: {bool(m)}, near INSERT: {sql[at:at + 120]!r}")
     cols = re.findall(r"^\s*`(\w+)`", m.group(1), re.M)
     vals = [x.strip() for x in v.group(1).split(",")]
     if len(cols) != len(vals) or "ss_good_articles" not in cols:
@@ -259,7 +260,7 @@ def datafiles(frozen: Path, out: Path, rawdir: Path) -> int:
             row.update({"status": ex.code, "articles": None, "retry_after": ex.headers.get("Retry-After") if ex.headers else None})
             in_a_row = 0 if ex.code == 404 else in_a_row + 1
         except Exception as ex:                                  # recorded, never silently ignored
-            row.update({"status": None, "articles": None, "error": str(ex)[:200]})
+            row.update({"status": None, "articles": None, "error": str(ex)[:400]})
             in_a_row += 1
         if row.get("status") != 200:
             print(f"  {db}: status {row.get('status')} {row.get('error', '')}", flush=True)
