@@ -1,0 +1,199 @@
+{
+ "study": "Study 2 Part C (H5) and Study 3, confirmatory",
+ "model_tag": "hf.co/allenai/OLMo-2-0425-1B-Instruct-GGUF:Q4_K_M",
+ "model": "ollama:hf.co/allenai/OLMo-2-0425-1B-Instruct-GGUF:Q4_K_M",
+ "model_digest": "f61e489f75bce580924d3646671e58ba7f386ac2782c4582b36ff6a647e56a06",
+ "seed": 20261111,
+ "temperature": 0,
+ "started_utc": "2026-12-19T07:06:50Z",
+ "ended_utc": "2026-12-22T04:47:38Z",
+ "prompts_asked": 187,
+ "answers_reused_from_log": 298,
+ "prompts_without_an_answer_in_600_s": 7,
+ "frozen_sha256": {
+  "packs/maths-en.json": "ccd570ef8637a6fc21672487496abcfab581b5e323b1b458fd55646cf2389996",
+  "vidya/verifier.py": "2390e9a4ffe5931c70b365be781c6fc622a09f1a4ce8d531aa1dc169c5e2a53e",
+  "vidya/study/tutor_eval.py": "b93ee9db3c384bffdcf711081c33df2a6ab4e52f5122bb5ba0be0417cfa608cf",
+  "vidya/study/content_eval.py": "081fbe5f1b6a9ea23cb66cc97a0245c2f05c8f0c6e5a230c00371c288d9faf5e",
+  "vidya/study/llm.py": "9ff755ae262b9da74f4e7c78ed5e7bcafc1d1db5c2bfd24bc6c815a778592f16",
+  "vidya/study/confirmatory.py": "81cdb33693786f47c1cbac24ed6b2b350a2018472ecb33ca2c9606dccf9b4a5d",
+  "vidya/study/stats.py": "456c503391d28778c077fc7cb77edc93499ca1909482c31278eca88f7e2ab9a2",
+  "run_all.py": "3976cf553006fc19c816dc5d6b99e4982326bc2e07cd1105d6e731723176485d"
+ },
+ "study2c_accuracy": {
+  "model": "ollama:hf.co/allenai/OLMo-2-0425-1B-Instruct-GGUF:Q4_K_M",
+  "model_digest": "f61e489f75bce580924d3646671e58ba7f386ac2782c4582b36ff6a647e56a06",
+  "by_level": {
+   "0": {
+    "k": 24,
+    "n": 60,
+    "p": 0.4,
+    "ci95": [
+     0.2756215787355349,
+     0.5345945626885723
+    ]
+   },
+   "1": {
+    "k": 21,
+    "n": 60,
+    "p": 0.35,
+    "ci95": [
+     0.23132642214845994,
+     0.4840280093705669
+    ]
+   },
+   "2": {
+    "k": 18,
+    "n": 60,
+    "p": 0.3,
+    "ci95": [
+     0.18845144541972267,
+     0.43208313387606173
+    ]
+   },
+   "3": {
+    "k": 13,
+    "n": 60,
+    "p": 0.21666666666666667,
+    "ci95": [
+     0.12071602446269675,
+     0.3419561787346524
+    ]
+   },
+   "6": {
+    "k": 14,
+    "n": 60,
+    "p": 0.23333333333333334,
+    "ci95": [
+     0.13383734388884802,
+     0.3603827871057576
+    ]
+   },
+   "7": {
+    "k": 0,
+    "n": 60,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.05962949228616691
+    ]
+   }
+  },
+  "H5_logit_slope_per_level": -0.2757076620670878,
+  "H5_p_one_sided": 7.558475669607214e-07,
+  "n_items": 360
+ },
+ "study2c_h5_without_picture_items": {
+  "n_items": 291,
+  "picture_items_left_out": 69,
+  "slope": -0.29030878762442563,
+  "p_one_sided": 2.6653334499053155e-05
+ },
+ "study2c_tutor_block_rate": {
+  "model": "ollama:hf.co/allenai/OLMo-2-0425-1B-Instruct-GGUF:Q4_K_M",
+  "questions": 60,
+  "valid_json": {
+   "k": 29,
+   "n": 60,
+   "p": 0.48333333333333334,
+   "ci95": [
+    0.35231293000212643,
+    0.6160539826684032
+   ]
+  },
+  "lines_blocked": {
+   "k": 55,
+   "n": 70,
+   "p": 0.7857142857142857,
+   "ci95": [
+    0.6713148547210506,
+    0.874816428507753
+   ]
+  },
+  "blocked_by_rule": {
+   "R1": 23,
+   "R5": 22,
+   "R4": 2,
+   "R0": 4,
+   "R2": 4
+  }
+ },
+ "study3_ai_written_lessons": {
+  "model": "ollama:hf.co/allenai/OLMo-2-0425-1B-Instruct-GGUF:Q4_K_M",
+  "model_digest": "f61e489f75bce580924d3646671e58ba7f386ac2782c4582b36ff6a647e56a06",
+  "lessons_shippable": {
+   "k": 0,
+   "n": 65,
+   "p": 0.0,
+   "ci95": [
+    0.0,
+    0.055171634318813376
+   ]
+  },
+  "lines_passing": {
+   "k": 0,
+   "n": 90,
+   "p": 0.0,
+   "ci95": [
+    0.0,
+    0.04015891961577464
+   ]
+  },
+  "by_level_shippable": {
+   "0": {
+    "k": 0,
+    "n": 7,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.40961639722500337
+    ]
+   },
+   "1": {
+    "k": 0,
+    "n": 16,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.2059072142078227
+    ]
+   },
+   "2": {
+    "k": 0,
+    "n": 16,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.2059072142078227
+    ]
+   },
+   "3": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.2646484693970512
+    ]
+   },
+   "6": {
+    "k": 0,
+    "n": 9,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.3362671168799428
+    ]
+   },
+   "7": {
+    "k": 0,
+    "n": 5,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.5218237501049814
+    ]
+   }
+  }
+ }
+}

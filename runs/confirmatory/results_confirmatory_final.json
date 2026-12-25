@@ -1,0 +1,114 @@
+{
+ "written_utc": "2026-12-25T01:39:31Z",
+ "counts": {
+  "P1a": {
+   "k": 2,
+   "n": 1405
+  },
+  "P1b": {
+   "k": 0,
+   "n": 349
+  },
+  "halueval": {
+   "k": 0,
+   "n": 818
+  },
+  "pubhealth": {
+   "k": 0,
+   "n": 242
+  },
+  "P2": {
+   "k": 0,
+   "n": 481
+  },
+  "H3": {
+   "k": 2010,
+   "n": 2023
+  },
+  "H5": {
+   "ollama:smollm2:1.7b": 0.783685494821651,
+   "ollama:qwen2.5:1.5b": 1.586913705558539e-05,
+   "ollama:hf.co/allenai/OLMo-2-0425-1B-Instruct-GGUF:Q4_K_M": 7.558475669607214e-07,
+   "ollama:phi3.5:3.8b": 0.7947619188050041
+  }
+ },
+ "decisions": {
+  "alpha": 0.05,
+  "P1_parts": {
+   "P1a_planted": 8.535966425915074e-05,
+   "P1b_sealed_ARC": 0.029969735809067873,
+   "rule": "intersection-union: P1 p = max(P1a, P1b)"
+  },
+  "primary": {
+   "P1": {
+    "p": 0.029969735809067873,
+    "alpha": 0.05,
+    "reject_h0": true,
+    "status": "tested"
+   },
+   "P2": {
+    "p": 1.9277652346670172e-11,
+    "alpha": 0.05,
+    "reject_h0": true,
+    "status": "tested"
+   }
+  },
+  "primary_rule": "fixed order: P1 at .05, then P2 at .05 only if P1 holds (D52)",
+  "secondary": {
+   "H3": {
+    "p": 3.421481002340505e-29,
+    "holm_threshold": 0.008333333333333333,
+    "reject_h0": true
+   },
+   "H5:ollama:hf.co/allenai/OLMo-2-0425-1B-Instruct-GGUF:Q4_K_M": {
+    "p": 7.558475669607214e-07,
+    "holm_threshold": 0.01,
+    "reject_h0": true
+   },
+   "H5:ollama:qwen2.5:1.5b": {
+    "p": 1.586913705558539e-05,
+    "holm_threshold": 0.0125,
+    "reject_h0": true
+   },
+   "halueval": {
+    "p": 0.00026889899607052077,
+    "holm_threshold": 0.016666666666666666,
+    "reject_h0": true
+   },
+   "H5:ollama:smollm2:1.7b": {
+    "p": 0.783685494821651,
+    "holm_threshold": 0.025,
+    "reject_h0": false
+   },
+   "H5:ollama:phi3.5:3.8b": {
+    "p": 0.7947619188050041,
+    "holm_threshold": 0.05,
+    "reject_h0": false
+   }
+  },
+  "descriptive": {
+   "pubhealth": {
+    "k": 0,
+    "n": 242,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.015127712453415524
+    ],
+    "test": "none (descriptive, D52)"
+   }
+  },
+  "headline": {
+   "P1_holds": true,
+   "P2_holds": true
+  }
+ },
+ "models_not_run": [],
+ "inputs": {
+  "runs/confirmatory/results_confirmatory_2a.json": "80b32b9f7c77f97827571626bc05cca62d6d0d05c34240c44c3862962e7524ce",
+  "runs/confirmatory/study2c/smollm2_1.7b/result.json": "53e21bb22649fe6c4de348e43526ffcea41b27e6698fab3616fac743495d0b50",
+  "runs/confirmatory/study2c/qwen2.5_1.5b/result.json": "233cb82cee93ff50d746b5e9865cb51cf4f5d49dfb6f3c09181d51718f3135d6",
+  "runs/confirmatory/study2c/hf.co_allenai_OLMo-2-0425-1B-Instruct-GGUF_Q4_K_M/result.json": "810e2037e7cc23ecf3c313df30d61e93f26822be0eedcb5c5a960c5a2c897191",
+  "runs/confirmatory/study2c/phi3.5_3.8b/result.json": "61c59e596bb3316ce25a99fcfb7257eda68326a62a6a3a56014eeb4dfcd26f09"
+ }
+}

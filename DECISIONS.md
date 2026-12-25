@@ -1585,6 +1585,65 @@ The parts of the study differ in the length of their prompts, so only neighbouri
 
 The last small model shares its computer with the programs that write lessons. When more writers ran, the model answered more slowly, and a slow answer can run into the 10-minute limit. So the model is paused while many writers work and goes on when the computer is quiet. Nothing that was already stored is changed, and the report will say all of this.
 
+### Results addendum to D68 (2026-12-25, 01:50 London): the registered small-model study, all four models
+
+The run ended on 25 December 2026 at 01:36. Each model was asked every prompt once (temperature 0, seed 20261111); the frozen
+files are unchanged (their SHA-256 values are in each `result.json`). `study2c3_confirmatory.py analyse` wrote
+`runs/confirmatory/results_confirmatory_final.json`. Every answer is in `runs/confirmatory/study2c/<model>/responses.jsonl`.
+
+**H5 (for each model, accuracy on the maths items falls as the level rises; one-sided Wald test of the slope; one Holm family
+with H3 and the HaluEval part, alpha .05).**
+
+| Model | Slope per level | p (one-sided) | Holm threshold | H5 | Right of 360 | Without the 69 picture items: slope, p |
+|---|---|---|---|---|---|---|
+| OLMo-2 1B (Q4_K_M) | -0.276 | 7.6e-07 | .01 | supported | 90 | -0.290, 2.7e-05 |
+| Qwen2.5 1.5B | -0.319 | 1.6e-05 | .0125 | supported | 53 | -0.404, 4.2e-05 |
+| SmolLM2 1.7B | +0.046 | .784 | .025 | not supported | 52 | -0.110, .055 |
+| Phi-3.5 3.8B | +0.035 | .795 | .05 | not supported | 206 | -0.156, .0019 |
+
+H5 is supported for two of the four models and not for the other two. The analysis without picture items was stated beforehand
+as a sensitivity analysis (preregistration 5.4); it does not change a registered decision. Right answers by level (of 60 each;
+levels 0, 1, 2, 3, 6, 7): OLMo-2 24, 21, 18, 13, 14, 0; Qwen2.5 14, 18, 3, 14, 2, 2; SmolLM2 0, 15, 9, 11, 7, 10; Phi-3.5 19,
+41, 40, 37, 43, 26. The other members of the family keep their decisions: H3 p = 3.4e-29, HaluEval p = 2.7e-04, both
+significant. The primary results P1 (p = .030) and P2 (p = 1.9e-11) were reported in D64 and are not changed by this run.
+
+**Tutor answers (60 questions; no test).** Valid JSON: OLMo-2 29 of 60, Qwen2.5 47 of 60, SmolLM2 2 of 60, Phi-3.5 22 of 60.
+Lines blocked by the rules: OLMo-2 55 of 70, Qwen2.5 144 of 159, SmolLM2 4 of 4, Phi-3.5 67 of 89.
+
+**Study 3 (lessons written by the model; estimation only, exact 95% intervals).** Lessons fit to ship: OLMo-2 0 of 65 (0 to
+5.5%), Qwen2.5 13 of 65 = 20% (11.1 to 31.8%), SmolLM2 0 of 65 (0 to 5.5%), Phi-3.5 0 of 65 (0 to 5.5%). Lines passing the
+verbatim-citation gate: OLMo-2 0 of 90, Qwen2.5 63 of 167, SmolLM2 0 of 127, Phi-3.5 14 of 34.
+
+**Prompts without an answer (DEV-7 and DEV-8; each counts as an empty answer).** No answer within 600 s: SmolLM2 21, Qwen2.5
+12, OLMo-2 7, Phi-3.5 40. Ended by Ollama's repeat guard: Phi-3.5 19, the other models 0. For Phi-3.5 that is 59 of 448
+logged prompts.
+
+**Limits.**
+1. The 600-second limit depends on the speed of the machine, and other jobs shared its 4 cores at times during all four
+   models (addendum 3). For Phi-3.5: of its first 369 logged prompts, run from 22 to 23 December beside lesson writers,
+   readers and fixers, 20 had no answer within 600 s and 6 were ended by the guard; at least three of those 600 s cases fell
+   into stretches with 26 to 32 agents at work, when the model made 1.5 to 6.6 tokens a second against about 11.5 on an idle
+   machine. Its last 79 logged prompts ran on 24 and 25 December with no other job on the machine (only a count of lines
+   every five minutes): 20 of them had no answer within 600 s and 13 were ended by the guard. So load explains part of the
+   earlier cases, but most of this model's empty answers on the long prompts also occur on an idle machine of this size.
+   On a faster machine some of these prompts would have been answered; the numbers above hold for this machine.
+2. The run of Phi-3.5 was stopped and continued several times (pauses for lesson work, restarts of the machine, and a stop of
+   the machine from 18:41 to 20:57 on 24 December while the session was idle). A prompt is logged only when its answer is
+   complete, no logged prompt was asked again and no logged answer was changed; a prompt that was cut by a stop was asked
+   again from the start, which the rule "each prompt is sent once" does not foresee. How many prompts this concerns was not
+   counted; it is at most one per stop.
+3. Four models on one machine, one run each, one seed. Nothing here says how other small models, other quantisations or
+   other hardware behave.
+4. No re-run of the prompts without an answer was made. If one is made later it will be labelled non-confirmatory.
+
+### In plain words (results of D68)
+Four small free AI models answered the planned maths questions and wrote the planned lessons, once each. The plan said each
+model would get worse as the level rises. That was true for two models (OLMo-2 and Qwen2.5) and not shown for the other
+two (SmolLM2 and Phi-3.5). Phi-3.5 got the most maths right (206 of 360); the others got 52 to 90. Only one model
+(Qwen2.5) wrote lessons that passed the strict quote rule, 13 of 65. The models often failed to answer at all within ten
+minutes, Phi-3.5 most often (59 of 448 prompts); those count as wrong, as written before the run. Part of that slowness came
+from other work on the same machine, but on a quiet machine Phi-3.5 still failed on many long prompts.
+
 ## Decision D69 (2026-12-18, 22:25 London): new English lessons for every open-curriculum topic no lesson teaches (written before any lesson was drafted)
 **Goal (the author's request, 18 Dec 21:31-21:58):** English first, at the level of the 0.1.0 lessons: a starter lesson for every topic of every
 open curriculum or open topic list that can be read, at all nine levels, with no duplicates; translation only afterwards.

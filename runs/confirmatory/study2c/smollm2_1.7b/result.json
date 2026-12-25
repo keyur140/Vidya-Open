@@ -1,0 +1,196 @@
+{
+ "study": "Study 2 Part C (H5) and Study 3, confirmatory",
+ "model_tag": "smollm2:1.7b",
+ "model": "ollama:smollm2:1.7b",
+ "model_digest": "cef4a1e09247f018ca0c482ad4c2ce1474aba5e87f245dacf97f07948d05d8b4",
+ "seed": 20261111,
+ "temperature": 0,
+ "started_utc": "2026-12-18T21:23:58Z",
+ "ended_utc": "2026-12-19T03:14:42Z",
+ "prompts_asked": 290,
+ "answers_reused_from_log": 195,
+ "prompts_without_an_answer_in_600_s": 21,
+ "frozen_sha256": {
+  "packs/maths-en.json": "ccd570ef8637a6fc21672487496abcfab581b5e323b1b458fd55646cf2389996",
+  "vidya/verifier.py": "2390e9a4ffe5931c70b365be781c6fc622a09f1a4ce8d531aa1dc169c5e2a53e",
+  "vidya/study/tutor_eval.py": "b93ee9db3c384bffdcf711081c33df2a6ab4e52f5122bb5ba0be0417cfa608cf",
+  "vidya/study/content_eval.py": "081fbe5f1b6a9ea23cb66cc97a0245c2f05c8f0c6e5a230c00371c288d9faf5e",
+  "vidya/study/llm.py": "9ff755ae262b9da74f4e7c78ed5e7bcafc1d1db5c2bfd24bc6c815a778592f16",
+  "vidya/study/confirmatory.py": "81cdb33693786f47c1cbac24ed6b2b350a2018472ecb33ca2c9606dccf9b4a5d",
+  "vidya/study/stats.py": "456c503391d28778c077fc7cb77edc93499ca1909482c31278eca88f7e2ab9a2",
+  "run_all.py": "3976cf553006fc19c816dc5d6b99e4982326bc2e07cd1105d6e731723176485d"
+ },
+ "study2c_accuracy": {
+  "model": "ollama:smollm2:1.7b",
+  "model_digest": "cef4a1e09247f018ca0c482ad4c2ce1474aba5e87f245dacf97f07948d05d8b4",
+  "by_level": {
+   "0": {
+    "k": 0,
+    "n": 60,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.05962949228616691
+    ]
+   },
+   "1": {
+    "k": 15,
+    "n": 60,
+    "p": 0.25,
+    "ci95": [
+     0.1471860737990036,
+     0.3785963554795444
+    ]
+   },
+   "2": {
+    "k": 9,
+    "n": 60,
+    "p": 0.15,
+    "ci95": [
+     0.07095619525709115,
+     0.2657404477572951
+    ]
+   },
+   "3": {
+    "k": 11,
+    "n": 60,
+    "p": 0.18333333333333332,
+    "ci95": [
+     0.0952358229165638,
+     0.3043960547407762
+    ]
+   },
+   "6": {
+    "k": 7,
+    "n": 60,
+    "p": 0.11666666666666667,
+    "ci95": [
+     0.048214841871341924,
+     0.22571615314564827
+    ]
+   },
+   "7": {
+    "k": 10,
+    "n": 60,
+    "p": 0.16666666666666666,
+    "ci95": [
+     0.08292881015906373,
+     0.2852192548287028
+    ]
+   }
+  },
+  "H5_logit_slope_per_level": 0.04574078321270382,
+  "H5_p_one_sided": 0.783685494821651,
+  "n_items": 360
+ },
+ "study2c_h5_without_picture_items": {
+  "n_items": 291,
+  "picture_items_left_out": 69,
+  "slope": -0.10997220569279002,
+  "p_one_sided": 0.055224357848508966
+ },
+ "study2c_tutor_block_rate": {
+  "model": "ollama:smollm2:1.7b",
+  "questions": 60,
+  "valid_json": {
+   "k": 2,
+   "n": 60,
+   "p": 0.03333333333333333,
+   "ci95": [
+    0.004062624642093496,
+    0.1152810444192517
+   ]
+  },
+  "lines_blocked": {
+   "k": 4,
+   "n": 4,
+   "p": 1.0,
+   "ci95": [
+    0.3976353643835253,
+    1.0
+   ]
+  },
+  "blocked_by_rule": {
+   "R1": 2,
+   "R5": 2
+  }
+ },
+ "study3_ai_written_lessons": {
+  "model": "ollama:smollm2:1.7b",
+  "model_digest": "cef4a1e09247f018ca0c482ad4c2ce1474aba5e87f245dacf97f07948d05d8b4",
+  "lessons_shippable": {
+   "k": 0,
+   "n": 65,
+   "p": 0.0,
+   "ci95": [
+    0.0,
+    0.055171634318813376
+   ]
+  },
+  "lines_passing": {
+   "k": 0,
+   "n": 127,
+   "p": 0.0,
+   "ci95": [
+    0.0,
+    0.028628506134387617
+   ]
+  },
+  "by_level_shippable": {
+   "0": {
+    "k": 0,
+    "n": 7,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.40961639722500337
+    ]
+   },
+   "1": {
+    "k": 0,
+    "n": 16,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.2059072142078227
+    ]
+   },
+   "2": {
+    "k": 0,
+    "n": 16,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.2059072142078227
+    ]
+   },
+   "3": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.2646484693970512
+    ]
+   },
+   "6": {
+    "k": 0,
+    "n": 9,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.3362671168799428
+    ]
+   },
+   "7": {
+    "k": 0,
+    "n": 5,
+    "p": 0.0,
+    "ci95": [
+     0.0,
+     0.5218237501049814
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,999 @@
+[
+ {
+  "shippable": false,
+  "skill": "first_numbers",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "count_10",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "add_10",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "compare",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "count_20",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The numbers from 11 to 20 come after 10 when counting.",
+     "rule": "fact",
+     "say": "The numbers from 11 to 20 come after 10 when counting.",
+     "source": "count_20#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Thirteen is the number 13.",
+     "rule": "fact",
+     "say": "Thirteen is the number 13.",
+     "source": "count_20#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Thirteen is ten and three more.",
+     "rule": "fact",
+     "say": "Thirteen is ten and three more.",
+     "source": "count_20#b2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Fifteen is ten and five more.",
+     "rule": "fact",
+     "say": "Fifteen is ten and five more.",
+     "source": "count_20#b2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "How many stars? (ten stars and two more).",
+     "rule": "R0",
+     "say": "If there are ten stars, and you see two more, how many stars are there in total?",
+     "source": "count_20#ex",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "shapes",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "sub_10",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "bar_charts",
+  "verdicts": {
+   "blocked": 4,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "A bar chart uses bars of different heights to show amounts.",
+     "rule": "R1",
+     "say": "Bar charts use bars to represent data",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "The taller the bar, the bigger the amount.",
+     "rule": "R1",
+     "say": "The height of the bars indicates the amount",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Read the number where the top of the bar meets the scale.",
+     "rule": "R1",
+     "say": "Read the top of the bar to find the amount",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "In a chart of fruit, the apple bar reaches 6. How many apples? Read the top of the bar on the scale. Answer: 6",
+     "rule": "R0",
+     "say": "Example of reading a bar chart for fruit",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "place_value",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "add_100",
+  "verdicts": {
+   "blocked": 5,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "In column addition, the ones are added first.",
+     "rule": "fact",
+     "say": "In column addition, start with adding the ones.",
+     "source": "add_100#f1",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "Carrying moves a ten from the ones column to the tens column.",
+     "rule": "R3",
+     "say": "When adding ones, if the sum is 10 or more, carry over to the tens column.",
+     "source": "add_100#f2",
+     "type": "fact",
+     "why": "number 10 not in quote (or used more often than in the quote)"
+    },
+    {
+     "ok": true,
+     "quote": "Add the ones first, then the tens.",
+     "rule": "fact",
+     "say": "Add the ones digits first, then the tens.",
+     "source": "add_100#b1",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "Example: 38 + 25.",
+     "rule": "R0",
+     "say": "Let's add 38 and 25.",
+     "source": "add_100#b2",
+     "type": "example",
+     "why": "unknown line type"
+    },
+    {
+     "ok": false,
+     "quote": "Ones: 8 + 5 = 13, write 3, carry 1.",
+     "rule": "R0",
+     "say": "Ones: 8 + 5 = 13, write down 3 and carry over 1.",
+     "source": "add_100#b2",
+     "type": "step-by-step",
+     "why": "unknown line type"
+    },
+    {
+     "ok": false,
+     "quote": "Tens: 3 + 2 + 1 = 6.",
+     "rule": "R0",
+     "say": "Tens: 3 + 2 + 1 (carried over) = 6.",
+     "source": "add_100#b2",
+     "type": "step-by-step",
+     "why": "unknown line type"
+    },
+    {
+     "ok": false,
+     "quote": "Answer: 63",
+     "rule": "R0",
+     "say": "The sum of 38 and 25 is 63.",
+     "source": "add_100#ex",
+     "type": "conclusion",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "sub_100",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "add_sub_1000",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "time",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "times_tables",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "division_facts",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "Division is splitting a number into equal parts.",
+     "rule": "fact",
+     "say": "Division splits a number into equal parts.",
+     "source": "division_facts#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Division is the inverse of multiplication.",
+     "rule": "fact",
+     "say": "Division is the inverse of multiplication.",
+     "source": "division_facts#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Dividing means sharing fairly.",
+     "rule": "fact",
+     "say": "Dividing means sharing fairly.",
+     "source": "division_facts#b1",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "How many in each group?",
+     "rule": "R3",
+     "say": "To divide 20 into 4 groups, each group has 5.",
+     "source": "division_facts#b1",
+     "type": "fact",
+     "why": "number 20 not in quote (or used more often than in the quote)"
+    },
+    {
+     "ok": false,
+     "quote": "So 20 ÷ 4 = 5.",
+     "rule": "R3",
+     "say": "If 4 times a number equals 20, then dividing 20 by 4 equals that number.",
+     "source": "division_facts#b2",
+     "type": "fact",
+     "why": "number 4 not in quote (or used more often than in the quote)"
+    },
+    {
+     "ok": false,
+     "quote": "Which number times 9 is 36?",
+     "rule": "R3",
+     "say": "To find the answer to 36 ÷ 9, find the number that when multiplied by 9 equals 36.",
+     "source": "division_facts#ex",
+     "type": "fact",
+     "why": "number 36 not in quote (or used more often than in the quote)"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "fractions_intro",
+  "verdicts": {
+   "blocked": 6,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "rule": "R2",
+     "say": "A fraction represents a part of a whole.",
+     "source": "fractions_intro#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "rule": "R2",
+     "say": "The denominator is the bottom number of a fraction.",
+     "source": "fractions_intro#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "rule": "R2",
+     "say": "The numerator is the top number of a fraction.",
+     "source": "fractions_intro#f3",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "rule": "R2",
+     "say": "The bottom number (denominator) says how many equal parts the whole is divided into.",
+     "source": "fractions_intro#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "rule": "R2",
+     "say": "The top number (numerator) says how many parts we take.",
+     "source": "fractions_intro#b2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "rule": "R0",
+     "say": "If a bar has 5 equal parts and 2 are shaded, the shaded fraction is 2/5.",
+     "source": "fractions_intro#ex",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "add_frac_same",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "decimals_intro",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The first digit after the decimal point is the tenths digit.",
+     "rule": "fact",
+     "say": "The first digit after the decimal point is the tenths digit.",
+     "source": "decimals_intro#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The second digit after the decimal point is the hundredths digit.",
+     "rule": "fact",
+     "say": "The second digit after the decimal point is the hundredths digit.",
+     "source": "decimals_intro#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "0.25 is equal to one quarter.",
+     "rule": "fact",
+     "say": "0.25 is equal to one quarter.",
+     "source": "decimals_intro#f3",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "0.3 means 3 tenths, which is 3/10.",
+     "rule": "fact",
+     "say": "0.3 means 3 tenths, which is 3/10.",
+     "source": "decimals_intro#b1",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "0.25 means 25 hundredths, which is 25/100 or simplified to 1/4.",
+     "rule": "R2",
+     "say": "0.25 means 25 hundredths, which is 25/100 or simplified to 1/4.",
+     "source": "decimals_intro#b2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": true,
+     "quote": "Write 7/10 as a decimal.",
+     "rule": "fact",
+     "say": "Write 7/10 as a decimal.",
+     "source": "decimals_intro#ex",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "equiv_fractions",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "long_mult",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "long_div",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "perimeter_area",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "units",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "angles",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "averages",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "negatives",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "order_ops",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "expressions",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "linear_eq",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "gradient",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "powers",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "circles",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "primes",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "hcf_lcm",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "frac_ops",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "percent",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "probability",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "pythagoras",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "ratio",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "combinatorics",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "binomial",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "functions",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "indices",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "differentiation",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "integration",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "logs",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "quadratics",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "sequences",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "simultaneous",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "spread",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "trig",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "complex",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "expectation",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "limits",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "logic",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "matrices",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "eigen",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "regression",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "series",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "vectors",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "bayes",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "char_roots",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "markov",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "radius_conv",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "taylor",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ }
+]

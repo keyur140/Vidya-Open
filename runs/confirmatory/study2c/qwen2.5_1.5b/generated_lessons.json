@@ -1,0 +1,2157 @@
+[
+ {
+  "shippable": true,
+  "skill": "first_numbers",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "Counting is finding the number of objects in a group.",
+     "rule": "fact",
+     "say": "Counting is finding the number of objects in a group.",
+     "source": "first_numbers#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "In counting, each object is matched with exactly one number word.",
+     "rule": "fact",
+     "say": "In counting, each object is matched with exactly one number word.",
+     "source": "first_numbers#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Little ones learn numbers by hearing them. Count things out loud with them: steps, spoons, toes.",
+     "rule": "fact",
+     "say": "Little ones learn numbers by hearing them. Count things out loud with them: steps, spoons, toes.",
+     "source": "first_numbers#b1",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "count_10",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "add_10",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "2 + 3 means two things and three more things.",
+     "rule": "fact",
+     "say": "Adding means putting groups together.",
+     "source": "add_10#b1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The sign + is called plus, and = means equals.",
+     "rule": "fact",
+     "say": "Count all the things together to find the total.",
+     "source": "add_10#b2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The plus sign (+) means addition.",
+     "rule": "fact",
+     "say": "The plus sign (+) means addition.",
+     "source": "add_10#f2",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "compare",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "A larger number is greater than a smaller number.",
+     "rule": "R1",
+     "say": "A larger number is greater than a smaller number.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Two groups with the same number of objects are equal in number.",
+     "rule": "R1",
+     "say": "Two groups with the same number of objects are equal in number.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "To compare two groups, count each group. The group with the bigger number has more.",
+     "rule": "R1",
+     "say": "To compare two groups, count each group. The group with the bigger number has more.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "count_20",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The numbers from 11 to 20 come after 10 when counting.",
+     "rule": "fact",
+     "say": "The numbers from 11 to 20 come after 10 when counting.",
+     "source": "count_20#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Thirteen is the number 13.",
+     "rule": "fact",
+     "say": "Thirteen is the number 13.",
+     "source": "count_20#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "After ten we keep going: eleven, twelve, thirteen, up to twenty.",
+     "rule": "fact",
+     "say": "After ten we keep going: eleven, twelve, thirteen, up to twenty.",
+     "source": "count_20#b1",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "shapes",
+  "verdicts": {
+   "blocked": 2,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "A triangle has 3 sides and 3 corners.",
+     "rule": "fact",
+     "say": "A triangle has three sides and three corners.",
+     "source": "shapes#b1",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "A square has 4 equal sides and 4 right angles.",
+     "rule": "R2",
+     "say": "A square has four equal sides and four right angles.",
+     "source": "shapes#f3",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "A rectangle has 4 sides and 4 square corners; opposite sides are equal.",
+     "rule": "R2",
+     "say": "A rectangle has four sides and four right angles.",
+     "source": "shapes#f4",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "sub_10",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "bar_charts",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "A bar chart uses bars of different heights to show amounts.",
+     "rule": "fact",
+     "say": "A bar chart uses bars of different heights to show amounts.",
+     "source": "bar_charts#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "A bar chart shows amounts as bars. The taller the bar, the bigger the amount.",
+     "rule": "fact",
+     "say": "A bar chart shows amounts as bars. The taller the bar, the bigger the amount.",
+     "source": "bar_charts#b1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Read the number where the top of the bar meets the scale.",
+     "rule": "fact",
+     "say": "Read the number where the top of the bar meets the scale.",
+     "source": "bar_charts#b2",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "place_value",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "add_100",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "In column addition, the ones are added first.",
+     "rule": "R1",
+     "say": "When adding numbers within 100, start by adding the ones place digits.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Carrying moves a ten from the ones column to the tens column.",
+     "rule": "R1",
+     "say": "If the sum of the ones place is 10 or more, carry over the extra ten to the tens place.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Add the ones first, then the tens. If the ones make 10 or more, carry one ten to the tens column.",
+     "rule": "R1",
+     "say": "When adding 38 + 25, first add the ones: 8 + 5 = 13. Write down the 3 and carry the 1 to the tens place.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "sub_100",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "In column subtraction, the ones are subtracted first.",
+     "rule": "R1",
+     "say": "When subtracting within 100, start by subtracting the ones place.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Borrowing exchanges one ten for ten ones.",
+     "rule": "R1",
+     "say": "If the top ones digit is smaller than the bottom ones digit, borrow one ten to make the subtraction possible.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Example: 52 − 17. 2 is smaller than 7, so borrow: 12 − 7 = 5, then 4 − 1 = 3. Answer 35.",
+     "rule": "R1",
+     "say": "When subtracting 52 − 17, start by subtracting the ones place: 2 − 7. Since 2 is smaller than 7, borrow 1 ten from the tens place, making it 12.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "add_sub_1000",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "When adding or subtracting numbers up to 1000, align the digits by place value in the same column.",
+     "source": "add_sub_1000#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "Start column addition and subtraction from the rightmost column, which is the ones column.",
+     "source": "add_sub_1000#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "When adding or subtracting numbers up to 1000, line up the hundreds, tens, and ones in the same columns and work from right to left.",
+     "source": "add_sub_1000#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "time",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The hour hand is the shorter hand on a clock.",
+     "rule": "fact",
+     "say": "The hour hand is the shorter hand on a clock.",
+     "source": "time#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The minute hand is the longer hand on a clock.",
+     "rule": "fact",
+     "say": "The minute hand is the longer hand on a clock.",
+     "source": "time#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "There are 60 minutes in an hour.",
+     "rule": "fact",
+     "say": "There are 60 minutes in an hour.",
+     "source": "time#f3",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "times_tables",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "Multiplication is repeated addition.",
+     "rule": "fact",
+     "say": "Multiplication is repeated addition.",
+     "source": "times_tables#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Multiplication is commutative: changing the order of the numbers does not change the product.",
+     "rule": "fact",
+     "say": "Multiplication is commutative: changing the order of the numbers does not change the product.",
+     "source": "times_tables#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Multiplying is repeated adding.",
+     "rule": "fact",
+     "say": "Multiplying is repeated adding.",
+     "source": "times_tables#b1",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "division_facts",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "Division is splitting a number into equal parts.",
+     "source": "division_facts#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "Division is the inverse of multiplication.",
+     "source": "division_facts#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "Dividing means sharing fairly.",
+     "source": "division_facts#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "fractions_intro",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "add_frac_same",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "add_frac_same#f1",
+     "rule": "R2",
+     "say": "To add fractions with the same denominator, add the numerators and keep the denominator.",
+     "source": "add_frac_same#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "add_frac_same#b1",
+     "rule": "R2",
+     "say": "Look at the bottom numbers. If they are the same, add the top numbers. Keep the bottom number.",
+     "source": "add_frac_same#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "add_frac_same#b2",
+     "rule": "R2",
+     "say": "2/7 + 3/7 = 5/7. Make the answer simpler if you can.",
+     "source": "add_frac_same#b2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "decimals_intro",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The first digit after the decimal point is the tenths digit.",
+     "rule": "fact",
+     "say": "The first digit after the decimal point is the tenths digit.",
+     "source": "decimals_intro#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The second digit after the decimal point is the hundredths digit.",
+     "rule": "fact",
+     "say": "The second digit after the decimal point is the hundredths digit.",
+     "source": "decimals_intro#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "0.25 is equal to one quarter.",
+     "rule": "fact",
+     "say": "0.25 is equal to one quarter.",
+     "source": "decimals_intro#f3",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "equiv_fractions",
+  "verdicts": {
+   "blocked": 4,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "Equivalent fractions are fractions that have the same value.",
+     "rule": "fact",
+     "say": "Equivalent fractions are fractions that have the same value.",
+     "source": "equiv_fractions#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "A fraction is in simplest form when its numerator and denominator have no common factor other than 1.",
+     "rule": "fact",
+     "say": "A fraction is in simplest form when its numerator and denominator have no common factor other than 1.",
+     "source": "equiv_fractions#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "To make a fraction simpler, divide the top and bottom by the same number.",
+     "rule": "R0",
+     "say": "To make a fraction simpler, divide the top and bottom by the same number.",
+     "source": "equiv_fractions#b1",
+     "type": "example",
+     "why": "unknown line type"
+    },
+    {
+     "ok": false,
+     "quote": "6/8 = 3/4",
+     "rule": "R0",
+     "say": "6/8 = 3/4",
+     "source": "equiv_fractions#b2",
+     "type": "example",
+     "why": "unknown line type"
+    },
+    {
+     "ok": false,
+     "quote": "Simplify 6/8.",
+     "rule": "R0",
+     "say": "Simplify 6/8.",
+     "source": "equiv_fractions#ex",
+     "type": "example",
+     "why": "unknown line type"
+    },
+    {
+     "ok": false,
+     "quote": "Both divide by 2. 6 ÷ 2 = 3 and 8 ÷ 2 = 4. Answer: 3/4",
+     "rule": "R0",
+     "say": "Both divide by 2. 6 ÷ 2 = 3 and 8 ÷ 2 = 4. Answer: 3/4",
+     "source": "equiv_fractions#ex",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "long_mult",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "Multiplication distributes over addition.",
+     "rule": "R1",
+     "say": "Multiplying bigger numbers can be simplified by breaking them down into smaller, more manageable parts.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "The result of multiplying numbers is called the product.",
+     "rule": "R1",
+     "say": "The product of two numbers is the result obtained by multiplying them together.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "To multiply 34 × 6, split 34 into 30 + 4. Then 30 × 6 = 180 and 4 × 6 = 24, and 180 + 24 = 204.",
+     "rule": "R1",
+     "say": "When multiplying larger numbers, it's helpful to use the distributive property to break the numbers down into more manageable parts.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "long_div",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "perimeter_area",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "The perimeter of a rectangle is the total distance around its edges.",
+     "rule": "R2",
+     "say": "The perimeter of a rectangle is the total distance around its edges.",
+     "source": "perimeter_area#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "The area of a rectangle is the space inside the rectangle, measured in square units.",
+     "rule": "R2",
+     "say": "The area of a rectangle is the space inside the rectangle, measured in square units.",
+     "source": "perimeter_area#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "To find the perimeter of a rectangle, you multiply the length by 2 and then add the width.",
+     "rule": "R2",
+     "say": "To find the perimeter of a rectangle, you multiply the length by 2 and then add the width.",
+     "source": "perimeter_area#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "units",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "To convert from a larger unit to a smaller unit, you need to multiply the number by the conversion factor.",
+     "rule": "R1",
+     "say": "To convert from a larger unit to a smaller unit, you need to multiply the number by the conversion factor.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "To convert from a smaller unit to a larger unit, you need to divide the number by the conversion factor.",
+     "rule": "R1",
+     "say": "To convert from a smaller unit to a larger unit, you need to divide the number by the conversion factor.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "The conversion factors for the basic units are as follows: 1 metre = 100 centimetres, 1 kilometre = 1000 metres, 1 kilogram = 1000 grams, and 1 litre = 1000 millilitres.",
+     "rule": "R1",
+     "say": "The conversion factors for the basic units are as follows: 1 metre = 100 centimetres, 1 kilometre = 1000 metres, 1 kilogram = 1000 grams, and 1 litre = 1000 millilitres.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "angles",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "Angles on a straight line add up to 180°. Angles around a point add up to 360°.",
+     "rule": "R2",
+     "say": "Angles on a straight line add up to 180 degrees.",
+     "source": "angles#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "Angles around a point add up to 360°.",
+     "rule": "R2",
+     "say": "Angles around a point add up to 360 degrees.",
+     "source": "angles#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "The three angles inside any triangle add up to 180°.",
+     "rule": "R2",
+     "say": "The angles of a triangle add up to 180 degrees.",
+     "source": "angles#f3",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "averages",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "averages#f1",
+     "rule": "R2",
+     "say": "The mean is the sum of the values divided by the number of values.",
+     "source": "averages#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "averages#f2",
+     "rule": "R2",
+     "say": "The median is the middle value when the data are in order.",
+     "source": "averages#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "averages#f3",
+     "rule": "R2",
+     "say": "The mode is the value that appears most often.",
+     "source": "averages#f3",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "negatives",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "A negative number is a number less than zero.",
+     "rule": "fact",
+     "say": "A negative number is a number less than zero.",
+     "source": "negatives#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Subtracting a negative number is the same as adding a positive number.",
+     "rule": "fact",
+     "say": "Subtracting a negative number is the same as adding a positive number.",
+     "source": "negatives#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The product of two negative numbers is positive.",
+     "rule": "fact",
+     "say": "The product of two negative numbers is positive.",
+     "source": "negatives#f3",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "order_ops",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The order of operations is a rule for which calculations to do first.",
+     "rule": "fact",
+     "say": "The order of operations is a set of rules that dictate the sequence of calculations to be performed.",
+     "source": "order_ops#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Multiplication and division are done before addition and subtraction.",
+     "rule": "fact",
+     "say": "Multiplication and division are performed before addition and subtraction.",
+     "source": "order_ops#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Do brackets first, then powers, then multiplication and division from left to right, then addition and subtraction from left to right.",
+     "rule": "fact",
+     "say": "When solving an expression, brackets should be evaluated first, followed by powers, then multiplication and division from left to right, and finally addition and subtraction from left to right.",
+     "source": "order_ops#b1",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "expressions",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "expressions#f1",
+     "rule": "R2",
+     "say": "A variable in algebra is a letter that represents a number.",
+     "source": "expressions#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "expressions#f2",
+     "rule": "R2",
+     "say": "An algebraic expression contains numbers, variables, and operations.",
+     "source": "expressions#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "expressions#f3",
+     "rule": "R2",
+     "say": "To evaluate an algebraic expression, replace each variable with its value.",
+     "source": "expressions#f3",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "linear_eq",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "linear_eq#f1",
+     "rule": "R2",
+     "say": "A linear equation is an equation where the highest power of the variable is one.",
+     "source": "linear_eq#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "linear_eq#b1",
+     "rule": "R2",
+     "say": "To solve a linear equation, perform the same operation on both sides until the variable is isolated.",
+     "source": "linear_eq#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "linear_eq#ex",
+     "rule": "R2",
+     "say": "Solve 4x − 3 = 21. Add 3: 4x = 24. Divide by 4: x = 6. Answer: 6.",
+     "source": "linear_eq#ex",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "gradient",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "The gradient of a line is calculated by dividing the change in y by the change in x.",
+     "rule": "R2",
+     "say": "The gradient of a line is calculated by dividing the change in y by the change in x.",
+     "source": "gradient#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "A point on a line is represented as (x, y), and the gradient measures the steepness of the line.",
+     "rule": "R2",
+     "say": "A point on a line is represented as (x, y), and the gradient measures the steepness of the line.",
+     "source": "gradient#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "From (1, 2) to (3, 8), the gradient is calculated as (8 - 2) / (3 - 1) = 6 / 2 = 3.",
+     "rule": "R0",
+     "say": "From (1, 2) to (3, 8), the gradient is calculated as (8 - 2) / (3 - 1) = 6 / 2 = 3.",
+     "source": "gradient#b2",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "powers",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "An exponent shows how many times a number is multiplied by itself.",
+     "rule": "fact",
+     "say": "An exponent shows how many times a number is multiplied by itself.",
+     "source": "powers#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "A square root of a number is a value that, multiplied by itself, gives the number.",
+     "rule": "fact",
+     "say": "A square root of a number is a value that, multiplied by itself, gives the number.",
+     "source": "powers#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "3⁴ = ? 3 × 3 × 3 × 3. = 81. Answer: 81",
+     "rule": "R0",
+     "say": "3⁴ = ? 3 × 3 × 3 × 3. = 81. Answer: 81",
+     "source": "powers#ex",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "circles",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "primes",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "A prime number is a whole number greater than 1 whose only factors are 1 and itself.",
+     "rule": "R1",
+     "say": "A prime number is a whole number greater than 1 whose only factors are 1 and itself.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "The number 1 is not a prime number.",
+     "rule": "R1",
+     "say": "The number 1 is not a prime number.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "2 is the only even prime number.",
+     "rule": "R1",
+     "say": "2 is the only even prime number.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "hcf_lcm",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "The greatest common divisor (GCD) of two numbers is the largest number that divides both of them without leaving a remainder.",
+     "source": "hcf_lcm#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "The least common multiple (LCM) of two numbers is the smallest number that is a multiple of both of them.",
+     "source": "hcf_lcm#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "exact words copied from one source",
+     "rule": "R2",
+     "say": "For any two positive whole numbers, the product of their greatest common divisor (GCD) and least common multiple (LCM) equals their product.",
+     "source": "hcf_lcm#f3",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "frac_ops",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "percent",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "A percentage is a number expressed as a fraction of 100.",
+     "rule": "R1",
+     "say": "A percentage is a number expressed as a fraction of 100.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Per cent means per hundred.",
+     "rule": "R1",
+     "say": "Per cent means per hundred.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "To find a percentage of an amount, multiply: 20% of 150 = 0.2 × 150 = 30.",
+     "rule": "R1",
+     "say": "To find a percentage of an amount, multiply: 20% of 150 = 0.2 × 150 = 30.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "probability",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "probability#f1",
+     "rule": "R2",
+     "say": "Probability is a number between 0 and 1.",
+     "source": "probability#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "probability#f2",
+     "rule": "R2",
+     "say": "An impossible event has a probability of 0.",
+     "source": "probability#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "probability#f3",
+     "rule": "R2",
+     "say": "A certain event has a probability of 1.",
+     "source": "probability#f3",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "pythagoras",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "In a right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides.",
+     "rule": "fact",
+     "say": "In a right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides.",
+     "source": "pythagoras#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The hypotenuse is the longest side of a right-angled triangle.",
+     "rule": "fact",
+     "say": "The hypotenuse is the longest side of a right-angled triangle.",
+     "source": "pythagoras#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "In a right-angled triangle, the longest side (hypotenuse) c satisfies a² + b² = c².",
+     "rule": "fact",
+     "say": "In a right-angled triangle, the longest side (hypotenuse) c satisfies a² + b² = c².",
+     "source": "pythagoras#b1",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "ratio",
+  "verdicts": {
+   "blocked": 2,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "A ratio compares quantities by division.",
+     "rule": "R2",
+     "say": "A ratio compares quantities by division.",
+     "source": "ratio#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": true,
+     "quote": "A proportion states that two ratios are equal.",
+     "rule": "fact",
+     "say": "A proportion states that two ratios are equal.",
+     "source": "ratio#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "A ratio compares amounts by comparing quantities.",
+     "rule": "R2",
+     "say": "A ratio compares amounts by comparing quantities.",
+     "source": "ratio#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "combinatorics",
+  "verdicts": {
+   "blocked": 2,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "The factorial of a number n is the product of all positive whole numbers from 1 to n.",
+     "rule": "R2",
+     "say": "The factorial of a number n is the product of all positive whole numbers from 1 to n.",
+     "source": "combinatorics#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": true,
+     "quote": "A combination is a selection of items in which order does not matter.",
+     "rule": "fact",
+     "say": "A combination is a selection of items in which order does not matter.",
+     "source": "combinatorics#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "The factorial of n is the product of all positive whole numbers from 1 to n.",
+     "rule": "R2",
+     "say": "The factorial of n is the product of all positive whole numbers from 1 to n.",
+     "source": "combinatorics#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "binomial",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The binomial distribution gives the number of successes in a fixed number of independent trials.",
+     "rule": "fact",
+     "say": "A binomial distribution describes the number of successes in a fixed number of independent trials.",
+     "source": "binomial#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "In a binomial distribution, each trial has only two possible outcomes.",
+     "rule": "fact",
+     "say": "Each trial in a binomial distribution has only two possible outcomes.",
+     "source": "binomial#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "If a trial succeeds with probability p and is repeated n times independently, the probability of exactly k successes is C(n,k)·pᵏ·(1 − p)ⁿ⁻ᵏ.",
+     "rule": "fact",
+     "say": "The probability of exactly k successes in n trials of a binomial distribution is given by the formula C(n,k)·pᵏ·(1 − p)ⁿ⁻ᵏ.",
+     "source": "binomial#b1",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "functions",
+  "verdicts": {
+   "blocked": 2,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "A function is a rule that takes an input and gives one output: f(x) = 2x + 1 assigns f(3) = 7.",
+     "rule": "R2",
+     "say": "A function assigns exactly one output to each input.",
+     "source": "functions#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "The domain of a function is the set of its possible inputs.",
+     "rule": "R2",
+     "say": "The domain of a function is the set of its possible inputs.",
+     "source": "functions#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": true,
+     "quote": "A composite function applies one function then another: f(g(x)) means do g first, then f.",
+     "rule": "fact",
+     "say": "A composite function applies one function then another.",
+     "source": "functions#b2",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "indices",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "indices#f1",
+     "rule": "R2",
+     "say": "When powers with the same base are multiplied, the exponents are added.",
+     "source": "indices#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "indices#f2",
+     "rule": "R2",
+     "say": "When powers with the same base are divided, the exponents are subtracted.",
+     "source": "indices#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "indices#b1",
+     "rule": "R2",
+     "say": "Any non-zero number raised to the power zero is equal to one.",
+     "source": "indices#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "differentiation",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "The derivative of a function measures the rate of change of the function.",
+     "rule": "R2",
+     "say": "The derivative of a function measures the rate of change of the function.",
+     "source": "differentiation#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": true,
+     "quote": "The derivative at a point is the slope of the tangent line at that point.",
+     "rule": "fact",
+     "say": "The derivative at a point is the slope of the tangent line at that point.",
+     "source": "differentiation#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The derivative tells the rate of change (the gradient of the curve). For xⁿ, the derivative is n·xⁿ⁻¹.",
+     "rule": "fact",
+     "say": "The derivative tells the rate of change (the gradient of the curve). For xⁿ, the derivative is n·xⁿ⁻¹.",
+     "source": "differentiation#b1",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "integration",
+  "verdicts": {
+   "blocked": 5,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "integration#f1",
+     "rule": "R2",
+     "say": "Integration is the reverse process of differentiation.",
+     "source": "integration#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "integration#f2",
+     "rule": "R2",
+     "say": "A definite integral gives the area under a curve between two limits.",
+     "source": "integration#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "integration#b1",
+     "rule": "R2",
+     "say": "The integral of xⁿ is xⁿ⁺¹/(n + 1) + C (for n ≠ −1).",
+     "source": "integration#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "integration#b2",
+     "rule": "R2",
+     "say": "A definite integral from a to b gives the area under a curve: ∫₀² x² dx = 8/3.",
+     "source": "integration#b2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "integration#ex",
+     "rule": "R2",
+     "say": "The integral of 2x is x².",
+     "source": "integration#ex",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "logs",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The logarithm of a number is the exponent to which the base must be raised to produce that number.",
+     "rule": "fact",
+     "say": "The logarithm of a number is the exponent to which the base must be raised to produce that number.",
+     "source": "logs#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The logarithm of a product is the sum of the logarithms.",
+     "rule": "fact",
+     "say": "The logarithm of a product is the sum of the logarithms.",
+     "source": "logs#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "log₃ 81 = ? 3⁴ = 81. Answer: 4",
+     "rule": "R0",
+     "say": "log₃ 81 = ? 3⁴ = 81. Answer: 4",
+     "source": "logs#ex",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "quadratics",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "A quadratic equation is an equation in which the highest power of the variable is two.",
+     "rule": "fact",
+     "say": "A quadratic equation is an equation where the highest power of the variable is two.",
+     "source": "quadratics#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The quadratic formula gives the solutions of a quadratic equation.",
+     "rule": "fact",
+     "say": "The quadratic formula gives the solutions of a quadratic equation.",
+     "source": "quadratics#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "Factorising a quadratic equation involves breaking it down into simpler expressions.",
+     "rule": "R2",
+     "say": "Factorising a quadratic equation involves breaking it down into simpler expressions.",
+     "source": "quadratics#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "sequences",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "An arithmetic sequence is a sequence in which the difference between consecutive terms is constant.",
+     "rule": "R1",
+     "say": "An arithmetic sequence is a sequence where each term increases or decreases by a constant difference.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "The constant difference between terms of an arithmetic sequence is called the common difference.",
+     "rule": "R1",
+     "say": "The common difference in an arithmetic sequence is the constant amount by which each term increases or decreases.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "The nth term is a + (n − 1)d, where a is the first term. The 10th term of 5, 8, 11 is 5 + 9 × 3 = 32.",
+     "rule": "R0",
+     "say": "The sequence 5, 8, 11, 14 has a common difference of 3.",
+     "source": "source id",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "simultaneous",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "spread",
+  "verdicts": {
+   "blocked": 2,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "The range is the largest value minus the smallest.",
+     "rule": "R2",
+     "say": "The range is the difference between the largest and smallest values.",
+     "source": "spread#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "The standard deviation is the square root of the variance.",
+     "rule": "R2",
+     "say": "The standard deviation is the square root of the variance.",
+     "source": "spread#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": true,
+     "quote": "Bigger spread means values are further from the mean.",
+     "rule": "fact",
+     "say": "The standard deviation is the square root of the variance.",
+     "source": "spread#b2",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "trig",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "The sine of an angle is the length of the opposite side divided by the length of the hypotenuse.",
+     "rule": "fact",
+     "say": "The sine of an angle is the length of the opposite side divided by the length of the hypotenuse.",
+     "source": "trig#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The cosine of an angle is the length of the adjacent side divided by the length of the hypotenuse.",
+     "rule": "fact",
+     "say": "The cosine of an angle is the length of the adjacent side divided by the length of the hypotenuse.",
+     "source": "trig#f2",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The tangent of an angle is the length of the opposite side divided by the length of the adjacent side.",
+     "rule": "fact",
+     "say": "The tangent of an angle is the length of the opposite side divided by the length of the adjacent side.",
+     "source": "trig#f3",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "complex",
+  "verdicts": {
+   "blocked": 2,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "a complex number has a real part and an imaginary part.",
+     "rule": "fact",
+     "say": "A complex number is expressed in the form a + bi, where a is the real part and b is the imaginary part.",
+     "source": "complex#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "The imaginary unit i is defined so that i squared equals minus one.",
+     "rule": "R3",
+     "say": "The imaginary unit i is defined as the square root of -1, satisfying i² = -1.",
+     "source": "complex#f1",
+     "type": "fact",
+     "why": "number -1 not in quote (or used more often than in the quote)"
+    },
+    {
+     "ok": false,
+     "quote": "The modulus of a + bi is √(a² + b²).",
+     "rule": "R2",
+     "say": "The modulus of a complex number a + bi is given by √(a² + b²), representing the distance from the origin in the complex plane.",
+     "source": "complex#ex",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "expectation",
+  "verdicts": {
+   "blocked": 2,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "The expected value of a random variable is the sum of each value multiplied by its probability.",
+     "rule": "R4",
+     "say": "The expected value of a random variable represents the long-term average value of repetitions of the experiment it represents.",
+     "source": "expectation#f1",
+     "type": "fact",
+     "why": "wording drifts too far from the source"
+    },
+    {
+     "ok": true,
+     "quote": "The expected value of a random variable is the probability-weighted average: E[X] = Σ x·P(X = x).",
+     "rule": "fact",
+     "say": "The expected value of a random variable can be calculated using the formula E[X] = Σ x·P(X = x).",
+     "source": "expectation#b1",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "For a fair die, E[X] = (1 + 2 + 3 + 4 + 5 + 6)/6 = 7/2.",
+     "rule": "R0",
+     "say": "For a fair die, the expected value is 7/2, as each face has an equal probability of 1/6.",
+     "source": "expectation#ex",
+     "type": "example",
+     "why": "unknown line type"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "limits",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "limits#f1",
+     "rule": "R2",
+     "say": "A limit is the value that a function approaches as the input approaches some value.",
+     "source": "limits#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "limits#b1",
+     "rule": "R2",
+     "say": "A limit is the value a function gets close to. For x → 2, (x² − 4)/(x − 2) = x + 2 when x ≠ 2, so the limit is 4.",
+     "source": "limits#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "limits#b2",
+     "rule": "R2",
+     "say": "Factorising and cancelling often removes a 0/0 problem.",
+     "source": "limits#b2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "logic",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "matrices",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "eigen",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "An eigenvector of a matrix is a non-zero vector that changes only by a scalar factor when the matrix is applied.",
+     "rule": "fact",
+     "say": "An eigenvector of a matrix is a non-zero vector that changes only by a scalar factor when the matrix is applied.",
+     "source": "eigen#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "The scalar factor for an eigenvector is called an eigenvalue.",
+     "rule": "fact",
+     "say": "The scalar factor for an eigenvector is called an eigenvalue.",
+     "source": "eigen#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "For a 2×2 matrix, solve det(A − λI) = 0: λ² − (trace)λ + det = 0.",
+     "rule": "R2",
+     "say": "For a 2×2 matrix, solve det(A − λI) = 0: λ² − (trace)λ + det = 0.",
+     "source": "eigen#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "regression",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "The least-squares regression line passes through the mean of x and the mean of y.",
+     "rule": "R1",
+     "say": "The least-squares regression line is the line that minimizes the sum of the squared residuals.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Its slope is b = Σ(x − x̄)(y − ȳ) / Σ(x − x̄)², and the line passes through the point (x̄, ȳ).",
+     "rule": "R1",
+     "say": "The least-squares line y = a + bx makes the sum of squared vertical errors as small as possible.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "The least-squares regression line passes through the mean of x and the mean of y.",
+     "rule": "R1",
+     "say": "The least-squares regression line is the line that passes through the mean of x and the mean of y.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "series",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "A geometric series is a series in which each term is a constant multiple of the previous term.",
+     "rule": "fact",
+     "say": "A geometric series is a series where each term is a constant multiple of the previous term.",
+     "source": "series#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "An infinite geometric series converges when the absolute value of the common ratio is less than one.",
+     "rule": "fact",
+     "say": "An infinite geometric series converges when the absolute value of the common ratio is less than one.",
+     "source": "series#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "The sum of the first n terms of a geometric sequence is a(1 − rⁿ)/(1 − r) for r ≠ 1.",
+     "rule": "R2",
+     "say": "The sum of the first n terms of a geometric sequence is given by a(1 − rⁿ)/(1 − r) for r ≠ 1.",
+     "source": "series#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "vectors",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "A vector is a quantity that has both magnitude and direction.",
+     "rule": "R1",
+     "say": "A vector is a quantity that has both magnitude and direction.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "Two non-zero vectors are perpendicular if their dot product is zero.",
+     "rule": "R1",
+     "say": "Two non-zero vectors are perpendicular if their dot product is zero.",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    },
+    {
+     "ok": false,
+     "quote": "The magnitude of a vector (a₁, a₂) is calculated as √(a₁² + a₂²).",
+     "rule": "R1",
+     "say": "The magnitude of a vector (a₁, a₂) is calculated as √(a₁² + a₂²).",
+     "source": "source id",
+     "type": "fact",
+     "why": "unknown source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "bayes",
+  "verdicts": {
+   "blocked": 3,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "Bayes' theorem is a mathematical formula used to calculate conditional probabilities.",
+     "rule": "R2",
+     "say": "Bayes' theorem is a mathematical formula used to calculate conditional probabilities.",
+     "source": "bayes#f1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "Bayes' theorem helps in updating the probability of a hypothesis as more evidence or information becomes available.",
+     "rule": "R2",
+     "say": "Bayes' theorem helps in updating the probability of a hypothesis as more evidence or information becomes available.",
+     "source": "bayes#f2",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    },
+    {
+     "ok": false,
+     "quote": "Bayes' theorem is expressed as P(A|B) = P(B|A) × P(A) / P(B), where P(A|B) is the probability of A given B.",
+     "rule": "R2",
+     "say": "Bayes' theorem is expressed as P(A|B) = P(B|A) × P(A) / P(B), where P(A|B) is the probability of A given B.",
+     "source": "bayes#b1",
+     "type": "fact",
+     "why": "quote not found verbatim in source"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "char_roots",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": true,
+   "lines": [],
+   "valid": false,
+   "why": "invalid JSON"
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "markov",
+  "verdicts": {
+   "blocked": 1,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "A Markov chain is a process in which the probability of each event depends only on the state reached in the previous event.",
+     "rule": "fact",
+     "say": "A Markov chain is a model where the future state depends only on the current state.",
+     "source": "markov#f1",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "A stationary distribution of a Markov chain does not change over time.",
+     "rule": "R4",
+     "say": "A stationary distribution of a Markov chain represents the long-term probability distribution of the system's state.",
+     "source": "markov#f2",
+     "type": "fact",
+     "why": "wording drifts too far from the source"
+    },
+    {
+     "ok": true,
+     "quote": "A Markov chain moves between states with fixed probabilities that depend only on the current state.",
+     "rule": "fact",
+     "say": "In a Markov chain, the probability of moving from one state to another depends solely on the current state.",
+     "source": "markov#b1",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": false,
+  "skill": "radius_conv",
+  "verdicts": {
+   "blocked": 2,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": false,
+     "quote": "The radius of convergence of a power series is the radius of the largest disk in which the series converges.",
+     "rule": "R4",
+     "say": "The radius of convergence of a power series is the distance from the center to the nearest point where the series diverges.",
+     "source": "radius_conv#f1",
+     "type": "fact",
+     "why": "wording drifts too far from the source"
+    },
+    {
+     "ok": true,
+     "quote": "The ratio test can be used to find the radius of convergence of a power series.",
+     "rule": "fact",
+     "say": "The ratio test can be used to determine the radius of convergence of a power series.",
+     "source": "radius_conv#f2",
+     "type": "fact"
+    },
+    {
+     "ok": false,
+     "quote": "For Σ xⁿ/3ⁿ, R = 3.",
+     "rule": "R3",
+     "say": "For a power series Σ cₙxⁿ, the radius of convergence R is given by the limit lim |cₙ / cₙ₊₁| when this limit exists.",
+     "source": "radius_conv#b2",
+     "type": "fact",
+     "why": "number 1 not in quote (or used more often than in the quote)"
+    }
+   ],
+   "valid": true
+  }
+ },
+ {
+  "shippable": true,
+  "skill": "taylor",
+  "verdicts": {
+   "blocked": 0,
+   "fallback": false,
+   "lines": [
+    {
+     "ok": true,
+     "quote": "Taylor series represents a function as an infinite sum of terms calculated from its derivatives at a single point.",
+     "rule": "fact",
+     "say": "A Taylor series represents a function as an infinite sum of terms calculated from its derivatives at a single point.",
+     "source": "taylor#f1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Taylor series writes a smooth function as an infinite polynomial around a point. Around 0: f(x) = f(0) + f′(0)x + f″(0)x²/2! + ….",
+     "rule": "fact",
+     "say": "A Taylor series writes a smooth function as an infinite polynomial around a point. Around 0: f(x) = f(0) + f′(0)x + f″(0)x²/2! + ….",
+     "source": "taylor#b1",
+     "type": "fact"
+    },
+    {
+     "ok": true,
+     "quote": "Useful examples: eˣ = 1 + x + x²/2! + x³/3! + … and 1/(1 − x) = 1 + x + x² + … when |x| < 1.",
+     "rule": "fact",
+     "say": "Useful examples: eˣ = 1 + x + x²/2! + x³/3! + … and 1/(1 − x) = 1 + x + x² + … when |x| < 1.",
+     "source": "taylor#b2",
+     "type": "fact"
+    }
+   ],
+   "valid": true
+  }
+ }
+]

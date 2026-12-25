@@ -148,3 +148,27 @@ food_water_and_waste_in_the_body (when to get medical help for a baby); three sa
 protection).
 
 **Wrong field suggested by fixers (18):** candidates of the field step of addendum 16.
+
+## Notes from fixer reports F285 to F319 (24 Dec 2026: re-readings, accepted-answer check, audit 796)
+Kept for the D69 results addendum. Nothing here was changed by the coordinator.
+- Refused synonym again: "PPE" in cloud:L4-0812-002 (now "protective equipment|protective gear"); "detail" in
+  api_round2:L3-0231-005 (key term of another lesson; the lesson now says "specific information" and its title changed).
+- New key terms that are not in the field's terms file: "assertion title" (cloud:L5-0611-012, near "action title");
+  improvising/composing (api_round1:L1-0215-004); "three" (cloud:L7-0722-002, in place of "Poisson's ratio");
+  "technological determinism" (cloud:L6-0222-015, in place of "World Wide Web"); "non-recurring engineering"
+  (cloud:L6-0714-003, in place of "economies of scale"); self-stigma (cloud:L6-0313-029); nodal precession
+  (cloud:L7-0716-002); precision (cloud:L8-0716-004). Repeat fixers also changed key terms (reuse to volunteer, producers
+  to consumers, biodiversity to richness, judicial review to Marbury v Madison).
+- Worked examples with invented figures, several not labelled as made up: cloud:L8-0411-001, lessons 0522-007, 0714-024,
+  0312-002 (0913-003 says "made-up trial").
+- Facts added from a fixer's memory, not checked against a source: cloud:L8-0312-001/-003/-010; cloud:L8-0911-001 (WHO
+  age rule for the M component); cloud:L6-0511-036 and cloud:L8-0511-023 (larger rewrites for level);
+  cloud:L8-0916-004 deep note ("most drug-induced liver injury is idiosyncratic", arguable).
+- Left as they are: cloud:L4-0715-016 icon "down" beside the label "Surface forces"; cloud:L8-0421-006 key term "ECSR"
+  (full name added as an accepted answer); api_round2:L3-0533-004 title keeps "mole" though its facts no longer test it;
+  cloud:L8-0531-001 activity (sponge in a damp bathroom) may be too simple for the level; cloud:L8-0914-002 picture now
+  shows Observe, Define need, Invent; cloud:L8-0912-009 key term put back to "disc diffusion" with "disk diffusion".
+- Names of living people removed or not added: cloud:L8-0232-003 (critics; Julia Kristeva).
+- Accepted-answer check (F309): in cloud:L8-0512-006 the rule had only removed an answer while the main sentence read
+  badly; corrected. The same kind of fault may remain in other main sentences.
+- Reader judged wrong by fixers (lesson unchanged): the "Kanak/Kanaks" lesson (twice), "aggregate" (0732).
