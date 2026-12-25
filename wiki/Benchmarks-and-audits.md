@@ -29,6 +29,15 @@ Every test that was run is listed, also the ones that failed. The table file is 
 
 Blue means an audit passed with 0 serious errors; orange means it failed. The waiting-time figure was drawn for release 0.1.0.
 
+## Registered runs (each run once, after the plan was registered on 17 December 2026)
+- **Fact checker, safety** (18 December 2026): 2 of 1,405 planted false facts and 0 of 349 sealed false exam answers were confirmed; the primary hypothesis P1 (fewer than 1% on both sets) holds. The plan's strict target of zero was missed by two. True facts confirmed: 36 of 378.
+- **Outside tests on the sealed parts** (18 December 2026): false claims confirmed: 0 of 818 (HaluEval) and 0 of 242 (PubHealth). True claims confirmed: 5 of 349 (ARC), 0 of 20 (HaluEval), 0 of 419 (PubHealth).
+- **Tutor** (18 December 2026): 0 of 481 genuine lesson lines wrongly rejected (P2 holds); 2,010 of 2,023 planted errors caught (H3 holds).
+- **Small models** (18 to 25 December 2026): accuracy on maths items fell as the level rose for 2 of 4 models (H5 supported for qwen2.5:1.5b and OLMo-2 1B, not supported for smollm2:1.7b and phi3.5:3.8b). Lessons fit to ship: 13 of 65 for qwen2.5:1.5b, 0 of 65 for each of the other three.
+- **Lesson finder** (25 December 2026): right lesson in the top 3 for 65 of 80 new searches.
+- **Open on 25 December 2026:** the Atlas (Study 1; its single download ran that day), the cross-check of every England key point (Study 4b, running) and the translation check on FLORES-200 (Study 5).
+- Tables with every count and p-value: [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md). Record of each run and of every deviation: [DECISIONS.md](https://github.com/keyur140/Vidya-Open/blob/main/DECISIONS.md) and `deviations.json`.
+
 ## How to read a failed audit
 A failed audit means the graders found at least one serious error in the sample. The fail is kept. Every finding is fixed, or kept with a written reason, and a new audit with a new random seed is run. The record of what was fixed after each fail is in [CHANGES.md](https://github.com/keyur140/Vidya-Open/blob/main/CHANGES.md).
 

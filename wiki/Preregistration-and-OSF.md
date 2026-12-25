@@ -1,12 +1,12 @@
 # Preregistration and OSF
 
 ## In easy words
-Before the final tests are run, the plan for them is written down and locked in public, so the rules cannot be changed after the results are seen. The plan was locked on OSF on 17 December 2026. The final tests have not been run yet.
+Before the final tests are run, the plan for them is written down and locked in public, so the rules cannot be changed after the results are seen. The plan was locked on OSF on 17 December 2026. Since 18 December 2026 the final tests are run, each once; most are done and three parts were still open on 25 December 2026.
 
-## Status on 17 December 2026
+## Status on 25 December 2026
 - The plan: [preregistration/osf_preregistration.md](https://github.com/keyur140/Vidya-Open/blob/main/preregistration/osf_preregistration.md) and [reports/Preregistration.pdf](https://github.com/keyur140/Vidya-Open/blob/main/reports/Preregistration.pdf).
 - Registration on OSF: done on 17 December 2026, public, no embargo: https://osf.io/2ge6c/ · https://doi.org/10.17605/OSF.IO/2GE6C
-- Results before 18 December 2026 are exploratory (practice runs). The confirmatory studies are run once, after registration: the fact-check part (P1 holds; D64) and the tutor test (P2 and H3 hold; D67) ran on 18 December 2026 (`runs/confirmatory/`); H5 and Study 3 (small models) are still to be run.
+- Results before 18 December 2026 are exploratory (practice runs). The confirmatory studies are run once each, after registration. Done: the fact-checker safety test and the sealed outside tests (18 December; P1 holds, D64), the tutor tests (18 December; P2 and H3 hold, D67), the small-model study (18 to 25 December; H5 supported for 2 of 4 models, D68) and the lesson finder check (25 December; 65 of 80 new searches, D72). Open: the Atlas (Study 1; its single download ran on 25 December 2026, D73), the cross-check of every England key point (Study 4b; running since 25 December 2026, D72) and the translation check on FLORES-200 (Study 5). Tables: [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md); record of every run and every deviation: [DECISIONS.md](https://github.com/keyur140/Vidya-Open/blob/main/DECISIONS.md) and `deviations.json`.
 - The status page kept in the repository: [OSF_REGISTRATION.md](https://github.com/keyur140/Vidya-Open/blob/main/OSF_REGISTRATION.md).
 
 ## What is archived on OSF
