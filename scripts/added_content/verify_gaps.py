@@ -19,6 +19,8 @@ Usage: VIDYA_MATCH=meaning VIDYA_G4=1 python3 scripts/added_content/verify_gaps.
                                        which finds every fact done and writes fact_verification.json and the manifest
 The verifier decides each fact by itself, so the order and the number of processes do not change a result. Each shard
 loads the shared judgment caches and saves its own copy (<cache>.shardKofN.json), so no process overwrites another's file.
+Run the shards with PYTHON_CPU_COUNT=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1: N processes with one thread each instead of N
+processes with as many threads as cores each (see addendum 20 for what this can and cannot change).
 """
 from __future__ import annotations
 
@@ -104,6 +106,18 @@ def shard(rows, k: int, n: int):
     js = [judge(), judge2(), judge3()]
     for j in js:
         j.cache_path = j.cache_path.with_name(j.cache_path.stem + f".shard{k}of{n}.json")
+        if j.cache_path.exists():           # this shard's own additions from before a stop
+            try:
+                j.cache.update(json.loads(j.cache_path.read_text()))
+            except ValueError:
+                pass
+
+    def save(j):                            # nli.Judge.save, written to a temporary file first so a stop cannot cut it
+        if j.new:
+            tmp = j.cache_path.with_name(j.cache_path.name + ".tmp")
+            tmp.write_text(json.dumps(j.cache))
+            tmp.replace(j.cache_path)
+            j.new = 0
     ox = V.OpenStaxIndex()
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / f"partial_real.shard{k}of{n}.jsonl").open("a", encoding="utf-8") as pf:
@@ -113,9 +127,9 @@ def shard(rows, k: int, n: int):
             if i % 20 == 0:
                 print(f"  verified {i}/{len(todo)}", flush=True)
                 for j in js:
-                    j.save()
+                    save(j)
     for j in js:
-        j.save()
+        save(j)
     print("shard done", flush=True)
 
 

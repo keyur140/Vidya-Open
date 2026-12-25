@@ -2455,7 +2455,7 @@ this run are written down now, before any result. When the same check ran on 613
 nothing, so few lessons may pass; the real numbers will be reported either way. The run takes about a day and starts
 after the small-model study finishes tonight.
 
-**Addendum 20 (2026-12-25, 02:05 London; the fact check of the gap lessons runs in four processes; no rule of addendum 19 changes).**
+**Addendum 20 (2026-12-25, 02:04 London; extended 02:35; the fact check of the gap lessons runs in four processes; no rule of addendum 19 changes).**
 The fact check started on 25 Dec at 01:37 UTC as one process. Measured from 01:43 to 01:54 it checked about 13 to 16 facts
 a minute, not the 30 a minute assumed in addendum 19 from the D65 run; at that rate 35,430 facts take about 40 hours. The
 process spent most of its time reading the source databases and used about a third of one of the 4 cores.
@@ -2469,8 +2469,19 @@ and not checked again.
 order nor the number of processes enters a decision. The judgment caches only save time: each shard loads the shared
 cache files and saves its additions to its own copy (`<cache>.shardKof4.json` in data/_cache/nli), so that no process
 overwrites another's file; a judgment missing from a cache is computed again by the same model.
-*What had been seen before the change.* The statuses of the first 20 facts (all held; 5 of them with one publisher, 15
-with none). No setting, source, fact or rule was changed on seeing them.
+*One thread for each process (since 02:20 UTC).* With four processes each starting as many computing threads as the
+machine has cores (the default in `vidya/nli.py`), the 16 threads competed for 4 cores: about 29 facts a minute at first,
+then 15. At 02:20 the four processes were stopped after 881 stored facts and started again with PYTHON_CPU_COUNT=1,
+OMP_NUM_THREADS=1 and MKL_NUM_THREADS=1, so that each uses one thread; no file of the verifier was changed. Measured
+since: about 51 facts a minute. A shard now also reloads its own cache copy after a stop and writes it through a
+temporary file, so that a stop cannot cut it. *What the thread count can change:* the same models compute the same
+judgments, but sums inside a model can be added in another order, which can change a probability in its last digits;
+the verifier rounds probabilities to 4 decimals before it compares them with its thresholds. A probability that lies
+within about a millionth of a threshold could therefore fall on the other side than with four threads. No such case is
+known, none was looked for, and the 881 facts stored before 02:20 were judged with four threads.
+*What had been seen before the changes.* The statuses of the first 20 facts (all held; 5 of them with one publisher, 15
+with none), and at 02:20 the counts of the first 881 (876 held, 3 verified, 2 conflict). No setting of the verifier,
+source, fact or rule was changed on seeing them.
 *Limit.* The caches are not committed (as before), so a re-derivation needs the four shard copies together with the
 shared files. The time of the run still depends on this machine, which stops when the session is idle; the run continues
 from its partial files after each stop.
