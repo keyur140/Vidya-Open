@@ -377,12 +377,113 @@ def discover(out: Path) -> int:
     return 0
 
 
+
+def _shape(x, d=0):
+    if d > 3:
+        return type(x).__name__
+    if isinstance(x, dict):
+        return {k: _shape(v, d + 1) for k, v in list(x.items())[:20]}
+    if isinstance(x, list):
+        return [len(x), _shape(x[0], d + 1) if x else None]
+    return type(x).__name__
+
+
+def _json(u, log):
+    if not _allowed(u):
+        log.append({"address": u, "read": False, "why": "robots.txt (rule D33)"})
+        return None
+    b = _get_slow(u, log)
+    if b is None:
+        return None
+    try:
+        return json.loads(b)
+    except Exception:
+        log[-1]["json"] = False
+        return b
+
+
+def readers(out: Path) -> int:
+    """Second readers (D75 addendum 3): the data addresses found by the discovery stage. Kept: derived counts, subjects, languages."""
+    log, res = [], {}
+    # PhET: subject names from its own category list, the locales of each simulation
+    j = _json("https://phet.colorado.edu/services/metadata/1.3/simulations?format=json", log)
+    if isinstance(j, dict):
+        cats = j.get("categories")
+        res["phet_categories_shape"] = _shape(cats)
+        names = {}
+        def collect(c):
+            if isinstance(c, dict):
+                if "id" in c:
+                    nm = c.get("name") or c.get("strings", {}).get("en") if isinstance(c.get("strings"), dict) else c.get("name")
+                    if not nm and isinstance(c.get("strings"), dict):
+                        nm = json.dumps(c["strings"])[:120]
+                    names[c["id"]] = nm
+                for v in c.values():
+                    collect(v)
+            elif isinstance(c, list):
+                for v in c:
+                    collect(v)
+        collect(cats)
+        res["phet_categories"] = {str(k): v for k, v in names.items()}
+        sims = []
+        for pr in j.get("projects", []):
+            for sim in pr.get("simulations", []):
+                ls = sim.get("localizedSimulations") or {}
+                sims.append({"name": sim.get("name"), "subjects": sim.get("subjects"), "low": sim.get("lowGradeLevel"),
+                             "high": sim.get("highGradeLevel"), "locales": sorted(ls.keys()) if isinstance(ls, dict) else []})
+        res["phet_simulations"] = sims
+    # African Storybook: the books of its book list, by language and level (values of the page's book objects)
+    if _allowed("https://www.africanstorybook.org/booklist.php"):
+        b = _get_slow("https://www.africanstorybook.org/booklist.php", log)
+        if b:
+            t = b.decode("utf-8", "replace")
+            C = __import__("collections").Counter
+            res["african_storybook"] = {"lang_values": dict(C(re.findall(r"\blang\s*:\s*['\"]([^'\"]*)['\"]", t))),
+                                        "level_values": dict(C(re.findall(r"\blevel\s*:\s*['\"]?([^'\",}]*)", t))),
+                                        "books": len(re.findall(r"\bid\s*:\s*['\"]?\d+", t))}
+    # Global Digital Library: its language list
+    j = _json("https://digitallibrary.io/api/language", log)
+    res["global_digital_library"] = {"shape": _shape(j), "data": j if isinstance(j, (list, dict)) and len(json.dumps(j)) < 200000 else None}
+    # Bloom Library: candidate addresses of its public interface
+    res["bloom_library"] = {}
+    for u in ("https://api.bloomlibrary.org/v1/languages", "https://api.bloomlibrary.org/v1/language", "https://api.bloomlibrary.org/v1/books?limit=1"):
+        j = _json(u, log)
+        res["bloom_library"][u] = {"status": log[-1].get("status"), "shape": _shape(j) if isinstance(j, (list, dict)) else None}
+    # LibreTexts: its catalogue interface
+    res["libretexts"] = {}
+    for u in ("https://commons.libretexts.org/api/v1/commons/catalog?activePage=1&limit=1", "https://commons.libretexts.org/api/v1/commons/mastercatalog?limit=1"):
+        j = _json(u, log)
+        res["libretexts"][u] = {"status": log[-1].get("status"), "shape": _shape(j) if isinstance(j, (list, dict)) else None}
+    # StoryWeaver: every book's language and level, 100 to a page if the site allows it
+    C = __import__("collections").Counter
+    langs, levels, page, total = C(), C(), 1, None
+    while True:
+        j = _json(f"https://storyweaver.org.in/api/v1/books-search?page={page}&per_page=100", log)
+        if not isinstance(j, dict) or not j.get("data"):
+            break
+        md = j.get("metadata", {})
+        total = md.get("totalPages")
+        for bk in j["data"]:
+            langs[bk.get("language")] += 1
+            levels[bk.get("level")] += 1
+        if page == 1 and md.get("perPage") not in (100, "100"):
+            res["storyweaver_note"] = f"the site gives {md.get('perPage')} books to a page; reading stopped after page 1"
+            break
+        page += 1
+        if not total or page > int(total) or page > 2000:
+            break
+    res["storyweaver"] = {"languages": dict(langs), "levels": dict(levels), "pages_read": page - 1, "total_pages": total}
+    F.write(out / "readers.json", res)
+    F.write(out / "readers_log.json", log)
+    return 0
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl", "discover"])
+    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl", "discover", "readers"])
     ap.add_argument("--out", type=Path, required=True)
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     if a.stage == "index":
         sys.exit(index(a.out, a.out / "robots.json"))
-    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl, "discover": discover}[a.stage](a.out))
+    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl, "discover": discover, "readers": readers}[a.stage](a.out))
