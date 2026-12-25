@@ -44,8 +44,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           BR="atlas-full-$STAGE-$GITHUB_RUN_ID"; DEST="runs/atlas_full/${STAGE}_$GITHUB_RUN_ID"
+          # the tables go to a branch of their own that holds only them (no other file of the repository), so that the push
+          # never carries a workflow file (run 51825799271 was refused for that: D75 addendum 6)
+          git checkout -q --orphan "$BR"; git rm -rq --cached . ; git clean -fdxq -e out
           mkdir -p "$DEST"; cp -r "$RUNNER_TEMP/out"/. "$DEST"/
-          git checkout -q -b "$BR"; git add -A "$DEST"
+          git add -A "$DEST"
           git commit -q -m "Full Atlas (D75 step 2): $STAGE, run $GITHUB_RUN_ID"
           git push -q origin "$BR"
           echo "Stored on the branch $BR." >> "$GITHUB_STEP_SUMMARY"
