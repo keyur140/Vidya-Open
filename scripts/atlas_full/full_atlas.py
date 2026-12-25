@@ -56,12 +56,15 @@ def kiwix_records(fetched: list[dict]) -> tuple[list[dict], dict]:
     return out, tally
 
 
-def coverage_nc(evidence, fields, languages, catalog):
+_COVERAGE = A.coverage   # the frozen function, kept before analyse() is pointed at coverage_nc
+
+
+def coverage_nc(evidence, fields, languages, catalog, include_nc=False):
     """A.coverage with the project-based non-commercial rule for Kiwix records (change 3)."""
-    kiwix = [r for r in evidence if r["source"] == "kiwix_library" and not r.get("nc")]
+    kiwix = [r for r in evidence if r["source"] == "kiwix_library" and (include_nc or not r.get("nc"))]
     other = [r for r in evidence if r["source"] != "kiwix_library"]
-    cov = A.coverage(other, fields, languages, catalog)
-    k = A.coverage([{**r, "source": "wikipedia"} for r in kiwix], fields, languages, catalog)   # licence class of an open source
+    cov = _COVERAGE(other, fields, languages, catalog, include_nc)
+    k = _COVERAGE([{**r, "source": "wikipedia"} for r in kiwix], fields, languages, catalog)   # licence class of an open source
     for l in languages:
         for s in ("structured", "any"):
             cov[l][s] |= k[l][s]
@@ -69,12 +72,11 @@ def coverage_nc(evidence, fields, languages, catalog):
 
 
 def analyse(evidence, fields, langs, catalog):
-    orig = A.coverage
     try:
-        A.coverage = lambda ev, f, l, c, include_nc=False: coverage_nc(ev, f, l, c)
+        A.coverage = coverage_nc
         return A.analyse(evidence, fields, langs, catalog)
     finally:
-        A.coverage = orig
+        A.coverage = _COVERAGE
 
 
 def short(res: dict) -> dict:

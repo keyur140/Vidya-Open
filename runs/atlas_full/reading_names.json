@@ -1,0 +1,506 @@
+{
+ "exploratory": true,
+ "kiwix_rules": {
+  "field given by the registered rule": 314,
+  "general TED collection: no single subject": 285,
+  "general encyclopedia": 924,
+  "keyword": 7838,
+  "not learning material": 98,
+  "project": 686,
+  "textbook library: fields from its own subject data (step 2 of D75)": 202,
+  "unmapped": 1
+ },
+ "libraries_all": {
+  "per_level_languages_with_structured": {
+   "0": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   },
+   "1": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "2": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "3": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "4": {
+    "ci95": [
+     0.0020609887574060777,
+     0.004871887951648695
+    ],
+    "k": 23,
+    "n": 7078,
+    "p": 0.0032495055100310822
+   },
+   "5": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "6": {
+    "ci95": [
+     0.013947100080900724,
+     0.0200854945892013
+    ],
+    "k": 119,
+    "n": 7078,
+    "p": 0.016812658943204294
+   },
+   "7": {
+    "ci95": [
+     8.74162902705797e-05,
+     0.001238160757912534
+    ],
+    "k": 3,
+    "n": 7078,
+    "p": 0.0004238485447866629
+   },
+   "8": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   }
+  },
+  "primary": {
+   "gini_structured_coverage_across_languages": 0.989612148411978,
+   "languages_with_structured_ge_25pct": {
+    "ci95": [
+     0.00796752175073098,
+     0.01279348634251936
+    ],
+    "k": 72,
+    "n": 7078,
+    "p": 0.010172365074879909
+   },
+   "languages_with_zero_structured_open": {
+    "ci95": [
+     0.9799145054107987,
+     0.9860528999190993
+    ],
+    "k": 6959,
+    "n": 7078,
+    "p": 0.9831873410567957
+   },
+   "median_language_structured_coverage": 0.0,
+   "share_cells_any_open": {
+    "ci95": [
+     0.02129178424576483,
+     0.02154336480716229
+    ],
+    "k": 109146,
+    "n": 5096160,
+    "p": 0.021417302439483848
+   },
+   "share_cells_structured_open": {
+    "ci95": [
+     0.006134726287152297,
+     0.006271254658546247
+    ],
+    "k": 31610,
+    "n": 5096160,
+    "p": 0.006202709491067784
+   }
+  },
+  "tests": {
+   "H1": {
+    "alternative": "less",
+    "holm_threshold": 0.025,
+    "k": 72,
+    "n": 7078,
+    "p": 5.179679991079146e-220,
+    "p0": 0.1,
+    "reject_h0": true
+   },
+   "H2": {
+    "alternative": "early > tertiary",
+    "early_only": 0,
+    "holm_threshold": 0.05,
+    "p": 1.0,
+    "reject_h0": false,
+    "tertiary_only": 0
+   }
+  },
+  "top_languages": [
+   {
+    "any": 0.7778,
+    "code": "deu",
+    "structured": 0.7778
+   },
+   {
+    "any": 0.7778,
+    "code": "eng",
+    "structured": 0.7778
+   },
+   {
+    "any": 0.7778,
+    "code": "fra",
+    "structured": 0.7778
+   },
+   {
+    "any": 0.6667,
+    "code": "aze",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6667,
+    "code": "bul",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6667,
+    "code": "ell",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6667,
+    "code": "hun",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6681,
+    "code": "ita",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6694,
+    "code": "jpn",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6681,
+    "code": "kor",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6667,
+    "code": "nld",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6694,
+    "code": "por",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6694,
+    "code": "rus",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6667,
+    "code": "slv",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6694,
+    "code": "spa",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6681,
+    "code": "ukr",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6681,
+    "code": "zho",
+    "structured": 0.6667
+   },
+   {
+    "any": 0.6667,
+    "code": "hin",
+    "structured": 0.5708
+   },
+   {
+    "any": 0.6667,
+    "code": "ara",
+    "structured": 0.5653
+   },
+   {
+    "any": 0.6667,
+    "code": "mar",
+    "structured": 0.5639
+   }
+  ]
+ },
+ "libraries_none": {
+  "per_level_languages_with_structured": {
+   "0": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   },
+   "1": {
+    "ci95": [
+     0.013046539171203828,
+     0.01900929282105187
+    ],
+    "k": 112,
+    "n": 7078,
+    "p": 0.015823679005368747
+   },
+   "2": {
+    "ci95": [
+     0.013046539171203828,
+     0.01900929282105187
+    ],
+    "k": 112,
+    "n": 7078,
+    "p": 0.015823679005368747
+   },
+   "3": {
+    "ci95": [
+     0.013046539171203828,
+     0.01900929282105187
+    ],
+    "k": 112,
+    "n": 7078,
+    "p": 0.015823679005368747
+   },
+   "4": {
+    "ci95": [
+     0.0013997450648180348,
+     0.0038427517930095098
+    ],
+    "k": 17,
+    "n": 7078,
+    "p": 0.0024018084204577564
+   },
+   "5": {
+    "ci95": [
+     0.013046539171203828,
+     0.01900929282105187
+    ],
+    "k": 112,
+    "n": 7078,
+    "p": 0.015823679005368747
+   },
+   "6": {
+    "ci95": [
+     0.013046539171203828,
+     0.01900929282105187
+    ],
+    "k": 112,
+    "n": 7078,
+    "p": 0.015823679005368747
+   },
+   "7": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   },
+   "8": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   }
+  },
+  "primary": {
+   "gini_structured_coverage_across_languages": 0.9858052159567671,
+   "languages_with_structured_ge_25pct": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   },
+   "languages_with_zero_structured_open": {
+    "ci95": [
+     0.9809907071789481,
+     0.9869534608287962
+    ],
+    "k": 6966,
+    "n": 7078,
+    "p": 0.9841763209946313
+   },
+   "median_language_structured_coverage": 0.0,
+   "share_cells_any_open": {
+    "ci95": [
+     0.01917038205160874,
+     0.01940940855112714
+    ],
+    "k": 98303,
+    "n": 5096160,
+    "p": 0.019289621989890426
+   },
+   "share_cells_structured_open": {
+    "ci95": [
+     0.0005976838520255768,
+     0.0006410739789753615
+    ],
+    "k": 3155,
+    "n": 5096160,
+    "p": 0.0006190935920379266
+   }
+  },
+  "tests": {
+   "H1": {
+    "alternative": "less",
+    "holm_threshold": 0.025,
+    "k": 0,
+    "n": 7078,
+    "p": 0.0,
+    "p0": 0.1,
+    "reject_h0": true
+   },
+   "H2": {
+    "alternative": "early > tertiary",
+    "early_only": 0,
+    "holm_threshold": 0.05,
+    "p": 1.0,
+    "reject_h0": false,
+    "tertiary_only": 0
+   }
+  },
+  "top_languages": [
+   {
+    "any": 0.5778,
+    "code": "eng",
+    "structured": 0.1458
+   },
+   {
+    "any": 0.4736,
+    "code": "fra",
+    "structured": 0.0958
+   },
+   {
+    "any": 0.4681,
+    "code": "spa",
+    "structured": 0.0931
+   },
+   {
+    "any": 0.4625,
+    "code": "pol",
+    "structured": 0.0847
+   },
+   {
+    "any": 0.4611,
+    "code": "hin",
+    "structured": 0.075
+   },
+   {
+    "any": 0.4611,
+    "code": "ara",
+    "structured": 0.0694
+   },
+   {
+    "any": 0.4611,
+    "code": "mar",
+    "structured": 0.0556
+   },
+   {
+    "any": 0.4708,
+    "code": "deu",
+    "structured": 0.0472
+   },
+   {
+    "any": 0.4639,
+    "code": "ita",
+    "structured": 0.0472
+   },
+   {
+    "any": 0.4639,
+    "code": "jpn",
+    "structured": 0.0472
+   },
+   {
+    "any": 0.4625,
+    "code": "kor",
+    "structured": 0.0472
+   },
+   {
+    "any": 0.4653,
+    "code": "por",
+    "structured": 0.0472
+   },
+   {
+    "any": 0.4611,
+    "code": "swa",
+    "structured": 0.0472
+   },
+   {
+    "any": 0.4625,
+    "code": "ukr",
+    "structured": 0.0472
+   },
+   {
+    "any": 0.4639,
+    "code": "zho",
+    "structured": 0.0472
+   },
+   {
+    "any": 0.4625,
+    "code": "ell",
+    "structured": 0.0403
+   },
+   {
+    "any": 0.4611,
+    "code": "fas",
+    "structured": 0.0403
+   },
+   {
+    "any": 0.4611,
+    "code": "ron",
+    "structured": 0.0403
+   },
+   {
+    "any": 0.4611,
+    "code": "afr",
+    "structured": 0.0347
+   },
+   {
+    "any": 0.0347,
+    "code": "aka",
+    "structured": 0.0347
+   }
+  ]
+ },
+ "reading": "names (D75 step 1): subjects from package names; textbook libraries as two bounds"
+}

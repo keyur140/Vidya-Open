@@ -3488,3 +3488,25 @@ subject and language. If Wikibooks and Wikiversity subject lists are needed, tha
 #### In plain words (D75)
 The registered Atlas stays as it is. Next to it we make a stricter Atlas, in which each package counts only for the subjects it really
 teaches, and we add the storybook and textbook sites the author approved. These rules were written down before counting.
+
+### D75 addendum 1 (2026-12-25, 17:03 London): step 1 of the full Atlas, from the data we already have
+
+The design was committed at 17:02 (a64aaed). The first start stopped at once on a fault in my program: the replacement counting function
+called itself. Only that was corrected (the frozen counting function is now kept under its own name); no rule changed. Result:
+`runs/atlas_full/reading_names.json`. Exploratory (DEV-11).
+
+| Measure | Registered (D73) | Strict, libraries for no subject | Strict, libraries for all 80 subjects |
+|---|---|---|---|
+| Cells with structured open material | 48,320 (0.95%) | 3,155 (0.06%) | 31,610 (0.62%) |
+| Cells with any open material | 117,429 (2.30%) | 98,303 (1.93%) | 109,146 (2.14%) |
+| Languages with no structured open material | 6,959 | 6,966 | 6,959 |
+| Languages with structured material in at least 25% of their cells (H1) | 119 (1.68%) | 0 (0%; exact 95% interval 0% to 0.05%) | 72 (1.02%) |
+
+Without the textbook libraries no language reaches a quarter of its cells: the highest is English with 14.6%. So whether a language reaches
+25% depends almost only on which subjects its Wikibooks, Wikiversity, LibreTexts and Open Textbook Library cover. That is why step 2
+reads their subject lists. H2 cannot be told apart in either bound (0 languages with early-years material only, 0 with bachelor's level only):
+the storybook sites of step 2 are the sources for the early years.
+
+#### In plain words (D75 addendum 1)
+When each package counts only for the subjects it teaches, the picture is much thinner than the registered count. Whether a language
+reaches a quarter of all subjects depends on its open textbook collections, so we read their subject lists next.
