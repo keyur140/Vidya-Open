@@ -15,6 +15,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -95,7 +96,6 @@ def index(out: Path, robots_json: Path) -> int:
             rec = {"address": a, "read": True}
             try:
                 if a.endswith(".sql.gz"):
-                    import urllib.request
                     req = urllib.request.Request(a, headers={"User-Agent": UA}, method="HEAD")
                     with urllib.request.urlopen(req, timeout=60) as r:
                         rec.update(status=r.status, bytes=int(r.headers.get("content-length") or 0), type=r.headers.get("content-type"))
