@@ -3293,3 +3293,70 @@ The long check of England's lessons was interrupted once for eleven minutes when
 where it had stopped and nothing stored was lost. The new machine is faster, and the check came close to the number of
 searches per minute that one publisher allows: 84 in one minute, where 85 are allowed. A second brake now slows the
 check when it gets near that number. The brake changes how fast the check runs, not what it checks.
+
+## D74 (2026-12-25, 15:39 London): Study 5, translation check on FLORES-200: the design, written before any sentence is translated
+
+This entry fixes how section 6f of the registered plan is run. When it was written, no FLORES-200 sentence had been read
+or translated and the sample had not been drawn. Known at this point: the names, line counts and fingerprints of the files.
+
+**How the files came here.** Before any download the run program read robots.txt at 15:30 (`runs/confirmatory/study5/robots.json`).
+tinyurl.com, the address given in Meta's README, allows programs. dl.fbaipublicfiles.com, where that address leads, refuses all
+programs ("User-agent: * Disallow: /"). The project's rule (D33) is that such a site is not read by a program, so the program
+downloaded nothing. The author was shown the site, the licence and the robots.txt text, and chose to download the files by hand in a
+browser from the two addresses. They were handed over at 15:38 and 15:39:
+- FLORES-200 archive, 25,585,843 bytes, SHA-256 `b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6`: 204 devtest files of
+  1,012 lines (English and 203 others). Licence CC BY-SA 4.0. Used for evaluation only.
+- The SentencePiece file that sacreBLEU names for spBLEU, 4,852,054 bytes, SHA-256
+  `14bb8dfb35c0ffdea7bc01e56cea38b9e3d5efcdcb9c251d6b40538e1aab555a`.
+
+There is no published fingerprint known to me to compare them with; they are the author's copies, as described.
+
+**What runs** (`scripts/confirmatory/study5_flores.py`; tests in `tests/test_study5.py`, on invented data):
+1. The pipeline is the one of the registered commit 7bdf0c5. The program imports it from an export of that commit, compares every pipeline
+   file with git, and stops at any difference. The model file must have the SHA-256 of REPRODUCE.md section 2.
+2. Languages: (a) the 16 lesson languages on all 1,012 sentences; (b) the other languages on the 200 sentences drawn with seed 2026112406
+   (`sorted(random.Random(seed).sample(range(1012), 200))`, line numbers from 0). By the file names these are 184 languages, so
+   52,992 sentences in all. The list and its fingerprint are committed before translation starts.
+3. **S0** is the first pass of the frozen `Engine.forward`. The frozen code splits a text into sentences first; the parts are joined
+   with one space. **S1** is the frozen `PackTranslator.prepare` with no course set and the review store switched off.
+4. A sentence is **accepted** when every part that needs translation has a passing verdict. For an accepted sentence the accepted text is
+   scored. For a rejected one the text that the pipeline last held is scored: the accepted text of a passing part, else the first pass.
+5. T1, T2, script purity and back-translation run as in the app. T4 checks answers of exercises and has nothing to check on
+   plain sentences. LaBSE thresholds are the ones saved in the registered commit for the 16 lesson languages; the frozen code consults
+   them only for AI drafts and dictionary words. For other languages none exists. The drafts, patterns and word lists of the
+   registered commit stay in use, because they are part of the automatic pipeline; they were made for the lessons.
+
+**Scores.** sacreBLEU 2.6.0: chrF++ (`CHRF(word_order=2)`) and spBLEU (`BLEU(tokenize="flores200")`, effective order for single
+sentences), per sentence and per language, signatures recorded.
+
+**Tests, as registered.** H5a: one-sided Wilcoxon signed-rank test on the 16 differences "mean chrF++ of accepted minus mean chrF++
+of rejected", α = 0.05. Within each language one-sided Mann-Whitney U with Holm correction (secondary). A language with no
+accepted or no rejected sentence has no difference; it is left out of the test and named. H5b: every accepted output keeps every number and
+sign (rules T1 and T2 on the whole sentence); one exception is a failure. Descriptive: coverage, the 184 other languages, S1 against S0 on
+the accepted sentences. Added, no decision rests on it: the same tests on the sentences that the splitter left whole.
+
+**Two differences from the registered text, logged before the run** (`deviations.json`):
+- **DEV-9.** The plan says S0 uses "beam 4 ... exactly as in `vidya/translate.py`". The frozen code uses beam 3. Both cannot hold. S0 is
+  run as the frozen code has it, because S1 starts from it, and a second first pass with beam 4 is run and reported beside it.
+  Neither enters H5a or H5b.
+- **DEV-10.** The plan names every FLORES-200 language that NLLB-200 supports. The frozen pipeline has no entry for South Levantine Arabic
+  (`ajp_Arab`), although the model knows it: the code is not in the pipeline's language register. It is left out. Arabic in Latin
+  letters (`arb_Latn`) and Minangkabau in Arabic letters (`min_Arab`) are not in the model. Santali is called `sat_Olck` in
+  FLORES-200 and `sat_Beng` in the model; it is run under the model's name. The frozen script check goes by that name and expects Bengali letters,
+  so it rejects Santali text in its own Ol Chiki letters. Descriptive part only.
+
+**Limits known now.** A sentence that is easy to translate may both pass the checks and score higher, so H5a shows whether accepted
+sentences score higher, not why. chrF++ and spBLEU compare with one human translation. FLORES sentences come from
+Wikinews, Wikijunior and Wikivoyage; they are not lessons. The model's makers used FLORES-200 to evaluate it.
+
+**Trial.** The program was tried on lesson sentences in five languages (French, Gujarati, German, Tamil, Santali), not FLORES. No number from it is reported.
+
+**Run rule.** One run. A finished language is not run again. If the workspace restarts, the run goes on with the unfinished
+languages, and first passes already stored are used. It runs beside Study 4b on three of the four processor cores. The FLORES texts and
+the translations are not put into the repository, only their fingerprints and scores.
+
+#### In plain words (D74)
+The last part of the study asks: when the app's automatic checks say "this translation is fine", is it really closer to a human
+translation than the ones they refuse? We use 1,012 public test sentences that professionals translated. The site that holds them does
+not want programs to fetch them, so the author downloaded them by hand. Everything about how we count is written here before the
+first sentence is translated. While preparing it we found two small places where the plan and the program do not match; both are written down.

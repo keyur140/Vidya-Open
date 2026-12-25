@@ -86,5 +86,27 @@
   "actual": "On 22 December 2026 (07:38 London) the fourth model, phi3.5:3.8b, repeated one token without end on prompt 328 of its 448 (a tutor question). Ollama 0.40.24 ends such an answer itself and returns HTTP 500 with the text 'prediction aborted, token repeat limit reached' (here after 8 min 10 s and 2,906 generated tokens, before the client's 600 s limit). The runner stops on any failure other than the 600 s limit, so the run stopped; a restart with the unchanged runner gave the same error at the same place. Before any result of this model was counted, the runner was changed to record a prompt that Ollama ends with exactly this error as an empty answer, as in DEV-7 (wrong for a maths item, invalid for a tutor answer, not shippable for a lesson), to log the error text and to report the count apart from the 600 s count. Any other failure still stops the run.",
   "reason": "The same event as DEV-7 (a small model repeating itself), ended by Ollama's own guard instead of the client's time limit. Without the rule the registered run of this model cannot finish.",
   "effect": "Can only lower a model's scores; the count of such prompts is reported per model. The three models finished earlier have only 600 s cases in their logs and their results are unchanged."
+ },
+ {
+  "id": "DEV-9",
+  "date": "2026-12-25",
+  "decision": "D74",
+  "written_before_results": true,
+  "section": "6f Study 5",
+  "registered": "S0: NLLB-200-distilled-600M first pass (CTranslate2 int8, beam 4), exactly as in vidya/translate.py.",
+  "actual": "The frozen vidya/translate.py uses beam 3 for the first pass (Engine.forward). S0 is run as the frozen code has it (beam 3); an extra first pass with beam 4 is run on the same sentences and reported beside it.",
+  "reason": "The two halves of the registered sentence contradict each other. S1 starts from the frozen first pass, so changing the frozen code is not an option.",
+  "effect": "None on H5a and H5b, which use S1 only. The descriptive comparison S1 against S0 is given for both beam sizes."
+ },
+ {
+  "id": "DEV-10",
+  "date": "2026-12-25",
+  "decision": "D74",
+  "written_before_results": true,
+  "section": "6f Study 5",
+  "registered": "Languages (b): every other FLORES-200 language that NLLB-200 supports.",
+  "actual": "184 languages. South Levantine Arabic (ajp_Arab) is left out: the model knows it, but the frozen pipeline has no entry for it, because its code is not in the pipeline's language register. Santali (sat_Olck in FLORES-200) is run under the model's name sat_Beng.",
+  "reason": "The pipeline of the registered commit is run unchanged.",
+  "effect": "Descriptive part only; no hypothesis uses these languages. The frozen script check expects Bengali letters for Santali and rejects text in Ol Chiki letters, so a coverage near zero there says nothing about the translations."
  }
 ]
