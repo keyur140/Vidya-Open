@@ -246,6 +246,7 @@
     await Promise.all(ids.slice(1).map((id) => loadOne(id).then(put)));
     await fingerprintLessons();
     await loadLanguagePacks(S.prefs.lang);
+    await loadApprovedTopicPacks();
   }
   // Packs in other languages are fetched when that language is chosen, then kept on the device for offline use.
   async function loadLanguagePacks(lang) {
@@ -260,6 +261,25 @@
     }));
     got.forEach((p) => { if (p) { S.packs[p.id] = p; n++; } });
     return n;
+  }
+  // One topic pack (D69), fetched without a screen of its own. Returns the pack, or null when it cannot be had (offline and never opened here, or a failed safety check).
+  async function fetchTopicPack(id) {
+    if (S.packs[id]) return S.packs[id];
+    if (!/^topics-/.test(id || "") || !(S.packIndex || []).some((x) => x.id === id && x.topics)) return null;
+    try {
+      const p = await getJSON(`packs/${id}.json`); p._integrity = await verifyPack(p);
+      if (p._integrity === "tampered" || p._integrity === "invalid") return null;
+      S.packs[id] = p; S.finder = null; return p;
+    } catch (e) { return null; }
+  }
+  // A topic lesson that a named expert approved on this device must stay visible, countable and searchable after a restart,
+  // like every approved lesson (D61). Topic packs are not loaded at start, so the ones that hold such an approval are fetched here.
+  async function loadApprovedTopicPacks() {
+    const ids = [...new Set(Object.values((Store.data && Store.data.reviews) || {}).map((r) => r && r.pack).filter((id) => /^topics-/.test(id || "") && !S.packs[id]))];
+    if (!ids.length) return 0;
+    const got = (await Promise.all(ids.map(fetchTopicPack))).filter(Boolean).length;
+    if (got) await fingerprintLessons();
+    return got;
   }
   // Screens that need the lessons wait here; the learner sees a short "getting lessons ready" bar instead of a blank page.
   // The lessons are fetched in the background, but ONLY after the first screen is painted: on a slow link those downloads
@@ -498,7 +518,10 @@
         const ps = (inLang.length ? inLang : []).filter((p) => p.isced_fields.some((f) => f.startsWith(code)));
         const shown = ps.reduce((a, p) => a + vis(p).length, 0), waiting = ps.reduce((a, p) => a + pendingCount(p), 0);
         const lz = lang === "eng" ? lazyIn(code).filter((x) => !S.packs[x.id]) : [], lzn = lz.reduce((a, x) => a + x.lessons, 0);
-        return `<button class="tile ${ps.length || lz.length ? "" : "locked"}" data-broad="${code}"><b>${esc(name)}</b><div class="muted">${ps.length ? `<span>${ps.map((p) => esc(p.title.split(":")[0])).join(", ")}</span> <span>· ${shown} lessons</span>` + (waiting && !S.prefs.reviewer ? ` <span>· ⏳ ${waiting} awaiting check</span>` : "") : lz.length ? "" : "Topics mapped · packs coming"}${lz.length ? `${ps.length ? " · " : ""}🇬🇧 ${lzn} England-curriculum lessons` : ""}</div></button>`;
+        const tp = lang === "eng" ? topicsIn(code).filter((x) => !S.packs[x.id]) : [];   // topic packs not opened yet: counted from the index (D69)
+        const tShown = tp.reduce((a, x) => a + (S.prefs.reviewer ? x.lessons : x.lessons_shown), 0), tWait = tp.reduce((a, x) => a + x.lessons - x.lessons_shown, 0);
+        const names = [...new Set(ps.map((p) => esc(p.title.split(":")[0])))].join(", ");
+        return `<button class="tile ${ps.length || lz.length || tShown ? "" : "locked"}" data-broad="${code}"><b>${esc(name)}</b><div class="muted">${ps.length ? `<span>${names}</span> <span>· ${shown + tShown} lessons</span>` : tShown ? `<span>${tShown} lessons</span>` : lz.length ? "" : "Topics mapped · packs coming"}${(waiting + tWait) && !S.prefs.reviewer ? ` <span>· ⏳ ${waiting + tWait} awaiting check</span>` : ""}${lz.length ? `${ps.length || tShown || tWait ? " · " : ""}🇬🇧 ${lzn} England-curriculum lessons` : ""}</div></button>`;
       }).join("")}</div>
       <div class="row" style="margin-top:14px"><label class="btn ghost" style="display:inline-block">📦 Add a lesson pack (from file or SD card)<input type="file" id="imp" accept=".json,application/json" hidden></label></div>`, "Home", "home");
     // the other subjects are still downloading: redraw this screen once, when they are all in
@@ -516,7 +539,8 @@
     main.querySelectorAll("[data-broad]").forEach((b) => (b.onclick = () => {
       const ps = inLang.filter((p) => p.isced_fields.some((f) => f.startsWith(b.dataset.broad)));
       const lz = S.prefs.lang === "eng" ? lazyIn(b.dataset.broad).filter((x) => !S.packs[x.id]) : [];
-      if (ps.length === 1 && !lz.length) viewSubject(ps[0].id); else if (ps.length || lz.length) viewPackChooser(ps, b.dataset.broad); else viewFieldInfo(b.dataset.broad);
+      const tp = S.prefs.lang === "eng" ? topicsOffered(b.dataset.broad).filter((x) => !S.packs[x.id]) : [];
+      if (ps.length === 1 && !lz.length && !tp.length) viewSubject(ps[0].id); else if (ps.length || lz.length || tp.length) viewPackChooser(ps, b.dataset.broad); else viewFieldInfo(b.dataset.broad);
     }));
     $("#flash").onclick = viewFlashcards; $("#mixed").onclick = () => mixedPractice(); $("#certs").onclick = viewCertificates;
     $("#imp").onchange = importPack;
@@ -551,7 +575,12 @@
       <div class="muted">${badges.length ? badges.map(esc).join(" · ") : "Earn a star for every correct answer. Finish a whole level to win a medal!"}</div>${goalHtml()}</div></div>`;
   }
   // England-curriculum courses (decision D35): listed from the index, downloaded and checked only when opened.
-  const lazyIn = (code) => (S.packIndex || []).filter((x) => x.lazy && x.language === "eng" && x.fields.some((f) => f.startsWith(code)));
+  const lazyIn = (code) => (S.packIndex || []).filter((x) => x.lazy && !x.topics && x.language === "eng" && x.fields.some((f) => f.startsWith(code)));
+  // Lessons for open-curriculum topics (decision D69): one pack for each subject and level, listed from the index and downloaded
+  // only when opened. A learner is offered a pack when it holds a lesson that passed the 3-source check, or when it was opened
+  // on this device before (a teacher may have approved lessons in it); reviewer mode lists every pack.
+  const topicsIn = (code) => (S.packIndex || []).filter((x) => x.topics && x.language === "eng" && x.fields.some((f) => f.startsWith(code)));
+  const topicsOffered = (code) => topicsIn(code).filter((x) => S.prefs.reviewer || x.lessons_shown > 0 || S.packs[x.id] || (S.prefs.topicsOpened || []).includes(x.id));
   const mb = (b) => (b >= 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.round(b / 1e3)} kB`);
   // Has this course already been downloaded once? Then it is in the offline store and needs no internet again.
   async function isSaved(id) {
@@ -575,16 +604,19 @@
     toast(failed ? `${done} saved, ${failed} could not be downloaded. Try again when the internet is steady.` : (done === 1 ? "Saved. 1 course now works with no internet." : `Saved. ${done} courses now work with no internet.`));
   }
   async function openLazy(id) {
+    const topic = /^topics-/.test(id);                                // a pack of topic lessons (D69), not a course
     if (!S.packs[id]) {
-      show(`<div class="card loading" role="status"><p><b>Getting this course ready…</b></p><p class="muted">This happens once. After that it works with no internet.</p></div>`, "Course");
+      show(`<div class="card loading" role="status"><p><b>${topic ? "Getting these lessons ready…" : "Getting this course ready…"}</b></p><p class="muted">This happens once. After that it works with no internet.</p></div>`, topic ? "Lessons" : "Course");
       try {
         const p = await getJSON(`packs/${id}.json`); p._integrity = await verifyPack(p);
-        if (p._integrity === "tampered" || p._integrity === "invalid") { toast("This course file failed its safety check, so it was not opened."); return viewHome(); }
+        if (p._integrity === "tampered" || p._integrity === "invalid") { toast(topic ? "This lesson file failed its safety check, so it was not opened." : "This course file failed its safety check, so it was not opened."); return viewHome(); }
         S.packs[id] = p; await fingerprintLessons(); S.finder = null;
+        if (topic && !(S.prefs.topicsOpened || []).includes(id)) { S.prefs.topicsOpened = [...(S.prefs.topicsOpened || []), id]; Store.savePrefs(S.prefs); }
       } catch (e) {
         toast(navigator.onLine === false
-          ? "You are offline, and this course has not been saved on this device yet. Open it once with internet and it stays for good."
-          : "This course could not be downloaded just now. Please try again in a moment.");
+          ? (topic ? "You are offline, and these lessons have not been saved on this device yet. Open them once with internet and they stay for good."
+            : "You are offline, and this course has not been saved on this device yet. Open it once with internet and it stays for good.")
+          : (topic ? "These lessons could not be downloaded just now. Please try again in a moment." : "This course could not be downloaded just now. Please try again in a moment."));
         return viewHome();
       }
     }
@@ -592,10 +624,19 @@
   }
   function viewPackChooser(ps, code) {
     const lz = lazyIn(code), left = lz.filter((x) => !S.packs[x.id]);
+    const eng = S.prefs.lang === "eng", tp = eng ? topicsOffered(code) : [];                  // topic packs (D69) have a section of their own
+    const tWait = (eng ? topicsIn(code) : []).reduce((a, x) => a + (S.packs[x.id] ? pendingCount(S.packs[x.id]) : x.lessons - x.lessons_shown), 0);
+    const tFields = [...new Set(tp.map((x) => x.fields[0]))].sort().map((f) => tp.filter((x) => x.fields[0] === f).sort((a, b) => a.level - b.level));
+    const tLabel = (x) => { const p = S.packs[x.id], n = p ? vis(p).length : S.prefs.reviewer ? x.lessons : x.lessons_shown, w = p ? pendingCount(p) : x.lessons - x.lessons_shown;
+      return `${esc(LEVELS[x.level].split(" (")[0])} · ${!p && !n ? "saved on this device" : n === 1 ? "1 lesson" : `${n} lessons`}${S.prefs.reviewer && w ? ` (${w} waiting)` : ""}`; };
+    ps = ps.filter((p) => !p.topics);
     show(`<h2>${esc(S.isced.find((f) => f.broad === code)?.broad_name || "Subjects")}</h2><div class="grid">${ps.map((p) => `<button class="tile" data-p="${p.id}"><b>${esc(p.title.split(":")[0])}</b><div class="muted">${vis(p).length} lessons${pendingCount(p) && !S.prefs.reviewer ? ` · ⏳ ${pendingCount(p)} awaiting 3-source check` : ""}</div></button>`).join("")}</div>
       ${S.prefs.lang === "eng" && lz.length ? `<h3>England curriculum courses</h3><p class="muted">Lessons from Oak National Academy (UK Department for Education). A course is downloaded the first time you open it, then it stays on this device and needs no internet again.</p>
         <div class="grid">${lz.map((x) => `<button class="tile" data-lz="${x.id}"><b>${esc(x.title.split(":")[0])}</b><div class="muted">${esc(x.key_stage)} · ${x.lessons} lessons</div><div class="muted save-state" data-mb="${mb(x.bytes)}">checking…</div></button>`).join("")}</div>
         ${left.length ? `<button class="small" id="saveall" style="margin-top:8px">⬇ Save all ${left.length} for offline (${mb(left.reduce((n, x) => n + x.bytes, 0))})</button>` : ""}` : ""}
+      ${tp.length ? `<h3 id="topich">Lessons for more topics</h3><p class="muted">Drafted by an AI model for the topics of open curricula, then read and corrected by separate AI readers. A lesson appears for learners only after 3 independent publishers confirm every fact, or a named expert approves it. A set is downloaded the first time you open it, then it stays on this device.</p>
+        ${tFields.map((xs) => `<div class="card topicfield"><b>${esc(xs[0].field_name)}</b><div class="row">${xs.map((x) => `<button class="small ghost" data-lz="${x.id}" title="${mb(x.bytes)}">${tLabel(x)}</button>`).join("")}</div></div>`).join("")}` : ""}
+      ${tWait && !S.prefs.reviewer ? `<p class="muted" id="topicwait">${tWait === 1 ? "⏳ 1 more lesson in this area is waiting for the 3-source check. Teachers can preview it in Settings → Reviewer mode." : `⏳ ${tWait} more lessons in this area are waiting for the 3-source check. Teachers can preview them in Settings → Reviewer mode.`}</p>` : ""}
       <button class="ghost small" id="map" style="margin-top:12px">🗺️ See every topic in this area</button>`, "Subjects");
     main.querySelectorAll("[data-p]").forEach((b) => (b.onclick = () => viewSubject(b.dataset.p)));
     main.querySelectorAll("[data-lz]").forEach((b) => (b.onclick = () => openLazy(b.dataset.lz)));
@@ -663,20 +704,26 @@
     if (lang === "eng") { try { words = (await getJSON("data/search_words.json")).words || {}; } catch (e) { /* the finder still works without the word list */ } }
     const docs = [];
     const isCourse = (p) => /^oak-/.test(p.id), cdocs = [];           // course lessons go in a SEPARATE list so they never push a built-in lesson out of the top results
+    const tdocs = [];                                                 // fact-checked topic lessons (D69) whose pack is not on this device yet: a third list
     Object.values(S.packs).filter((p) => p.language === lang).forEach((p) => vis(p).forEach((s) => (lang !== "eng" && enFallback(s) && !S.prefs.reviewer ? pend : isCourse(p) ? cdocs : docs).push({ id: p.id + "|" + s.id, p, s, title: s.title_tr || s.title, level: s.level,
       terms: (s.glossary || []).map((x) => x.term || ""), text: [...(s.body || []), ...(s.facts || []), ...(s.objectives || []), s.summary || ""].join(" "), pending: lang !== "eng" && enFallback(s) })));
     if (lang === "eng") {                                             // lessons of England-curriculum courses not downloaded yet: found by title and key words
-      try { const idx = Object.fromEntries((S.packIndex || []).filter((x) => x.lazy).map((x) => [x.id, x]));
+      try { const idx = Object.fromEntries((S.packIndex || []).filter((x) => x.lazy && !x.topics).map((x) => [x.id, x]));
         (await getJSON("data/course_titles.json")).forEach(([pid, sid, title, level]) => { if (!S.packs[pid] && idx[pid])
           cdocs.push({ id: pid + "|" + sid, p: { id: pid, title: idx[pid].title, direction: "ltr", notLoaded: true }, s: { title, level }, title, level, terms: [], text: "" }); });
       } catch (e) { /* the finder still works without the course list */ }
+      try { const idx = Object.fromEntries((S.packIndex || []).filter((x) => x.topics).map((x) => [x.id, x]));
+        (await getJSON("data/topic_titles.json")).forEach(([pid, sid, title, level]) => { if (!S.packs[pid] && idx[pid])
+          tdocs.push({ id: pid + "|" + sid, p: { id: pid, title: idx[pid].title, direction: "ltr", notLoaded: true, topics: true }, s: { title, level }, title, level, terms: [], text: "" }); });
+      } catch (e) { /* the finder still works without the list of topic lessons */ }
     }
-    S.finder = { key, f: new window.VidyaSearch.Finder(docs, words), docs, c: cdocs.length ? new window.VidyaSearch.Finder(cdocs, words) : null, pend: pend.length ? new window.VidyaSearch.Finder(pend, words) : null };
+    S.finder = { key, f: new window.VidyaSearch.Finder(docs, words), docs, c: cdocs.length ? new window.VidyaSearch.Finder(cdocs, words) : null, pend: pend.length ? new window.VidyaSearch.Finder(pend, words) : null,
+      t: tdocs.length ? new window.VidyaSearch.Finder(tdocs, words) : null };
     return S.finder;
   }
   const enOnly = (p) => S.prefs.lang !== "eng" && (/^oak-/.test(p.id || "") || p.language === "eng");   // D61: English-only content in another language's app
   const enTag = (p, html) => (enOnly(p) ? `<span lang="en" data-notr>${html}</span> <span class="badge">🇬🇧 English</span>` : html);
-  const hitTile = (d) => `<button class="tile" data-go="${d.id}" dir="${enOnly(d.p) ? "ltr" : d.p.direction || "ltr"}"><b>${enTag(d.p, esc(d.s.title))}</b><div class="muted">${enTag(d.p, esc(d.p.title.split(" (")[0]))} <span>· ${esc(LEVELS[d.s.level].split(" (")[0])}</span>${d.p.notLoaded ? " <span>· 🇬🇧 opens the course</span>" : ""}</div></button>`;
+  const hitTile = (d) => `<button class="tile" data-go="${d.id}" dir="${enOnly(d.p) ? "ltr" : d.p.direction || "ltr"}"><b>${enTag(d.p, esc(d.s.title))}</b><div class="muted">${enTag(d.p, esc(d.p.title.split(" (")[0]))} <span>· ${esc(LEVELS[d.s.level].split(" (")[0])}</span>${d.p.notLoaded ? (d.p.topics ? " <span>· opens these lessons</span>" : " <span>· 🇬🇧 opens the course</span>") : ""}</div></button>`;
   async function searchResults(q, typing) {
     const F = await finderFor(S.prefs.lang), r = q.trim() ? F.f.search(q, 24, typing) : { hits: [], fixed: [], total: 0 };
     const fixed = [...new Map(r.fixed).entries()].filter(([a, b]) => a !== b);
@@ -696,6 +743,10 @@
     if (F.c && q.trim()) {                                           // second group: lessons inside England-curriculum courses not on this device yet
       const rc = F.c.search(q, 8, typing);
       if (rc.hits.length) html += `<h3>In England curriculum courses</h3><p class="muted">${rc.total === 1 ? "1 more lesson" : `${rc.total} more lessons`}. Opening one downloads its course once.</p><div class="grid" id="coursehits">${rc.hits.map((h) => hitTile(h.doc)).join("")}</div>`;
+    }
+    if (F.t && q.trim()) {                                           // third group: fact-checked topic lessons not on this device yet
+      const rt = F.t.search(q, 8, typing);
+      if (rt.hits.length) html += `<h3>In lessons for more topics</h3><p class="muted">${rt.total === 1 ? "1 more lesson" : `${rt.total} more lessons`}. Opening one downloads its set of lessons once.</p><div class="grid" id="topichits">${rt.hits.map((h) => hitTile(h.doc)).join("")}</div>`;
     }
     return html;
   }
@@ -1000,7 +1051,7 @@
       ${(s.objectives || []).length ? `<div class="card goals o1"><b>🎯 What you will learn</b><ul>${s.objectives.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
       <div class="card o3" id="bodytext" tabindex="-1" role="region" aria-label="${esc(T("Lesson, standard"))}">${s.body.map((t) => `<p>${esc(t)}</p>`).join("")}</div>
       ${(s.mistakes || []).length ? `<div class="card mistakes o6"><b>⚠️ Common mistakes</b>${s.mistakes.map((m) => `<p class="mis"><span class="mis-x">✗ ${esc(m.mistake)}</span><br><span class="mis-ok">✓ ${esc(m.fix)}</span></p>`).join("")}</div>` : ""}
-      ${factsDiffer(s) ? `<div class="card o6"><b>✅ Checked facts</b><ul class="facts">${s.facts.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+      ${factsDiffer(s) ? `<div class="card o6">${verified(p, s) ? `<b>✅ Checked facts</b>` : `<b>⏳ <span>Facts to check</span></b>`}<ul class="facts">${s.facts.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
       ${s.summary && !repeats(s.summary, [...(s.objectives || []), ...s.body]) ? `<div class="card remember o6"><b>💡 Remember</b><p>${esc(s.summary)}</p></div>` : ""}
       ${s.activity ? `<div class="card activity o8"><b>🏠 Try it at home</b><p>${esc(s.activity)}</p><p class="muted">Ask a grown-up to help with anything hot, sharp or electrical.</p></div>` : ""}
       ${trustPanel(p, s)}
@@ -1766,12 +1817,14 @@
     const live = `<p id="livecount">✅ <bdi>${ready}</bdi> <span>lessons are ready to learn on this device</span> · ⏳ <bdi>${waiting}</bdi> <span>are waiting for the fact check</span></p>`;
     let inside = "";
     try {
-      const PI = S.packIndex || [], built = PI.filter((x) => x.language === "eng" && !/^oak-/.test(x.id)), oak = PI.filter((x) => /^oak-/.test(x.id));
+      const PI = S.packIndex || [], built = PI.filter((x) => x.language === "eng" && !/^oak-/.test(x.id) && !x.topics), oak = PI.filter((x) => /^oak-/.test(x.id));
+      const tpi = PI.filter((x) => x.topics), tAll = tpi.reduce((a, x) => a + x.lessons, 0), tOk = tpi.reduce((a, x) => a + x.lessons_shown, 0);
       const [li, mods] = await Promise.all([getJSON("data/lesson_index.json").catch(() => null), getJSON("data/langcourse/modules.json").catch(() => null)]);
       const nl = li && li.rows ? li.rows.length : 0, full = (mods || []).filter((m) => m.tier === 1).length, word = (mods || []).filter((m) => m.tier === 2 || m.tier === 3).length;
       inside = `<ul>${built.length ? `<li><bdi>${built.length}</bdi> <span>subjects written for Vidya Open, from first numbers to university level</span></li>` : ""}
         ${oak.length ? `<li><bdi>${oak.length}</bdi> <span>England national curriculum courses (Oak National Academy), downloaded when first opened</span></li>` : ""}
-        ${nl ? `<li><bdi>${nl.toLocaleString()}</bdi> <span>lessons in all, each with questions</span></li>` : ""}
+        ${tAll && S.prefs.lang === "eng" ? `<li id="topicline"><bdi>${tAll.toLocaleString()}</bdi> <span>lessons for more topics, drafted by an AI model and downloaded when first opened.</span> <bdi>${tOk.toLocaleString()}</bdi> <span>can be opened by learners so far (every fact confirmed by 3 publishers, or approved by a named expert); the others wait and stay hidden</span></li>` : ""}
+        ${nl ? `<li><bdi>${(nl + (S.prefs.lang === "eng" ? tAll - tOk : 0)).toLocaleString()}</bdi> <span>lessons in all, each with questions</span></li>` : ""}
         ${mods ? `<li><span>Learn a language:</span> <bdi>${full}</bdi> <span>full courses and</span> <bdi>${word}</bdi> <span>word and basics courses</span></li>` : ""}
         <li>Practice with hints, a mistakes list and reviews spaced over days</li><li>Level tests with certificates, flashcards and offline search</li>
         <li>Several learners on one device, bigger text and a battery-saving dark look</li><li>A review mode for teachers</li></ul>`;
@@ -1834,20 +1887,36 @@
   async function viewReviewList() {
     await needPacks(true); await fingerprintLessons();                // the reviewer's list covers every subject
     const rows = [];
-    Object.values(S.packs).filter((p) => p.requires_verification && p.id.endsWith("-en")).forEach((p) => p.skills.forEach((s) => {
+    const reviewable = (p) => p.requires_verification && (p.id.endsWith("-en") || /^topics-/.test(p.id));   // a topic pack (D69) is listed once it was opened on this device
+    Object.values(S.packs).filter(reviewable).forEach((p) => p.skills.forEach((s) => {
       const auto = s.verification && s.verification.status === "verified";
       if (!auto) rows.push({ p, s, done: !!localReview(s), conflict: conflicted(s), got: (s.verification && s.verification.n_verified) || 0, of: s.facts.length });
     }));
     rows.sort((a, b) => a.done - b.done || a.conflict - b.conflict || a.s.level - b.s.level || b.got - a.got);
     const done = rows.filter((r) => r.done).length;
+    // The list used to show its first 120 rows only, so with more lessons waiting an approved lesson (sorted last) was not on it.
+    // Now: the waiting lessons in pages of 120, a choice of subject, and under them every lesson approved on this device.
+    const V = (S.revList = S.revList || { pack: "", shown: 120 });
+    const open = rows.filter((r) => !r.done), mine = rows.filter((r) => r.done), subjects = [...new Set(open.map((r) => r.p))];
+    if (!subjects.some((p) => p.id === V.pack)) V.pack = "";
+    const list = V.pack ? open.filter((r) => r.p.id === V.pack) : open;
+    const subjName = (p) => (p.topics ? `${p.topics.field_name} · ${LEVELS[p.topics.level].split(" (")[0]}` : p.title.split(":")[0]);
+    const tile = (r) => `<button class="tile" data-rv="${r.p.id}|${r.s.id}"><b>${enTag(r.p, esc(r.s.title))}</b><div class="muted">${enTag(r.p, esc(r.p.title.split(":")[0]))} <span>· ${esc(LEVELS[r.s.level].split(" (")[0])}</span></div>
+        <div class="muted small-print">${r.done ? "✓ Approved by you" : r.conflict ? "⚠️ A source disagrees: cannot be approved yet" : `${r.got} of ${r.of} facts confirmed automatically`}</div></button>`;
     show(`<h2>Review lessons</h2>
       <div class="card"><p>${rows.length} lessons are waiting. Approved on this device: <b dir="ltr">${done}</b>.</p>
         <p class="muted">Easiest levels first. Check each fact against a source you trust (a textbook, a syllabus, an official website). Approve only what you would teach.</p>
         <div class="row"><button class="ghost small" id="revexp" ${done ? "" : "disabled"}>⬇️ Export my approvals</button>
           <label class="btn ghost small-btn" for="revimp" role="button" tabindex="0">⬆️ Import approvals</label><input type="file" id="revimp" accept="application/json,.json" hidden></div>
         <p class="muted small-print">Import a file exported by a named teacher on another device (for example, for a school). Each approval counts only for the exact lesson text that teacher read.</p></div>
-      <div class="grid">${rows.slice(0, 120).map((r) => `<button class="tile" data-rv="${r.p.id}|${r.s.id}"><b>${enTag(r.p, esc(r.s.title))}</b><div class="muted">${enTag(r.p, esc(r.p.title.split(":")[0]))} <span>· ${esc(LEVELS[r.s.level].split(" (")[0])}</span></div>
-        <div class="muted small-print">${r.done ? "✓ Approved by you" : r.conflict ? "⚠️ A source disagrees: cannot be approved yet" : `${r.got} of ${r.of} facts confirmed automatically`}</div></button>`).join("")}</div>`, "Review", "home");
+      ${S.prefs.lang === "eng" && topicsIn("").length ? `<p class="muted" id="revtopics">Lessons for more topics are listed here after you open their set once: turn on Reviewer mode in Settings, then choose a subject area on the home screen.</p>
+        <p class="muted" id="revai">The lessons for more topics were drafted by an AI model. In our own sample check about 1 lesson in 8 still had a small fault, so please read the whole lesson before you approve it.</p>` : ""}
+      ${subjects.length > 1 ? `<label><span>Subject</span><select id="revpack"><option value="">Show all</option>${subjects.map((p) => `<option value="${p.id}"${V.pack === p.id ? " selected" : ""} data-notr>${esc(subjName(p))} (${open.filter((r) => r.p === p).length})</option>`).join("")}</select></label>` : ""}
+      <div class="grid" id="revopen">${list.slice(0, V.shown).map(tile).join("")}</div>
+      ${list.length > V.shown ? `<button class="ghost" id="revmore">Show more (${(list.length - V.shown).toLocaleString()} left)</button>` : ""}
+      ${mine.length ? `<div class="grid" id="revmine" style="margin-top:12px">${mine.map(tile).join("")}</div>` : ""}`, "Review", "home");
+    if ($("#revpack")) $("#revpack").onchange = (e) => { V.pack = e.target.value; V.shown = 120; viewReviewList(); };
+    if ($("#revmore")) $("#revmore").onclick = () => { V.shown += 120; viewReviewList(); };
     main.querySelectorAll("[data-rv]").forEach((b) => (b.onclick = () => { const [pp, ss] = b.dataset.rv.split("|"); viewReviewLesson(pp, ss); }));
     if ($("#revexp")) $("#revexp").onclick = exportReviews;
     const imp = main.querySelector("label[for=revimp]"); if (imp) imp.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); $("#revimp").click(); } };
@@ -1858,7 +1927,9 @@
   async function importReviews(text) {
     let list; try { list = JSON.parse(text); } catch (e) { return { added: 0, lapsed: 0, bad: 1, msg: "That file is not a Vidya Open approvals file." }; }
     if (!Array.isArray(list)) return { added: 0, lapsed: 0, bad: 1, msg: "That file is not a Vidya Open approvals file." };
-    await needPacks(true); await fingerprintLessons();
+    await needPacks(true);
+    await Promise.all([...new Set(list.map((a) => a && a.pack))].map(fetchTopicPack));     // approvals of topic lessons (D69): their packs are fetched first
+    await fingerprintLessons();
     let added = 0, lapsed = 0, bad = 0;
     Store.data.reviews = Store.data.reviews || {};
     for (const a of list) {
@@ -1885,7 +1956,7 @@
         <label><span>Notes (optional)</span><input id="rvnote" value="${esc((prior && prior.notes) || "")}"></label>
         <p class="muted">Your name is shown to learners next to this lesson and is included if you export your approvals. Nothing is sent anywhere by the app.</p>
         <div class="row"><button id="rvok" disabled>✓ Approve the facts</button>${prior ? `<button class="ghost" id="rvundo">Withdraw my approval</button>` : ""}</div></div>`}
-      <div class="row"><button class="ghost" id="rvback">Back to the list</button></div>`, "Review");
+      <div class="row"><button class="ghost" id="rvfull">📖 Open the lesson</button><button class="ghost" id="rvback">Back to the list</button></div>`, "Review");
     const ready = () => { if (!$("#rvok")) return; $("#rvok").disabled = !([...main.querySelectorAll(".rvf")].every((c) => c.checked) && $("#rvname").value.trim().length >= 3 && $("#rvrole").value.trim().length >= 3); };
     main.querySelectorAll(".rvf").forEach((c) => (c.onchange = ready)); if ($("#rvname")) { $("#rvname").oninput = ready; $("#rvrole").oninput = ready; ready(); }
     if ($("#rvok")) $("#rvok").onclick = async () => {
@@ -1898,6 +1969,7 @@
     };
     if ($("#rvundo")) $("#rvundo").onclick = async () => { delete Store.data.reviews[revKey(s)]; delete Store.data.reviews[s.id]; await Store.save(); revBump(); viewReviewList(); };
     $("#rvback").onclick = viewReviewList;
+    $("#rvfull").onclick = () => viewLesson(packId, skillId);          // the whole lesson (key words, example, questions); Back returns here
   }
   function exportReviews() {
     const list = Object.values((Store.data && Store.data.reviews) || {});

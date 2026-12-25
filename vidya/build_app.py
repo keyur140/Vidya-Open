@@ -11,6 +11,7 @@ import shutil
 
 from . import levels
 from .provenance import ROOT, canonical_json, sha256_bytes, sha256_file, write_json
+from .subjects import topics
 
 APP = ROOT / "app"
 
@@ -88,7 +89,7 @@ def write_version(app_dir=None, notes=None) -> dict:
     from datetime import date
     app = app_dir or APP
     lazy = lambda p: ((p.parent.name == "packs" and not p.name.endswith("-en.json")) or (p.parent.name == "ui" and p.name != "index.json")
-                      or (p.parent.name == "fonts" and p.suffix == ".ttf") or p.name in ("course_titles.json", "curriculum_links.json", "lesson_index.json"))
+                      or (p.parent.name == "fonts" and p.suffix == ".ttf") or p.name in ("course_titles.json", "topic_titles.json", "curriculum_links.json", "lesson_index.json"))
     skip = lambda p: p.name in ("sw.js", "version.json") or (p.parent.name == "langcourse" and p.name not in ("modules.json", "index.json", "eng.json"))
     files, extra = {}, {}
     for p in sorted(app.rglob("*")):
@@ -115,12 +116,13 @@ def build() -> dict:
     ids, index, level_packs, hidden_log = [], [], [], []
     for old_f in (APP / "packs").glob("*.json"):
         old_f.unlink()
-    titles = []
+    titles, topic_titles = [], []
     for f in sorted((ROOT / "packs").glob("*.json")):
         if f.name.endswith(".build_report.json"):
             continue
         course = f.stem.startswith("oak-")                  # England-curriculum course packs (D35): English, downloaded when opened
-        lang_tag = f.stem.rsplit("-", 1)[-1] if not f.stem.endswith("-en") and not course else None
+        topic = f.stem.startswith("topics-")                # lessons for open-curriculum topics (D69): English, downloaded when opened
+        lang_tag = f.stem.rsplit("-", 1)[-1] if not f.stem.endswith("-en") and not course and not topic else None
         if lang_tag and not (ROOT / "runs" / "translate" / f"{lang_tag}.json").exists():
             continue                                        # a language still being translated is not shipped half-done
         pk = json.loads(f.read_text(encoding="utf-8"))
@@ -130,7 +132,11 @@ def build() -> dict:
         levels.enrich(pk, src_pk)
         pk["content_sha256"] = sha256_bytes(canonical_json({"skills": pk["skills"], "facts": pk["facts"]}))
         (APP / "packs" / f.name).write_text(json.dumps(pk, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        level_packs.append(pk) if not tr0 else None
+        shown = [s for s in pk["skills"] if topics.shown(s)] if topic else []     # fact-checked, or approved by a named expert
+        if topic:                                           # the lesson index and the level statistics hold only what learners may open
+            level_packs.append({**pk, "skills": shown}) if shown else None
+        else:
+            level_packs.append(pk) if not tr0 else None
         tr = pk.get("translation") or {}
         index.append({"id": pk["id"], "language": pk["language"], "title": pk["title"], "bytes": (APP / "packs" / f.name).stat().st_size, "fields": pk.get("isced_fields", []),
                       "source": tr.get("source_pack"), "machine": bool(tr), "reviewed": bool(tr.get("reviewed_by_native_speaker")),
@@ -141,6 +147,11 @@ def build() -> dict:
             titles.extend([pk["id"], s["id"], s["title"], s["level"]] for s in pk["skills"])
             index[-1].update({"lazy": True, "lessons": len(pk["skills"]), "curriculum": "England", "key_stage": pk["skills"][0]["england"]["key_stage"],
                               "years": sorted({s["england"]["year"] for s in pk["skills"] if s["england"].get("year")})})
+        elif topic:                                         # listed from the index, never loaded at start; the finder knows the lessons learners may open
+            topic_titles.extend([pk["id"], s["id"], s["title"], s["level"]] for s in shown)
+            index[-1].update({"lazy": True, "topics": True, "lessons": len(pk["skills"]), "lessons_shown": len(shown),
+                              "lessons_verified": sum((s.get("verification") or {}).get("status") == "verified" for s in pk["skills"]),
+                              "level": pk["isced_levels"][0], "field_name": pk["topics"]["field_name"]})
         elif pk["language"] == "eng":
             ids.append(f.stem)
     write_curriculum_links()
@@ -152,6 +163,8 @@ def build() -> dict:
     (ROOT / "runs" / "levels").mkdir(parents=True, exist_ok=True)
     (ROOT / "runs" / "levels" / "coverage.json").write_text(json.dumps(cov, indent=1), encoding="utf-8")
     (APP / "data" / "course_titles.json").write_text(json.dumps(titles, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # titles of the fact-checked topic lessons (D69), so the lesson finder can find one before its pack is downloaded
+    (APP / "data" / "topic_titles.json").write_text(json.dumps(topic_titles, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     ids.sort(key=lambda x: (x != "maths-en", x))
     index.sort(key=lambda x: (x["language"] != "eng", x["language"], x["id"] != "maths-en", x["id"]))
     write_json(APP / "data" / "packs.json", ids, pretty=False)                 # English packs: loaded at start, cached at install

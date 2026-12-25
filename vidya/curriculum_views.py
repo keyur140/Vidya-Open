@@ -29,8 +29,8 @@ OUT = ROOT / "runs" / "curricula"
 def load_lessons() -> list[dict]:
     out = []
     for f in sorted((ROOT / "packs").glob("*.json")):
-        if f.name.endswith(".build_report.json"):
-            continue
+        if f.name.endswith(".build_report.json") or f.name.startswith("topics-"):
+            continue                                       # topic packs (D69) were written from these views' gap list and are counted apart
         p = json.loads(f.read_text(encoding="utf-8"))
         if p.get("language") not in ("eng", "en", None) or p.get("translation"):
             continue

@@ -2559,3 +2559,103 @@ and starts slowing down earlier (at 66 facts instead of 72), so the run stays we
 questions a minute. Nothing about how facts are judged changes. So far every question was answered. One of the thirty
 publishers (a computing dictionary) has had no usable copy since 18 December, because its website no longer allows
 automated readers; that was already so in last week's check and is said here again so that nobody counts on it.
+
+**Addendum 23 (2026-12-25, 05:45 London; written while the fact check runs; the second check of addendum 21 as a command, the same test for the planted sample, and a correction; no rule about results changes).**
+*Seen when this was written:* 13,172 of 35,430 facts stored: 13,115 held, 43 verified, 14 conflict.
+1. *The second check as a command.* Addendum 21 fixed the rule: a fact whose live search left no stored answer is checked
+   again once, in one process, and the second result counts. `verify_gaps.py recheck IDS.json` now does exactly that: for
+   every fact that `gap_factcheck_dropped.py` lists, the same call of the frozen verifier as in the run. The second result
+   is stored after the first (in `partial_real.zrecheck.jsonl`, which `merge` reads last), and `recheck_real.json` keeps
+   both results and says how many statuses changed. Tried on two facts that had been answered, in a temporary folder: same
+   status and same number of publisher families as the first time. Nothing in the run's folder was touched by the trial.
+2. *The planted sample is tested too.* A search that gets no answer cannot help to confirm a fact. If such cases were
+   repaired for the lessons' facts only, the control of 600 planted false facts would look safer than it is. So
+   `gap_factcheck_dropped.py planted` runs the same test on the planted sample and `verify_gaps.py recheck IDS.json planted`
+   checks those facts again (`recheck_planted.json`). Addendum 21 spoke of "every stored fact"; this says plainly that the
+   planted facts are among them.
+3. *A stricter test.* A stored answer now also has to have the shape of a search result (MedlinePlus: an `nlmSearchResult`
+   with a count; NASA: a JSON list). An answer of another shape, for example a notice to slow down, counts as no answer.
+   This can only add facts to the second check.
+4. *Interim result of the test* (05:41 UTC, 13,113 facts stored): no fact without a stored answer from MedlinePlus, from
+   the NASA search or from a NASA page, and every stored answer has the shape of a search result.
+5. *Correction of addendum 21.* Its last sentence, "A request dropped singly is not found by these rules", described the
+   first draft of the rule, which was dropped. The test that was kept does find a single failed request, because the
+   verifier stores nothing when a request fails. What the test cannot find is a search that the service answered, in the
+   right shape, with fewer documents than it would have given at another time.
+6. *Summary and table.* `summarise_gap_verification.py` reads the new files, and reports the highest number of facts in any
+   60 seconds beside the highest in a clock minute. `scripts/benchmarks_table.py` will show, once the summary exists: facts
+   by number of supporting families, how many publishers could answer, the two highest rates, the searches without an
+   answer, and the lessons with every fact confirmed by level. These scripts count; they decide nothing.
+7. *Correction of addendum 17.* It says that the re-reading `sweep3i` (seed 7958, the 25 biology lessons) was read "by the
+   other model". The grade file (`scripts/added_content/runs/gaps/sweep3i/grades/grade_0001.json`) names reader R453 of the
+   model claude-opus-5-6, an ordinary reader run, as addendum 16 had set. The grade file is right and the wording of
+   addendum 17 was wrong; the table in `BENCHMARKS.md` names the right model.
+
+### In plain words (addendum 23)
+If a web search of the fact check got no answer, that fact is checked once more; this was the rule already, and now there
+is a command for it. The same repair is applied to the 600 deliberately wrong facts, so that the safety test is not
+flattered. So far every search was answered. Two sentences in earlier notes were wrong and are corrected here.
+
+## Decision D70 (2026-12-25, 05:45 London): how the lessons for open-curriculum topics are carried in the app (written while their fact check runs)
+**What had been seen when this was written.** The fact check of D69 (addendum 19) was running: 13,172 of 35,430 facts
+stored (13,115 held, 43 verified, 14 conflict). The software below was tried on a trial build that used a copy of these
+unfinished results. No number of that trial build is a result, and none is reported as one.
+**The rule is unchanged** (plan rule 6d-5, D45, restated in D69): a learner sees one of these lessons only when every one of
+its facts has the status "verified" for the text the lesson holds now, or when a named expert approved exactly that text.
+Nothing here changes which lessons learners see. Exploratory (plan 6e); part of no registered hypothesis.
+**Packs.** One pack for each detailed field and level, `packs/topics-<field>-<level>.json` (409 packs for the 17,715
+lessons), built by `vidya/subjects/topics.py`, started by `scripts/added_content/build_topics.py`. The builder takes the
+lessons from `gap_collect.py` (the list after every correction and move) and refuses an older list. Each lesson carries its
+reference, the codes of its source topics and its verification record. The result of a fact counts only when the text
+that was checked equals the text in the lesson now; each pack says how many facts were checked as they are now. The pack
+states how the lessons were written (2,964 through the API, 14,751 in the cloud session), read and audited (audit 795
+failed, audit 796 passed), and the fingerprints of the lesson list and of the list the fact check read.
+`data/topics/additions.json` lists every lesson with its fingerprint. `build_topics.py --check` builds everything again in
+a temporary folder and compares it with the files.
+**In the app.** These packs are not loaded when the app starts. The app reads their counts and sizes from
+`data/packs_index.json` and downloads a pack the first time it is opened, like an England course; every download is
+checked against its fingerprint. The finder searches the titles of the lessons that learners may open
+(`data/topic_titles.json`); a waiting lesson is never listed there. The subject chooser has a section "Lessons for more
+topics". A learner sees only packs that hold a lesson they may open, and one line saying how many lessons of the area
+wait. With reviewer mode on, every pack is listed with its number of waiting lessons. Home tiles and the About page count
+from the same index. The 18 new interface texts are English only until the translation step, and these parts are not
+shown when the app runs in another language.
+**Review by a named expert** works as before (D45, D61): an approval names the reviewer, counts only for the exact text
+that was read, and can be exported and imported. Added: approvals shipped with the app (`reviews/approvals.json`, empty
+today) are applied to these packs when they are built; a pack that holds an approval made on the device is loaded again
+at start; importing approvals fetches the packs they name; the review screen has a button that opens the whole lesson.
+**Plain wording for reviewers.** The new section and the review list say that these lessons were drafted by an AI model,
+and the review list says that about 1 lesson in 8 still had a small fault in our own sample check (audit 796). A lesson
+whose facts are not confirmed now shows them under "Facts to check", not under "Checked facts".
+**A fault found on the way** (`ISSUES.md`). The review list showed only the first 120 waiting lessons and put approved
+lessons last. Since the 613 lessons of D65 a lesson that a reviewer approved dropped off the list, and two browser tests
+(review flow, D61) have failed since then. Browser tests do not run on GitHub and were not run again on 18 December. The
+list now shows pages of 120 with a choice of subject, and always lists the approved lessons.
+**Pictures.** The picture test (`tests/test_pictures.py`) runs over every pack. On the trial packs it found 7 lessons whose
+picture shows a number that the lesson does not state. The corrected labels and captions are written
+(`scripts/added_content/runs/gaps/picture_fixes.json`) and are applied only after the fact check has ended, so that the
+list it reads stays the one addendum 19 fixed (SHA-256 starts cbb5b1e5bfb9cf43). No fact, body text or question changes.
+`gap_picture_fix.py check` runs the picture gate on every one of these lessons.
+**Tools.** `gap_collect.py` reads the two batch request files from `runs/gaps/batch_requests_index.json` when the git
+history is not at hand (`gap_collect.py request-index` compares the file with the history: equal). `vidya/build_app.py`,
+`lesson_index.py`, `provenance.py`, `curriculum_views.py` and `curriculum_merge.py` know the new packs.
+**Tests on the trial build.** Unit tests: 131 passed, 9 of them new (`tests/test_topics.py`). Browser tests: the new
+`tests/e2e/topics_e2e.py` (31 checks) and the older ones for courses, D61, review, navigation, levels and filters, app,
+max plan, storage, update, phase 1, answers, numbers, language course and language isolation pass. Accessibility
+(axe-core 4.14.0): 74 screens, 30 of them new, 0 violations. Screen sizes: 140 screens, none wider than the screen, no
+button under 40 px. The strict language test reports 34 screens with left-over English in 10 languages; it reports the
+same 34 for commit 41ebe8a and for the released commit ceeeae4, so this is a fault of release 0.1.0 and not of this work
+(`ISSUES.md`). Every test is run again on the final build and its result file is committed.
+**Size.** The packs add about 160 MB to `packs/` and about 160 MB to the app folder. A device downloads only the packs
+that are opened (trial build: half of the packs are under 190 kB, the largest is 6.7 MB).
+**Limits.** (1) The lessons were drafted, read and corrected by models of one family; no subject expert has read them.
+(2) By audit 796 about 1 lesson in 8 still has a small fault. (3) English only. If these packs are translated into the 16
+other languages later, the app folder would pass the 1 GB that GitHub Pages allows for a site, so another way to offer
+them is needed then. (4) The tests above ran on a trial build; the final build is tested again.
+
+### In plain words (D70)
+The 17,715 new lessons are put into the app in small sets, one for each subject field and level. A set is fetched only
+when someone opens it. Learners see a lesson only after three publishers confirmed all its facts or a named expert approved
+it; that rule is not changed. Teachers who switch on reviewer mode can read every waiting lesson and approve it by name,
+and the app tells them plainly that an AI wrote these lessons and that about 1 in 8 still has a small fault. On the way I
+found and repaired a fault in the review list that has been in the app since 18 December.

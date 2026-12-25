@@ -134,8 +134,9 @@ def main(chrome="/usr/bin/google-chrome", lang="guj"):
             r[f"about__{k}"] = all(m in about for m in must)
         r["about__no_email"] = "@" not in about
         pi = json.loads((APP / "data" / "packs_index.json").read_text(encoding="utf-8"))
-        n_built = sum(1 for x in pi if x["language"] == "eng" and not x["id"].startswith("oak-")); n_oak = sum(1 for x in pi if x["id"].startswith("oak-"))
-        n_less = len(json.loads((APP / "data" / "lesson_index.json").read_text(encoding="utf-8"))["rows"])
+        n_built = sum(1 for x in pi if x["language"] == "eng" and not x["id"].startswith(("oak-", "topics-"))); n_oak = sum(1 for x in pi if x["id"].startswith("oak-"))
+        # every lesson: the lesson index (it holds the fact-checked topic lessons) and the topic lessons that still wait (D69)
+        n_less = len(json.loads((APP / "data" / "lesson_index.json").read_text(encoding="utf-8"))["rows"]) + sum(x["lessons"] - x["lessons_shown"] for x in pi if x.get("topics"))
         r["about__inside_counts_equal_data_files"] = all(f"{v:,}" in about or str(v) in about for v in (n_built, n_oak, n_less))
         ver = json.loads((APP / "version.json").read_text(encoding="utf-8"))["version"]
         r["about__shows_version"] = ver in about

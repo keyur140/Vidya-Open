@@ -41,11 +41,43 @@ GAPS = HERE / "runs" / "gaps"
 NEAR = 0.90
 
 
+REQUEST_INDEX = GAPS / "batch_requests_index.json"
+
+
 def request_file(commit: str) -> dict:
+    """The request file a batch round was sent from, read from the git history. A copy without that history (the release
+    zip, a shallow clone) uses runs/gaps/batch_requests_index.json: the field and level of every request of that commit,
+    the only two values that are read here (written and compared with the history by `gap_collect.py request-index`)."""
     repo = ROOT if (ROOT / ".git").exists() else Path(os.environ.get("VIDYA_GIT", "/home/user/vidya-open"))   # work copy: the clone
-    out = subprocess.run(["git", "-C", str(repo), "show", f"{commit}:scripts/added_content/gap_requests.json"],
-                         capture_output=True, text=True, check=True).stdout
+    try:
+        out = subprocess.run(["git", "-C", str(repo), "show", f"{commit}:scripts/added_content/gap_requests.json"],
+                             capture_output=True, text=True, check=True).stdout
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        idx = json.loads(REQUEST_INDEX.read_text(encoding="utf-8"))["commits"][commit]["requests"]
+        return {rid: {"rid": rid, "field": f, "level": lv} for rid, (f, lv) in idx.items()}
     return {r["rid"]: r for r in json.loads(out)["requests"]}
+
+
+def request_index() -> None:
+    """Write runs/gaps/batch_requests_index.json from the git history, or compare the file with the history when it exists."""
+    import hashlib
+    repo = ROOT if (ROOT / ".git").exists() else Path(os.environ.get("VIDYA_GIT", "/home/user/vidya-open"))
+    commits = {}
+    for bs in (GAPS / "batch_sent.json", GAPS / "batch_sent_r2.json"):
+        c = json.loads(bs.read_text(encoding="utf-8"))["request_file_commit"]
+        out = subprocess.run(["git", "-C", str(repo), "show", f"{c}:scripts/added_content/gap_requests.json"],
+                             capture_output=True, text=True, check=True).stdout
+        commits[c] = {"batch_file": bs.name, "gap_requests_sha256": hashlib.sha256(out.encode("utf-8")).hexdigest(),
+                      "requests": {r["rid"]: [r["field"], r["level"]] for r in json.loads(out)["requests"]}}
+    new = {"what": "Field and level of every request in scripts/added_content/gap_requests.json as it was at the commit a batch "
+                   "round was sent from. gap_collect.request_file() reads it when the git history is not there.",
+           "columns": ["field", "level"], "commits": commits}
+    if REQUEST_INDEX.exists():
+        same = json.loads(REQUEST_INDEX.read_text(encoding="utf-8")) == new
+        print("batch_requests_index.json:", "equals the git history" if same else "DIFFERS from the git history")
+        sys.exit(0 if same else 1)
+    REQUEST_INDEX.write_text(json.dumps(new, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    print("written", REQUEST_INDEX, {c: len(v["requests"]) for c, v in commits.items()})
 
 
 def fixes() -> dict:
@@ -331,4 +363,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    request_index() if "request-index" in sys.argv[1:] else main()

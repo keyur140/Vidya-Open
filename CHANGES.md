@@ -316,3 +316,56 @@ of 349 wrong science answers, which is what the plan required. The tutor test is
 
 ### In plain words
 The tutor's checker was tested once as planned: it let all good lines through and stopped almost every planted mistake.
+
+## 18 to 25 Dec 2026: the registered small-model study (H5 and Study 3), once
+- Runner `scripts/confirmatory/study2c3_confirmatory.py` and decision D68 pushed before the run. Four small open models were run once each
+  with Ollama on a 4-core machine without a graphics card (temperature 0, seed 20261111): SmolLM2 1.7B, Qwen2.5 1.5B, OLMo-2 1B, Phi-3.5 3.8B.
+  Every answer is in `runs/confirmatory/study2c/<model>/responses.jsonl`; decisions in `runs/confirmatory/results_confirmatory_final.json`.
+- H5 (accuracy on the maths items falls as the level rises): supported for OLMo-2 (p = 7.6e-07) and Qwen2.5 (p = 1.6e-05), not supported
+  for SmolLM2 (p = .784) and Phi-3.5 (p = .795). Right answers of 360: OLMo-2 90, Qwen2.5 53, SmolLM2 52, Phi-3.5 206.
+- Study 3 (lessons written by the model, estimation only): lessons fit to ship 0 of 65, 13 of 65 (Qwen2.5), 0 of 65 and 0 of 65.
+- Two deviations, both written and pushed before the scores they concern were seen (`deviations.json` DEV-7 and DEV-8): a prompt with no
+  answer within 600 seconds, and a prompt ended by Ollama's repeat guard, each count as an empty answer. Counts: no answer within 600 s
+  SmolLM2 21, Qwen2.5 12, OLMo-2 7, Phi-3.5 40; ended by the guard Phi-3.5 19 (59 of its 448 prompts in all).
+- Limits written into the record (D68 results addendum): other jobs shared the machine at times; the run of Phi-3.5 was stopped and
+  continued several times; four models, one machine, one run each.
+- `BENCHMARKS.md` (section on the small-model study), README and wiki (Known issues) carry the same numbers.
+
+### In plain words
+Four small free AI models did the planned maths questions and wrote the planned lessons, once each. Two of them got worse as the level
+rose, as the plan expected; for the other two this was not shown. Only one model wrote any lesson that passed the strict rules (13 of 65).
+The models often gave no answer within ten minutes on this small machine; those count as wrong, as written down beforehand.
+
+## 18 to 24 Dec 2026: an English lesson for every open-curriculum topic that no lesson taught (D69)
+Exploratory work (plan 6e), part of no registered hypothesis. On the work branch until the English work is finished.
+- Sources: a list of about 100 open curricula and open topic lists was shown to the author before any new one was read
+  (`runs/curricula/open_sources_list.md`). A site that refuses automated readers was dropped, never forced. Topic maps in `data/curricula/`
+  (England, Scotland, Norway, Alberta, South Africa, Sweden, US Common Core, Singapore, India NCERT, ESCO, OpenStax, MIT OpenCourseWare,
+  OpenAlex); gap rule in `scripts/curricula/gap_list.py`, fixed before the list was looked at.
+- Writing: 17,715 new English lessons. 2,964 were written with the Claude API on the author's laptop (US$47.29, under the limit of US$50
+  set by the author); 14,751 were written in the cloud session under the same schema, rules and checks (D65 gates plus the rules of D69).
+- Filing and joined topics: 868 lessons moved to another field when their writer and a second, separate reader named the same field;
+  later 100 and 19 more by two separate readers each. 948 source sections that the topic list had joined to another topic were read by
+  three readers; 295 got a lesson of their own.
+- Checks over all lessons together (`scripts/added_content/gap_collect.py`, result `scripts/added_content/runs/gaps/gap_check.json`):
+  no repeated id, title or key term in a field, no clash with older lessons, no near copies; repeated until every count was 0.
+- Blind reading of every lesson by separate AI readers who were told nothing about how a lesson was made (rules fixed beforehand,
+  `scripts/added_content/runs/gaps/sweep/rubric.md`): first reading 17,715 lessons, 11,424 pass, 4,949 minor, 1,342 serious; everything
+  found was corrected. Second reading of the 5,107 corrected or moved lessons: 8 serious. Third reading of 12,851 lessons: 40 serious.
+  Second reading of 55 lessons that are read apart (see below): 3 serious. Later re-readings of changed lessons: 2,258 readings,
+  1 serious. Every finding was corrected or left with a written reason.
+- Accepted answers of the blanks: removed by fixed rules after the readings, and then each of the 19,431 remaining extra accepted answers
+  was read in its sentence by two readers; 1,087 that either reader marked were removed.
+- Sample audits (fresh readers, fresh seed, pass means no serious finding): **audit 795 failed** (703 lessons, 4 serious) and is kept in
+  the record; after the corrections above, **audit 796 passed** (689 lessons, 0 serious, 92 minor). The minor findings were corrected.
+  By this audit about 1 lesson in 8 still has a small fault.
+- Stopped runs: reader or fixer runs on 55 lessons, and later on a further set of 25 and on 13 lessons, were ended by the model's safety
+  filter. Nothing was done to get around it. The author decided each case; 14 lessons were corrected by the author by hand
+  (`scripts/added_content/runs/gaps/user_fixes/`). No lesson is set aside at the end.
+- All of it, step by step, with what went wrong: `DECISIONS.md` D69 and addenda 1 to 18; table of every reading and audit in `BENCHMARKS.md`.
+
+### In plain words
+For every topic of the open school plans and course lists we could read, there is now a short English lesson: 17,715 new ones. Separate
+AI readers read every lesson, faults were corrected, and the reading was repeated. A first random check failed and is kept on record; the
+second one found no serious fault in 689 lessons, and small faults in about 1 in 8. These lessons stay hidden from learners until their
+facts are confirmed by three publishers or a named expert approves them.

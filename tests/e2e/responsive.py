@@ -9,6 +9,7 @@
   - the menu is where it should be (bottom on phones and tablets, at the side on laptops and desktops);
   - buttons are big enough to tap (at least 40 px high) on touch sizes;
   - in a translated language the menu is translated, and right-to-left languages mirror the page.
+Since 0.2.0 the English runs also open the lessons for more topics (chooser, a set, a lesson) and the review list.
 It also saves screenshots for the documents. Screen sizes are emulated; real devices should still be tried by hand."""
 import functools
 import http.server
@@ -45,6 +46,8 @@ def main(chrome="/usr/bin/google-chrome"):
     ui_langs = json.loads((APP / "data" / "ui" / "index.json").read_text()) if (APP / "data" / "ui" / "index.json").exists() else []
     rtl = next((c for c in ("arb", "urd", "prs", "pbt") if c in ui_langs), None)
     ltr = next((c for c in ("hin", "spa", "fra", "ben", "amh") if c in ui_langs), None)
+    index = json.loads((APP / "data" / "packs_index.json").read_text(encoding="utf-8")) if (APP / "data" / "packs_index.json").exists() else []
+    topic_pack = next(iter(sorted((x for x in index if x.get("topics") and x["fields"][0].startswith("05")), key=lambda x: (x["bytes"], x["id"]))), {}).get("id")
     plans = [("eng", "light"), ("eng", "dark")] + ([(ltr, "light")] if ltr else []) + ([(rtl, "light"), (rtl, "dark")] if rtl else [])
     results, errors, shots = [], [], []
     with sync_playwright() as p:
@@ -63,7 +66,7 @@ def main(chrome="/usr/bin/google-chrome"):
                 pg.wait_for_selector("#switch")
                 pg.wait_for_timeout(700)
 
-                def check(screen):
+                def check(screen, shot=True):
                     o, n, small = pg.evaluate(OVERFLOW), pg.evaluate(NAV), pg.evaluate(SMALL)
                     side = bool(n and n["w"] < n["vw"] / 2)
                     r = {"size": size, "width": w, "language": lang, "theme": theme, "screen": screen,
@@ -73,7 +76,7 @@ def main(chrome="/usr/bin/google-chrome"):
                          "direction": pg.evaluate("document.documentElement.dir"),
                          "menu_translated": pg.evaluate("document.querySelector('#nav [data-nav=home] span').textContent.trim() !== 'Home'")}
                     results.append(r)
-                    if size in ("phone", "tablet", "laptop") or (size == "desktop" and theme == "light"):
+                    if shot and (size in ("phone", "tablet", "laptop") or (size == "desktop" and theme == "light")):
                         f = OUT / f"{size}_{lang}_{theme}_{screen}.png"
                         pg.screenshot(path=str(f))
                         shots.append(f.name)
@@ -89,6 +92,13 @@ def main(chrome="/usr/bin/google-chrome"):
                 pg.locator("[data-s]").first.click(); pg.wait_for_selector(".lesson"); pg.wait_for_timeout(200); check("lesson")
                 if pg.locator("#practice").count():
                     pg.click("#practice"); pg.wait_for_timeout(350); check("practice")
+                if lang == "eng" and topic_pack:                  # 0.2.0 (D69): lessons for more topics and the review list (English texts for now)
+                    keep = theme == "light" and size in ("phone", "laptop")       # pictures of the new screens: two sizes are enough
+                    pg.click("#nav [data-nav=home]"); pg.wait_for_selector("#switch")
+                    pg.click("[data-broad='05']"); pg.wait_for_selector("#topich"); check("topics_chooser", keep)
+                    pg.click(f"[data-lz='{topic_pack}']"); pg.wait_for_selector("main [data-s]"); check("topics_pack", keep)
+                    pg.locator("main [data-s]").first.click(); pg.wait_for_selector(".lesson"); pg.wait_for_timeout(200); check("topics_lesson", keep)
+                    pg.evaluate("() => window.__vidya._test.viewReviewList()"); pg.wait_for_selector("[data-rv]"); check("review_list", keep)
                 ctx.close()
         b.close()
     srv.shutdown()

@@ -1,0 +1,26 @@
+{
+ "what": "Picture gate (vidya/svg_check.py, tests/test_pictures.py, D59c): a number in a picture's caption must stand in the lesson's title, text, example or aims. Found when the topic packs were first built on 25 Dec 2026: 7 of 17,715 lesson pictures. Each caption (and, where it names the same number, a label) now says only what the lesson's text says. No fact, question or other text is changed.",
+ "fixes": [
+  {"ref": "api_round1:L1-0541-021:doubling_and_halving",
+   "picture": {"kind": "flow", "items": [{"icon": "apple", "label": "8 apples"}, {"icon": "up", "label": "Double"}, {"icon": "basket", "label": "16 apples"}], "caption": "doubling 8 apples makes 16 apples"},
+   "why": "picture gate (D59c): the caption and labels showed 4 apples doubled to 8, a pair the lesson does not use; they now show the lesson's own pair, double 8 is 16."},
+  {"ref": "cloud:L8-0511-004:cobalt_and_molybdenum_in_ruminants",
+   "picture": {"kind": "flow", "items": [{"icon": "grains", "label": "Cobalt in feed"}, {"icon": "microbe", "label": "Rumen microbes"}, {"icon": "drop", "label": "Vitamin B12"}], "caption": "how ruminants get an essential vitamin from cobalt"},
+   "why": "picture gate (D59c): the caption named vitamin B12, whose number the lesson's text does not state; the caption now uses the words of the text (an essential vitamin). The labels are unchanged."},
+  {"ref": "cloud:L8-0314-012:decadence_and_science_of_degeneration",
+   "picture": {"kind": "parts", "items": [{"icon": "book", "label": "Decadent art"}, {"icon": "ruler", "label": "Skull measures"}, {"icon": "down", "label": "Fear of decay"}], "caption": "art and science in the late nineteenth century shared a fear of decline"},
+   "why": "picture gate (D59c): the caption said 'around 1900', a year the lesson does not state; it now says 'in the late nineteenth century', as the text does. The labels are unchanged."},
+  {"ref": "cloud:L6-0531-031:two_opposite_ways_to_turn_alkenes_to_alc",
+   "picture": {"kind": "parts", "items": [{"icon": "chain", "label": "Alkene"}, {"icon": "up", "label": "OH on C2"}, {"icon": "down", "label": "OH on C1"}], "caption": "the two methods put the OH group on opposite carbons of the double bond"},
+   "why": "picture gate (D59c): the caption named but-1-ene and carbon 2, which the lesson's text does not mention; it now says what the text says (the OH group goes on opposite carbons). The labels are unchanged."},
+  {"ref": "cloud:L6-0511-032:si_units_across_scales_of_life",
+   "picture": {"kind": "flow", "items": [{"icon": "ruler", "label": "Millimetre"}, {"icon": "microbe", "label": "Micrometre"}, {"icon": "atom", "label": "Nanometre"}], "caption": "each step is a thousand times smaller"},
+   "why": "picture gate (D59c): the caption wrote 1000 in digits, which the lesson's text does not; the number is now in words. The labels are unchanged."},
+  {"ref": "cloud:L6-0222-005:judging_hoover_and_the_depression",
+   "picture": {"kind": "flow", "items": [{"icon": "chart_down", "label": "1929 crash"}, {"icon": "sad", "label": "Mass job loss"}, {"icon": "envelope", "label": "Lost election"}], "caption": "from the crash of 1929 to Hoover's election defeat"},
+   "why": "picture gate (D59c): the caption and one label gave the election year 1932, which the lesson's text does not state; both now name the election without the year."},
+  {"ref": "cloud:L6-0222-049:how_communism_spread_after_1917",
+   "picture": {"kind": "flow", "items": [{"icon": "flag", "label": "Russia, 1917"}, {"icon": "globe", "label": "Europe, Asia"}, {"icon": "pin", "label": "Cuba"}], "caption": "the spread of communist rule after 1917"},
+   "why": "picture gate (D59c): the caption said 'during the 1900s', a number the lesson's text does not state; it now says 'after 1917', as the title does. The labels are unchanged."}
+ ]
+}

@@ -61,8 +61,11 @@ def main(chrome="/usr/bin/google-chrome"):
             pg.click("#nav [data-nav=settings]"); pg.wait_for_selector("#reviewgo"); pg.click("#reviewgo"); pg.wait_for_selector("[data-rv]")
         open_list()
         r["review_list_lists_held_lessons"] = pg.locator("[data-rv]").count() > 10
-        # pick a held lesson with no contradiction
-        key = pg.evaluate("""() => { for (const b of document.querySelectorAll('[data-rv]')) if (!b.innerText.includes('disagrees') && !b.innerText.includes('Approved')) return b.dataset.rv; }""")
+        # pick a held lesson with no contradiction, from a subject that has translations (the last check below needs them;
+        # the lessons added after the registration freeze are English only)
+        key = pg.evaluate("""() => { const tr = new Set(window.__vidya.packIndex.filter((x) => x.language !== 'eng').map((x) => x.id.replace(/-[a-z]+$/, '-en')));
+            const ok = [...document.querySelectorAll('[data-rv]')].filter((b) => !b.innerText.includes('disagrees') && !b.innerText.includes('Approved'));
+            return (ok.find((b) => tr.has(b.dataset.rv.split('|')[0])) || ok[0]).dataset.rv; }""")
         pack, sid = key.split("|")
         visible_before = pg.evaluate("([a, b]) => window.__vidya._test.vis(window.__vidya.packs[a]).some(s => s.id === b)", [pack, sid])
         pg.click(f"[data-rv='{key}']"); pg.wait_for_selector(".rvf")

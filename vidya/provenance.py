@@ -74,7 +74,7 @@ def tracked_files(root: Path = ROOT) -> list[Path]:
             continue
         if (rel.parts[0] == "packs" and p.suffix == ".json" and not p.stem.endswith("-en")
                 and not p.name.endswith(".build_report.json")
-                and not p.stem.startswith("oak-")):         # Oak courses are English-only packs named oak-<course>-ks<N>: always listed
+                and not p.stem.startswith(("oak-", "topics-"))):   # Oak courses (oak-<course>-ks<N>) and topic packs (topics-<field>-<level>, D69) are English-only: always listed
             if not (root / "runs" / "translate" / f"{p.stem.rsplit('-', 1)[-1]}.json").exists():
                 continue                                    # a language still being translated is not part of this release
         out.append(p)

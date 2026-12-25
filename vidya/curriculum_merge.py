@@ -168,6 +168,8 @@ def curriculum_of(pack: dict) -> tuple[str, str, str | None]:
 def load_lessons() -> list[dict]:
     out = []
     for f in sorted((ROOT / "packs").glob("*.json")):
+        if f.name.startswith("topics-"):
+            continue                                       # topic packs (D69) are not part of the curriculum comparison
         p = json.loads(f.read_text(encoding="utf-8"))
         if p.get("language") not in ("eng", "en", None) or not p.get("requires_verification", False):
             continue                                       # maths packs are checked by code; translations follow their English source

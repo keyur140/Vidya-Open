@@ -342,7 +342,33 @@ def main():
         if 'planted' in S:
             p = S['planted']
             w(f"| Planted wrong facts wrongly confirmed (seeded sample) | {p['admitted']} of {p['n']} (one-sided 95% upper bound {p['upper95_admission']:.2%}) |")
+        fs = f.get('publisher_families_supporting') or {}
+        if fs:
+            w(f"| Facts supported by no publisher family, by 1, by 2, by 3 or more | {fs.get('0', 0):,}, {fs.get('1', 0):,}, {fs.get('2', 0):,}, {fs.get('3 or more', 0):,} |")
+        pubs = S.get('publishers') or []
+        dead = [x['publisher'] for x in pubs if x['asked'] and x['error'] == x['asked']]
+        if pubs:
+            w(f"| Publishers that could answer | {len(pubs) - len(dead)} of {len(pubs)}" + (f" (no usable copy: {', '.join(dead)})" if dead else '') + ' |')
+        rn = S.get('run') or {}
+        if rn.get('highest_facts_in_one_clock_minute'):
+            w(f"| Most facts checked in one clock minute, and in any 60 seconds (one live publisher allows 85 searches a minute) | {rn['highest_facts_in_one_clock_minute']['facts']}, {rn.get('highest_facts_in_any_60_seconds', '')} |")
+        dq, dc = S.get('dropped_requests') or {}, S.get('dropped_requests_checked_again') or {}
+        for which, label in (('real', 'facts of the lessons'), ('planted', 'planted wrong facts')):
+            if which in dq:
+                n_bad = sum(v for v in dq[which].values() if isinstance(v, int))
+                again = dc.get(which) or {}
+                w(f"| Live searches that got no answer, {label} | {n_bad}" + (f"; facts checked a second time {again.get('n', 0)}, status changed {again.get('status_changed', 0)}" if again else '') + ' |')
         w('')
+        w('A confirmed fact has support from three publisher families. "Held" does not mean wrong: the saved sources did not state '
+          'the fact in words the verifier could match. A lesson with a held fact stays hidden from learners until a named expert '
+          'approves it in the app.\n')
+        if l.get('by_level'):
+            names = ['Early childhood', 'Primary', 'Lower secondary', 'Upper secondary', 'Post-secondary', 'Short tertiary', "Bachelor's", "Master's", 'Doctorate']
+            w('| Level (ISCED) | Lessons | Every fact confirmed |')
+            w('|---|---|---|')
+            for k, v in sorted(l['by_level'].items(), key=lambda x: int(x[0])):
+                w(f"| {k}: {names[int(k)] if int(k) < len(names) else ''} | {v['n']:,} | {v['verified']:,} |")
+            w('')
     # other benchmarks
     w('## Other benchmarks\n')
     w('| Benchmark | Result | Date | File |')

@@ -37,6 +37,46 @@ def open_pack(pg, pack="maths-en", broad="05"):
     if pg.locator(f"[data-p='{pack}']").count():
         pg.click(f"[data-p='{pack}']")
 
+def topic_screens(b, url, audit, tag, theme, size):
+    """0.2.0 (D69): the screens of the lessons for more topics, the review list and About, in English (the texts of these
+    screens are English only until the translation step). Does nothing when the app holds no topic packs."""
+    index = json.loads((APP / "data" / "packs_index.json").read_text(encoding="utf-8"))
+    tp = sorted((x for x in index if x.get("topics")), key=lambda x: (x["bytes"], x["id"]))
+    if not tp:
+        return None
+    pg = b.new_context(viewport={"width": size[0], "height": size[1]}, color_scheme=("dark" if theme == "saver" else theme), service_workers="block").new_page()
+    pg.goto(url); pg.wait_for_selector("#add")
+    pg.evaluate(f"() => {{ const S = window.VidyaStore, pr = S.prefs(); pr.lang = 'eng'; pr.theme = {json.dumps(theme)}; S.savePrefs(pr); }}")
+    pg.reload(); pg.wait_for_selector("#add")
+    pg.click("#add"); pg.fill("#nm", "Test"); pg.select_option("#age", "Adult"); pg.click("#save"); pg.wait_for_selector("#switch"); pg.wait_for_timeout(500)
+    pg.click("#btn-home"); pg.wait_for_selector("main [data-broad]")
+    shown = [x for x in tp if x["lessons_shown"]]
+    first = (shown or tp)[0]
+    broad = first["fields"][0][:2]
+    # a learner: the chooser of the area (the section and the note about waiting lessons), a pack and a lesson when one is open
+    pg.click(f"main [data-broad='{broad}']"); pg.wait_for_selector("#map"); audit(f"topics_chooser_learner_{tag}", pg)
+    if shown:
+        pg.click(f"[data-lz='{first['id']}']"); pg.wait_for_selector("main [data-s]"); audit(f"topics_pack_learner_{tag}", pg)
+        pg.locator("main [data-s]").first.click(); pg.wait_for_selector(".lesson h2"); audit(f"topics_lesson_learner_{tag}", pg)
+        titles = json.loads((APP / "data" / "topic_titles.json").read_text(encoding="utf-8"))
+        rows = titles.get("rows", titles) if isinstance(titles, dict) else titles
+        if rows:
+            pg.evaluate("(q) => window.__vidya._test.viewSearch(q)", rows[0][2]); pg.wait_for_selector("#found"); audit(f"topics_search_{tag}", pg)
+    # reviewer mode: every pack of the area, a pack with waiting lessons, a waiting lesson, the review list and one subject of it
+    pg.click("#btn-settings"); pg.check("[data-k='reviewer']"); pg.click("#btn-home"); pg.wait_for_selector("main [data-broad]")
+    pg.click(f"main [data-broad='{broad}']"); pg.wait_for_selector("#topich"); audit(f"topics_chooser_reviewer_{tag}", pg)
+    held = next((x for x in tp if x["fields"][0].startswith(broad) and x["lessons"] > x["lessons_shown"]), None)
+    if held:
+        pg.click(f"[data-lz='{held['id']}']"); pg.wait_for_selector("main [data-s]"); audit(f"topics_pack_reviewer_{tag}", pg)
+        pg.locator("main [data-s]").first.click(); pg.wait_for_selector(".lesson h2"); audit(f"topics_lesson_waiting_{tag}", pg)
+    pg.click("#btn-settings"); pg.wait_for_selector("#reviewgo"); pg.click("#reviewgo"); pg.wait_for_selector("[data-rv]"); audit(f"review_list_{tag}", pg)
+    if held:
+        pg.select_option("#revpack", held["id"]); pg.wait_for_selector(f"#revopen [data-rv^='{held['id']}|']"); audit(f"review_list_one_subject_{tag}", pg)
+    pg.evaluate("() => window.__vidya._test.viewAbout()"); pg.wait_for_selector("#tech"); audit(f"about_{tag}", pg)
+    pg.context.close()
+    return len(tp)
+
+
 def main(axe_path=None, chrome="/usr/bin/google-chrome"):
     axe_path = axe_path or next((c for c in CANDIDATES if c and Path(c).exists()), None)
     if not axe_path:
@@ -51,10 +91,11 @@ def main(axe_path=None, chrome="/usr/bin/google-chrome"):
         b = p.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
         pg = b.new_context(viewport={"width": 390, "height": 844}).new_page()
 
-        def audit(name):
-            pg.wait_for_timeout(400)  # let fades and slides finish, so axe reads settled colours
-            pg.add_script_tag(content=axe)
-            r = pg.evaluate("""async () => { const r = await axe.run(document, {runOnly: {type: 'tag', values: ['wcag2a','wcag2aa','wcag21a','wcag21aa']}});
+        def audit(name, page=None):
+            page = page or pg                                     # the page in use here, or the page a helper passes
+            page.wait_for_timeout(400)  # let fades and slides finish, so axe reads settled colours
+            page.add_script_tag(content=axe)
+            r = page.evaluate("""async () => { const r = await axe.run(document, {runOnly: {type: 'tag', values: ['wcag2a','wcag2aa','wcag21a','wcag21aa']}});
                 return r.violations.map(v => ({id: v.id, impact: v.impact, help: v.help, nodes: v.nodes.length, sample: v.nodes[0] && v.nodes[0].html.slice(0, 160), detail: v.nodes.slice(0, 3).map(n => n.failureSummary.slice(0, 200))})); }""")
             report[name] = r
 
@@ -128,6 +169,8 @@ def main(axe_path=None, chrome="/usr/bin/google-chrome"):
                     if pg.locator("#ezonly").count(): pg.click("#ezonly")
                     audit(f"easy_{tag}")
             pg.click("#nav [data-nav=settings]"); pg.wait_for_selector("#theme"); audit(f"settings_{tag}")
+        for tag, theme, size in (("light_phone", "light", (390, 844)), ("dark_laptop", "dark", (1366, 768)), ("battery_saver_phone", "saver", (390, 844))):
+            topic_screens(b, url, audit, tag, theme, size)
         b.close()
     srv.shutdown()
     sys.path.insert(0, str(ROOT))

@@ -6,12 +6,13 @@
 # Licence: AGPL-3.0-only (code) · Ethical Charter: ETHICAL_CHARTER.md — made for learning, never against learners.
 """Usage: python3 scripts/added_content/summarise_gap_verification.py
 Reads runs/verify3_gaps/fact_verification.json (every fact of the gap lessons) and, when present,
-planted_verification.json (the seeded sample of planted false facts), dropped_requests.json (facts whose live search left
-no stored answer, from gap_factcheck_dropped.py) and recheck_dropped.json (their second check). Writes
+planted_verification.json (the seeded sample of planted false facts), dropped_requests.json and
+dropped_requests_planted.json (facts whose live search left no stored answer, from gap_factcheck_dropped.py) and
+recheck_real.json and recheck_planted.json (their second check, from verify_gaps.py recheck). Writes
 runs/verify3_gaps/summary.json: facts verified, held and contradicted; what each publisher answered; lessons whose every
 fact is verified (the only ones shown to learners) per level and per broad field, with their references; planted false
 facts admitted, with a one-sided 95% upper bound; and how fast the run went (the highest number of facts in one clock
-minute, which D69 addendum 21 asks to be reported).
+minute, which D69 addendum 21 asks to be reported, and in any 60 seconds, which the governor of addendum 22 watches).
 
 Nothing here decides a fact: the statuses are the frozen verifier's. A lesson counts as verified only when every one of
 its facts has the status "verified" for the text the lesson holds now.
@@ -67,6 +68,14 @@ def summarise(real: list, planted: list | None = None) -> dict:
         bf[l["field"][:2]][0] += l["verified"]; bf[l["field"][:2]][1] += 1
     minutes = Counter(r["checked_utc"][:16] for r in real)
     top = max(minutes.items(), key=lambda x: (x[1], x[0])) if minutes else ("", 0)
+    import calendar
+    import time
+    secs = sorted(calendar.timegm(time.strptime(r["checked_utc"], "%Y-%m-%dT%H:%M:%SZ")) for r in real)
+    any60, j = 0, 0                         # most facts stamped within any 60 seconds (window [t, t + 60))
+    for i, t in enumerate(secs):
+        while secs[j] <= t - 60:
+            j += 1
+        any60 = max(any60, i - j + 1)
     nlv = sum(l["verified"] for l in lessons)
     out = {"facts": {"n": len(real), "verified": nv, "by_status": dict(status),
                      "contradicted": sum(bool(r.get("contradictions")) for r in real),
@@ -85,7 +94,8 @@ def summarise(real: list, planted: list | None = None) -> dict:
                        "verified_refs": sorted(l["ref"] for l in lessons if l["verified"])},
            "run": {"first_checked_utc": min((r["checked_utc"] for r in real), default=""),
                    "last_checked_utc": max((r["checked_utc"] for r in real), default=""),
-                   "highest_facts_in_one_clock_minute": {"minute_utc": top[0], "facts": top[1]}}}
+                   "highest_facts_in_one_clock_minute": {"minute_utc": top[0], "facts": top[1]},
+                   "highest_facts_in_any_60_seconds": any60}}
     if planted is not None:
         adm = [r for r in planted if r["status"] == "verified"]
         kinds = defaultdict(lambda: [0, 0])
@@ -102,18 +112,18 @@ def main() -> dict:
     real = json.loads((D / "fact_verification.json").read_text(encoding="utf-8"))
     p = D / "planted_verification.json"
     out = summarise(real, json.loads(p.read_text(encoding="utf-8")) if p.exists() else None)
-    dr = D / "dropped_requests.json"
-    if dr.exists():                         # D69 addendum 21: facts whose live search left no stored answer
-        d = json.loads(dr.read_text(encoding="utf-8"))
-        out["dropped_requests"] = {k: (len(v) if isinstance(v, list) else v) for k, v in d.items()}
-    rc = D / "recheck_dropped.json"
-    if rc.exists():                         # their second check, kept beside the first result
-        by_id = {r["fact_id"]: r for r in real}
-        again = json.loads(rc.read_text(encoding="utf-8"))
-        out["dropped_requests_checked_again"] = {
-            "n": len(again), "status_changed": sum(1 for r in again if r["status"] != by_id[r["fact_id"]]["status"]),
-            "changes": [{"fact_id": r["fact_id"], "first": by_id[r["fact_id"]]["status"], "second": r["status"]}
-                        for r in again if r["status"] != by_id[r["fact_id"]]["status"]]}
+    for which in ("real", "planted"):       # D69 addendum 21: facts whose live search left no stored answer, and their second check
+        dr = D / ("dropped_requests.json" if which == "real" else "dropped_requests_planted.json")
+        if dr.exists():
+            d = json.loads(dr.read_text(encoding="utf-8"))
+            out.setdefault("dropped_requests", {})[which] = {k: (len(v) if isinstance(v, list) else v) for k, v in d.items()}
+        rc = D / f"recheck_{which}.json"
+        if rc.exists():
+            a = json.loads(rc.read_text(encoding="utf-8"))
+            out.setdefault("dropped_requests_checked_again", {})[which] = {
+                "facts_tested": a["facts_tested"], "n": a["facts_checked_again"], "status_changed": a["status_changed"],
+                "changes": [{"fact_id": x["fact_id"], "first": (x["first"] or {}).get("status"), "second": x["second"]["status"]}
+                            for x in a["rows"] if (x["first"] or {}).get("status") != x["second"]["status"]]}
     (D / "summary.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     return out
 

@@ -51,7 +51,7 @@ def build(packs: list[dict], out: Path | None = None) -> dict:
         if p.get("translation") or p.get("language") != "eng":
             continue
         pi = len(plist)
-        plist.append({"id": p["id"], "title": p["title"], "lazy": p["id"].startswith("oak-")})
+        plist.append({"id": p["id"], "title": p["title"], "lazy": p["id"].startswith(("oak-", "topics-"))})
         for s in p.get("skills") or []:
             e = s.get("england") or {}
             ks = int(re.search(r"\d", e.get("key_stage") or "0").group()) if e.get("key_stage") else 0

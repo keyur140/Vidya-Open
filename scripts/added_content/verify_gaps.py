@@ -17,6 +17,10 @@ Usage: VIDYA_MATCH=meaning VIDYA_G4=1 python3 scripts/added_content/verify_gaps.
                                        remainder K when divided by N and that are not yet in a partial file (D69 addendum 20)
        ... verify_gaps.py merge        joins the partial files of the shards into partial_real.jsonl; then run `real`,
                                        which finds every fact done and writes fact_verification.json and the manifest
+       ... verify_gaps.py recheck IDS.json [planted]
+                                       D69 addendum 21: the facts listed by gap_factcheck_dropped.py (a live search that got
+                                       no answer) are checked once more in this one process; both results are kept in
+                                       recheck_real.json (or recheck_planted.json). Then run merge and real (or planted) again.
 The verifier decides each fact by itself, so the order and the number of processes do not change a result. Each shard
 loads the shared judgment caches and saves its own copy (<cache>.shardKofN.json), so no process overwrites another's file.
 Run the shards with PYTHON_CPU_COUNT=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1: N processes with one thread each instead of N
@@ -142,9 +146,49 @@ def merge(rows):
     print(json.dumps({"facts": len(rows), "done": len(ok), "left": len(rows) - len(ok)}))
 
 
+def recheck(rows, ids_file: Path, what: str):
+    """Addendum 21: one more check, in one process, of every fact whose live search left no cached answer. The second result
+    is stored after the first (read last by merge, or as the last line of the planted file), so it replaces the first for
+    these facts only; recheck_<set>.json keeps both."""
+    bad = json.loads(ids_file.read_text(encoding="utf-8"))
+    ids = sorted({i for v in bad.values() for i in v})
+    by = {r["fact_id"]: r for r in rows}
+    first = {}
+    for f in sorted(OUT.glob(f"partial_{what}*.jsonl")):
+        for l in f.read_text(encoding="utf-8").splitlines():
+            try:
+                o = json.loads(l)
+            except ValueError:
+                continue
+            first[o["fact_id"]] = o
+    enabled = [p for p in V.DEFAULT_ENABLED if p not in set(os.environ.get("VIDYA_DROP", "").split(","))]
+    log = []
+    if ids:
+        ox = V.OpenStaxIndex()
+        # real: a file of its own that merge reads last; planted: the one partial file of that run (its last line counts)
+        target = OUT / ("partial_real.zrecheck.jsonl" if what == "real" else "partial_planted.jsonl")
+        with target.open("a", encoding="utf-8") as pf:
+            for i in ids:
+                second = {**by[i], **V.verify_fact(by[i]["raw"], ox, set(enabled))}
+                pf.write(json.dumps(second) + "\n"); pf.flush()
+                log.append({"fact_id": i, "no_cached_answer_for": sorted(k for k, v in bad.items() if i in v),
+                            "first": first.get(i), "second": second})
+    write_json(OUT / f"recheck_{what}.json", {
+        "rule": "D69 addendum 21: a fact whose live search left no cached answer is checked once more; the second result counts",
+        "facts_tested": len(first), "facts_checked_again": len(ids),
+        "status_changed": sum(1 for x in log if x["first"] and x["first"]["status"] != x["second"]["status"]), "rows": log})
+    print(json.dumps({"set": what, "facts_tested": len(first), "checked_again": len(ids)}))
+
+
 def main(argv):
     what = argv[0] if argv else "real"
     real = real_rows()
+    if what == "recheck":
+        if os.environ.get("VIDYA_MATCH") != "meaning" or os.environ.get("VIDYA_G4") != "1":
+            sys.exit("set VIDYA_MATCH=meaning and VIDYA_G4=1 (registered settings)")
+        if "planted" in argv[2:]:
+            return recheck(random.Random(SEED).sample(planted_rows(real), PLANTED_SAMPLE), Path(argv[1]), "planted")
+        return recheck(real, Path(argv[1]), "real")
     if what == "merge":
         return merge(real)
     if what == "shard":
