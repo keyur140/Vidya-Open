@@ -15,6 +15,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -116,10 +117,192 @@ def index(out: Path, robots_json: Path) -> int:
     return 0
 
 
+# ----------------------------------------------------------------------------- downloads (D75 addendum 2)
+import gzip  # noqa: E402
+
+_TUPLE = re.compile(r"\((?:'(?:[^'\\]|\\.)*'|[^'()])*\)")
+_FIELD = re.compile(r"'((?:[^'\\]|\\.)*)'|(NULL)|([-+0-9.eE]+)")
+
+
+def _unesc(x: str) -> str:
+    return re.sub(r"\\(.)", lambda m: {"n": "\n", "t": "\t", "0": "\0"}.get(m.group(1), m.group(1)), x)
+
+
+def sql_rows(gz: bytes):
+    """(columns, rows) of a MediaWiki table dump; columns from its CREATE TABLE statement."""
+    text = gzip.decompress(gz).decode("utf-8", "replace")
+    m = re.search(r"CREATE TABLE `[^`]+` \((.*?)\n\)", text, re.S)
+    cols = re.findall(r"^\s*`([^`]+)`", m.group(1), re.M) if m else []
+    rows = []
+    for line in text.splitlines():
+        if not line.startswith("INSERT INTO"):
+            continue
+        body = line[line.index("VALUES") + 6:]
+        for t in _TUPLE.finditer(body):
+            row = []
+            for f in _FIELD.finditer(t.group(0)[1:-1]):
+                row.append(_unesc(f.group(1)) if f.group(1) is not None else (None if f.group(2) else f.group(3)))
+            rows.append(row)
+    return cols, rows
+
+
+def _get_slow(url: str, log: list) -> bytes | None:
+    try:
+        st, body, h = F.get(url, UA, timeout=300)
+        log.append({"address": url, "status": st, "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest(), "utc": F.now()})
+        return body
+    except urllib.error.HTTPError as ex:
+        log.append({"address": url, "status": ex.code, "utc": F.now()})
+        if ex.code in (403, 429, 503):
+            raise SystemExit(f"asked to slow down or refused at {url}: reading ends (rule of D73 addendum 1)")
+    except Exception as ex:
+        log.append({"address": url, "status": None, "error": str(ex)[:200], "utc": F.now()})
+    finally:
+        time.sleep(PAUSE)
+    return None
+
+
+def wikimedia(out: Path) -> int:
+    """For each open Wikibooks and Wikiversity edition: the books (main-namespace pages grouped by the part of the title
+    before the first '/', redirects left out) and, for each category of a book, the number of books and its English name."""
+    sites = json.loads((ROOT / "runs" / "confirmatory" / "study1" / "fetch" / "datafiles_sites.json").read_text())
+    eds = [x for x in sites if x["project"] in ("wikibooks", "wikiversity") and not x["closed"] and not x["not_a_language_edition"]]
+    log, res = [], {}
+    for e in eds:
+        db = e["dbname"]
+        raw = {t: _get_slow(D.format(db=db, t=t), log) for t in ("page", "categorylinks", "linktarget", "langlinks")}
+        if not raw["page"] or not raw["categorylinks"]:
+            res[db] = {"read": False}
+            continue
+        pc, pr = sql_rows(raw["page"])
+        ix = {c: i for i, c in enumerate(pc)}
+        book_of, cat_page = {}, {}
+        for r in pr:
+            ns, title = r[ix["page_namespace"]], r[ix["page_title"]]
+            if ns == "0" and r[ix["page_is_redirect"]] == "0":
+                book_of[r[ix["page_id"]]] = title.split("/")[0]
+            elif ns == "14":
+                cat_page[title] = r[ix["page_id"]]
+        cc, cr = sql_rows(raw["categorylinks"])
+        cx = {c: i for i, c in enumerate(cc)}
+        target = {}
+        if "cl_to" not in cx and raw["linktarget"]:
+            lc, lr = sql_rows(raw["linktarget"])
+            lx = {c: i for i, c in enumerate(lc)}
+            target = {r[lx["lt_id"]]: r[lx["lt_title"]] for r in lr if r[lx["lt_namespace"]] == "14"}
+        books_in = {}
+        for r in cr:
+            b = book_of.get(r[cx["cl_from"]])
+            if b is None:
+                continue
+            cat = r[cx["cl_to"]] if "cl_to" in cx else target.get(r[cx["cl_target_id"]])
+            if cat:
+                books_in.setdefault(cat, set()).add(b)
+        english = {}
+        if raw["langlinks"]:
+            gc, gr = sql_rows(raw["langlinks"])
+            gx = {c: i for i, c in enumerate(gc)}
+            en = {r[gx["ll_from"]]: r[gx["ll_title"]] for r in gr if r[gx["ll_lang"]] == "en"}
+            english = {c: en[pid].split(":", 1)[-1] for c, pid in cat_page.items() if pid in en}
+        res[db] = {"read": True, "project": e["project"], "iso639_3": e["iso639_3"], "books": len(set(book_of.values())),
+                   "categories": {c: {"books": len(b), "english": (c if db.startswith("en") else english.get(c))}
+                                  for c, b in sorted(books_in.items())}}
+        print(db, res[db]["books"], len(books_in), flush=True)
+    F.write(out / "wikimedia_books.json", res)
+    F.write(out / "wikimedia_log.json", log)
+    return 0
+
+
+def _walk(x, keys, found, d=0):
+    if d > 6:
+        return
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if any(w in k.lower() for w in keys):
+                found.setdefault(k, []).append(v if not isinstance(v, (dict, list)) else json.dumps(v)[:300])
+            _walk(v, keys, found, d + 1)
+    elif isinstance(x, list):
+        for v in x:
+            _walk(v, keys, found, d + 1)
+
+
+def sites(out: Path) -> int:
+    log, res = [], {}
+    # PhET: each simulation, the subject-like fields it carries, and the locales it is translated into
+    b = _get_slow(SOURCES["phet"]["addresses"][0], log)
+    if b:
+        j = json.loads(b)
+        sims = []
+        for p in j.get("projects", []):
+            for sim in p.get("simulations", []):
+                f = {}
+                _walk(sim, ("subject", "categor", "topic", "grade", "level"), f)
+                locs = sorted({ls.get("locale") for ls in sim.get("localizedSimulations", []) if isinstance(ls, dict) and ls.get("locale")})
+                sims.append({"name": sim.get("name"), "fields": {k: v[:5] for k, v in f.items()}, "locales": locs})
+        res["phet"] = {"simulations": sims, "shape_of_one": sorted(j["projects"][0]["simulations"][0].keys()) if j.get("projects") else None}
+    # OpenStax: title, subjects, state, locale of every book
+    b = _get_slow("https://openstax.org/apps/cms/api/v2/pages/?type=books.Book&fields=title,book_subjects,book_state,locale&limit=250", log)
+    if b:
+        j = json.loads(b)
+        res["openstax"] = [{"title": i.get("title"), "subjects": [s.get("subject_name") or s for s in i.get("book_subjects", [])],
+                            "state": i.get("book_state"), "locale": i.get("meta", {}).get("locale") or i.get("locale")} for i in j.get("items", [])]
+    # StoryWeaver: the filter lists, then the number of books in each language
+    b = _get_slow("https://storyweaver.org.in/api/v1/books/filters", log)
+    if b:
+        flt = json.loads(b)["data"]
+        key = flt["language"]["queryKey"]
+        langs = flt["language"]["queryValues"]
+        res["storyweaver"] = {"levels": flt.get("level", {}).get("queryValues"), "language_key": key, "languages": {}}
+        for lg in langs:
+            name = lg.get("name") if isinstance(lg, dict) else lg
+            qv = lg.get("queryValue", name) if isinstance(lg, dict) else lg
+            bb = _get_slow(f"https://storyweaver.org.in/api/v1/books-search?{key}={urllib.parse.quote(str(qv))}&page=1&per_page=1", log)
+            if bb:
+                res["storyweaver"]["languages"][name] = json.loads(bb).get("metadata", {}).get("hits")
+    # structure of the pages that need a reader of their own (no page copy is kept)
+    for sid, url in (("african_storybook", "https://www.africanstorybook.org/booklist.php"), ("global_digital_library", "https://digitallibrary.io/"),
+                     ("bloom_library", "https://bloomlibrary.org/"), ("libretexts", "https://commons.libretexts.org/catalog")):
+        b = _get_slow(url, log)
+        if not b:
+            continue
+        t = b.decode("utf-8", "replace")
+        res.setdefault("structure", {})[sid] = {
+            "tags": sorted({m for m in re.findall(r"<([a-zA-Z][a-zA-Z0-9-]*)", t)})[:60],
+            "classes": [c for c, _ in __import__("collections").Counter(re.findall(r'class="([^"]{1,40})"', t)).most_common(40)],
+            "data_attributes": sorted(set(re.findall(r"\b(data-[a-z-]+)=", t)))[:40],
+            "addresses_in_page": sorted(set(re.findall(r"https?://[a-zA-Z0-9.-]+(?:/[a-zA-Z0-9_./-]*)?(?:api|graphql|parse|books|catalog)[a-zA-Z0-9_./-]*", t)))[:40],
+            "scripts": sorted(set(re.findall(r'<script[^>]+src="([^"]+)"', t)))[:20],
+            "has_next_data": "__NEXT_DATA__" in t}
+    F.write(out / "sites.json", res)
+    F.write(out / "sites_log.json", log)
+    return 0
+
+
+def otl(out: Path) -> int:
+    """Open Textbook Library: every book's language, licence and subjects; its robots.txt asks for 120 s between requests."""
+    log, books, url, n = [], [], "https://open.umn.edu/opentextbooks/textbooks.json", 0
+    while url and n < 400:
+        b = _get_slow(url, log)
+        n += 1
+        if not b:
+            break
+        j = json.loads(b)
+        for x in j.get("data", []):
+            books.append({"id": x.get("id"), "language": x.get("language"), "license": x.get("license"),
+                          "subjects": [s.get("name") if isinstance(s, dict) else s for s in x.get("subjects", [])]})
+        url = j.get("links", {}).get("next")
+        time.sleep(120 - PAUSE)
+    F.write(out / "otl_books.json", books)
+    F.write(out / "otl_log.json", log)
+    return 0
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("stage", choices=["robots", "index"])
+    ap.add_argument("stage", choices=["robots", "index", "wikimedia", "sites", "otl"])
     ap.add_argument("--out", type=Path, required=True)
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
-    sys.exit(robots(a.out) if a.stage == "robots" else index(a.out, a.out / "robots.json"))
+    if a.stage == "index":
+        sys.exit(index(a.out, a.out / "robots.json"))
+    sys.exit({"robots": robots, "wikimedia": wikimedia, "sites": sites, "otl": otl}[a.stage](a.out))
