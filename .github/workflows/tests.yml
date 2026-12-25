@@ -1,4 +1,4 @@
-# Vidya Open: tests, file fingerprints and the maths pack rebuild on every push.
+# Vidya Open: tests, file fingerprints, the maths pack rebuild and the app in a real browser on every push.
 # Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
 name: tests
 on:
@@ -27,6 +27,29 @@ jobs:
         run: |
           python scripts/benchmarks_table.py
           git diff --exit-code BENCHMARKS.md
+  browser-tests:
+    # The app in a real browser (headless Chrome, the one installed on the runner): main flows, navigation, England
+    # courses, review by a named teacher, the 0.1.0 checks (D61) and the lessons for more topics (D70). Added on
+    # 25 Dec 2026 after two of these tests had failed unnoticed for a week (ISSUES.md, row 54).
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt playwright==1.66.0
+      - name: Browser tests
+        run: |
+          set -eu
+          google-chrome --version
+          for t in app_e2e nav_e2e courses_e2e review_e2e d61_e2e topics_e2e; do
+            echo "== $t"
+            python tests/e2e/$t.py > "$RUNNER_TEMP/$t.log" 2>&1 || { tail -60 "$RUNNER_TEMP/$t.log"; exit 1; }
+            tail -4 "$RUNNER_TEMP/$t.log"
+          done
   registered-zip:
     # The zip held on OSF (https://doi.org/10.17605/OSF.IO/2GE6C) can be rebuilt byte for byte from the registered commit.
     runs-on: ubuntu-latest
