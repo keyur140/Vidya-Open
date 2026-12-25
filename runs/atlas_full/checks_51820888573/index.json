@@ -1,0 +1,393 @@
+{
+ "african_storybook": [
+  {
+   "address": "https://www.africanstorybook.org/",
+   "bytes": 56373,
+   "html_links": [],
+   "read": true,
+   "sha256": "2d6545e47d6ba006708513a7ebb50c3a68d7ec5d13af3e32f1e29b90ed83d16c",
+   "status": 200,
+   "type": "text/html; charset=UTF-8"
+  },
+  {
+   "address": "https://www.africanstorybook.org/booklist.php",
+   "bytes": 6069769,
+   "html_links": [],
+   "read": true,
+   "sha256": "7ec0446cb6fbfcebd4708bebfabfb2680e4a7d35fc69c8ce9fe559427dbe3ab0",
+   "status": 200,
+   "type": "text/html; charset=UTF-8"
+  }
+ ],
+ "bloom_library": [
+  {
+   "address": "https://bloomlibrary.org/",
+   "bytes": 4426,
+   "html_links": [
+    "/manifest.json",
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=Andika&family=Noto+Serif+Toto&display=swap",
+    "https://fonts.googleapis.com/css2?family=Andika&family=Noto+Serif+Toto@400;500&display=swap",
+    "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+   ],
+   "read": true,
+   "sha256": "89fb3d63c4310a5840ffbb6c39b1215cda9d962f1c0092078625eeb0d075c4c8",
+   "status": 200,
+   "type": "text/html"
+  },
+  {
+   "address": "https://api.bloomlibrary.org/v1/",
+   "read": true,
+   "status": 404
+  }
+ ],
+ "global_digital_library": [
+  {
+   "address": "https://digitallibrary.io/",
+   "bytes": 126226,
+   "html_links": [],
+   "read": true,
+   "sha256": "4524e8aa0db05407c045b7cd43f96f1e5da4749f0886af4ac4ff6633eb23a883",
+   "status": 200,
+   "type": "text/html; charset=utf-8"
+  },
+  {
+   "address": "https://api.digitallibrary.io/book-api/v1/languages",
+   "read": false,
+   "why": "robots.txt (rule D33)"
+  }
+ ],
+ "libretexts": [
+  {
+   "address": "https://libretexts.org/",
+   "bytes": 46474,
+   "html_links": [],
+   "read": true,
+   "sha256": "8b5cf236a0ee0e71d175e05c9f95f470bb69bf537e9a1950d9f06f302889d26d",
+   "status": 200,
+   "type": "text/html; charset=utf-8"
+  },
+  {
+   "address": "https://commons.libretexts.org/catalog",
+   "bytes": 70833,
+   "html_links": [
+    "/manifest.json"
+   ],
+   "read": true,
+   "sha256": "03d45922e40f80656d2d98b956953f36c3e078b0edb2295afa3fefd77d10b5ce",
+   "status": 200,
+   "type": "text/html; charset=utf-8"
+  }
+ ],
+ "open_textbook_library": [
+  {
+   "address": "https://open.umn.edu/opentextbooks/subjects",
+   "bytes": 70415,
+   "html_links": [
+    "/opentextbooks/manifest.json",
+    "/opentextbooks/subjects/languages",
+    "/opentextbooks/subjects/programming-languages"
+   ],
+   "read": true,
+   "sha256": "f154fddc43c8a775c4911afcd43006fa076ba020e41ed896e7740e2328a1ecee",
+   "status": 200,
+   "type": "text/html; charset=utf-8"
+  },
+  {
+   "address": "https://open.umn.edu/opentextbooks/textbooks.json",
+   "bytes": 727327,
+   "json": {
+    "data": [
+     10,
+     {
+      "accessibility_features": "list",
+      "accessibility_statement": "NoneType",
+      "contributors": "list",
+      "copyright_year": "int",
+      "description": "str",
+      "edition_statement": "NoneType",
+      "formats": "list",
+      "id": "int",
+      "isbn10": "NoneType",
+      "isbn13": "str",
+      "language": "str",
+      "license": "str",
+      "publishers": "list",
+      "rating": "str",
+      "reviews": "list",
+      "subjects": "list",
+      "textbook_reviews_count": "int",
+      "title": "str",
+      "updated_at": "str",
+      "url": "str",
+      "volume": "NoneType"
+     }
+    ],
+    "links": {
+     "next": "str",
+     "self": "str",
+     "total_count": "int",
+     "total_pages": "int"
+    }
+   },
+   "read": true,
+   "sha256": "77e31c5e908d5f78fe6349499a85a02ebeba006f707e2286a760fa327cbf7dee",
+   "status": 200,
+   "type": "application/json; charset=utf-8"
+  }
+ ],
+ "openstax": [
+  {
+   "address": "https://openstax.org/apps/cms/api/v2/pages/?type=books.Book&fields=title,book_subjects,book_state&limit=250",
+   "bytes": 171806,
+   "json": {
+    "items": [
+     130,
+     {
+      "book_state": "str",
+      "book_subjects": "list",
+      "id": "int",
+      "meta": "dict",
+      "title": "str"
+     }
+    ],
+    "meta": {
+     "total_count": "int"
+    }
+   },
+   "read": true,
+   "sha256": "95b7cd1b2b7ccb7a9b2978ea31a981d9bfc496495ec20d5911ae5d09f043b975",
+   "status": 200,
+   "type": "application/json"
+  }
+ ],
+ "phet": [
+  {
+   "address": "https://phet.colorado.edu/services/metadata/1.3/simulations?format=json&summary",
+   "bytes": 1429983,
+   "json": {
+    "common": {
+     "baseUrl": "str",
+     "html": {
+      "allLocalesSimURL": "str",
+      "altScreenshotUrl": "str",
+      "runUrl": "str",
+      "screenshotUrl": "str",
+      "simPage": "str",
+      "thumbnailUrl": "str"
+     },
+     "legacy": {
+      "runUrl": "str",
+      "screenshotUrl": "str",
+      "simPage": "str",
+      "thumbnailUrl": "str"
+     }
+    },
+    "projects": [
+     227,
+     {
+      "id": "int",
+      "name": "str",
+      "simulations": "list",
+      "type": "int",
+      "version": "dict"
+     }
+    ]
+   },
+   "read": true,
+   "sha256": "749e80ba36db8409b2d70dc17e97f560bedf81d6c9cca7471f5c091db04320c6",
+   "status": 200,
+   "type": "application/json"
+  }
+ ],
+ "storyweaver": [
+  {
+   "address": "https://storyweaver.org.in/",
+   "bytes": 8466,
+   "html_links": [
+    "/manifest.json",
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=Noto+Sans&family=Playfair+Display&family=Bree+Serif&family=Raleway:wght@400;700&display=swap"
+   ],
+   "read": true,
+   "sha256": "e332bba99f6368f6e88fc6ab8d4fda2198dfc3e0c4ad9b95b74d6f89b07ed0b1",
+   "status": 200,
+   "type": "text/html; charset=utf-8"
+  },
+  {
+   "address": "https://storyweaver.org.in/api/v1/books/filters",
+   "bytes": 8360,
+   "json": {
+    "data": {
+     "category": {
+      "name": "str",
+      "queryKey": "str",
+      "queryValues": "list"
+     },
+     "derivation_type": {
+      "name": "str",
+      "queryValue": "str",
+      "queryValues": "list"
+     },
+     "language": {
+      "name": "str",
+      "queryKey": "str",
+      "queryValues": "list",
+      "sourceLanguage": "str",
+      "targetLanguage": "str"
+     },
+     "level": {
+      "name": "str",
+      "queryKey": "str",
+      "queryValues": "list"
+     },
+     "publisher": {
+      "name": "str",
+      "queryKey": "str",
+      "queryValues": "list"
+     },
+     "status": {
+      "name": "str",
+      "queryValue": "str",
+      "queryValues": "list"
+     },
+     "story_type": {
+      "name": "str",
+      "queryValue": "str",
+      "queryValues": "list"
+     }
+    },
+    "downloadType": [
+     1,
+     {
+      "name": "str",
+      "queryValue": "str"
+     }
+    ],
+    "ok": "bool",
+    "sortOptions": [
+     3,
+     {
+      "name": "str",
+      "queryValue": "str"
+     }
+    ]
+   },
+   "read": true,
+   "sha256": "5b4828f136babb15c4858de55f6702951731fb1741b287b4669bb5a066050d1a",
+   "status": 200,
+   "type": "application/json; charset=utf-8"
+  },
+  {
+   "address": "https://storyweaver.org.in/api/v1/books-search?page=1&per_page=24",
+   "bytes": 48030,
+   "json": {
+    "data": [
+     24,
+     {
+      "allow_mobile_translation": "bool",
+      "audioStatus": "str",
+      "authors": "list",
+      "awardsDetails": "list",
+      "contest": "NoneType",
+      "coverImage": "dict",
+      "created_by_children": "bool",
+      "description": "str",
+      "editorsPick": "bool",
+      "id": "int",
+      "illustrators": "list",
+      "index": "int",
+      "isAudio": "bool",
+      "isCsfResource": "bool",
+      "isGif": "bool",
+      "language": "str",
+      "level": "str",
+      "likesCount": "int",
+      "original_authors": "list",
+      "publisher": "dict",
+      "readsCount": "int",
+      "recommended": "bool",
+      "slug": "str",
+      "storyDownloaded": "bool",
+      "title": "str"
+     }
+    ],
+    "metadata": {
+     "books_count": "int",
+     "hits": "int",
+     "illustrations_count": "int",
+     "lists_count": "int",
+     "organisation_count": "int",
+     "page": "int",
+     "perPage": "int",
+     "totalPages": "int",
+     "totalReads": "float",
+     "users_count": "int"
+    },
+    "ok": "bool"
+   },
+   "read": true,
+   "sha256": "9f822bb17d9b7b16c73d609281fbbbc1c565f9d7316c75296b7c9bacd55cbd50",
+   "status": 200,
+   "type": "application/json; charset=utf-8"
+  }
+ ],
+ "wikibooks_wikiversity_data_files": [
+  {
+   "address": "https://dumps.wikimedia.org/enwikibooks/latest/enwikibooks-latest-page.sql.gz",
+   "bytes": 9651893,
+   "read": true,
+   "status": 200,
+   "type": "application/octet-stream"
+  },
+  {
+   "address": "https://dumps.wikimedia.org/enwikibooks/latest/enwikibooks-latest-categorylinks.sql.gz",
+   "bytes": 6221783,
+   "read": true,
+   "status": 200,
+   "type": "application/octet-stream"
+  },
+  {
+   "address": "https://dumps.wikimedia.org/enwikibooks/latest/enwikibooks-latest-linktarget.sql.gz",
+   "bytes": 6135080,
+   "read": true,
+   "status": 200,
+   "type": "application/octet-stream"
+  },
+  {
+   "address": "https://dumps.wikimedia.org/enwikibooks/latest/enwikibooks-latest-langlinks.sql.gz",
+   "bytes": 478208,
+   "read": true,
+   "status": 200,
+   "type": "application/octet-stream"
+  },
+  {
+   "address": "https://dumps.wikimedia.org/dewikiversity/latest/dewikiversity-latest-page.sql.gz",
+   "bytes": 4971206,
+   "read": true,
+   "status": 200,
+   "type": "application/octet-stream"
+  },
+  {
+   "address": "https://dumps.wikimedia.org/dewikiversity/latest/dewikiversity-latest-categorylinks.sql.gz",
+   "bytes": 2752095,
+   "read": true,
+   "status": 200,
+   "type": "application/octet-stream"
+  },
+  {
+   "address": "https://dumps.wikimedia.org/dewikiversity/latest/dewikiversity-latest-linktarget.sql.gz",
+   "bytes": 4924024,
+   "read": true,
+   "status": 200,
+   "type": "application/octet-stream"
+  },
+  {
+   "address": "https://dumps.wikimedia.org/dewikiversity/latest/dewikiversity-latest-langlinks.sql.gz",
+   "bytes": 118927,
+   "read": true,
+   "status": 200,
+   "type": "application/octet-stream"
+  }
+ ]
+}
