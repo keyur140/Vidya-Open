@@ -245,6 +245,33 @@ def main():
                         f"give {ft['finder']} of {ft['n']} (exact 95% interval {pct(ft['finder_ci95'])}).")
         tail.append(f"Every miss is listed in the result file ({len(FA['finder_misses'])} on the registered build). The searches were written by an AI, not collected from learners.")
         w('\n' + ' '.join(tail) + '\n')
+    # Study 1 of the registered plan (the Atlas; D73 and its addenda), from its result file
+    if os.path.exists('runs/confirmatory/study1/result.json'):
+        AT = J('runs/confirmatory/study1/result.json'); X = AT['cross_check_data_files']; EV = AT['download']['fetch_report']
+        base = AT['primary']; low = AT['sensitivity']; full = X.get('wikimedia_from_10000_articles')
+        missing = len(EV['wiki_stat_errors'])
+        pc = lambda x: f"{100 * x:.2f}%" if 100 * x >= 0.1 else f"{100 * x:.3g}%"
+        sh = lambda v: f"{v['k']:,} of {v['n']:,} ({pc(v['p'])}; {pc(v['ci95'][0])} to {pc(v['ci95'][1])})"
+        w('## Registered study: the Free Education Atlas (Study 1; downloaded once and analysed once, 25 December 2026)\n')
+        w(f"Plan section 4. Every field, level and living language is one cell: {base['n_cells_total']:,} cells. **The registered result is too low for part of the "
+          f"languages:** {missing} of the {EV['wikimedia']['projects']} open Wikimedia editions asked for their article count were refused with \"429 Too Many Requests\" "
+          'and count as missing, as the plan says. The registered download program also reads an address that Wikimedia\'s robots.txt disallows; the author allowed this '
+          'as an exception for this one program (DECISIONS.md D73 and its addenda). Brackets: exact 95% intervals. Files: `runs/confirmatory/study1/`.\n')
+        w('| Measure | Registered result |' + (' Added check: Wikimedia part from its data files |' if full else ''))
+        w('|---|---|' + ('---|' if full else ''))
+        for k, nm in (('share_cells_structured_open', 'Cells with structured open material'), ('share_cells_any_open', 'Cells with any open material'),
+                      ('languages_with_zero_structured_open', 'Living languages with no structured open material'),
+                      ('languages_with_structured_ge_25pct', 'Living languages with structured material in at least 25% of their cells (H1)')):
+            w(f"| {nm} | {sh(base['primary'][k])} |" + (f" {sh(full['primary'][k])} |" if full else ''))
+        h2 = lambda r: f"{r['tests']['H2']['early_only']:,} against {r['tests']['H2']['tertiary_only']:,}"
+        w(f"| Languages with structured material for early years only, against bachelor's level only (H2, exploratory) | {h2(base)} |" + (f" {h2(full)} |" if full else ''))
+        w('\nThe same measure, "cells with any open material", with one rule changed (plan 4.8): '
+          + '; '.join(f"{nm} {sh(low[k]['primary']['share_cells_any_open'])}" for k, nm in (('including_non_commercial', 'non-commercial material included'),
+              ('wikimedia_from_1000_articles', 'Wikimedia editions from 1,000 articles'), ('wikimedia_from_100000_articles', 'from 100,000 articles'),
+              ('excluding_gutenberg', 'without Project Gutenberg'))) + '.\n')
+        if not full:
+            w('The added check from Wikimedia\'s data files is not available (DECISIONS.md D73 addenda).\n')
+        w('Existing material is not the same as good material, and H1 and H2 are descriptive, without a significance claim (plan 2b, 4.6, 4.7).\n')
     # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
     if os.path.exists('runs/verify3_added/summary.json'):
         S = J('runs/verify3_added/summary.json')
