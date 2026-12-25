@@ -2596,6 +2596,47 @@ If a web search of the fact check got no answer, that fact is checked once more;
 is a command for it. The same repair is applied to the 600 deliberately wrong facts, so that the safety test is not
 flattered. So far every search was answered. Two sentences in earlier notes were wrong and are corrected here.
 
+**Addendum 24 (2026-12-25, 06:10 London; written while the fact check runs; how the results are stored, the second check of changed lessons as a command, and what happens to flagged facts; no rule about results changes).**
+*Seen when this was written:* 14,491 of 35,430 facts stored: 14,434 held, 43 verified, 14 conflict.
+1. *The result file is larger than GitHub accepts.* The result of one fact takes about 3 kB, so the full result file of
+   35,430 facts will be a little over 100 MB, and GitHub refuses a file over 100 MB. `verify_gaps.py real` therefore also
+   writes `fact_verification.json.gz` (gzip, with no file name and no time inside) and checks that it unpacks to the full
+   file byte for byte. The manifest names both files with their fingerprints. The repository holds the gzip copy; the
+   summary, the pack builder and the tests read the full file when it is there and the copy otherwise
+   (`provenance.read_json_or_gz`). The working files `partial_real*.jsonl` hold the same results line by line, as each
+   process stored them, and are not committed. For a fact that is checked twice, the first result is kept in
+   `recheck_real.json` or in `changed_lessons.json` (point 2), so no result is dropped by this.
+2. *Lessons changed after the run.* Addendum 19 fixed: "a lesson changed later is checked again in full". The seven
+   picture corrections of D70 change seven lessons after the main run. They change the labels and the caption of a picture
+   and no fact, and the verifier is given nothing but the text of a fact, so the same result is expected. The rule is
+   applied all the same: `verify_gaps.py changed REFS.json` checks every fact of the named lessons once more in one
+   process, after the corrections are in the list, with the same call of the frozen verifier. The new result counts.
+   `changed_lessons.json` keeps both results and counts how many statuses and how many supporting publisher families
+   differ. The manifest of the main run is kept as `manifest_real_main_run.json`; the final manifest names the list after
+   the corrections, the list of the main run and the number of facts checked again. The planted false facts are made from
+   the texts of the facts alone, which do not change, so the planted control is not run again. Order: the main run, the
+   planted control and the second checks of addendum 21 first; then the picture corrections and the full check of
+   `gap_collect.py`; then this command.
+   Tried in a temporary folder on the three of the seven lessons whose facts had been checked by then: 6 facts, "held" the
+   first time and "held" the second time, with no supporting publisher family either time. Nothing in the run's folder was
+   touched.
+3. *Flagged facts.* The verifier gives the status "conflict" when a publisher's sentence seems to disagree with a fact.
+   Stated before the final count: a lesson with such a fact stays held, and the app refuses an expert's approval of it
+   until the disagreement is resolved (D18). I do not reword a fact because of its result (addendum 19), and I do not
+   decide after the results whether a flag is right or a false alarm of the kind D12 describes. The summary counts the
+   lessons with a flagged fact; the result file holds each flagged fact with the publisher's sentence, for a named expert
+   or a later decision of the author.
+4. *Speed.* The highest number of facts in a clock minute and in any 60 seconds now counts every check that was made,
+   also the first check of a fact that is checked twice (`run.checks_made` in the summary).
+5. *Tests.* `tests/test_topics.py` has a tenth test, for the reader of the gzip copy.
+
+### In plain words (addendum 24)
+The file with all results of the fact check is too big for GitHub, which takes no file over 100 MB. So a packed copy is
+stored; unpacked, it is exactly the same file. Seven lessons get a corrected picture label after the check. The plan says
+that a changed lesson is checked again, so their facts are checked once more, although no fact changed. If a source seems
+to disagree with a fact, the lesson stays hidden and cannot be approved in the app; I do not rewrite facts to make them
+pass.
+
 ## Decision D70 (2026-12-25, 05:45 London): how the lessons for open-curriculum topics are carried in the app (written while their fact check runs)
 **What had been seen when this was written.** The fact check of D69 (addendum 19) was running: 13,172 of 35,430 facts
 stored (13,115 held, 43 verified, 14 conflict). The software below was tried on a trial build that used a copy of these
@@ -2659,3 +2700,14 @@ when someone opens it. Learners see a lesson only after three publishers confirm
 it; that rule is not changed. Teachers who switch on reviewer mode can read every waiting lesson and approve it by name,
 and the app tells them plainly that an AI wrote these lessons and that about 1 in 8 still has a small fault. On the way I
 found and repaired a fault in the review list that has been in the app since 18 December.
+
+**Addendum 1 to D70 (2026-12-25, 06:10 London): six browser tests run on GitHub at every push.** D70 found that two browser
+tests had failed for a week without anyone seeing it, because browser tests were run only by hand. Since commit 1fb00ad
+the workflow `tests.yml` has a job `browser-tests`: the Chrome that the GitHub runner has installed, without a window,
+Playwright 1.66.0, and the tests `app_e2e`, `nav_e2e`, `courses_e2e`, `review_e2e`, `d61_e2e` and `topics_e2e`. Its first
+run passed in 1 minute 39 seconds. The longer browser tests (answers, screen sizes, accessibility, languages, storage,
+update) are still run by hand before a release, and their result files are committed.
+
+### In plain words (D70, addendum 1)
+The main click-through tests of the app now run by themselves on GitHub each time the code changes, so a broken screen is
+seen at once and not a week later.

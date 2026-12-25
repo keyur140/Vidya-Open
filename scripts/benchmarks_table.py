@@ -358,6 +358,9 @@ def main():
                 n_bad = sum(v for v in dq[which].values() if isinstance(v, int))
                 again = dc.get(which) or {}
                 w(f"| Live searches that got no answer, {label} | {n_bad}" + (f"; facts checked a second time {again.get('n', 0)}, status changed {again.get('status_changed', 0)}" if again else '') + ' |')
+        ch = S.get('lessons_changed_after_the_run') or {}
+        if ch:
+            w(f"| Lessons changed after the check (picture labels corrected) and their facts checked again | {ch['lessons']} lessons, {ch['facts_checked_again']} facts; fact texts changed {ch['fact_texts_changed']}, status changed {ch['status_changed']} |")
         w('')
         w('A confirmed fact has support from three publisher families. "Held" does not mean wrong: the saved sources did not state '
           'the fact in words the verifier could match. A lesson with a held fact stays hidden from learners until a named expert '

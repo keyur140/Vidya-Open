@@ -5,14 +5,17 @@
 # Conducted independently; not an official Brunel University London project.
 # Licence: AGPL-3.0-only (code) · Ethical Charter: ETHICAL_CHARTER.md — made for learning, never against learners.
 """Usage: python3 scripts/added_content/summarise_gap_verification.py
-Reads runs/verify3_gaps/fact_verification.json (every fact of the gap lessons) and, when present,
-planted_verification.json (the seeded sample of planted false facts), dropped_requests.json and
-dropped_requests_planted.json (facts whose live search left no stored answer, from gap_factcheck_dropped.py) and
-recheck_real.json and recheck_planted.json (their second check, from verify_gaps.py recheck). Writes
+Reads runs/verify3_gaps/fact_verification.json (every fact of the gap lessons; or its gzip copy, which is what the
+repository holds) and, when present, planted_verification.json (the seeded sample of planted false facts),
+dropped_requests.json and dropped_requests_planted.json (facts whose live search left no stored answer, from
+gap_factcheck_dropped.py), recheck_real.json and recheck_planted.json (their second check, from verify_gaps.py recheck)
+and changed_lessons.json (lessons changed after the run and checked again in full, from verify_gaps.py changed). Writes
 runs/verify3_gaps/summary.json: facts verified, held and contradicted; what each publisher answered; lessons whose every
 fact is verified (the only ones shown to learners) per level and per broad field, with their references; planted false
 facts admitted, with a one-sided 95% upper bound; and how fast the run went (the highest number of facts in one clock
 minute, which D69 addendum 21 asks to be reported, and in any 60 seconds, which the governor of addendum 22 watches).
+The speed counts every check that was made: the result that counts for each fact and, for a fact checked twice, also its
+first check (kept in the recheck and changed-lessons files).
 
 Nothing here decides a fact: the statuses are the frozen verifier's. A lesson counts as verified only when every one of
 its facts has the status "verified" for the text the lesson holds now.
@@ -29,6 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
+from vidya.provenance import read_json_or_gz  # noqa: E402
 from vidya.study import stats as st  # noqa: E402
 
 D = ROOT / "runs" / "verify3_gaps"
@@ -39,7 +43,8 @@ def upper95(k: int, n: int) -> float:
     return 1.0 if n == 0 or k >= n else round(float(beta.ppf(0.95, k + 1, n - k)), 4)
 
 
-def summarise(real: list, planted: list | None = None) -> dict:
+def summarise(real: list, planted: list | None = None, earlier_checks: list | None = None) -> dict:
+    """earlier_checks: the first results of facts that were checked twice; they count for the speed of the run only."""
     status = Counter(r["status"] for r in real)
     nv = status.get("verified", 0)
     # what each publisher answered (a publisher that reports an error cannot vote for that fact)
@@ -66,11 +71,12 @@ def summarise(real: list, planted: list | None = None) -> dict:
     for l in lessons:
         lv[l["level"]][0] += l["verified"]; lv[l["level"]][1] += 1
         bf[l["field"][:2]][0] += l["verified"]; bf[l["field"][:2]][1] += 1
-    minutes = Counter(r["checked_utc"][:16] for r in real)
+    stamps = [r["checked_utc"] for r in real] + [r["checked_utc"] for r in (earlier_checks or []) if r.get("checked_utc")]
+    minutes = Counter(t[:16] for t in stamps)
     top = max(minutes.items(), key=lambda x: (x[1], x[0])) if minutes else ("", 0)
     import calendar
     import time
-    secs = sorted(calendar.timegm(time.strptime(r["checked_utc"], "%Y-%m-%dT%H:%M:%SZ")) for r in real)
+    secs = sorted(calendar.timegm(time.strptime(t, "%Y-%m-%dT%H:%M:%SZ")) for t in stamps)
     any60, j = 0, 0                         # most facts stamped within any 60 seconds (window [t, t + 60))
     for i, t in enumerate(secs):
         while secs[j] <= t - 60:
@@ -92,8 +98,9 @@ def summarise(real: list, planted: list | None = None) -> dict:
                        "by_level": {k: {"verified": v[0], "n": v[1]} for k, v in sorted(lv.items())},
                        "by_broad_field": {k: {"verified": v[0], "n": v[1]} for k, v in sorted(bf.items())},
                        "verified_refs": sorted(l["ref"] for l in lessons if l["verified"])},
-           "run": {"first_checked_utc": min((r["checked_utc"] for r in real), default=""),
-                   "last_checked_utc": max((r["checked_utc"] for r in real), default=""),
+           "run": {"first_checked_utc": min(stamps, default=""),
+                   "last_checked_utc": max(stamps, default=""),
+                   "checks_made": len(stamps),
                    "highest_facts_in_one_clock_minute": {"minute_utc": top[0], "facts": top[1]},
                    "highest_facts_in_any_60_seconds": any60}}
     if planted is not None:
@@ -109,9 +116,21 @@ def summarise(real: list, planted: list | None = None) -> dict:
 
 
 def main() -> dict:
-    real = json.loads((D / "fact_verification.json").read_text(encoding="utf-8"))
+    real = read_json_or_gz(D / "fact_verification.json")
     p = D / "planted_verification.json"
-    out = summarise(real, json.loads(p.read_text(encoding="utf-8")) if p.exists() else None)
+    earlier = []                            # first results of facts of the lessons that were checked twice
+    rc, ch = D / "recheck_real.json", D / "changed_lessons.json"
+    if rc.exists():
+        earlier += [x["first"] for x in json.loads(rc.read_text(encoding="utf-8"))["rows"] if x.get("first")]
+    runs = json.loads(ch.read_text(encoding="utf-8"))["runs"] if ch.exists() else []
+    earlier += [x["first"] for r in runs for x in r["rows"] if x.get("first")]
+    out = summarise(real, json.loads(p.read_text(encoding="utf-8")) if p.exists() else None, earlier)
+    if runs:                                # D69 addendum 19: a lesson changed after the run is checked again in full
+        out["lessons_changed_after_the_run"] = {
+            "lessons": sum(len(r["lessons"]) for r in runs), "facts_checked_again": sum(r["facts_checked_again"] for r in runs),
+            "fact_texts_changed": sum(r["fact_texts_changed"] for r in runs), "status_changed": sum(r["status_changed"] for r in runs),
+            "publisher_families_changed": sum(r["publisher_families_changed"] for r in runs),
+            "refs": sorted({ref for r in runs for ref in r["lessons"]})}
     for which in ("real", "planted"):       # D69 addendum 21: facts whose live search left no stored answer, and their second check
         dr = D / ("dropped_requests.json" if which == "real" else "dropped_requests_planted.json")
         if dr.exists():
@@ -133,4 +152,5 @@ if __name__ == "__main__":
     print(json.dumps({"facts": o["facts"], "lessons": {k: v for k, v in o["lessons"].items() if k != "verified_refs"},
                       "planted": {k: v for k, v in o.get("planted", {}).items() if k != "admitted_facts"},
                       "run": o["run"], "dropped_requests": o.get("dropped_requests"),
-                      "dropped_requests_checked_again": o.get("dropped_requests_checked_again")}, indent=1))
+                      "dropped_requests_checked_again": o.get("dropped_requests_checked_again"),
+                      "lessons_changed_after_the_run": o.get("lessons_changed_after_the_run")}, indent=1))

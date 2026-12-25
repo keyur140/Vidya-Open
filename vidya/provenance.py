@@ -40,6 +40,16 @@ def canonical_json(obj) -> bytes:
     return json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
 
 
+def read_json_or_gz(path: Path):
+    """The JSON file at path or, when only its gzip copy (path + ".gz") is there, that copy unpacked. A result file over
+    the 100 MB that GitHub accepts for one file is held in the repository as its gzip copy."""
+    path = Path(path)
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    import gzip
+    return json.loads(gzip.decompress(path.with_name(path.name + ".gz").read_bytes()).decode("utf-8"))
+
+
 def write_json(path: Path, obj, pretty: bool = True) -> str:
     path.parent.mkdir(parents=True, exist_ok=True)
     if pretty:

@@ -31,7 +31,7 @@ from pathlib import Path
 
 from .. import AUTHOR, MASTER_SEED
 from ..apply_verification import _review_for, lesson_fingerprint, load_approvals
-from ..provenance import ROOT, canonical_json, sha256_bytes, write_json
+from ..provenance import ROOT, canonical_json, read_json_or_gz, sha256_bytes, write_json
 from . import added
 
 TOPICS_VERSION = "0.2.0"
@@ -62,9 +62,10 @@ def order_key(r: dict) -> tuple:
 
 
 def load_verification(path: Path = VERIFY_FILE) -> dict:
-    if not path.exists():
+    """The result of every fact, from the full file or from its gzip copy (the copy the repository holds)."""
+    if not path.exists() and not path.with_name(path.name + ".gz").exists():
         return {}
-    return {r["fact_id"]: r for r in json.loads(path.read_text(encoding="utf-8")) if not r["planted_false"]}
+    return {r["fact_id"]: r for r in read_json_or_gz(path) if not r["planted_false"]}
 
 
 def attach_verification(rows: list[dict], skills: list[dict], res: dict, count: dict | None = None) -> None:

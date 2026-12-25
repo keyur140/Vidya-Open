@@ -29,7 +29,7 @@ def test_topic_lessons_are_never_shown_without_the_fact_check():
     """A lesson is "verified" only when every one of its facts was verified by 3 publisher families with the text it has
     now; everything else is "held", which the app hides from learners."""
     from vidya.subjects import topics
-    res = {r["fact_id"]: r for r in json.loads(RESULTS.read_text(encoding="utf-8")) if not r["planted_false"]} if RESULTS.exists() else {}
+    res = topics.load_verification(RESULTS)                 # the full file, or the gzip copy that the repository holds
     n = shown = 0
     for p in _packs():
         assert p["requires_verification"] is True and p["added_after_freeze"]["rule"].startswith("registered plan section 6d-5")
@@ -143,6 +143,20 @@ def test_a_topic_lesson_is_verified_only_when_every_current_fact_is_verified():
     assert [s["verification"]["n_verified"] for s in skills] == [2, 1, 1, 1]
     assert count == {"checked_as_it_is_now": 7, "checked_with_another_text": 1}
     assert any(f["status"] == "conflict" for f in skills[3]["verification"]["facts"])   # the app refuses an approval of such a lesson
+
+
+def test_the_fact_check_results_are_read_from_the_gzip_copy_when_the_full_file_is_not_there(tmp_path):
+    """The full result file is over GitHub's limit for one file, so the repository holds a gzip copy of it."""
+    import gzip
+    from vidya.subjects import topics
+    rows = [{"fact_id": "w:r:1#f1", "raw": "a fact", "status": "held", "planted_false": False},
+            {"fact_id": "w:r:1#f1-FALSE", "raw": "a wrong fact", "status": "held", "planted_false": True}]
+    f = tmp_path / "fact_verification.json"
+    assert topics.load_verification(f) == {}
+    (tmp_path / "fact_verification.json.gz").write_bytes(gzip.compress(json.dumps(rows).encode("utf-8"), mtime=0))
+    assert list(topics.load_verification(f)) == ["w:r:1#f1"]
+    f.write_text(json.dumps(rows[:1] + [{**rows[0], "fact_id": "w:r:2#f1"}]), encoding="utf-8")
+    assert list(topics.load_verification(f)) == ["w:r:1#f1", "w:r:2#f1"]          # the full file wins when both are there
 
 
 def test_a_shipped_approval_of_a_named_expert_shows_a_topic_lesson_and_only_that_text(tmp_path, monkeypatch):
