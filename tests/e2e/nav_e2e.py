@@ -41,6 +41,7 @@ def main(chrome="/usr/bin/google-chrome"):
             pg.evaluate(f"() => {{ const S = window.VidyaStore, pr = S.prefs(); pr.lang = {json.dumps(lang)}; S.savePrefs(pr); }}")
             pg.reload(); pg.wait_for_selector("#add")
             pg.click("#add"); pg.fill("#nm", "Nav"); pg.select_option("#age", index=4); pg.click("#save"); pg.wait_for_selector("#switch")
+            pg.wait_for_function("() => window.__vidya && window.__vidya.packsDone === true", timeout=120000)   # also the packs of this language
             pg.wait_for_timeout(500)
             return pg
 
@@ -102,6 +103,8 @@ def main(chrome="/usr/bin/google-chrome"):
             swipe(pg, 120); pg.wait_for_timeout(150)
             r["rtl_swipe_right_goes_to_next"] = pg.inner_text(".pg-count") != a1 and int(pg.inner_text(".pg-count").split("/")[0]) == int(a1.split("/")[0]) + 1
             pg.screenshot(path=str(SHOTS / "41_lesson_pager_rtl.png"))
+        else:
+            r["rtl_swipe_right_goes_to_next"] = False                 # an Arabic session without a right-to-left pack is a fault, not a reason to skip
         b.close()
     srv.shutdown()
     r["no_page_errors"] = not errors

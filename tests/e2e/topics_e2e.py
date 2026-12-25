@@ -69,10 +69,11 @@ def main(chrome="/usr/bin/google-chrome"):
         return pg
 
     def tile_numbers(pg, broad):
-        """(lessons shown, lessons waiting) as the app would count them for this area: loaded packs + topic packs from the index."""
+        """(lessons shown, lessons waiting) as the app would count them for this area: loaded packs + from the index the
+        topic packs and the added packs that a learner's device leaves out at start (D71)."""
         return pg.evaluate("""(b) => { const S = window.__vidya, vis = S._test.vis;
             const ps = Object.values(S.packs).filter((p) => p.language === 'eng' && p.isced_fields.some((f) => f.startsWith(b)));
-            const tp = S.packIndex.filter((x) => x.topics && x.fields.some((f) => f.startsWith(b)) && !S.packs[x.id]);
+            const tp = S.packIndex.filter((x) => (x.topics || x.added) && x.language === 'eng' && x.fields.some((f) => f.startsWith(b)) && !S.packs[x.id]);
             const shown = ps.reduce((a, p) => a + vis(p).length, 0) + tp.reduce((a, x) => a + x.lessons_shown, 0);
             const wait = ps.reduce((a, p) => a + (p.skills.length - vis(p).length), 0) + tp.reduce((a, x) => a + x.lessons - x.lessons_shown, 0);
             return [shown, wait]; }""", broad)
@@ -95,6 +96,8 @@ def main(chrome="/usr/bin/google-chrome"):
         listed = sorted(pg.eval_on_selector_all("[data-lz^='topics-']", "els => els.map(e => e.dataset.lz)"))
         r["learner__chooser_lists_only_packs_with_a_fact_checked_lesson"] = listed == offered
         waiting_here = sum(x["lessons"] - x["lessons_shown"] for x in mine)
+        waiting_here += sum(x["lessons"] for x in index if x.get("added") and not x.get("lessons_shown") and x["language"] == "eng"
+                            and any(f.startswith(broad) for f in x["fields"]))   # D71: the added packs a learner's device leaves out are counted on the same line
         note = pg.inner_text("#topicwait") if pg.locator("#topicwait").count() else ""
         r["learner__chooser_says_how_many_wait"] = (str(waiting_here) in note) if waiting_here else not note
         if with_ok:

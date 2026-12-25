@@ -220,12 +220,13 @@
 
   // ------------------------------------------------------------------ data
   async function getJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return r.json(); }
+  const tickLoad = () => { S.loading.done++; const b = $("#loadbar"); if (b) b.style.inlineSize = Math.min(100, Math.round((100 * S.loading.done) / Math.max(1, S.loading.total))) + "%"; };
   async function loadPacks() {
     let builtIn = ["maths-en"];
     try { builtIn = await getJSON("data/packs.json"); } catch (e) { /* fall back to maths only */ }
     const ids = [...builtIn, ...(S.prefs.importedPacks || [])];
     S.loading = { done: 0, total: ids.length };
-    const tick = () => { S.loading.done++; const b = $("#loadbar"); if (b) b.style.inlineSize = Math.round((100 * S.loading.done) / Math.max(1, S.loading.total)) + "%"; };
+    const tick = tickLoad;
     const loadOne = async (id) => {                                  // all packs are fetched at the same time, not one after another
       try {
         let p;
@@ -243,11 +244,69 @@
     await Promise.all([loadOne(ids[0]).then(put), idx.then((i) => { S.packIndex = i; })]);
     await fingerprintLessons();
     S.packsFirstDone();                                               // the home screen may open now
-    await Promise.all(ids.slice(1).map((id) => loadOne(id).then(put)));
+    // D71: an added pack in which every lesson still waits for the fact check is of use only to a reviewer. A learner's
+    // device does not fetch it at start (these packs were 63% of what a first visit downloaded). It is fetched when reviewer
+    // mode is on, when the review list is opened, or when this device holds an approval of one of its lessons.
+    const approvedHere = new Set(Object.values((Store.data && Store.data.reviews) || {}).map((r) => r && r.pack));
+    S.waitingPacks = S.prefs.reviewer ? [] : ids.slice(1).filter((id) => waitsOnly(id) && !approvedHere.has(id));
+    for (let i = 0; i < S.waitingPacks.length; i++) tick();
+    await Promise.all(ids.slice(1).filter((id) => !S.waitingPacks.includes(id)).map((id) => loadOne(id).then(put)));
+    S.packOrder = ids; orderPacks();
     await fingerprintLessons();
     await loadLanguagePacks(S.prefs.lang);
     await loadApprovedTopicPacks();
+    // D71: a device that used reviewer mode keeps its copies of these packs. Copies that no reviewer fetched (the app saved
+    // them on every device from 18 to 25 Dec 2026) are removed once, so that they are not carried from update to update.
+    // Done last, so that no lesson waits for it; a fetch for a reviewer starts only after this function has ended.
+    if (S.prefs.reviewer && !S.prefs.reviewerPacks && ids.slice(1).some(waitsOnly)) { notePref("reviewerPacks"); }
+    if (S.waitingPacks.length && !S.prefs.reviewerPacks && !S.prefs.waitingDropped) await dropUnusedCopies(S.waitingPacks);
   }
+  // D71: the packs left out at start. Fetched together, checked like every pack, then kept on the device by the service worker.
+  const waitsOnly = (id) => (S.packIndex || []).some((x) => x.id === id && x.added && !x.lessons_shown);
+  const waitingLeft = (code) => (S.prefs.lang !== "eng" ? [] : (S.packIndex || []).filter((x) => x.added && x.language === "eng" && !S.packs[x.id] && (S.waitingPacks || []).includes(x.id) && x.fields.some((f) => f.startsWith(code || ""))));
+  // The packs arrive in any order. They are kept in the order of the list, so that subject tiles do not change places from one start to the next.
+  const orderPacks = () => { const ids = S.packOrder || [], all = Object.entries(S.packs), first = ids.filter((id) => S.packs[id]).map((id) => [id, S.packs[id]]);
+    for (const [k] of all) delete S.packs[k];
+    for (const [k, v] of [...first, ...all.filter(([k]) => !ids.includes(k))]) S.packs[k] = v; };
+  // These two notes are written by the app itself, not by a choice on the settings page. Only the one key is written into the
+  // stored settings as they are now, so that a setting changed elsewhere in the same moment (another tab) is not overwritten.
+  const notePref = (k) => { S.prefs[k] = true; const now = Store.prefs(); now[k] = true; Store.savePrefs(now); };
+  const dropUnusedCopies = async (ids) => {
+    try {
+      if (!window.caches) return;
+      for (const k of await caches.keys()) {
+        if (!k.startsWith("vidya-v-") || k.startsWith("vidya-v-next-")) continue;
+        const c = await caches.open(k);
+        for (const id of ids) await c.delete(`packs/${id}.json`, { ignoreSearch: true });
+      }
+      notePref("waitingDropped");
+    } catch (e) { /* the copies stay; nothing depends on their removal */ }
+  };
+  function loadWaitingPacks(only) {
+    const run = async () => {
+      if (S.packsReady) await S.packsReady;                           // never beside the packs of the start
+      const ids = (S.waitingPacks || []).filter((id) => !S.packs[id] && (!only || only.includes(id)));
+      if (!ids.length) return 0;
+      S.waitingBusy = true; S.loading = { done: 0, total: ids.length };
+      try {
+        const got = await Promise.all(ids.map(async (id) => {
+          try {
+            const p = await getJSON(`packs/${id}.json`); p._integrity = await verifyPack(p);
+            if (p._integrity === "tampered" || p._integrity === "invalid") return null;
+            S.packs[id] = p; return p;
+          } catch (e) { console.warn("waiting pack not on this device yet", id); return null; } finally { tickLoad(); }
+        }));
+        const n = got.filter(Boolean).length;
+        if (n) { orderPacks(); S.finder = null; await fingerprintLessons(); }
+        if (n && !S.prefs.reviewerPacks) { notePref("reviewerPacks"); }   // this device's copies are a reviewer's: never removed
+        return n;
+      } finally { S.waitingBusy = false; }
+    };
+    return (S.waitingLoad = (S.waitingLoad || Promise.resolve()).then(run, run));   // one fetch at a time: a second caller waits for the first
+  }
+  // A reviewer is told when these packs could not be fetched (offline and never saved); the text is one the app already has in every language.
+  const waitingMissing = () => (S.waitingPacks || []).some((id) => !S.packs[id]);
+  const tellWaitingMissing = () => { if (waitingMissing() && !S.waitingTold) { S.waitingTold = true; toast("The lesson list could not be loaded. Connect to the internet once and it stays on this device."); } };   // once, until reviewer mode is switched on again
   // Packs in other languages are fetched when that language is chosen, then kept on the device for offline use.
   async function loadLanguagePacks(lang) {
     if (!lang || lang === "eng") return 0;
@@ -294,10 +353,14 @@
   }
   async function needPacks(all) {
     startPacks();
-    if (S.packsDone) return;
+    const wait = () => { const L = S.loading || { done: 0, total: 1 };
+      show(`<div class="card loading" role="status"><p><b>Getting your lessons ready…</b></p><div class="bar"><i id="loadbar" style="inline-size:${Math.min(100, Math.round((100 * L.done) / Math.max(1, L.total)))}%"></i></div><p class="muted">This happens once. After that Vidya Open works with no internet.</p></div>`, "Vidya Open"); };
+    if (S.packsDone) {
+      if (S.prefs.reviewer && S.waitingBusy) { wait(); await S.waitingLoad; }   // D71: reviewer mode was switched on a moment ago and its packs are still arriving
+      return;
+    }
     if (!all && S.packsFirst) { await S.packsFirst; return; }         // the home screen needs the first pack and the index, not all 19
-    const L = S.loading || { done: 0, total: 1 };
-    show(`<div class="card loading" role="status"><p><b>Getting your lessons ready…</b></p><div class="bar"><i id="loadbar" style="inline-size:${Math.round((100 * L.done) / Math.max(1, L.total))}%"></i></div><p class="muted">This happens once. After that Vidya Open works with no internet.</p></div>`, "Vidya Open");
+    wait();
     await S.packsReady;
   }
   function progressFor(packId) {
@@ -519,7 +582,8 @@
         const shown = ps.reduce((a, p) => a + vis(p).length, 0), waiting = ps.reduce((a, p) => a + pendingCount(p), 0);
         const lz = lang === "eng" ? lazyIn(code).filter((x) => !S.packs[x.id]) : [], lzn = lz.reduce((a, x) => a + x.lessons, 0);
         const tp = lang === "eng" ? topicsIn(code).filter((x) => !S.packs[x.id]) : [];   // topic packs not opened yet: counted from the index (D69)
-        const tShown = tp.reduce((a, x) => a + (S.prefs.reviewer ? x.lessons : x.lessons_shown), 0), tWait = tp.reduce((a, x) => a + x.lessons - x.lessons_shown, 0);
+        const tShown = tp.reduce((a, x) => a + (S.prefs.reviewer ? x.lessons : x.lessons_shown), 0);
+        const tWait = [...tp, ...waitingLeft(code)].reduce((a, x) => a + x.lessons - x.lessons_shown, 0);   // D71: also the added packs left out at start
         const names = [...new Set(ps.map((p) => esc(p.title.split(":")[0])))].join(", ");
         return `<button class="tile ${ps.length || lz.length || tShown ? "" : "locked"}" data-broad="${code}"><b>${esc(name)}</b><div class="muted">${ps.length ? `<span>${names}</span> <span>· ${shown + tShown} lessons</span>` : tShown ? `<span>${tShown} lessons</span>` : lz.length ? "" : "Topics mapped · packs coming"}${(waiting + tWait) && !S.prefs.reviewer ? ` <span>· ⏳ ${waiting + tWait} awaiting check</span>` : ""}${lz.length ? `${ps.length || tShown || tWait ? " · " : ""}🇬🇧 ${lzn} England-curriculum lessons` : ""}</div></button>`;
       }).join("")}</div>
@@ -540,7 +604,8 @@
       const ps = inLang.filter((p) => p.isced_fields.some((f) => f.startsWith(b.dataset.broad)));
       const lz = S.prefs.lang === "eng" ? lazyIn(b.dataset.broad).filter((x) => !S.packs[x.id]) : [];
       const tp = S.prefs.lang === "eng" ? topicsOffered(b.dataset.broad).filter((x) => !S.packs[x.id]) : [];
-      if (ps.length === 1 && !lz.length && !tp.length) viewSubject(ps[0].id); else if (ps.length || lz.length || tp.length) viewPackChooser(ps, b.dataset.broad); else viewFieldInfo(b.dataset.broad);
+      const wl = S.prefs.reviewer ? [] : waitingLeft(b.dataset.broad);   // D71: the chooser says how many lessons of the area wait in a pack that was left out
+      if (ps.length === 1 && !lz.length && !tp.length && !wl.length) viewSubject(ps[0].id); else if (ps.length || lz.length || tp.length) viewPackChooser(ps, b.dataset.broad); else viewFieldInfo(b.dataset.broad);
     }));
     $("#flash").onclick = viewFlashcards; $("#mixed").onclick = () => mixedPractice(); $("#certs").onclick = viewCertificates;
     $("#imp").onchange = importPack;
@@ -625,7 +690,7 @@
   function viewPackChooser(ps, code) {
     const lz = lazyIn(code), left = lz.filter((x) => !S.packs[x.id]);
     const eng = S.prefs.lang === "eng", tp = eng ? topicsOffered(code) : [];                  // topic packs (D69) have a section of their own
-    const tWait = (eng ? topicsIn(code) : []).reduce((a, x) => a + (S.packs[x.id] ? pendingCount(S.packs[x.id]) : x.lessons - x.lessons_shown), 0);
+    const tWait = (eng ? [...topicsIn(code), ...waitingLeft(code)] : []).reduce((a, x) => a + (S.packs[x.id] ? pendingCount(S.packs[x.id]) : x.lessons - x.lessons_shown), 0);
     const tFields = [...new Set(tp.map((x) => x.fields[0]))].sort().map((f) => tp.filter((x) => x.fields[0] === f).sort((a, b) => a.level - b.level));
     const tLabel = (x) => { const p = S.packs[x.id], n = p ? vis(p).length : S.prefs.reviewer ? x.lessons : x.lessons_shown, w = p ? pendingCount(p) : x.lessons - x.lessons_shown;
       return `${esc(LEVELS[x.level].split(" (")[0])} · ${!p && !n ? "saved on this device" : n === 1 ? "1 lesson" : `${n} lessons`}${S.prefs.reviewer && w ? ` (${w} waiting)` : ""}`; };
@@ -1776,7 +1841,8 @@
       <button id="llm" ${S.llm ? "disabled" : ""}>${S.llm ? "AI tutor is on" : "Turn on AI tutor"}</button><div id="llms" class="muted"></div></div>
       <div class="card"><h3>👩‍🏫 Reviewer mode</h3><label class="row"><input type="checkbox" data-k="reviewer" ${pr.reviewer ? "checked" : ""} style="width:auto"> Show lessons that are still waiting for the 3-source check (for teachers and reviewers)</label></div>
       <div class="card"><h3>Data</h3><button id="wipe" class="ghost" style="border-color:var(--bad);color:var(--bad)">Delete all learners and progress</button></div>`, "Settings", "settings");
-    main.querySelectorAll("[data-k]").forEach((c) => (c.onchange = () => { pr[c.dataset.k] = c.checked; Store.savePrefs(pr); applyPrefs(); }));
+    main.querySelectorAll("[data-k]").forEach((c) => (c.onchange = () => { pr[c.dataset.k] = c.checked; Store.savePrefs(pr); applyPrefs();
+      if (c.dataset.k === "reviewer" && c.checked) { S.waitingTold = false; loadWaitingPacks().then(tellWaitingMissing); } }));   // D71
     if ($("#numstyle")) { $("#numstyle").value = (pr.numStyles || {})[pr.lang] || S.numChoices[0].id; $("#numstyle").onchange = async (e) => { pr.numStyles = { ...(pr.numStyles || {}), [pr.lang]: e.target.value }; Store.savePrefs(pr); await applyLanguage(); viewSettings(); }; }
     if ($("#reviewgo")) $("#reviewgo").onclick = () => viewReviewList();
     if ($("#goal")) { $("#goal").value = String(S.profile ? goalSize() : 5); $("#goal").onchange = async (e) => { if (S.profile) { S.profile.goal = +e.target.value; await Store.save(); } }; }
@@ -1813,7 +1879,7 @@
     await needPacks(true); await fingerprintLessons();
     const mine = Object.values(S.packs).filter((p) => p.language === S.prefs.lang && !/^oak-/.test(p.id));
     const ready = mine.reduce((a, p) => a + vis(p).filter((x) => S.prefs.reviewer ? verified(p, x) : true).filter((x) => !(S.prefs.lang !== "eng" && enFallback(x))).length, 0);
-    const waiting = mine.reduce((a, p) => a + pendingCount(p), 0);
+    const waiting = mine.reduce((a, p) => a + pendingCount(p), 0) + waitingLeft("").reduce((a, x) => a + x.lessons - x.lessons_shown, 0);
     const live = `<p id="livecount">✅ <bdi>${ready}</bdi> <span>lessons are ready to learn on this device</span> · ⏳ <bdi>${waiting}</bdi> <span>are waiting for the fact check</span></p>`;
     let inside = "";
     try {
@@ -1885,7 +1951,7 @@
   // Approving never overrides a contradiction found by the fact check.
   const conflicted = (s) => !!(s.verification && (s.verification.facts || []).some((f) => f.status === "conflict"));
   async function viewReviewList() {
-    await needPacks(true); await fingerprintLessons();                // the reviewer's list covers every subject
+    await needPacks(true); await loadWaitingPacks(); tellWaitingMissing(); await fingerprintLessons();   // the reviewer's list covers every subject (D71: also the packs left out at start)
     const rows = [];
     const reviewable = (p) => p.requires_verification && (p.id.endsWith("-en") || /^topics-/.test(p.id));   // a topic pack (D69) is listed once it was opened on this device
     Object.values(S.packs).filter(reviewable).forEach((p) => p.skills.forEach((s) => {
@@ -1929,6 +1995,7 @@
     if (!Array.isArray(list)) return { added: 0, lapsed: 0, bad: 1, msg: "That file is not a Vidya Open approvals file." };
     await needPacks(true);
     await Promise.all([...new Set(list.map((a) => a && a.pack))].map(fetchTopicPack));     // approvals of topic lessons (D69): their packs are fetched first
+    await loadWaitingPacks([...new Set(list.map((a) => a && a.pack))]);                    // D71: and the added packs left out at start
     await fingerprintLessons();
     let added = 0, lapsed = 0, bad = 0;
     Store.data.reviews = Store.data.reviews || {};
@@ -2026,7 +2093,7 @@
   });
   $("#btn-back").onclick = () => history.back();
   document.addEventListener("keydown", (e) => { if (S.lessonKeys) S.lessonKeys(e); });
-  S._test = { viewPractice, viewLesson, viewSubject, viewSearch, runTest, vis, nav: NAV, lessonFingerprint, importReviews, tierOf, viewAbout, viewReviewList, finderFor };                          // entry points for automated tests only
+  S._test = { viewPractice, viewLesson, viewSubject, viewSearch, runTest, vis, nav: NAV, lessonFingerprint, importReviews, tierOf, viewAbout, viewReviewList, finderFor, loadWaitingPacks };                          // entry points for automated tests only
   window.__vidya = S; // for automated tests
   S.openLesson = (pid, sid) => viewLesson(pid, sid); S._nextStep = nextStep; S._vis = vis; S._whyOf = whyOf; S._fitNav = fitNav; S._fitPics = fitPics; S._warmUp = warmUp;   // D59 test hook; draws through show(), so the disguise guard still applies
 })();

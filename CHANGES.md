@@ -394,3 +394,29 @@ On the work branch. The lesson packs themselves follow when the three-source che
 The app can now carry the 17,715 new lessons in small sets that are fetched only when opened, and it still hides a lesson until its
 facts are confirmed or a named expert approves it. A fault in the teachers' review list was found and repaired, and the main
 click-through tests now run by themselves on GitHub.
+
+## 25 Dec 2026: packs in which every lesson waits are fetched only for reviewers (D71)
+- **Fault repaired:** since 18 Dec 2026 the app downloaded at every first visit, and saved on every device, the 11 packs of the 613
+  added lessons, although no learner can open one of them (all 613 wait for the fact check). Files saved at install: release 0.1.0
+  54 files, 560,104 bytes compressed; live app on `main` 65 files, 1,500,849 bytes compressed, of which the 11 packs are 940,204;
+  this commit 54 files, 564,920 bytes compressed. The live app gets this with the merge.
+- A device with reviewer mode off no longer fetches such a pack. Home tiles, the page of a subject area and the About page count
+  its waiting lessons from the index, so the numbers on these pages are the same as before. The tile "More levels, 0 lessons" is no
+  longer shown to learners; one line says how many more lessons of the area wait.
+- The packs are fetched when reviewer mode is on at start or is switched on, when the review list is opened, when approvals that
+  name them are imported, and when the device holds an approval of one of their lessons. A screen opened while they arrive shows
+  the progress bar. Without a connection the reviewer is told, with a text the app already has in every language.
+- When a later fact check or a shipped approval lets a learner open a lesson of such a pack, the next build loads the pack at
+  start again; nothing is changed by hand.
+- A device that already holds the 11 packs fetches them once more at its first update (the old update code brings along what the
+  device had). The new version then removes these copies once from a device that never used reviewer mode. A reviewer's copies are
+  never removed.
+- Found on the way: the subject tiles of an area followed the order in which the downloads arrived and could change places from
+  one start to the next. They now keep the order of the list.
+- Tests: new browser test `tests/e2e/waiting_packs_e2e.py` (31 checks), now the seventh test of the GitHub job `browser-tests`;
+  3 new unit tests in `tests/test_added.py`; the navigation test no longer skips its right-to-left check when the packs of the
+  language arrive late; `ISSUES.md` row 58.
+
+### In plain words
+For a week every phone downloaded eleven files of lessons that learners cannot open yet. Now only a device with reviewer mode on
+fetches them, and the app is again as small to install as at release. Learners see the same numbers as before.

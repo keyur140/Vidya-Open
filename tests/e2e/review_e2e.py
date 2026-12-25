@@ -50,7 +50,9 @@ def main(chrome="/usr/bin/google-chrome"):
         pg.on("pageerror", lambda e: errors.append(str(e)))
         pg.goto(url); pg.wait_for_selector("#add")
         pg.click("#add"); pg.fill("#nm", "Child"); pg.select_option("#age", "6–10"); pg.click("#save"); pg.wait_for_selector("#switch"); pg.wait_for_timeout(500)
-        js = pg.evaluate("""async () => { const out = {}; for (const p of Object.values(window.__vidya.packs)) if (p.requires_verification && p.id.endsWith('-en'))
+        r["a_learner_device_leaves_out_the_packs_that_only_wait"] = pg.evaluate("() => Object.keys(window.__vidya.packs).filter((k) => /^plus/.test(k)).length") == 0 \
+            and pg.evaluate("() => (window.__vidya.waitingPacks || []).length") == len(list((APP / "packs").glob("plus*-en.json"))) > 0     # D71
+        js = pg.evaluate("""async () => { await window.__vidya._test.loadWaitingPacks(); const out = {}; for (const p of Object.values(window.__vidya.packs)) if (p.requires_verification && p.id.endsWith('-en'))
             for (const s of p.skills) out[p.id + '|' + s.id] = await window.__vidya._test.lessonFingerprint(s); return out; }""")
         r["fingerprints_match_python_for_every_lesson"] = js == py and len(py) > 50
         pg.click("#nav [data-nav=settings]"); pg.wait_for_selector("#updcheck")

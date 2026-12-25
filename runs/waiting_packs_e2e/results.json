@@ -1,0 +1,55 @@
+{
+ "checks": {
+  "install__not_among_the_files_saved_at_install": true,
+  "install__listed_among_the_files_fetched_later": true,
+  "install__still_in_the_list_of_english_packs": true,
+  "learner__no_such_pack_fetched_at_start": true,
+  "learner__every_other_start_pack_is_loaded": true,
+  "learner__packs_are_kept_in_the_order_of_the_list": true,
+  "learner__home_tile_counts_their_lessons_as_waiting": true,
+  "learner__area_page_says_how_many_more_wait": true,
+  "learner__area_page_offers_no_tile_for_such_a_pack": true,
+  "learner__an_area_with_one_subject_still_says_how_many_wait": true,
+  "learner__about_counts_every_waiting_lesson": true,
+  "learner__still_none_fetched_after_these_pages": true,
+  "reviewer__none_fetched_before_reviewer_mode": true,
+  "reviewer__a_screen_opened_meanwhile_waits_for_them": true,
+  "reviewer__switching_reviewer_mode_on_fetches_them_all": true,
+  "reviewer__packs_are_kept_in_the_order_of_the_list": true,
+  "reviewer__area_page_offers_the_pack": true,
+  "reviewer__review_list_offers_every_waiting_lesson": true,
+  "reviewer__review_list_fetches_them_with_reviewer_mode_off": true,
+  "approval__lesson_shown_to_learners_at_once": true,
+  "approval__after_a_restart_only_that_pack_is_fetched": true,
+  "approval__lesson_still_shown_after_a_restart": true,
+  "service_worker__first_visit_saves_none_of_them": true,
+  "old_install__unused_copies_are_removed_once": true,
+  "offline__a_reviewer_is_told_and_the_app_goes_on": true,
+  "offline__back_online_the_review_list_fetches_them": true,
+  "service_worker__a_reviewers_device_saves_them_for_offline_use": true,
+  "service_worker__they_are_still_there_after_an_offline_restart": true,
+  "reviewer__copies_stay_when_reviewer_mode_is_switched_off": true,
+  "reviewer__and_are_read_from_the_device_without_a_connection": true,
+  "no_page_errors": true
+ },
+ "passed": true,
+ "errors": [],
+ "notes": {
+  "packs_that_only_wait": 11,
+  "their_lessons": 613,
+  "their_bytes": 5792318,
+  "files_saved_at_install": 54,
+  "home_tile": "Generic programmes and qualifications Early years and personal skills, Reading and writing (English) · 0 lessons · ⏳ 32 awaiting check",
+  "area_line": "⏳ 24 more lessons in this area are waiting for the 3-source check. Teachers can preview them in Settings → Reviewer mode.",
+  "area_with_one_subject": {
+   "area": "01",
+   "line": "⏳ 32 more lessons in this area are waiting for the 3-source check. Teachers can preview them in Settings → Reviewer mode."
+  },
+  "about_ready_and_waiting": [
+   66,
+   714
+  ],
+  "review_list_lessons": 714,
+  "offline_message": "The lesson list could not be loaded. Connect to the internet once and it stays on this device. ✕"
+ }
+}

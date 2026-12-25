@@ -125,3 +125,61 @@ def test_added_lesson_is_verified_only_when_every_current_fact_is_verified(tmp_p
     added.attach_verification(lessons, skills, f)
     assert [s["verification"]["status"] for s in skills] == ["verified", "held", "held"]
     assert [s["verification"]["n_verified"] for s in skills] == [2, 1, 1]
+
+
+def test_an_added_pack_that_only_waits_is_not_saved_at_install():
+    """Decision D71. The app's index says for every added pack how many lessons it has and how many a learner may open.
+    A pack in which none may be opened is of use only to a reviewer: it is not in the list of files saved at install
+    (the app fetches it for a reviewer), and it stays in the list of English packs."""
+    from vidya import build_app
+    app = ROOT / "app"
+    index = {x["id"]: x for x in json.loads((app / "data" / "packs_index.json").read_text(encoding="utf-8"))}
+    ver = json.loads((app / "version.json").read_text(encoding="utf-8"))
+    start = json.loads((app / "data" / "packs.json").read_text(encoding="utf-8"))
+    n = 0
+    for f in sorted((ROOT / "packs").glob("*-en.json")):
+        p = json.loads(f.read_text(encoding="utf-8"))
+        x, name = index[p["id"]], f"packs/{p['id']}.json"
+        if not p.get("added_after_freeze"):
+            assert "added" not in x and name in ver["files"]              # the starter and course packs are untouched by this rule
+            continue
+        n += 1
+        shown = sum(1 for s in p["skills"] if build_app.learner_may_open(p, s))
+        assert x["added"] is True and x["lessons"] == len(p["skills"]) and x["lessons_shown"] == shown
+        assert p["id"] in start
+        assert (name in ver["extra"] and name not in ver["files"]) if shown == 0 else (name in ver["files"] and name not in ver["extra"])
+    assert n > 0
+
+
+def test_the_install_list_follows_the_index(tmp_path):
+    """The same rule on a small made-up app: the pack with a lesson a learner may open is saved at install, the pack that
+    only waits is not, and without an index every English pack is saved at install as before."""
+    from vidya import build_app
+    app = tmp_path / "app"
+    (app / "packs").mkdir(parents=True); (app / "data").mkdir()
+    for i in ("one-en", "two-en", "three-en"):
+        (app / "packs" / f"{i}.json").write_text(json.dumps({"id": i}), encoding="utf-8")
+    (app / "index.html").write_text("<!doctype html>", encoding="utf-8")
+    v0 = build_app.write_version(app_dir=app, notes=[])
+    assert {f"packs/{i}.json" for i in ("one-en", "two-en", "three-en")} <= set(v0["files"]) and not v0["extra"]
+    (app / "data" / "packs_index.json").write_text(json.dumps([
+        {"id": "one-en"}, {"id": "two-en", "added": True, "lessons": 5, "lessons_shown": 0}, {"id": "three-en", "added": True, "lessons": 5, "lessons_shown": 1}]), encoding="utf-8")
+    v = build_app.write_version(app_dir=app, notes=[])
+    assert set(v["extra"]) == {"packs/two-en.json"}
+    assert {"packs/one-en.json", "packs/three-en.json", "index.html", "data/packs_index.json"} <= set(v["files"])
+    assert v["digest"] != v0["digest"]
+
+
+def test_the_rule_for_what_a_learner_may_open_matches_the_app():
+    """build_app.learner_may_open is the app's rule `verified` (app/js/app.js) without approvals made on one device."""
+    from vidya import build_app
+    pack, free = {"requires_verification": True}, {"requires_verification": False}
+    lesson = lambda status, review=None: {"verification": {"status": status}, **({"review": review} if review else {})}
+    assert build_app.learner_may_open(free, lesson("held"))
+    assert build_app.learner_may_open(pack, lesson("verified")) and build_app.learner_may_open(pack, lesson("official-curriculum"))
+    assert not build_app.learner_may_open(pack, lesson("held")) and not build_app.learner_may_open(pack, lesson("conflict"))
+    assert build_app.learner_may_open(pack, lesson("held", {"facts": "approved", "reviewer": "A Teacher"}))
+    assert not build_app.learner_may_open(pack, lesson("held", {"facts": "approved", "reviewer": ""}))
+    js = (ROOT / "app" / "js" / "app.js").read_text(encoding="utf-8")
+    assert 'const verified = (p, s) => !p.requires_verification || (s.verification && s.verification.status === "verified") || official(s) || expertOk(s);' in js
+    assert 'const official = (s) => !!(s.verification && /^official-/.test(s.verification.status || ""));' in js

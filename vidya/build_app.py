@@ -82,6 +82,14 @@ def write_curriculum_links() -> int:
     return len(out)
 
 
+def learner_may_open(pack: dict, s: dict) -> bool:
+    """The app's rule for showing a lesson to a learner (app.js `verified`), without the approvals made on one device: the pack
+    needs no fact check, or every fact was verified, or the lesson is an official text, or a named expert approved its facts."""
+    from .subjects import topics
+    return (not pack.get("requires_verification") or topics.shown(s)
+            or str((s.get("verification") or {}).get("status") or "").startswith("official-"))
+
+
 def write_version(app_dir=None, notes=None) -> dict:
     """Write version.json: the list of app files with their SHA-256 fingerprints. The app uses it to check that an update
     arrived complete and unchanged before switching to it. Signed if a release key is given (see vidya/release_sign.py)."""
@@ -91,10 +99,15 @@ def write_version(app_dir=None, notes=None) -> dict:
     lazy = lambda p: ((p.parent.name == "packs" and not p.name.endswith("-en.json")) or (p.parent.name == "ui" and p.name != "index.json")
                       or (p.parent.name == "fonts" and p.suffix == ".ttf") or p.name in ("course_titles.json", "topic_titles.json", "curriculum_links.json", "lesson_index.json"))
     skip = lambda p: p.name in ("sw.js", "version.json") or (p.parent.name == "langcourse" and p.name not in ("modules.json", "index.json", "eng.json"))
+    # D71: an added pack (D65) in which no lesson can be opened by a learner yet is of use only to a reviewer. It is not
+    # saved at install; the app fetches it when reviewer mode is on, and the service worker keeps it from then on.
+    waiting = set()
+    if (app / "data" / "packs_index.json").exists():
+        waiting = {x["id"] for x in json.loads((app / "data" / "packs_index.json").read_text(encoding="utf-8")) if x.get("added") and not x.get("lessons_shown")}
     files, extra = {}, {}
     for p in sorted(app.rglob("*")):
         if p.is_file() and not skip(p):
-            (extra if lazy(p) else files)[p.relative_to(app).as_posix()] = sha256_file(p)
+            (extra if lazy(p) or (p.parent.name == "packs" and p.stem in waiting) else files)[p.relative_to(app).as_posix()] = sha256_file(p)
     h = hashlib.sha256()
     for k, v in sorted({**files, **extra}.items()):
         h.update(f"{k} {v}\n".encode())
@@ -154,6 +167,8 @@ def build() -> dict:
                               "level": pk["isced_levels"][0], "field_name": pk["topics"]["field_name"]})
         elif pk["language"] == "eng":
             ids.append(f.stem)
+            if pk.get("added_after_freeze"):                # D71: counted from the index while the pack is not on the device
+                index[-1].update({"added": True, "lessons": len(pk["skills"]), "lessons_shown": sum(1 for s in pk["skills"] if learner_may_open(pk, s))})
     write_curriculum_links()
     from . import lesson_index                                  # D55: index behind "Find lessons" filters and the test builder
     idx_info = lesson_index.build(level_packs)
@@ -167,7 +182,8 @@ def build() -> dict:
     (APP / "data" / "topic_titles.json").write_text(json.dumps(topic_titles, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     ids.sort(key=lambda x: (x != "maths-en", x))
     index.sort(key=lambda x: (x["language"] != "eng", x["language"], x["id"] != "maths-en", x["id"]))
-    write_json(APP / "data" / "packs.json", ids, pretty=False)                 # English packs: loaded at start, cached at install
+    # English packs: loaded at start and cached at install, except an added pack with nothing a learner may open (D71)
+    write_json(APP / "data" / "packs.json", ids, pretty=False)
     write_json(APP / "data" / "packs_index.json", index, pretty=False)         # every pack in every language (loaded on demand)
     from .curriculum_map import build as build_map
     build_map()

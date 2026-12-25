@@ -2711,3 +2711,98 @@ update) are still run by hand before a release, and their result files are commi
 ### In plain words (D70, addendum 1)
 The main click-through tests of the app now run by themselves on GitHub each time the code changes, so a broken screen is
 seen at once and not a week later.
+
+## Decision D71 (2026-12-25, 07:35 London): a pack in which every lesson still waits is fetched only for reviewers (a fault of 18 December corrected)
+**What had been seen when this was written.** The fact check of D69 was running (19,138 of 35,430 facts stored at 07:24).
+Nothing here uses its results, and nothing here changes which lessons a learner may open. Exploratory (plan 6e); part of
+no registered hypothesis.
+**The fault.** Since D65 (18 December, also in the live app on `main`) the app has loaded the 11 packs `plus00-en` to
+`plus10-en` at every start and saved them at install. They hold the 613 added lessons. The fact check of D65 left all 613
+"held", so no learner can open one of them. I saw this on 25 December while listing what a first visit downloads, to
+prepare the speed measurement of the final build.
+
+| App | Files saved at install | Bytes | Compressed (gzip, level 6) |
+|---|---|---|---|
+| Release 0.1.0 (commit ceeeae4) | 54 | 3,795,291 | 560,104 |
+| Live app on `main` (commit 46d8f4e) | 65 | 9,590,877 | 1,500,849 |
+| of these, the 11 packs | 11 | 5,792,318 | 940,204 |
+| This commit | 54 | 3,814,488 | 564,920 |
+
+For a week every device downloaded and kept 0.94 MB (compressed) that its learner could not use: 63% of what was saved at
+install, which was 2.7 times the release. `INFRASTRUCTURE.md` still says 3.8 MB in 54 files, and the speed values in
+`runs/perf/current.json` were measured before D65. Neither was measured again on 18 December (our slip, `ISSUES.md` row 58).
+**The change.**
+1. *Build* (`vidya/build_app.py`). `data/packs_index.json` says for every added pack how many lessons it holds and how
+   many a learner may open (`added`, `lessons`, `lessons_shown`). The count uses the app's own rule without the approvals
+   made on one device (`learner_may_open`: the pack needs no check, or every fact is verified, or the lesson is an official
+   text, or a named expert approved it in the shipped pack). A pack with no such lesson is listed in `version.json` among
+   the files that are saved when first fetched, not among the files saved at install. It stays in `data/packs.json`.
+2. *Start* (`app/js/app.js`). A device with reviewer mode off does not fetch such a pack. The home tiles, the page of a
+   subject area and the About page count its waiting lessons from the index, so the numbers on these pages are the same
+   as before.
+3. *When it is fetched.* At start when reviewer mode is on; when reviewer mode is switched on; when the review list is
+   opened; when approvals that name it are imported; and at start when the device holds an approval of one of its
+   lessons, so that an approved lesson stays visible to learners after a restart (D61). Each fetch is checked against the
+   pack's fingerprint like every pack, and the service worker keeps the pack for use without a connection.
+4. *While it arrives.* A screen opened while the packs are on their way shows the progress bar and waits for them. If
+   they cannot be fetched (no connection and never saved), the reviewer is told once, with a text the app already has in
+   every language ("The lesson list could not be loaded. Connect to the internet once and it stays on this device."), and
+   the app goes on.
+5. *Nothing to do by hand later.* When a later fact check or a shipped approval lets a learner open one lesson of such a
+   pack, the next build puts the pack back among those loaded at start and saved at install.
+6. *Devices that already hold the 11 packs.* The update code that runs on such a device is the old one, and it brings
+   along every file the device had, so the first update fetches the 11 packs once more. At its first start the new
+   version then removes these copies, once, from a device that never used reviewer mode, so that they are not carried
+   from update to update. Copies on a device that used reviewer mode are a reviewer's and are never removed (two notes
+   in the stored settings, `reviewerPacks` and `waitingDropped`, written without touching any other setting).
+7. *Order of the tiles* (found on the way). The English packs were kept in the order in which their downloads arrived, so
+   the subject tiles of an area could change places from one start to the next. They are now kept in the order of the
+   list.
+
+**What a learner sees differently.** On the page of a subject area the tile "More levels, 0 lessons, N awaiting 3-source
+check" is gone. The page says in one line how many more lessons of the area wait and that teachers can preview them in
+reviewer mode (the line that D70 introduced for the topic lessons). The home tile no longer lists the name "More levels".
+The numbers of lessons and of waiting lessons on the home tiles are the same before and after in all 11 areas (compared
+tile by tile on the two builds). A tap on an area opens the same page as before, also in the two areas with one starter
+subject (Education; Agriculture, forestry, fisheries and veterinary).
+**What a reviewer sees differently.** Nothing while there is a connection. The first time reviewer mode is switched on,
+the 11 packs are fetched (0.94 MB compressed).
+**Tests** (on the build of this commit, which has no topic packs yet).
+- New browser test `tests/e2e/waiting_packs_e2e.py`, 31 checks, all pass. Install list: the 11 packs are not in it and
+  are in the other list. Learner: none of the 11 is requested; the home tile, the area page and the About page (66 ready,
+  714 waiting) give the numbers worked out from the pack files; the packs are in the order of the list. Reviewer:
+  switching reviewer mode on fetches all 11; a screen opened meanwhile waits (the test server answers 1.5 s late for
+  this); the review list offers 714 waiting lessons, also when it is opened with reviewer mode off. Approval on the
+  device: the lesson is shown to learners at once, and after a restart only that one pack is fetched. Service worker: the
+  first visit saves none of the 11; copies that the test puts on the device as the old install list did are removed at
+  the next start; without a connection the reviewer gets the message and the app goes on; with a connection again the
+  review list fetches them and they are saved; they are still there after a restart without a connection; with reviewer
+  mode switched off they stay on the device, and they are read from it when reviewer mode is switched on without a
+  connection. The test runs on GitHub in the job `browser-tests` (7 tests now).
+- Unit tests: 3 new in `tests/test_added.py` (index and install list against the pack files; the install list of a small
+  made-up app; the build's rule against the app's rule). All unit tests: 125 passed, 10 skipped (the 10 tests of the
+  topic packs, which this commit does not hold yet).
+- Changed browser tests: `review_e2e` has one more check (22) and fetches the 11 packs before it compares the lesson
+  fingerprints of the app with those of Python; `topics_e2e` adds the waiting lessons of the 11 packs to the line it
+  expects; `nav_e2e` waits until the packs of the language are loaded (it had waited half a second, and skipped its
+  right-to-left check without a word when they came later; a missing right-to-left pack now fails the test).
+- A fault of my own, caught by two tests before this commit: the first version of point 6 saved the whole settings held
+  in memory, which overwrote a language that the tests had stored a moment before (Hindi and Arabic checks of
+  `numbers_e2e` and `langcourse_e2e` failed). The two notes are now written key by key into the stored settings.
+- Passing on this build: review (22), D61 (20), app (39), navigation (18), courses (21), levels and filters (22), max
+  plan (43), storage, update (16), phase 1 (12), numbers (24), language course (13), language isolation (13).
+  Answers test: pass. Accessibility (axe-core 4.14.0): 44 screens, 0 violations. Screen sizes: 100 screens, none wider
+  than the screen, no button under 40 px.
+- In the trial copy that holds topic packs (D70; no number of it is a result): the new test (31), `topics_e2e` (31),
+  review (22), D61 (20), courses (21) and navigation (18) pass; `tests/test_added.py` and `tests/test_topics.py`: 22 passed.
+
+**Limits.** (1) The live app on `main` keeps downloading the 11 packs until the one merge. (2) Only file and byte counts
+are given here. The time to the first screen on a simulated cheap phone is measured on an idle machine after the fact
+check and reported next to the release values. (3) A reviewer who was never connected with reviewer mode on cannot read
+these 613 lessons without a connection; the app says so. (4) Every browser test is run again on the final build.
+
+### In plain words (D71)
+Since 18 December the app made every phone download eleven files of lessons that learners cannot open yet, because their
+facts are not confirmed. That was most of the first download. Now only a device with reviewer mode on fetches them.
+Learners see the same numbers as before, and the app is again as small to install as at release. The live app gets this
+with the merge.
