@@ -3539,3 +3539,20 @@ Subject names that the table does not match are listed and stay without a field.
 #### In plain words (D75 addendum 2)
 All nine sites allow our program. We download their lists once, slowly, and keep only numbers, subjects and languages. How these lists are
 counted is written down above, before counting.
+
+### D75 addendum 3 (2026-12-25, 17:50 London): the second readers, and the table for subject names, written before the count
+
+The first download of PhET kept its subjects only as numbers and found no translations, because PhET keeps both in a fuller list; StoryWeaver's
+filter list has no languages; African Storybook, Global Digital Library, Bloom Library and LibreTexts build their pages with scripts. A discovery
+run (51823410647) kept only the keys and addresses in their answers and scripts. The second readers (stage `readers`) read PhET's full list (its
+own subject names and the languages of each simulation), the book objects of African Storybook's book list (language and level), Global Digital
+Library's language list, a few candidate addresses of Bloom Library and LibreTexts (status and shape only), and StoryWeaver's book search, 100
+books to a page if the site allows it. A source with no public data address that answers is reported as not read.
+
+Subject names of the sources are matched by `strict_map.subject_fields`: a table for subject names first (for example "Social Sciences":
+economics, politics, psychology, sociology), then the package table; category names about book status, maintenance or lists of books count
+for no subject. Every name that gets no subject or no language is listed in the result. The counting program is `full_atlas.py full`.
+
+#### In plain words (D75 addendum 3)
+Some sites keep their lists in a form our first reader could not see, so a second reader goes to the right addresses. How subject names become
+the 80 subjects is written down before counting.

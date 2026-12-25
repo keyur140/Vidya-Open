@@ -111,11 +111,172 @@ def names() -> dict:
     return res
 
 
+# ----------------------------------------------------------------------------- the full reading (D75 addenda 2 and 3)
+import re  # noqa: E402
+
+OPEN_LICENCES = re.compile(r"cc[ -]?by(?![ -]?nc)(?:[ -]?sa)?(?:[ -]?\d)|cc0|public domain|gfdl|gnu free", re.I)
+NC = re.compile(r"\bnc\b|non[ -]?commercial", re.I)
+
+
+def _latest(stage: str) -> Path | None:
+    c = sorted(OUT.glob(f"{stage}_*"))
+    return c[-1] if c else None
+
+
+def lang_code(x: str) -> str | None:
+    import pycountry
+    if not x:
+        return None
+    c = S.to_iso639_3(x.replace("_", "-"))
+    if c:
+        return c
+    try:
+        return pycountry.languages.lookup(x.split("(")[0].strip()).alpha_3
+    except LookupError:
+        return None
+
+
+def source_records(unmatched: dict) -> tuple[list[dict], dict]:
+    """Evidence records of the D75 sources; `unmatched` collects names that got no field or no language."""
+    recs, read = [], {}
+    def miss(kind, src, name):
+        unmatched.setdefault(src, {}).setdefault(kind, set()).add(name)
+    # Wikibooks and Wikiversity: books by category
+    w = _latest("wikimedia")
+    read["wikibooks_wikiversity"] = bool(w)
+    if w:
+        books = json.loads((w / "wikimedia_books.json").read_text())
+        for db, e in books.items():
+            if not e.get("read"):
+                continue
+            levels = [1, 2, 3, 4, 5, 6] if e["project"] == "wikibooks" else [3, 4, 5, 6, 7]
+            per_field = {}
+            for cat, c in e["categories"].items():
+                fs = M.subject_fields(c.get("english") or cat)
+                if not fs:
+                    miss("field", e["project"], c.get("english") or cat)
+                for f in fs:
+                    per_field[f] = per_field.get(f, 0) + c["books"]
+            for f, n in per_field.items():
+                recs.append({"source": e["project"], "language": e["iso639_3"], "field": None, "fields": [f], "levels": levels,
+                             "kind": "structured", "books": n, "d75": "wikimedia"})
+    # PhET
+    r = _latest("readers")
+    rd = json.loads((r / "readers.json").read_text()) if r else {}
+    if rd.get("phet_simulations"):
+        read["phet"] = True
+        cats = rd.get("phet_categories", {})
+        for sim in rd["phet_simulations"]:
+            fs = sorted({f for sid in (sim.get("subjects") or []) for f in M.subject_fields(str(cats.get(str(sid), "")))})
+            if not fs:
+                miss("field", "phet", sim["name"])
+            for loc in sim["locales"]:
+                lg = lang_code(loc)
+                if not lg:
+                    miss("language", "phet", loc)
+                elif fs:
+                    recs.append({"source": "phet", "language": lg, "field": None, "fields": fs, "levels": [1, 2, 3, 5, 6],
+                                 "kind": "structured", "d75": "phet"})
+    else:
+        read["phet"] = False
+    # OpenStax
+    st = _latest("sites")
+    sd = json.loads((st / "sites.json").read_text()) if st else {}
+    read["openstax"] = bool(sd.get("openstax"))
+    for b in sd.get("openstax", []):
+        if b.get("state") != "live":
+            continue
+        fs = sorted({f for x in b["subjects"] for f in M.subject_fields(str(x))})
+        lg = lang_code(b.get("locale") or "en")
+        if not fs:
+            miss("field", "openstax", b["title"])
+        if fs and lg:
+            recs.append({"source": "openstax", "language": lg, "field": None, "fields": fs, "levels": [3, 5, 6], "kind": "structured", "d75": "openstax"})
+    # Open Textbook Library
+    o = _latest("otl")
+    read["open_textbook_library"] = bool(o)
+    if o:
+        for b in json.loads((o / "otl_books.json").read_text()):
+            lic = str(b.get("license") or "")
+            fs = sorted({f for x in b["subjects"] for f in M.subject_fields(str(x))})
+            lg = lang_code(b.get("language") or "")
+            if not fs:
+                miss("field", "open_textbook_library", "; ".join(map(str, b["subjects"])))
+            if not lg:
+                miss("language", "open_textbook_library", str(b.get("language")))
+            if fs and lg:
+                recs.append({"source": "open_textbook_library", "language": lg, "field": None, "fields": fs, "levels": [5, 6, 7],
+                             "kind": "structured", "nc": bool(NC.search(lic)) or not OPEN_LICENCES.search(lic), "d75": "otl"})
+    # storybook sites: literacy, language acquisition and literature at levels 0 and 1
+    story = {}
+    if rd.get("storyweaver", {}).get("languages"):
+        story["storyweaver"] = rd["storyweaver"]["languages"]
+    if rd.get("african_storybook", {}).get("lang_values"):
+        story["african_storybook"] = rd["african_storybook"]["lang_values"]
+    g = rd.get("global_digital_library", {}).get("data")
+    if isinstance(g, list):
+        story["global_digital_library"] = {str((x.get("code") or x.get("name")) if isinstance(x, dict) else x): 1 for x in g}
+    for src in ("storyweaver", "african_storybook", "bloom_library", "global_digital_library"):
+        read[src] = src in story
+        for name, n in story.get(src, {}).items():
+            if not n:
+                continue
+            lg = lang_code(name)
+            if not lg:
+                miss("language", src, name)
+                continue
+            recs.append({"source": src, "language": lg, "field": None, "fields": ["0021", "0231", "0232"], "levels": [0, 1],
+                         "kind": "structured", "books": n, "d75": "storybooks"})
+    return recs, read
+
+
+def full() -> dict:
+    fields, langs = A.load_taxonomy()
+    catalog = load_catalog()
+    ev, tally = evidence_names("none")
+    unmatched = {}
+    recs, read = source_records(unmatched)
+    # the D75 sources replace what step 1 knew of them
+    replaced = set()
+    if read.get("wikibooks_wikiversity"):
+        replaced |= {"wikibooks", "wikiversity"}
+    if read.get("phet"):
+        replaced |= {"phet"}
+    def keep(r):
+        if r["source"] in replaced:
+            return False
+        if r["source"] == "kiwix_library" and M.parse(r["url"])[0] in replaced:
+            return False
+        if r["source"] == "openstax" and read.get("openstax"):
+            return False
+        if r["source"] == "open_textbook_library" and read.get("open_textbook_library"):
+            return False
+        return True
+    base = [r for r in ev if keep(r)]
+    # licences: the D75 sources are open (CC BY), except Open Textbook Library books marked non-commercial
+    d75 = [{**x, "source": "wikipedia"} for x in recs if not x.get("nc")]
+    d75_nc = [{**x, "source": "wikipedia"} for x in recs]
+    res = {"reading": "full (D75): step 1 plus the approved sources", "exploratory": True, "sources_read": read,
+           "records_by_source": {s: sum(1 for x in recs if x["source"] == s) for s in sorted({x["source"] for x in recs})},
+           "unmatched": {s: {k: sorted(v)[:400] for k, v in d.items()} for s, d in unmatched.items()},
+           "unmatched_counts": {s: {k: len(v) for k, v in d.items()} for s, d in unmatched.items()}}
+    res["full"] = short(analyse(base + d75, fields, langs, catalog))
+    five = [x for x in d75 if x.get("d75") != "wikimedia" or x.get("books", 0) >= 5]
+    res["sensitivity_wikibooks_wikiversity_at_least_5_books"] = short(analyse(base + five, fields, langs, catalog))
+    res["sensitivity_including_non_commercial"] = short(analyse(base + d75_nc, fields, langs, catalog))
+    return res
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("reading", choices=["names"])
+    ap.add_argument("reading", choices=["names", "full"])
     ap.add_argument("--out", type=Path, default=OUT)
     a = ap.parse_args()
+    if a.reading == "full":
+        r = full()
+        write_json(a.out / "reading_full.json", r)
+        print(json.dumps({k: r[k] for k in ("sources_read", "records_by_source", "unmatched_counts")}, indent=1))
+        sys.exit(0)
     r = names()
     a.out.mkdir(parents=True, exist_ok=True)
     write_json(a.out / "reading_names.json", r)

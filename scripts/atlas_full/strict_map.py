@@ -226,3 +226,41 @@ def fields(name: str) -> tuple[list[str] | str, str]:
 
 def structured(name: str) -> bool:
     return bool(STRUCTURED.search(parse(name)[0]))
+
+
+# Subject names used by the sources of D75 step 2 (OpenStax, Open Textbook Library, PhET, Wikibooks and Wikiversity categories).
+# Matched on the lower-case name after RULES; written before the count (D75 addendum 3).
+SUBJECT_RULES: list[tuple[str, list[str]]] = [
+    (r"social science", ["0311", "0312", "0313", "0314"]),
+    (r"humanities", ["0222", "0223", "0232"]),
+    (r"nursing", ["0913"]), (r"computer science|informatics|computing", ["0613"]),
+    (r"engineering", ["0713", "0714", "0715", "0732"]), (r"accounting|taxation", ["0411"]),
+    (r"education|pedagog|teaching", ["0111"]), (r"health|anatomy|physiology|nutrition", ["0912"]),
+    (r"language|linguistic", ["0231", "0232"]), (r"\barts?\b|visual art|art history", ["0213"]),
+    (r"college success|study skills|student success|life skills", ["0031"]), (r"earth|geoscience|ocean", ["0532"]),
+    (r"general science|^science$|natural science", ["0511", "0531", "0533"]), (r"algebra|calculus|geometry|arithmetic", ["0541"]),
+    (r"management|leadership", ["0413"]), (r"marketing", ["0414"]), (r"finance|banking", ["0412"]),
+    (r"law|legal", ["0421"]), (r"journalism|communication|media", ["0321"]), (r"theatre|theater|film|dance", ["0215"]),
+    (r"cookbook|cooking|recipe", ["1013"]), (r"sport", ["1014"]), (r"religio|theolog", ["0221"]),
+]
+_SUBJECT_RULES = [(re.compile(p), f) for p, f in SUBJECT_RULES]
+
+
+# category names that say nothing about a subject (book status, maintenance, lists of books)
+_NO_SUBJECT = re.compile(r"\bbooks?\b|\bpages?\b|stubs?\b|templates?|wikibooks|wikiversity|cleanup|deletion|completion|"
+                         r"alphabetical|shelf|shelves|maintenance|redirect|hidden|tracking|users?\b|projects?\b|categor|"
+                         r"featured|requests?\b|^subject:?$|resources by|by level|by type|by subject|images?\b|files?\b")
+
+
+def subject_fields(name: str) -> list[str]:
+    """ISCED-F fields of a subject or category name of a source (D75 addendum 3): the subject-name table first, then
+    the package table; names about book status or maintenance count for no subject; [] when nothing matches."""
+    n = (name or "").lower().replace("_", " ")
+    n = re.sub(r"^(subject|shelf|department|school|topic|portal):\s*", "", n)
+    n = re.sub(r"\s+(text)?books?$", "", n)
+    if _NO_SUBJECT.search(n):
+        return []
+    got = {f for rx, fs in _SUBJECT_RULES if rx.search(n) for f in fs}
+    if not got:
+        got = {f for rx, fs in _RULES if rx.search(n) for f in fs}
+    return sorted(got)
