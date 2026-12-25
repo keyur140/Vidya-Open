@@ -1,0 +1,193 @@
+{
+ "readings": [
+  {
+   "reading": "sweep",
+   "what": "First reading: every lesson",
+   "seed": 7950,
+   "n": 17715,
+   "pass": 11424,
+   "minor": 4949,
+   "serious": 1342,
+   "models": {
+    "claude-opus-5-6": 590,
+    "claude-sonnet-5-6": 1
+   }
+  },
+  {
+   "reading": "sweep2",
+   "what": "Second reading: the lessons corrected or moved after the first reading",
+   "seed": 7951,
+   "n": 5107,
+   "pass": 4304,
+   "minor": 795,
+   "serious": 8,
+   "models": {
+    "claude-opus-5-6": 171
+   }
+  },
+  {
+   "reading": "sweep3",
+   "what": "Third reading, after audit 795 failed: lessons read only once so far, and lessons changed after their last reading",
+   "seed": 7952,
+   "n": 12851,
+   "pass": 10852,
+   "minor": 1959,
+   "serious": 40,
+   "models": {
+    "claude-opus-5-6": 429
+   }
+  },
+  {
+   "reading": "sweep3h",
+   "what": "Second reading of the 55 lessons read apart (note below)",
+   "seed": 7957,
+   "n": 55,
+   "pass": 42,
+   "minor": 10,
+   "serious": 3,
+   "models": {
+    "claude-sonnet-5-6": 2
+   }
+  },
+  {
+   "reading": "sweep3b",
+   "what": "Re-reading: lessons changed after the third reading",
+   "seed": 7953,
+   "n": 1968,
+   "pass": 1731,
+   "minor": 236,
+   "serious": 1,
+   "models": {
+    "claude-opus-5-6": 66
+   }
+  },
+  {
+   "reading": "sweep3i",
+   "what": "Re-reading: 25 biology lessons corrected in one separate run (D69, addendum 16)",
+   "seed": 7958,
+   "n": 25,
+   "pass": 12,
+   "minor": 13,
+   "serious": 0,
+   "models": {
+    "claude-opus-5-6": 1
+   }
+  },
+  {
+   "reading": "sweep3c",
+   "what": "Re-reading: lessons changed after the re-reading before",
+   "seed": 7954,
+   "n": 252,
+   "pass": 217,
+   "minor": 35,
+   "serious": 0,
+   "models": {
+    "claude-opus-5-6": 9
+   }
+  },
+  {
+   "reading": "sweep3j",
+   "what": "Re-reading: 13 biology lessons with corrections written by the author",
+   "seed": 7959,
+   "n": 13,
+   "pass": 8,
+   "minor": 5,
+   "serious": 0,
+   "models": {
+    "claude-opus-5-6": 1
+   }
+  }
+ ],
+ "audits": [
+  {
+   "seed": 795,
+   "part": "A",
+   "n": 450,
+   "pass": 393,
+   "minor": 54,
+   "serious": 3
+  },
+  {
+   "seed": 795,
+   "part": "B",
+   "n": 150,
+   "pass": 136,
+   "minor": 13,
+   "serious": 1
+  },
+  {
+   "seed": 795,
+   "part": "C",
+   "n": 103,
+   "pass": 94,
+   "minor": 9,
+   "serious": 0
+  },
+  {
+   "seed": 795,
+   "part": "all",
+   "n": 703,
+   "pass": 623,
+   "minor": 76,
+   "serious": 4,
+   "result": "FAIL",
+   "drawn_utc": "2026-12-23T01:24Z",
+   "pools": {
+    "offered": 17660,
+    "unseen": 877,
+    "safety": 111,
+    "held": 55,
+    "second_reading": 5107
+   }
+  },
+  {
+   "seed": 796,
+   "part": "A",
+   "n": 450,
+   "pass": 394,
+   "minor": 56,
+   "serious": 0
+  },
+  {
+   "seed": 796,
+   "part": "B",
+   "n": 42,
+   "pass": 34,
+   "minor": 8,
+   "serious": 0
+  },
+  {
+   "seed": 796,
+   "part": "C",
+   "n": 142,
+   "pass": 126,
+   "minor": 16,
+   "serious": 0
+  },
+  {
+   "seed": 796,
+   "part": "D",
+   "n": 55,
+   "pass": 43,
+   "minor": 12,
+   "serious": 0
+  },
+  {
+   "seed": 796,
+   "part": "all",
+   "n": 689,
+   "pass": 597,
+   "minor": 92,
+   "serious": 0,
+   "result": "PASS",
+   "drawn_utc": "2026-12-24T18:13Z",
+   "pools": {
+    "offered": 17660,
+    "unseen": 43,
+    "safety": 150,
+    "held": 0,
+    "read_once": 0
+   }
+  }
+ ]
+}

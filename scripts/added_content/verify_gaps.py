@@ -170,8 +170,11 @@ def main(argv):
         {"results": OUT / f"{name}.json"},
         {"publishers_enabled": enabled, "publishers_dropped": sorted(set(V.DEFAULT_ENABLED) - set(enabled)),
          "match": "meaning", "g4": True, "planted_seed": SEED, "planted_made": len(planted), "planted_sample": PLANTED_SAMPLE},
-        notes="Gap-lesson check (D69, plan rule 6d-5); reported apart from the confirmatory run. Snapshots as rebuilt "
-              "on 18 Dec 2026 (runs/sources3/rebuild_20261218.md)."))
+        notes="Gap-lesson check (D69, plan rule 6d-5); reported apart from the confirmatory run. Local publisher copies as "
+              "rebuilt on 18 Dec 2026 (runs/sources3/rebuild_20261218.md; FOLDOC not built, DEV-2); NASA and MedlinePlus "
+              "are asked over the web during the run, as the verifier always does (D69 addendum 21)."
+              + (" The facts were checked by four processes side by side (shard, addendum 20) and joined with merge."
+                 if what == "real" else "")))
     return res
 
 

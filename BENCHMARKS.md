@@ -215,11 +215,31 @@ Decisions by the frozen `vidya.study.confirmatory.analyse()`; deviations DEV-1 t
 | P1(b) sealed ARC false answers | 0 of 349 | 0.030 | part of P1 |
 | **P1 (primary, safety)** | | 0.030 | **holds** |
 | **P2 (primary, tutor: genuine lines wrongly rejected)** | 0 of 481 | 1.9e-11 | **holds** |
-| H3 planted tutor errors caught (secondary) | 2,010 of 2,023 caught | 3.4e-29 | holds (interim Holm) |
+| H3 planted tutor errors caught (secondary) | 2,010 of 2,023 caught | 3.4e-29 | holds |
 | HaluEval false claims (secondary) | 0 of 818 | 0.00027 | holds |
 | PubHealth false claims (descriptive) | 0 of 242 | | no test |
 
-True facts confirmed (sensitivity, no test): 36 of 378. Planted facts never seen in development: 2 of 546 confirmed. H5: not run.
+True facts confirmed (sensitivity, no test): 36 of 378. Planted facts never seen in development: 2 of 546 confirmed. H5: see the next section.
+
+## Registered small-model study (H5 and Study 3; 18 to 25 December 2026, each model run once)
+
+Four small open models on Ollama, temperature 0, one fixed seed, every prompt asked once; frozen code unchanged. H5 says: for each model, accuracy on the maths items falls as the level rises (one-sided Wald test of the slope; one Holm family with H3 and HaluEval). Study 3 is estimation only. A prompt without an answer within 600 seconds, or ended by Ollama because the model repeated itself, counts as an empty answer (deviations DEV-7 and DEV-8, written before the affected results were counted). The 600-second limit depends on the machine, which other jobs shared at times; see DECISIONS.md D68 and its results addendum. Files: `runs/confirmatory/results_confirmatory_final.json`, `runs/confirmatory/study2c/`.
+
+| Model | Maths items right | Slope per level | p (one-sided) | H5 (Holm) | Without picture items: slope, p (sensitivity) |
+|---|---|---|---|---|---|
+| smollm2:1.7b | 52 of 360 | +0.046 | 0.78 | **not supported** | -0.110, 0.055 |
+| qwen2.5:1.5b | 53 of 360 | -0.319 | 1.6e-05 | supported | -0.404, 4.2e-05 |
+| OLMo-2-0425-1B:Q4_K_M | 90 of 360 | -0.276 | 7.6e-07 | supported | -0.290, 2.7e-05 |
+| phi3.5:3.8b | 206 of 360 | +0.035 | 0.79 | **not supported** | -0.156, 0.0019 |
+
+| Model | Tutor answers in valid JSON | Tutor lines blocked by the rules | Lessons fit to ship (Study 3, exact 95% interval) | Lesson lines passing the citation gate | Prompts without an answer (600 s; ended by Ollama) |
+|---|---|---|---|---|---|
+| smollm2:1.7b | 2 of 60 | 4 of 4 | 0 of 65 (0.0% to 5.5%) | 0 of 127 | 21; 0 |
+| qwen2.5:1.5b | 47 of 60 | 144 of 159 | 13 of 65 (11.1% to 31.8%) | 63 of 167 | 12; 0 |
+| OLMo-2-0425-1B:Q4_K_M | 29 of 60 | 55 of 70 | 0 of 65 (0.0% to 5.5%) | 0 of 90 | 7; 0 |
+| phi3.5:3.8b | 22 of 60 | 67 of 89 | 0 of 65 (0.0% to 5.5%) | 14 of 34 | 40; 19 |
+
+H5 is supported for 2 of 4 models and not supported for 2. One machine, one run for each model; nothing here says how other small models or other hardware behave.
 
 ## 3-source fact check of the added English lessons (after registration)
 
@@ -232,6 +252,54 @@ The frozen verifier (`vidya/verify3.py`, unchanged) with the registered settings
 | Facts flagged (a source seems to disagree) | 3 |
 | Lessons with every fact confirmed (shown to learners) | 0 of 613 |
 | Planted wrong facts wrongly confirmed (seeded sample) | 0 of 600 (one-sided 95% upper bound 0.50%) |
+
+## Lessons for every open-curriculum topic: blind readings and audits (after registration)
+
+17,715 English lessons were written by AI between 18 and 22 December 2026 so that every topic of the open curricula that were collected has a lesson (decision D69). They are not part of the registered studies and are not shown to learners until the three-source check further down confirms every fact of a lesson. Every lesson was read at least once by an AI reader (Claude subagent) with a fixed rubric, blind to what had been changed. "Serious" means a wrong fact, a broken exercise, an unsafe line or text unfit for the level; "minor" means a small fault that does not mislead. After each reading every finding, minor ones too, was corrected by fixed rules and by fixer runs, and what a fixer changed was read again by a new reader. Files: `scripts/added_content/runs/gaps/` (rubric, order and grades of each reading); rules and results: `DECISIONS.md`, D69.
+
+| Reading | Seed | Lessons read | No finding | Minor | Serious | Reader model |
+|---|---|---|---|---|---|---|
+| First reading: every lesson | 7950 | 17,715 | 11,424 | 4,949 | 1,342 | claude-opus-5-6, claude-sonnet-5-6 |
+| Second reading: the lessons corrected or moved after the first reading | 7951 | 5,107 | 4,304 | 795 | 8 | claude-opus-5-6 |
+| Third reading, after audit 795 failed: lessons read only once so far, and lessons changed after their last reading | 7952 | 12,851 | 10,852 | 1,959 | 40 | claude-opus-5-6 |
+| Second reading of the 55 lessons read apart (note below) | 7957 | 55 | 42 | 10 | 3 | claude-sonnet-5-6 |
+| Re-reading: lessons changed after the third reading | 7953 | 1,968 | 1,731 | 236 | 1 | claude-opus-5-6 |
+| Re-reading: 25 biology lessons corrected in one separate run (D69, addendum 16) | 7958 | 25 | 12 | 13 | 0 | claude-opus-5-6 |
+| Re-reading: lessons changed after the re-reading before | 7954 | 252 | 217 | 35 | 0 | claude-opus-5-6 |
+| Re-reading: 13 biology lessons with corrections written by the author | 7959 | 13 | 8 | 5 | 0 | claude-opus-5-6 |
+
+Note: a reader run and a fixer run on 55 lessons were ended by the model's safeguards. By the author's decision these 55 were from then on read and corrected by another model (claude-sonnet-5-6), one of them by the author by hand. Work on which a run is stopped is given to nobody else unless the author decides so for that case (D69, addenda 15 and 16). A reading is one reader's judgment for each lesson; readers, writers and fixers are of one model family, and no subject expert has read the lessons.
+
+### Sample audits of these lessons
+
+An audit is a fresh blind reading of a seeded sample by new reader runs with the same rubric. The sample is drawn and committed before a reader starts. **One serious finding in any part fails the audit.** A failed audit is kept; every finding is corrected, the kind of fault is looked for in all lessons, and a new sample is drawn with the next seed.
+
+| Audit (seed) | Part | Lessons read | No finding | Minor | Serious | Result |
+|---|---|---|---|---|---|---|
+| 795 | A: random draw from all offered lessons | 450 | 393 | 54 | 3 |  |
+| 795 | B: lessons changed after their last reading | 150 | 136 | 13 | 1 |  |
+| 795 | C: lessons that touch on safety | 103 | 94 | 9 | 0 |  |
+| 795 | all parts | 703 | 623 | 76 | 4 | **FAIL** |
+| 796 | A: random draw from all offered lessons | 450 | 394 | 56 | 0 |  |
+| 796 | B: lessons changed after their last reading | 42 | 34 | 8 | 0 |  |
+| 796 | C: lessons that touch on safety | 142 | 126 | 16 | 0 |  |
+| 796 | D: the 55 lessons read apart (read by claude-sonnet-5-6) | 55 | 43 | 12 | 0 |  |
+| 796 | all parts | 689 | 597 | 92 | 0 | PASS |
+
+In all: 2 sample audits, 1 passed, **1 failed**. In the last audit (seed 796) no lesson of 450 in part A was serious, so the share of lessons with a serious fault among all offered lessons is below 0.67% with 95% confidence (one-sided, rule of three); that is a bound, not zero. In part A 56 of 450 lessons (12.4%) had a minor finding. The findings of the sample were corrected afterwards; lessons outside the sample can still carry such small faults.
+
+### Check of every accepted answer
+
+Three of the four serious findings of audit 795 were of one kind: an extra accepted answer that does not make a correct sentence in its blank. So every accepted answer was written into its sentence and read by two AI readers in different orders (seed 7956); an answer that either reader marked was removed. The key term itself always stays.
+
+| Measure | Result |
+|---|---|
+| Accepted answers read (besides the key terms) | 19,431 on 14,445 facts in 11,060 lessons |
+| Sheets read (each item on two sheets) | 74 |
+| Lines marked by both readers | 821 |
+| Lines marked by one reader | 269 |
+| Accepted answers removed | 1,087 in 959 lessons |
+| Lessons where a reader marked the line with the key term (sentence then corrected by a fixer) | 3 |
 
 ## Other benchmarks
 

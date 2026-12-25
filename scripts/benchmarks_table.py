@@ -164,6 +164,9 @@ def main():
         R = J('runs/confirmatory/results_confirmatory.json'); c, d, s4 = R['counts'], R['decisions'], R['study4']
         R2 = J('runs/confirmatory/results_confirmatory_2a.json') if os.path.exists('runs/confirmatory/results_confirmatory_2a.json') else None
         if R2: c, d = R2['counts'], R2['decisions']
+        RF = J('runs/confirmatory/results_confirmatory_final.json') if os.path.exists('runs/confirmatory/results_confirmatory_final.json') else None
+        if RF and not RF.get('models_not_run'): c, d = RF['counts'], RF['decisions']
+        else: RF = None
         w('## Registered confirmatory runs (18 December 2026, each run once)\n')
         w('Decisions by the frozen `vidya.study.confirmatory.analyse()`; deviations DEV-1 to DEV-4 written before the run (DECISIONS.md D64; tutor test D67). '
           'Files: `runs/confirmatory/results_confirmatory.json`, `runs/confirmatory/results_confirmatory_2a.json`.\n')
@@ -175,13 +178,46 @@ def main():
         w(f"| **P1 (primary, safety)** | | {d['primary']['P1']['p']:.3f} | {'**holds**' if d['primary']['P1']['reject_h0'] else '**does not hold**'} |")
         if 'P2' in c:
             w(f"| **P2 (primary, tutor: genuine lines wrongly rejected)** | {c['P2']['k']} of {c['P2']['n']} | {d['primary']['P2']['p']:.2g} | {'**holds**' if d['primary']['P2']['reject_h0'] else '**does not hold**'} |")
-            w(f"| H3 planted tutor errors caught (secondary) | {c['H3']['k']:,} of {c['H3']['n']:,} caught | {d['secondary']['H3']['p']:.2g} | {'holds' if d['secondary']['H3']['reject_h0'] else 'does not hold'} (interim Holm) |")
+            w(f"| H3 planted tutor errors caught (secondary) | {c['H3']['k']:,} of {c['H3']['n']:,} caught | {d['secondary']['H3']['p']:.2g} | {'holds' if d['secondary']['H3']['reject_h0'] else 'does not hold'}{'' if RF else ' (interim Holm)'} |")
         else:
             w(f"| P2 (primary, tutor) | | | {d['primary']['P2']['status']} |")
         w(f"| HaluEval false claims (secondary) | {c['halueval']['k']} of {c['halueval']['n']} | {d['secondary']['halueval']['p']:.2g} | {'holds' if d['secondary']['halueval']['reject_h0'] else 'does not hold'} |")
         w(f"| PubHealth false claims (descriptive) | {c['pubhealth']['k']} of {c['pubhealth']['n']} | | no test |")
         w(f"\nTrue facts confirmed (sensitivity, no test): {s4['true_facts']['verified']} of {s4['true_facts']['n']}. Planted facts never seen in development: "
-          f"{s4['planted_unseen_in_development']['verified']} of {s4['planted_unseen_in_development']['n']} confirmed. {'H5: not run.' if 'P2' in c else 'H3 and H5: not run.'}\n")
+          f"{s4['planted_unseen_in_development']['verified']} of {s4['planted_unseen_in_development']['n']} confirmed. "
+          f"{'H5: see the next section.' if RF else 'H5: not run.' if 'P2' in c else 'H3 and H5: not run.'}\n")
+        if RF:
+            # the registered small-model study (D68): H5 for each model, tutor answers, Study 3; from each model's result file
+            M = []
+            for f in sorted(RF['inputs']):
+                if '/study2c/' in f: M.append(J(f))
+            M.sort(key=lambda r: r['started_utc'])
+            name = lambda r: r['model_tag'].replace('hf.co/allenai/', '').replace('-Instruct-GGUF', '')
+            w('## Registered small-model study (H5 and Study 3; 18 to 25 December 2026, each model run once)\n')
+            w('Four small open models on Ollama, temperature 0, one fixed seed, every prompt asked once; frozen code unchanged. '
+              'H5 says: for each model, accuracy on the maths items falls as the level rises (one-sided Wald test of the slope; one Holm family '
+              'with H3 and HaluEval). Study 3 is estimation only. A prompt without an answer within 600 seconds, or ended by Ollama because the '
+              'model repeated itself, counts as an empty answer (deviations DEV-7 and DEV-8, written before the affected results were counted). '
+              'The 600-second limit depends on the machine, which other jobs shared at times; see DECISIONS.md D68 and its results addendum. '
+              'Files: `runs/confirmatory/results_confirmatory_final.json`, `runs/confirmatory/study2c/`.\n')
+            w('| Model | Maths items right | Slope per level | p (one-sided) | H5 (Holm) | Without picture items: slope, p (sensitivity) |')
+            w('|---|---|---|---|---|---|')
+            for r in M:
+                a = r['study2c_accuracy']; k = sum(v['k'] for v in a['by_level'].values()); x = r.get('study2c_h5_without_picture_items', {})
+                dec = d['secondary']['H5:' + r['model']]
+                w(f"| {name(r)} | {k} of {a['n_items']} | {a['H5_logit_slope_per_level']:+.3f} | {a['H5_p_one_sided']:.2g} | "
+                  f"{'supported' if dec['reject_h0'] else '**not supported**'} | {x.get('slope', float('nan')):+.3f}, {x.get('p_one_sided', float('nan')):.2g} |")
+            w('')
+            w('| Model | Tutor answers in valid JSON | Tutor lines blocked by the rules | Lessons fit to ship (Study 3, exact 95% interval) | Lesson lines passing the citation gate | Prompts without an answer (600 s; ended by Ollama) |')
+            w('|---|---|---|---|---|---|')
+            for r in M:
+                t, s3 = r['study2c_tutor_block_rate'], r['study3_ai_written_lessons']; ls = s3['lessons_shippable']
+                w(f"| {name(r)} | {t['valid_json']['k']} of {t['valid_json']['n']} | {t['lines_blocked']['k']} of {t['lines_blocked']['n']} | "
+                  f"{ls['k']} of {ls['n']} ({ls['ci95'][0]:.1%} to {ls['ci95'][1]:.1%}) | {s3['lines_passing']['k']} of {s3['lines_passing']['n']} | "
+                  f"{r.get('prompts_without_an_answer_in_600_s', 0)}; {r.get('prompts_ended_by_ollama_repeat_guard', 0)} |")
+            ns = sum(1 for r in M if d['secondary']['H5:' + r['model']]['reject_h0'])
+            w(f"\nH5 is supported for {ns} of {len(M)} models and not supported for {len(M) - ns}. One machine, one run for each model; "
+              'nothing here says how other small models or other hardware behave.\n')
     # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
     if os.path.exists('runs/verify3_added/summary.json'):
         S = J('runs/verify3_added/summary.json')
@@ -197,6 +233,112 @@ def main():
         w(f"| Facts held (fewer than 3 families) | {f['by_status'].get('held', 0):,} |")
         w(f"| Facts flagged (a source seems to disagree) | {f['by_status'].get('conflict', 0)} |")
         w(f"| Lessons with every fact confirmed (shown to learners) | {l['verified_all_facts']} of {l['n']} |")
+        if 'planted' in S:
+            p = S['planted']
+            w(f"| Planted wrong facts wrongly confirmed (seeded sample) | {p['admitted']} of {p['n']} (one-sided 95% upper bound {p['upper95_admission']:.2%}) |")
+        w('')
+    # lessons for every open-curriculum topic (D69): blind readings, sample audits, accepted answers, three-source check
+    GP = 'scripts/added_content/runs/gaps/'
+    if os.path.isdir(GP + 'sweep/grades'):
+        def gap_grades(d):
+            """ref -> verdict of one reading or audit, and the models its readers reported, from the grade files."""
+            v, models = {}, collections.Counter()
+            for f in sorted(glob.glob(GP + d + '/grades/*.json')):
+                g = J(f); models[g.get('model', '?')] += 1
+                for l in g['lessons']: v[l['ref']] = l['verdict']
+            return v, models
+        cnt = lambda v, refs=None: collections.Counter(v[r] for r in (refs if refs is not None else v))
+        READ = [('sweep', 'First reading: every lesson'),
+                ('sweep2', 'Second reading: the lessons corrected or moved after the first reading'),
+                ('sweep3', 'Third reading, after audit 795 failed: lessons read only once so far, and lessons changed after their last reading'),
+                ('sweep3h', 'Second reading of the 55 lessons read apart (note below)'),
+                ('sweep3b', 'Re-reading: lessons changed after the third reading'),
+                ('sweep3i', 'Re-reading: 25 biology lessons corrected in one separate run (D69, addendum 16)'),
+                ('sweep3c', 'Re-reading: lessons changed after the re-reading before'),
+                ('sweep3j', 'Re-reading: 13 biology lessons with corrections written by the author')]
+        first, _ = gap_grades('sweep')
+        w('## Lessons for every open-curriculum topic: blind readings and audits (after registration)\n')
+        w(f'{len(first):,} English lessons were written by AI between 18 and 22 December 2026 so that every topic of the open curricula '
+          'that were collected has a lesson (decision D69). They are not part of the registered studies and are not shown to learners '
+          'until the three-source check further down confirms every fact of a lesson. '
+          'Every lesson was read at least once by an AI reader (Claude subagent) with a fixed rubric, blind to what had been changed. '
+          '"Serious" means a wrong fact, a broken exercise, an unsafe line or text unfit for the level; "minor" means a small fault '
+          'that does not mislead. After each reading every finding, minor ones too, was corrected by fixed rules and by fixer runs, '
+          'and what a fixer changed was read again by a new reader. '
+          'Files: `scripts/added_content/runs/gaps/` (rubric, order and grades of each reading); rules and results: `DECISIONS.md`, D69.\n')
+        w('| Reading | Seed | Lessons read | No finding | Minor | Serious | Reader model |')
+        w('|---|---|---|---|---|---|---|')
+        GR = []
+        for d, what in READ:
+            if not os.path.isdir(GP + d + '/grades'): continue
+            v, models = gap_grades(d); c = cnt(v)
+            seed = J(GP + d + '/order.json').get('seed', '')
+            GR.append({'reading': d, 'what': what, 'seed': seed, 'n': len(v), 'pass': c['pass'], 'minor': c['minor'], 'serious': c['serious'], 'models': dict(models)})
+            w(f"| {what} | {seed} | {len(v):,} | {c['pass']:,} | {c['minor']:,} | {c['serious']:,} | {', '.join(sorted(models))} |")
+        w('\nNote: a reader run and a fixer run on 55 lessons were ended by the model\'s safeguards. By the author\'s decision these 55 were '
+          'from then on read and corrected by another model (claude-sonnet-5-6), one of them by the author by hand. Work on which a run '
+          'is stopped is given to nobody else unless the author decides so for that case (D69, addenda 15 and 16). A reading is one '
+          'reader\'s judgment for each lesson; readers, writers and fixers are of one model family, and no subject expert has read the lessons.\n')
+        AU = []
+        PART = {'A': 'A: random draw from all offered lessons', 'B': 'B: lessons changed after their last reading',
+                'C': 'C: lessons that touch on safety', 'D': 'D: the 55 lessons read apart (read by claude-sonnet-5-6)'}
+        for seed in sorted(int(os.path.basename(x)[5:]) for x in glob.glob(GP + 'audit[0-9]*') if os.path.basename(x)[5:].isdigit()):
+            a = f'audit{seed}'; st = J(GP + a + '/strata.json'); v, _ = gap_grades(a)
+            if os.path.isdir(GP + a + 'd/grades'): v.update(gap_grades(a + 'd')[0])
+            parts = [(k, st[k]) for k in 'ABCD' if isinstance(st.get(k), list)]
+            tt = collections.Counter()
+            for k, refs in parts:
+                c = cnt(v, refs); tt.update(c)
+                AU.append({'seed': seed, 'part': k, 'n': len(refs), 'pass': c['pass'], 'minor': c['minor'], 'serious': c['serious']})
+            AU.append({'seed': seed, 'part': 'all', 'n': sum(tt.values()), 'pass': tt['pass'], 'minor': tt['minor'], 'serious': tt['serious'],
+                       'result': 'PASS' if not tt['serious'] else 'FAIL', 'drawn_utc': st.get('drawn_utc', ''), 'pools': st.get('pools', {})})
+        if AU:
+            w('### Sample audits of these lessons\n')
+            w('An audit is a fresh blind reading of a seeded sample by new reader runs with the same rubric. The sample is drawn and '
+              'committed before a reader starts. **One serious finding in any part fails the audit.** A failed audit is kept; every '
+              'finding is corrected, the kind of fault is looked for in all lessons, and a new sample is drawn with the next seed.\n')
+            w('| Audit (seed) | Part | Lessons read | No finding | Minor | Serious | Result |')
+            w('|---|---|---|---|---|---|---|')
+            for r in AU:
+                res = '' if r['part'] != 'all' else ('PASS' if r['result'] == 'PASS' else '**FAIL**')
+                w(f"| {r['seed']} | {PART.get(r['part'], 'all parts')} | {r['n']:,} | {r['pass']:,} | {r['minor']:,} | {r['serious']} | {res} |")
+            allr = [r for r in AU if r['part'] == 'all']; fl2 = sum(r['result'] == 'FAIL' for r in allr)
+            last = allr[-1]; la = [r for r in AU if r['seed'] == last['seed'] and r['part'] == 'A'][0]
+            w(f"\nIn all: {len(allr)} sample audits, {len(allr) - fl2} passed, **{fl2} failed**. "
+              + (f"In the last audit (seed {last['seed']}) no lesson of {la['n']} in part A was serious, so the share of lessons with a serious fault "
+                 f"among all offered lessons is below {3 / la['n']:.2%} with 95% confidence (one-sided, rule of three); that is a bound, not zero. "
+                 f"In part A {la['minor']} of {la['n']} lessons ({la['minor'] / la['n']:.1%}) had a minor finding. The findings of the sample were "
+                 'corrected afterwards; lessons outside the sample can still carry such small faults.\n' if last['result'] == 'PASS' and not la['serious'] else '\n'))
+        if os.path.exists(GP + 'alts/result.json'):
+            ar = J(GP + 'alts/result.json')['counts']; items = J(GP + 'alts/items.json'); order = J(GP + 'alts/order.json')
+            n_alt = sum(len(x.split('|')) - 1 for it in items for x in re.findall(r'\[\[(.*?)\]\]', it['text']))
+            w('### Check of every accepted answer\n')
+            w('Three of the four serious findings of audit 795 were of one kind: an extra accepted answer that does not make a correct '
+              'sentence in its blank. So every accepted answer was written into its sentence and read by two AI readers in different '
+              f"orders (seed {order.get('seed', '')}); an answer that either reader marked was removed. The key term itself always stays.\n")
+            w('| Measure | Result |')
+            w('|---|---|')
+            w(f"| Accepted answers read (besides the key terms) | {n_alt:,} on {len(items):,} facts in {len({it['ref'] for it in items}):,} lessons |")
+            w(f"| Sheets read (each item on two sheets) | {len(order.get('sheets', {}))} |")
+            w(f"| Lines marked by both readers | {ar['lines_marked_by_both']:,} |")
+            w(f"| Lines marked by one reader | {ar['lines_marked_by_one']:,} |")
+            w(f"| Accepted answers removed | {ar['accepted_answers_removed']:,} in {ar['lessons_changed']:,} lessons |")
+            w(f"| Lessons where a reader marked the line with the key term (sentence then corrected by a fixer) | {ar['lessons_with_a_marked_key_term_line']} |")
+            w('')
+        json.dump({'readings': GR, 'audits': AU}, open('runs/benchmarks/gap_lesson_readings.json', 'w'), indent=1)
+    if os.path.exists('runs/verify3_gaps/summary.json'):
+        S = J('runs/verify3_gaps/summary.json'); f, l = S['facts'], S['lessons']
+        w('### Three-source check of these lessons\n')
+        w('Every fact of these lessons was put to the frozen three-source verifier (the same program, settings and rule as for the '
+          'registered run): a fact is confirmed only when at least three independent publisher families support it and none contradicts '
+          'it. A lesson is shown to learners only when every one of its facts is confirmed. The design was written down before any '
+          'result (D69, addendum 19). Files: `runs/verify3_gaps/`.\n')
+        w('| Measure | Result |')
+        w('|---|---|')
+        w(f"| Facts confirmed by 3 families | {f['verified']:,} of {f['n']:,} |")
+        w(f"| Facts held (fewer than 3 families) | {f['by_status'].get('held', 0):,} |")
+        w(f"| Facts flagged (a source seems to disagree) | {f['by_status'].get('conflict', 0):,} |")
+        w(f"| Lessons with every fact confirmed (shown to learners) | {l['verified_all_facts']:,} of {l['n']:,} |")
         if 'planted' in S:
             p = S['planted']
             w(f"| Planted wrong facts wrongly confirmed (seeded sample) | {p['admitted']} of {p['n']} (one-sided 95% upper bound {p['upper95_admission']:.2%}) |")

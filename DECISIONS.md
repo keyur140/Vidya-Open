@@ -2529,3 +2529,33 @@ Medicine, allows 85 questions a minute and silently drops the rest, and the chec
 question as "found nothing". So the check is not made faster than it is now (about 65 facts a minute), and a simple rule
 is written down beforehand: the program keeps a copy of every answer it gets, so afterwards one can see exactly which
 questions got no answer, and those facts are checked a second time. So far every question was answered.
+
+**Addendum 22 (2026-12-25, 03:50 London; the governor of the fact check now watches any 60 seconds; no rule about results changes).**
+*What was seen.* At 03:45 UTC the governor of addendum 21 acted for the first time. It looks only every 3 seconds, so its
+count was already at 76 facts in that clock minute, above its mark of 72, and the minute ended with 77. Counted over any
+60 seconds in a row instead of the clock minute, the highest number up to then was 78 (the 60 seconds ending 03:45:47 UTC).
+Both are below the limit of 85, and the cache test of addendum 21, run at 03:48 UTC on the 6,265 facts stored then, shows
+no failed request (MedlinePlus 0, NASA search 0, NASA page 0). But the margin was 7 searches, and a count by clock minute
+does not bound 60 seconds that cross two minutes.
+*Version 2 (since 03:48:43 UTC).* The script (`scripts/added_content/gap_factcheck_governor.py`) now counts every 2 seconds
+the facts stamped in the last 60 seconds. From 66 on it puts the four processes on one core; at 58 or fewer it gives them
+all four cores again. No process is stopped, so no request is cut. A fact sends at most one search to MedlinePlus, so the
+number of facts is an upper bound for the number of searches. Its log is committed with the results.
+*What this changes.* Only the speed: in fast stretches the run is a little slower (first seen at 03:48:43 UTC: 10 seconds on
+one core). The verifier, its settings, the list of facts, the rule for dropped requests and the reporting of the highest
+rate stay as they are; the highest rate is reported for the clock minute and for any 60 seconds.
+*Also noted now, before the results are counted.* (a) Of the 30 publishers in `DEFAULT_ENABLED`, FOLDOC cannot vote in this
+run: its copy is "not built" since the rebuild of 18 December, because its robots.txt refuses automated readers (DEV-2),
+exactly as in the run on the 613 added lessons (D65). All other 29 answer. (b) The note text in the run's manifest, written
+by `verify_gaps.py`, said "snapshots as rebuilt on 18 Dec 2026"; it now also names the two live publishers and the four
+processes. No setting is touched. (c) `scripts/added_content/summarise_gap_verification.py` is added: it counts the
+finished run (facts by status, lessons with every fact verified, planted false facts admitted, highest rate) and decides
+nothing.
+*Seen when this was written:* 6,423 of 35,430 facts stored: 6,369 held, 40 verified, 14 conflict.
+
+### In plain words (addendum 22)
+The speed limiter of the fact check was made more careful. It now looks at any 60 seconds, not only at each clock minute,
+and starts slowing down earlier (at 66 facts instead of 72), so the run stays well under the publisher's limit of 85
+questions a minute. Nothing about how facts are judged changes. So far every question was answered. One of the thirty
+publishers (a computing dictionary) has had no usable copy since 18 December, because its website no longer allows
+automated readers; that was already so in last week's check and is said here again so that nobody counts on it.

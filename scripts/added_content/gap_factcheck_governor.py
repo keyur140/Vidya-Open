@@ -1,31 +1,40 @@
 #!/usr/bin/env python3
-# Vidya Open: request-rate governor for the 3-source verification of the gap lessons (decision D69, addendum 21)
+# Vidya Open: request-rate governor for the 3-source verification of the gap lessons (decision D69, addenda 21 and 22)
 # Author: KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X)
 # Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science,
 #   Brunel University London, UK; (2) KP26 Research Lab, London, UK
 # Conducted independently; not an official Brunel University London project.
 # Licence: AGPL-3.0-only (code) · Ethical Charter: ETHICAL_CHARTER.md — made for learning, never against learners.
-"""Keeps the gap fact check under the MedlinePlus limit of 85 requests a minute (D69 addendum 21).
-Every 3 s it counts the facts stamped in the current clock minute by all shards. From 72 on it puts all shard processes on
-one core until the minute ends, then gives them all cores again. Nothing is stopped, so no web request is cut."""
-import glob, os, subprocess, time
+"""Keeps the gap fact check under the MedlinePlus limit of 85 requests a minute (D69 addenda 21 and 22).
+Version 2 (since 25 Dec 2026, 03:48 UTC): every 2 s it counts the facts that all shards stamped in the last 60 seconds (a
+sliding window, not the clock minute). From 66 on it puts all shard processes on one core; when the count is back at 58
+or lower it gives them all cores again. Nothing is stopped, so no web request is cut. A fact sends at most one search to
+MedlinePlus, so the number of facts in 60 seconds is an upper bound of the searches in 60 seconds."""
+import calendar, glob, os, subprocess, time
 OUT = "/home/user/work/vidya-open-020/runs/verify3_gaps"
 LOG = "/home/user/work/gapnotes/governor.log"
-CAP = 72
+HIGH, LOW = 66, 58
 ALL = set(range(os.cpu_count() or 4))
 
 def pids():
     r = subprocess.run(["pgrep", "-f", "verify_gaps.py shard"], capture_output=True, text=True)
     return [int(x) for x in r.stdout.split()]
 
-def count(minute):
+def count(now):
+    """Facts stamped in the 60 seconds before now, from the ends of the shards' files."""
     n = 0
     for f in glob.glob(OUT + "/partial_real.shard*.jsonl"):
         with open(f, "rb") as fh:
-            fh.seek(0, 2); size = fh.tell(); fh.seek(max(0, size - 400000))
+            fh.seek(0, 2); size = fh.tell(); fh.seek(max(0, size - 600000))
             for line in fh.read().decode("utf-8", "replace").splitlines():
                 i = line.find('"checked_utc": "')
-                if i >= 0 and line[i + 16:i + 32] == minute:
+                if i < 0:
+                    continue
+                try:
+                    t = calendar.timegm(time.strptime(line[i + 16:i + 36], "%Y-%m-%dT%H:%M:%SZ"))
+                except ValueError:
+                    continue
+                if now - 60 < t <= now + 2:
                     n += 1
     return n
 
@@ -36,19 +45,24 @@ def setaff(cores):
         except OSError:
             pass
 
-slow = None
-while True:
-    minute = time.strftime("%Y-%m-%dT%H:%M", time.gmtime())
-    if slow and slow != minute:
-        setaff(ALL); slow = None
-    if not slow:
-        n = count(minute)
-        if n >= CAP:
-            setaff({0}); slow = minute
-            open(LOG, "a").write(f"{minute} {n} facts in this minute: one core until the minute ends\n")
-    if not pids():
-        time.sleep(20)
+def log(text):
+    with open(LOG, "a") as fh:
+        fh.write(time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()) + " " + text + "\n")
+
+if __name__ == "__main__":
+    setaff(ALL); slow = False
+    log(f"governor version 2 started: one core from {HIGH} facts in 60 s, all cores again at {LOW}")
+    while True:
+        n = count(time.time())
+        if not slow and n >= HIGH:
+            setaff({0}); slow = True; log(f"{n} facts in the last 60 s: one core")
+        elif slow and n <= LOW:
+            setaff(ALL); slow = False; log(f"{n} facts in the last 60 s: all cores again")
+        elif slow:
+            setaff({0})          # a shard started after the switch is put on the one core too
         if not pids():
-            break
-    time.sleep(3)
-setaff(ALL)
+            time.sleep(20)
+            if not pids():
+                break
+        time.sleep(2)
+    setaff(ALL)
