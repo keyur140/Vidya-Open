@@ -114,7 +114,7 @@ def names() -> dict:
 # ----------------------------------------------------------------------------- the full reading (D75 addenda 2 and 3)
 import re  # noqa: E402
 
-OPEN_LICENCES = re.compile(r"cc[ -]?by(?![ -]?nc)(?:[ -]?sa)?(?:[ -]?\d)|cc0|public domain|gfdl|gnu free", re.I)
+OPEN_LICENCES = re.compile(r"cc[ -]?by(?![ -]?nc)|cc[ -]?0|public[ -]?domain|gfdl|gnu[ -]?fdl|gnu free", re.I)
 NC = re.compile(r"\bnc\b|non[ -]?commercial", re.I)
 
 
@@ -237,11 +237,14 @@ def source_records(unmatched: dict) -> tuple[list[dict], dict]:
     r2 = _latest("readers2")
     rd2 = json.loads((r2 / "readers2.json").read_text()) if r2 else {}
     LIB_LANG = {"espanol": "spa", "ukrayinska": "ukr"}
+    # the fields of each LibreTexts library, for books whose subject is empty or unknown (D75 addendum 7)
+    LIBRETEXTS_LIBRARY = {"bio": ["0511"], "biz": ["0411", "0412", "0413", "0414"], "chem": ["0531"], "eng": ["0713", "0714", "0715", "0732"],
+                          "geo": ["0532"], "human": ["0213", "0215", "0222", "0223", "0231", "0232"], "math": ["0541"], "med": ["0912", "0913"],
+                          "phys": ["0533"], "socialsci": ["0311", "0312", "0313", "0314"], "stats": ["0542"], "workforce": ["0417", "0715", "0732"]}
     read["libretexts"] = bool(rd2.get("libretexts"))
     for b in rd2.get("libretexts", []):
         lic = str(b.get("license") or "")
-        fs = M.subject_fields(str(b.get("subject") or "")) or M.fields(f"libretexts.org_en_{b.get('library')}")[0]
-        fs = fs if isinstance(fs, list) else []
+        fs = M.subject_fields(str(b.get("subject") or "")) or LIBRETEXTS_LIBRARY.get(str(b.get("library")), [])
         if not fs:
             miss("field", "libretexts", f"{b.get('library')}: {b.get('subject')}")
             continue
@@ -251,8 +254,10 @@ def source_records(unmatched: dict) -> tuple[list[dict], dict]:
     story = {}
     if rd.get("storyweaver", {}).get("languages"):
         story["storyweaver"] = rd["storyweaver"]["languages"]
-    if rd2.get("storyweaver_by_language"):
-        story["storyweaver"] = {k: v for k, v in rd2["storyweaver_by_language"].items() if v}
+    # StoryWeaver ignores the language filter (every name answered 10,000 books, D75 addendum 7): only the languages of the
+    # 2,000 books that its search gives are known to have books
+    if rd.get("storyweaver", {}).get("languages"):
+        story["storyweaver"] = {k: v for k, v in rd["storyweaver"]["languages"].items() if v}
     names = rd2.get("african_storybook_language_names", {})
     if rd.get("african_storybook", {}).get("lang_values") and names:
         asb = {}

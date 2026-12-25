@@ -3590,3 +3590,16 @@ before matching, so that such a name counts for its subject and not as a list of
 
 The third readers (run 51825799271) finished, but GitHub refused to store their tables, because the branch carried the workflow file. The workflow
 now stores tables on a branch that holds only them; the stage runs again (the earlier tables are lost, nothing was counted from them).
+
+### D75 addendum 7 (2026-12-25, 19:30 London): what the third readers found, and three rule corrections, before the count
+
+Third readers (run 51833362129, 247 requests, 245 answered 200): **LibreTexts** gives 4,208 books with library and licence; 2,353 have no subject
+and count by a fixed table of their library (for example "human": arts, history, philosophy, languages, literature). **StoryWeaver** ignores the
+language filter: every one of 243 language names answered 10,000 books. So only the 88 languages of the 2,000 books its search gives are known to have
+books; StoryWeaver has more languages than that. **African Storybook**: the pairs of number and name in its book list are book titles, not language
+names, and the site has no language list at the addresses tried (404). Its 13,449 books cannot be given a language, so African Storybook is not counted
+and is named as not counted, like Bloom Library.
+
+A check of the licence pattern before the count showed that it needed a version number ("CC BY 4.0") and so treated "ccby" as non-commercial; it now
+accepts the licence names without a version. Non-commercial and unknown licences ("", "mixed") count only in the sensitivity analysis.
+The count waits for the Open Textbook Library download (about 1,600 books at 120 seconds per page of 10).
