@@ -56,3 +56,33 @@ The other three models are downloaded on first use. No model is checked automati
 
 ## 7. How to cite
 See `CITATION.cff`.
+
+
+## 8. Lessons added after registration (decisions D65, D69 and D70)
+These lessons are exploratory additions (plan section 6e) and part of no registered hypothesis. What they were built from is in the repository: the drafts, every correction with its reason, every move to another field, the grade files of the AI readers and the results of the fact check.
+
+Offline, from the stored files:
+```
+python scripts/added_content/build_topics.py --check     # builds every topic pack again in a temporary folder; each must equal packs/topics-*.json
+python scripts/added_content/gap_picture_fix.py check    # the picture gate on every one of the 17,715 lessons
+python scripts/added_content/summarise_gap_verification.py   # runs/verify3_gaps/summary.json from the stored results
+python scripts/benchmarks_table.py                       # BENCHMARKS.md from the result files
+```
+The checks over all lessons together need the MiniLM model of section 2 (downloaded on first use when `HF_HUB_OFFLINE=0` is set) and take about 5 minutes; every count in `scripts/added_content/runs/gaps/gap_check.json` must be 0:
+```
+HF_HUB_OFFLINE=0 python scripts/added_content/gap_collect.py
+```
+The three-source check itself needs the internet and about 21 hours in one process. The local copies of the publishers' pages are not in the repository; how they were rebuilt on 18 December 2026 is in `runs/sources3/rebuild_20261218.md`.
+```
+VIDYA_MATCH=meaning VIDYA_G4=1 python scripts/added_content/verify_gaps.py real      # every fact of the lessons
+VIDYA_MATCH=meaning VIDYA_G4=1 python scripts/added_content/verify_gaps.py planted   # the 600 planted wrong facts
+```
+The stored results are in `runs/verify3_gaps/`. The full result file is held as `fact_verification.json.gz`, because it is over the 100 MB that GitHub accepts for one file; `gunzip -k runs/verify3_gaps/fact_verification.json.gz` gives the file whose SHA-256 is in `manifest_real.json`.
+
+What a new run cannot give back exactly: the lesson drafts and the readers' grades came from hosted AI models (their files are stored); two publishers (NASA and MedlinePlus) are asked over the web for every fact and the other publishers' pages change, so a new run of the fact check can give another result for some facts. MedlinePlus accepts 85 requests a minute from one address, so do not run more than four processes side by side (`verify_gaps.py shard`, D69 addenda 20 to 22).
+
+Sizes and speed of the app (needs Chrome and Playwright; speed depends on the machine, so compare only builds measured on one machine on one day):
+```
+python tests/perf/install_list.py current     # files saved at install -> runs/perf/install_list.json
+python tests/perf/measure.py current          # first visit on a simulated low-cost phone -> runs/perf/current.json
+```

@@ -4,7 +4,7 @@
 Things went wrong while this was built, and some things are not done. They are all written down, with what was done about each one.
 
 ## The list
-[ISSUES.md](https://github.com/keyur140/Vidya-Open/blob/main/ISSUES.md) has 34 entries on 18 December 2026: what was wrong, how it was found, what was done, and whether it is fixed or open.
+[ISSUES.md](https://github.com/keyur140/Vidya-Open/blob/main/ISSUES.md) has 58 entries on 25 December 2026: what was wrong, how it was found, what was done, and whether it is fixed or open.
 
 ## Open on the day of release
 - **No native-speaker review.** Every translation is AI-checked only. The words to check first are listed per language in [review/native/](https://github.com/keyur140/Vidya-Open/tree/main/review/native).
@@ -15,6 +15,13 @@ Things went wrong while this was built, and some things are not done. They are a
 - **The fact checker is very strict.** On practice claims written by others it let through 0 of 95 false claims but only 1 of 91 true ones.
 - **Simpler wording can drift.** A spot check of 50 "Easy words" sentences found 6 that changed the meaning, so the lesson's exact words are always shown under the simpler sentence.
 - **Translated text and commercial use.** Machine-translated text made with NLLB-200 falls under that model's CC BY-NC 4.0 licence.
+
+## Added on 25 December 2026
+- **Most lessons written by AI wait.** Of the 18,328 English lessons added after the release, learners can open 1. The others wait until three sources confirm every fact or a named teacher or expert approves them. They were written, read and audited by AI only. Waiting does not mean wrong.
+- **Small faults remain in them.** In the last sample audit 56 of 450 randomly drawn lessons had a small fault (none serious).
+- **What a learner can open.** 10,186 lessons in English and 66 in each other language; the other starter lessons wait for the fact check in every language.
+- **Left-over English on some screens.** A strict language test finds 34 screens in 10 languages with a few words in Latin letters (names and an author note); see row 55 of ISSUES.md.
+- **The added lessons are English only.**
 
 ## Report a problem
 - A wrong translation, a broken screen, a wrong fact: https://github.com/keyur140/Vidya-Open/issues

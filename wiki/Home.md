@@ -19,16 +19,16 @@ Vidya Open is a learning app. You open it once with internet, and after that it 
 
 ![The same app on a phone, a tablet and a laptop, in dark colours and in right-to-left languages](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/responsive_design.png)
 
-## Status on 18 December 2026 (version 0.1.0 released 17 December, plus the additions after it)
+## Status on 25 December 2026 (version 0.1.0 released 17 December, plus the additions after it)
 
 | What | Number | Where it comes from |
 |---|---|---|
-| Lessons in English | 10,286 (167 written for Vidya Open, 10,119 from Oak National Academy), plus 613 starter lessons added 18 Dec 2026 that wait for the fact check (decision D65) | [README](https://github.com/keyur140/Vidya-Open/blob/main/README.md) |
-| Languages besides English | 16, each with 161 of 161 lessons shown | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
+| Lessons in English | 10,186 that a learner can open (65 maths, 1 geography, 10,119 from Oak National Academy, 1 of the lessons for open-curriculum topics). 28,614 exist: 167 written for Vidya Open, 10,119 from Oak, 613 starter lessons added 18 Dec 2026 and 17,715 topic lessons added 25 Dec 2026; those not shown wait for the fact check or a named expert (decisions D65, D69) | [README](https://github.com/keyur140/Vidya-Open/blob/main/README.md) |
+| Languages besides English | 16, each with 161 of 161 lessons translated and passing the translation checks; a learner can open 66 of them, the same as in English, until the facts of the others are confirmed | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Lesson sentences passing all checks, per language | 6,379 of 6,379 | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Interface texts translated, per language | 1,575 to 1,580 of 1,580 (the rest are the same as in English) | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Blind translation audits | 136 run, 60 failed, every one listed | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
-| Automated tests | 112 passed | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
+| Automated tests | 135 passed, and 7 browser tests at every push | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
 | Files with a SHA-256 fingerprint | all of them | [SHA256SUMS.txt](https://github.com/keyur140/Vidya-Open/blob/main/SHA256SUMS.txt) |
 
 ![Every blind translation audit per language: 136 run, 60 failed, all on record](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f11_audits_by_language.png)

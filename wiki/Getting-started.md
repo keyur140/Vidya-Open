@@ -27,7 +27,7 @@ To share it without internet, copy the `app/` folder to an SD card or another co
 
 ```bash
 pip install -r requirements.txt
-python -m pytest tests --ignore=tests/e2e   # 112 tests
+python -m pytest tests --ignore=tests/e2e   # 135 tests
 python verify.py                            # checks every file fingerprint, rebuilds the maths pack byte for byte
 python run_all.py                           # build, gates and the studies that need no internet or model
 ```

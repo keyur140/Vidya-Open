@@ -1,0 +1,82 @@
+{
+ "author": {
+  "affiliations": [
+   "MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK",
+   "KP26 Research Lab, London, UK"
+  ],
+  "family_names": "PATEL",
+  "given_names": "KEYUR SHAILESHKUMAR",
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "note": "Conducted independently; not an official Brunel University London project.",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "environment": {
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "python": "3.13.18"
+ },
+ "inputs": {
+  "lessons": {
+   "path": "scripts/added_content/runs/gaps/all_gap_lessons.jsonl",
+   "sha256": "cbb5b1e5bfb9cf4350741d48561dd385ebe81d210d003f44abfebc1852a60498"
+  },
+  "verifier": {
+   "path": "vidya/verify3.py",
+   "sha256": "6957d9b4b764e5fd05a179e319b98759036060b26ead25d45c4cb203da008636"
+  }
+ },
+ "notes": "Gap-lesson check (D69, plan rule 6d-5); reported apart from the confirmatory run. Local publisher copies as rebuilt on 18 Dec 2026 (runs/sources3/rebuild_20261218.md; FOLDOC not built, DEV-2); NASA and MedlinePlus are asked over the web during the run, as the verifier always does (D69 addendum 21). The facts were checked by four processes side by side (shard, addendum 20) and joined with merge. The repository holds the gzip copy of the results, because the full file is over the 100 MB that GitHub accepts for one file; unpacked it is the full file byte for byte.",
+ "outputs": {
+  "results": {
+   "path": "runs/verify3_gaps/fact_verification.json",
+   "sha256": "3cdc6a8d330339fd631e860c3971da539283d55c5f171a822e0e9dda00e4bcda"
+  },
+  "results_gzip": {
+   "path": "runs/verify3_gaps/fact_verification.json.gz",
+   "sha256": "bb651f397f0ef4946f9f34e8d6aac2ea61e732a9cf777f64ea788d454dbd8c58"
+  }
+ },
+ "parameters": {
+  "g4": true,
+  "match": "meaning",
+  "planted_made": 72389,
+  "planted_sample": 600,
+  "planted_seed": 20261907,
+  "publishers_dropped": [],
+  "publishers_enabled": [
+   "simplewiki",
+   "wiktionary",
+   "wordnet",
+   "foldoc",
+   "mdn",
+   "mathsisfun",
+   "who_un",
+   "fao_ilo",
+   "uk_public",
+   "uk_more",
+   "usgov_seed",
+   "us_more",
+   "canada",
+   "esa",
+   "icrc",
+   "eu",
+   "tate",
+   "uk_oak",
+   "uk_nhs",
+   "uk_metoffice",
+   "us_nasa",
+   "us_usgs",
+   "us_cdc",
+   "us_eia",
+   "us_cfpb",
+   "us_nps",
+   "eu_learning",
+   "openstax",
+   "nasa",
+   "medlineplus"
+  ]
+ },
+ "project": "Vidya Open",
+ "run": "verify3_gaps_real",
+ "utc_time": "2026-12-25T12:04:01Z",
+ "version": "0.1.0"
+}

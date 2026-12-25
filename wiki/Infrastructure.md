@@ -14,11 +14,13 @@ All the heavy work is done once, before release: translating, checking, and pack
 ![Minutes of the final translation pass per language](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f13_build_minutes.png)
 
 ## The app on the device
-- Size: 143.2 MB with all 369 lesson packs (11 packs of starter lessons added on 18 December 2026).
-- First visit: 274,722 bytes transferred; first screen 5,050 ms and a lesson 183 ms on a simulated low-cost phone.
+- Size: 320.3 MB with all 778 lesson packs (409 packs of lessons for open-curriculum topics added on 25 December 2026, 172.1 MB; 11 packs of starter lessons added on 18 December 2026). A device saves 54 files (4.0 MB) at install; every other pack is fetched only when it is opened.
+- First visit: 259,250 bytes transferred; first screen 4,991 ms and a lesson 151 ms on a simulated low-cost phone (measured 25 December 2026; release 0.1.0 as stored: 274,722 bytes, 5,050 ms, 183 ms).
 - Optional, experimental AI tutor: off by default. If switched on, it downloads a small open model once (SmolLM2-1.7B) and runs it on the device (needs WebGPU). It is not covered by the automated tests.
 
 ![Megabytes a learner downloads](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/reports/figures/download.png)
+
+The figure was drawn for release 0.1.0. It does not show the packs added after it, which are fetched only when opened.
 
 ## Not measured
 - Energy use of the build or of the app.

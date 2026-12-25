@@ -422,3 +422,29 @@ click-through tests now run by themselves on GitHub.
 ### In plain words
 For a week every phone downloaded eleven files of lessons that learners cannot open yet. Now only a device with reviewer mode on
 fetches them, and the app is again as small to install as at release. Learners see the same numbers as before.
+
+## 25 Dec 2026: result of the three-source check of the 17,715 lessons; their packs in the app (D69 addendum 25)
+- **Fact check, run once with the frozen verifier:** 92 of 35,430 facts confirmed by three publisher families, 23 flagged,
+  35,315 held. 1 of 17,715 lessons has every fact confirmed and is shown to learners; the other 17,714 stay held and can
+  be read in reviewer mode. Of 600 planted wrong facts 0 were confirmed. Results: `runs/verify3_gaps/` (the full result file
+  as `.json.gz`, because it is over GitHub's limit of 100 MB for one file).
+- **The publisher's request limit was kept:** at most 77 facts in a clock minute and 78 in any 60 seconds, against 85
+  searches a minute; searches without an answer: 0; facts checked a second time for that reason: 0.
+- **Seven picture labels corrected** after the check (`ISSUES.md` row 53). The 14 facts of these lessons were checked again, as the
+  plan says for a lesson changed later: status changed 0.
+- **Packs:** 409 packs (`packs/topics-*.json`, 172.1 MB) built by `scripts/added_content/build_topics.py`. The whole
+  app folder is 320.3 MB. A device still saves 54 files at install (574,811 bytes compressed) and fetches a pack
+  only when it is opened.
+- **What a learner can open today:** 10,186 English lessons of the 28,614 that exist, and 66 of the 161 in each other
+  language. README and wiki now give both numbers (`ISSUES.md` row 57).
+- **Measured again on this build, on one machine on one day:** first visit on the simulated low-cost phone, this build: first screen 4,991 ms, lesson 151 ms, 259,250 bytes in 24 requests on the slow network, and 427,102 bytes in 44 requests with no network limit; release 0.1.0: first screen 4,983 ms, lesson 141 ms, 258,142 bytes in 26 requests on the slow network, and 412,395 bytes in 44 requests with no network limit; the live app of 18 to
+  25 December: first screen 4,972 ms, lesson 135 ms, 269,300 bytes in 27 requests on the slow network, and 1,353,140 bytes in 55 requests with no network limit (`runs/perf/`).
+  140 screen sizes with 0 sideways scroll and 0 small buttons; 74 screens with 0 accessibility
+  violations; 135 unit tests pass; all browser tests pass on this build (waiting packs 33 checks, topic packs 31, app 39, max plan 43, numbers 24, review 22, level filters 22, courses 21, D61 20, navigation 18, update 16, language course 13, language isolation 13, phase 1 12, storage, and the answer test with 957 questions and 0 problems), except the strict language test, which finds English words on 34 screens in 10 languages as it does on release 0.1.0 (`ISSUES.md` row 55); the privacy and integrity benchmark passes (0 requests to other hosts, a tampered pack is refused).
+- New: `tests/perf/install_list.py` (files saved at install, `runs/perf/install_list.json`), two rows in `BENCHMARKS.md`.
+- No PDF report and no registered file was changed. Release 0.1.0 and its registered zip are untouched.
+
+### In plain words
+The checking program went through all 35,430 facts of the new lessons. It confirmed 92 of them, so learners can open
+1 of the 17,715 new lessons. The rest stay in the app for reviewers until a teacher or an expert approves them. Waiting
+does not mean wrong. The app is still as small to install as at release, because lessons are downloaded only when someone opens them.

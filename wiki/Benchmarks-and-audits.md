@@ -6,18 +6,19 @@ Every test that was run is listed, also the ones that failed. The table file is 
 ## The main file
 [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) is made by `python3 scripts/benchmarks_table.py`. The tests workflow fails if the file does not match the result files.
 
-## Headline numbers on 17 December 2026
+## Headline numbers (17 December 2026; screens, speed, install size and tests measured again on 25 December 2026)
 
 | Check | Result | File |
 |---|---|---|
 | Blind translation audits | 136 run, 60 failed, all listed; the last audit of each kind passed for every language | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Final translation pass (pass 44) | 6,379 of 6,379 sentences ready and 161 of 161 lessons in each of 16 languages | [runs/translate/manifests/](https://github.com/keyur140/Vidya-Open/tree/main/runs/translate/manifests) |
 | Privacy and integrity (B1 to B4) | 0 requests to other hosts; tampered pack refused; unchanged pack verified; learner name not stored readably | [privacy_integrity.json](https://github.com/keyur140/Vidya-Open/blob/main/runs/benchmarks/privacy_integrity.json) |
-| Screen sizes | 100 screens, 0 with sideways scroll, 0 buttons under 40 px | [runs/responsive/](https://github.com/keyur140/Vidya-Open/tree/main/runs/responsive) |
-| Accessibility (axe-core 4.14.0) | 44 screens, 0 violations | [runs/a11y_audit/](https://github.com/keyur140/Vidya-Open/tree/main/runs/a11y_audit) |
-| Speed on a simulated low-cost phone | first screen 5,050 ms, lesson 183 ms, first visit 274,722 bytes | [runs/perf/current.json](https://github.com/keyur140/Vidya-Open/blob/main/runs/perf/current.json) |
+| Screen sizes | 140 screens, 0 with sideways scroll, 0 buttons under 40 px | [runs/responsive/](https://github.com/keyur140/Vidya-Open/tree/main/runs/responsive) |
+| Accessibility (axe-core 4.14.0) | 74 screens, 0 violations | [runs/a11y_audit/](https://github.com/keyur140/Vidya-Open/tree/main/runs/a11y_audit) |
+| Speed on a simulated low-cost phone | first screen 4,991 ms, lesson 151 ms, first visit 259,250 bytes (25 December 2026; release 0.1.0 as stored: 5,050 ms, 183 ms, 274,722 bytes) | [runs/perf/current.json](https://github.com/keyur140/Vidya-Open/blob/main/runs/perf/current.json) |
+| Files saved at install | 54 files, 574,811 bytes compressed (release 0.1.0: 54 files, 560,104 bytes; from 18 to 25 December 2026 the live app saved 65 files, 1,500,849 bytes, a fault corrected by decision D71) | [runs/perf/install_list.json](https://github.com/keyur140/Vidya-Open/blob/main/runs/perf/install_list.json) |
 | Maths answers | 2,486 of 2,486 agree between two separate solvers | [reports/RESULTS.md](https://github.com/keyur140/Vidya-Open/blob/main/reports/RESULTS.md) |
-| Automated tests | 112 passed | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
+| Automated tests | 135 passed, and 7 browser tests at every push | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
 
 ![Blind audits per language](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f11_audits_by_language.png)
 
@@ -25,7 +26,7 @@ Every test that was run is listed, also the ones that failed. The table file is 
 
 ![Waiting time on a simulated low-cost phone](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/reports/figures/speed.png)
 
-Blue means an audit passed with 0 serious errors; orange means it failed.
+Blue means an audit passed with 0 serious errors; orange means it failed. The waiting-time figure was drawn for release 0.1.0.
 
 ## How to read a failed audit
 A failed audit means the graders found at least one serious error in the sample. The fail is kept. Every finding is fixed, or kept with a written reason, and a new audit with a new random seed is run. The record of what was fixed after each fail is in [CHANGES.md](https://github.com/keyur140/Vidya-Open/blob/main/CHANGES.md).
@@ -36,8 +37,18 @@ A failed audit means the graders found at least one serious error in the sample.
 - 3-source fact check (frozen verifier, publisher copies rebuilt on 18 December 2026): 3 of 1,226 facts confirmed, so 0 of 613 lessons are shown to learners yet; 0 of 600 planted wrong facts were confirmed.
 - Details: [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) and decision D65 in [DECISIONS.md](https://github.com/keyur140/Vidya-Open/blob/main/DECISIONS.md).
 
+## The 17,715 lessons for open-curriculum topics (18 to 25 December 2026)
+- Written by AI so that every topic of the open curricula that were collected has a lesson (decision D69). They are not part of the registered studies.
+- Blind AI readings: every lesson was read at least once with a fixed rubric (first reading of 17,715: 11,424 without a finding, 4,949 minor, 1,342 serious); every finding was corrected and the changed lessons were read again (8 readings in all).
+- Sample audits: seed 795 failed (4 serious findings in 703 lessons) and is kept; seed 796 passed (0 serious, 92 minor in 689 lessons). In its random part 56 of 450 lessons still had a small fault.
+- Every accepted answer was read in its sentence by two AI readers: 1,087 of 19,431 removed.
+- 3-source fact check (frozen verifier, as for the registered run): 92 of 35,430 facts confirmed, 23 flagged, the rest held; 1 of 17,715 lessons has every fact confirmed and is shown to learners; 0 of 600 planted wrong facts were confirmed.
+- The other 17,714 lessons are in the app for reviewers only, until a named teacher or expert approves them. Waiting does not mean wrong.
+- Details: [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) and decision D69 in [DECISIONS.md](https://github.com/keyur140/Vidya-Open/blob/main/DECISIONS.md).
+
 ## Limits
 - All graders are AI. AI graders can miss errors and can agree with each other for the wrong reason.
 - A sample audit shows the error rate of the sample; it does not prove that every sentence is right.
 - The phone speed is from a simulated phone, not a real one.
+- The lessons written by AI were read and audited by AI models of one family. No teacher or subject expert has read them.
 - The side-by-side of public facts about other offline tools makes no "better" claim: [offline_comparison.md](https://github.com/keyur140/Vidya-Open/blob/main/runs/benchmarks/offline_comparison.md).

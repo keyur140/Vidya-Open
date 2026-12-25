@@ -301,15 +301,49 @@ Three of the four serious findings of audit 795 were of one kind: an extra accep
 | Accepted answers removed | 1,087 in 959 lessons |
 | Lessons where a reader marked the line with the key term (sentence then corrected by a fixer) | 3 |
 
+### Three-source check of these lessons
+
+Every fact of these lessons was put to the frozen three-source verifier (the same program, settings and rule as for the registered run): a fact is confirmed only when at least three independent publisher families support it and none contradicts it. A lesson is shown to learners only when every one of its facts is confirmed. The design was written down before any result (D69, addendum 19). Files: `runs/verify3_gaps/`.
+
+| Measure | Result |
+|---|---|
+| Facts confirmed by 3 families | 92 of 35,430 |
+| Facts held (fewer than 3 families) | 35,315 |
+| Facts flagged (a source seems to disagree) | 23 |
+| Lessons with every fact confirmed (shown to learners) | 1 of 17,715 |
+| Planted wrong facts wrongly confirmed (seeded sample) | 0 of 600 (one-sided 95% upper bound 0.50%) |
+| Facts supported by no publisher family, by 1, by 2, by 3 or more | 33,725, 1,303, 304, 98 |
+| Publishers that could answer | 29 of 30 (no usable copy: FOLDOC (Free On-line Dictionary of Computing)) |
+| Most facts checked in one clock minute, and in any 60 seconds (one live publisher allows 85 searches a minute) | 77, 78 |
+| Live searches that got no answer, facts of the lessons | 0; facts checked a second time 0, status changed 0 |
+| Live searches that got no answer, planted wrong facts | 0; facts checked a second time 0, status changed 0 |
+| Lessons changed after the check (picture labels corrected) and their facts checked again | 7 lessons, 14 facts; fact texts changed 0, status changed 0 |
+
+A confirmed fact has support from three publisher families. "Held" does not mean wrong: the saved sources did not state the fact in words the verifier could match. A lesson with a held fact stays hidden from learners until a named expert approves it in the app.
+
+| Level (ISCED) | Lessons | Every fact confirmed |
+|---|---|---|
+| 0: Early childhood | 104 | 0 |
+| 1: Primary | 812 | 1 |
+| 2: Lower secondary | 799 | 0 |
+| 3: Upper secondary | 2,690 | 0 |
+| 4: Post-secondary | 1,536 | 0 |
+| 5: Short tertiary | 1,998 | 0 |
+| 6: Bachelor's | 4,284 | 0 |
+| 7: Master's | 1,005 | 0 |
+| 8: Doctorate | 4,487 | 0 |
+
 ## Other benchmarks
 
 | Benchmark | Result | Date | File |
 |---|---|---|---|
 | Maths answers checked by a second, independent solver | 2,486 of 2,486 agree, 0 disagree | 2026-11-28 | `runs/benchmarks/maths_second_solver.json` |
-| Privacy and integrity (B1 to B4) | requests to other hosts: 0; tampered pack refused: True; learner name in plain storage: False | 2026-12-17 | `runs/benchmarks/privacy_integrity.json` |
-| Accessibility (axe-core 4.14.0, WCAG 2.0/2.1 A and AA) | 44 screens, 0 violations | 2026-12-17 | `runs/a11y_audit/results.json` |
-| Screen sizes (phone to desktop, 3 languages incl. right-to-left) | 100 screens; no sideways scroll 100; buttons under 40 px 0; passed True |  | `runs/responsive/results.json` |
-| Speed (simulated: CPU 6x slower, 360x640, slow network, first visit) | first screen 5,050 ms, lesson 183 ms, 274,722 bytes |  | `runs/perf/current.json` |
+| Privacy and integrity (B1 to B4) | requests to other hosts: 0; tampered pack refused: True; learner name in plain storage: False | 2026-12-25 | `runs/benchmarks/privacy_integrity.json` |
+| Accessibility (axe-core 4.14.0, WCAG 2.0/2.1 A and AA) | 74 screens, 0 violations | 2026-12-25 | `runs/a11y_audit/results.json` |
+| Screen sizes (phone to desktop, 3 languages incl. right-to-left) | 140 screens; no sideways scroll 140; buttons under 40 px 0; passed True |  | `runs/responsive/results.json` |
+| Speed (simulated: CPU 6x slower, 360x640, slow network, first visit) | first screen 4,991 ms, lesson 151 ms, 259,250 bytes |  | `runs/perf/current.json` |
+| First visit until a lesson is open, three builds (same simulated phone) | this build: first screen 4,991 ms, 259,250 bytes in 24 requests on the slow network; 427,102 bytes in 44 requests with no network limit<br>release 0.1.0, measured again on the same day: first screen 4,983 ms, 258,142 bytes in 26 requests on the slow network; 412,395 bytes in 44 requests with no network limit<br>the app on `main` from 18 Dec 2026: first screen 4,972 ms, 269,300 bytes in 27 requests on the slow network; 1,353,140 bytes in 55 requests with no network limit<br>release 0.1.0 as stored on 17 Dec 2026: first screen 5,050 ms, 274,722 bytes in 28 requests on the slow network; 412,395 bytes in 44 requests with no network limit |  | `runs/perf/` |
+| Files saved at install, kept for use without internet (D71) | this build: 54 files, 3,961,763 bytes, 574,811 compressed<br>the app on `main` from 18 Dec 2026: 65 files, 9,590,877 bytes, 1,500,849 compressed<br>release 0.1.0: 54 files, 3,795,291 bytes, 560,104 compressed |  | `runs/perf/install_list.json` |
 | Search: right lesson in the top 3 (80 test queries) | 76 of 80 (old search 29) |  | `runs/search/dev_eval.json` |
 
 ![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png)
@@ -325,4 +359,5 @@ Side-by-side facts with Kolibri and Kiwix (no ranking): `runs/benchmarks/offline
 - All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.
 - Benchmarks with an older date were measured before all 16 languages were finished and are re-run before each release.
 - The lessons for open-curriculum topics were drafted, read and corrected by AI models of one family; no subject expert has read them. In the last sample audit 56 of 450 randomly drawn lessons still had a small fault.
+- The three-source check confirmed 92 of 35,430 facts of those lessons. A fact that is held is not shown to be wrong: the saved sources did not state it in words the verifier could match. 1 of 17,715 of those lessons are shown to learners; the others wait for a named expert.
 - Open problems and their state: `ISSUES.md`.

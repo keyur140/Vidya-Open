@@ -17,7 +17,7 @@ python verify.py
 ## Run the tests
 
 ```bash
-python -m pytest tests --ignore=tests/e2e     # 112 tests, no model download, no browser
+python -m pytest tests --ignore=tests/e2e     # 135 tests, no model download, no browser
 python scripts/benchmarks_table.py            # rewrites BENCHMARKS.md from the result files
 ```
 

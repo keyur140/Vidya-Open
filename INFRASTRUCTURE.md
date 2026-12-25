@@ -24,10 +24,12 @@ the finished app does not.
 
 ![Megabytes a learner downloads](reports/figures/download.png)
 
+The figure was drawn for release 0.1.0. It does not show the packs added after it, which are fetched only when opened.
+
 ## The app on the device
-- Size: 143.2 MB (143,160,462 bytes in 4,328 files) with all 369 lesson packs (119.4 MB packs, 23.8 MB everything else); 161 lessons in each of 16 languages plus 10,286 lessons in the 70 base packs and 613 starter lessons in the 11 packs added on 18 December 2026 (measured with `du -sb app`).
-- First visit: 274,722 bytes transferred; first screen 5,050 ms, lesson 183 ms on a simulated low-cost phone (CPU 6 times slower, slow network) (`runs/perf/current.json`). The part of the app kept for offline use from the start is 3.8 MB (54 files listed in `app/version.json`); every other pack is fetched only when the learner opens it.
-- Screens: 100 phone-to-desktop screens checked, 0 with sideways scroll, 0 buttons under 40 px (`runs/responsive/results.json`); 44 screens, 0 accessibility violations (axe-core 4.14.0).
+- Size: 320.3 MB (320,294,520 bytes in 4,738 files) with all 778 lesson packs (296.3 MB packs, 24.0 MB everything else): 161 lessons in each of 16 languages, 10,286 lessons in the 70 base packs, 613 starter lessons in the 11 packs added on 18 December 2026 and 17,715 lessons in the 409 packs added on 25 December 2026 (measured with `du -sb app`). GitHub Pages accepts a site of up to 1 GB.
+- First visit: 259,250 bytes transferred; first screen 4,991 ms, lesson 151 ms on a simulated low-cost phone (CPU 6 times slower, slow network) (`runs/perf/current.json`, measured 25 December 2026; release 0.1.0 measured again the same day on the same machine: `runs/perf/release_0.1.0_again.json`). The part of the app kept for offline use from the start is 4.0 MB (54 files listed in `app/version.json`, 574,811 bytes compressed; `runs/perf/install_list.json`); every other pack is fetched only when the learner opens it. From 18 to 25 December 2026 the live app also saved the 11 added packs at install (65 files, 1,500,849 bytes compressed); decision D71 corrected this.
+- Screens: 140 phone-to-desktop screens checked, 0 with sideways scroll, 0 buttons under 40 px (`runs/responsive/results.json`); 74 screens, 0 accessibility violations (axe-core 4.14.0).
 - Every file has a SHA-256 in `SHA256SUMS.txt`; the Merkle root in `MERKLE_ROOT.txt`; `python verify.py` re-checks them and rebuilds the maths pack byte for byte.
 - Optional, experimental AI tutor: off by default; if switched on it downloads a small open model once (SmolLM2-1.7B) and runs it on the device (needs WebGPU). Not covered by the automated tests.
 

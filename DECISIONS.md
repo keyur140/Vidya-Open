@@ -2637,6 +2637,99 @@ that a changed lesson is checked again, so their facts are checked once more, al
 to disagree with a fact, the lesson stays hidden and cannot be approved in the app; I do not rewrite facts to make them
 pass.
 
+**Addendum 25 (2026-12-25, 12:56 London; result of the three-source fact check of the 17,715 lessons, and the packs that
+carry them).** Run with the frozen verifier (`vidya/verify3.py` and `vidya/nli.py`, unchanged), settings
+`VIDYA_MATCH=meaning`, `VIDYA_G4=1`, all publishers of `DEFAULT_ENABLED`. Runner `scripts/added_content/verify_gaps.py`,
+summary `scripts/added_content/summarise_gap_verification.py`, results in `runs/verify3_gaps/` (`summary.json`,
+`fact_verification.json.gz`, `planted_verification.json`, the manifests, `dropped_requests*.json`, `recheck_*.json`,
+`changed_lessons.json`, `governor_log.txt`). The design is addendum 19; addenda 20 to 24 were written while it ran and
+change no rule about results. The run is exploratory (plan section 6e) and part of no registered hypothesis.
+
+*When and how it ran.* On 25 Dec from 01:38 to 01:55 UTC in one process (192 facts), then from 01:55 to 12:02 UTC in four
+processes (addendum 20); 35,444 checks in all (each of the 35,430 facts once, and 14 of them a second time, see below).
+The one process and, until 02:20 UTC, the four processes (881 facts) ran with four threads each; all later facts were
+checked with one thread for each process (addendum 21). The thread count changes the speed only. The list of facts the
+main run read has the SHA-256 cbb5b1e5bfb9cf43… (full value in `manifest_real_main_run.json`).
+
+- **Facts:** 92 of 35,430 confirmed by three independent publisher families (95% interval 0.21% to 0.32%); 35,315 held; 23
+  flagged because a publisher's sentence seemed to disagree. Supported by no family, by one, by two, by three or more:
+  33,725, 1,303, 304, 98.
+- **Lessons:** 1 of 17,715 has every fact confirmed (95% interval 0.0001% to 0.03%) and is shown to learners; 90 have one
+  of their two facts confirmed; 23 hold a flagged fact and stay held (addendum 24, point 3). By level: level 0: 0 of 104;
+  level 1: 1 of 812; level 2: 0 of 799; level 3: 0 of 2,690; level 4: 0 of 1,536; level 5: 0 of 1,998; level 6: 0 of
+  4,284; level 7: 0 of 1,005; level 8: 0 of 4,487. The confirmed lesson is
+  `api_round1:L1-0511-005:heart_blood_and_blood_vessels` ("The heart, blood and blood vessels", level 1, in the pack
+  `packs/topics-0511-1.json`); four publisher families support its first fact and three its second.
+- **Planted wrong facts** (seed MASTER_SEED + 796, a seeded sample of 600 of the 72,389 made, size fixed in addendum 19):
+  0 of 600 wrongly confirmed (one-sided 95% upper bound 0.5%). By kind: curated swap or number change: 0 of 22; key answer
+  of another fact: 0 of 290; negation added: 0 of 269; negation removed: 0 of 9; sibling term swapped (e.g.
+  mitosis/meiosis): 0 of 6; unit swapped: 0 of 4. Of the 600, 597 were held and 3 were flagged (status `conflict`); no
+  publisher family supported any of them. It ran from 12:04 to 12:28 UTC. The runner script then started this step a
+  second time (the script file had been edited at 03:30 UTC while it was running, and a shell reads its script as it
+  goes). The second start found all 600 results stored, made no check and wrote the same result file again (SHA-256
+  d0977101… both times). The manifest of the first start is the one kept.
+- **Publishers:** 29 of 30 could answer. FOLDOC could not vote (its copy is "not built" since 18 December because its
+  robots.txt refuses automated readers, DEV-2), as in the run on the 613 lessons. Per publisher (asked, answered with
+  documents, answered with none, error) the table is in `summary.json` (`publishers`).
+- **Speed and the request limit of the US National Library of Medicine (85 searches a minute, addendum 21):** the highest
+  number of facts checked in one clock minute was 77 (in the minutes 03:10 and 03:45 UTC), in any 60 seconds 78 (ending
+  03:45:47 UTC); all of these were before the second governor. After it started the highest was 70 in a clock minute
+  (10:18 UTC) and 72 in any 60 seconds (ending 06:19:47 UTC). A fact sends at most one search to that publisher, so these
+  numbers are upper bounds of its searches. No governor ran before 03:13 UTC; version 1 (mark 72 in a clock minute) ran
+  from 03:13 to 03:48 UTC and acted once (03:45, when the count was 76); version 2 (mark 66 in any 60 seconds) ran from
+  03:48:43 UTC until the four processes ended and slowed the run 306 times, each for some seconds. Its log is
+  `governor_log.txt`. The planted control and the second check of the seven lessons ran in one process (at most 32 facts
+  in any 60 seconds).
+- **Searches without an answer (rule of addendum 21, test of addendum 23):** lessons' facts: MedlinePlus 0, NASA search 0,
+  NASA page 0; planted facts: 0, 0, 0. Facts checked a second time because of it: 0 (status changed: 0).
+- **Lessons changed after the run (addendum 24, point 2):** the seven picture corrections of D70 were applied after the
+  main run, the planted control and the test above. The full check of `gap_collect.py` then gave 0 in every count; the
+  list has the SHA-256 986ffb2b15797141…. The 14 facts of these seven lessons were checked again in one process: fact
+  texts changed 0, status changed 0, number of supporting families changed 0. Both results are in `changed_lessons.json`.
+- **Flagged facts:** 23 facts in 23 lessons. As fixed in addendum 24, I did not read them to decide which flag is right,
+  and no fact was reworded. The result file holds each one with the publisher's sentence.
+- **Why so few are confirmed (counts only):** at least one publisher family supported 1,705 of the 35,430 facts (4.8%); on
+  the 613 lessons of D65 it was 95 of 1,226 (7.7%). The verifier confirms a fact only when three families state it in
+  words it can match; the saved sources are general reference works and school texts in English.
+- **The packs (D70).** `scripts/added_content/build_topics.py` wrote 409 packs with all 17,715 lessons (172.1 MB in
+  `packs/`); 1 lesson is marked "verified" and every other one "held". The one pack with the confirmed lesson
+  (`topics-0511-1`, 63 lessons) is offered to every learner and fetched when it is opened; the 408 packs in which every
+  lesson waits are fetched only by a reviewer's device (D71). Held lessons are shown only in reviewer mode, or after a
+  named expert's approval (the app's rule, unchanged). The whole app folder is now 320.3 MB in 4,738 files; the part saved
+  at install is 54 files, 3,961,763 bytes (574,811 compressed), because packs are fetched only when opened.
+- **Counts for the learner today:** 10,186 English lessons can be opened (65 maths and 1 geography lesson of the starter
+  set, the 10,119 Oak lessons and 1 topic lesson); 18,428 wait (101 lessons of the starter set, the 613 added lessons of
+  D65 and 17,714 topic lessons). 28,614 English lessons exist in all (167 + 10,119 + 613 + 17,715).
+- **Tests on this build:** 135 unit tests pass. Browser tests on this build: waiting packs 33 checks, topic packs 31, app
+  39, max plan 43, numbers 24, review 22, level filters 22, courses 21, D61 20, navigation 18, update 16, language course
+  13, language isolation 13, phase 1 12 and storage, all passed; 140 screen sizes with no sideways scroll and no small
+  button; 74 screens with 0 accessibility violations; the answer test tried 957 questions with 0 problems (it tries the
+  packs a device loads at start, so no topic pack); the privacy and integrity benchmark passed (0 requests to other hosts,
+  a tampered pack refused). The strict language test fails with English words on 34 screens in 10 languages, as it does on
+  release 0.1.0 (`ISSUES.md` row 55, open).
+- **Corrections of earlier addenda** (already in addendum 23): addendum 17 named the wrong model for the re-reading
+  `sweep3i` (it was claude-opus-5-6); the last sentence of addendum 21 described a draft that was dropped.
+
+*Limits.* (1) "Held" is not "wrong" and "confirmed" is not "right": the verifier matches sentences of saved sources; it
+does not understand a subject. (2) The readers and the auditors of these lessons were AI models; the last sample audit
+(796) found 0 serious faults and 92 small ones in 689 lessons, so roughly one lesson in eight still has a small fault
+(addendum 18). No teacher or subject expert has read them. (3) Two publishers were asked live; their answers can differ on
+another day, and other users of this cloud share the machine's address (addendum 21). (4) The planted control bounds false
+acceptance for the kinds of wrong facts its generators make, not for every kind of error. (5) The 55 lessons of addendum
+15 were read by another model than the rest in every step.
+
+*What would let learners see the held lessons:* approval by a named teacher or subject expert in the app's reviewer mode
+(the review list can be exported and imported), or sources that state the facts so that three publisher families confirm
+them. This is the rule of the plan (6d-5, D45) and is not changed here.
+
+### In plain words (addendum 25)
+The fixed checking program looked for every one of the 35,430 facts of the new lessons in the saved copies of trusted
+sources. It found three independent confirmations for 92 facts. One of the 17,715 lessons has both of its facts confirmed,
+so learners can open that one lesson; all the other 17,714 stay in the app for reviewers only, until a teacher or an
+expert with a name approves them. That a lesson waits does not mean it is wrong: the sources did not say the same thing in
+words the program could match. Of 600 deliberately wrong facts the program let none through. Every web search of the check
+got an answer. Nothing was reworded to make it pass.
+
 ## Decision D70 (2026-12-25, 05:45 London): how the lessons for open-curriculum topics are carried in the app (written while their fact check runs)
 **What had been seen when this was written.** The fact check of D69 (addendum 19) was running: 13,172 of 35,430 facts
 stored (13,115 held, 43 verified, 14 conflict). The software below was tried on a trial build that used a copy of these

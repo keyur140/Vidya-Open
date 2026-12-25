@@ -397,6 +397,26 @@ def main():
         p = J('runs/perf/current.json'); s = p['slow_network_first_visit']
         row(f"Speed ({p['device']}, slow network, first visit)", f"first screen {s['first_screen_ms']:,} ms, lesson {s['lesson_ms']} ms, {s['first_visit_bytes']:,} bytes", '', 'runs/perf/current.json')
     except (OSError, KeyError): pass
+    # D71: the same measurement for the release and for the app that was live from 18 to 25 Dec 2026, and what each saves at install
+    perf_builds = (('current', 'this build'), ('release_0.1.0_again', 'release 0.1.0, measured again on the same day'),
+                   ('main_46d8f4e', 'the app on `main` from 18 Dec 2026'), ('release_0.1.0', 'release 0.1.0 as stored on 17 Dec 2026'))
+    try:
+        parts = []
+        for label, name in perf_builds:
+            if os.path.exists(f'runs/perf/{label}.json') and (label != 'current' or os.path.exists('runs/perf/release_0.1.0.json')):
+                f = J(f'runs/perf/{label}.json'); a, b = f['slow_network_first_visit'], f['no_network_limit']
+                parts.append(f"{name}: first screen {a['first_screen_ms']:,} ms, {a['first_visit_bytes']:,} bytes in {a['requests']} requests on the slow network; "
+                             f"{b['first_visit_bytes']:,} bytes in {b['requests']} requests with no network limit")
+        if parts:
+            row('First visit until a lesson is open, three builds (same simulated phone)', '<br>'.join(parts), '', 'runs/perf/')
+    except (OSError, KeyError): pass
+    try:
+        il = J('runs/perf/install_list.json')['builds']
+        names = (('current', 'this build'), ('main_46d8f4e', 'the app on `main` from 18 Dec 2026'), ('release_0.1.0', 'release 0.1.0'))
+        parts = [f"{n}: {il[k]['files']} files, {il[k]['bytes']:,} bytes, {il[k]['bytes_gzip']:,} compressed" for k, n in names if k in il]
+        if parts:
+            row('Files saved at install, kept for use without internet (D71)', '<br>'.join(parts), '', 'runs/perf/install_list.json')
+    except (OSError, KeyError): pass
     try:
         s = J('runs/search/dev_eval.json')['right_lesson_in_top_3']['all']
         row('Search: right lesson in the top 3 (80 test queries)', f"{s['finder']} of {s['n']} (old search {s['old']})", '', 'runs/search/dev_eval.json')
