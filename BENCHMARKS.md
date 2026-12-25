@@ -351,7 +351,7 @@ A confirmed fact has support from three publisher families. "Held" does not mean
 
 | Benchmark | Result | Date | File |
 |---|---|---|---|
-| Maths answers checked by a second, independent solver | 2,486 of 2,486 agree, 0 disagree | 2026-11-28 | `runs/benchmarks/maths_second_solver.json` |
+| Maths answers checked by a second, independent solver | 2,486 of 2,486 agree, 0 disagree | 2026-12-25 | `runs/benchmarks/maths_second_solver.json` |
 | Privacy and integrity (B1 to B4) | requests to other hosts: 0; tampered pack refused: True; learner name in plain storage: False | 2026-12-25 | `runs/benchmarks/privacy_integrity.json` |
 | Accessibility (axe-core 4.14.0, WCAG 2.0/2.1 A and AA) | 74 screens, 0 violations | 2026-12-25 | `runs/a11y_audit/results.json` |
 | Screen sizes (phone to desktop, 3 languages incl. right-to-left) | 140 screens; no sideways scroll 140; buttons under 40 px 0; passed True |  | `runs/responsive/results.json` |
