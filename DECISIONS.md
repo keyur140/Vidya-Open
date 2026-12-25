@@ -2921,3 +2921,83 @@ addendum; they are run on the final build.
 A teacher who opens the app in reviewer mode with no internet, on a device that never fetched the waiting lessons, is now
 told that part of the list is missing. Before this the list was just shorter. And a rare error can no longer leave a
 screen stuck on the progress bar.
+
+## Decision D72 (2026-12-25, 13:45 London): the open parts of the registered plan are finished before the next release; the cross-check of the England lessons comes first (written before any new result)
+**Author:** KEYUR SHAILESHKUMAR PATEL (ORCID https://orcid.org/0009-0008-5261-043X). Conducted independently; not an official Brunel University London project.
+**Why now.** On 25 December 2026 the lessons for open-curriculum topics were merged into `main` (D69 addendum 25). The
+author then asked for one release that holds the English lessons and the results of the registered study. Reading the
+registered plan against the result files showed that four parts of it have no complete result yet:
+
+| Part of the plan | State on 25 December 2026, 13:30 London |
+|---|---|
+| Study 1, the Free Education Atlas (section 4; H1 and H2, descriptive) | not run: `data/catalog/evidence.json` does not exist; the single download has not been made |
+| Study 5, automatic translation checks on FLORES-200 (section 6f; H5a, H5b) | not run: no data downloaded, no run program written |
+| Study 4b, cross-check of the England lessons (section 6d-2; descriptive) | 7,064 rows, checked 15 to 21 November 2026; their texts cover 7,237 of the 41,079 key points (17.6%) |
+| Lesson finder on a new set of 80 searches (section 6d-3; engineering check) | not run: only the development set `data/search/dev_queries.json` exists |
+
+Done, each once, as registered: P1, P2, H3 and the HaluEval and PubHealth parts (D64, D67), H5 for four models and
+Study 3 (D68). The author was shown this state and three orders (finish the plan first; the two short parts first;
+release now) and chose at 13:33 London to finish the plan first and then make one release. No release is tagged before
+that.
+
+**Order.** (1) Study 4b, because it needs no new source and is the longest part that can start at once. (2) The lesson
+finder check. (3) Study 5; the author approved the two download sites it needs at about 13:35 London
+(dl.fbaipublicfiles.com, and tinyurl.com, through which the FLORES-200 page and the scoring tool sacreBLEU link to it).
+(4) Study 1. For each of (2) to (4) the way it is run is written into this file, and committed, before it starts. This
+entry fixes (1).
+
+**Study 4b: what is run.** The frozen list of key points (`vidya.oak_crosscheck.queue()`, unchanged) has 41,079 key
+points in 51 packs, with 35,663 different texts. The result file holds 7,064 rows for 6,742 different texts. 28,921
+texts have no result. Each of them is checked once by `scripts/confirmatory/study4b_crosscheck.py`, which makes the
+frozen tool's own call, `vidya.verify3.verify_fact(text, OpenStaxIndex(), vidya.oak_crosscheck.enabled())`, and stores
+the frozen tool's fields in the same file, `runs/oak/crosscheck.jsonl`. `vidya/verify3.py`, `vidya/nli.py` and
+`vidya/oak_crosscheck.py` are byte-identical to registered commit 7bdf0c5. As the plan says, every source of Oak's own
+family ("UK public sector") is switched off, and the circular-fact guard G4 cannot apply: a key point has no marked
+answer, and the cross-check reads the supporting families and the contradictions, not the checker's status. The
+checker's setting is its default and the registered one, `VIDYA_MATCH=meaning`.
+
+**What differs from the frozen tool, and why it cannot change a result.**
+1. *Four processes side by side instead of one*, each with one thread, as in D69 addendum 20. The checker decides each
+   key point by itself, so the order and the number of processes do not change a result. In one process the 28,921 texts
+   would take about 30 hours (my estimate from the run of D69).
+2. *A text that occurs in several lessons is checked once.* Every other place of the same text gets a row with the same
+   result and the field `same_text_as`. The frozen tool skips a text that it stored in an earlier session, so some
+   lessons have no row for a key point whose text was checked under another lesson: 173 such places exist today. They
+   get rows in the same way, from the November result of the same text. After this every lesson has a row for each of
+   its key points.
+3. *Kept beside the result file* (`runs/oak/study4b/contradictions.json`): the contradicting sentences, each with its
+   publisher, address, SHA-256 and first 25 words, because the plan asks for each contradiction to be listed and the
+   frozen row holds only their number.
+
+Before this entry the run program was tried on 3 key points that already have a row from November (`selftest`). It
+wrote nothing into the result files, and I looked only at whether the stored fields have the frozen tool's names (they
+do) and at the time taken.
+
+**Sources.** The 7,064 rows of November were checked against the source snapshots of November. The new rows are
+checked against the snapshots as rebuilt on 18 December 2026 (D64, deviations DEV-1 and DEV-2: the November snapshots
+are lost, and FOLDOC is left out because its site now refuses automated readers). NASA and MedlinePlus are asked over
+the web for every text, as the frozen tool does. The summary gives the numbers of the two periods apart as well as
+together.
+
+**Request limit.** MedlinePlus allows 85 requests a minute from one address (D69 addendum 21). Never more than 4
+processes. `scripts/confirmatory/study4b_governor.py` applies the rule of D69 addendum 22: one core from 66 key points
+in 60 seconds, all cores again at 58. A text whose live search left no stored answer is found by
+`study4b_crosscheck.py dropped` (the test of D69 addendum 21) and checked once more in one process; both results are
+kept and the number is reported.
+
+**What is reported** (`study4b_crosscheck.py summary`, written before any new result): the share of key points with at
+least 1 and with at least 3 other families, with exact 95% intervals, for all key points, for different texts, by key
+stage, by subject and by period; the number of contradictions, each listed; and the number of lessons in which every
+key point has at least one other family ("official-confirmed"). The study is descriptive. It tests no hypothesis and
+changes no registered result.
+**What it changes in the app.** The label of an England lesson says how many of its key points other publishers also
+state. The labels are rebuilt from the finished file for the release, not before.
+**Limits.** (1) Two source states, five weeks apart, in one result file. (2) A key point that no other family states is
+not shown to be wrong: most key points are teaching sentences that other publishers do not write in the same form (134
+of the first 7,064 had another family). (3) The running time is my estimate: about 7 to 10 hours.
+
+### In plain words (D72)
+The research plan that was registered on OSF has four parts that are not finished. The author decided that all four are
+finished first and that one release follows. The first part asks other publishers whether they say the same as each
+key point of England's school lessons. About a sixth was done in November. The rest starts now, with the same checker,
+unchanged, in four processes side by side so that it takes hours and not days.
