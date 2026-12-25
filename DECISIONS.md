@@ -3360,3 +3360,36 @@ The last part of the study asks: when the app's automatic checks say "this trans
 translation than the ones they refuse? We use 1,012 public test sentences that professionals translated. The site that holds them does
 not want programs to fetch them, so the author downloaded them by hand. Everything about how we count is written here before the
 first sentence is translated. While preparing it we found two small places where the plan and the program do not match; both are written down.
+
+### D73 addendum 1 (2026-12-25, 15:46 London): Study 1: the date of the single download, what it could not read, and a slower cross-check (written before any coverage is computed)
+
+**Date of the single confirmatory download (plan 4.2).** 25 December 2026, 14:58:28 to 15:04:15 UTC, run
+[51803312222](https://github.com/keyur140/Vidya-Open/actions/runs/51803312222), stored on the branch `atlas-evidence` at 15:44:26 UTC
+(commit 1015c80). `data/catalog/evidence.json` has the SHA-256 `326b51069e68da3d9676b711772650e512418450f11d0d557eb80ec6f89e0090`.
+The three downloads and their SHA-256 are in `data/catalog/snapshots.json`. The analysis has not been run. The author gets the sentence
+for OSF today.
+
+**What the registered program could not read.** It ended without an error, but Wikimedia limited it on the way. The program asked 612
+open editions for their article count, in alphabetical order of the language code. 318 answered. From the code `lmo` on, 294 of 296
+answered "429 Too Many Requests" (194 of them with the text "Your bot is making too many requests. Please reduce your request rate or
+contact" and an address of Wikimedia). As D73 said beforehand, the program does not pause after a failed request, so it went on asking.
+An edition without a count is dropped by the registered program, and 150 Wikimedia records are left in the evidence.
+The registered result will therefore count no Wikimedia edition for 164 languages, listed from `lmo` to `zu`, among them Portuguese, Russian,
+Swahili, Urdu and Chinese. It is too low for these languages, and every place that quotes it says so. Kiwix (3,706 entries) and
+Project Gutenberg (79,823 rows) were read in full. Plan section 7 covers this: "Failed fetches are reported, and the affected source is marked
+missing. Values are never imputed." No second registered download is made.
+
+**The cross-check gave no table.** It started at 15:04:19, right after those refusals, read the site lists, and was ended by its limit of 40
+minutes. Its log is empty, so fewer than 100 editions had been handled. The program waited and tried again after every error, and did not write down
+which error it was. That was a fault of my program.
+
+**What changes for the second reading of the cross-check** (`study1_fetch.py datafiles`; allowed by D73; not the registered
+download; the live interface is not used). Pause of 5 seconds instead of 0.5 between requests. Every error is logged. The first answer 403, 429 or
+503, or five failures in a row, ends the reading, and nothing is asked again. An incomplete reading makes no table for the
+analysis. Limit 100 minutes. The User-Agent stays the same. The analysis program is not changed. It is run once, after this reading has ended, whether or not
+the cross-check exists.
+
+#### In plain words (D73 addendum 1)
+The one download for the Atlas was made on 25 December 2026. Wikimedia told our program that it was asking too fast and stopped answering
+halfway through the alphabet, so the languages from "lmo" on have no Wikipedia count in the registered result. The result will be too low for
+them, and we say so wherever we show it. A second, much slower reading of Wikimedia's public data files is meant to show the full picture beside it.

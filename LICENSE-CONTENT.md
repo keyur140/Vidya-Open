@@ -8,7 +8,7 @@
 You can use, copy, translate and share the lessons for free, as long as you say where they came from **and share what you make from them under the same licence**. Learners must never be charged (see ETHICAL_CHARTER.md).
 Sources we used from others (such as Wikipedia or OpenStax) keep their own licences, listed below.
 
-All original lesson text, worked examples, key facts, generated exercises and pictures in `packs/` and `vidya/maths/curriculum.py` are © 2026 the Vidya Open authors. They are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International** licence (https://creativecommons.org/licenses/by-sa/4.0/).
+All original lesson text, worked examples, key facts, generated exercises and pictures in `packs/` and `vidya/maths/curriculum.py` are © 2026 KEYUR SHAILESHKUMAR PATEL. They are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International** licence (https://creativecommons.org/licenses/by-sa/4.0/).
 
 You may copy, translate, adapt, print and share them, as long as you give credit and license your adaptations under CC BY-SA 4.0:
 
@@ -19,6 +19,7 @@ You may copy, translate, adapt, print and share them, as long as you give credit
 | Data | Source | Licence |
 |---|---|---|
 | ISCED-F 2013 field list, ISCED 2011 levels | UNESCO Institute for Statistics | Public classification, used for reference |
+| Lessons of the England courses (`oak-*` packs) | Oak National Academy | Open Government Licence v3.0 |
 | ISO 639-3 language codes | SIL International, via `pycountry` | SIL terms of use; pycountry LGPL-2.1 |
 | Sources listed in `data/catalog/catalog.yaml` | Each publisher | As listed per source; only fully open material may be bundled in packs |
 

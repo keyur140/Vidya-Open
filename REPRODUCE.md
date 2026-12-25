@@ -47,7 +47,8 @@ python -m nltk.downloader -d data/_cache/nltk_data wordnet omw-1.4
 The other three models are downloaded on first use. No model is checked automatically: compare the SHA-256 of each with the table in section 2 yourself.
 
 ## 5. Optional: online steps
-- `python run_all.py --fetch` downloads public sources once. It sends an honest User-Agent and respects robots.txt.
+- `python run_all.py --fetch` runs the registered download program of Study 1 (Wikimedia's language editions, Kiwix, Project Gutenberg). It sends an honest User-Agent, but it does not read robots.txt itself, and the Wikimedia address it uses (`/w/api.php`) is disallowed for crawlers in Wikimedia's robots.txt. The registered download was therefore made once, on 25 December 2026, as a stated exception decided by the author (DECISIONS.md D73, ISSUES.md row 59), by `.github/workflows/atlas-fetch.yml`. To check the study you do not need to download anything again.
+- Study 5 (FLORES-200): `scripts/confirmatory/study5_flores.py`. The site that holds the test sentences refuses programs in its robots.txt, so download the two files by hand from the addresses in DECISIONS.md D74 and hand them to the `register` step; their SHA-256 values are in `runs/confirmatory/study5/`.
 - `python run_all.py --model ollama:smollm2:1.7b` runs the studies that need a free local model.
 
 ## 6. What you will not be able to reproduce exactly

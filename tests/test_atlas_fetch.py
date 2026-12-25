@@ -103,3 +103,38 @@ def test_comparison_of_the_two_edition_lists():
     assert c["only_in_the_live_list"] == ["wikipedia:onlylivewiki"] and c["only_in_the_data_file_lists"] == ["wikipedia:onlydatawiki"]
     assert [x["edition"] for x in c["on_different_sides_of_10000_articles"]] == ["wikipedia:swwiki"]
     assert c["closed_in_one_list_only"] == []
+
+
+def _datafiles_setup(tmp_path, monkeypatch, answers):
+    """Four made-up editions; `answers` gives the status for each data file."""
+    import gzip
+    from types import SimpleNamespace
+    S = SimpleNamespace(UA="test", to_iso639_3=lambda c: c, WIKI_LEVELS={k: [1] for k in SF.FAMILIES}, WIKI_KIND={k: "reference" for k in SF.FAMILIES})
+    asked = []
+
+    def get(url, ua, timeout=90):
+        if url.endswith(".dblist"):
+            return 200, (b"aawiki\nbbwiki\nccwiki\nddwiki\n" if "/wikipedia." in url else b"# none\n"), {}
+        db = url.split("/")[3]
+        asked.append(db)
+        if answers[db] != 200:
+            raise urllib.error.HTTPError(url, answers[db], "x", {"Retry-After": "60"}, None)
+        return 200, gzip.compress(SQL.encode()), {"last-modified": "yesterday"}
+    monkeypatch.setattr(SF, "frozen_sources", lambda frozen: S)
+    monkeypatch.setattr(SF, "get", get)
+    monkeypatch.setattr(SF.time, "sleep", lambda s: None)
+    return SF.datafiles(tmp_path, tmp_path / "out", tmp_path / "raw"), asked
+
+
+def test_the_data_file_reading_ends_at_the_first_request_to_slow_down(tmp_path, monkeypatch):
+    code, asked = _datafiles_setup(tmp_path, monkeypatch, {"aawiki": 200, "bbwiki": 429, "ccwiki": 200, "ddwiki": 200})
+    assert code == 5 and asked == ["aawiki", "bbwiki"]              # nothing is asked after the 429
+    assert (tmp_path / "out" / "datafiles_stopped.json").exists()
+    assert not (tmp_path / "out" / "datafiles_records_before_threshold.json").exists()   # an incomplete reading gives no table for the analysis
+
+
+def test_the_data_file_reading_records_a_missing_file_and_goes_on(tmp_path, monkeypatch):
+    import json
+    code, asked = _datafiles_setup(tmp_path, monkeypatch, {"aawiki": 200, "bbwiki": 404, "ccwiki": 200, "ddwiki": 200})
+    s = json.loads((tmp_path / "out" / "datafiles_summary.json").read_text())
+    assert code == 0 and len(asked) == 4 and s["with_an_article_count"] == 3 and s["without_a_data_file_or_count"] == 1

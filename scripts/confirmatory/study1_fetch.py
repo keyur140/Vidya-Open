@@ -42,7 +42,9 @@ STATS_URL = "https://dumps.wikimedia.org/{db}/latest/{db}-latest-site_stats.sql.
 CODE_RENAMED = {"be-x-old": "be-tarask"}      # the database is still called be_x_old; the edition's code is be-tarask
 # sites that the registered program's site list keeps apart from the language editions ("specials") or does not hold
 NOT_LANGUAGE_LISTS = ("special", "private", "fishbowl")
-PAUSE = 0.5                                   # seconds between two requests to the data files (one connection)
+PAUSE = 5.0                                   # seconds between two requests to the data files (one connection); 0.5 in the first run (D73 addendum 1)
+ASKED_TO_SLOW_DOWN = (403, 429, 503)          # one such answer ends the reading: it is not asked again (D73 addendum 1)
+MAX_FAILURES_IN_A_ROW = 5
 
 
 def now() -> str:
@@ -236,6 +238,7 @@ def datafiles(frozen: Path, out: Path, rawdir: Path) -> int:
     closed = set(names["closed"])
     not_language = set().union(*(names[n] for n in NOT_LANGUAGE_LISTS))
     sites, recs, counts, unmapped = [], [], {}, []
+    in_a_row = 0
     todo = [(proj, db) for proj, _ in FAMILIES.items() for db in names[proj]]
     for i, (proj, db) in enumerate(todo):
         code = code_of(db, FAMILIES[proj])
@@ -245,22 +248,28 @@ def datafiles(frozen: Path, out: Path, rawdir: Path) -> int:
             sites.append(row)
             continue
         url, key = STATS_URL.format(db=db), f"https://dumps.wikimedia.org/{db}/"
-        for attempt in (1, 2, 3):
-            try:
-                status, body, headers = get(url, S.UA)
-                row.update({"status": status, "sha256": hashlib.sha256(body).hexdigest(), "data_file_last_modified": headers.get("last-modified"),
-                            "articles": parse_site_stats(gzip.decompress(body).decode("utf-8", "replace"))})
-                (rawdir / "site_stats").mkdir(parents=True, exist_ok=True)
-                (rawdir / "site_stats" / f"{db}.sql.gz").write_bytes(body)
-                break
-            except urllib.error.HTTPError as ex:
-                row.update({"status": ex.code, "articles": None})
-                if ex.code not in (429, 500, 502, 503, 504):
-                    break                                        # 404: this edition has no data file; recorded, not guessed
-                time.sleep(20 * attempt)
-            except Exception as ex:                              # recorded, never silently ignored
-                row.update({"status": None, "articles": None, "error": str(ex)[:200]})
-                time.sleep(20 * attempt)
+        try:
+            status, body, headers = get(url, S.UA)
+            row.update({"status": status, "sha256": hashlib.sha256(body).hexdigest(), "data_file_last_modified": headers.get("last-modified"),
+                        "articles": parse_site_stats(gzip.decompress(body).decode("utf-8", "replace"))})
+            (rawdir / "site_stats").mkdir(parents=True, exist_ok=True)
+            (rawdir / "site_stats" / f"{db}.sql.gz").write_bytes(body)
+            in_a_row = 0
+        except urllib.error.HTTPError as ex:                     # 404: this edition has no data file; recorded, not guessed
+            row.update({"status": ex.code, "articles": None, "retry_after": ex.headers.get("Retry-After") if ex.headers else None})
+            in_a_row = 0 if ex.code == 404 else in_a_row + 1
+        except Exception as ex:                                  # recorded, never silently ignored
+            row.update({"status": None, "articles": None, "error": str(ex)[:200]})
+            in_a_row += 1
+        if row.get("status") != 200:
+            print(f"  {db}: status {row.get('status')} {row.get('error', '')}", flush=True)
+        if row.get("status") in ASKED_TO_SLOW_DOWN or in_a_row >= MAX_FAILURES_IN_A_ROW:
+            write(out / "datafiles_stopped.json", {"stopped_at": db, "number_in_the_list": i + 1, "of": len(todo), "status": row.get("status"), "error": row.get("error"),
+                                                   "retry_after": row.get("retry_after"), "failures_in_a_row": in_a_row, "utc": now(),
+                                                   "editions_read": len(counts), "why": "the site asked for fewer requests, or did not answer several times in a row"})
+            write(out / "datafiles_sites_until_the_stop.json", sites + [row])
+            print("stopped: see datafiles_stopped.json", flush=True)
+            return 5                                             # an incomplete reading makes no table for the analysis
         row["retrieved_utc"] = now()
         sites.append(row)
         if row["iso639_3"] is None:

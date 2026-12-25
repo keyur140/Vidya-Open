@@ -82,7 +82,7 @@ jobs:
       - name: Cross-check, the same counters from Wikimedia's official data files
         id: datafiles
         continue-on-error: true
-        timeout-minutes: 40
+        timeout-minutes: 100
         run: |
           set -eu
           python scripts/confirmatory/study1_fetch.py datafiles --frozen "$FROZEN" --out "$OUT" --raw "$RAW" > "$OUT/datafiles_log.txt" 2>&1 || { tail -40 "$OUT/datafiles_log.txt"; exit 1; }
