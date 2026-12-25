@@ -3510,3 +3510,32 @@ the storybook sites of step 2 are the sources for the early years.
 #### In plain words (D75 addendum 1)
 When each package counts only for the subjects it teaches, the picture is much thinner than the registered count. Whether a language
 reaches a quarter of all subjects depends on its open textbook collections, so we read their subject lists next.
+
+### D75 addendum 2 (2026-12-25, 17:30 London): steps 3 and 4: the downloads, and the counting rules written before the count
+
+**Site check** (runs 51819660498 and 51820888573, tables in `runs/atlas_full/checks_51820888573/`): robots.txt allows our User-Agent on
+every address and refuses no AI crawler by name on any of the nine sites. The Open Textbook Library asks for 120 seconds between requests; the
+downloads keep to it. The data address of the Global Digital Library (api.digitallibrary.io) no longer exists; its main page answers. The first
+run stopped in its second step on a fault in my program (a local import hid the error class); it was corrected and run again.
+
+**Downloads** (workflow atlas-full, started at 17:30, each once): `wikimedia` (page, category, link-target and language-link tables of the 77
+open Wikibooks and 18 open Wikiversity editions), `sites` (PhET, OpenStax, StoryWeaver, and the page structure of African Storybook,
+Global Digital Library, Bloom Library and LibreTexts, so that their readers can be written), `otl` (every Open Textbook Library book).
+Only derived tables are kept: counts, subjects, languages and licences, never page copies.
+
+**Counting rules** (step 4). The subject names of a source are matched to ISCED-F fields with the keyword table of `strict_map.py`.
+Subject names that the table does not match are listed and stay without a field. Levels are those the catalogue gives each source.
+- Wikibooks and Wikiversity: a field counts for a language when its edition has at least one book in a category whose English name (the
+  local name in English editions) matches the table. This replaces the 10,000-article rule for these two projects, because the books are
+  counted directly. Sensitivity: at least 5 books. It replaces both the edition records and the Kiwix packages of the two projects.
+- PhET: a field counts for a language when at least one simulation of that subject is translated into it. Replaces the project-wide fields of step 1.
+- OpenStax: books in the state "live", by subject and language. Open Textbook Library: books under an open licence (CC BY, CC BY-SA, CC0,
+  GFDL, public domain), by subject and language; non-commercial ones only in the sensitivity analysis.
+- StoryWeaver, African Storybook, Bloom Library, Global Digital Library: a language with at least one book gets literacy (0021), language
+  acquisition (0231) and literature (0232) at levels 0 and 1, as structured material. Language names are matched to ISO 639-3 codes with the
+  registered code table and pycountry; names that do not match are listed.
+- Everything else is as in step 1.
+
+#### In plain words (D75 addendum 2)
+All nine sites allow our program. We download their lists once, slowly, and keep only numbers, subjects and languages. How these lists are
+counted is written down above, before counting.
