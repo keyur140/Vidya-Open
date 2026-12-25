@@ -3452,3 +3452,39 @@ was repaired. The analysis repeated afterwards in a scratch folder gives the sam
 Of the 7,078 living languages, we found open textbooks, courses or simulations for 119. For 6,959 we found none. If you take every subject, level and language
 together, some open material exists for 2.3% of the combinations. The counting is generous, because one package counts for all subjects. The editions that Wikimedia did not let us count
 make almost no difference to these totals; we checked that with its official files.
+
+## D75 (2026-12-25, 17:00 London): the full Atlas: the design, written before any count
+
+**Why.** The registered Atlas (D73) counts one Kiwix package for all 80 subjects at several levels. For 47 of the 119 languages with
+structured material the only such package is PhET, a set of science and maths simulations. On 25 December 2026 at 16:54 the author asked
+for "the whole Atlas" at the highest level, and at 16:57 approved eight new sources (StoryWeaver, African Storybook, Bloom Library, Global
+Digital Library, PhET, OpenStax, Open Textbook Library, LibreTexts), and more if needed, each shown to the author first.
+
+**What stays.** The registered result of D73 is not changed and stays the answer to the registered questions. Everything here is
+**exploratory**: it was designed after that result was seen (DEV-11).
+
+**Step 1, from the data we already have** (`scripts/atlas_full/strict_map.py`, `scripts/atlas_full/full_atlas.py names`):
+1. Each of the 2,728 Kiwix package names gets only the subjects its name says it covers: a keyword table on the topic part of the name
+   (for example `ted_mul_brain`: psychology, biology; `avanti_hi_rotation`: physics), or on the project for whole-project packages
+   (PhET: physics, chemistry, maths, biology, earth sciences). A general encyclopedia (Wikipedia, Vikidia, Klexikon and others, whole
+   edition) keeps all 80 subjects as reference material. Game, fan and humour sites count for no subject. Levels stay as registered.
+   The table was written from the names alone. Its first listing left 314 names without a subject; rules were added for them
+   (mostly TED topics) before any count, and 1 name (`wiki_en_all`) stays without a subject.
+2. A package is structured material if it is a course, textbook, simulation or graded exercise set (a fixed list of projects in the table).
+3. Wikimedia editions come from Wikimedia's data files (all 618 open editions, D73 addendum 2), threshold 10,000 articles as registered.
+4. The non-commercial mark is matched on the project of a package. The registered rule matched "mit" and "ted" anywhere in a name, so
+   `avanti_hi_limit` and the maps of the United Kingdom and the United States were treated as non-commercial.
+5. Textbook libraries (Wikibooks, Wikiversity, LibreTexts, Open Textbook Library) name no subject. Until their own subject lists are read,
+   step 1 reports two bounds: libraries counted for no subject, and for all 80.
+
+**Step 2, the approved sources.** Before reading, each site's licence and robots.txt are checked (rule D33). A site that refuses programs or
+AI crawlers by name is dropped and named, never bypassed. Downloads run once, on GitHub, slowly. The table of each source becomes
+evidence records: StoryWeaver, African Storybook, Bloom Library and Global Digital Library by language and reading level (levels 0 and 1,
+literacy 0021 and language 0231); PhET by simulation subject and translated language; OpenStax, Open Textbook Library and LibreTexts by
+subject and language. If Wikibooks and Wikiversity subject lists are needed, that source is shown to the author first.
+
+**Measures.** The same as the registered Atlas (plan 4.5), with exact 95% intervals, H1 and H2 described without a claim of significance.
+
+#### In plain words (D75)
+The registered Atlas stays as it is. Next to it we make a stricter Atlas, in which each package counts only for the subjects it really
+teaches, and we add the storybook and textbook sites the author approved. These rules were written down before counting.

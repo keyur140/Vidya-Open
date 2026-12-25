@@ -108,5 +108,16 @@
   "actual": "184 languages. South Levantine Arabic (ajp_Arab) is left out: the model knows it, but the frozen pipeline has no entry for it, because its code is not in the pipeline's language register. Santali (sat_Olck in FLORES-200) is run under the model's name sat_Beng.",
   "reason": "The pipeline of the registered commit is run unchanged.",
   "effect": "Descriptive part only; no hypothesis uses these languages. The frozen script check expects Bengali letters for Santali and rejects text in Ol Chiki letters, so a coverage near zero there says nothing about the translations."
+ },
+ {
+  "id": "DEV-11",
+  "date": "2026-12-25",
+  "decision": "D75",
+  "written_before_results": false,
+  "section": "4 Study 1",
+  "registered": "One Atlas, counted with the fixed mapping rules of section 4.3.",
+  "actual": "The registered Atlas is reported unchanged. Beside it, a full Atlas is counted with each package's real subjects, all 618 Wikimedia editions, and eight more sources approved by the author.",
+  "reason": "The registered rule lets one package count for all 80 subjects. The author asked for the whole Atlas at the highest level (25 December 2026, 16:54).",
+  "effect": "None on the registered result. The full Atlas is exploratory: it was designed after the registered result was seen."
  }
 ]
