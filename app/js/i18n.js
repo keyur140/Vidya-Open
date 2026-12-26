@@ -142,19 +142,24 @@
     obs.observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
   }
 
-  async function setLanguage(code, direction, numbers, tag) {
+  let generation = 0;                                   // only the latest call may change the page: an earlier call still waiting for
+  async function setLanguage(code, direction, numbers, tag) {   // its file (e.g. the course screen's) must not win after leaving it
+    const mine = ++generation;
     restore(); num = numbers || null; plurals = null; pr = null;
     lang = code || "eng"; dir = direction || "ltr"; dict = null; meta = null; patterns = [];
-    if (avail === null) { try { avail = await (await fetch("data/ui/index.json")).json(); } catch (e) { avail = []; } }
+    if (avail === null) { let a = []; try { a = await (await fetch("data/ui/index.json")).json(); } catch (e) { a = []; } if (avail === null) avail = a; }
+    if (mine !== generation) return false;
     if (lang !== "eng" && avail.includes(lang)) {             // languages without an interface file stay in English (no failed request)
-      try {
-        const j = await (await fetch("data/ui/" + lang + ".json")).json();
+      let j = null;
+      try { j = await (await fetch("data/ui/" + lang + ".json")).json(); } catch (e) { j = null; }   // no interface file for this language: stay in English
+      if (mine !== generation) return false;
+      if (j) {
         dict = j.strings || null; dir = j.direction || dir;
         plurals = j.plurals || null;
         try { pr = plurals && tag && window.Intl && Intl.PluralRules ? new Intl.PluralRules(tag) : null; } catch (e) { pr = null; }
         meta = { translated: j.translated, total: j.strings_total, status: j.status };
         if (dict) compile();
-      } catch (e) { dict = null; }                      // no interface file for this language: stay in English
+      }
     }
     document.documentElement.lang = lang === "eng" ? "en" : lang;
     document.documentElement.dir = dict ? dir : "ltr";

@@ -3828,3 +3828,19 @@ is the label code of the build moved into its own function, with byte-identical 
 `data/added/frozen_packs_0.1.0_parts.json`, written by `scripts/release/frozen_parts_record.py` from the registered commit 7bdf0c5.
 I tried the test against a changed fact status and a changed lesson title; it failed both times.
 The maths pack was built again for `verify.py`: only its version field changed (0.1.0 to 0.2.0).
+
+### D76 addendum 3 (2026-12-26, 23:46 London): two app changes before the release: the About page, and a language fault on Back
+
+**About page.** It said "The study is preregistered on OSF (registration in review)". The registration was made on 17 December 2026, so the words
+in brackets were out of date. They are removed in English and in the 16 translations (the bracketed part of each translation, nothing else; each
+result was read). No new sentence had to be translated.
+
+**A fault found by a browser test.** `tests/e2e/app_language_isolation_e2e.py` checks that leaving the language course shows the next screen in the
+app's own language. On the candidate it failed in about 1 run of 4, and after the About change in 10 of 10 runs: going Back from the course screen
+could show Settings in the course's language (here Gujarati). The cause is in `app/js/i18n.js`: switching the interface language waits for the
+language file, and when two switches overlap, the older one (the course screen's) could finish last and win. Now only the latest switch may change
+the page. With the fix the test passed 5 runs of 5. It is not in the GitHub browser job; it ran with the other browser tests before every release.
+
+#### In plain words (D76 addendum 3)
+The About page no longer says that the registration is still being reviewed. And we fixed a small fault: after the language course, the Back
+button could leave the screen in the course's language instead of yours.

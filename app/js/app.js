@@ -1932,7 +1932,7 @@
           <li><b>Smart offline search</b> that forgives spelling mistakes and understands everyday words.</li>
           <li><b>Learning science.</b> Reviews come back after 1, 3, 7, 21 and 60 days, and mastery allows for lucky guesses.</li>
           <li><b>For everyone.</b> Keyboard and screen-reader friendly, checked for colour contrast, with bigger text and a dark battery-saving look.</li>
-          <li><b>Open science.</b> The study is preregistered on OSF (registration in review), and every run is saved with its fingerprints so anyone can repeat it.</li></ul></div>
+          <li><b>Open science.</b> The study is preregistered on OSF, and every run is saved with its fingerprints so anyone can repeat it.</li></ul></div>
       <div class="card"><b>Teachers and reviewers</b><p class="muted">An adult profile can open Settings → Review lessons, check every fact of a waiting lesson and approve it by name. An approval counts only for the exact text that was read. Approvals can be exported and imported, for example to share them across a school. Approving never overrides a source that disagrees.</p></div>
       <div class="card"><b>Made by</b><p>KEYUR SHAILESHKUMAR PATEL (ORCID <span data-nonum data-notr dir="ltr">0009-0008-5261-043X</span>)<br>MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; KP26 Research Lab, London, UK.<br>
       <span class="muted">Conducted independently; not an official Brunel University London project.</span></p></div>
