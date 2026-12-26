@@ -241,20 +241,6 @@ Four small open models on Ollama, temperature 0, one fixed seed, every prompt as
 
 H5 is supported for 2 of 4 models and not supported for 2. One machine, one run for each model; nothing here says how other small models or other hardware behave.
 
-## Registered check of the lesson finder on new searches (25 December 2026, run once)
-
-Plan section 6d-3: 80 searches written after the freeze, the finder not changed before scoring. The lessons were drawn by seed, a separate AI writer that had not seen the finder wrote the searches, fixed rules decided which were kept, and the set was committed before the finder was run on it (DECISIONS.md D72 addenda 1 and 2). Measure: the lesson that the search was written for is among the first 3 results, on the 167 lessons of the registered build. Files: `data/search/confirmatory_queries.json`, `runs/search/confirmatory_eval.json`.
-
-| Searches | Old search | Finder without its word list | Finder |
-|---|---|---|---|
-| **All** (80) | 13 | 60 | **65 of 80 (exact 95% interval 71% to 89%)** |
-| Spelling slips (20) | 1 | 20 | 20 of 20 |
-| Everyday words (38) | 2 | 23 | 26 of 38 |
-| Questions (10) | 0 | 7 | 9 of 10 |
-| Partial words (12) | 10 | 10 | 10 of 12 |
-
-The development searches, which the finder's author wrote in November, give 78 of 80 on the same build (old search 29, without the word list 67). Not the registered measure: the same new searches on the 780 English lessons of the starter and added packs of this build give 54 of 80 (exact 95% interval 56% to 78%). Every miss is listed in the result file (15 on the registered build). The searches were written by an AI, not collected from learners.
-
 ## Registered study: the Free Education Atlas (Study 1; downloaded once and analysed once, 25 December 2026)
 
 Plan section 4. Every field, level and living language is one cell: 5,096,160 cells. **The registered result is too low for part of the languages:** 294 of the 612 open Wikimedia editions asked for their article count were refused with "429 Too Many Requests" and count as missing, as the plan says. The registered download program also reads an address that Wikimedia's robots.txt disallows; the author allowed this as an exception for this one program (DECISIONS.md D73 and its addenda). Brackets: exact 95% intervals. Files: `runs/confirmatory/study1/`.
@@ -301,6 +287,35 @@ Plan section 6d-2, descriptive: no hypothesis is tested. Each key point of the O
 | Checked in November 2026 (before registration) | 7,237 | 146 (2.02%; 1.71% to 2.37%) | 18 (0.25%; 0.15% to 0.39%) | 0 |
 
 Lessons in which every key point has at least one other family ("official-confirmed"): 2 of 10,119. Lessons with a contradiction: 0. A key point that no other family states is not shown to be wrong: most key points are teaching sentences that other publishers do not write in the same form.
+
+## Registered study: translation check on FLORES-200 (Study 5; finished 26 December 2026)
+
+Plan section 6f. The frozen pipeline of the registered commit translated the FLORES-200 devtest sentences (professional translations, CC BY-SA 4.0): all 1,012 into each of the 16 app languages and 200 drawn sentences into 184 other languages. A sentence is accepted when every part passes the automatic checks. Scores: chrF++ against the one human translation (sacreBLEU 2.6.0). Files: `runs/confirmatory/study5/` (DECISIONS.md D74 and its addenda; the texts themselves are not in the repository).
+
+- **H5a** (accepted sentences score higher; one-sided Wilcoxon signed-rank on the 16 per-language differences): W = 133, p = 0.000076, supported at alpha 0.05. Languages left out: 0.
+- **H5b** (every accepted output keeps every number and sign): 0 exceptions in 13,603 accepted outputs, holds.
+- Within each language (one-sided Mann-Whitney U, Holm; secondary): higher for accepted sentences in 8 of 16.
+
+| Language | Accepted | chrF++ accepted | chrF++ rejected | Difference | Holm p | chrF++ S1 / S0 on accepted |
+|---|---|---|---|---|---|---|
+| Amharic | 734 of 1,012 (72.5%) | 39.48 | 31.85 | +7.63 | under 0.0001 | 39.48 / 38.11 |
+| Bengali | 778 of 1,012 (76.9%) | 46.56 | 43.71 | +2.85 | 0.0196 | 46.56 / 46.05 |
+| Dari | 836 of 1,012 (82.6%) | 50.40 | 46.03 | +4.37 | 0.0007 | 50.40 / 50.37 |
+| French | 966 of 1,012 (95.5%) | 68.02 | 66.81 | +1.21 | 0.9546 | 68.02 / 67.87 |
+| Gujarati | 769 of 1,012 (76.0%) | 50.35 | 49.29 | +1.06 | 0.9388 | 50.35 / 49.91 |
+| Hausa | 895 of 1,012 (88.4%) | 50.51 | 42.42 | +8.10 | under 0.0001 | 50.51 / 49.98 |
+| Hindi | 778 of 1,012 (76.9%) | 53.52 | 54.36 | -0.83 | 1.0000 | 53.52 / 53.52 |
+| Indonesian | 972 of 1,012 (96.0%) | 66.72 | 67.51 | -0.80 | 1.0000 | 66.72 / 66.73 |
+| Mandarin Chinese (Simplified) | 680 of 1,012 (67.2%) | 22.81 | 16.68 | +6.13 | under 0.0001 | 22.81 / 21.77 |
+| Portuguese | 971 of 1,012 (96.0%) | 68.30 | 61.29 | +7.01 | 0.0128 | 68.30 / 68.30 |
+| Russian | 782 of 1,012 (77.3%) | 53.79 | 52.03 | +1.76 | 0.6420 | 53.79 / 53.72 |
+| Southern Pashto | 830 of 1,012 (82.0%) | 37.36 | 35.74 | +1.62 | 0.4856 | 37.36 / 37.26 |
+| Spanish | 972 of 1,012 (96.0%) | 52.88 | 50.26 | +2.63 | 0.3020 | 52.88 / 52.86 |
+| Standard Arabic | 912 of 1,012 (90.1%) | 50.85 | 47.38 | +3.47 | 0.0937 | 50.85 / 50.82 |
+| Swahili | 959 of 1,012 (94.8%) | 58.41 | 51.30 | +7.11 | 0.0003 | 58.41 / 58.00 |
+| Urdu | 769 of 1,012 (76.0%) | 47.04 | 44.03 | +3.01 | 0.0026 | 47.04 / 46.79 |
+
+Other languages (descriptive): 184 scored; 26,322 of 36,800 sentences accepted (71.5%); accepted sentences have the higher mean chrF++ in 160 of the 183 with both groups; numbers and signs lost in accepted outputs: 0. Santali accepted none, because the frozen script check expects Bengali letters (DEV-10). S0 is the first pass of the frozen code (beam 3, DEV-9). A sentence that is easy to translate may both pass the checks and score higher: the test shows that accepted sentences score higher, not why.
 
 ## 3-source fact check of the added English lessons (after registration)
 

@@ -3737,3 +3737,50 @@ textbook sites are added, about 2 cells in 1,000 of the map of subjects, school 
 material. 233 of the 7,078 living languages have at least some, mostly for young children. Only 12 languages have it for
 a quarter of their subjects and levels, and none has any at doctorate level. Most of the world's languages still have
 none.
+
+### D74 addendum 2 (2026-12-26, 23:00 London): Study 5: the result
+
+**The run.** One run, 25 December 15:42 to 26 December 22:45 London, all 200 languages: the 16 lesson languages on 1,012 sentences each and
+184 other languages on the 200 drawn sentences, 52,992 sentences in all. It stopped twice and went on each time with the unfinished
+languages, as the run rule says: the stop for lack of memory of addendum 1, and a restart of the workspace between 13:22:45 and 13:26 London
+on 26 December, when 113 languages were done (the language being translated then was started again at 13:27:03). No setting, sample or
+order was changed. The scores were computed once, at 22:47 to 22:50 London, after the last language was stored; none had been looked at before.
+`runs/confirmatory/study5/result.json` has the SHA-256 `86d34de21219657927f07b7bf4d5df5e4c05e32f71893f8739e708cb1ec0611a`; `manifest.json` lists the
+fingerprints of the program, the frozen pipeline, the inputs, the translated texts (kept outside the repository) and every record.
+Signatures: chrF++ `nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0`, spBLEU `tok:flores200`, scipy 1.18.1.
+No sentence is in the repository. The run records name, as the frozen checks report them, why a part was refused; in 3,221 places that
+includes single words that were written in another script (4,243 words, such as a loanword next to its English form), and in 11 places
+the English glossary terms that were missing. These words are kept as the program wrote them.
+
+**H5a (registered test): supported.** In 14 of the 16 lesson languages the accepted sentences have a higher mean chrF++ than the rejected
+ones; in Hindi (-0.83) and Indonesian (-0.80) it is lower. One-sided Wilcoxon signed-rank test on the 16 differences: W = 133, p = 0.000076
+(α = 0.05). No language was left out: every one had accepted and rejected sentences. Differences in chrF++ points: Hausa 8.10, Amharic 7.63,
+Swahili 7.11, Portuguese 7.01, Chinese 6.13, Dari 4.37, Arabic 3.47, Urdu 3.01, Bengali 2.85, Spanish 2.63, Russian 1.76, Pashto 1.62,
+French 1.21, Gujarati 1.06, Indonesian -0.80, Hindi -0.83.
+- Secondary, within each language (one-sided Mann-Whitney U, Holm): higher for accepted sentences in 8 of 16 (Amharic, Bengali, Chinese,
+  Dari, Hausa, Portuguese, Swahili, Urdu); not shown in the other 8.
+- Added check, no decision rests on it: on the sentences that the splitter left whole the Wilcoxon p is 0.00015, and 7 of 16 languages
+  are higher within the language.
+
+**H5b (registered rule): holds.** 13,603 sentences were accepted in the 16 lesson languages, and every one keeps every number and sign
+of its source (rules T1 and T2 on the whole sentence): 0 exceptions. In the 184 other languages there is no exception either (26,322 accepted).
+
+**Descriptive.**
+- Coverage (accepted sentences): lesson languages 13,603 of 16,192 (84.0%), from 67.2% (Chinese) to 96.1% (Indonesian, Spanish);
+  other languages 26,322 of 36,800 (71.5%), median 77.5%, 35 languages under 50% and 54 at 90% or more.
+- Santali accepted nothing, as DEV-10 expected (the frozen script check expects Bengali letters). Greek accepted 4 of 200 and Kabiyè
+  26 of 200; I have not looked into why.
+- In 160 of the 183 other languages with both groups the accepted sentences have the higher mean chrF++ (median difference 4.09 points).
+- S1 against the first pass S0, on the accepted sentences: the mean chrF++ is higher in 15 of 16 lesson languages, by 0.31 points on average
+  (0.22 against the second first pass with beam 4, DEV-9). 1,571 lesson-language sentences were accepted only after a retry.
+- Numbers and signs kept on all 16,192 lesson-language sentences: S1 15,740, S0 15,601, S0 with beam 4 15,616.
+
+**Limits, as written in D74.** This shows that accepted sentences score higher, not why: a sentence that is easy to translate may both pass
+the checks and score higher. Each sentence has one human translation. FLORES sentences are news and travel texts, not lessons, and the
+model's makers used FLORES-200 to evaluate it. In Hindi and Indonesian the checks did not pick the better sentences on this measure.
+
+#### In plain words (D74 addendum 2)
+When the app's automatic checks accept a translation, it is on average closer to a professional translation than the ones they refuse.
+That held in 14 of the 16 app languages, and the test we registered beforehand says it is very unlikely to be chance. In Hindi and
+Indonesian it went slightly the other way. Not one accepted translation lost or changed a number or a sign. The checks accept about 84 in
+100 sentences in the app languages and about 72 in 100 in the other 184 languages.

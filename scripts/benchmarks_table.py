@@ -321,6 +321,37 @@ def main():
         w(f"\nLessons in which every key point has at least one other family (\"official-confirmed\"): {SB['lessons_official_confirmed']:,} of "
           f"{SB['lessons_with_every_key_point_checked']:,}. Lessons with a contradiction: {SB['lessons_with_a_contradiction']:,}. "
           'A key point that no other family states is not shown to be wrong: most key points are teaching sentences that other publishers do not write in the same form.\n')
+    # Study 5 of the registered plan (translation check on FLORES-200, plan 6f; D74), from its result file
+    if os.path.exists('runs/confirmatory/study5/result.json'):
+        R5 = J('runs/confirmatory/study5/result.json')
+        T5, L5 = R5['tests'], R5['languages']
+        h5a, h5b, mw5 = T5['H5a'], T5['H5b'], T5['within_language_mann_whitney_holm']
+        lesson5 = [c for c in L5 if L5[c]['part'] == 'a']
+        other5 = [c for c in L5 if L5[c]['part'] == 'b']
+        f2 = lambda x: '' if x is None else f"{x:.2f}"
+        w('## Registered study: translation check on FLORES-200 (Study 5; finished 26 December 2026)\n')
+        w('Plan section 6f. The frozen pipeline of the registered commit translated the FLORES-200 devtest sentences (professional translations, CC BY-SA 4.0): '
+          'all 1,012 into each of the 16 app languages and 200 drawn sentences into 184 other languages. A sentence is accepted when every part passes the '
+          'automatic checks. Scores: chrF++ against the one human translation (sacreBLEU ' + R5['signatures']['sacrebleu'] + '). '
+          'Files: `runs/confirmatory/study5/` (DECISIONS.md D74 and its addenda; the texts themselves are not in the repository).\n')
+        w(f"- **H5a** (accepted sentences score higher; one-sided Wilcoxon signed-rank on the 16 per-language differences): W = {h5a['statistic']:.0f}, "
+          f"p = {h5a['p']:.6f}, {'supported' if h5a['supported'] else 'not supported'} at alpha 0.05. Languages left out: {len(h5a['languages_left_out'])}.")
+        w(f"- **H5b** (every accepted output keeps every number and sign): {h5b['exceptions']} exceptions in {h5b['accepted_outputs']:,} accepted outputs, "
+          f"{'holds' if h5b['holds'] else 'fails'}.")
+        w(f"- Within each language (one-sided Mann-Whitney U, Holm; secondary): higher for accepted sentences in {sum(v['higher_for_accepted'] for v in mw5.values())} of {len(mw5)}.\n")
+        w('| Language | Accepted | chrF++ accepted | chrF++ rejected | Difference | Holm p | chrF++ S1 / S0 on accepted |')
+        w('|---|---|---|---|---|---|---|')
+        for c in sorted(lesson5, key=lambda c: L5[c]['name']):
+            d = L5[c]; s = d['on_accepted_s1_vs_s0']
+            w(f"| {d['name']} | {d['accepted']:,} of {d['sentences']:,} ({100 * d['coverage']:.1f}%) | {f2(d['mean_chrfpp_accepted'])} | {f2(d['mean_chrfpp_rejected'])} | "
+              f"{d['mean_chrfpp_accepted'] - d['mean_chrfpp_rejected']:+.2f} | {(f"{mw5[c]['p_holm']:.4f}" if mw5[c]['p_holm'] >= 0.0001 else 'under 0.0001')} | {f2(s['s1_chrfpp'])} / {f2(s['s0_chrfpp'])} |")
+        D5 = T5['descriptive_other_languages']
+        na, ns = sum(L5[c]['accepted'] for c in other5), sum(L5[c]['sentences'] for c in other5)
+        w(f"\nOther languages (descriptive): {D5['languages_scored']} scored; {na:,} of {ns:,} sentences accepted ({100 * na / ns:.1f}%); "
+          f"accepted sentences have the higher mean chrF++ in {D5['with_a_higher_mean_for_accepted']} of the {D5['with_both_groups']} with both groups; "
+          f"numbers and signs lost in accepted outputs: {D5['accepted_exceptions_numbers_and_signs']}. "
+          'Santali accepted none, because the frozen script check expects Bengali letters (DEV-10). S0 is the first pass of the frozen code (beam 3, DEV-9). '
+          'A sentence that is easy to translate may both pass the checks and score higher: the test shows that accepted sentences score higher, not why.\n')
     # 3-source fact check of the added lessons (frozen verifier, plan rule 6d-5; not the registered confirmatory run)
     if os.path.exists('runs/verify3_added/summary.json'):
         S = J('runs/verify3_added/summary.json')
