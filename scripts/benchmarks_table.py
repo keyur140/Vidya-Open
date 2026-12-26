@@ -272,6 +272,32 @@ def main():
         if not full:
             w('The added check from Wikimedia\'s data files is not available (DECISIONS.md D73 addenda).\n')
         w('Existing material is not the same as good material, and H1 and H2 are descriptive, without a significance claim (plan 2b, 4.6, 4.7).\n')
+    # the full Atlas (exploratory, D75 and its addenda), from its result file; not a registered result
+    if os.path.exists('runs/atlas_full/reading_full.json'):
+        FA2 = J('runs/atlas_full/reading_full.json'); NM = J('runs/atlas_full/reading_names.json')
+        pcf = lambda x: f"{100 * x:.2f}%"
+        shf = lambda v: f"{v['k']:,} of {v['n']:,} ({pcf(v['p'])}; {pcf(v['ci95'][0])} to {pcf(v['ci95'][1])})"
+        w('## Exploratory: the full Atlas (D75; designed after the registered Atlas was seen, DEV-11)\n')
+        w('Each Kiwix package counts only for the subjects its name says it covers, and the sources the author approved on 25 December 2026 '
+          'were read once on GitHub: ' + ', '.join(k.replace('_', ' ') for k, v in FA2['sources_read'].items() if v) + '. Not read: '
+          + (', '.join(k.replace('_', ' ') for k, v in FA2['sources_read'].items() if not v) or 'none') + ' (its list needs a key). African Storybook gives its languages as numbers without names, so its books count for no language; StoryWeaver ignores the language filter of its list, so only the languages of a sample of 2,000 books count (D75 addenda 4 and 7). '
+          'The registered result above stays the answer to the registered questions. Brackets: exact 95% intervals. Files: `runs/atlas_full/`.\n')
+        w('| Measure | Full Atlas | With non-commercial material | Wikibooks and Wikiversity subjects from 5 books |')
+        w('|---|---|---|---|')
+        rows3 = [FA2['full'], FA2['sensitivity_including_non_commercial'], FA2['sensitivity_wikibooks_wikiversity_at_least_5_books']]
+        for k, nm in (('share_cells_structured_open', 'Cells with structured open material'), ('share_cells_any_open', 'Cells with any open material'),
+                      ('languages_with_zero_structured_open', 'Living languages with no structured open material'),
+                      ('languages_with_structured_ge_25pct', 'Living languages with structured material in at least 25% of their cells (as H1)')):
+            w(f"| {nm} | " + ' | '.join(shf(r['primary'][k]) for r in rows3) + ' |')
+        w('| Languages with structured material for early years only, against bachelor\'s level only (as H2) | '
+          + ' | '.join(f"{r['tests']['H2']['early_only']:,} against {r['tests']['H2']['tertiary_only']:,}" for r in rows3) + ' |')
+        lv = FA2['full']['per_level_languages_with_structured']
+        w('\nLanguages with structured material, by level 0 to 8: ' + ', '.join(f"{lv[str(i)]['k']:,}" for i in range(9)) + '. '
+          'Evidence records by source: ' + ', '.join(f"{k.replace('_', ' ')} {v:,}" for k, v in sorted(FA2['records_by_source'].items())) + '. '
+          f"Step 1 (package names only) gave {shf(NM['libraries_none']['primary']['share_cells_structured_open'])} to "
+          f"{shf(NM['libraries_all']['primary']['share_cells_structured_open'])} structured cells. "
+          'Categories of Wikibooks and Wikiversity that the subject table could not match count for no subject; the counts of every unmatched '
+          'name are in the result file. Exploratory: no significance claim.\n')
     # Study 4b of the registered plan (cross-check of the England lessons, plan 6d-2; D72), from its summary file
     if os.path.exists('runs/oak/study4b/summary.json'):
         SB = J('runs/oak/study4b/summary.json')

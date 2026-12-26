@@ -3688,3 +3688,52 @@ the fields that are kept and the counting rules are unchanged. The count is made
 The Open Textbook Library allows one request every two minutes, so reading its whole list takes almost six hours. That is
 longer than GitHub allows for one job, and my reader kept nothing until the end, so the first full try was lost. The
 reader now saves after every page and works in two parts. Nothing about what is counted has changed.
+
+### D75 addendum 9 (2026-12-26, 08:45 London): the full Atlas: the result (exploratory)
+
+**The last download.** The Open Textbook Library was read in two parts (addendum 8): run 51878016840 read pages 1 to 165
+(01:32 to 07:03 London) and run 51913087589 read pages 166 to 207 (07:05 to 08:28). All 207 pages were answered (status
+200); 1,932 books, each once. The count (`python3 scripts/atlas_full/full_atlas.py full`) was run once, at 08:29 London,
+after every rule had been committed. Result file: `runs/atlas_full/reading_full.json`.
+
+**Sources.** Read and counted: Wikibooks and Wikiversity (from Wikimedia's data files), PhET, OpenStax, Open Textbook
+Library, LibreTexts, StoryWeaver and Global Digital Library. Read but counting for no language: African Storybook, whose
+list gives languages as numbers without names. Not read: Bloom Library, whose list answers only with a key. StoryWeaver
+counts only for the languages of its sample of 2,000 books, because its list ignores the language filter. Evidence records
+by source: PhET 15,798, LibreTexts 4,181, Open Textbook Library 1,914, Wikibooks 939, Wikiversity 472, Global Digital
+Library 166, OpenStax 73, StoryWeaver 62. 28,121 Wikibooks categories and 24,353 Wikiversity categories match no subject
+in the table and count for none; most are in languages other than English and have no English name (addendum 6).
+
+**The result** (exploratory; table in BENCHMARKS.md):
+- Cells with structured open material: 9,728 of 5,096,160, 0.19% (exact 95% interval 0.19% to 0.19%). Step 1, from the
+  package names alone, gave 0.06% to 0.62%; the result lies between the two bounds.
+- Cells with any open material: 101,045, 1.98% (1.97% to 1.99%).
+- Living languages with no structured open material: 6,845 of 7,078 (96.71%); so 233 languages have some.
+- Living languages with structured material in at least 25% of their cells: 12 of 7,078, 0.17% (0.09% to 0.30%). As
+  in the registered Atlas this is far under the 10% of H1.
+- Languages with structured material for early years only, against bachelor's level only: 117 against 0. The
+  storybook and simulation sources add early-years material in many languages; no language has material only at
+  bachelor's level.
+- Languages with structured material by level 0 to 8: 178, 233, 116, 116, 70, 116, 116, 17, 0.
+- Highest structured share: English 57.6% of its cells, then Italian 41.7%, French 40.4%, Portuguese 36.5%.
+- Gini coefficient of structured coverage across languages: 0.988; median language: 0%.
+- Sensitivity: with non-commercial material 9,785 structured cells and the same 12 languages; with Wikibooks and
+  Wikiversity subjects only from 5 books, 7,339 cells and 6 languages.
+
+**Against the registered Atlas.** The registered result (D73 addendum 3) found structured material for 119 languages in at
+least 25% of their cells and 0.95% structured cells, because it counted one Kiwix package, often PhET, for all 80
+subjects. Counting each package only for its own subjects gives far fewer structured cells (0.19%) and only 12 languages
+at 25% or more, while the new sources raise the number of languages with some structured material from 119 to 233. The
+registered result is not changed and stays the answer to the registered questions; this reading is exploratory because it
+was designed after that result was seen (DEV-11). I did not change any rule after the count.
+
+**Limits.** Bloom Library and African Storybook add nothing; StoryWeaver only its sample; most non-English Wikibooks and
+Wikiversity categories are not matched, which makes those languages lower; existing material is not the same as good
+material.
+
+#### In plain words (D75 addendum 9)
+The full Atlas is finished. When each package counts only for the subjects it really teaches, and the storybook and
+textbook sites are added, about 2 cells in 1,000 of the map of subjects, school levels and languages have structured open
+material. 233 of the 7,078 living languages have at least some, mostly for young children. Only 12 languages have it for
+a quarter of their subjects and levels, and none has any at doctorate level. Most of the world's languages still have
+none.

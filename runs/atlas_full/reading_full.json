@@ -1,0 +1,1737 @@
+{
+ "exploratory": true,
+ "full": {
+  "per_level_languages_with_structured": {
+   "0": {
+    "ci95": [
+     0.021626671866207956,
+     0.029068157245302925
+    ],
+    "k": 178,
+    "n": 7078,
+    "p": 0.025148346990675332
+   },
+   "1": {
+    "ci95": [
+     0.02888493101438958,
+     0.03734332099456933
+    ],
+    "k": 233,
+    "n": 7078,
+    "p": 0.03291890364509748
+   },
+   "2": {
+    "ci95": [
+     0.01356080244403813,
+     0.01962460403389714
+    ],
+    "k": 116,
+    "n": 7078,
+    "p": 0.016388810398417632
+   },
+   "3": {
+    "ci95": [
+     0.01356080244403813,
+     0.01962460403389714
+    ],
+    "k": 116,
+    "n": 7078,
+    "p": 0.016388810398417632
+   },
+   "4": {
+    "ci95": [
+     0.007717468968054151,
+     0.012478864510939556
+    ],
+    "k": 70,
+    "n": 7078,
+    "p": 0.009889799378355468
+   },
+   "5": {
+    "ci95": [
+     0.01356080244403813,
+     0.01962460403389714
+    ],
+    "k": 116,
+    "n": 7078,
+    "p": 0.016388810398417632
+   },
+   "6": {
+    "ci95": [
+     0.01356080244403813,
+     0.01962460403389714
+    ],
+    "k": 116,
+    "n": 7078,
+    "p": 0.016388810398417632
+   },
+   "7": {
+    "ci95": [
+     0.0013997450648180348,
+     0.0038427517930095098
+    ],
+    "k": 17,
+    "n": 7078,
+    "p": 0.0024018084204577564
+   },
+   "8": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   }
+  },
+  "primary": {
+   "gini_structured_coverage_across_languages": 0.988179761046088,
+   "languages_with_structured_ge_25pct": {
+    "ci95": [
+     0.0008763321202660269,
+     0.0029596376826520492
+    ],
+    "k": 12,
+    "n": 7078,
+    "p": 0.0016953941791466515
+   },
+   "languages_with_zero_structured_open": {
+    "ci95": [
+     0.9626566790054307,
+     0.9711150689856104
+    ],
+    "k": 6845,
+    "n": 7078,
+    "p": 0.9670810963549025
+   },
+   "median_language_structured_coverage": 0.0,
+   "share_cells_any_open": {
+    "ci95": [
+     0.019706813153936444,
+     0.01994908118994551
+    ],
+    "k": 101045,
+    "n": 5096160,
+    "p": 0.01982767417035572
+   },
+   "share_cells_structured_open": {
+    "ci95": [
+     0.001871176639020942,
+     0.0019471675943869078
+    ],
+    "k": 9728,
+    "n": 5096160,
+    "p": 0.0019088882609651187
+   }
+  },
+  "tests": {
+   "H1": {
+    "alternative": "less",
+    "holm_threshold": 0.025,
+    "k": 12,
+    "n": 7078,
+    "p": 0.0,
+    "p0": 0.1,
+    "reject_h0": true
+   },
+   "H2": {
+    "alternative": "early > tertiary",
+    "early_only": 117,
+    "holm_threshold": 0.05,
+    "p": 6.018531076210112e-36,
+    "reject_h0": true,
+    "tertiary_only": 0
+   }
+  },
+  "top_languages": [
+   {
+    "any": 0.6917,
+    "code": "eng",
+    "structured": 0.5764
+   },
+   {
+    "any": 0.6111,
+    "code": "ita",
+    "structured": 0.4167
+   },
+   {
+    "any": 0.6056,
+    "code": "fra",
+    "structured": 0.4042
+   },
+   {
+    "any": 0.5875,
+    "code": "por",
+    "structured": 0.3653
+   },
+   {
+    "any": 0.5611,
+    "code": "ces",
+    "structured": 0.3556
+   },
+   {
+    "any": 0.5847,
+    "code": "zho",
+    "structured": 0.35
+   },
+   {
+    "any": 0.575,
+    "code": "spa",
+    "structured": 0.3458
+   },
+   {
+    "any": 0.5528,
+    "code": "deu",
+    "structured": 0.3278
+   },
+   {
+    "any": 0.5736,
+    "code": "jpn",
+    "structured": 0.3181
+   },
+   {
+    "any": 0.5625,
+    "code": "rus",
+    "structured": 0.3167
+   },
+   {
+    "any": 0.5458,
+    "code": "nld",
+    "structured": 0.3
+   },
+   {
+    "any": 0.5417,
+    "code": "ara",
+    "structured": 0.2528
+   },
+   {
+    "any": 0.5306,
+    "code": "swe",
+    "structured": 0.2278
+   },
+   {
+    "any": 0.5264,
+    "code": "kor",
+    "structured": 0.2194
+   },
+   {
+    "any": 0.5194,
+    "code": "ind",
+    "structured": 0.2139
+   },
+   {
+    "any": 0.5111,
+    "code": "cat",
+    "structured": 0.2
+   },
+   {
+    "any": 0.5125,
+    "code": "fin",
+    "structured": 0.2
+   },
+   {
+    "any": 0.5083,
+    "code": "hun",
+    "structured": 0.1889
+   },
+   {
+    "any": 0.5056,
+    "code": "ron",
+    "structured": 0.1819
+   },
+   {
+    "any": 0.5083,
+    "code": "aze",
+    "structured": 0.1792
+   }
+  ]
+ },
+ "reading": "full (D75): step 1 plus the approved sources",
+ "records_by_source": {
+  "global_digital_library": 166,
+  "libretexts": 4181,
+  "open_textbook_library": 1914,
+  "openstax": 73,
+  "phet": 15798,
+  "storyweaver": 62,
+  "wikibooks": 939,
+  "wikiversity": 472
+ },
+ "sensitivity_including_non_commercial": {
+  "per_level_languages_with_structured": {
+   "0": {
+    "ci95": [
+     0.021626671866207956,
+     0.029068157245302925
+    ],
+    "k": 178,
+    "n": 7078,
+    "p": 0.025148346990675332
+   },
+   "1": {
+    "ci95": [
+     0.02888493101438958,
+     0.03734332099456933
+    ],
+    "k": 233,
+    "n": 7078,
+    "p": 0.03291890364509748
+   },
+   "2": {
+    "ci95": [
+     0.01356080244403813,
+     0.01962460403389714
+    ],
+    "k": 116,
+    "n": 7078,
+    "p": 0.016388810398417632
+   },
+   "3": {
+    "ci95": [
+     0.01356080244403813,
+     0.01962460403389714
+    ],
+    "k": 116,
+    "n": 7078,
+    "p": 0.016388810398417632
+   },
+   "4": {
+    "ci95": [
+     0.007717468968054151,
+     0.012478864510939556
+    ],
+    "k": 70,
+    "n": 7078,
+    "p": 0.009889799378355468
+   },
+   "5": {
+    "ci95": [
+     0.01356080244403813,
+     0.01962460403389714
+    ],
+    "k": 116,
+    "n": 7078,
+    "p": 0.016388810398417632
+   },
+   "6": {
+    "ci95": [
+     0.01356080244403813,
+     0.01962460403389714
+    ],
+    "k": 116,
+    "n": 7078,
+    "p": 0.016388810398417632
+   },
+   "7": {
+    "ci95": [
+     0.0020609887574060777,
+     0.004871887951648695
+    ],
+    "k": 23,
+    "n": 7078,
+    "p": 0.0032495055100310822
+   },
+   "8": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   }
+  },
+  "primary": {
+   "gini_structured_coverage_across_languages": 0.9882122745556741,
+   "languages_with_structured_ge_25pct": {
+    "ci95": [
+     0.0008763321202660269,
+     0.0029596376826520492
+    ],
+    "k": 12,
+    "n": 7078,
+    "p": 0.0016953941791466515
+   },
+   "languages_with_zero_structured_open": {
+    "ci95": [
+     0.9626566790054307,
+     0.9711150689856104
+    ],
+    "k": 6845,
+    "n": 7078,
+    "p": 0.9670810963549025
+   },
+   "median_language_structured_coverage": 0.0,
+   "share_cells_any_open": {
+    "ci95": [
+     0.01971326925125206,
+     0.01995557601293026
+    ],
+    "k": 101078,
+    "n": 5096160,
+    "p": 0.019834149634234403
+   },
+   "share_cells_structured_open": {
+    "ci95": [
+     0.001882250873365749,
+     0.0019584631259585727
+    ],
+    "k": 9785,
+    "n": 5096160,
+    "p": 0.0019200731531192113
+   }
+  },
+  "tests": {
+   "H1": {
+    "alternative": "less",
+    "holm_threshold": 0.025,
+    "k": 12,
+    "n": 7078,
+    "p": 0.0,
+    "p0": 0.1,
+    "reject_h0": true
+   },
+   "H2": {
+    "alternative": "early > tertiary",
+    "early_only": 117,
+    "holm_threshold": 0.05,
+    "p": 6.018531076210112e-36,
+    "reject_h0": true,
+    "tertiary_only": 0
+   }
+  },
+  "top_languages": [
+   {
+    "any": 0.6917,
+    "code": "eng",
+    "structured": 0.5764
+   },
+   {
+    "any": 0.6111,
+    "code": "ita",
+    "structured": 0.4167
+   },
+   {
+    "any": 0.6056,
+    "code": "fra",
+    "structured": 0.4042
+   },
+   {
+    "any": 0.5847,
+    "code": "spa",
+    "structured": 0.3694
+   },
+   {
+    "any": 0.5875,
+    "code": "por",
+    "structured": 0.3653
+   },
+   {
+    "any": 0.5611,
+    "code": "ces",
+    "structured": 0.3556
+   },
+   {
+    "any": 0.5847,
+    "code": "zho",
+    "structured": 0.35
+   },
+   {
+    "any": 0.5528,
+    "code": "deu",
+    "structured": 0.3278
+   },
+   {
+    "any": 0.5736,
+    "code": "jpn",
+    "structured": 0.3181
+   },
+   {
+    "any": 0.5625,
+    "code": "rus",
+    "structured": 0.3167
+   },
+   {
+    "any": 0.5569,
+    "code": "nld",
+    "structured": 0.3111
+   },
+   {
+    "any": 0.5431,
+    "code": "ara",
+    "structured": 0.2542
+   },
+   {
+    "any": 0.5306,
+    "code": "swe",
+    "structured": 0.2278
+   },
+   {
+    "any": 0.5292,
+    "code": "kor",
+    "structured": 0.2222
+   },
+   {
+    "any": 0.5194,
+    "code": "ind",
+    "structured": 0.2139
+   },
+   {
+    "any": 0.5111,
+    "code": "cat",
+    "structured": 0.2
+   },
+   {
+    "any": 0.5125,
+    "code": "fin",
+    "structured": 0.2
+   },
+   {
+    "any": 0.5083,
+    "code": "hun",
+    "structured": 0.1889
+   },
+   {
+    "any": 0.5097,
+    "code": "pol",
+    "structured": 0.1819
+   },
+   {
+    "any": 0.5056,
+    "code": "ron",
+    "structured": 0.1819
+   }
+  ]
+ },
+ "sensitivity_wikibooks_wikiversity_at_least_5_books": {
+  "per_level_languages_with_structured": {
+   "0": {
+    "ci95": [
+     0.021626671866207956,
+     0.029068157245302925
+    ],
+    "k": 178,
+    "n": 7078,
+    "p": 0.025148346990675332
+   },
+   "1": {
+    "ci95": [
+     0.028619757716267877,
+     0.037043634326564524
+    ],
+    "k": 231,
+    "n": 7078,
+    "p": 0.03263633794857304
+   },
+   "2": {
+    "ci95": [
+     0.013175017027134597,
+     0.019163207494128462
+    ],
+    "k": 113,
+    "n": 7078,
+    "p": 0.015964961853630968
+   },
+   "3": {
+    "ci95": [
+     0.013175017027134597,
+     0.019163207494128462
+    ],
+    "k": 113,
+    "n": 7078,
+    "p": 0.015964961853630968
+   },
+   "4": {
+    "ci95": [
+     0.006228066862497302,
+     0.010580448766683149
+    ],
+    "k": 58,
+    "n": 7078,
+    "p": 0.008194405199208816
+   },
+   "5": {
+    "ci95": [
+     0.013175017027134597,
+     0.019163207494128462
+    ],
+    "k": 113,
+    "n": 7078,
+    "p": 0.015964961853630968
+   },
+   "6": {
+    "ci95": [
+     0.013175017027134597,
+     0.019163207494128462
+    ],
+    "k": 113,
+    "n": 7078,
+    "p": 0.015964961853630968
+   },
+   "7": {
+    "ci95": [
+     0.0011865940570716799,
+     0.003492963470854359
+    ],
+    "k": 15,
+    "n": 7078,
+    "p": 0.0021192427239333147
+   },
+   "8": {
+    "ci95": [
+     0.0,
+     0.0005210396078672814
+    ],
+    "k": 0,
+    "n": 7078,
+    "p": 0.0
+   }
+  },
+  "primary": {
+   "gini_structured_coverage_across_languages": 0.9868014791365141,
+   "languages_with_structured_ge_25pct": {
+    "ci95": [
+     0.0003111514039691396,
+     0.0018441596908065918
+    ],
+    "k": 6,
+    "n": 7078,
+    "p": 0.0008476970895733258
+   },
+   "languages_with_zero_structured_open": {
+    "ci95": [
+     0.9629563656734355,
+     0.9713802422837321
+    ],
+    "k": 6847,
+    "n": 7078,
+    "p": 0.967363662051427
+   },
+   "median_language_structured_coverage": 0.0,
+   "share_cells_any_open": {
+    "ci95": [
+     0.019547172547469394,
+     0.019788480858092115
+    ],
+    "k": 100229,
+    "n": 5096160,
+    "p": 0.019667553608991868
+   },
+   "share_cells_structured_open": {
+    "ci95": [
+     0.0014073655164175873,
+     0.0014734108651444388
+    ],
+    "k": 7339,
+    "n": 5096160,
+    "p": 0.001440103921383944
+   }
+  },
+  "tests": {
+   "H1": {
+    "alternative": "less",
+    "holm_threshold": 0.025,
+    "k": 6,
+    "n": 7078,
+    "p": 0.0,
+    "p0": 0.1,
+    "reject_h0": true
+   },
+   "H2": {
+    "alternative": "early > tertiary",
+    "early_only": 118,
+    "holm_threshold": 0.05,
+    "p": 3.009265538105056e-36,
+    "reject_h0": true,
+    "tertiary_only": 0
+   }
+  },
+  "top_languages": [
+   {
+    "any": 0.6764,
+    "code": "eng",
+    "structured": 0.5486
+   },
+   {
+    "any": 0.5778,
+    "code": "ita",
+    "structured": 0.35
+   },
+   {
+    "any": 0.5764,
+    "code": "fra",
+    "structured": 0.325
+   },
+   {
+    "any": 0.5583,
+    "code": "por",
+    "structured": 0.3028
+   },
+   {
+    "any": 0.5361,
+    "code": "spa",
+    "structured": 0.2569
+   },
+   {
+    "any": 0.5278,
+    "code": "deu",
+    "structured": 0.2542
+   },
+   {
+    "any": 0.5389,
+    "code": "jpn",
+    "structured": 0.2444
+   },
+   {
+    "any": 0.5167,
+    "code": "ces",
+    "structured": 0.225
+   },
+   {
+    "any": 0.5292,
+    "code": "zho",
+    "structured": 0.2222
+   },
+   {
+    "any": 0.5125,
+    "code": "rus",
+    "structured": 0.1889
+   },
+   {
+    "any": 0.5014,
+    "code": "nld",
+    "structured": 0.1653
+   },
+   {
+    "any": 0.5014,
+    "code": "ara",
+    "structured": 0.1639
+   },
+   {
+    "any": 0.4917,
+    "code": "pol",
+    "structured": 0.1389
+   },
+   {
+    "any": 0.4944,
+    "code": "ind",
+    "structured": 0.1361
+   },
+   {
+    "any": 0.4944,
+    "code": "fas",
+    "structured": 0.1347
+   },
+   {
+    "any": 0.4931,
+    "code": "kor",
+    "structured": 0.1292
+   },
+   {
+    "any": 0.4903,
+    "code": "ukr",
+    "structured": 0.125
+   },
+   {
+    "any": 0.4806,
+    "code": "hin",
+    "structured": 0.1194
+   },
+   {
+    "any": 0.4861,
+    "code": "hun",
+    "structured": 0.1194
+   },
+   {
+    "any": 0.4833,
+    "code": "cat",
+    "structured": 0.1153
+   }
+  ]
+ },
+ "sources_read": {
+  "african_storybook": true,
+  "bloom_library": false,
+  "global_digital_library": true,
+  "libretexts": true,
+  "open_textbook_library": true,
+  "openstax": true,
+  "phet": true,
+  "storyweaver": true,
+  "wikibooks_wikiversity": true
+ },
+ "unmatched": {
+  "african_storybook": {
+   "language": [
+    ",level:",
+    "A Floresta De Cobras",
+    "A Galinha E a &Atilde;&#129;guia",
+    "Abafana ababili abalambile",
+    "Abehasi Bohu Hyalo Mugangwe Bya Batangalasa",
+    "Adun, La Belle",
+    "Adun, a Bela",
+    "Akimuji Na Ataparachu",
+    "Anansi Pregui&Atilde;&sect;oso",
+    "As Cores Do Arco-&Atilde;&#141;ris",
+    "Bode, O Rei Falso",
+    "Contando Os Animais",
+    "Egaali",
+    "Enduyu &Aring;&Scaron;aasi W&acirc;&euro;&trade;Omuyembe",
+    "Engoho Ni Waga",
+    "Enguge Ejerwenga Eno Ni Neera",
+    "Eu Gosto De Fazer",
+    "Foi Assim Que O Nariz Da Tartaruga Ficou Torto",
+    "Guilty Conscience (Song In English)",
+    "Ibhasi enkulu emzuba",
+    "Ingokho ni Ikhosi",
+    "Intsilihaasa Iy&acirc;&euro;&trade;Omwoolesi We Bubuukhi",
+    "Iphalishi",
+    "Isihlahla sikaPontshibobo",
+    "Isihlahla sikaPontshibobo (Faka imibala)",
+    "Lekishon E As Vacas",
+    "Letsatsi la ga Hamisi la letlhogonolo",
+    "Masanja Maapi",
+    "Meeno Gangeri Hi?",
+    "Monkey eats his own tail",
+    "Musomesa Nambubi",
+    "Ndiwe Ani ?",
+    "Ngonza Ebibira",
+    "O Baloi&Atilde;&sect;o Da Keke",
+    "O Nariz Do Elefante",
+    "O Pai E O Filho",
+    "O Piolho Esmagado",
+    "Ohu&Aring;&lsaquo;uumulira Ewa Nguhwa",
+    "Ohuswaluuha",
+    "Okubala Ebisolo",
+    "Omwalimu Goso",
+    "Pontshibobo\\",
+    "Share it fair! (Colour-in)",
+    "Siafu amwokoa Njiwa",
+    "UZama uyincutshe",
+    "Umuleekeli Kusolo",
+    "Uskhukhukazi Ukhohlisa Ukhozi",
+    "Yimina Lona",
+    "Ø§ÛŒÚ© Ú†ÙÙˆÛÛ\\"
+   ]
+  },
+  "global_digital_library": {
+   "language": [
+    "Akuapem Twi",
+    "Ashanti Twi",
+    "Ede",
+    "Joola",
+    "Vietnamese Sign Language"
+   ]
+  },
+  "libretexts": {
+   "field": [
+    "espanol: ",
+    "k12: ",
+    "k12: Commonsense Composition",
+    "k12: Science and Technology",
+    "k12: Spelling"
+   ]
+  },
+  "open_textbook_library": {
+   "field": [
+    "",
+    "Analysis; Applied",
+    "Applied",
+    "Curriculum & Instruction; Information Systems",
+    "Information Systems",
+    "Pure"
+   ]
+  },
+  "openstax": {
+   "field": [
+    "Cálculo volumen 1",
+    "Cálculo volumen 2",
+    "Cálculo volumen 3",
+    "Física universitaria volumen 1",
+    "Física universitaria volumen 2",
+    "Física universitaria volumen 3",
+    "Introducción a la estadística",
+    "Introducción a la estadística empresarial",
+    "Precálculo 2ed",
+    "Química 2ed",
+    "Química: Comenzando con los átomos 2ed"
+   ]
+  },
+  "phet": {
+   "language": [
+    "ef",
+    "fu",
+    "pr",
+    "sp",
+    "ua"
+   ]
+  },
+  "storyweaver": {
+   "language": [
+    "Bhoti",
+    "Bodo",
+    "ChiNambya",
+    "English-Chinese (Traditional)",
+    "English-Garo",
+    "English-Hindi",
+    "English-Kannada",
+    "English-Malay",
+    "English-Marathi",
+    "English-Odia",
+    "English-Pnar",
+    "English-Tamil",
+    "English-Telugu",
+    "Fante",
+    "Ikwerre",
+    "Juanga-Odia",
+    "Koch Rabha",
+    "Kolami",
+    "Kῖmῖῖrũ",
+    "Lusoga",
+    "Marathi-Kolami",
+    "Odia-Ho",
+    "Odia-Kui",
+    "Pnar-English",
+    "Pnar-Khasi",
+    "Saura-Odia"
+   ]
+  },
+  "wikibooks": {
+   "field": [
+    "!Artigos_baseados_no_Wikidata",
+    "!Artigos_com_citações_quebradas",
+    "!Em_discussão",
+    "!Esboços_de_índices",
+    "!Esboços_sobre_o_Wikilivros",
+    "!Itens_movidos",
+    "!Livros_precisando_de_redistribuição_de_conteúdo",
+    "!Livros_órfãos",
+    "!Monomódulos",
+    "!Módulos_parciais",
+    "!Módulos_precisando_de_reciclagem",
+    "!Módulos_precisando_de_revisão",
+    "!Módulos_precisando_de_wikificação",
+    "!Páginas_eliminadas_protegidas",
+    "!Tarefas_pendentes",
+    "!Портал_Еркек",
+    "\"רגישות_היא_העוצמה_החדשה",
+    "'''Java'''Script",
+    ".NET",
+    ".Net",
+    "0X",
+    "1",
+    "1._Anadolu_Beylikleri",
+    "10.årstrinn",
+    "1000_istorijos_mįslių",
+    "101FPCanicules_chez_soi",
+    "101FPCanicules_effort_faible",
+    "101FPCanicules_effort_modéré",
+    "101FPCanicules_hightech",
+    "101FPCanicules_lowtech",
+    "101FPCanicules_midtech",
+    "101FPCanicules_pendant_une_canicule",
+    "101_fiches_pratiques_pour_survivre_aux_canicules_(livre)",
+    "10_клас",
+    "10時のおやつ",
+    "112-се_Башҡорт_кавалерия_дивизияһы_яугирҙары",
+    "11_FILOSOFIA",
+    "11_клас",
+    "11_март_көнне_туганнар",
+    "12_con_giáp",
+    "12_con_giáp_Đông_phương",
+    "15_март_көнне_туганнар",
+    "167_(Lecce)",
+    "17.07_Elämänkatsomustiedon_oppikirjat",
+    "1735-1740_йылдарҙағы_башҡорт_ихтилалдары",
+    "17_декабрь_көнне_туганнар",
+    "1864ko_jaiotzak",
+    "18th_Century_Science",
+    "1900_елда_туганнар",
+    "1906_елда_туганнар",
+    "1917_රුසියානු_විප්ලවය",
+    "1917_වසරේ_සිදුවීම්",
+    "1922_births",
+    "1924_елда_туганнар",
+    "1929ko_heriotzak",
+    "1936_елда_туганнар",
+    "1939_में_जन्मे_लोग",
+    "1947._évi_IV.",
+    "1952_උපත්",
+    "1960_елда_туганнар",
+    "1979_елда_вафатлар",
+    "1991-ci_ilin_şeirləri",
+    "1992-ci_ilin_poemaları",
+    "1994학년도_1차_대학수학능력시험",
+    "1994학년도_1차_대학수학능력시험_실험평가",
+    "1994학년도_2차_대학수학능력시험_실험평가",
+    "19वीं_सदी_का_भारत",
+    "19世紀",
+    "1С:ERP_Управление_предприятием_2.0",
+    "1С:ERP_Управление_предприятием_2.4",
+    "2.årstrinn",
+    "2003_елда_вафатлар",
+    "2005학년도_대학수학능력시험_예비평가",
+    "2009_ел_Татарстан_Республикасы_законнары",
+    "2010-cu_ilin_şeirləri",
+    "2016_елда_вафатлар",
+    "2016年行政機関等個人情報保護関連法改正法",
+    "2017학년도_국군사관학교_사관생도_선발고사",
+    "2018학년도_평택대학교_학사과정_신입학생_모의모집_적성고사",
+    "2018학년도_평택대학교_학사과정_신입학생_수시모집_적성고사",
+    "2019年集思廣憶賽事特刊",
+    "2021年デジタル社会形成整備法",
+    "2022학년도_대학수학능력시험_예비평가",
+    "2022학년도_수원대학교_학사과정_신입학생_모의모집_논술고사",
+    "2025年マンション関係法改正",
+    "20_yanvar",
+    "20वीं_सदी_का_भारत",
+    "20世紀",
+    "21世紀",
+    "22_гыйнвар_көнне_вафатлар",
+    "26_гыйнвар_көнне_вафатлар",
+    "27_май_көнне_туганнар",
+    "2人専用のトランプゲーム",
+    "30.07_Yhteiskuntaoppi,_oppikirjat",
+    "30.07_Ympäristöoppi,_oppikirjat",
+    "30_YLEINEN_YHTEISKUNTATIEDE",
+    "30_июнь_көнне_туганнар",
+    "36_TALOUSTIEDE._KANSANTALOUSTIEDE",
+    "38.55_Erityisopetus._Erityiskasvatus._Erityiskoulut",
+    "3B_Baskı",
+    "3Dグラフィック",
+    "3ds_Max",
+    "3人以上で遊べるトランプゲーム",
+    "3時のおやつ",
+    "4.årstrinn",
+    "42_SUOMI",
+    "450K",
+    "51.3_Analyysi",
+    "51_MATEMATIIKKA",
+    "54.3_Orgaaninen_kemia._Muovien_kemia",
+    "54_dân_tộc_tại_Việt_Nam",
+    "58_ELÄINTIEDE",
+    "59.533_Hormonit,_ihmisen_fysiologia,_yl.",
+    "5手爆弾",
+    "64_Quẻ_Dịch",
+    "64_Quẻ_Kinh_Dịch",
+    "6502組合語言",
+    "68.22_Kasvisruoat,_sieniruoat",
+    "69.1_Liiketalouden_hallinto",
+    "6_клас",
+    "7.årstrinn",
+    "76_оло_гонаһ",
+    "7_nốt_nhạc",
+    "7_клас",
+    "7手爆弾",
+    "850K",
+    "89.99_Muut_ei-indoeurooppalaiset_kielet",
+    "8X",
+    "8_клас",
+    "9_клас",
+    "?",
+    "ABAP",
+    "ABCNET_-_Руководство_пользователя",
+    "ABŞ",
+    "AJAX",
+    "AJAX_─_Información",
+    "AMPHTML",
+    "ANPI_Oltrarno",
+    "APDIP_Books",
+    "API",
+    "AROS",
+    "ASCII",
+    "ASEAN",
+    "ASP",
+    "ASP.NET",
+    "ASP.NET_Core",
+    "ASP.NET_Core_5",
+    "ASP.NET_Core_6",
+    "ATK-ajokorttikoulu",
+    "AVR",
+    "AWK",
+    "A_Hét_Szakácskönyve",
+    "A_föld_és_természet_gondozása",
+    "A_kokbok",
+    "A_mà",
+    "A_scuola_con_metodo",
+    "A_szamóca_söprűsödése_károsítói",
+    "A_szőlő_botrítisze_károsítói",
+    "A_történelem_segédtudományai",
+    "A_zene_története",
+    "Aardappelrecept",
+    "Aardrijkskunde_-_inhoud",
+    "Ab_Urbe_Condita_-_inhoud",
+    "Abacate,_receitas_com",
+    "Abacaxi,_receitas_com",
+    "Abacaxi_cristalizado,_receitas_com",
+    "Abacaxi_em_calda,_receitas_com",
+    "Abad_Pertengahan",
+    "Abangku_Balek",
+    "Abazaca",
+    "Abbas_Bağırov",
+    "Abeceda_jídla",
+    "Abelhas",
+    "Abelhas_do_Brasil",
+    "Abházia",
+    "AbiWord",
+    "Ablakosmoly",
+    "Abobrinha,_receitas_com",
+    "Abréviations_de_l'informatique_et_de_l'électronique_(livre)",
+    "Abstellraum",
+    "Abénaki",
+    "Abóbora,_receitas_com",
+    "Abóbora-moranga,_receitas_com",
+    "Accademie_teatrali_nel_mondo",
+    "Accompagnements",
+    "Accordéon_chromatique_(livre)",
+    "Accoustique",
+    "Accuracy disputes",
+    "Accuracy_disputes",
+    "Aceh",
+    "Aceite",
+    "Acelga",
+    "Acheter_un_bien_immobilier_(livre)",
+    "Achocolatado_em_pó,_receitas_com",
+    "Acier",
+    "Acompanyaments",
+    "Acquisition_des_images",
+    "Activités_pour_enfants_(livre)",
+    "Ada",
+    "Adalék_szerek",
+    "Add_appendix",
+    "Addappendix_(livre)",
+    "Adil_Babayev",
+    "Adjectifs",
+    "Administració_del_temps",
+    "Administración_de_costos",
+    "Administración_de_empresas",
+    "Administración_de_tiempo",
+    "Administración_do_tempo",
+    "Administration_française",
+    "Administração_e_Negócios",
+    "Admissibilité_à_vérifier",
+    "Adobe_Flash",
+    "Advanced reading level",
+    "Advanced_Interlingual_Energizers",
+    "Advanced_reading_level",
+    "Adventskalender",
+    "Adventurespil",
+    "Adverbes",
+    "Aeromodellismo",
+    "Aesthetics",
+    "Afaq_Rüstəmova",
+    "Afdeling",
+    "Afdeling:Natuurkunde_-_inhoud",
+    "Afdeling:Scheikunde_-_inhoud",
+    "Affaire_Priore_(livre)",
+    "Afganisztán",
+    "Afip",
+    "Afrika",
+    "Afrika_Kuno",
+    "Afrikaans",
+    "Afrikaans_-_inhoud",
+    "Afrikáans",
+    "Afroamerikkalainen_musiikki",
+    "Afstæðiskenningin",
+    "Agama_Buddha",
+    "Agancsgombafélék",
+    "Agentes_de_chat",
+    "Agrandisseur",
+    "Agrião,_receitas_com",
+    "Agroerdészet",
+    "Agrárjog_és_adózás",
+    "Aguardente,_receitas_com",
+    "Aguardente_de_cereja,_receitas_com",
+    "Ahtialan_tilastoalue",
+    "Ahumado",
+    "Aida_Qasımova",
+    "Aide_et_Utilisation_du_Logiciel_Hornresp_pour_la_création_d'enceinte_acoustique_HIFI_(livre)",
+    "Aide_sur_Wikilivres",
+    "Aidə_Məmmədzadə",
+    "Aipim,_receitas_com",
+    "Aipo,_receitas_com",
+    "Airsoft",
+    "Aizkrauklės_savivaldybės_geležinkelio_stotys",
+    "Aizputės_apskrities_metraštis",
+    "Ajax",
+    "Ajillo",
+    "Ajuda",
+    "Akademickie_książki_z_fizyki",
+    "Akademickie_książki_z_matematyki",
+    "Akdeniz_Mutfağı",
+    "Akif_Abbasov",
+    "Akif_Əlizadə",
+    "Aklat:Aklatang_Wikibooks",
+    "Aklat:Aklatang_Wikibooks/Attention_needed",
+    "Aklat:Aklatang_Wikibooks/Mga_estante",
+    "Aklat:Aklatang_Wikibooks/Mga_estante/Ancestry",
+    "Aklat:Aklatang_Wikibooks/Mga_estante/Karaniwan",
+    "Aklat:Aklatang_Wikibooks/Mga_kagawaran",
+    "Aklat:Aklatang_Wikibooks/mga_libro",
+    "Aklat:Bikol",
+    "Aklat:Faust_ni_Goethe",
+    "Aklat:Florante_at_Laura",
+    "Aklat:Hapon",
+    "Aklat:Ibong_Adarna",
+    "Aklat:Isang_Kurso_sa_Arkitektura",
+    "Aklat:Kasaysayan_ng_Daigdig",
+    "Aklat:Lunas_Gamit_ang_Halamang_Gamot_at_Haydroterapi",
+    "Aklat:Mga_Sulat_ng_Pilipinas",
+    "Aklat:Noli_Me_Tangere",
+    "Aklat:Paggamit_ng_DepEd_Baguio_CCApp",
+    "Aklat:Pagp-program_sa_C",
+    "Aklat:Pamahalaan_ng_Pilipinas",
+    "Aklat:Pangalan",
+    "Aklat:Tagalog",
+    "Aklat:Takigrapiyang_Tagalog",
+    "Aklat:Wikang_Sebwano",
+    "Akmenės_rajono_savivaldybės_geležinkelio_stotys",
+    "Aknázó_molyok",
+    "Akselit",
+    "Aksjonsforskning",
+    "Aktiv_lytting",
+    "Aktivitas",
+    "Aku",
+    "Aku_Ingin_Menjadi_yang_Terbaik_Untukmu,_Bukan_yang_Tercantik_Bagimu",
+    "Akvaristika",
+    "Akváriové_ryby",
+    "Al_microones",
+    "Al_vapor",
+    "Alam",
+    "Alapelvek",
+    "Alaplevesek",
+    "Alapszókincs_gyűjtemény",
+    "Albaniya",
+    "Albanië",
+    "Albánia",
+    "Alcaparra,_receitas_com",
+    "Alcaparra_em_conserva,_receitas_com",
+    "Alcatra,_receitas_com",
+    "Alcsaládok",
+    "Alecrim,_receitas_com",
+    "Alexander_de_Grote_-_inhoud",
+    "Alfabet",
+    "Alfabete",
+    "Alfabete_manuale",
+    "Alfabeti",
+    "Alfabetik/3",
+    "Alfabetik/A",
+    "Alfabetik/B",
+    "Alfabetik/C",
+    "Alfabetik/E",
+    "Alfabetik/F",
+    "Alfabetik/G",
+    "Alfabetik/H",
+    "Alfabetik/I",
+    "Alfabetik/J",
+    "Alfabetik/K",
+    "Alfabetik/L",
+    "Alfabetik/M",
+    "Alfabetik/N",
+    "Alfabetik/O",
+    "Alfabetik/P",
+    "Alfabetik/R",
+    "Alfabetik/S",
+    "Alfabetik/T",
+    "Alfabetik/U",
+    "Alfabetik/V",
+    "Alfabetik/X",
+    "Alfabetik/Z",
+    "Alfabetik/Ç",
+    "Alfabetik/Ö",
+    "Alfabetik/İ",
+    "Alfabetis/A",
+    "Alfabetis/E",
+    "Alfabetis/P",
+    "Alfabetis/R",
+    "Alfabetis/S",
+    "Alfabetiskt_index",
+    "Alfabetiskt_index/A",
+    "Alfabetiskt_index/B",
+    "Alfabetiskt_index/C",
+    "Alfabetiskt_index/D",
+    "Alfabetiskt_index/E",
+    "Alfabetiskt_index/F",
+    "Alfabetiskt_index/G",
+    "Alfabetiskt_index/H",
+    "Alfabetiskt_index/I",
+    "Alfabetiskt_index/J",
+    "Alfabetiskt_index/K",
+    "Alfabetiskt_index/L",
+    "Alfabetiskt_index/M",
+    "Alfabetiskt_index/N",
+    "Alfabetiskt_index/O",
+    "Alfabetiskt_index/P",
+    "Alfabetiskt_index/R",
+    "Alfabetiskt_index/S",
+    "Alfabetiskt_index/T",
+    "Alfabetiskt_index/U",
+    "Alfabetiskt_index/V",
+    "Alfabetiskt_index/W",
+    "Alfabetiskt_index/Z",
+    "Alfabetiskt_index/Ö",
+    "Alface,_receitas_com",
+    "Alfavaca,_receitas_com",
+    "Algebre_booleane_e_progetto_logico_dei_calcolatori_digitali",
+    "Algemene_Wetenskap",
+    "Algjebra",
+    "Algjebra_e_përgjithëshme",
+    "Algoritmia",
+    "Algèbra_(libre)",
+    "Algèbra_lineara_(libre)",
+    "Algèbre_(livre)",
+    "Algèbre_de_Boole_(livre)",
+    "Algèbre_linéaire_(livre)",
+    "Algéria",
+    "Alho,_receitas_com",
+    "Alimentación",
+    "Alimentación_infantil",
+    "Alimentos_básicos",
+    "Alkalmazottból_-_Vállalkozó",
+    "Alkitab",
+    "Alkoholfria_drinkar",
+    "Alkoholna_pića",
+    "Alkoqollu_içkilər",
+    "Alkoqolsuz_içkilər",
+    "All_Interlingual_Energizers",
+    "All_Trainz_pages",
+    "All_Trainz_sub-pages",
+    "All_articles_with_dead_external_links",
+    "Aller_plus_loin_avec_GRUB_(livre)"
+   ]
+  },
+  "wikiversity": {
+   "field": [
+    "!Arquivo",
+    "!CS1_francês-fontes_em_língua_(fr)",
+    "!CS1_inglês-fontes_em_língua_(en)",
+    "!CS1_manut:_ASIN_usando_ISBN",
+    "!CS1_manut:_Língua_não_reconhecida",
+    "!CS1_manut:_Nomes_múltiplos:_lista_de_autores",
+    "!CS1_manut:_Uso_explícito_de_et_al.",
+    "!Conteúdo_com_violações_de_direitos_autorais",
+    "!Conteúdo_em_tradução",
+    "!Conteúdo_mínimo",
+    "!Conteúdo_precisando_de_reciclagem",
+    "!Conteúdo_precisando_de_wikificação",
+    "!Conteúdos_pedidos",
+    "!Esboço",
+    "!Mais_Teoria_da_História_na_Wiki",
+    "!Pedidos_de_renomeação",
+    "!Portais",
+    "!Páginas_com_citações_vazias",
+    "!Páginas_com_dados_do_Wikidata",
+    "!Páginas_com_erros_CS1:_PMC",
+    "!Páginas_com_erros_CS1:_PMID",
+    "!Páginas_que_usam_referências_com_parâmetros_obsoletas",
+    "\"Part_of_a_series_on\"_sidebar_templates",
+    "(Formale)_Modallogik_(MSW)",
+    "(Main)_archives",
+    "(Variablen)belegung_(MSW)",
+    ".NET",
+    "/Textabschnitte",
+    "1-Form_(MSW)",
+    "1-й_класс",
+    "10-й_класс",
+    "10_l_kapalného_propanu",
+    "10_month_turnaround",
+    "11-й_класс",
+    "11_month_turnaround",
+    "12_month_turnaround",
+    "12_steps_of_evidence_based_assessment",
+    "1370",
+    "14._Hilbertsches_Problem_(MSW)",
+    "14._Jahrhundert",
+    "1840_works",
+    "1847年出生",
+    "18th_century_in_North_America",
+    "18th_century_in_Russia",
+    "1914-1945_:_Guerres_et_totalitarisme",
+    "1920年逝世",
+    "1950_births",
+    "1952년_설립",
+    "1966",
+    "1970年代中国政治事件",
+    "1972年",
+    "1972年中国政治事件",
+    "1987年面世",
+    "1990s",
+    "1991年中国",
+    "1996年完工建築物",
+    "1998",
+    "1998年歌曲",
+    "1999年中国",
+    "19th_century_in_Russia",
+    "1_Timothy_(CCL)",
+    "1_year_turnaround",
+    "1ª_série",
+    "2-й_класс",
+    "2._LF_UK",
+    "2000s",
+    "2003",
+    "2005",
+    "2005年台灣建立的交流道",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2009年建立的网站",
+    "2010",
+    "2010s",
+    "2010年代中国交通",
+    "2010年代中国军事",
+    "2010年代台灣外交事件",
+    "2010年代新創詞語",
+    "2011-03-11_Zemětřesení_v_Japonsku",
+    "2013",
+    "2013年中國建立",
+    "2016年关闭的网站",
+    "2017年中国政治",
+    "2017年台湾政治事件",
+    "2017年外交事件",
+    "2018年中国政治",
+    "2018年台灣政治事件",
+    "2018年外交事件",
+    "2019",
+    "2019_in_Missouri",
+    "2019冠狀病毒病臺灣疫情",
+    "2019冠狀病毒病香港疫情",
+    "2019年中国政治",
+    "2019年外交事件",
+    "2019年臺灣政治事件",
+    "2019年香港",
+    "2020",
+    "2020年代台灣外交事件",
+    "2020年代外交危機",
+    "2020年香港",
+    "2021年中国政治",
+    "2021年台灣政治事件",
+    "2021年外交事件",
+    "2021年香港",
+    "2022年中華民國地方公職人員選舉",
+    "2022年台灣政治",
+    "2022年香港",
+    "2023年中国政治",
+    "2023年台灣政治事件",
+    "2023年外交事件",
+    "2024",
+    "2024年中国政治",
+    "2024年台灣政治事件",
+    "2024年外交事件",
+    "2024年無綫電視節目",
+    "2026年",
+    "2026年1月",
+    "2026年1月17日",
+    "2026年科学",
+    "21世紀俄羅斯",
+    "21世紀歐洲",
+    "21世纪中国",
+    "21世纪冲突",
+    "21世纪美国",
+    "2_month_turnaround",
+    "2_year_turnaround",
+    "2ª_série",
+    "3-й_класс",
+    "3D-Modellierung",
+    "3D-дизайн",
+    "3D_Storyboard_Lesson",
+    "3D_modeling",
+    "3_month_turnaround",
+    "3_year_turnaround",
+    "4-й_класс",
+    "4_month_turnaround",
+    "4_year_turnaround",
+    "5-й_класс",
+    "561",
+    "5G",
+    "5_month_turnaround",
+    "5월",
+    "6-й_класс",
+    "60-day_proposed_deletions",
+    "653/712年",
+    "65xx_microprocessors",
+    "6_month_turnaround",
+    "6th_Grade",
+    "7-й_класс",
+    "7B_Lesson_12",
+    "7B_Lesson_13",
+    "7B_Lesson_8",
+    "7_month_turnaround",
+    "7th_Grade",
+    "8-й_класс",
+    "8:00_class",
+    "8:00_class_archives",
+    "8_month_turnaround",
+    "9-й_класс",
+    "9_month_turnaround",
+    "A-Singularität_(MSW)",
+    "ABCT_Bipolar_SIG",
+    "AC_with_0_elements",
+    "AD…RB",
+    "AF/Aktron_1",
+    "AF/Hodnocené_fotografie_uživatelů",
+    "AF/Ragimiri_1",
+    "AF/Sfu_1",
+    "AFrame",
+    "AIN",
+    "AIX_OER",
+    "AIXoer",
+    "AI_Literacy",
+    "AI_OER",
+    "ANCOVA",
+    "ANOVA",
+    "AP_Courses",
+    "ASGELE_metrics",
+    "ASGELE_metrics_2012-13",
+    "ATP_mentor_training",
+    "AWS_Cloud_Practitioner",
+    "AZ_4",
+    "A_Origem_da_Propriedade_Privada_da_Família_e_do_Estado",
+    "A_course_in_troll_sockpuppets",
+    "Abbildung_(MSW)",
+    "Abbildung_von_Überlagerungen_(MSW)",
+    "Abbildungsdiagramm_(MSW)",
+    "Abbildungskomposition_des_Diagramms_(MSW)",
+    "Abbildungsmenge_(MSW)",
+    "Abbildungsmonoid_(MSW)",
+    "Abel-Jacobi-Abbildung_(MSW)",
+    "Abelianisierung_(MSW)",
+    "Abelsch_(MSW)",
+    "Abelsche_Erweiterung_(MSW)",
+    "Abelsche_Kategorie_(MSW)",
+    "Abelsche_Varietät_(MSW)",
+    "Abenaki",
+    "Abgedeckter_Knotenpunkt_(MSW)",
+    "Abgeschlossen_(MSW)",
+    "Abgeschlossene_Abbildung_(MSW)",
+    "Abgeschlossene_Einbettung_(MSW)",
+    "Abgeschlossene_Kreissscheibe_(MSW)",
+    "Abgeschlossene_Kugel_(MSW)",
+    "Abgeschlossene_Menge_(MSW)",
+    "Abgeschlossene_Teilmenge_(R)_(MSW)",
+    "Abgeschlossene_Umgebung_(MSW)",
+    "Abgeschlossene_Untermannigfaltigkeit_(MSW)",
+    "Abgeschlossenen_unter_Ableitungen_(MSW)",
+    "Abgeschlossenes_Intervall_(MSW)",
+    "Abhängige_Variable_(MSW)",
+    "Ableitbar_(Aussagenlogik)_(MSW)",
+    "Ableitbar_(MSW)",
+    "Ableitbar_(Modallogik)_(MSW)",
+    "Ableitbar_(Prädikatenlogik)_(MSW)",
+    "Ableitung_(MSW)",
+    "Ableitung_(riemannsche_Fläche)_(MSW)",
+    "Ableitungsfunktion_(MSW)",
+    "Ableitungskalkül_der_Aussagenlogik/Aufgaben",
+    "Ableitungskalkül_der_Aussagenlogik/Beispiele",
+    "Ableitungskalkül_der_Aussagenlogik/Bemerkungen",
+    "Ableitungskalkül_der_Aussagenlogik/Beweise",
+    "Ableitungskalkül_der_Aussagenlogik/Definitionen",
+    "Ableitungskalkül_der_Aussagenlogik/Fakten",
+    "Ableitungskalkül_der_Aussagenlogik/Lösungen",
+    "Ableitungskalkül_der_Aussagenlogik/Textabschnitte",
+    "Ableitungskalkül_der_Aussagenlogik_(Ausdrucksmenge)/Aufgaben",
+    "Ableitungskalkül_der_Aussagenlogik_(Ausdrucksmenge)/Definitionen",
+    "Ableitungskalkül_der_Aussagenlogik_(Ausdrucksmenge)/Fakten",
+    "Ableitungskalkül_der_Aussagenlogik_(Ausdrucksmenge)/Lösungen",
+    "Ableitungskalkül_der_Prädikatenlogik/Aufgaben",
+    "Ableitungskalkül_der_Prädikatenlogik/Beispiele",
+    "Ableitungskalkül_der_Prädikatenlogik/Bemerkungen",
+    "Ableitungskalkül_der_Prädikatenlogik/Beweise",
+    "Ableitungskalkül_der_Prädikatenlogik/Definitionen",
+    "Ableitungskalkül_der_Prädikatenlogik/Fakten",
+    "Ableitungskalkül_der_Prädikatenlogik/Lösungen",
+    "Ableitungskalkül_der_Prädikatenlogik/Textabschnitte",
+    "Ableitungskette_(MSW)",
+    "Ableitungsprädikat_(MSW)",
+    "Ableitungsregel_(MSW)",
+    "Aboriginal_people",
+    "Abortion",
+    "Abrollmethode_(MSW)",
+    "Abschluss_(MSW)",
+    "Abschluss_(Topologie)_(MSW)",
+    "Abschnitt_(MSW)",
+    "Abschätzung_(MSW)",
+    "Abschätzungen_von_Tschebyschow_(MSW)",
+    "Abschätzungskette_(MSW)",
+    "Absolut_konvergent_(MSW)",
+    "Absolutbetrag_(MSW)",
+    "Absolute_Galoisgruppe_(MSW)",
+    "Absolute_Höhe_(rationaler_Punkt)_(MSW)",
+    "Absolute_Invariante_(Gitter)_(MSW)",
+    "Absolutstetige_Wahrscheinlichkeitsverteilung",
+    "Absorption_de_nourriture",
+    "Abstand_(Graph)_(MSW)",
+    "Abstand_(MSW)",
+    "Abstand_der_Teilmengen_(MSW)",
+    "Abstandserhaltende_Abbildung_(MSW)",
+    "Abstract",
+    "Abstraction",
+    "Abstrakte_riemannsche_Fläche_(MSW)",
+    "Abstrakter_Bewertungsring_(MSW)",
+    "Abundant_(MSW)",
+    "Abziehregel_(MSW)",
+    "Abzählbar_(MSW)",
+    "Abzählbar_unendlich_(MSW)",
+    "Abzählbare_Basis_(MSW)",
+    "Academia",
+    "Academic_integrity",
+    "Academic_publishing",
+    "Academics_of_the_University_of_Warwick",
+    "Acceleration",
+    "Accent_circonflexe_en_français",
+    "Access_to_justice",
+    "Accessibility",
+    "Accessibilité_numérique",
+    "Accord",
+    "Accord_de_tout_en_français",
+    "Accès_direct_aux_leçons_par_niveau",
+    "Accès_direct_à_chés_èlçons_par_nivieu",
+    "Achse_(MSW)",
+    "Achsenkreuz_(MSW)",
+    "Achsenparalleler_Quader_(MSW)",
+    "Achsenparalleles_Ellipsoid_(MSW)",
+    "Achsenraumkonfiguration_(MSW)",
+    "Achsenspiegelung_(MSW)",
+    "Acide_nucléique",
+    "Acides_carboxyliques_et_dérivés",
+    "Acids",
+    "Acknowledgement_of_country",
+    "Acordo_ortográfico_da_língua_portuguesa_de_1990",
+    "Acoustics",
+    "Acoustique",
+    "Acquisitions_non_classées",
+    "Acting",
+    "Actinoids",
+    "Action-adventure_Games",
+    "Action_research",
+    "Active_General_Engineering_Projects",
+    "Active_learning",
+    "Activities",
+    "Activities,_assignments_and_assessment",
+    "Activity",
+    "Actors",
+    "Actuarial_science",
+    "Ada",
+    "Adaptive_Flexibility",
+    "Adaptive_Systems",
+    "Adaptivität_(MSW)",
+    "Addition_(MSW)",
+    "Addition_(elliptische_Kurve)_(MSW)",
+    "Addition_mit_n_(MSW)",
+    "Addition_von_natürlichen_Zahlen_(MSW)",
+    "Additionsformel_(Länge)_(MSW)",
+    "Additionsgleichung_(MSW)",
+    "Additionsverfahren_(MSW)",
+    "Additive_Gleichung_(MSW)",
+    "Additive_Gruppe_(MSW)",
+    "Additive_Kategorie_(MSW)",
+    "Additive_Reduktion_(MSW)",
+    "Additiver_Charakter_(MSW)",
+    "Additiver_Funktor_(MSW)",
+    "Additivität_(MSW)",
+    "Address_Resolution_Protocol",
+    "Adische_Entwicklung_(MSW)",
+    "Adjazente_Knoten_(MSW)",
+    "Adjazenzmatrix_(MSW)",
+    "Adjectifs",
+    "Adjectifs_français",
+    "Adjectives",
+    "Adjungierte_Matrix_(MSW)",
+    "Adjungierter_Endomorphismus_(MSW)",
+    "Adjunktion_(MSW)",
+    "Administración",
+    "Administración_industrial",
+    "Admissibilité_à_vérifier",
+    "Adobe",
+    "Adolescence",
+    "Adressierbare_Zahl_(MSW)",
+    "Advanced_ANOVA",
+    "Advanced_ANOVA/Admin",
+    "Advanced_ANOVA/Admin/Instructor_notes",
+    "Advanced_ANOVA/Assessment",
+    "Advanced_ANOVA/Data",
+    "Advanced_ANOVA/Tutorials",
+    "Advanced_Classical_Mechanics",
+    "Advanced_Java",
+    "Advanced_Placement_Curriculum",
+    "Advanced_Wikiediting",
+    "Advanced_Wikiversity",
+    "Advanced_general_studies_learning_group",
+    "Adverbes",
+    "Adverbes_français",
+    "Advertising",
+    "Aerodynamics",
+    "Aesthetics",
+    "Aether_theories",
+    "Affective_behaviors",
+    "Affin-linear_(MSW)",
+    "Affin-linear_äquivalent_(MSW)",
+    "Affin-lineare_Abbildung_(MSW)",
+    "Affin-lineare_Approximation_(MSW)",
+    "Affin-lineare_Variablentransformation_(MSW)",
+    "Affin-linearer_Unterraum_(MSW)",
+    "Affin-lineares_Polynom_(MSW)",
+    "Affin-unabhängig_(MSW)",
+    "Affin-äquivalent_(MSW)",
+    "Affine_Addition_(MSW)",
+    "Affine_Basis_(MSW)",
+    "Affine_Ebene_(MSW)",
+    "Affine_Gerade_(MSW)",
+    "Affine_Isometrie_(MSW)",
+    "Affine_Quadrik_(MSW)",
+    "Affine_Standardüberdeckung_(MSW)",
+    "Affine_Standardüberdeckung_des_projekiven_Raumes_(MSW)",
+    "Affine_Varietät_(MSW)",
+    "Affiner_Raum",
+    "Affiner_Raum_(MSW)",
+    "Affiner_Unterraum_(MSW)",
+    "Affines_Erzeugendensystem_(MSW)",
+    "Affirmations",
+    "Afghanistan",
+    "Aflatoxins",
+    "Afrikaans",
+    "Agape_World_Fellowship_Courses",
+    "Aged_care",
+    "Agenda_Verde",
+    "Agenda_libre",
+    "Aggression",
+    "Agricultura_Urbana",
+    "Agronomy",
+    "Agronomía",
+    "Agrégation_de_musique_(France)",
+    "Aikido",
+    "Air",
+    "Air_et_ses_molécules"
+   ]
+  }
+ },
+ "unmatched_counts": {
+  "african_storybook": {
+   "language": 49
+  },
+  "global_digital_library": {
+   "language": 5
+  },
+  "libretexts": {
+   "field": 5
+  },
+  "open_textbook_library": {
+   "field": 6
+  },
+  "openstax": {
+   "field": 11
+  },
+  "phet": {
+   "language": 5
+  },
+  "storyweaver": {
+   "language": 26
+  },
+  "wikibooks": {
+   "field": 28121
+  },
+  "wikiversity": {
+   "field": 24353
+  }
+ }
+}

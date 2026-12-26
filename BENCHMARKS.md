@@ -271,6 +271,20 @@ The same measure, "cells with any open material", with one rule changed (plan 4.
 
 Existing material is not the same as good material, and H1 and H2 are descriptive, without a significance claim (plan 2b, 4.6, 4.7).
 
+## Exploratory: the full Atlas (D75; designed after the registered Atlas was seen, DEV-11)
+
+Each Kiwix package counts only for the subjects its name says it covers, and the sources the author approved on 25 December 2026 were read once on GitHub: african storybook, global digital library, libretexts, open textbook library, openstax, phet, storyweaver, wikibooks wikiversity. Not read: bloom library (its list needs a key). African Storybook gives its languages as numbers without names, so its books count for no language; StoryWeaver ignores the language filter of its list, so only the languages of a sample of 2,000 books count (D75 addenda 4 and 7). The registered result above stays the answer to the registered questions. Brackets: exact 95% intervals. Files: `runs/atlas_full/`.
+
+| Measure | Full Atlas | With non-commercial material | Wikibooks and Wikiversity subjects from 5 books |
+|---|---|---|---|
+| Cells with structured open material | 9,728 of 5,096,160 (0.19%; 0.19% to 0.19%) | 9,785 of 5,096,160 (0.19%; 0.19% to 0.20%) | 7,339 of 5,096,160 (0.14%; 0.14% to 0.15%) |
+| Cells with any open material | 101,045 of 5,096,160 (1.98%; 1.97% to 1.99%) | 101,078 of 5,096,160 (1.98%; 1.97% to 2.00%) | 100,229 of 5,096,160 (1.97%; 1.95% to 1.98%) |
+| Living languages with no structured open material | 6,845 of 7,078 (96.71%; 96.27% to 97.11%) | 6,845 of 7,078 (96.71%; 96.27% to 97.11%) | 6,847 of 7,078 (96.74%; 96.30% to 97.14%) |
+| Living languages with structured material in at least 25% of their cells (as H1) | 12 of 7,078 (0.17%; 0.09% to 0.30%) | 12 of 7,078 (0.17%; 0.09% to 0.30%) | 6 of 7,078 (0.08%; 0.03% to 0.18%) |
+| Languages with structured material for early years only, against bachelor's level only (as H2) | 117 against 0 | 117 against 0 | 118 against 0 |
+
+Languages with structured material, by level 0 to 8: 178, 233, 116, 116, 70, 116, 116, 17, 0. Evidence records by source: global digital library 166, libretexts 4,181, open textbook library 1,914, openstax 73, phet 15,798, storyweaver 62, wikibooks 939, wikiversity 472. Step 1 (package names only) gave 3,155 of 5,096,160 (0.06%; 0.06% to 0.06%) to 31,610 of 5,096,160 (0.62%; 0.61% to 0.63%) structured cells. Categories of Wikibooks and Wikiversity that the subject table could not match count for no subject; the counts of every unmatched name are in the result file. Exploratory: no significance claim.
+
 ## Registered study: cross-check of the England lessons (Study 4b; finished 25 December 2026)
 
 Plan section 6d-2, descriptive: no hypothesis is tested. Each key point of the Oak National Academy lessons was given to the frozen three-source checker with every source of Oak's own family (UK public sector) switched off; the table counts the other publisher families that state the same. Key points with a result: 41,079 of 41,079. Brackets: exact 95% intervals. Files: `runs/oak/crosscheck.jsonl`, `runs/oak/study4b/` (DECISIONS.md D72 and its addenda).
