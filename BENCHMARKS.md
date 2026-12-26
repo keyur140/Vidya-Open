@@ -241,6 +241,20 @@ Four small open models on Ollama, temperature 0, one fixed seed, every prompt as
 
 H5 is supported for 2 of 4 models and not supported for 2. One machine, one run for each model; nothing here says how other small models or other hardware behave.
 
+## Registered check of the lesson finder on new searches (25 December 2026, run once)
+
+Plan section 6d-3: 80 searches written after the freeze, the finder not changed before scoring. The lessons were drawn by seed, a separate AI writer that had not seen the finder wrote the searches, fixed rules decided which were kept, and the set was committed before the finder was run on it (DECISIONS.md D72 addenda 1 and 2). Measure: the lesson that the search was written for is among the first 3 results, on the 167 lessons of the registered build. Files: `data/search/confirmatory_queries.json`, `runs/search/confirmatory_eval.json`.
+
+| Searches | Old search | Finder without its word list | Finder |
+|---|---|---|---|
+| **All** (80) | 13 | 60 | **65 of 80 (exact 95% interval 71% to 89%)** |
+| Spelling slips (20) | 1 | 20 | 20 of 20 |
+| Everyday words (38) | 2 | 23 | 26 of 38 |
+| Questions (10) | 0 | 7 | 9 of 10 |
+| Partial words (12) | 10 | 10 | 10 of 12 |
+
+The development searches, which the finder's author wrote in November, give 78 of 80 on the same build (old search 29, without the word list 67). Not the registered measure: the same new searches on the 780 English lessons of the starter and added packs of this build give 54 of 80 (exact 95% interval 56% to 78%). Every miss is listed in the result file (15 on the registered build). The searches were written by an AI, not collected from learners.
+
 ## Registered study: the Free Education Atlas (Study 1; downloaded once and analysed once, 25 December 2026)
 
 Plan section 4. Every field, level and living language is one cell: 5,096,160 cells. **The registered result is too low for part of the languages:** 294 of the 612 open Wikimedia editions asked for their article count were refused with "429 Too Many Requests" and count as missing, as the plan says. The registered download program also reads an address that Wikimedia's robots.txt disallows; the author allowed this as an exception for this one program (DECISIONS.md D73 and its addenda). Brackets: exact 95% intervals. Files: `runs/confirmatory/study1/`.
