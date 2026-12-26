@@ -3784,3 +3784,47 @@ When the app's automatic checks accept a translation, it is on average closer to
 That held in 14 of the 16 app languages, and the test we registered beforehand says it is very unlikely to be chance. In Hindi and
 Indonesian it went slightly the other way. Not one accepted translation lost or changed a number or a sign. The checks accept about 84 in
 100 sentences in the app languages and about 72 in 100 in the other 184 languages.
+
+## D76 (2026-12-26, 23:08 London): release 0.2.0, step 1: the starter lessons carry the registered fact check
+
+Until now the 161 starter lessons (and their 16 translations, 290 pack files in all) carried the development fact check of
+13 November 2026. The registered run of 18 December 2026 (D64) checked the same 235 facts again, once, with the frozen verifier.
+`scripts/attach_registered_check.py --write` puts that result into the packs in the form that `vidya/apply_verification.py` uses and
+changes nothing else; `apply_verification.apply()` was not run. A fact is taken only when its text in the pack is the text that was
+checked (all were). Approvals of named experts are kept. No England course, no lesson added after the freeze and no maths pack is touched.
+
+**What changes.** Facts confirmed by three publisher families: 15 -> 21. Facts flagged because a source seems to disagree: 1 -> 3.
+Held: 219 -> 211. Seven facts are now confirmed (the equator at 0 degrees latitude; lava; arteries; photosynthesis; chlorophyll;
+Mercury closest to the Sun; protons and neutrons in the nucleus). Two are now flagged: "A monitor is an output device" (was held) and
+"Python is a programming language" (was confirmed). A flag is not a judgment that the fact is wrong; nobody has adjudicated it, and it is
+not adjudicated now that the result is known. No lesson changes its state: the only lesson with every fact confirmed is still
+"Weather and climate" (geography), and the lessons a learner can open stay the same (66 of 161 in each language).
+
+#### In plain words (D76)
+The short starter lessons now show the result of the official fact check of 18 December instead of the practice check of November.
+Seven more facts are confirmed by three independent publishers, and two are marked for a human to look at. What a learner can open does not change.
+
+### D76 addendum 1 (2026-12-26, 23:14 London): release 0.2.0, steps 2 and 3: version 0.2.0, and the England lessons carry the Study 4b result
+
+The version is now 0.2.0 (`vidya/__init__.py`, `CITATION.cff`; the release date is set when the release is made). The 51 England course
+packs were rebuilt once with `python3 -m vidya.oak_courses`, which reads `runs/oak/crosscheck.jsonl` (Study 4b, D72 addendum 4). Nothing
+but the labels and the version field changed: the same 10,119 lessons, the same text and questions. Before, 1,841 lessons carried the
+partial cross-check of November and 8,278 none; now all 10,119 carry the full one. 2 lessons are "official-confirmed" (every key point
+also stated by another publisher family; was 1): "Where could my money come from?" (Key Stage 2 finance) and "Solve problems involving
+converting between units of time" (Key Stage 2 maths). The other 10,117 stay "official-source": shown on Oak's authority, as D36 says.
+0 contradictions.
+
+#### In plain words (D76 addendum 1)
+The England lessons now show the result of the full cross-check of 25 December. Two lessons are confirmed by other publishers in every
+key point; all the others are shown, as before, because they come from England's official curriculum body.
+
+### D76 addendum 2 (2026-12-26, 23:17 London): the guard over the 0.1.0 lessons, and the maths pack
+
+A test (`tests/test_added.py::test_frozen_english_packs_are_untouched`) holds the SHA-256 of the 70 English packs of version 0.1.0 and
+failed after steps 1 and 2, as it should. It now allows a 0.1.0 pack to differ in two places only: its version field, and the fact check of
+its lessons, and that only when the fact check is exactly the result of a registered run (the run of 18 December for the starter lessons,
+recomputed with `scripts/attach_registered_check.py`; Study 4b for the England lessons, recomputed with `vidya.oak_courses.label`, which
+is the label code of the build moved into its own function, with byte-identical output). Everything else is compared with
+`data/added/frozen_packs_0.1.0_parts.json`, written by `scripts/release/frozen_parts_record.py` from the registered commit 7bdf0c5.
+I tried the test against a changed fact status and a changed lesson title; it failed both times.
+The maths pack was built again for `verify.py`: only its version field changed (0.1.0 to 0.2.0).

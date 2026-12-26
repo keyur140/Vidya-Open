@@ -113,6 +113,18 @@ def oak_check(s: dict) -> list[str]:
     return miss
 
 
+def label(s: dict, cc: dict) -> None:
+    """D36: put the cross-check result of one lesson into its verification field (cc: key point index -> result)."""
+    if cc:                                        # how many OTHER families confirm (smallest count over the key points)
+        full = len(cc) == len(s["facts"])
+        n = min(r["n_other_families"] for r in cc.values()) if full else 0
+        s["verification"].update({"status": "official-confirmed" if n >= 1 else "official-source", "other_families": n,
+                                  "facts_checked": len(cc), "facts_total": len(s["facts"]),
+                                  "contradictions": sum(r["contradictions"] for r in cc.values()),
+                                  "checked_utc": max(r["checked_utc"] for r in cc.values()), "checker": "verify3 v7",
+                                  "per_fact_other_families": [cc[i]["n_other_families"] if i in cc else None for i in range(len(s["facts"]))]})
+
+
 def build() -> dict:
     global CROSS
     from .oak_crosscheck import lesson_results
@@ -134,15 +146,7 @@ def build() -> dict:
             if oak_check(s):
                 dropped += 1; continue
             s["field"] = fields[0]
-            cc = CROSS.get(s["id"], {})
-            if cc:                                    # D36: how many OTHER families confirm (smallest count over the key points)
-                full = len(cc) == len(s["facts"])
-                n = min(r["n_other_families"] for r in cc.values()) if full else 0
-                s["verification"].update({"status": "official-confirmed" if n >= 1 else "official-source", "other_families": n,
-                                          "facts_checked": len(cc), "facts_total": len(s["facts"]),
-                                          "contradictions": sum(r["contradictions"] for r in cc.values()),
-                                          "checked_utc": max(r["checked_utc"] for r in cc.values()), "checker": "verify3 v7",
-                                          "per_fact_other_families": [cc[i]["n_other_families"] if i in cc else None for i in range(len(s["facts"]))]})
+            label(s, CROSS.get(s["id"], {}))
             skills.append(s)
         if not skills:
             continue

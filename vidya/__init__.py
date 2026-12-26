@@ -7,7 +7,7 @@
 # Licence: AGPL-3.0-only (code). See LICENSE and ETHICAL_CHARTER.md.
 """Vidya Open: free, offline, verified education for every human."""
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 AUTHOR = {
     "name": "KEYUR SHAILESHKUMAR PATEL",

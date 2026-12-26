@@ -18,10 +18,44 @@ def _added():
 
 
 def test_frozen_english_packs_are_untouched():
+    """Added content changes no English pack of 0.1.0. Release 0.2.0 (D76) may change only the version field and the fact
+    check of each lesson, and only to the result of a registered run: the run of 18 December 2026 for the starter lessons,
+    Study 4b (runs/oak/crosscheck.jsonl) for the England lessons."""
+    sys.path.insert(0, str(ROOT / "scripts" / "release"))
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from frozen_parts_record import parts
+    import attach_registered_check as arc
+    from vidya import oak_courses
+    from vidya.oak_crosscheck import lesson_results
     rec = json.loads((ROOT / "data" / "added" / "frozen_packs_0.1.0.json").read_text(encoding="utf-8"))["files"]
-    assert len(rec) >= 70
+    rec_parts = json.loads((ROOT / "data" / "added" / "frozen_packs_0.1.0_parts.json").read_text(encoding="utf-8"))["files"]
+    assert len(rec) >= 70 and set(rec) == set(rec_parts)
+    rows, cross, base = None, None, None
     for name, sha in rec.items():
-        assert hashlib.sha256((ROOT / "packs" / name).read_bytes()).hexdigest() == sha, name
+        b = (ROOT / "packs" / name).read_bytes()
+        if hashlib.sha256(b).hexdigest() == sha:
+            continue
+        pack = json.loads(b)
+        now = parts(pack)
+        assert now["content"] == rec_parts[name]["content"], f"{name}: more than the version and the fact check changed"
+        if now["checks"] == rec_parts[name]["checks"]:
+            continue
+        if name.startswith("oak-"):
+            if cross is None:
+                cross = lesson_results()
+                base = {}
+                for line in (ROOT / "data" / "oak" / "lessons.jsonl").read_text(encoding="utf-8").split("\n"):
+                    if line.strip():
+                        s, _ = oak_courses._skill(json.loads(line))
+                        base.setdefault(s["id"], s)
+            for s in pack["skills"]:
+                want = json.loads(json.dumps(base[s["id"]]))
+                oak_courses.label(want, cross.get(s["id"], {}))
+                assert s["verification"] == want["verification"], (name, s["id"])
+        else:
+            rows = rows or arc.load_rows()
+            for s in pack["skills"]:
+                assert s["verification"] == arc.verification(pack["id"], s, rows), (name, s["id"])
 
 
 def test_added_lessons_pass_the_shape_checks_and_ids_are_new():
