@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:257DE0,50:00B894,100:F2A600&height=150&section=header&text=Vidya%20Open&fontColor=ffffff&fontSize=48&desc=Free%2C%20offline%2C%20verified%20education%20for%20every%20human&descSize=15&descAlignY=72" alt="Vidya Open" width="100%"/>
+  <img src="https://raw.githubusercontent.com/keyur140/keyur140/main/assets/kp26-banner.png" alt="KP26 Research Lab — Keyur Patel" width="720"></p> <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:257DE0,50:00B894,100:F2A600&height=150&section=header&text=Vidya%20Open&fontColor=ffffff&fontSize=48&desc=Free%2C%20offline%2C%20verified%20education%20for%20every%20human&descSize=15&descAlignY=72" alt="Vidya Open" width="100%"/>
 </p>
 
 # Vidya Open 📚
