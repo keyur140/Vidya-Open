@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 import time
@@ -279,8 +280,16 @@ def sites(out: Path) -> int:
 
 
 def otl(out: Path) -> int:
-    """Open Textbook Library: every book's language, licence and subjects; its robots.txt asks for 120 s between requests."""
-    log, books, url, n = [], [], "https://open.umn.edu/opentextbooks/textbooks.json", 0
+    """Open Textbook Library: every book's language, licence and subjects; its robots.txt asks for 120 s between requests.
+    One GitHub job may run 6 hours, so the reading is done in parts: each part starts at the address in OTL_FROM (empty:
+    the first page), stores its tables after every page, and stops before 330 minutes, writing the next address to
+    otl_next.json for the next part (D75 addendum 8)."""
+    start = time.time()
+    log, books, n = [], [], 0
+    url = os.environ.get("OTL_FROM", "").strip() or "https://open.umn.edu/opentextbooks/textbooks.json"
+    if not url.startswith("https://open.umn.edu/opentextbooks/textbooks.json"):
+        raise SystemExit("OTL_FROM must be an address of the Open Textbook Library list")
+    first = url
     while url and n < 400:
         b = _get_slow(url, log)
         n += 1
@@ -291,11 +300,17 @@ def otl(out: Path) -> int:
             books.append({"id": x.get("id"), "language": x.get("language"), "license": x.get("license"),
                           "subjects": [s.get("name") if isinstance(s, dict) else s for s in x.get("subjects", [])]})
         url = j.get("links", {}).get("next")
-        time.sleep(120 - PAUSE)
+        F.write(out / "otl_books.json", books)
+        F.write(out / "otl_log.json", log)
+        F.write(out / "otl_next.json", {"first_address_of_this_part": first, "next_address": url, "pages": n,
+                                          "finished": not url})
+        if url and time.time() - start > 330 * 60:
+            break
+        if url:
+            time.sleep(120 - PAUSE)
     F.write(out / "otl_books.json", books)
     F.write(out / "otl_log.json", log)
     return 0
-
 
 
 _ROBOTS: dict = {}

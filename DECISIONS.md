@@ -3669,3 +3669,22 @@ and is named as not counted, like Bloom Library.
 A check of the licence pattern before the count showed that it needed a version number ("CC BY 4.0") and so treated "ccby" as non-commercial; it now
 accepts the licence names without a version. Non-commercial and unknown licences ("", "mixed") count only in the sensitivity analysis.
 The count waits for the Open Textbook Library download (about 1,600 books at 120 seconds per page of 10).
+
+### D75 addendum 8 (2026-12-26, 01:40 London): the Open Textbook Library download is read in two parts, before the count
+
+At 19:33 London the first Open Textbook Library download (run 51822176155) was cancelled, because its tables would have
+been refused when stored, like run 51825799271 (addendum 6). It was started again as run 51837092803. That run reached
+GitHub's time limit for one job (355 minutes) at 01:28 London and was stopped before the list was read to the end.
+Nothing from it was stored: my reader wrote its tables only after the last page, so the pages it had read were lost.
+That was my mistake. The site asks for 120 seconds between requests and gives 10 books a page; with about 1,600 books
+the reading needs more time than one job may have.
+
+The reader now works in parts (`scripts/atlas_full/sources_fetch.py otl`, workflow input `otl_from`). Each part stores
+its tables after every page, so a stopped part keeps what it read. It stops by itself before 330 minutes and writes the
+address of the next page to `otl_next.json`; the next part starts at that address. The pages, the pause of 120 seconds,
+the fields that are kept and the counting rules are unchanged. The count is made once, when the last part has ended.
+
+#### In plain words (D75 addendum 8)
+The Open Textbook Library allows one request every two minutes, so reading its whole list takes almost six hours. That is
+longer than GitHub allows for one job, and my reader kept nothing until the end, so the first full try was lost. The
+reader now saves after every page and works in two parts. Nothing about what is counted has changed.

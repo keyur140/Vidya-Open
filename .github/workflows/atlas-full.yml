@@ -10,6 +10,11 @@ on:
         required: true
         type: choice
         options: [checks, wikimedia, sites, otl, discover, readers, readers2, wmdiag]
+      otl_from:
+        description: "otl only: the address where this part starts (next_address in otl_next.json of the part before); empty = first page"
+        required: false
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -21,6 +26,7 @@ jobs:
     timeout-minutes: 355
     env:
       STAGE: ${{ inputs.stage }}
+      OTL_FROM: ${{ inputs.otl_from }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
