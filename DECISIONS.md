@@ -3681,7 +3681,7 @@ the reading needs more time than one job may have.
 
 The reader now works in parts (`scripts/atlas_full/sources_fetch.py otl`, workflow input `otl_from`). Each part stores
 its tables after every page, so a stopped part keeps what it read. It stops by itself before 330 minutes and writes the
-address of the next page to `otl_next.json`; the next part starts at that address. The pages, the pause of 120 seconds,
+address of the next page to `otl_next.json`; the next part starts at that address. The count joins the books of all parts and takes each book once. The pages, the pause of 120 seconds,
 the fields that are kept and the counting rules are unchanged. The count is made once, when the last part has ended.
 
 #### In plain words (D75 addendum 8)

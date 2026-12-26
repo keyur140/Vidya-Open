@@ -220,10 +220,15 @@ def source_records(unmatched: dict) -> tuple[list[dict], dict]:
         if fs and lg:
             recs.append({"source": "openstax", "language": lg, "field": None, "fields": fs, "levels": [3, 5, 6], "kind": "structured", "d75": "openstax"})
     # Open Textbook Library
-    o = _latest("otl")
-    read["open_textbook_library"] = bool(o)
-    if o:
+    # the list is read in parts (D75 addendum 8): the books of every stored part are joined, each book once
+    parts = sorted(OUT.glob("otl_*"))
+    otl_books = {}
+    for o in parts:
         for b in json.loads((o / "otl_books.json").read_text()):
+            otl_books.setdefault(b.get("id"), b)
+    read["open_textbook_library"] = bool(parts)
+    if parts:
+        for b in otl_books.values():
             lic = str(b.get("license") or "")
             fs = sorted({f for x in b["subjects"] for f in M.subject_fields(str(x))})
             lg = lang_code(b.get("language") or "")
