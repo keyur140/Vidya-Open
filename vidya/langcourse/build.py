@@ -71,10 +71,21 @@ def cldr_letters(locale: str) -> list[str]:
 
 
 def cldr_calendar(locale: str) -> dict:
+    """Weekday and month names of one CLDR locale. Babel before 2.19 mixes locales up when many are read in one program:
+    a table that a language takes over from the CLDR root is then filled with the names of a language read earlier
+    (ISSUES.md, row LC1). So an old Babel is refused, and names that are only the CLDR root's own codes (Sun, M01) count
+    as "no data"."""
+    import babel
     from babel import Locale
+    if tuple(int(x) for x in babel.__version__.split(".")[:2]) < (2, 19):
+        raise RuntimeError(f"Babel {babel.__version__} mixes up the calendar names of languages; install babel>=2.19")
     L = Locale.parse(locale.replace("-", "_"))
     days = [L.days["stand-alone"]["wide"][i] for i in (6, 0, 1, 2, 3, 4, 5)]          # Sunday first
     months = [L.months["stand-alone"]["wide"][i] for i in range(1, 13)]
+    if days[0] == "Sun":
+        days = []
+    if months[0] == "M01":
+        months = []
     return {"days": days, "months": months, "language_name_native": L.get_display_name(L) or ""}
 
 

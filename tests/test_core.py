@@ -331,6 +331,33 @@ def test_full_course_words_are_in_the_languages_script():
             assert letters and sum(sc in unicodedata.name(c, "") for c in letters) / len(letters) > 0.8, (iso, it["word"])
 
 
+def test_calendar_names_belong_to_the_language():
+    """ISSUES row LC1: an old Babel version gave 285 languages the Pashto weekday names and 255 the Chinese month names.
+    A weekday or month list may be shared only by close relatives (at most 3 languages in CLDR), never by the crowd."""
+    import collections
+    import json
+    from vidya.provenance import ROOT
+    days, months = collections.defaultdict(list), collections.defaultdict(list)
+    for f in sorted((ROOT / "app" / "data" / "langcourse").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if not isinstance(d, dict):
+            continue                                        # the two index files
+        if d.get("days"):
+            assert len(d["days"]) == 7 and d["days"][0] != "Sun", f.name
+            days[tuple(d["days"])].append(d["language"])
+        if d.get("months"):
+            assert len(d["months"]) == 12 and d["months"][0] != "M01", f.name
+            months[tuple(d["months"])].append(d["language"])
+    assert len(days) > 250 and len(months) > 230
+    for table in (days, months):
+        assert not [v for v in table.values() if len(v) > 4], [v for v in table.values() if len(v) > 4]
+    first = {"spa": ("domingo", "enero"), "hin": ("रविवार", "जनवरी"), "swh": ("Jumapili", "Januari"), "rus": ("воскресенье", "январь"),
+             "cmn": ("星期日", "一月"), "urd": ("اتوار", "جنوری"), "por": ("domingo", "janeiro")}
+    for iso, (day, month) in first.items():
+        d = json.loads((ROOT / "app" / "data" / "langcourse" / f"{iso}.json").read_text(encoding="utf-8"))
+        assert (d["days"][0], d["months"][0]) == (day, month), iso
+
+
 def test_interface_word_lists_line_up():
     from vidya import ui_glossary as g
     for lang in g.COURSE:

@@ -448,3 +448,17 @@ fetches them, and the app is again as small to install as at release. Learners s
 The checking program went through all 35,430 facts of the new lessons. It confirmed 92 of them, so learners can open
 1 of the 17,715 new lessons. The rest stay in the app for reviewers until a teacher or an expert approves them. Waiting
 does not mean wrong. The app is still as small to install as at release, because lessons are downloaded only when someone opens them.
+
+## 27 Dec 2026: weekday and month names of the language courses corrected (`ISSUES.md` row LC1)
+- In releases 0.1.0 and 0.2.0 the unit "Days and months" of "Learn a language" showed the Pashto weekday names for 281 other languages
+  and the Chinese month names for 250 other languages. The library that reads the Unicode CLDR tables (Babel, before version 2.19) mixes
+  languages up when many are read in one program.
+- `scripts/langcourse/rebuild_calendar.py` read the names of all 313 languages again with Babel 2.19: weekdays changed in 285, months in
+  255, writing direction in 71 (they had been set from right to left by mistake). Letters, numbers, words and sentences did not change.
+  Every language before and after: `runs/langcourse/calendar_rebuild.json`.
+- `vidya/langcourse/build.py` refuses an older Babel and treats the CLDR root's codes ("Sun", "M01") as no data; `requirements.txt` names
+  babel>=2.19; new test `test_calendar_names_belong_to_the_language`.
+- No lesson, no registered file and no interface text changed. The app version string changes because one listed file changed.
+
+### In plain words
+A Spanish learner who opened "Days and months" saw weekday names in Pashto and month names in Chinese. Now every language shows its own.
