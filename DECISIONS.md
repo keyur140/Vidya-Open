@@ -3888,7 +3888,7 @@ The Claude AI service can now be used from GitHub, where the author's key is kep
 dollars in all. Before each run the program works out the most that run could possibly cost, and it refuses to start if that could go over
 the limit. It will first help with the next app languages, so that each one is finished sooner. Every sentence is still checked as before.
 
-## D83 (2026-12-27, 13:30 London): official open word sources for the next languages, and a check of their licences first
+## D83 (2026-12-27, 13:15 London): official open word sources for the next languages, and a check of their licences first
 
 **What the author asked and chose.** On 27 Dec at 12:25 and 12:30 the author suggested using language packs from official language
 authorities to build more languages. A draft list of such sources was shown to the author before anything was read (EU term base
