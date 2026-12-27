@@ -534,3 +534,13 @@ Standard Malay is the fourth new language. Every lesson, quiz question and scree
 blind checks failed on one word in the Indonesian spelling, which was fixed and checked again. A gap in how one audit was recorded
 held back two checked words at first; it is fixed for every later language. No native speaker has read the Malay yet, and learners
 get it with the next release.
+
+## 27 Dec 2026: Claude API runs on GitHub Actions, under a hard cap of US$20 (D81)
+- New: `.github/workflows/claude-api.yml`, `scripts/api/run_batch.py`, `scripts/api/README.md`, `tests/test_api_runner.py`.
+- The key is the repository secret `ANTHROPIC_API_KEY`, added by the author; the cloud session never sees it.
+- A run starts only if the money spent or reserved plus the run's worst case stays within US$20; the ledger is on the branch `api-runs`.
+- No app file, lesson, registered file or PDF was changed.
+
+### In plain words
+The AI service can now be used from GitHub to help with the next languages, and it can never spend more than 20 dollars in all.
+

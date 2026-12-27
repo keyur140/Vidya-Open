@@ -1,0 +1,110 @@
+# Vidya Open: Claude API runs (decision D81). One job folder of requests is sent as a Message Batch, under a hard spending cap.
+# Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
+# Started by hand only. The key is the repository secret ANTHROPIC_API_KEY, added by the author; it is never printed or stored.
+# The spending ledger and the results go to the branch api-runs, which holds only them (no workflow file, so the push is allowed).
+name: claude-api
+on:
+  workflow_dispatch:
+    inputs:
+      job_ref:
+        description: "Branch that holds the job folder"
+        required: true
+        type: string
+        default: main
+      job_path:
+        description: "Job folder on that branch (job.json + requests.jsonl), for example jobs/api/cat-review-0"
+        required: true
+        type: string
+      mode:
+        description: "run: send the job; collect: fetch the results of a batch that did not end in time"
+        required: true
+        type: choice
+        options: [run, collect]
+        default: run
+      batch_id:
+        description: "collect only: the batch id"
+        required: false
+        type: string
+        default: ""
+      max_usd:
+        description: "Most this run may cost in the worst case (US dollars); the total cap is fixed below"
+        required: true
+        type: string
+        default: "5"
+permissions:
+  contents: write
+concurrency:
+  group: claude-api
+  cancel-in-progress: false
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      CAP_USD: "20"          # the author's budget for these runs (27 Dec 2026, 12:25 London); change only on the author's word
+      JOB_REF: ${{ inputs.job_ref }}
+      JOB_PATH: ${{ inputs.job_path }}
+      MODE: ${{ inputs.mode }}
+      BATCH_ID: ${{ inputs.batch_id }}
+      MAX_USD: ${{ inputs.max_usd }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install the Anthropic SDK
+        run: pip install anthropic==2.25.0
+      - name: The job folder, from its branch
+        if: env.MODE == 'run'
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$JOB_PATH" in jobs/api/*) ;; *) echo "job_path must be under jobs/api/"; exit 1;; esac
+          case "$JOB_PATH" in *..*) echo "job_path must not contain .."; exit 1;; esac
+          git fetch -q --depth 1 origin "refs/heads/$JOB_REF:refs/remotes/origin/job"
+          mkdir -p "$RUNNER_TEMP/job"
+          git archive refs/remotes/origin/job "$JOB_PATH" | tar -x -C "$RUNNER_TEMP/job"
+          echo "JOB_DIR=$RUNNER_TEMP/job/$JOB_PATH" >> "$GITHUB_ENV"
+          echo "JOB_COMMIT=$(git rev-parse refs/remotes/origin/job)" >> "$GITHUB_ENV"
+      - name: The ledger branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          STORE="$RUNNER_TEMP/store"
+          if git fetch -q origin refs/heads/api-runs:refs/remotes/origin/api-runs; then
+            git worktree add -q -B api-runs "$STORE" refs/remotes/origin/api-runs
+          else
+            git worktree add -q --detach "$STORE"
+            git -C "$STORE" checkout -q --orphan api-runs
+            git -C "$STORE" rm -rqf .
+            git -C "$STORE" clean -fdxq
+          fi
+          echo "STORE=$STORE" >> "$GITHUB_ENV"
+      - name: Check the job (no API)
+        if: env.MODE == 'run'
+        run: python scripts/api/run_batch.py check "$JOB_DIR"
+      - name: Send the batch and wait for it
+        if: env.MODE == 'run'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/api/run_batch.py run "$JOB_DIR" --store "$STORE" --cap "$CAP_USD" --max-usd "$MAX_USD"
+      - name: Collect a batch that did not end in time
+        if: env.MODE == 'collect'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/api/run_batch.py collect --batch-id "$BATCH_ID" --store "$STORE"
+      - name: Summary
+        if: always()
+        shell: bash
+        run: |
+          [ -f "$STORE/ledger.json" ] || exit 0
+          python - "$STORE/ledger.json" >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          import json, sys
+          led = json.load(open(sys.argv[1]))
+          spent = sum(e["actual_usd"] if e.get("actual_usd") is not None else e["reserved_usd"] for e in led["entries"])
+          print(f"Spent or reserved in all: ${spent:.2f} (cap ${led['entries'][-1]['cap_usd'] if led['entries'] else '?'})")
+          for e in led["entries"][-5:]:
+              print(f"- run {e['run_id']} {e['job']}: {e['status']}, reserved ${e['reserved_usd']:.2f}, actual {e.get('actual_usd')}")
+          EOF
