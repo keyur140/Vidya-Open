@@ -4088,7 +4088,7 @@ definition that gave its answer away); all were fixed and checked again. Two fix
 small extra check graded them; it passed. No native speaker has read the Danish yet. It comes to learners with the next release.
 Standard Malay is next.
 
-## D80 (2026-12-27, 11:20 London): Standard Malay, the fourth of the new app languages
+## D80 (2026-12-27, 11:00 London): Standard Malay, the fourth of the new app languages
 
 **Order.** Standard Malay is fourth in the build order of D77 (Study 5: 193 of 200 sentences accepted, coverage 0.965, mean chrF++
 62.40 for the accepted sentences). The order is still the one accepted by the AI assistant of the project chat, not by the author,
