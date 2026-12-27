@@ -15,7 +15,7 @@ Anyone may copy, use and change the app. Changed versions must stay free and ope
 
 ## How to cite
 
-> PATEL, K. S. (2026). *Vidya Open: Free, Offline, Verified Education for Every Human* (Version 0.1.0) [Software]. ORCID 0009-0008-5261-043X. https://github.com/keyur140/Vidya-Open. Conducted independently; not an official Brunel University London project.
+> PATEL, K. S. (2026). *Vidya Open: Free, Offline, Verified Education for Every Human* (Version 0.2.0) [Software]. ORCID 0009-0008-5261-043X. https://github.com/keyur140/Vidya-Open. Conducted independently; not an official Brunel University London project.
 
 Machine-readable: [CITATION.cff](https://github.com/keyur140/Vidya-Open/blob/main/CITATION.cff). The author and the statement on AI use: [AUTHORS.md](https://github.com/keyur140/Vidya-Open/blob/main/AUTHORS.md) and [AUTHORS.yaml](https://github.com/keyur140/Vidya-Open/blob/main/AUTHORS.yaml).
 

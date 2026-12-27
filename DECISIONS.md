@@ -3844,3 +3844,14 @@ the page. With the fix the test passed 5 runs of 5. It is not in the GitHub brow
 #### In plain words (D76 addendum 3)
 The About page no longer says that the registration is still being reviewed. And we fixed a small fault: after the language course, the Back
 button could leave the screen in the course's language instead of yours.
+
+### D76 addendum 4 (2026-12-27, 01:42 London): release 0.2.0: the author's go, and the numbers measured on the final build
+
+The author gave the go at 01:33 London: release 0.2.0 now, without a signature ("we can publish this version as it is part of the study, and
+from next we can think of signature"). The app keeps checking every update file by file against its SHA-256 fingerprints; signing starts
+with a later release, with a key the author makes in their own environment (never here).
+
+Measured again on the final build, on an idle machine, with release 0.1.0 measured again beside it: first screen on the simulated cheap phone
+4,983 ms (0.1.0: 5,047 ms), lesson 141 ms (152 ms), first visit 259,388 bytes in 24 requests (300,653 bytes in 30); saved at install 54 files,
+582,889 bytes compressed (`runs/perf/`). The measurement of 26 December 23:28 (`runs/perf/release_0.2.0.json`) was made before the last two app
+changes; it is removed and replaced by these. README, wiki, INFRASTRUCTURE.md, CITATION.cff and ISSUES.md (rows 62 and 63) say 0.2.0 and these numbers.

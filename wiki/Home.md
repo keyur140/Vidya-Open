@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/mascot.png" alt="Vidi the owl, the mascot of Vidya Open" width="150"></p>
 
-![version](https://img.shields.io/badge/version-0.1.0-blue) ![code](https://img.shields.io/badge/code-AGPL--3.0--only%20or%20commercial%20(dual%20licence)-green) ![lessons](https://img.shields.io/badge/lessons-CC%20BY--SA%204.0-green) ![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational) ![audits](https://img.shields.io/badge/blind%20audits-136%20(60%20failed%2C%20all%20listed)-orange) ![offline](https://img.shields.io/badge/works-offline-purple)
+![version](https://img.shields.io/badge/version-0.2.0-blue) ![code](https://img.shields.io/badge/code-AGPL--3.0--only%20or%20commercial%20(dual%20licence)-green) ![lessons](https://img.shields.io/badge/lessons-CC%20BY--SA%204.0-green) ![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational) ![audits](https://img.shields.io/badge/blind%20audits-136%20(60%20failed%2C%20all%20listed)-orange) ![offline](https://img.shields.io/badge/works-offline-purple)
 
 Free, offline learning app with lessons in English and 16 more languages. It runs in a web browser, needs no account, and works without internet after the first visit.
 
@@ -19,7 +19,7 @@ Vidya Open is a learning app. You open it once with internet, and after that it 
 
 ![The same app on a phone, a tablet and a laptop, in dark colours and in right-to-left languages](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/responsive_design.png)
 
-## Status on 25 December 2026 (version 0.1.0 released 17 December, plus the additions after it)
+## Status on 27 December 2026 (version 0.2.0, released 27 December; 0.1.0 was released and registered on 17 December)
 
 | What | Number | Where it comes from |
 |---|---|---|
@@ -28,7 +28,7 @@ Vidya Open is a learning app. You open it once with internet, and after that it 
 | Lesson sentences passing all checks, per language | 6,379 of 6,379 | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Interface texts translated, per language | 1,575 to 1,580 of 1,580 (the rest are the same as in English) | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
 | Blind translation audits | 136 run, 60 failed, every one listed | [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md) |
-| Automated tests | 143 passed, and 7 browser tests at every push | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
+| Automated tests | 161 passed, and 7 browser tests at every push (all 18 browser tests run before each release) | [tests workflow](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
 | Files with a SHA-256 fingerprint | all of them | [SHA256SUMS.txt](https://github.com/keyur140/Vidya-Open/blob/main/SHA256SUMS.txt) |
 
 ![Every blind translation audit per language: 136 run, 60 failed, all on record](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f11_audits_by_language.png)

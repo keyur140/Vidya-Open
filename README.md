@@ -21,9 +21,9 @@
 
 **Use of AI assistance:** The idea, the design and every key decision are the author's. The software, the lesson drafts, the translation reviews and the documents were prepared with the help of an AI assistant (Claude, by Anthropic), under the author's direction. All translation reviews and blind audits were done by AI, not by native speakers. AI tools are not authors.
 
-Licence: code AGPL-3.0-only, or a separate commercial licence (dual licence, see `COMMERCIAL.md`); lessons CC BY-SA 4.0 (see `LICENSE-CONTENT.md`). Version 0.1.0.
+Licence: code AGPL-3.0-only, or a separate commercial licence (dual licence, see `COMMERCIAL.md`); lessons CC BY-SA 4.0 (see `LICENSE-CONTENT.md`). Version 0.2.0 (27 December 2026).
 
-[![version](https://img.shields.io/badge/version-0.1.0-blue)](CHANGES.md)
+[![version](https://img.shields.io/badge/version-0.2.0-blue)](CHANGES.md)
 [![licence: AGPL-3.0-only or commercial](https://img.shields.io/badge/code-AGPL--3.0--only%20or%20commercial%20(dual%20licence)-green)](LICENSE)
 [![content: CC BY-SA 4.0](https://img.shields.io/badge/lessons-CC%20BY--SA%204.0-green)](LICENSE-CONTENT.md)
 [![languages](https://img.shields.io/badge/languages-16%20%2B%20English-informational)](BENCHMARKS.md)
@@ -43,6 +43,7 @@ timeline
     18 to 25 Dec 2026 : Small-model part of the plan done once, as registered: H5 holds for 2 of 4 models : 17,715 lessons for open-curriculum topics written, read blind and audited : Their 35,430 facts put to the 3-source check, 1 of 17,715 lessons confirmed in full
     25 Dec 2026 : Lesson finder checked once on 80 new searches, as registered: right lesson in the first three for 65 : The Atlas downloaded and analysed once, as registered: structured open material for 119 of 7,078 living languages : Registered cross-check of every England key point done once: 743 of 41,079 key points also stated elsewhere, none contradicted : Translation check on FLORES-200 started
     26 Dec 2026 : Translation check on FLORES-200 done once, as registered, in 200 languages: H5a supported, H5b holds : Full Atlas with eight more sources (exploratory)
+    27 Dec 2026 : Release 0.2.0 with every registered result (docs/release_notes/v0.2.0.md)
     Next : Native-speaker review
 ```
 
@@ -147,7 +148,7 @@ Every chart is drawn by code from the result files in this repository (`scripts/
 
 *Reading the charts:* blue means an audit passed with 0 serious errors, orange means it failed; a failed audit stays on record, everything it found is fixed, and a new audit with a fresh sample is run. All graders are AI. No native speaker has reviewed the translations yet. Numbers and files: [BENCHMARKS.md](BENCHMARKS.md).
 
-## What is inside (the main branch on 25 December 2026; the last release is 0.1.0)
+## What is inside (release 0.2.0, 27 December 2026)
 
 | Part | What it does | Status |
 |---|---|---|
@@ -173,7 +174,7 @@ Every chart is drawn by code from the result files in this repository (`scripts/
 | **Three ways to read every lesson (D54)** | Standard (as written), 🙂 Easy words (simpler sentences offered only when three AI judges find no change, with the lesson's exact words always shown underneath; a 50-sentence spot check found 12% still changed meaning, D58), 🔎 Go deeper (the lesson's own key words, common mistakes and questions placed next to each key point; no new text). Opens at the level set in Settings, automatically easier when a lesson is above the learner's age | ✅ All 28,614 English lessons have Go deeper. Easy words is done for the 10,286 starter and England lessons (3,734 sentences rewritten, 7,252 already easy, 31,382 kept as written); the 18,328 added and topic lessons are not yet processed |
 | **Find lessons and make a test (D55)** | Filter every lesson offline by subject, age, curriculum, key stage, year, exam board and tier, length, reading level, questions, pictures, language and progress, with live counts; save filters; build a timed test from the results; redo only your mistakes | ✅ 22 browser checks, incl. the calculator-disguise guard; 0 accessibility problems on 27 screens |
 | **Learn it so it lasts (D57)** | Wrong answers come back after 1, 3 and 7 days (at most 10 at a time); Go deeper shows "Key point 2 of 5"; optional "Explain it back" lets you say each point in your own words, then compare and rate yourself (a private note that never changes your progress) | ✅ browser-tested; 0 accessibility problems on 27 screens |
-| **Analysis written before the data (D51–D53)** | The code that turns results into pass/fail is frozen in advance and dry-run on simulated counts; a pass-rule table shows what each rule allows. Speed re-measured before the freeze, and the first screen made faster on slow internet | ✅ 7/7 dry-run scenarios as written in advance; first screen on a simulated cheap phone at 50 kB/s: 4,576 ms on 21 Nov 2026 (D51); on 25 Dec 2026 this build 4,991 ms and release 0.1.0, measured again the same day on the same machine, 4,983 ms (`runs/perf/`); full rebuild in an empty folder (21 Nov 2026): 5,072 of 5,086 files byte-identical, the other 14 differ only in times, durations and folder paths (D53) |
+| **Analysis written before the data (D51–D53)** | The code that turns results into pass/fail is frozen in advance and dry-run on simulated counts; a pass-rule table shows what each rule allows. Speed re-measured before the freeze, and the first screen made faster on slow internet | ✅ 7/7 dry-run scenarios as written in advance; first screen on a simulated cheap phone at 50 kB/s: 4,576 ms on 21 Nov 2026 (D51); on 27 Dec 2026 release 0.2.0 4,983 ms and release 0.1.0, measured again the same day on the same machine, 5,047 ms (`runs/perf/`); full rebuild in an empty folder (21 Nov 2026): 5,072 of 5,086 files byte-identical, the other 14 differ only in times, durations and folder paths (D53) |
 | **One topic, many curricula (D43, D48)** | When two curricula teach the same topic both lessons stay as country views and are compared point by point; nothing is merged or lost; disagreements are held for teachers; curriculum bodies that agree count as one vote | ✅ 41,314 key points compared, 0 lost, 139 held for review, 0 shown as real differences ([data_cards/curricula_comparison.md](data_cards/curricula_comparison.md)) |
 | **Learn a language** | Choose "I speak" and "I want to learn"; a module for every one of 7,923 languages, built by code: 17 full courses (letters, numbers, days, ~120 everyday words with pictures, sentences, practice games and progress graphs), 296 basics courses (Unicode CLDR), 254 word courses (Wiktionary), and honest "not yet available" pages for the rest. Menus follow your language; only the words you learn flip direction. 63 free Noto fonts so minority scripts do not show as boxes | ✅ Built, tested both directions (English→Arabic, Arabic→English); ⚠️ no native-speaker review yet |
 | **Phase 1 polish (14 Nov 2026)** | Answers typed in any script's digits, with units or commas, marked correctly; tests always show the result even if the browser cannot save; near-miss feedback with one more try; Previous / Next, swipe and a working Back button; a lesson finder that forgives spelling and understands everyday words (registered check of 25 Dec 2026 on 80 new searches from a separate writer: right lesson in the top 3 for 65 of 80, exact 95% interval 71% to 89%, all 20 spelling slips found; on the 80 searches used while building it: 78 of 80; [data_cards/search_words.md](data_cards/search_words.md)); learner-controlled updates with fingerprint checks; battery saver; "Why trust this?" under every fact; mistake doctor; daily goal with no streaks | ✅ Built and tested (answer flow 957 of 957 questions, navigation 18/18, updates 16/16, storage 5/5, accessibility 0 problems on 74 screens); search checked on new searches as registered (D72 addendum 2); ⚠️ release signing key not yet created |
@@ -363,14 +364,14 @@ on every full build).
 
 ## How to cite
 
-> PATEL, K. S. (2026). *Vidya Open: Free, Offline, Verified Education for Every Human* (Version 0.1.0) [Software and preregistered research]. ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
+> PATEL, K. S. (2026). *Vidya Open: Free, Offline, Verified Education for Every Human* (Version 0.2.0) [Software and preregistered research]. ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
 
 BibTeX:
 ```bibtex
 @software{patel_vidya_open_2026,
   author  = {PATEL, KEYUR SHAILESHKUMAR},
   title   = {Vidya Open: Free, Offline, Verified Education for Every Human},
-  version = {0.1.0},
+  version = {0.2.0},
   year    = {2026},
   note    = {ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.}
 }

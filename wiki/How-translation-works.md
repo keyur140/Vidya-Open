@@ -27,7 +27,7 @@ flowchart LR
 ![What the audits checked](https://raw.githubusercontent.com/keyur140/Vidya-Open/main/docs/figures/f12_audits_by_kind.png)
 
 ## What the labels mean
-- 🟡 AI-checked: passed the automatic checks, the AI review and a blind AI audit. This is the level of every translation in version 0.1.0.
+- 🟡 AI-checked: passed the automatic checks, the AI review and a blind AI audit. This is the level of every translation in versions 0.1.0 and 0.2.0.
 - 🔵 Checked by a native speaker: not reached yet for any language.
 
 ## Where the records are
