@@ -1,0 +1,927 @@
+{
+ "language": "dan",
+ "seed": 814,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3585,
+  "reviewed-confirmed": 1104,
+  "code-built": 347,
+  "reviewed-rewrite-gated": 288,
+  "frame": 1005
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Which number times 2 is 18?",
+    "tr": "Hvilket tal gange 2 er 18?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302, 7303], [7304, -7305, 7306], [7307, 7308, 7309]].",
+    "tr": "Beregn determinanten af [[-7301, 7302, 7303], [7304, -7305, 7306], [7307, 7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the determinant of [[-7301, -7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "tr": "Beregn determinanten af [[-7301, -7302, -7303], [7304, 7305, -7306], [7307, -7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+    "tr": "Bestem imaginærdelen af (-7301 − 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Which number times 6 is 72?",
+    "tr": "Hvilket tal gange 6 er 72?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "1,000 years",
+    "tr": "1000 år",
+    "check": null,
+    "pattern": "n_years"
+   },
+   {
+    "en": "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+    "tr": "Bestem konvergensradius for rækken Σ xⁿ / 7301ⁿ (n fra 7302 til ∞).",
+    "check": null,
+    "pattern": "radconv"
+   },
+   {
+    "en": "Find the dot product of (-7301, -7302, -7303) and (-7304, 7305, -7306).",
+    "tr": "Beregn skalarproduktet af (-7301, -7302, -7303) og (-7304, 7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Solve x² − 7301x − 7302 = 7303.",
+    "tr": "Løs x² − 7301x − 7302 = 7303.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (-7304, 7305, -7306).",
+    "tr": "Beregn skalarproduktet af (-7301, 7302, 7303) og (-7304, 7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Start at 5 and count on 5.",
+    "tr": "Start ved 5, og tæl 5 frem.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Solve: 7301x + y = 7302 and 7303x − 7304y = 7305.",
+    "tr": "Løs: 7301x + y = 7302 og 7303x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find f(g(-7303)).",
+    "tr": "Bestem f(g(-7303)).",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Start at 5 and count back 2.",
+    "tr": "Start ved 5, og tæl 2 tilbage.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Which number times 8 is 32?",
+    "tr": "Hvilket tal gange 8 er 32?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − 7304y = 7305.",
+    "tr": "Løs: 7301x + 7302y = 7303 og x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, -7302], [7303, -7304]].",
+    "tr": "Bestem den største egenværdi af [[7301, -7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Solve x² + 7301x + 7302 = 7303.",
+    "tr": "Løs x² + 7301x + 7302 = 7303.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+    "tr": "Beregn skalarproduktet af (7301, -7302, 7303) og (-7304, -7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "year 3",
+    "tr": "år 3",
+    "check": null,
+    "pattern": "year_n"
+   },
+   {
+    "en": "A trial succeeds with probability 7301/7302.",
+    "tr": "Et forsøg lykkes med sandsynligheden 7301/7302.",
+    "check": null,
+    "pattern": "trial"
+   },
+   {
+    "en": "Find the limit as x → -7301 of (x² − 7302) / (x + 7303).",
+    "tr": "Bestem grænseværdien af (x² − 7302) / (x + 7303) for x → -7301.",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+    "tr": "Løs: x + 7301y = 7302 og 7303x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Share 40 in the ratio 2 : 3.",
+    "tr": "Del 40 i forholdet 2 : 3.",
+    "check": null,
+    "pattern": "share"
+   },
+   {
+    "en": "How many millilitres are in 7301 litres?",
+    "tr": "Hvor mange milliliter er 7301 liter?",
+    "check": null,
+    "pattern": "ml_in_l"
+   },
+   {
+    "en": "Start at 3 and count on 6.",
+    "tr": "Start ved 3, og tæl 6 frem.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Solve: 7301x + y = -7302 and 7303x − 7304y = -7305.",
+    "tr": "Løs: 7301x + y = -7302 og 7303x − 7304y = -7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, -7303) and (7304, 7305, 7306).",
+    "tr": "Beregn skalarproduktet af (7301, 7302, -7303) og (7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+    "tr": "Bestem hældningen af linjen gennem (7301, -7302) og (7303, -7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "(If 7302 is prime, type 7303.)",
+    "tr": "(Hvis 7302 er et primtal, så skriv 7303.)",
+    "check": null,
+    "pattern": "if_prime"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “source”.",
+    "tr": "Det er det, »kilde« betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “bug” mean?",
+    "tr": "Hvad betyder »bug«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hygiene” mean?",
+    "tr": "Hvad betyder »hygiejne«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: In one-point perspective, parallel lines meet at a _____.",
+    "tr": "Udfyld hullet: I etpunktsperspektiv mødes parallelle linjer i et _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “map” mean?",
+    "tr": "Hvad betyder »kort«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A force that slows things that rub together.”",
+    "tr": "Hvilket ord betyder: »En kraft, der bremser ting, som gnider mod hinanden.«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Small amounts needed to stay healthy.”",
+    "tr": "Hvilket ord betyder: »Små mængder, der er nødvendige for at holde sig sund.«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “United Nations” mean?",
+    "tr": "Hvad betyder »De Forenede Nationer«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “literacy” mean?",
+    "tr": "Hvad betyder »læsefærdighed«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “thread”.",
+    "tr": "Det er det, »tråd« betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A building where goods are made by machines.”",
+    "tr": "Hvilket ord betyder: »En bygning, hvor varer fremstilles af maskiner.«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A contract usually needs an offer and an _____.",
+    "tr": "Udfyld hullet: En kontrakt kræver normalt et tilbud og en _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “privacy” mean?",
+    "tr": "Hvad betyder »privatliv«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The part of a plant that grows into a new plant.”",
+    "tr": "Hvilket ord betyder: »Den del af en plante, der vokser til en ny plante.«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Something you must have to live.”",
+    "tr": "Hvilket ord betyder: »Noget, du skal have for at leve.«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “grain” mean?",
+    "tr": "Hvad betyder »korn«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A pattern of long and short sounds in music is called _____.",
+    "tr": "Udfyld hullet: Et mønster af lange og korte lyde i musik kaldes _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The molecule an enzyme acts on.”",
+    "tr": "Hvilket ord betyder: »Det molekyle, et enzym virker på.«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “orbit”.",
+    "tr": "Det er det, »bane« betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A condition that limits a person's movements, senses or activities is a _____.",
+    "tr": "Udfyld hullet: En tilstand, der begrænser en persons bevægelser, sanser eller aktiviteter, er et _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “pedagogy”.",
+    "tr": "Det er det, »pædagogik« betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A shape used as a guide for cutting.”",
+    "tr": "Hvilket ord betyder: »En form, der bruges som hjælp, når man klipper.«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Able to bend without breaking.”",
+    "tr": "Hvilket ord betyder: »Kan bøje uden at gå i stykker.«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “alarm” mean?",
+    "tr": "Hvad betyder »alarm«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “hard”.",
+    "tr": "Det er det, »hård« betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “morning” mean?",
+    "tr": "Hvad betyder »morgen«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “belief”.",
+    "tr": "Det er det, »tro« betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “toddler”.",
+    "tr": "Det er det, »småbarn« betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “client” mean?",
+    "tr": "Hvad betyder »kunde«?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “greenhouse gas”.",
+    "tr": "Det er det, »drivhusgas« betyder.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "Some people think all fats are bad.",
+    "tr": "Nogle tror, at alle fedtstoffer er dårlige.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A pattern of long and short sounds in music is called rhythm.",
+    "tr": "Et mønster af lange og korte lyde i musik kaldes rytme.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Antibiotics do not work against viruses.",
+    "tr": "Antibiotika virker ikke mod virus.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Circles",
+    "tr": "Cirkler",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Describe its effects on work and cities.",
+    "tr": "Beskriv dens virkninger på arbejde og byer.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Say: one, two, three, four.",
+    "tr": "Sig: en, to, tre, fire.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a story",
+    "tr": "en historie",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A plan for money.",
+    "tr": "En plan for penge.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Mix yellow paint with blue paint.",
+    "tr": "Bland gul maling med blå maling.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people wash hair with very hot water.",
+    "tr": "Nogle vasker håret med meget varmt vand.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a microphone",
+    "tr": "en mikrofon",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "R is the radius of convergence.",
+    "tr": "R er konvergensradius.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "abstract",
+    "tr": "abstrakt",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How engines work",
+    "tr": "Hvordan motorer fungerer",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think it happened everywhere at once.",
+    "tr": "Nogle tror, det skete overalt på én gang.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think everyone in a religion believes exactly the same.",
+    "tr": "Nogle tror at alle i en religion tror nøjagtig det samme.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Newton's second law says force equals mass times acceleration (F = ma).",
+    "tr": "Newtons anden lov siger, at kraft er lig med masse gange acceleration (F = ma).",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How many chambers does the human heart have?",
+    "tr": "Hvor mange kamre har det menneskelige hjerte?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people start with the highest magnification.",
+    "tr": "Nogle begynder med den højeste forstørrelse.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Protons have a positive electric charge.",
+    "tr": "Protoner har en positiv elektrisk ladning.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a producer",
+    "tr": "en producent",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A season is a part of the year.",
+    "tr": "En sæson er en del af året.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think memory works like a video recording.",
+    "tr": "Nogle tror, at hukommelsen fungerer som en videooptagelse.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Choose materials by their properties.",
+    "tr": "Vælg materialer efter deres egenskaber.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "An instruction that calculates a result.",
+    "tr": "En instruktion, der beregner et resultat.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Breakfast gives energy for the morning.",
+    "tr": "Morgenmad giver energi til morgenen.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "firefighter",
+    "tr": "brandmand",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Name the main food groups.",
+    "tr": "Nævn de vigtigste fødevaregrupper.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A century is one hundred years.",
+    "tr": "Et århundrede er hundrede år.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Compare two groups by counting.",
+    "tr": "Sammenlign to grupper ved at tælle.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "design, build, building",
+    "tr": "design, byg, bygning",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A strap that holds you safely in a seat.",
+    "tr": "En rem, der holder dig sikkert fast i et sæde.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "To germinate, seeds need water, air and warmth.",
+    "tr": "For at spire har frø brug for vand, luft og varme.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Clean their hands",
+    "tr": "Vask hænderne",
+    "check": "LaBSE 0.898 >= calibrated threshold 0.644",
+    "pattern": null
+   },
+   {
+    "en": "The right to share your opinions.",
+    "tr": "Retten til at sige sin mening.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "People around the world follow many religions, and some follow none.",
+    "tr": "Mennesker rundt om i verden følger mange religioner, og nogle følger ingen.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A camera uses light to make a picture.",
+    "tr": "Et kamera bruger lys til at lave et billede.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "joint",
+    "tr": "led",
+    "check": "in-context round trip: To prepare muscles and joints",
+    "pattern": null
+   },
+   {
+    "en": "Angles around a point add up to 360 degrees.",
+    "tr": "Vinklerne omkring et punkt er tilsammen 360 grader.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A referee makes sure the rules are followed.",
+    "tr": "En dommer sørger for, at reglerne bliver overholdt.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Report",
+    "tr": "Rapportér",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Money spent to run a business.",
+    "tr": "Penge, der bruges til at drive en virksomhed.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think a moving object always needs a force to keep moving.",
+    "tr": "Nogle tror, at en genstand i bevægelse altid har brug for en kraft for at blive ved med at bevæge sig.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A statement that can be checked and shown to be true is a _____.",
+    "tr": "En påstand, der kan kontrolleres og vises at være sand, er et _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A board for mixing paints.",
+    "tr": "En plade til at blande maling på.",
+    "check": "LaBSE sentence 0.895 >= calibrated threshold 0.871",
+    "pattern": null
+   },
+   {
+    "en": "Intake, compression, power, exhaust.",
+    "tr": "Indsugning, kompression, arbejdstakt, udstødning.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A decade is 10 years and a century is 100 years.",
+    "tr": "Et årti er 10 år, og et århundrede er 100 år.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Protons are positive, not electrons.",
+    "tr": "Det er protonerne, der er positive, ikke elektronerne.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "genetics",
+    "tr": "genetik",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Switch things off to save energy and money.",
+    "tr": "Sluk for ting for at spare energi og penge.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "When water is heated and turns into a gas, the process is called evaporation.",
+    "tr": "Når vand opvarmes og bliver til gas, kaldes processen fordampning.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A geometric series is a series in which each term is a constant multiple of the previous term.",
+    "tr": "En geometrisk række er en række, hvor hvert led er et konstant multiplum af det foregående led.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "flexibility",
+    "tr": "fleksibilitet",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Long-run share of sunny days?",
+    "tr": "Andelen af solskinsdage på lang sigt?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "formula",
+    "tr": "formel",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Keep the denominator: 1/5 + 2/5 = 3/5.",
+    "tr": "Behold nævneren: 1/5 + 2/5 = 3/5.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A statement of what to do.",
+    "tr": "En besked om, hvad man skal gøre.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The study of how people learn and how best to teach is called pedagogy.",
+    "tr": "Læren om, hvordan mennesker lærer, og hvordan man bedst underviser, kaldes pædagogik.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plants make their own food by _____.",
+    "tr": "Planter laver deres egen føde ved _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Angles on a straight line make 180°; around a point they make 360°.",
+    "tr": "Vinklerne på en ret linje giver 180°; omkring et punkt giver de 360°.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "A whole note is 4 beats.",
+    "tr": "En helnode er 4 slag.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.391, bi 0.3457); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "KEY",
+    "tr": "SIGNATURFORKLARING",
+    "check": "deterministic checks pass; round trip logged (chrF 0.016, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Sweets are a want.",
+    "tr": "Slik er et ønske.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.181, bi 0.0013); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "plaster",
+    "tr": "puds",
+    "check": "deterministic checks pass; round trip logged (chrF 0.024, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "scales",
+    "tr": "skæl",
+    "check": "deterministic checks pass; round trip logged (chrF 0.056, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "catch",
+    "tr": "gribe",
+    "check": "deterministic checks pass; round trip logged (chrF 0.059, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "résumé",
+    "tr": "levnedsbeskrivelse",
+    "check": "deterministic checks pass; round trip logged (chrF 0.03, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Plot points on a grid.",
+    "tr": "Afsæt punkter i et koordinatsystem.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.405, bi 0.0405); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Give the larger root.",
+    "tr": "Angiv den største rod.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.251, bi 0.2037); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "It flooded every year.",
+    "tr": "Den gik over sine bredder hvert år.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.493, bi 0.0305); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A nut is rounded off because the spanner was too big.",
+    "tr": "En møtrik er blevet rundslidt, fordi skruenøglen var for stor.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.547, bi 0.0036); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Sing number songs.",
+    "tr": "Syng talsange.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.459, bi 0.5249); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A tendon joins muscle to bone.",
+    "tr": "En sene forbinder en muskel med en knogle.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.477, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "beat beat beat beat",
+    "tr": "slag slag slag slag",
+    "check": "deterministic checks pass; round trip logged (chrF 0.079, bi 0.4158); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "an algorithm as a flowchart",
+    "tr": "en algoritme som et rutediagram",
+    "check": "deterministic checks pass; round trip logged (chrF 0.557, bi 0.0157); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "LCM: smallest number both divide into.",
+    "tr": "MFM: det mindste tal, som begge går op i.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.326, bi 0.1104); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "loop",
+    "tr": "løkke",
+    "check": "deterministic checks pass; round trip logged (chrF 0.054, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "What is a fraction?",
+    "tr": "Hvad er en brøk?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.222, bi 0.2153); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Compare amounts using bar heights.",
+    "tr": "Sammenlign mængder ved hjælp af søjlernes højde.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.374, bi 0.0128); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A zip is a fastener.",
+    "tr": "En lynlås er en lukkemekanisme.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.227, bi 0.0014); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "What fraction is shaded?",
+    "tr": "Hvor stor en brøkdel er skraveret?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.274, bi 0.0331); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "trophy",
+    "tr": "pokal",
+    "check": "deterministic checks pass; round trip logged (chrF 0.062, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Some people multiply when changing to a bigger unit.",
+    "tr": "Nogle ganger, når de skifter til en større enhed.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.42, bi 0.0022); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Prepare for an interview.",
+    "tr": "Forbered dig til en jobsamtale.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.535, bi 0.0247); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Add indices: 3 + 4.",
+    "tr": "Læg eksponenterne sammen: 3 + 4.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.465, bi 0.031); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The numerator is the top number of a fraction.",
+    "tr": "Tælleren er det øverste tal i en brøk.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.548, bi 0.0115); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Plate",
+    "tr": "Tallerken",
+    "check": "deterministic checks pass; round trip logged (chrF 0.079, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Add the parts, find one part, then multiply.",
+    "tr": "Læg delene sammen, find én del, og gang så.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.385, bi 0.011); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "What is binary 110 in decimal?",
+    "tr": "Hvad er det binære tal 110 i titalssystemet?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.528, bi 0.0086); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Joints",
+    "tr": "Led",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

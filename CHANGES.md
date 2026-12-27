@@ -489,3 +489,23 @@ and learners get it with the next release.
 ### In plain words
 Afrikaans is the second new language. Every lesson, quiz question and screen is in Afrikaans and passed every check. One of five
 blind checks failed (two wrong words) and was fixed. No native speaker has read it yet, and learners get it with the next release.
+
+## 27 Dec 2026: Danish, the third of the new app languages (D79)
+- **Danish, built like Swedish, Afrikaans and the 16 languages** (branch `more-languages`; it enters the app with the next release):
+  161 of 161 lessons, 6,379 of 6,379 texts, 3,380 of 3,380 quiz items and 1,602 of 1,602 interface strings, all past every check and
+  the release gate. New files: `packs/*-dan.json`, `app/data/ui/dan.json`, `vidya/mt_review/dan.json` and `dan-ui.json`,
+  `vidya/mt_terms/dan.json`, `vidya/mt_drafts/dan.json`, `vidya/engine/patterns/dan.json`, `review/native/dan.json` (29 words for a
+  native speaker), the review decisions and audit files.
+- **Checks of every word card and quiz item ran before the first blind audit:** 25 word senses (20 course words), 29 fill-the-gap
+  facts reworded so the answer is a whole word, 16 definitions that gave their card word away, and 17 truth-table texts that now use
+  the lesson's OG / ELLER / IKKE.
+- **Blind audits 814 to 819:** 6 run, 4,454 items graded, 3 failed (814: a calculus step; 815: "digital citizenship"; 816: a Norwegian
+  plural and a definition that repeated its card word; all fixed), 817 and 818 passed, and mini audit 819 passed for the two texts
+  changed after 816 that the sample of 817 had missed. `BENCHMARKS.md` lists them apart from the 136 audits of the 16 app languages.
+- `runs/ui_translate/summary.json` now holds Hausa (as on main), Swedish, Afrikaans and Danish.
+- No engine file changed.
+
+### In plain words
+Danish is the third new language. Every lesson, quiz question and screen is in Danish and passed every check. Three of six blind
+checks failed (four wrong words in all) and were fixed and checked again. No native speaker has read it yet, and learners get it with
+the next release.

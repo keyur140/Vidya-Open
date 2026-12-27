@@ -4012,3 +4012,78 @@ Afrikaans is the second new language, and it is finished: every lesson, quiz que
 check. One of five blind checks failed (two wrong words: "praise" and the maths word "factorial"); both were fixed and checked again.
 This time the extra checks of every quiz question ran before the blind checks, as promised after Swedish. No native speaker has read
 the Afrikaans yet. It comes to learners with the next release. Danish and Malay are next.
+
+## D79 (2026-12-27, 08:45 London): Danish, the third of the new app languages
+
+**Order.** Danish is third in the build order of D77 (Study 5: 189 of 200 sentences accepted, coverage 0.945, mean chrF++ 63.69
+for the accepted sentences). The order is still the one accepted by the AI assistant of the project chat, not by the author, who can
+change it. Standard Malay is next.
+
+**The method is the one of D77 and D78** (and of the 16 languages, D61 to D63): NLLB-200 (600M, int8), the number, sign, script and
+round-trip checks, an AI reviewer (Claude) reading every sentence and every interface string, the release gate for rewrites that
+fail the round trip (D61), blind audits by separate AI graders with fresh seeds. No engine file is changed.
+
+**Danish conventions:** standard Danish (Denmark), "du" / "dig" / "din", imperatives for instructions, quotation marks » «, the
+decimal point kept (0.25) and no thousands separator (12000), because the app checks digits exactly (Denmark normally writes a decimal
+comma); "20 %" with a space; "det 18. århundrede"; BCE / CE as f.v.t. / e.v.t.; the logic words OG / ELLER / IKKE; SOH CAH TOA
+written out as the three ratios. The words a native speaker should confirm first are in `review/native/dan.json` (29 entries).
+
+**Review.** Lessons (`vidya/mt_review/dan.json`): 5,131 entries, 4,022 rewritten and 1,109 confirmed; 20 of them hold for one course
+only (`word@course`), for example `concrete@teaching` = konkret, `plan@engineering` = plantegning, `feed@farming` = foder and
+`consumer@science` = konsument. Interface (`vidya/mt_review/dan-ui.json`): 1,602 strings, 1,105 rewritten and 497 confirmed (4 of the
+confirmed are file and key names kept as they are: ETHICAL_CHARTER.md, Enter, Escape, Tab). The 77 maths patterns were written for
+Danish. The list of words written the same in Danish and English (`vidya/mt_terms/dan.json`, same_spelling) has 173 entries. The
+interface check replaces each placeholder such as {0} by a number before it compares a string with the English, so a same-spelling
+interface string is listed in that form (for example "Key Stage 9000" for "Key Stage {0}"); six strings needed this (Key Stage {0},
+Year {0}, "button, input", "{0} kB", "· KS{0}{1}{2}", "· Year"). The certificate line is put together from fragments in a fixed order
+(`app/js/app.js`); in Danish it reads "Dette bekræfter, at <name> har bestået niveautesten <level> i <subject> med en score på
+<score>% den <date>."
+
+**The checks of D77 ran before the first audit**, as in D78. Word senses: 25 texts changed, among them the 20 course keys (four of them,
+food poisoning, processing, labelling and colouring in engineering, are Danish compounds the fill-the-gap items need). Whole-quiz check,
+with the release gate opened in memory only (no file written): at first 3 quiz items would have been dropped, 25 fill-the-gap items
+could not cut their answer out as a whole word, and 20 definitions contained their own card word. 29 facts were reworded so that the
+answer appears as a whole word (for example "kaldes puls", "maskiner, der gik på damp"; two of them also said "Oranger" for oranges,
+now "Appelsiner") and 16 definitions were rewritten. After the fixes: 0 dropped, 221 of 221 fill-the-gap items built, 0 lessons in
+English; 4 definitions share a word with their card as the English ones do (open question twice, United Nations, compound interest).
+A consistency check found that 17 code-built truth-table texts wrote AND / OR / NOT while the lesson teaches OG / ELLER / IKKE; they now
+use the Danish words. Report: `review/dan_quizcheck.py` (it prints the counts).
+
+**Blind audits** (6 in all, 4,454 items graded, all in `runs/translate/audit/` and `runs/ui_translate/audit/`; graders in private
+folders; lesson audits: all 288 audit-gated texts, the 7 course variants and 30 from each other route):
+- 814, lessons, 415 texts, 4 graders: **FAILED**, 1 serious, 32 minor. A calculus step "Antiderivative x²." was "Stamfunktion til x²."
+  (the antiderivative of x²; the step names the result). Now "Stamfunktion: x².".
+- 815, interface, 1,598 strings (all but the 4 names), 4 graders: **FAILED**, 1 serious, 61 minor. "Digital citizenship" was
+  "Digitalt statsborgerskab" (legal nationality); the school topic is "Digitalt medborgerskab". Fixed.
+- 816, lessons after the fix, 415 texts, 4 graders: **FAILED**, 2 serious, 33 minor. The lesson title "Mass and energy balances" had
+  the Norwegian plural "balanser" (Danish: "Masse- og energibalancer"; the interface string too), and the definition of the card
+  "stretch" repeated its card word ("At strække en muskel forsigtigt.", now "At forlænge en muskel forsigtigt."). A search of all
+  Danish texts found no other Norwegian forms of this kind.
+- 817, lessons, 415 texts, 4 graders: passed, 0 serious, 30 minor. The release gate opened for the 288 gated texts.
+- 818, interface after the fixes, 1,598 strings, 4 graders: passed, 0 serious, 79 minor.
+- 819, mini audit, 1 grader: passed, 13 of 13 ok. While writing this record I saw that the two texts changed after 816 were not in the
+  random sample of 817, so they had not been graded since their change. Audit 819 graded them, the quiz frame built from one of them
+  and 10 decoys graded ok in 817. The final pass was run again after it (pass 9; the packs are byte for byte the same as in pass 8).
+Minor findings that were not changed are in `review/dan_minor_queue_814.json`, `_816.json`, `_817.json` (95 in all) and
+`review/dan_ui_minor_queue_815.json`, `_818.json` (140), for a native speaker. Recurring ones: "stang" where Danish school maths says
+"strimmel" for a fraction bar, "divisor" for factor in one definition, "bakterier" for germs in one sentence, "lægeurt" for herb,
+"plan" as a card where the definition is a verb, "Resultat" for Score, and one interface label that says "AI-oversættet" where four
+others say the standard "AI-oversat". The interface topic "Growing seeds" says "At så frø" and the farming lesson "Dyrkning af frø".
+
+**The final build** (pass 9, `runs/logs/translate_dan_pass9.log`): 161 of 161 lessons offered, none in English; 6,379 of 6,379 texts
+ready (reviewed rewrites 3,586, frames 1,055, first pass 1,051, code-built 347, gated rewrites released by audit 817 288, n-best 47,
+wide beam 5); 4,097 of 4,097 lesson sentences; 3,380 of 3,380 quiz items, 221 of 221 fill-the-gap items; 264 of 264 maths templates.
+Interface (`app/data/ui/dan.json`, build 9): 1,602 of 1,602 strings in Danish, none left in English.
+
+**Records and what is not done.** Danish is AI-checked only (🟡); no native speaker has read it. It is built on the branch
+`more-languages` and enters the app with the next release. `BENCHMARKS.md` lists the 6 Danish audits and counts them apart, so the
+documents that count audits for the 16 app languages ("136 audits, 60 failed") stay right. `runs/ui_translate/summary.json` holds
+Hausa (as on main), Swedish, Afrikaans and Danish (each interface build rewrites it with one language; the others were put back). The
+English interface strings now number 1,634 with the name "Danish"; the interface files built before lack it (ISSUES row 68).
+
+#### In plain words (D79)
+Danish is the third new language, and it is finished: every lesson, quiz question and screen is in Danish and passed every check.
+Three of six blind checks failed, on four wrong words in all (a calculus step, "digital citizenship", a Norwegian plural and a
+definition that gave its answer away); all were fixed and checked again. Two fixed texts had been missed by the next check, so a
+small extra check graded them; it passed. No native speaker has read the Danish yet. It comes to learners with the next release.
+Standard Malay is next.

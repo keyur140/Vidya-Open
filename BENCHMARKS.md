@@ -91,6 +91,12 @@ Conducted independently; not an official Brunel University London project.
 | Chinese (Mandarin) | 779 | word senses by course | 50 | 43 | 5 | 2 | **FAIL** |
 | Chinese (Mandarin) | 783 | word senses by course | 48 | 41 | 6 | 1 | **FAIL** |
 | Chinese (Mandarin) | 784 | word senses by course | 48 | 43 | 5 | 0 | PASS |
+| Danish (built for the next release, not in the app yet; D79) | 814 | lesson | 415 | 382 | 32 | 1 | **FAIL** |
+| Danish (built for the next release, not in the app yet; D79) | 815 | interface | 1,598 | 1,536 | 61 | 1 | **FAIL** |
+| Danish (built for the next release, not in the app yet; D79) | 816 | lesson | 415 | 380 | 33 | 2 | **FAIL** |
+| Danish (built for the next release, not in the app yet; D79) | 817 | lesson | 415 | 385 | 30 | 0 | PASS |
+| Danish (built for the next release, not in the app yet; D79) | 818 | interface | 1,598 | 1,519 | 79 | 0 | PASS |
+| Danish (built for the next release, not in the app yet; D79) | 819 | mini (lesson + interface) | 13 | 13 | 0 | 0 | PASS |
 | French | 641 | lesson | 383 | 348 | 35 | 0 | PASS |
 | French | 642 | interface | 1,576 | 1,503 | 73 | 0 | PASS |
 | French | 643 | mini (lesson + interface) | 161 | 157 | 3 | 1 | **FAIL** |
@@ -188,7 +194,7 @@ Conducted independently; not an official Brunel University London project.
 | Urdu | 544 | mini (lesson + interface) | 64 | 63 | 1 | 0 | PASS |
 | Urdu | 773 | word senses by course | 41 | 37 | 4 | 0 | PASS |
 
-In all: 149 audits, 87 passed, **62 failed**; 86,027 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release.
+In all: 155 audits, 90 passed, **65 failed**; 90,481 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release; 6 (3 failed) are of Danish, which enters the app with the next release.
 
 ## Blind audits of the added English lessons (after registration)
 
