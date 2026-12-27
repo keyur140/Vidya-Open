@@ -458,3 +458,11 @@ does not mean wrong. The app is still as small to install as at release, because
 ### In plain words
 The AI service can now be used from GitHub to help with the next languages, and it can never spend more than 20 dollars in all.
 
+## 27 Dec 2026: licence and robots check of official word sources (D83)
+- New: `.github/workflows/word-sources-check.yml`, `scripts/wordsources/check.py`, `tests/test_wordsources.py`.
+- The author approved the open sources of the draft list on 27 Dec at 13:09; the check reads only robots.txt and licence pages.
+- No app file, lesson, registered file or PDF was changed.
+
+### In plain words
+A small program checks what each official word list allows before any of it is used.
+
