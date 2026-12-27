@@ -3944,3 +3944,71 @@ finished: every lesson, quiz question and screen is in Swedish and passed every 
 words), and both were fixed. A late check also found five word cards with the wrong meaning, such as "concrete" in a teaching lesson
 shown as the building material; they are fixed and checked. No native speaker has read the Swedish yet. It comes to learners with the
 next release. Afrikaans, Danish and Malay are next.
+
+## D78 (2026-12-27, 06:45 London): Afrikaans, the second of the new app languages
+
+**Order.** Afrikaans is second in the build order of D77 (Study 5: 194 of 200 sentences accepted, coverage 0.970, mean chrF++ 64.59
+for the accepted sentences). The order is still the one accepted by the AI assistant of the project chat, not by the author, who can
+change it.
+
+**The method is the one of D77** (and of the 16 languages, D61 to D63): NLLB-200 (600M, int8), the number, sign, script and round-trip
+checks, an AI reviewer (Claude) reading every sentence and every interface string, the release gate for rewrites that fail the round
+trip (D61), blind audits by separate AI graders with fresh seeds. No engine file is changed; Afrikaans quotation marks are “ ” and ‘ ’,
+as in the English.
+
+**Afrikaans conventions:** standard Afrikaans (South Africa), "jy" / "jou", imperatives for instructions, the decimal point kept (0.25)
+and no thousands separator (12000), because the app checks digits exactly (South Africa normally writes a decimal comma); "20%";
+BCE / CE as v.g.j. / g.j.; AI as KI. The words a native speaker should confirm first are in `review/native/afr.json` (27 entries).
+
+**Review.** Lessons (`vidya/mt_review/afr.json`): 5,061 entries, 3,202 rewritten and 1,859 confirmed; 16 of them hold for one course
+only (`word@course`), for example `concrete@teaching` = konkreet and `plan@engineering` = grondplan. Interface
+(`vidya/mt_review/afr-ui.json`): 1,601 strings, 905 rewritten and 696 confirmed (4 of the confirmed are file and key names kept as they
+are: ETHICAL_CHARTER.md, Enter, Escape, Tab). The 77 maths patterns were written for Afrikaans. The list of words written the same in
+Afrikaans and English (`vidya/mt_terms/afr.json`, same_spelling) has 98 entries. The certificate line is put together from fragments in a
+fixed order (`app/js/app.js`); the Afrikaans fragments were cut so that the "dat" clause ends with its verb: "Hiermee word bevestig dat
+<name> die <level> vlaktoets in <subject> geslaag het met 'n telling van <score>% op <date>."
+
+**The two checks of D77 ran before the first audit**, as D77 promised. With the release gate opened in memory only (no file written),
+every word card, answer and quiz item of the built packs was looked at. Found and fixed before audit 809: 16 words that need a
+different Afrikaans word in one course (the 16 course keys above; three of them, active, plan and formative, would have made a quiz
+item that the app does not offer), 7 definitions that contained their own card word (for example tectonic plate, spaced practice,
+needle), one definition written as a sentence where a noun phrase is meant (vitamin) and one question reworded into natural
+Afrikaans word order (laundry: "die wasgoed doen"). After the fixes:
+0 quiz items dropped, 221 of 221 fill-the-gap items built, 0 lessons in English; 1 blank stands for part of a hyphenated Afrikaans
+compound (konkreet-beeld-_____-benadering), as in the English, and 10 definitions share a word with their card, either as the English
+definitions do (for example primary colour, United Nations) or because Afrikaans builds the word that way (X-straal and straling).
+Report: `review/afr_quizcheck_final.txt`; script `review/afr_quizcheck.py`.
+
+**Blind audits** (5 in all, 2,122 items graded, all in `runs/translate/audit/` and `runs/ui_translate/audit/`; graders in private
+folders):
+- 809, lessons, 250 texts (all 126 audit-gated ones, 4 course variants and 30 from each route), 4 graders: **FAILED**, 2 serious,
+  13 minor. "Praise" in the classroom-management diagram was "Prys" (which reads as price or prize beside other nouns; the noun is
+  "lof"), and "n factorial" was "n-fakulteit" (a university faculty; the maths word is "faktoriaal"). Both were fixed, with the three
+  other lesson texts that used the same word for factorial.
+- 810, lessons after the fixes, 248 texts (all 124 audit-gated ones, 4 course variants and 30 from each route), 4 graders: passed,
+  0 serious, 11 minor.
+- 811, interface, all 1,597 reviewed strings (867 rewrites, 692 confirmed and the 38 rewrites held for this audit), 4 graders: passed,
+  0 serious, 52 minor.
+- 812, the 5 lesson texts changed after 809 with 10 decoys: passed, all 15 ok.
+- 813, 2 lesson texts changed after 812 with 10 decoys: passed, all 12 ok. While writing the native-speaker list I saw that two texts
+  of the magma lesson wrote "lava" and twelve "lawa" (the standard spelling); the two now say "lawa".
+Minor findings that were not changed are in `review/afr_minor_queue_809.json`, `review/afr_minor_queue_810.json` and
+`review/afr_ui_minor_queue_811.json`, for a native speaker (for example Kunskritika for Kunskritiek, and "kontroleer" in a few buttons
+where the house word is "nagaan").
+
+**The final build** (pass 7, `runs/logs/translate_afr_pass7.log`): 161 of 161 lessons offered, none in English; 6,379 of 6,379 texts
+ready; 4,097 of 4,097 lesson sentences; 3,380 of 3,380 quiz items, 221 of 221 fill-the-gap items; 264 of 264 maths templates.
+Interface (`app/data/ui/afr.json`, build 5): 1,601 of 1,601 strings in Afrikaans, none left in English.
+
+**Records and what is not done.** Afrikaans is AI-checked only (🟡); no native speaker has read it. It is built on the branch
+`more-languages` and enters the app with the next release. `BENCHMARKS.md` lists the 5 Afrikaans audits and counts them apart, so the
+documents that count audits for the 16 app languages ("136 audits, 60 failed") stay right. `runs/ui_translate/summary.json` holds
+Hausa (as on main), Swedish and Afrikaans (each interface build rewrites it with one language; the others were put back). A new
+language adds its own name to the English interface strings (now 1,633); the interface files of the 16 languages lack the names
+"Swedish" and "Afrikaans", and the Swedish one lacks "Afrikaans", so those names would show in English there (ISSUES row 68).
+
+#### In plain words (D78)
+Afrikaans is the second new language, and it is finished: every lesson, quiz question and screen is in Afrikaans and passed every
+check. One of five blind checks failed (two wrong words: "praise" and the maths word "factorial"); both were fixed and checked again.
+This time the extra checks of every quiz question ran before the blind checks, as promised after Swedish. No native speaker has read
+the Afrikaans yet. It comes to learners with the next release. Danish and Malay are next.

@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} grade",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 grade",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} sekondes",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 sekondes",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "{N1} v.g.j.",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "3000 v.g.j.",
+       true,
+       "LaBSE 0.930 >= calibrated threshold 0.692"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "{N1} g.j.",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "1440 g.j.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "2000 CE",
+       "2000 g.j.",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} jaar",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1000 jaar",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "10 years",
+       "10 jaar",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100 jaar",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "Tel tot by {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "Tel tot by 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "Tel tot by 20",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "Optel tot by {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "Optel tot by 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Adding within 100",
+       "Optel tot by 100",
+       true,
+       "LaBSE 0.789 >= calibrated threshold 0.692"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "start_with": {
+   "template": "Begin met {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "Begin met 2.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "Begin met 7.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "Begin by {N1} en tel {N2} aan.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "Begin by 2 en tel 0 aan.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "Begin by 8 en tel 1 aan.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "Begin by 5 en tel 1 aan.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "Begin by 8 en tel 2 aan.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "Begin by 4 en tel 1 aan.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "Begin by {N1} en tel {N2} terug.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "Begin by 5 en tel 0 terug.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "Begin by 6 en tel 0 terug.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "Begin by 6 en tel 3 terug.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "Begin by 4 en tel 4 terug.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "Begin by 9 en tel 8 terug.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "Hoeveel tiene is daar in {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "Hoeveel tiene is daar in 63?",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "Hoeveel tiene is daar in 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} tiene + {N2} ene = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 tiene + 7 ene = 47",
+       true,
+       "round trip"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 tiene + 8 ene = 38",
+       true,
+       "LaBSE sentence 0.945 >= calibrated threshold 0.818"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 tiene + 6 ene = 56",
+       true,
+       "LaBSE sentence 0.943 >= calibrated threshold 0.818"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "Antwoord: {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "Antwoord: 63.",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "Antwoord: 35.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}: skryf {N1}, dra {N2} oor.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13: skryf 3, dra 1 oor.",
+       true,
+       "round trip"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14: skryf 4, dra 1 oor.",
+       true,
+       "round trip"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13: skryf 3, dra 1 oor.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "Dus {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "Dus 20 ÷ 4 = 5.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "Dus 156 ÷ 4 = 39.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "Dus 1 + ½ + ¼ + … = 2.",
+       true,
+       "LaBSE sentence 0.990 >= calibrated threshold 0.818"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "Watter getal maal {N1} is {N2}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "Watter getal maal 9 is 36?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "Watter getal maal 2 is 14?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "Watter getal maal 5 is 20?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "Watter getal maal 8 is 32?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "Watter getal maal 2 is 6?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "Skryf {F1} as 'n desimale getal.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "Skryf 7/10 as 'n desimale getal.",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "Skryf 7301/7302 as 'n desimale getal.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3} res {N4}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3 res 3.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "'n Driehoek het hoeke van {N1}° en {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "'n Driehoek het hoeke van 50° en 60°.",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "'n Driehoek het hoeke van 7301° en 7302°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "Los {F1} op.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "Los 4x − 3 = 21 op.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "Los x² − 7x + 12 = 0 op.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "Los x² − 7301x + 7302 = 7303 op.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "Los x² + 7301x − 7302 = 7303 op.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "Los x² + 7301x + 7302 = 7303 op.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "Wat is {N1}% van {N2}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "Wat is 15% van 80?",
+       true,
+       "round trip"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "Wat is 7301% van 7302?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "'n Sak bevat {N1} rooi en {N2} blou balle.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "'n Sak bevat 3 rooi en 5 blou balle.",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "'n Sak bevat 7301 rooi en 7302 blou balle.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "Verdeel {N1} in die verhouding {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "Verdeel 40 in die verhouding 2 : 3.",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "Verdeel 7301 in die verhouding 7302 : 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "Bepaal {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "Bepaal f(g(3)).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find n.",
+       "Bepaal n.",
+       true,
+       "LaBSE 0.760 >= calibrated threshold 0.692"
+      ],
+      [
+       "Find f′(2).",
+       "Bepaal f′(2).",
+       true,
+       "LaBSE 0.895 >= calibrated threshold 0.692"
+      ],
+      [
+       "Find x.",
+       "Bepaal x.",
+       true,
+       "LaBSE 0.824 >= calibrated threshold 0.692"
+      ],
+      [
+       "Find f(g(7303)).",
+       "Bepaal f(g(7303)).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "Hoeveel ene is daar in {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "Hoeveel ene is daar in 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(skryf dit soos {F1})",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(skryf dit soos 7301/7302)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "Vereenvoudig {F1} ten volle.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "Vereenvoudig 7301/7302 ten volle.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "'n Reghoek is {N1} cm lank en {N2} cm breed.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "'n Reghoek is 7301 cm lank en 7302 cm breed.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "Hoeveel sentimeter is daar in {N1} m?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "Hoeveel sentimeter is daar in 7301 m?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "Hoeveel meter is daar in {N1} km?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "Hoeveel meter is daar in 7301 km?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "Skryf {N1} cm in meter.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "Skryf 7301 cm in meter.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "Hoeveel milliliter is daar in {N1} liter?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "Hoeveel milliliter is daar in 7301 liter?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "Hoeveel gram is daar in {N1} kg?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "Hoeveel gram is daar in 7301 kg?",
+       true,
+       "LaBSE sentence 0.964 >= calibrated threshold 0.818"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "Een daarvan is {N1}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "Een daarvan is 7301°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "Bepaal die gemiddelde van {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "Bepaal die gemiddelde van 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Bepaal die gemiddelde van 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "Bepaal die gemiddelde van 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "Bepaal die gemiddelde van 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "Bepaal die mediaan van {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Bepaal die mediaan van 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "Bepaal die mediaan van 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "Bepaal die mediaan van 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "Bepaal die mediaan van 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "Bepaal die mediaan van 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "Bepaal die omvang van {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Bepaal die omvang van 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "Bepaal die omvang van 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "Bepaal die omvang van 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "Bepaal die omvang van 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "Bepaal die omvang van 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "Bepaal {F1} wanneer x = {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "Bepaal 7301x + 7302 wanneer x = -7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "Bepaal 7301x + 7302 wanneer x = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "Bepaal 7301x − 7302 wanneer x = -7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "Bepaal 7301x − 7302 wanneer x = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "Los {F1} op. x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "Los 7301x − 7302 = 7303 op. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "Los 7301x − 7302 = -7303 op. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "Los 7301x + 7302 = 7303 op. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "Los 7301x + 7302 = -7303 op. x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "Bepaal die gradiënt van die lyn deur {F1} en {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "Bepaal die gradiënt van die lyn deur (7301, -7302) en (7303, 7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "Bepaal die gradiënt van die lyn deur (7301, -7302) en (7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "Bepaal die gradiënt van die lyn deur (7301, 7302) en (7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "Bepaal die gradiënt van die lyn deur (-7301, -7302) en (-7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "Bepaal die gradiënt van die lyn deur (-7301, 7302) en (7303, 7304).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "Bepaal die omtrek van 'n sirkel met radius {N1}, tot {N2} desimale plek.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "Bepaal die omtrek van 'n sirkel met radius 7301, tot 7302 desimale plek.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "Bepaal die oppervlakte van 'n sirkel met radius {N1}, tot {N2} desimale plek.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "Bepaal die oppervlakte van 'n sirkel met radius 7301, tot 7302 desimale plek.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "Wat is die kleinste priemfaktor van {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "Wat is die kleinste priemfaktor van 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "(As {N1} 'n priemgetal is, tik {N2}.)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(As 7302 'n priemgetal is, tik 7303.)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "Bepaal die KGV van {N1} en {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "Bepaal die KGV van 7301 en 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "Bepaal die GGF van {N1} en {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "Bepaal die GGF van 7301 en 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "'n Reghoekige driehoek se twee korter sye is {N1} en {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "'n Reghoekige driehoek se twee korter sye is 7301 en 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_side": {
+   "template": "'n Reghoekige driehoek het 'n skuinssy van {N1} en een sy van {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "'n Reghoekige driehoek het 'n skuinssy van 7301 en een sy van 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "choose": {
+   "template": "Op hoeveel maniere kan jy {N1} voorwerpe uit {N2} kies as die volgorde nie saak maak nie?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "Op hoeveel maniere kan jy 7301 voorwerpe uit 7302 kies as die volgorde nie saak maak nie?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "Op hoeveel maniere kan jy {N1} van {N2} verskillende voorwerpe in 'n ry rangskik?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "Op hoeveel maniere kan jy 7301 van 7302 verskillende voorwerpe in 'n ry rangskik?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "'n Proef slaag met waarskynlikheid {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "'n Proef slaag met waarskynlikheid 7301/7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "Bereken die integraal van {F1} dx van {N1} tot {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "Bereken die integraal van 7301x^7302 dx van 7303 tot 7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "log met grondtal {N1} van {N2} = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "log met grondtal 7301 van 7302 = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "Bepaal term nommer {N1} van die ry {F1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "Bepaal term nommer 7301 van die ry 7302, 7303, 7304, 7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "Bepaal term nommer 7301 van die ry 7302, 7303, 7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "Bepaal term nommer 7301 van die ry 7302, 7303, -7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "Bepaal term nommer 7301 van die ry -7302, -7303, -7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "Bepaal term nommer 7301 van die ry -7302, 7303, 7304, 7305, …",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 8
+    }
+   },
+   "validated": true
+  },
+  "solve_sys": {
+   "template": "Los op: {F1} en {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "Los op: 7301x + 7302y = -7303 en 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "Los op: x + 7301y = 7302 en 7303x − 7304y = -7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "Los op: 7301x + 7302y = 7303 en 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "Los op: x + 7301y = -7302 en 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "Los op: x + 7301y = 7302 en 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "Bepaal die populasievariansie van {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "Bepaal die populasievariansie van 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "Bepaal die populasievariansie van 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "Bepaal die populasievariansie van 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_ang": {
+   "template": "'n Reghoekige driehoek het 'n skuinssy van {N1} en 'n hoek van {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "'n Reghoekige driehoek het 'n skuinssy van 7301 en 'n hoek van 7302°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "Bepaal die teenoorstaande sy van die hoek, tot {N1} desimale plekke.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "Bepaal die teenoorstaande sy van die hoek, tot 7303 desimale plekke.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "adj_side": {
+   "template": "Bepaal die aangrensende sy van die hoek, tot {N1} desimale plekke.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "Bepaal die aangrensende sy van die hoek, tot 7303 desimale plekke.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "imag": {
+   "template": "Bepaal die imaginêre deel van {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "Bepaal die imaginêre deel van (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "Bepaal die imaginêre deel van (7301 + 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "Bepaal die imaginêre deel van (-7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "Bepaal die imaginêre deel van (7301 + 7302i)(7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "Bepaal die imaginêre deel van (7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "Bepaal die reële deel van {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "Bepaal die reële deel van (-7301 − 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "Bepaal die reële deel van (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "Bepaal die reële deel van (-7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "Bepaal die reële deel van (-7301 + 7302i)(7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "Bepaal die reële deel van (7301 + 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "Bepaal die limiet van {F1} soos x → {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "Bepaal die limiet van (x² − 7302x − 7303) / (x + 7304) soos x → -7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "Bepaal die limiet van (x² − 7302x) / (x − 7303) soos x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "Bepaal die limiet van (x² − 7302) / (x − 7303) soos x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "Bepaal die limiet van (x² − 7302x + 7303) / (x − 7304) soos x → 7301.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "Bepaal die limiet van (x² + 7302x + 7303) / (x + 7304) soos x → -7301.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "Bepaal die determinant van {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "Bepaal die determinant van [[7301, 7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "Bepaal die determinant van [[7301, -7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "Bepaal die determinant van [[7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "Bepaal die determinant van [[-7301, 7302], [7303, -7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "Bepaal die determinant van [[-7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "Bepaal die grootste eiewaarde van {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "Bepaal die grootste eiewaarde van [[7301, -7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "Bepaal die grootste eiewaarde van [[7301, 7302], [-7303, -7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "Bepaal die grootste eiewaarde van [[7301, 7302], [7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "Bepaal die grootste eiewaarde van [[7301, 7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "Bepaal die grootste eiewaarde van [[-7301, 7302], [7303, -7304]].",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "Bepaal die helling b van die kleinstekwadrate-lyn vir die punte {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "Bepaal die helling b van die kleinstekwadrate-lyn vir die punte (7301, 7302), (7303, 7304), (7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "Bepaal die helling b van die kleinstekwadrate-lyn vir die punte (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "Bepaal die helling b van die kleinstekwadrate-lyn vir die punte (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "Bepaal die som tot oneindig van die meetkundige reeks met eerste term {N1} en verhouding {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "Bepaal die som tot oneindig van die meetkundige reeks met eerste term 7301 en verhouding -7302/7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "Bepaal die som tot oneindig van die meetkundige reeks met eerste term 7301 en verhouding 7302/7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "Bepaal die som van die eerste {N1} terme van die meetkundige reeks met eerste term {N2} en verhouding {N3}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "Bepaal die som van die eerste 7301 terme van die meetkundige reeks met eerste term 7302 en verhouding 7303/7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "Bepaal die som van die eerste 7301 terme van die meetkundige reeks met eerste term 7302 en verhouding -7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "Bepaal die skalaarproduk van {F1} en {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "Bepaal die skalaarproduk van (7301, -7302, 7303) en (-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "Bepaal die skalaarproduk van (7301, -7302, 7303) en (-7304, -7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "Bepaal die skalaarproduk van (7301, 7302, 7303) en (7304, 7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "Bepaal die skalaarproduk van (7301, 7302, -7303) en (-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "Bepaal die skalaarproduk van (-7301, 7302, 7303) en (7304, 7305, 7306).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 28
+    }
+   },
+   "validated": true
+  },
+  "magnitude": {
+   "template": "Bepaal die grootte van die vektor {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "Bepaal die grootte van die vektor (7301, 7302).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "disease": {
+   "template": "'n Siekte kom by {N1} van mense voor.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "'n Siekte kom by 7301/7302 van mense voor.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "'n Toets spoor dit op by {N1} van siek mense en gee verkeerdelik 'n positiewe uitslag by {N2} van gesonde mense.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "'n Toets spoor dit op by 7303/7304 van siek mense en gee verkeerdelik 'n positiewe uitslag by 7305/7306 van gesonde mense.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "Bepaal vir {F1} die groter wortel van die karakteristieke vergelyking.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "Bepaal vir y″ − 7301y = 7302 die groter wortel van die karakteristieke vergelyking.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "Bepaal vir y″ − 7301y′ + 7302y = 7303 die groter wortel van die karakteristieke vergelyking.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "Bepaal vir y″ + 7301y′ − 7302y = 7303 die groter wortel van die karakteristieke vergelyking.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "Bepaal vir y″ + 7301y′ + 7302y = 7303 die groter wortel van die karakteristieke vergelyking.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "Bepaal vir y″ − 7301y′ − 7302y = 7303 die groter wortel van die karakteristieke vergelyking.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "'n Ketting met twee toestande beweeg van A na B met waarskynlikheid {N1} en van B na A met waarskynlikheid {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "'n Ketting met twee toestande beweeg van A na B met waarskynlikheid 7301/7302 en van B na A met waarskynlikheid 7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "Bepaal die konvergensiestraal van die reeks {F1} (n van {N1} tot ∞).",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Bepaal die konvergensiestraal van die reeks Σ n²·xⁿ / 7301ⁿ (n van 7302 tot ∞).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Bepaal die konvergensiestraal van die reeks Σ n·xⁿ / 7301ⁿ (n van 7302 tot ∞).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Bepaal die konvergensiestraal van die reeks Σ xⁿ / 7301ⁿ (n van 7302 tot ∞).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "Bepaal die koëffisiënt van {F1} in die Taylor-reeks van {F2} om {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "Bepaal die koëffisiënt van x^7301 in die Taylor-reeks van 7302/(7303 − 7304x) om 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "Bepaal die koëffisiënt van x^7301 in die Taylor-reeks van 7302/(7303 + 7304x) om 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "Bepaal die koëffisiënt van x^7301 in die Taylor-reeks van e^(-7302x) om 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "Bepaal die koëffisiënt van x^7301 in die Taylor-reeks van e^(7302x) om 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "jaar {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "jaar 0",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "year 1",
+       "jaar 1",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "year 2",
+       "jaar 2",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "year 3",
+       "jaar 3",
+       true,
+       "LaBSE 0.989 >= calibrated threshold 0.692"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "jaar 9000: 9001",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "afr",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 76,
+ "sentences_code_built_total": 361,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

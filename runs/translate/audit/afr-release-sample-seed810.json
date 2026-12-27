@@ -1,0 +1,927 @@
+{
+ "language": "afr",
+ "seed": 810,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 2987,
+  "reviewed-confirmed": 1853,
+  "code-built": 360,
+  "reviewed-rewrite-gated": 124,
+  "frame": 1012
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Start at 7 and count on 0.",
+    "tr": "Begin by 7 en tel 0 aan.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Solve: 7301x + y = 7302 and 7303x − 7304y = -7305.",
+    "tr": "Los op: 7301x + y = 7302 en 7303x − 7304y = -7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "A right triangle has hypotenuse 7301 and angle 7302°.",
+    "tr": "'n Reghoekige driehoek het 'n skuinssy van 7301 en 'n hoek van 7302°.",
+    "check": null,
+    "pattern": "rt_hyp_ang"
+   },
+   {
+    "en": "Find the determinant of [[7301, 7302], [7303, 7304]].",
+    "tr": "Bepaal die determinant van [[7301, 7302], [7303, 7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Which number times 5 is 50?",
+    "tr": "Watter getal maal 5 is 50?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[-7301, -7302], [7303, -7304]].",
+    "tr": "Bepaal die grootste eiewaarde van [[-7301, -7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, -7303) and (7304, 7305, 7306).",
+    "tr": "Bepaal die skalaarproduk van (7301, 7302, -7303) en (7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Solve 7301x − 7302 = -7303. x = ?",
+    "tr": "Los 7301x − 7302 = -7303 op. x = ?",
+    "check": null,
+    "pattern": "solve_x"
+   },
+   {
+    "en": "Counting to 20",
+    "tr": "Tel tot by 20",
+    "check": null,
+    "pattern": "counting_to"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+    "tr": "Bepaal die gradiënt van die lyn deur (-7301, 7302) en (7303, 7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Solve x² − 7x + 12 = 0.",
+    "tr": "Los x² − 7x + 12 = 0 op.",
+    "check": null,
+    "pattern": "solve"
+   },
+   {
+    "en": "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "tr": "Bepaal die helling b van die kleinstekwadrate-lyn vir die punte (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "check": null,
+    "pattern": "lsq"
+   },
+   {
+    "en": "Start at 10 and count back 2.",
+    "tr": "Begin by 10 en tel 2 terug.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+    "tr": "Los op: x + 7301y = 7302 en 7303x − 7304y = -7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "So 1 + ½ + ¼ + … = 2.",
+    "tr": "Dus 1 + ½ + ¼ + … = 2.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Find the real part of (7301 + 7302i)(-7303 + 7304i).",
+    "tr": "Bepaal die reële deel van (7301 + 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+    "tr": "Bepaal die determinant van [[7301, -7302], [-7303, 7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Solve: 7301x + y = 7302 and 7303x − 7304y = 7305.",
+    "tr": "Los op: 7301x + y = 7302 en 7303x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Which number times 5 is 20?",
+    "tr": "Watter getal maal 5 is 20?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, -7302) and (7303, 7304).",
+    "tr": "Bepaal die gradiënt van die lyn deur (-7301, -7302) en (7303, 7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Which number times 12 is 120?",
+    "tr": "Watter getal maal 12 is 120?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "A disease affects 7301/7302 of people.",
+    "tr": "'n Siekte kom by 7301/7302 van mense voor.",
+    "check": null,
+    "pattern": "disease"
+   },
+   {
+    "en": "How many tens are in 63?",
+    "tr": "Hoeveel tiene is daar in 63?",
+    "check": null,
+    "pattern": "tens_in"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 + 7302i)(7303 + 7304i).",
+    "tr": "Bepaal die imaginêre deel van (-7301 + 7302i)(7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+    "tr": "Bepaal die gradiënt van die lyn deur (7301, 7302) en (7303, -7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Find the determinant of [[7301, -7302], [7303, -7304]].",
+    "tr": "Bepaal die determinant van [[7301, -7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 6 and count on 3.",
+    "tr": "Begin by 6 en tel 3 aan.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Solve: x + 7301y = 7302 and x − 7303y = -7304.",
+    "tr": "Los op: x + 7301y = 7302 en x − 7303y = -7304.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Which number times 11 is 55?",
+    "tr": "Watter getal maal 11 is 55?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+    "tr": "Bepaal vir y″ + 7301y′ − 7302y = 7303 die groter wortel van die karakteristieke vergelyking.",
+    "check": null,
+    "pattern": "char_root"
+   }
+  ],
+  "frame": [
+   {
+    "en": "What does “community” mean?",
+    "tr": "Wat beteken “gemeenskap”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person trained to prepare and give out medicines is a _____.",
+    "tr": "Vul die oop plek in: 'n Persoon wat opgelei is om medisyne voor te berei en uit te gee, is 'n _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “source”.",
+    "tr": "Dit is wat “bron” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “scale”.",
+    "tr": "Dit is wat “skaal” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “canopy”.",
+    "tr": "Dit is wat “kroondak” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Toothpaste with _____ helps protect teeth.",
+    "tr": "Vul die oop plek in: Tandepasta met _____ help om tande te beskerm.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “chill”.",
+    "tr": "Dit is wat “verkoel” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “sediment”.",
+    "tr": "Dit is wat “sediment” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “steam engine”.",
+    "tr": "Dit is wat “stoomenjin” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To collect the grown fish.”",
+    "tr": "Watter woord beteken: “Om die volgroeide visse in te samel.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person whose job is to put out fires is a _____.",
+    "tr": "Vul die oop plek in: 'n Persoon wie se werk dit is om brande te blus, is 'n _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “society” mean?",
+    "tr": "Wat beteken “samelewing”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A plant used for flavour or medicine.”",
+    "tr": "Watter woord beteken: “'n Plant wat gebruik word vir smaak of medisyne.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “peace”.",
+    "tr": "Dit is wat “vrede” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A tool used for turning nuts and bolts is a _____.",
+    "tr": "Vul die oop plek in: 'n Werktuig wat gebruik word om moere en boute te draai, is 'n _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A tool for turning screws.”",
+    "tr": "Watter woord beteken: “'n Stuk gereedskap om skroewe te draai.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Land used to grow crops or raise animals.”",
+    "tr": "Watter woord beteken: “Grond wat gebruik word om gewasse te verbou of diere aan te teel.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “catalogue” mean?",
+    "tr": "Wat beteken “katalogus”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “misconception”.",
+    "tr": "Dit is wat “wanopvatting” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “active site”.",
+    "tr": "Dit is wat “aktiewe setel” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The transfer of harmful bacteria from one food or surface to another is _____.",
+    "tr": "Vul die oop plek in: Die oordrag van skadelike bakterieë van een voedsel of oppervlak na 'n ander is _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “planet”.",
+    "tr": "Dit is wat “planeet” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “tectonic plate”.",
+    "tr": "Dit is wat “tektoniese plaat” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “spaced practice”.",
+    "tr": "Dit is wat “verspreide oefening” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “photosynthesis” mean?",
+    "tr": "Wat beteken “fotosintese”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “liquid” mean?",
+    "tr": "Wat beteken “vloeistof”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The part of a map that explains its symbols is the _____.",
+    "tr": "Vul die oop plek in: Die deel van 'n kaart wat die simbole daarvan verduidelik, is die _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hieroglyphs” mean?",
+    "tr": "Wat beteken “hiërogliewe”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “resistance”.",
+    "tr": "Dit is wat “weerstand” beteken.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The curved glass that focuses light in a camera.”",
+    "tr": "Watter woord beteken: “Die geboë glas wat lig in 'n kamera fokus.”?",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "Saturn",
+    "tr": "Saturnus",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "sound energy",
+    "tr": "klankenergie",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Write and simplify a ratio.",
+    "tr": "Skryf en vereenvoudig 'n verhouding.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Describe different families and communities.",
+    "tr": "Beskryf verskillende gesinne en gemeenskappe.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Find the mean, median and mode.",
+    "tr": "Vind die gemiddelde, mediaan en modus.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What happens to water vapour when it cools?",
+    "tr": "Wat gebeur met waterdamp wanneer dit afkoel?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Eat many kinds of food.",
+    "tr": "Eet baie soorte kos.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "nitrogen",
+    "tr": "stikstof",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Store medicines safely.",
+    "tr": "Stoor medisyne veilig.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people use the same password everywhere.",
+    "tr": "Party mense gebruik oral dieselfde wagwoord.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Work safely and carefully in a laboratory.",
+    "tr": "Werk veilig en versigtig in 'n laboratorium.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Africa is the second largest.",
+    "tr": "Afrika is die tweede grootste.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A nutrient for growth and repair.",
+    "tr": "'n Voedingsstof vir groei en herstel.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "pay interest",
+    "tr": "rente betaal",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Liquids flow and take the shape of their container.",
+    "tr": "Vloeistowwe vloei en neem die vorm van hulle houer aan.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Start with the user.",
+    "tr": "Begin met die gebruiker.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Enzymes are biological catalysts that speed up reactions.",
+    "tr": "Ensieme is biologiese katalisators wat reaksies versnel.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "By clinical trials",
+    "tr": "Deur kliniese proewe",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The librarian helps you.",
+    "tr": "Die bibliotekaris help jou.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The key explains them.",
+    "tr": "Die sleutel verduidelik hulle.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Something every person is entitled to.",
+    "tr": "Iets waaraan elke persoon geregtig is.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some germs make us ill.",
+    "tr": "Party kieme maak ons siek.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Most seeds need water, air and warmth; light matters once leaves grow.",
+    "tr": "Die meeste sade het water, lug en warmte nodig; lig is belangrik wanneer blare groei.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Materials",
+    "tr": "Materiaal",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "When a seed starts to grow, we say it germinates.",
+    "tr": "Wanneer 'n saad begin groei, sê ons dat dit ontkiem.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "rice",
+    "tr": "rys",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Write 0 in the answer for that place and carry on.",
+    "tr": "Skryf 0 in die antwoord vir daardie plek en gaan voort.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "rhythm",
+    "tr": "ritme",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Keep information confidential.",
+    "tr": "Hou inligting vertroulik.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "paper is folded to make a model",
+    "tr": "papier word gevou om 'n model te maak",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "tram",
+    "tr": "trem",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "A small piece of data sent over a network.",
+    "tr": "'n Klein stukkie data wat oor 'n netwerk gestuur word.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "With a grown-up, make a torch bulb light using one battery and two wires.",
+    "tr": "Laat saam met 'n volwassene 'n flitsgloeilampie brand met een battery en twee drade.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Measuring units",
+    "tr": "Meeteenhede",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Carry plates to the sink",
+    "tr": "Dra borde na die wasbak",
+    "check": "LaBSE sentence 0.829 >= calibrated threshold 0.818",
+    "pattern": null
+   },
+   {
+    "en": "A bug is a mistake.",
+    "tr": "'n Gogga is 'n fout.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The force that opposes motion between surfaces is friction.",
+    "tr": "Die krag wat beweging tussen oppervlakke teenwerk, is wrywing.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Books could now be made faster and more cheaply, so ideas and knowledge spread more widely.",
+    "tr": "Boeke kon nou vinniger en goedkoper gemaak word, sodat idees en kennis wyer versprei het.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Tell needs from wants.",
+    "tr": "Onderskei tussen behoeftes en wense.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "crops",
+    "tr": "gewasse",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Disinfect",
+    "tr": "Ontsmet",
+    "check": "LaBSE 0.776 >= calibrated threshold 0.692",
+    "pattern": null
+   },
+   {
+    "en": "expenses",
+    "tr": "uitgawes",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "To get bigger over time.",
+    "tr": "Om met verloop van tyd groter te word.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "dry",
+    "tr": "droog",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Tell rules from laws.",
+    "tr": "Ken die verskil tussen reëls en wette.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Cool burns with water; press on bleeding with a clean cloth.",
+    "tr": "Verkoel brandwonde met water; druk met 'n skoon lap op bloeding.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Two groups with the same number of objects are equal in number.",
+    "tr": "Twee groepe met dieselfde aantal voorwerpe is gelyk in aantal.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A vehicle that takes sick or injured people to hospital is an what?",
+    "tr": "Wat noem ons 'n voertuig wat siek of beseerde mense hospitaal toe neem?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people leave devices on standby thinking they use no power.",
+    "tr": "Party mense laat toestelle op bystandmodus en dink hulle gebruik geen krag nie.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "tidy",
+    "tr": "opruim",
+    "check": "WordNet: a back-translation shares a meaning with the English word",
+    "pattern": null
+   },
+   {
+    "en": "Dirty water can carry germs that cause disease.",
+    "tr": "Vuil water kan kieme dra wat siektes veroorsaak.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In how many rows is it true?",
+    "tr": "In hoeveel rye is dit waar?",
+    "check": "LaBSE sentence 0.915 >= calibrated threshold 0.818",
+    "pattern": null
+   },
+   {
+    "en": "Marketing is the activity of finding out what customers need and promoting and selling products to them.",
+    "tr": "Bemarking is die aktiwiteit om uit te vind wat kliënte nodig het en om produkte by hulle te bevorder en aan hulle te verkoop.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Factories in the Industrial Revolution were often powered by steam engines.",
+    "tr": "Fabrieke in die Industriële Revolusie is dikwels aangedryf deur enjins wat met stoom gewerk het.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Arteries carry blood away from the heart; veins carry blood back to the heart.",
+    "tr": "Slagare vervoer bloed weg van die hart af; are vervoer bloed terug na die hart.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In an emergency, get to safety and call for help.",
+    "tr": "In 'n noodgeval: kom in veiligheid en roep hulp.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Order does not matter: 4 × 3 = 3 × 4.",
+    "tr": "Die volgorde maak nie saak nie: 4 × 3 = 3 × 4.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Antiderivative x².",
+    "tr": "Teenafgeleide x².",
+    "check": "LaBSE 0.773 >= calibrated threshold 0.692",
+    "pattern": null
+   },
+   {
+    "en": "The Earth's land is divided into seven continents: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America and South America.",
+    "tr": "Die Aarde se land is in sewe kontinente verdeel: Afrika, Antarktika, Asië, Australië (Oseanië), Europa, Noord-Amerika en Suid-Amerika.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Practising recalling information from memory is called _____ practice.",
+    "tr": "Om te oefen om inligting uit die geheue te herroep, word oefening in _____ genoem.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "Find the perimeter of a rectangle.",
+    "tr": "Bepaal die omtrek van 'n reghoek.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.422, bi 0.3955); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Arteries",
+    "tr": "Slagare",
+    "check": "deterministic checks pass; round trip logged (chrF 0.138, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Hypotenuse?",
+    "tr": "Skuinssy?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.09, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Steady",
+    "tr": "Gelykmatig",
+    "check": "deterministic checks pass; round trip logged (chrF 0.081, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Interview",
+    "tr": "Onderhoud",
+    "check": "deterministic checks pass; round trip logged (chrF 0.219, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "LCM: smallest number both divide into.",
+    "tr": "KGV: die kleinste getal wat deur albei deelbaar is.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.563, bi 0.0042); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "the Prime Meridian",
+    "tr": "die nulmeridiaan",
+    "check": "deterministic checks pass; round trip logged (chrF 0.536, bi 0.0005); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "add the indices",
+    "tr": "tel die eksponente op",
+    "check": "deterministic checks pass; round trip logged (chrF 0.216, bi 0.0065); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "pliers",
+    "tr": "tang",
+    "check": "deterministic checks pass; round trip logged (chrF 0.026, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "mark",
+    "tr": "punt",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Arithmetic sequences",
+    "tr": "Rekenkundige rye",
+    "check": "deterministic checks pass; round trip logged (chrF 0.097, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Some people read the hands the wrong way round.",
+    "tr": "Party mense lees die wysers verkeerd om.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.406, bi 0.0049); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Square, add, then take the square root.",
+    "tr": "Kwadreer, tel op, en trek dan die vierkantswortel.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.578, bi 0.0046); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A musical staff has five lines.",
+    "tr": "'n Notebalk het vyf lyne.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.511, bi 0.0007); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "shoot",
+    "tr": "loot",
+    "check": "deterministic checks pass; round trip logged (chrF 0.17, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The line made by a fold.",
+    "tr": "Die lyn wat agterbly wanneer jy papier dubbel buig.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.317, bi 0.0202); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Seedling",
+    "tr": "Saailing",
+    "check": "deterministic checks pass; round trip logged (chrF 0.168, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "entrance",
+    "tr": "toelatingsassessering",
+    "check": "deterministic checks pass; round trip logged (chrF 0.14, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tyre",
+    "tr": "band",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "scaffold",
+    "tr": "steier",
+    "check": "deterministic checks pass; round trip logged (chrF 0.027, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "tendon",
+    "tr": "sening",
+    "check": "deterministic checks pass; round trip logged (chrF 0.056, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "ember",
+    "tr": "kooltjie",
+    "check": "deterministic checks pass; round trip logged (chrF 0.1, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "CPU",
+    "tr": "SVE",
+    "check": "deterministic checks pass; round trip logged (chrF 0.167, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Screen",
+    "tr": "Sif",
+    "check": "deterministic checks pass; round trip logged (chrF 0.051, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In column addition, the ones are added first.",
+    "tr": "By kolomoptelling word die ene eerste opgetel.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.407, bi 0.0443); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Telling the time",
+    "tr": "Tyd lees",
+    "check": "deterministic checks pass; round trip logged (chrF 0.341, bi 0.0007); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Some people add the components to find the magnitude.",
+    "tr": "Party mense tel die komponente op om die grootte te bepaal.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.583, bi 0.022); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "So it is weather.",
+    "tr": "Dus is dit weer.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.229, bi 0.002); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A file smooths surfaces.",
+    "tr": "'n Vyl maak oppervlakke glad.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.586, bi 0.0012); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find and fix a bug.",
+    "tr": "Vind 'n gogga en maak dit reg.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.591, bi 0.0854); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

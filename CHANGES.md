@@ -471,3 +471,21 @@ does not mean wrong. The app is still as small to install as at release, because
 Swedish is the first new language, chosen because the translation study showed it works best. Every lesson, quiz question and
 screen is in Swedish and passed every check. One of eight blind checks failed and was fixed. No native speaker has read it yet,
 and learners get it with the next release.
+
+## 27 Dec 2026: Afrikaans, the second of the new app languages (D78)
+- **Afrikaans, built like Swedish and the 16 languages** (branch `more-languages`; it enters the app with the next release): 161 of
+  161 lessons, 6,379 of 6,379 texts, 3,380 of 3,380 quiz items and 1,601 of 1,601 interface strings, all past every check and the
+  release gate. New files: `packs/*-afr.json`, `app/data/ui/afr.json`, `vidya/mt_review/afr.json` and `afr-ui.json`,
+  `vidya/mt_terms/afr.json`, `vidya/mt_drafts/afr.json`, `vidya/engine/patterns/afr.json`, `review/native/afr.json` (27 words for a
+  native speaker), the review decisions and audit files.
+- **Checks of every word card and quiz item ran before the first blind audit** (the slip of D77 not repeated): 16 words that need a
+  different word in one course, 7 definitions that gave their card word away, and 2 more wordings were fixed before audit 809.
+- **Blind audits 809 to 813:** 5 run, 2,122 items graded, 1 failed (809: "praise" and "factorial", fixed; 810 passed after the fix;
+  811 passed for all 1,597 interface strings). `BENCHMARKS.md` lists them and counts them apart from the 136 audits of the 16 app
+  languages.
+- `runs/ui_translate/summary.json` now holds Hausa (as on main), Swedish and Afrikaans.
+- No engine file changed.
+
+### In plain words
+Afrikaans is the second new language. Every lesson, quiz question and screen is in Afrikaans and passed every check. One of five
+blind checks failed (two wrong words) and was fixed. No native speaker has read it yet, and learners get it with the next release.

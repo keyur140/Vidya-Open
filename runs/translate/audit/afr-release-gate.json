@@ -1,0 +1,320 @@
+{
+ "language": "afr",
+ "rule": "a route passes when its audit has 0 serious errors; failed audits are kept; fixes are re-audited with a fresh seed",
+ "grader_kind": "ai",
+ "author": {
+  "name": "KEYUR SHAILESHKUMAR PATEL",
+  "orcid": "https://orcid.org/0009-0008-5261-043X"
+ },
+ "history": [
+  {
+   "seed": 809,
+   "date": "2026-12-27",
+   "kind": "lesson release audit (all gated + 30 per route), 4 AI graders, blind",
+   "n": 250,
+   "per_route": {
+    "reviewed-confirmed": 0,
+    "reviewed-rewrite": 0,
+    "gated-all": 2,
+    "frame": 0,
+    "code-built": 0,
+    "gated-variant": 0
+   },
+   "serious": 2,
+   "serious_ids": [
+    "ra0124",
+    "ra0248"
+   ],
+   "minor": 13,
+   "pass": false,
+   "grader_kind": "ai",
+   "files": {
+    "runs/translate/audit/afr-seed809-a-blind.json": "f0558f9543da96524838c860664058d5559a35ffea3b0f0ab0d1563835d409f4",
+    "runs/translate/audit/afr-seed809-a-grades.json": "a50089fd3748f53d1befd698e6435ca41cfd17ee81f51bb06fd1d1b7e391482b",
+    "runs/translate/audit/afr-seed809-b-blind.json": "a98425d034f30082016cecf0efd9418fccb396782cd432763f36741e06f299eb",
+    "runs/translate/audit/afr-seed809-b-grades.json": "a839339f994bfcdec08408b6b8753cf39cb9496bcde1640a4f677f277529f60b",
+    "runs/translate/audit/afr-seed809-c-blind.json": "9d2ecd18a713365477eb7f287fd89cff5ce34358289be867bc08f689436c2162",
+    "runs/translate/audit/afr-seed809-c-grades.json": "7457fe242439d124c90869001f8e415ba53ba766e59bb572798098b1ebbe6e52",
+    "runs/translate/audit/afr-seed809-d-blind.json": "bc3d87028447aaf23a1f0a7e02b5e964b5f568b5e912a17960c47914a3daf755",
+    "runs/translate/audit/afr-seed809-d-grades.json": "b0a49ef3b3b3b3d81b5ee0b01996f9beb1d9eb750bc557737d1ccc1be0d005e1",
+    "runs/translate/audit/afr-seed809-key.json": "9afe915ba6c69a45d2852dce283f91c3a3fcd0f90fb4bff6fec6e8ebe5918ed0"
+   }
+  },
+  {
+   "seed": 810,
+   "date": "2026-12-27",
+   "kind": "lesson release audit (all gated + 30 per route), 4 AI graders, blind, after the 809 fixes",
+   "n": 248,
+   "per_route": {
+    "gated-all": 0,
+    "code-built": 0,
+    "reviewed-rewrite": 0,
+    "frame": 0,
+    "reviewed-confirmed": 0,
+    "gated-variant": 0
+   },
+   "serious": 0,
+   "serious_ids": [],
+   "minor": 11,
+   "pass": true,
+   "grader_kind": "ai",
+   "files": {
+    "runs/translate/audit/afr-seed810-a-blind.json": "87f62d1c8b0bcfa88a250cab56e25ec53ef16ccf378e53d3a844690c9fe27dcf",
+    "runs/translate/audit/afr-seed810-a-grades.json": "f0a62419d7d75c0262c9893953809bf85264a733ea1311afaa0ba2f9579aed5e",
+    "runs/translate/audit/afr-seed810-b-blind.json": "683c67f641722edafe43be4e1ee8f9ed1e6435578ee6d7c0b0cd4649564d4df2",
+    "runs/translate/audit/afr-seed810-b-grades.json": "1d0230ec219673c2bae70eb2b00a51231e7fdbde83377abca765660682699397",
+    "runs/translate/audit/afr-seed810-c-blind.json": "72fa1c8b3087a03c84355324a2109e5ebcbd2b3200dfd6dfe0066a3508accaa0",
+    "runs/translate/audit/afr-seed810-c-grades.json": "c344cf266087a40fbd0f80a876085d97119dcf053b27b1b444b7238279f739ea",
+    "runs/translate/audit/afr-seed810-d-blind.json": "c664d43575f20726dbaebb3d293924af6c025d8537a99f59caa7fd54bff2f4e6",
+    "runs/translate/audit/afr-seed810-d-grades.json": "7bf4ed1f88ee8b4067844ea63efb1b221e6d44ba3ad36e53c5b6bf99bcfefcfe",
+    "runs/translate/audit/afr-seed810-key.json": "54252c81dd4f59350371ce3e7a7d899898f5b0cf049283a960feafc2ab2c93e3"
+   }
+  }
+ ],
+ "routes": {
+  "reviewed-rewrite-gated": {
+   "n": 124,
+   "ok": 120,
+   "minor": 4,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true,
+   "seed": 810,
+   "scope": "all audit-gated sentences (not a sample)",
+   "released_pool": {
+    "n": 124,
+    "sentences": {
+     "Perimeter goes around; area fills the inside.": "Omtrek gaan om die buitekant; oppervlakte vul die binnekant.",
+     "exposure": "beligting",
+     "BCE means before the Common Era, and CE means the Common Era.": "v.g.j. beteken voor die gewone jaartelling, en g.j. beteken die gewone jaartelling.",
+     "petal": "kroonblaar",
+     "fizzy drinks": "gaskoeldrank",
+     "Harvest": "Oes",
+     "Steady": "Gelykmatig",
+     "Tidy": "Ruim op",
+     "Radius of convergence": "Konvergensiestraal",
+     "Opposite side?": "Teenoorstaande sy?",
+     "Washing clothes is called doing the what?": "Wanneer jy klere was, sê ons jy doen die …?",
+     "Chunks make fewer items to hold.": "Brokke beteken minder items om te onthou.",
+     "sole": "sool",
+     "LCM: smallest number both divide into.": "KGV: die kleinste getal wat deur albei deelbaar is.",
+     "moral": "sedeles",
+     "resume": "résumé",
+     "Scrubbing with soap is what removes germs.": "Dit is die skrop met seep wat kieme verwyder.",
+     "Account for every input and output.": "Verantwoord elke invoer en uitvoer.",
+     "Some people add the components to find the magnitude.": "Party mense tel die komponente op om die grootte te bepaal.",
+     "How many bits are in a byte?": "Hoeveel bisse is daar in 'n greep?",
+     "bug": "gogga",
+     "So it is weather.": "Dus is dit weer.",
+     "ash": "as",
+     "Choosing leaders by voting happens in an election.": "Leiers word in 'n verkiesing deur stemming gekies.",
+     "Hypotenuse?": "Skuinssy?",
+     "CPU": "SVE",
+     "A file smooths surfaces.": "'n Vyl maak oppervlakke glad.",
+     "hem": "soom",
+     "Division facts": "Deelfeite",
+     "How long is the hypotenuse?": "Hoe lank is die skuinssy?",
+     "Work out squares, cubes and other powers.": "Bereken kwadrate, derdemagte en ander magte.",
+     "Some people mix up HCF and LCM.": "Party mense verwar GGF en KGV.",
+     "scales": "skubbe",
+     "scaffold": "steier",
+     "add the indices": "tel die eksponente op",
+     "Plot points on a grid.": "Stip punte op 'n rooster.",
+     "Arithmetic sequences": "Rekenkundige rye",
+     "pliers": "tang",
+     "A tendon joins muscle to bone.": "'n Sening heg spier aan been.",
+     "plot": "intrige",
+     "Fabric slips.": "Die stof gly.",
+     "Reflect": "Weerspieël",
+     "How many lines are on a musical staff?": "Hoeveel lyne is daar op 'n notebalk?",
+     "Plate": "Bord",
+     "entrance": "toelatingsassessering",
+     "byte": "greep",
+     "Ash is made of tiny rock pieces from eruptions.": "As bestaan uit klein stukkies rots van uitbarstings.",
+     "Find the perimeter of a rectangle.": "Bepaal die omtrek van 'n reghoek.",
+     "Count arrangements with factorials.": "Tel rangskikkings met faktoriale.",
+     "Eigenvalues": "Eiewaardes",
+     "In column addition, the ones are added first.": "By kolomoptelling word die ene eerste opgetel.",
+     "piston": "suier",
+     "staff": "notebalk",
+     "Gradient is rise over run.": "Gradiënt is vertikaal oor horisontaal.",
+     "Pin": "Speld",
+     "KEY": "SLEUTEL",
+     "deciduous": "bladwisselend",
+     "vein": "aar",
+     "Seedling": "Saailing",
+     "One byte is made of _____ bits.": "Een greep bestaan uit _____ bisse.",
+     "file": "vyl",
+     "A tag that says what something is.": "'n Kaartjie wat sê wat iets is.",
+     "up": "bo",
+     "Arteries": "Slagare",
+     "Angles": "Hoeke",
+     "Bananas": "Piesangs",
+     "Server": "Bediener",
+     "a ruler": "'n liniaal",
+     "Square, add, then take the square root.": "Kwadreer, tel op, en trek dan die vierkantswortel.",
+     "shoot": "loot",
+     "Getting dressed": "Aantrek",
+     "gills": "kieue",
+     "Sew": "Naai",
+     "Cross": "Steek oor",
+     "A line of stitches joining two pieces of fabric is a what?": "Wat noem ons 'n ry steke wat twee stukke stof aanmekaar las?",
+     "hard hat": "veiligheidshelm",
+     "crease": "voulyn",
+     "Interview": "Onderhoud",
+     "bark": "bas",
+     "guideline": "riglyn",
+     "Spot a phishing message.": "Herken 'n uitvissingsboodskap.",
+     "chores": "huistake",
+     "halves filling a bar": "helftes wat 'n strook vul",
+     "the Tropic of Cancer": "die Kreefskeerkring",
+     "retrieval": "herroeping",
+     "The line made by a fold.": "Die lyn wat agterbly wanneer jy papier dubbel buig.",
+     "bit": "bis",
+     "reorder": "herbestel",
+     "hyp": "skuinssy",
+     "conifer": "naaldboom",
+     "Division undoes times.": "Deling maak maal ongedaan.",
+     "Market": "Mark",
+     "A zip is a fastener.": "'n Rits is 'n sluiting.",
+     "brittle": "bros",
+     "Spreadsheets": "Sigblaaie",
+     "Use times tables to divide.": "Gebruik maaltafels om te deel.",
+     "artery": "slagaar",
+     "arteries": "slagare",
+     "spreadsheet": "sigblad",
+     "mark": "punt",
+     "Screen": "Sif",
+     "A musical staff has five lines.": "'n Notebalk het vyf lyne.",
+     "power": "drywing",
+     "Prime Meridian": "Nulmeridiaan",
+     "Chunking reduces the load": "Brokke verminder die las",
+     "radiator": "verkoeler",
+     "A musical staff has _____ lines.": "'n Notebalk het _____ lyne.",
+     "Find and fix a bug.": "Vind 'n gogga en maak dit reg.",
+     "chisel": "beitel",
+     "tyre": "band",
+     "Bark": "Bas",
+     "Adding fractions with the same denominator": "Optel van breuke met dieselfde noemer",
+     "Be a good sport.": "Wees sportief.",
+     "tendon": "sening",
+     "Telling the time": "Tyd lees",
+     "The crossed-out ones are taken away.": "Die wat deurgehaal is, word weggeneem.",
+     "fins": "vinne",
+     "the Prime Meridian": "die nulmeridiaan",
+     "ember": "kooltjie",
+     "One box in a spreadsheet.": "Een blokkie in 'n sigblad.",
+     "With a grown-up, sew a button onto a scrap of cloth.": "Naai saam met 'n volwassene 'n knoop aan 'n stukkie lap.",
+     "Some people read the hands the wrong way round.": "Party mense lees die wysers verkeerd om.",
+     "Attend": "Gee aandag",
+     "veins": "are"
+    }
+   },
+   "later_audits": [
+    {
+     "seed": 812,
+     "date": "2026-12-27",
+     "kind": "mini audit of the 5 lesson texts changed after audit 809 (Praise, factorial) + 10 decoys graded ok in 810, 1 AI grader, blind",
+     "n": 15,
+     "per_route": {
+      "decoy-lesson": {
+       "ok": 10
+      },
+      "lesson-changed": {
+       "ok": 5
+      }
+     },
+     "serious": 0,
+     "minor": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "afr-seed812-blind.json": "d727b9bc9427d742026a1bad70ad561957d9c93ca3f313f3837e4771006e8cf4",
+      "afr-seed812-grades.json": "a7fe2e9b586d5cd115bd557dbd435cd29956f4cd1e43266ec26d2ddb5b6eb3b4",
+      "afr-seed812-mini-key.json": "84f2289a1004f697c118c46c79bc8347e5d382d751df8e3a0437507b5584a816"
+     },
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "(n factorial) = n × (n − 1) × … × 1.": "(n faktoriaal) = n × (n − 1) × … × 1.",
+       "Count arrangements with factorials.": "Tel rangskikkings met faktoriale.",
+       "The factorial of n is the product of all positive whole numbers from 1 to n.": "Die faktoriaal van n is die produk van al die positiewe heelgetalle van 1 tot n.",
+       "Praise": "Lof",
+       "Some people forget to divide by n factorial.": "Party mense vergeet om deur n-faktoriaal te deel."
+      }
+     }
+    },
+    {
+     "seed": 813,
+     "date": "2026-12-27",
+     "kind": "mini audit of the 2 lesson texts changed after audit 812 (lava -> lawa spelling) + 10 decoys graded ok in 810, 1 AI grader, blind",
+     "n": 12,
+     "per_route": {
+      "decoy-lesson": {
+       "ok": 10
+      },
+      "lesson-changed": {
+       "ok": 2
+      }
+     },
+     "serious": 0,
+     "minor": 0,
+     "pass": true,
+     "grader_kind": "ai",
+     "files": {
+      "afr-seed813-blind.json": "ae7f7f95dd1fc1bd6e2c108f3475fafe99e5942067fd5f1a4a4937ba1d07268f",
+      "afr-seed813-grades.json": "e9b96d9b051966111528f651aefb906bd406b9e8a2836051a5a33374931ec10f",
+      "afr-seed813-mini-key.json": "19bd7140f4c27f01797a4067d547a595788c85b1f71850b22291194c3e662178"
+     },
+     "released_pool": {
+      "note": "exact texts graded with no serious finding",
+      "sentences": {
+       "Explain magma and lava.": "Verduidelik magma en lawa.",
+       "Some people think magma and lava are different materials.": "Party mense dink magma en lawa is verskillende materiale."
+      }
+     }
+    }
+   ]
+  },
+  "code-built": {
+   "n": 30,
+   "ok": 29,
+   "minor": 1,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "reviewed-rewrite": {
+   "n": 30,
+   "ok": 24,
+   "minor": 6,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "frame": {
+   "n": 30,
+   "ok": 30,
+   "minor": 0,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "reviewed-confirmed": {
+   "n": 30,
+   "ok": 30,
+   "minor": 0,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  },
+  "gated-variant": {
+   "n": 4,
+   "ok": 4,
+   "minor": 0,
+   "serious": 0,
+   "serious_ids": [],
+   "pass": true
+  }
+ }
+}

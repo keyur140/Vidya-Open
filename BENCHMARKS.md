@@ -38,6 +38,11 @@ Conducted independently; not an official Brunel University London project.
 
 | Language | Seed | What was checked | Items | OK | Minor | Serious | Result |
 |---|---|---|---|---|---|---|---|
+| Afrikaans (built for the next release, not in the app yet; D78) | 809 | lesson | 250 | 235 | 13 | 2 | **FAIL** |
+| Afrikaans (built for the next release, not in the app yet; D78) | 810 | lesson | 248 | 237 | 11 | 0 | PASS |
+| Afrikaans (built for the next release, not in the app yet; D78) | 811 | interface | 1,597 | 1,545 | 52 | 0 | PASS |
+| Afrikaans (built for the next release, not in the app yet; D78) | 812 | mini (lesson + interface) | 15 | 15 | 0 | 0 | PASS |
+| Afrikaans (built for the next release, not in the app yet; D78) | 813 | mini (lesson + interface) | 12 | 12 | 0 | 0 | PASS |
 | Amharic | 71 | lesson | 150 | 120 | 27 | 3 | **FAIL** |
 | Amharic | 72 | lesson | 150 | 130 | 18 | 2 | **FAIL** |
 | Amharic | 73 | lesson | 150 | 135 | 14 | 1 | **FAIL** |
@@ -183,7 +188,7 @@ Conducted independently; not an official Brunel University London project.
 | Urdu | 544 | mini (lesson + interface) | 64 | 63 | 1 | 0 | PASS |
 | Urdu | 773 | word senses by course | 41 | 37 | 4 | 0 | PASS |
 
-In all: 144 audits, 83 passed, **61 failed**; 83,905 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release.
+In all: 149 audits, 87 passed, **62 failed**; 86,027 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release.
 
 ## Blind audits of the added English lessons (after registration)
 
