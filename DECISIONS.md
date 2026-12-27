@@ -3855,3 +3855,35 @@ Measured again on the final build, on an idle machine, with release 0.1.0 measur
 4,983 ms (0.1.0: 5,047 ms), lesson 141 ms (152 ms), first visit 259,388 bytes in 24 requests (300,653 bytes in 30); saved at install 54 files,
 582,889 bytes compressed (`runs/perf/`). The measurement of 26 December 23:28 (`runs/perf/release_0.2.0.json`) was made before the last two app
 changes; it is removed and replaced by these. README, wiki, INFRASTRUCTURE.md, CITATION.cff and ISSUES.md (rows 62 and 63) say 0.2.0 and these numbers.
+
+## D81 (2026-12-27, 12:35 London): Claude API runs on GitHub Actions, under a hard cap of US$20
+
+**What the author asked.** On 27 Dec at 12:18 the author asked whether the Claude API could make the work faster. The key is refused
+inside the cloud session on purpose (the session's network policy answers 403; D69 addendum 3), and that is not worked around. So the
+proposal was to call the API from GitHub Actions instead, with the key as a repository secret. The author answered at 12:21 ("We can set
+it on git"), gave the budget at 12:25 ("i have 20 dollar there"), and added the secret `ANTHROPIC_API_KEY` at 12:28. The key never passed
+through the chat or this session, and no step here can read it.
+
+**What was built.** `.github/workflows/claude-api.yml` (started by hand only) and `scripts/api/run_batch.py`. A job is a folder under
+`jobs/api/` on any branch: `job.json` (name, purpose, model, effort, most output tokens per request, an optional system text) and
+`requests.jsonl` (one prompt per line). The job is sent as one Message Batch (half the standard price), and the results are stored on the
+branch `api-runs`, which holds only `ledger.json` and `results/`.
+
+**The cap.** US$20 in all, fixed in the workflow (`CAP_USD`), not a choice at start. Before a batch is sent, its worst case is reserved in
+the ledger and pushed: every input token priced as a cache write, and every request priced as if it used all of its output tokens. A run
+starts only if the money already spent or reserved plus this worst case stays within US$20, and only if the worst case is within the run's
+own limit (`max_usd`, US$5 unless set). When the batch ends, the reservation is replaced by the cost measured from the token counts that
+the API reports. The prices in the script are those of `claude-opus-5-5` (US$4 input, US$20 output, US$5 cache write, US$0.20 cache read
+per million tokens, halved for batches); a model without a price there is refused. `tests/test_api_runner.py` checks the cap rule, the
+worst case, the cost and the refusal of bad jobs, without any network. The author was also asked to set the same limit in the Claude
+Console, so that the cap holds even if this counter were wrong. These runs are apart from the US$47.29 of the gap lessons (D69).
+
+**What it is for.** First the review drafts of the next app languages (D77 order). The language-course work said at 12:28 that it does not
+need the API. A draft does not replace the review: every draft is read and decided as before, the same automatic checks run, and the
+blind audits stay as they are. The decision entry of each language says which of its texts were drafted by the API and how many drafts
+were changed.
+
+#### In plain words (D81)
+The Claude AI service can now be used from GitHub, where the author's key is kept safely, never in the chat. It can spend at most 20
+dollars in all. Before each run the program works out the most that run could possibly cost, and it refuses to start if that could go over
+the limit. It will first help with the next app languages, so that each one is finished sooner. Every sentence is still checked as before.
