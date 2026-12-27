@@ -449,6 +449,15 @@ The checking program went through all 35,430 facts of the new lessons. It confir
 1 of the 17,715 new lessons. The rest stay in the app for reviewers until a teacher or an expert approves them. Waiting
 does not mean wrong. The app is still as small to install as at release, because lessons are downloaded only when someone opens them.
 
+## 27 Dec 2026: Claude API runs on GitHub Actions, under a hard cap of US$20 (D81)
+- New: `.github/workflows/claude-api.yml`, `scripts/api/run_batch.py`, `scripts/api/README.md`, `tests/test_api_runner.py`.
+- The key is the repository secret `ANTHROPIC_API_KEY`, added by the author; the cloud session never sees it.
+- A run starts only if the money spent or reserved plus the run's worst case stays within US$20; the ledger is on the branch `api-runs`.
+- No app file, lesson, registered file or PDF was changed.
+
+### In plain words
+The AI service can now be used from GitHub to help with the next languages, and it can never spend more than 20 dollars in all.
+
 ## 27 Dec 2026: weekday and month names of the language courses corrected (`ISSUES.md` row LC1)
 - In releases 0.1.0 and 0.2.0 the unit "Days and months" of "Learn a language" showed the Pashto weekday names for 281 other languages
   and the Chinese month names for 250 other languages. The library that reads the Unicode CLDR tables (Babel, before version 2.19) mixes
