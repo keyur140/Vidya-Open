@@ -81,6 +81,11 @@ Conducted independently; not an official Brunel University London project.
 | Bengali | 315 | interface | 1,578 | 1,549 | 29 | 0 | PASS |
 | Bengali | 316 | lesson | 37 | 32 | 5 | 0 | PASS |
 | Bengali | 763 | word senses by course | 44 | 32 | 12 | 0 | PASS |
+| Catalan (built for the next release, not in the app yet; D82) | 823 | lesson | 391 | 374 | 17 | 0 | PASS |
+| Catalan (built for the next release, not in the app yet; D82) | 824 | interface | 1,600 | 1,568 | 30 | 2 | **FAIL** |
+| Catalan (built for the next release, not in the app yet; D82) | 825 | interface | 1,600 | 1,568 | 32 | 0 | PASS |
+| Catalan (built for the next release, not in the app yet; D82) | 826 | mini (lesson + interface) | 86 | 74 | 10 | 2 | **FAIL** |
+| Catalan (built for the next release, not in the app yet; D82) | 827 | mini (lesson + interface) | 86 | 78 | 8 | 0 | PASS |
 | Chinese (Mandarin) | 621 | interface | 1,574 | 1,451 | 86 | 37 | **FAIL** |
 | Chinese (Mandarin) | 622 | interface | 1,574 | 1,546 | 28 | 0 | PASS |
 | Chinese (Mandarin) | 623 | lesson | 983 | 932 | 46 | 5 | **FAIL** |
@@ -197,7 +202,7 @@ Conducted independently; not an official Brunel University London project.
 | Standard Malay (built for the next release, not in the app yet; D80) | 821 | lesson | 522 | 475 | 47 | 0 | PASS |
 | Standard Malay (built for the next release, not in the app yet; D80) | 822 | interface | 1,599 | 1,558 | 41 | 0 | PASS |
 
-In all: 158 audits, 92 passed, **66 failed**; 94,201 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release; 6 (3 failed) are of Danish, which enters the app with the next release; 3 (1 failed) are of Standard Malay, which enters the app with the next release.
+In all: 163 audits, 95 passed, **68 failed**; 97,964 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release; 6 (3 failed) are of Danish, which enters the app with the next release; 3 (1 failed) are of Standard Malay, which enters the app with the next release; 5 (2 failed) are of Catalan, which enters the app with the next release.
 
 ## Blind audits of the added English lessons (after registration)
 

@@ -544,3 +544,24 @@ get it with the next release.
 ### In plain words
 The AI service can now be used from GitHub to help with the next languages, and it can never spend more than 20 dollars in all.
 
+## 27 Dec 2026: Catalan, the fifth of the new app languages (D82)
+- **Catalan, built like Swedish, Afrikaans, Danish, Standard Malay and the 16 languages** (branch `more-languages`; it enters the app
+  with the next release): 161 of 161 lessons, 6,379 of 6,379 texts, 3,380 of 3,380 quiz items and 1,604 of 1,604 interface strings,
+  all past every check and the release gate. New files: `packs/*-cat.json`, `app/data/ui/cat.json`, `vidya/mt_review/cat.json` and
+  `cat-ui.json`, `vidya/mt_terms/cat.json`, `vidya/mt_drafts/cat.json`, `vidya/engine/patterns/cat.json`, `review/native/cat.json`
+  (22 words for a native speaker), the review decisions and audit files.
+- **Checks of every word card and quiz item ran before the first blind audit:** 18 texts in the word-sense check, 38 in the
+  whole-quiz check.
+- **Blind audits 823 to 827:** 5 run, 3,763 items graded. 823 (lessons) passed. 824 (interface) failed on two subject names
+  ("contabilitat" is a Spanish form, "Economia quantitativa" too broad), fixed; 825 (all interface strings again) passed. 826 (mini
+  audit of the 38 quiz-check texts, which 823 had not seen) failed because the audit file showed two gap answers in English; the file
+  was fixed and 827 passed. `BENCHMARKS.md` lists them apart (ISSUES rows 73 and 74; row 68 updated).
+- `scripts/benchmarks_table.py` lists Catalan with the new languages.
+- `runs/ui_translate/summary.json` now holds Hausa (as on main), Swedish, Afrikaans, Danish, Standard Malay and Catalan.
+- No engine file changed.
+
+### In plain words
+Catalan is the fifth new language. Every lesson, quiz question and screen is in Catalan and passed every check. The check of the
+screens failed on two subject names, which were fixed and checked again. Some quiz texts improved after the lesson check had picked
+its sample got a check of their own, which passed on its second run. No native speaker has read the Catalan yet, and learners get it
+with the next release.

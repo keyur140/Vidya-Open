@@ -4205,3 +4205,83 @@ were changed.
 The Claude AI service can now be used from GitHub, where the author's key is kept safely, never in the chat. It can spend at most 20
 dollars in all. Before each run the program works out the most that run could possibly cost, and it refuses to start if that could go over
 the limit. It will first help with the next app languages, so that each one is finished sooner. Every sentence is still checked as before.
+
+## D82 (2026-12-27, 13:05 London): Catalan, the fifth of the new app languages
+
+**Order.** Catalan is fifth in the build order of D77 (Study 5: 189 of 200 sentences accepted, coverage 0.945, mean chrF++ 61.76 for
+the accepted sentences). The order is still the one accepted by the AI assistant of the project chat, not by the author, who can
+change it. Esperanto is next. D81 (the Claude API workflow) took the number between Standard Malay and Catalan.
+
+**The method is the one of D77 to D80** (and of the 16 languages, D61 to D63): NLLB-200 (600M, int8), the number, sign, script and
+round-trip checks, an AI reviewer (Claude, in this cloud session) reading every sentence and every interface string, the release gate
+for rewrites that fail the round trip (D61), blind audits by separate AI graders with fresh seeds. No engine file is changed. No text
+was drafted with the Claude API of D81: the API workflow was built during this language and is meant for the next ones.
+
+**Catalan conventions:** standard Catalan (IEC, central variety, 2017 spelling: "dona" without accent), "tu", imperatives for
+instructions, quotation marks « », the decimal point kept (0.25) and no thousands separator (12000), because the app checks digits
+exactly (Catalan normally writes 0,25 and 12.000), "20 %" in lessons, centuries as "segle XVIII (18)" so the digits stay, BCE / CE as
+aC / dC, the logic words I / O / NO and "si p aleshores q" with vertader / fals (V, F), SOH CAH TOA written out as the three ratios,
+"enzim" (masculine), "retroacció" for feedback, "docent" for teacher, "travessar" (to cross a road), "aixopluc" for shelter as a need
+and "refugi" for animals and farming. Weekday names are lowercase. The names of England's school system stay in English (Key Stage,
+Year). The words a native speaker should confirm first are in `review/native/cat.json` (22 entries).
+
+**Review.** Lessons (`vidya/mt_review/cat.json`): 4,977 entries, 3,810 rewritten and 1,167 confirmed; 13 of them hold for one course
+only (`word@course`), for example `plan@engineering` = plànol, `plan@teaching` = pla, `feed@farming` = pinso, `file@engineering` =
+llima, `cloth@engineering` = roba, `concrete@teaching` = concret, `active@care` = activa. Interface (`vidya/mt_review/cat-ui.json`):
+1,604 strings, 1,118 rewritten and 486 confirmed. The 77 maths patterns were written for Catalan. The list of words written the same
+in Catalan and English (`vidya/mt_terms/cat.json`, same_spelling) has 107 entries, the interface ones in the form the check compares
+("Key Stage 9000", "9000 MB"). The interface first used “ ” and the lessons « »; the 9 interface strings with “ ” were changed to « »
+before the audits. The certificate line reads "Es certifica que <name> ha superat la prova de nivell <level> de <subject> amb una
+puntuació del <score>% el <date>."
+
+**The checks of D77 ran before the first audit**: 18 texts in the word-sense check (13 course keys and the texts that go with them)
+and 38 texts in the whole-quiz check (definitions that contained their own card word, facts reworded so that the fill-the-gap answer
+is a whole word; two of them changed twice). After the fixes the whole-quiz check, with the release gate opened in memory only,
+showed 0 lessons in English, 221 of 221 fill-the-gap items, 0 definitions that give their card word away, and 3 gaps after an elided
+article that cannot be avoided without changing the fact (l'_____ Assemblea, d'_____ entrada, concret-pictòric-_____).
+Report: `review/cat_quizcheck.py`.
+
+**Blind audits** (5 in all, 3,763 items graded, in `runs/translate/audit/` and `runs/ui_translate/audit/`; graders in private folders):
+- 823, lessons, 391 texts (all 265 audit-gated texts, the 6 course variants, and 30 from each other route), 4 graders: passed, 0
+  serious, 17 minor. The release gate opened for the gated texts and the variants.
+- 824, interface, 1,600 strings (all but the 4 file and key names, the 61 held strings included), 4 graders: **FAILED**, 2 serious,
+  30 minor. "Financial accounting" was "Contabilitat financera" ("contabilitat" is a Spanish form; Catalan "comptabilitat"), which I
+  had confirmed, and "Econometrics" was "Economia quantitativa" (a broader field; Catalan "Econometria"), which I had rewritten. Both
+  fixed, with the same Spanish form in "Management accounting" (now "Comptabilitat de gestió"). A search of every Catalan lesson and
+  interface text for common Spanish forms found no other.
+- 825, interface after the fixes, all 1,600 strings, 4 graders: passed, 0 serious, 32 minor. The 61 held strings are released.
+- 826, mini, 86 items (the 38 texts of the whole-quiz check, their 28 quiz frames, 10 fill-the-gap items as the app builds them, and
+  10 unchanged texts graded ok in 823), 1 grader: **FAILED**, 2 serious, 10 minor. Both serious findings were on gap items whose
+  answer my audit file showed in English ("judiciary", "legislature"): for the lessons that the gate still held back, the file took
+  the answer from the English pack instead of building it as the app does ("poder judicial", "poder legislatiu"). No text was
+  changed after the audit.
+- 827, the same mini with the file fixed and a fresh seed, 86 items, 1 grader: passed, 0 serious, 8 minor.
+Minor findings that were not changed are in `review/cat_minor_queue_823.json` (17), `_826.json` (10), `_827.json` (8) and
+`review/cat_ui_minor_queue_824.json` (30), `_825.json` (32), for a native speaker. Recurring ones: "Comença amb 7" where the house form
+is "Comença pel 7", "Portar-ne" for carrying where the house form is "ens n'emportem", "Objectiu diari" in one settings label where the
+others say "Objectiu d'avui", "n'obres un" where the counted word is feminine (lliçons), "Guia turístic" for the subject "Tour
+guiding", and "aigua bullent" as a loose word for steam in one definition.
+
+**Why the mini audit was needed (ISSUES row 74).** The whole-quiz check changed its 38 texts after the sample of audit 823 had been
+drawn from the earlier pass, so 823 graded none of them in their new form. The first final pass (pass 4) therefore offered 153 of
+161 lessons: 8 changed definitions waited at the release gate. The check of D80 (every audit-gated text of every course against the
+gate) named the 8; the mini audit covers all 38 changed texts, not only the 8. From now on the whole-quiz check runs before the
+audit sample is drawn, and the sample is drawn from a pass run after the last change.
+
+**The final build** (pass 5, `runs/logs/translate_cat_pass5.log`): 161 of 161 lessons offered, none in English; 6,379 of 6,379
+texts ready (reviewed rewrites 3,533, first pass 1,114, frames 1,055, code-built 360, gated rewrites released by audits 823 and 827
+270, n-best 42, wide beam 5); 4,097 of 4,097 lesson sentences; 3,380 of 3,380 quiz items, 221 of 221 fill-the-gap items. Interface
+(`app/data/ui/cat.json`, build 6): 1,604 of 1,604 strings in Catalan, none left in English.
+
+**Records and what is not done.** Catalan is AI-checked only (🟡); no native speaker has read it. It is built on the branch
+`more-languages` and enters the app with the next release. `BENCHMARKS.md` lists the 5 Catalan audits and counts them apart.
+`runs/ui_translate/summary.json` holds Hausa (as on main), Swedish, Afrikaans, Danish, Standard Malay and Catalan. The English
+interface strings now number 1,636 with the name "Catalan"; the interface files built before lack it (ISSUES row 68).
+
+#### In plain words (D82)
+Catalan is the fifth new language, and it is finished: every lesson, quiz question and screen is in Catalan and passed every check.
+The blind check of the screens failed on two subject names (a Spanish spelling of "accounting" and too broad a word for
+"econometrics"); both were fixed and the whole interface was checked again. Some quiz texts had been improved after the lesson
+check picked its sample, so they got a check of their own; its first run failed because my own check file showed two answers in
+English, and the corrected run passed. No native speaker has read the Catalan yet. It comes to learners with the next release.
+Esperanto is next.
