@@ -448,3 +448,26 @@ fetches them, and the app is again as small to install as at release. Learners s
 The checking program went through all 35,430 facts of the new lessons. It confirmed 92 of them, so learners can open
 1 of the 17,715 new lessons. The rest stay in the app for reviewers until a teacher or an expert approves them. Waiting
 does not mean wrong. The app is still as small to install as at release, because lessons are downloaded only when someone opens them.
+
+## 27 Dec 2026: Swedish, the first of the new app languages (D77)
+- **Order of the new languages:** the FLORES-200 languages where at least 9 in 10 of the Study 5 sentences passed every check, best
+  first by chrF++ of the accepted sentences: 54 qualify, Swedish first, then Afrikaans, Danish and Standard Malay.
+  `scripts/languages/next_order.py` writes the list to `data/languages/next_order.json`. The rule was accepted by the AI assistant of
+  the project chat, not by the author, who can change it.
+- **Swedish, built like the 16 languages** (branch `more-languages`; it enters the app with the next release): 161 of 161 lessons,
+  6,379 of 6,379 texts, 3,380 of 3,380 quiz items and 1,600 of 1,600 interface strings, all past every check and the release gate.
+  New files: `packs/*-swe.json`, `app/data/ui/swe.json`, `vidya/mt_review/swe.json` and `swe-ui.json`, `vidya/mt_terms/swe.json`,
+  `vidya/mt_drafts/swe.json`, `vidya/engine/patterns/swe.json`, `review/native/swe.json` (29 words for a native speaker),
+  `scripts/languages/translate_starter.py` (translates the 18 starter courses only), the review decisions and audit files.
+- **Blind audits 801 to 808:** 8 run, 2,533 items graded, 1 failed (801: two wrong words, fixed; 803 passed after the fix).
+  `BENCHMARKS.md` lists them and counts them apart from the 136 audits of the 16 app languages.
+- **Found late and fixed:** five word cards in the wrong meaning (for example concrete in teaching as the building material), 20
+  fill-the-gap blanks that cut a word, 12 definitions that held their own card word, and 10 quiz items that were not offered;
+  checked in audits 805 to 808 (`DECISIONS.md` D77).
+- **Engine:** `vidya/ui_translate.py` accepts Swedish quotation marks ” ” (the same mark on both sides); no other language changes.
+- `runs/ui_translate/summary.json` now holds Hausa (as on main) and Swedish; each interface build rewrites it with one language.
+
+### In plain words
+Swedish is the first new language, chosen because the translation study showed it works best. Every lesson, quiz question and
+screen is in Swedish and passed every check. One of eight blind checks failed and was fixed. No native speaker has read it yet,
+and learners get it with the next release.

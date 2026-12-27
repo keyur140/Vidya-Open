@@ -3855,3 +3855,92 @@ Measured again on the final build, on an idle machine, with release 0.1.0 measur
 4,983 ms (0.1.0: 5,047 ms), lesson 141 ms (152 ms), first visit 259,388 bytes in 24 requests (300,653 bytes in 30); saved at install 54 files,
 582,889 bytes compressed (`runs/perf/`). The measurement of 26 December 23:28 (`runs/perf/release_0.2.0.json`) was made before the last two app
 changes; it is removed and replaced by these. README, wiki, INFRASTRUCTURE.md, CITATION.cff and ISSUES.md (rows 62 and 63) say 0.2.0 and these numbers.
+
+## D77 (2026-12-27, 04:40 London): more app languages, in the order of the Study 5 scores; the first is Swedish
+
+**What the author asked.** On 25 December (18:01 and 18:04 London) the author asked that the other FLORES-200 languages be built
+the same way as the 16 app languages, after the registered studies were finished. Study 5 (D74) finished on 26 December and release
+0.2.0 was made on 27 December (D76 addendum 4).
+
+**The order.** I recommended this rule: of the 184 FLORES-200 languages that are not app languages, take those where at least 9 in 10
+of the 200 Study 5 sentences passed every check (coverage 0.90 or more), best first by the mean chrF++ of the accepted sentences.
+54 languages qualify. The first 25: Swedish, Afrikaans, Danish, Standard Malay, Catalan, Esperanto, Occitan, German, Maltese, Romanian,
+Galician, Welsh, Slovak, Norwegian Bokmål, Tosk Albanian, Vietnamese, Tagalog, Czech, Bosnian, Turkish, Cebuano, Waray, Dutch, Italian,
+Croatian. The rule was accepted by the AI assistant that runs this project's chat, not by the author; the author can change it at any time,
+and their order then wins. `scripts/languages/next_order.py` writes the full list to `data/languages/next_order.json` from
+`runs/confirmatory/study5/result.json` (scores only, no sentence). This is a build order chosen after Study 5 was scored. It is not a
+study result and tests nothing. Swedish is first: 189 of 200 sentences accepted (coverage 0.945), mean chrF++ 64.60 for the accepted
+sentences and 55.35 for the rejected ones (Afrikaans, second, has 64.59).
+
+**The method is the one of the 16 languages** (D61 to D63): NLLB-200 (600M, int8) translates; every sentence must pass the number,
+sign and script checks and the round-trip checks; an AI reviewer (Claude) reads every sentence and every interface string and confirms or
+rewrites it; a rewrite must pass every automatic check again or wait for a blind audit (release gate, D61); question frames and 77
+code-built maths sentences per language; blind audits by separate AI graders with fresh seeds; a failed audit stays on record.
+`scripts/languages/translate_starter.py` gives the translator only the 18 starter courses, so a new language gets the same 161 lessons as
+the 16 (`python3 -m vidya.translate` alone would also take the 11 added packs, which the 16 languages do not have). `vidya/translate.py`
+is not changed.
+
+**Swedish conventions** (written once, used everywhere): standard Swedish of Sweden, "du", imperatives for instructions, quotation marks
+” ” and ’ ’, the decimal point kept (0.25) and no thousands separator (12000), because the app checks digits exactly; "20 %". The words
+a native speaker should confirm first are in `review/native/swe.json` (29 entries).
+
+**Review.** Lessons (`vidya/mt_review/swe.json`): 5,106 entries, 3,851 rewritten and 1,255 confirmed; 11 of them hold for one course
+only (`word@course`, D61), for example `concrete@teaching` = konkret material, while concrete in engineering is betong. Interface
+(`vidya/mt_review/swe-ui.json`): 1,600 strings, 1,134 rewritten and 466 confirmed. The 77 maths patterns were written for Swedish; three of them were
+reworded after review (count on, count back, least squares). The list of words that are written the same in Swedish and English (`vidya/mt_terms/swe.json`,
+same_spelling) has 180 entries.
+
+**One engine change** (`vidya/ui_translate.py`, `SAME_MARK_QUOTES`). The interface check counts quotation marks. English writes “ ”
+(two different marks) and Swedish ” ” (the same mark on both sides), so the old check refused every Swedish string with a quotation.
+For Swedish only, each English opening or closing mark now needs one ” (or ’). The 16 languages are not affected.
+
+**Blind audits** (8 in all, 2,533 items graded, all in `runs/translate/audit/` and `runs/ui_translate/audit/`):
+- 801, lessons, 359 sentences, 4 graders: **FAILED**, 2 serious, 23 minor. "Cloth" in the engineering sewing lesson was "tygbit"
+  (a piece of cloth) where the material is meant, and a contract "can be enforced by law" was written as "tvinga fram" (to force out).
+  Both were fixed (the cloth fix holds for the engineering course only).
+- 802, interface, 1,596 strings, 4 graders: passed, 0 serious, 44 minor. One grader reported that its helper script, in a folder that
+  all graders shared, had been overwritten by another grader's; it redid its work in a private folder. I checked all 4 grade files
+  (every id once, each reason matches its item). Since then every grader is told to use a private folder of its own.
+- 803, lessons after the fixes, 361 sentences (all 240 audit-gated ones, the cloth course variant and 30 from each route), 4 graders:
+  passed, 0 serious, 15 minor.
+- 804, interface strings changed after 802 (47, with 10 decoys): passed, 0 serious, 5 minor.
+- 805, 83 items: lesson texts changed after 803, frames built from them, the fill-the-gap items rebuilt from them as the app builds
+  them, 2 interface strings and 10 decoys: passed, 0 serious, 3 minor.
+- 806, 12 items (one definition, its frame, 10 decoys): passed, all ok.
+- 807 and 808, see the two checks below: passed, 0 serious, 2 and 1 minor.
+Minor findings that were not changed are in `review/swe_minor_queue_*.json` and `review/swe_ui_minor_queue_*.json`, with the reason.
+
+**Two checks the 16 languages had.** The blind audits sample texts; these two checks look at every word card and every quiz item.
+I ran the first in steps from audit 803 on, and the second only after audit 806. That is a slip in my order of work, and it is why the
+audits 801 to 806 did not see the five cards below. For the next languages both checks run before the first audit.
+- *Every quiz item in the built packs.* 20 fill-the-gap items whose blank cut a word (for example "_____a kläder", inside "tvätta") or
+  fell in the wrong place were fixed (8 found after audit 803, 12 more by a scan of every pack) and checked in audit 805. 12 word cards
+  whose definition contained the card word itself got a definition that does not give the answer away (for example compound interest
+  = "ränta på ränta" had the definition "Ränta på ränta."); they were checked in audits 803, 805, 806 and 808. 10 quiz items were not
+  offered at all, because the Swedish answer word was not in the Swedish fact (for example "word processor" is one Swedish word,
+  ordbehandlare) or one answer choice was still waiting for an audit. Not offering such an item is what the app is built to do (it never
+  shows a half-built question), so no learner would have seen them wrong. All 10 are now built and were checked in audit 807. 9 blanks
+  stand for one part of a Swedish compound word ("klassrums_____", "_____enhet"), which the house rule allows.
+- *Words with a different meaning in different courses* (the word-sense check of 17 December, D61). Five word cards were in the wrong
+  meaning: concrete in teaching (betong, the building material, instead of konkret material), plan in engineering (planera, to plan,
+  instead of planritning, a drawing seen from above), feed in farming (inmatning, as in engineering, instead of foder), and both farming
+  harvest cards (the noun skörd where the definitions are verbs, now skörda). The lesson-plan question in teaching had the verb planera
+  as its answer; it is now lektionsplanering. Audit 807 graded every changed text and each of the 23 quiz items that use them, built as
+  the learner will see them.
+
+**The final build** (pass 16, `runs/logs/translate_swe_pass16.log`): 161 of 161 lessons offered, none in English; 6,379 of 6,379
+texts ready; 4,097 of 4,097 lesson sentences; 3,380 of 3,380 quiz items, 221 of 221 fill-the-gap items; 264 of 264 maths templates.
+Interface: 1,600 of 1,600 strings in Swedish, none left in English (`app/data/ui/swe.json`).
+
+**Records and what is not done.** Swedish is AI-checked only (🟡), like the 16; no native speaker has read it. It is built on the branch
+`more-languages` and enters the app only with the next release, so the app still has 16 languages and the documents that count audits
+for them ("136 audits, 60 failed") stay right; `BENCHMARKS.md` lists the 8 Swedish audits as well and counts them apart.
+`runs/ui_translate/summary.json` is written again by each interface build with only the language just built; it now holds Hausa (as on
+main) and Swedish. The home-screen card that should read it is out of date for all languages (ISSUES row 64).
+
+#### In plain words (D77)
+Vidya Open will get more languages, starting with the ones the translation study showed work best. Swedish is the first, and it is
+finished: every lesson, quiz question and screen is in Swedish and passed every check. One of eight blind checks failed (two wrong
+words), and both were fixed. A late check also found five word cards with the wrong meaning, such as "concrete" in a teaching lesson
+shown as the building material; they are fixed and checked. No native speaker has read the Swedish yet. It comes to learners with the
+next release. Afrikaans, Danish and Malay are next.

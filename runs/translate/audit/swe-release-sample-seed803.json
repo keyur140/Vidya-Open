@@ -1,0 +1,927 @@
+{
+ "language": "swe",
+ "seed": 803,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3461,
+  "reviewed-confirmed": 1266,
+  "code-built": 357,
+  "reviewed-rewrite-gated": 240,
+  "frame": 1000
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+    "tr": "Bestäm term nummer 7301 i talföljden 7302, 7303, 7304, 7305, …",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+    "tr": "Beräkna skalärprodukten av (-7301, 7302, 7303) och (7304, 7305, 7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Start at 1 and count on 3.",
+    "tr": "Börja på 1 och räkna vidare 3 steg.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 3 and count on 4.",
+    "tr": "Börja på 3 och räkna vidare 4 steg.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "One is 7301°.",
+    "tr": "En av dem är 7301°.",
+    "check": null,
+    "pattern": "one_is"
+   },
+   {
+    "en": "Find the HCF of 7301 and 7302.",
+    "tr": "Bestäm SGD för 7301 och 7302.",
+    "check": null,
+    "pattern": "hcf"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+    "tr": "Bestäm imaginärdelen av (-7301 − 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Find the determinant of [[7301, 7302, 7303], [-7304, 7305, -7306], [7307, 7308, 7309]].",
+    "tr": "Beräkna determinanten av [[7301, 7302, 7303], [-7304, 7305, -7306], [7307, 7308, 7309]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 + 7302i)(7303 + 7304i).",
+    "tr": "Bestäm imaginärdelen av (-7301 + 7302i)(7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, 7302) and (-7303, 7304).",
+    "tr": "Bestäm lutningen för linjen genom (-7301, 7302) och (-7303, 7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Which number times 10 is 120?",
+    "tr": "Vilket tal gånger 10 är 120?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 9 and count on 0.",
+    "tr": "Börja på 9 och räkna vidare 0 steg.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+    "tr": "Beräkna determinanten av [[-7301, 7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 5 and count on 3.",
+    "tr": "Börja på 5 och räkna vidare 3 steg.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "1440 CE",
+    "tr": "1440 e.v.t.",
+    "check": null,
+    "pattern": "n_ce"
+   },
+   {
+    "en": "Answer 35.",
+    "tr": "Svar: 35.",
+    "check": null,
+    "pattern": "answer_n"
+   },
+   {
+    "en": "Find the determinant of [[7301, -7302], [7303, -7304]].",
+    "tr": "Beräkna determinanten av [[7301, -7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 10 and count back 4.",
+    "tr": "Börja på 10 och räkna bakåt 4 steg.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the range of 7301, 7302, 7303.",
+    "tr": "Bestäm variationsbredden för 7301, 7302, 7303.",
+    "check": null,
+    "pattern": "range"
+   },
+   {
+    "en": "4 tens + 7 ones = 47",
+    "tr": "4 tiotal + 7 ental = 47",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "(If 7302 is prime, type 7303.)",
+    "tr": "(Om 7302 är ett primtal, skriv 7303.)",
+    "check": null,
+    "pattern": "if_prime"
+   },
+   {
+    "en": "How many centimetres are in 7301 m?",
+    "tr": "Hur många centimeter är 7301 m?",
+    "check": null,
+    "pattern": "cm_in_m"
+   },
+   {
+    "en": "Start at 8 and count on 1.",
+    "tr": "Börja på 8 och räkna vidare 1 steg.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the dot product of (7301, 7302, -7303) and (-7304, 7305, -7306).",
+    "tr": "Beräkna skalärprodukten av (7301, 7302, -7303) och (-7304, 7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+    "tr": "För y″ + 7301y′ − 7302y = 7303: bestäm den större roten till den karakteristiska ekvationen.",
+    "check": null,
+    "pattern": "char_root"
+   },
+   {
+    "en": "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+    "tr": "Lös: x + 7301y = -7302 och 7303x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "year 1",
+    "tr": "år 1",
+    "check": null,
+    "pattern": "year_n"
+   },
+   {
+    "en": "Find the population variance of 7301, 7302, 7303.",
+    "tr": "Beräkna populationsvariansen för 7301, 7302, 7303.",
+    "check": null,
+    "pattern": "popvar"
+   },
+   {
+    "en": "Write 7301/7302 as a decimal.",
+    "tr": "Skriv 7301/7302 i decimalform.",
+    "check": null,
+    "pattern": "as_decimal"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and x − 7304y = 7305.",
+    "tr": "Lös: 7301x + 7302y = -7303 och x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “transaction”.",
+    "tr": "Det är vad ”transaktion” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “ceasefire”.",
+    "tr": "Det är vad ”vapenvila” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “loop”.",
+    "tr": "Det är vad ”loop” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “X-ray” mean?",
+    "tr": "Vad betyder ”Röntgen”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “soap” mean?",
+    "tr": "Vad betyder ”tvål”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A shape used as a guide for cutting.”",
+    "tr": "Vilket ord betyder: ”En form som används som mall vid klippning.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The equator divides the Earth into the Northern and Southern _____.",
+    "tr": "Fyll i luckan: Ekvatorn delar jorden i norra och södra _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “grain”.",
+    "tr": "Det är vad ”spannmål” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A short story that teaches a moral lesson, often with animals, is a _____.",
+    "tr": "Fyll i luckan: En kort berättelse som lär ut en sensmoral, ofta med djur, är en _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “What happens in a story.”",
+    "tr": "Vilket ord betyder: ”Vad som händer i en berättelse.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “steady state” mean?",
+    "tr": "Vad betyder ”stationärt tillstånd”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “need”.",
+    "tr": "Det är vad ”behov” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “deadline” mean?",
+    "tr": "Vad betyder ”tidsfrist”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A statement that can be checked and shown to be true is a _____.",
+    "tr": "Fyll i luckan: Ett påstående som kan kontrolleras och visas vara sant är ett _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Glasses that protect the eyes.”",
+    "tr": "Vilket ord betyder: ”Glasögon som skyddar ögonen.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Money that comes in is called _____.",
+    "tr": "Fyll i luckan: Pengar som kommer in kallas _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To put things in their place.”",
+    "tr": "Vilket ord betyder: ”Att lägga saker på sin plats.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “vitamin”.",
+    "tr": "Det är vad ”vitamin” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “toddler”.",
+    "tr": "Det är vad ”småbarn” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “stitch”.",
+    "tr": "Det är vad ”stygn” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “X-ray”.",
+    "tr": "Det är vad ”Röntgen” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “feedback”.",
+    "tr": "Det är vad ”återkoppling” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person who is walking on or beside a road is a _____.",
+    "tr": "Fyll i luckan: En person som går på eller bredvid en väg är en _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A mineral in toothpaste that strengthens teeth.”",
+    "tr": "Vilket ord betyder: ”Ett mineral i tandkräm som stärker tänderna.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The same every time.”",
+    "tr": "Vilket ord betyder: ”Likadant varje gång.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Money that goes out is called _____.",
+    "tr": "Fyll i luckan: Pengar som går ut kallas _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Small regular jobs done at home, such as tidying, are called _____.",
+    "tr": "Fyll i luckan: Små återkommande sysslor hemma, till exempel att städa, kallas _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “sample”.",
+    "tr": "Det är vad ”prov” betyder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “friend” mean?",
+    "tr": "Vad betyder ”vän”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “subject” mean?",
+    "tr": "Vad betyder ”motiv”?",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "multiplication first",
+    "tr": "multiplikation först",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The basic rules of how a country is governed.",
+    "tr": "De grundläggande reglerna för hur ett land styrs.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Protons have a positive electric charge.",
+    "tr": "Protoner har en positiv elektrisk laddning.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Together they give any place an exact address.",
+    "tr": "Tillsammans ger de varje plats en exakt adress.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "An algorithm is a set of instructions, not a machine.",
+    "tr": "En algoritm är en uppsättning instruktioner, inte en maskin.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Interest is not a coin.",
+    "tr": "Ränta är inte ett mynt.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "freedom of expression",
+    "tr": "yttrandefrihet",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Carbohydrates give the body energy.",
+    "tr": "Kolhydrater ger kroppen energi.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The heart and blood",
+    "tr": "Hjärtat och blodet",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Radius of convergence",
+    "tr": "Konvergensradius",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Square",
+    "tr": "Kvadrat",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think there is only one normal kind of family.",
+    "tr": "Vissa tror att det bara finns en normal typ av familj.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which food is rich in vitamin C?",
+    "tr": "Vilken mat är rik på C-vitamin?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which goes first: your job in 2022 or your job in 2025?",
+    "tr": "Vilket kommer först: ditt jobb 2022 eller ditt jobb 2025?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Multiplication is repeated addition.",
+    "tr": "Multiplikation är upprepad addition.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Seed",
+    "tr": "Frö",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Memories are rebuilt each time and can change.",
+    "tr": "Minnen återuppbyggs varje gång och kan förändras.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "1 litre = 1000 millilitres.",
+    "tr": "1 liter = 1000 milliliter.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Rain",
+    "tr": "Regn",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Keep secrets secret.",
+    "tr": "Håll hemligheter hemliga.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A seed needs water, air and warmth to grow.",
+    "tr": "Ett frö behöver vatten, luft och värme för att växa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain where and when the Industrial Revolution began.",
+    "tr": "Förklara var och när den industriella revolutionen började.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What happens in a story.",
+    "tr": "Vad som händer i en berättelse.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Prevent cross-contamination.",
+    "tr": "Förhindra korskontaminering.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Store food safely.",
+    "tr": "Förvara maten säkert.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "the Amazon",
+    "tr": "Amazonas",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Consumers have rights when they buy goods and services, such as getting goods that work as described.",
+    "tr": "Konsumenterna har rättigheter när de köper varor och tjänster, till exempel att få varor som fungerar enligt beskrivningen.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Use soap and scrub for at least 20 seconds.",
+    "tr": "Använd tvål och skrubba i minst 20 sekunder.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Say: one, two, three, four.",
+    "tr": "Säg: ett, två, tre, fyra.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Solar panels came much later.",
+    "tr": "Solpaneler kom mycket senare.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "income",
+    "tr": "inkomst",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "optician",
+    "tr": "optiker",
+    "check": "LaBSE 0.922 >= calibrated threshold 0.702",
+    "pattern": null
+   },
+   {
+    "en": "A skill that most children reach by a certain age is called a developmental what?",
+    "tr": "Vad kallas en färdighet som de flesta barn når vid en viss ålder?",
+    "check": "LaBSE sentence 0.832 >= calibrated threshold 0.830",
+    "pattern": null
+   },
+   {
+    "en": "blue + red = purple",
+    "tr": "blått + rött = lila",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Find the highest common factor of two numbers.",
+    "tr": "Bestäm den största gemensamma delaren till två tal.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "beat",
+    "tr": "puls",
+    "check": "WordNet: a back-translation shares a meaning with the English word",
+    "pattern": null
+   },
+   {
+    "en": "Classroom management is how a teacher organises time, space and behaviour so that every learner can learn.",
+    "tr": "Klassrumsledning är hur en lärare organiserar tid, rum och beteende så att varje elev kan lära sig.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "To germinate, seeds need water, air and warmth.",
+    "tr": "För att gro behöver frön vatten, luft och värme.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In 7 − 2, start with 7 and take 2 away.",
+    "tr": "I 7 − 2 börjar du med 7 och tar bort 2.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Teach someone one thing today, then ask them to explain it back tomorrow.",
+    "tr": "Lär någon en sak i dag och be hen förklara den för dig i morgon.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "declaration",
+    "tr": "förklaring",
+    "check": "LaBSE 0.769 >= calibrated threshold 0.702",
+    "pattern": null
+   },
+   {
+    "en": "50% means half: 50% of 30 = 15.",
+    "tr": "50 % betyder hälften: 50 % av 30 = 15.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Cross a road safely.",
+    "tr": "Gå säkert över en väg.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fish can be raised in ponds for food.",
+    "tr": "Fisk kan födas upp i dammar som mat.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "An algorithm is a list of steps, like a recipe.",
+    "tr": "En algoritm är en lista med steg, som ett recept.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Tell the time to five minutes.",
+    "tr": "Läs av klockan på fem minuter när.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A plant used for flavour or medicine.",
+    "tr": "En växt som används för smak eller som medicin.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Plants use light to make food and release oxygen.",
+    "tr": "Växter använder ljus för att tillverka föda och släpper ut syre.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Notice it turns sweeter as an enzyme in saliva breaks starch into sugar.",
+    "tr": "Lägg märke till att det blir sötare när ett enzym i saliven bryter ner stärkelse till socker.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "nucleus: protons (red) + neutrons (grey) · electrons (blue)",
+    "tr": "kärna: protoner (röda) + neutroner (grå) · elektroner (blå)",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Measure twice, pin the pieces, then sew with small, even stitches.",
+    "tr": "Mät två gånger, nåla fast bitarna och sy sedan med små, jämna stygn.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "pond",
+    "tr": "damm",
+    "check": "in-context round trip: Fish can be raised in ponds for food.",
+    "pattern": null
+   },
+   {
+    "en": "Genetics is the study of genes.",
+    "tr": "Genetik är läran om gener.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Do not trust unexpected messages asking for personal details.",
+    "tr": "Lita inte på oväntade meddelanden som ber om personuppgifter.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Books are arranged in order.",
+    "tr": "Böckerna står i ordning.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Give probabilities from 0 to 1.",
+    "tr": "Ange sannolikheter från 0 till 1.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A group of 8 bits.",
+    "tr": "En grupp med 8 bitar.",
+    "check": "LaBSE sentence 0.923 >= calibrated threshold 0.830",
+    "pattern": null
+   },
+   {
+    "en": "Lines of longitude run from the North Pole to the South Pole.",
+    "tr": "Längdgrader går från nordpolen till sydpolen.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The transfer of harmful bacteria from one food or surface to another is cross-contamination.",
+    "tr": "Överföring av skadliga bakterier från ett livsmedel eller en yta till en annan är korskontaminering.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "poetry",
+    "tr": "poesi",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "timber",
+    "tr": "virke",
+    "check": "deterministic checks pass; round trip logged (chrF 0.102, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Use the laws of logarithms.",
+    "tr": "Använd logaritmlagarna.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.578, bi 0.0142); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The place where two bones meet is called a what?",
+    "tr": "Vad kallas platsen där två skelettben möts?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.537, bi 0.0833); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find a least-squares line.",
+    "tr": "Bestäm en regressionslinje med minsta kvadratmetoden.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.389, bi 0.0609); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "To multiply fractions, multiply the numerators and multiply the denominators.",
+    "tr": "För att multiplicera bråk multiplicerar du täljarna och multiplicerar nämnarna.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.594, bi 0.0005); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "deciduous",
+    "tr": "lövfällande",
+    "check": "deterministic checks pass; round trip logged (chrF 0.058, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Cross",
+    "tr": "Gå över",
+    "check": "deterministic checks pass; round trip logged (chrF 0.059, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "monitor",
+    "tr": "bildskärm",
+    "check": "deterministic checks pass; round trip logged (chrF 0.046, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A function gives one output for each input.",
+    "tr": "En funktion ger ett utvärde för varje invärde.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.585, bi 0.0116); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Prime Meridian:",
+    "tr": "Nollmeridianen:",
+    "check": "deterministic checks pass; round trip logged (chrF 0.152, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Clap a steady beat.",
+    "tr": "Klappa en jämn puls.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.167, bi 0.0003); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The hour hand is the shorter hand on a clock.",
+    "tr": "Timvisaren är den kortare visaren på en klocka.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.483, bi 0.016); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "So it is a herbivore (a primary consumer).",
+    "tr": "Det är alltså en växtätare (en konsument av första ordningen).",
+    "check": "deterministic checks pass; round trip logged (chrF 0.39, bi 0.0145); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the radius of convergence with the ratio test.",
+    "tr": "Bestäm konvergensradien med kvotkriteriet.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.404, bi 0.1099); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Which is an output device?",
+    "tr": "Vilken är en utdataenhet?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.207, bi 0.0015); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "crossing",
+    "tr": "övergångsställe",
+    "check": "deterministic checks pass; round trip logged (chrF 0.109, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "non-fiction",
+    "tr": "facklitteratur",
+    "check": "deterministic checks pass; round trip logged (chrF 0.129, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The height of a bar shows the amount.",
+    "tr": "Stapelns höjd visar mängden.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.592, bi 0.0153); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "key",
+    "tr": "teckenförklaring",
+    "check": "deterministic checks pass; round trip logged (chrF 0.052, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Name common site hazards.",
+    "tr": "Nämn vanliga risker på en byggarbetsplats.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.487, bi 0.0014); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Wire",
+    "tr": "Sladd",
+    "check": "deterministic checks pass; round trip logged (chrF 0.066, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "fold",
+    "tr": "vika",
+    "check": "deterministic checks pass; round trip logged (chrF 0.187, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Tick it on a chart.",
+    "tr": "Bocka av det i ett schema.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.25, bi 0.0295); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "pliers",
+    "tr": "tång",
+    "check": "deterministic checks pass; round trip logged (chrF 0.051, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "crease",
+    "tr": "veck",
+    "check": "deterministic checks pass; round trip logged (chrF 0.089, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Kind",
+    "tr": "Snäll",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A whole note is 4 beats.",
+    "tr": "En helnot är 4 slag.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.411, bi 0.5483); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The quadratic formula gives the solutions of a quadratic equation.",
+    "tr": "Lösningsformeln ger lösningarna till en andragradsekvation.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.599, bi 0.0111); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "opp",
+    "tr": "mot",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Intake, compression, power, exhaust.",
+    "tr": "Insug, kompression, arbetstakt, utblås.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.444, bi 0.0267); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

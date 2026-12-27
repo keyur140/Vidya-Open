@@ -164,6 +164,14 @@ Conducted independently; not an official Brunel University London project.
 | Spanish | 662 | interface | 1,576 | 1,528 | 48 | 0 | PASS |
 | Spanish | 663 | mini (lesson + interface) | 148 | 146 | 2 | 0 | PASS |
 | Spanish | 771 | word senses by course | 45 | 38 | 7 | 0 | PASS |
+| Swedish (built for the next release, not in the app yet; D77) | 801 | lesson | 359 | 334 | 23 | 2 | **FAIL** |
+| Swedish (built for the next release, not in the app yet; D77) | 802 | interface | 1,596 | 1,552 | 44 | 0 | PASS |
+| Swedish (built for the next release, not in the app yet; D77) | 803 | lesson | 361 | 346 | 15 | 0 | PASS |
+| Swedish (built for the next release, not in the app yet; D77) | 804 | interface | 57 | 52 | 5 | 0 | PASS |
+| Swedish (built for the next release, not in the app yet; D77) | 805 | mini (lesson + interface) | 83 | 80 | 3 | 0 | PASS |
+| Swedish (built for the next release, not in the app yet; D77) | 806 | mini (lesson + interface) | 12 | 12 | 0 | 0 | PASS |
+| Swedish (built for the next release, not in the app yet; D77) | 807 | mini (lesson + interface) | 48 | 46 | 2 | 0 | PASS |
+| Swedish (built for the next release, not in the app yet; D77) | 808 | mini (lesson + interface) | 17 | 16 | 1 | 0 | PASS |
 | Swahili | 721 | lesson | 786 | 749 | 34 | 3 | **FAIL** |
 | Swahili | 722 | lesson | 773 | 759 | 14 | 0 | PASS |
 | Swahili | 723 | interface | 1,576 | 1,539 | 37 | 0 | PASS |
@@ -175,7 +183,7 @@ Conducted independently; not an official Brunel University London project.
 | Urdu | 544 | mini (lesson + interface) | 64 | 63 | 1 | 0 | PASS |
 | Urdu | 773 | word senses by course | 41 | 37 | 4 | 0 | PASS |
 
-In all: 136 audits, 76 passed, **60 failed**; 81,372 items graded.
+In all: 144 audits, 83 passed, **61 failed**; 83,905 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release.
 
 ## Blind audits of the added English lessons (after registration)
 

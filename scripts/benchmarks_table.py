@@ -11,6 +11,7 @@ J = lambda p: json.load(open(p, encoding='utf-8'))
 LANG = {'guj': 'Gujarati', 'amh': 'Amharic', 'arb': 'Arabic', 'ben': 'Bengali', 'cmn': 'Chinese (Mandarin)', 'fra': 'French',
         'hau': 'Hausa', 'hin': 'Hindi', 'ind': 'Indonesian', 'pbt': 'Pashto', 'por': 'Portuguese (Brazil)', 'prs': 'Dari',
         'rus': 'Russian', 'spa': 'Spanish', 'swh': 'Swahili', 'urd': 'Urdu'}
+NEW_LANG = {'swe': 'Swedish (built for the next release, not in the app yet; D77)'}   # new languages are listed in the audit table only
 
 
 def audits():
@@ -122,9 +123,18 @@ def main():
     w('| Language | Seed | What was checked | Items | OK | Minor | Serious | Result |')
     w('|---|---|---|---|---|---|---|---|')
     for a in A:
-        w(f"| {LANG.get(a['language'], a['language'])} | {a['seed']} | {a['part']} | {a['n']:,} | {a['ok']:,} | {a['minor']:,} | {a['serious']} | {'PASS' if a['pass'] else '**FAIL**'} |")
+        w(f"| {LANG.get(a['language']) or NEW_LANG.get(a['language'], a['language'])} | {a['seed']} | {a['part']} | {a['n']:,} | {a['ok']:,} | {a['minor']:,} | {a['serious']} | {'PASS' if a['pass'] else '**FAIL**'} |")
     tot = len(A); fl = sum(not a['pass'] for a in A); fl_translation = fl    # fl is used again for other tables below
-    w(f'\nIn all: {tot} audits, {tot - fl} passed, **{fl} failed**; {sum(a["n"] for a in A):,} items graded.\n')
+    split = ''
+    if any(a['language'] in NEW_LANG for a in A):                    # D77: new languages are counted apart until they are in the app
+        app = [a for a in A if a['language'] in LANG]
+        split = f' Of these, {len(app)} audits ({sum(not a["pass"] for a in app)} failed) are of the 16 app languages'
+        for k, v in NEW_LANG.items():
+            new = [a for a in A if a['language'] == k]
+            if new:
+                split += f'; {len(new)} ({sum(not a["pass"] for a in new)} failed) are of {v.split(" (")[0]}, which enters the app with the next release'
+        split += '.'
+    w(f'\nIn all: {tot} audits, {tot - fl} passed, **{fl} failed**; {sum(a["n"] for a in A):,} items graded.{split}\n')
     # blind audits of the English lessons added after the registration (reported apart from the registered studies)
     AD = added_audits()
     if AD:

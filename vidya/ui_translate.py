@@ -82,11 +82,18 @@ def _similarity(items: list[tuple[str, list[str]]]) -> list[float]:
 NAME_KEYS = {"ETHICAL_CHARTER.md": "ETHICAL_CHARTER.md", "Escape": "Escape", "Esc": "Esc", "Tab": "Tab", "Enter": "Enter"}
 
 
-def symbols_kept(en: str, tr: str) -> bool:
+SAME_MARK_QUOTES = {"swe"}   # D77 (27 Dec 2026): Swedish writes ”…” and ’…’, the same mark on both sides (as its lessons do)
+
+
+def symbols_kept(en: str, tr: str, iso: str | None = None) -> bool:
     """D61: emoji/pictographs and curly quotation marks must appear as often in the translation as in the English."""
     import unicodedata
     keep = [c for c in en if unicodedata.category(c) in ("So", "Pi", "Pf") or c in "“”‘’"]
     tr = tr.replace("«", "“").replace("»", "”").replace("„", "“")   # 3 Dec 2026: the language's own quotation marks count as quotation marks
+    if iso in SAME_MARK_QUOTES:                                        # D77: each English opening and closing mark needs one ” (or ’)
+        if tr.count("”") < en.count("“") + en.count("”") or tr.count("’") < en.count("‘") + en.count("’"):
+            return False
+        keep = [c for c in keep if c not in "“”‘’"]
     return all(tr.count(c) >= en.count(c) for c in set(keep))
 
 
@@ -141,7 +148,7 @@ def build_language(iso: str, strings: dict) -> dict:
         from .translate import KEEP_NAMES
         if any(nm in core and nm not in t for nm in KEEP_NAMES):
             continue                                           # D61: a product/licence/standard name was transliterated: not used
-        if not symbols_kept(core, t):
+        if not symbols_kept(core, t, iso):
             continue                                           # D61: an emoji or quotation mark was dropped (e.g. "Tap 🔊"): not used
         from_data = bool(set(where) & {"isced", "curriculum_map"})
         if len(core.split()) <= 2 and not from_data and plain(eng.cache["bt"].get(v.get("text") or eng.cache["fwd"][p], "")) != plain(p):
@@ -170,7 +177,7 @@ def build_language(iso: str, strings: dict) -> dict:
                 mean_ok = best_chrf >= 0.50 or any(core in plain(b) for b in nbest) or sim >= SIM_SHORT
             else:
                 mean_ok = v["ok"] or ((v["bi"] or 0) >= 0.70) or best_chrf >= 0.60 or sim >= SIM_LONG
-            ph_ok = ph_ok and symbols_kept(k, d)
+            ph_ok = ph_ok and symbols_kept(k, d, iso)
             if ph_ok and v["t1"] and v["t2"] and v["pure"] and mean_ok:
                 out[k], src[k] = d, "ai-draft"
             elif ph_ok and v["t1"] and v["t2"] and v["pure"]:
@@ -197,7 +204,7 @@ def build_language(iso: str, strings: dict) -> dict:
     held, failed = [], []
     if rw:
         for (k, t), v in zip(rw, pt._check_draft([(protect(k), protect(t)) for k, t in rw])):
-            ok_det = sorted(PH.findall(t)) == sorted(PH.findall(k)) and symbols_kept(k, t) and v["t1"] and v["t2"] and v["pure"]
+            ok_det = sorted(PH.findall(t)) == sorted(PH.findall(k)) and symbols_kept(k, t, iso) and v["t1"] and v["t2"] and v["pure"]
             if ok_det and v["ok"]:
                 out[k], src[k] = t, "reviewed-rewrite"
             elif ok_det and ui_gate_ok(iso, k, t):

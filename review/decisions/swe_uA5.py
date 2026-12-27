@@ -1,0 +1,17 @@
+D = {
+0: "centralprocessor",
+1: "apotekare",
+2: "kodspråk",
+3: "emotioner",
+5: "hieroglyfer",
+6: "legend",
+7: "neutron",
+8: "hundra",
+9: "betala ränta",
+10: "sjukgymnastik",
+11: "reporter",
+12: "tio",
+13: "textil",
+14: "tjugo",
+15: "två gånger",
+}
