@@ -509,3 +509,28 @@ blind checks failed (two wrong words) and was fixed. No native speaker has read 
 Danish is the third new language. Every lesson, quiz question and screen is in Danish and passed every check. Three of six blind
 checks failed (four wrong words in all) and were fixed and checked again. No native speaker has read it yet, and learners get it with
 the next release.
+
+## 27 Dec 2026: Standard Malay, the fourth of the new app languages (D80)
+- **Standard Malay, built like Swedish, Afrikaans, Danish and the 16 languages** (branch `more-languages`; it enters the app with
+  the next release): 161 of 161 lessons, 6,379 of 6,379 texts, 3,380 of 3,380 quiz items and 1,603 of 1,603 interface strings, all
+  past every check and the release gate. New files: `packs/*-zsm.json`, `app/data/ui/zsm.json`, `vidya/mt_review/zsm.json` and
+  `zsm-ui.json`, `vidya/mt_terms/zsm.json`, `vidya/mt_drafts/zsm.json`, `vidya/engine/patterns/zsm.json`, `review/native/zsm.json`
+  (26 words for a native speaker), the review decisions and audit files.
+- **Checks of every word card and quiz item ran before the first blind audit:** 74 changes to 72 texts (word senses and 13 course
+  words, fill-the-gap facts, definitions that gave their card word away).
+- **Blind audits 820 to 822:** 3 run, 3,720 items graded. 820 (interface) failed on one Indonesian spelling ("kuis" for quiz), fixed;
+  821 (lessons) and 822 (all interface strings again) passed. `BENCHMARKS.md` lists them apart from the 136 audits of the 16 app
+  languages.
+- **A gap in the release record, fixed:** the record of a passed lesson audit kept one text per English word, so two course variants
+  graded ok in audit 821 ("plan" = "pelan" in engineering, "Wash" = "Mandi" in a picture) were not released at first.
+  `review/zsm_record_variants.py` records them from the audit's own grades, and the record script now runs it after every passed
+  audit. The same check of every course of every language found one Amharic picture label ("Check") that waits for an audit (ISSUES
+  rows 70 to 72).
+- `runs/ui_translate/summary.json` now holds Hausa (as on main), Swedish, Afrikaans, Danish and Standard Malay.
+- No engine file changed.
+
+### In plain words
+Standard Malay is the fourth new language. Every lesson, quiz question and screen is in Malay and passed every check. One of three
+blind checks failed on one word in the Indonesian spelling, which was fixed and checked again. A gap in how one audit was recorded
+held back two checked words at first; it is fixed for every later language. No native speaker has read the Malay yet, and learners
+get it with the next release.

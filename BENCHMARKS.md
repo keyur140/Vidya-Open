@@ -193,8 +193,11 @@ Conducted independently; not an official Brunel University London project.
 | Urdu | 543 | lesson | 593 | 577 | 16 | 0 | PASS |
 | Urdu | 544 | mini (lesson + interface) | 64 | 63 | 1 | 0 | PASS |
 | Urdu | 773 | word senses by course | 41 | 37 | 4 | 0 | PASS |
+| Standard Malay (built for the next release, not in the app yet; D80) | 820 | interface | 1,599 | 1,562 | 36 | 1 | **FAIL** |
+| Standard Malay (built for the next release, not in the app yet; D80) | 821 | lesson | 522 | 475 | 47 | 0 | PASS |
+| Standard Malay (built for the next release, not in the app yet; D80) | 822 | interface | 1,599 | 1,558 | 41 | 0 | PASS |
 
-In all: 155 audits, 90 passed, **65 failed**; 90,481 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release; 6 (3 failed) are of Danish, which enters the app with the next release.
+In all: 158 audits, 92 passed, **66 failed**; 94,201 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release; 6 (3 failed) are of Danish, which enters the app with the next release; 3 (1 failed) are of Standard Malay, which enters the app with the next release.
 
 ## Blind audits of the added English lessons (after registration)
 

@@ -1,0 +1,927 @@
+{
+ "language": "zsm",
+ "seed": 821,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3727,
+  "reviewed-confirmed": 840,
+  "code-built": 360,
+  "reviewed-rewrite-gated": 397,
+  "frame": 970
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Start at 6 and count on 4.",
+    "tr": "Mula dari 6 dan kira ke hadapan 4.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Which number times 6 is 48?",
+    "tr": "Nombor apakah yang didarab dengan 6 memberikan 48?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 1 and count back 1.",
+    "tr": "Mula dari 1 dan kira ke belakang 1.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the limit as x → 7301 of (x² − 7302x − 7303) / (x − 7304).",
+    "tr": "Cari had apabila x → 7301 bagi (x² − 7302x − 7303) / (x − 7304).",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Find the real part of (7301 + 7302i)(-7303 + 7304i).",
+    "tr": "Cari bahagian nyata bagi (7301 + 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Find the gradient of the line through (-7301, 7302) and (7303, -7304).",
+    "tr": "Cari kecerunan garis yang melalui (-7301, 7302) dan (7303, -7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+    "tr": "Cari sebutan ke‑7301 bagi jujukan -7302, -7303, -7304, -7305, …",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "Find n.",
+    "tr": "Cari n.",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "How many millilitres are in 7301 litres?",
+    "tr": "Berapakah bilangan mililiter dalam 7301 liter?",
+    "check": null,
+    "pattern": "ml_in_l"
+   },
+   {
+    "en": "Which number times 5 is 25?",
+    "tr": "Nombor apakah yang didarab dengan 5 memberikan 25?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 9 is 108?",
+    "tr": "Nombor apakah yang didarab dengan 9 memberikan 108?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 6 and count back 3.",
+    "tr": "Mula dari 6 dan kira ke belakang 3.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[-7301, 7302], [7303, 7304]].",
+    "tr": "Cari nilai eigen terbesar bagi [[-7301, 7302], [7303, 7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, -7302], [7303, -7304]].",
+    "tr": "Cari nilai eigen terbesar bagi [[7301, -7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the real part of (-7301 − 7302i)(7303 − 7304i).",
+    "tr": "Cari bahagian nyata bagi (-7301 − 7302i)(7303 − 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = 7306.",
+    "tr": "Selesaikan: 7301x + 7302y = -7303 dan 7304x − 7305y = 7306.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+    "tr": "Cari jejari penumpuan bagi siri Σ n²·xⁿ / 7301ⁿ (n dari 7302 hingga ∞).",
+    "check": null,
+    "pattern": "radconv"
+   },
+   {
+    "en": "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+    "tr": "Cari min bagi 7301, 7302, 7303, 7304, 7305.",
+    "check": null,
+    "pattern": "mean"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+    "tr": "Cari hasil darab titik bagi (7301, -7302, 7303) dan (-7304, -7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+    "tr": "Cari jejari penumpuan bagi siri Σ xⁿ / 7301ⁿ (n dari 7302 hingga ∞).",
+    "check": null,
+    "pattern": "radconv"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+    "tr": "Cari nilai eigen terbesar bagi [[7301, 7302], [-7303, -7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the HCF of 7301 and 7302.",
+    "tr": "Cari FSTB bagi 7301 dan 7302.",
+    "check": null,
+    "pattern": "hcf"
+   },
+   {
+    "en": "0 degrees",
+    "tr": "0 darjah",
+    "check": null,
+    "pattern": "n_degrees"
+   },
+   {
+    "en": "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+    "tr": "Cari hasil tambah 7301 sebutan pertama siri geometri dengan sebutan pertama 7302 dan nisbah sepunya -7303/7304.",
+    "check": null,
+    "pattern": "geo_sum"
+   },
+   {
+    "en": "So 1 + ½ + ¼ + … = 2.",
+    "tr": "Jadi 1 + ½ + ¼ + … = 2.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Which number times 9 is 90?",
+    "tr": "Nombor apakah yang didarab dengan 9 memberikan 90?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "1,000 years",
+    "tr": "1000 tahun",
+    "check": null,
+    "pattern": "n_years"
+   },
+   {
+    "en": "Start at 3 and count on 1.",
+    "tr": "Mula dari 3 dan kira ke hadapan 1.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "(If 7302 is prime, type 7303.)",
+    "tr": "(Jika 7302 ialah nombor perdana, taip 7303.)",
+    "check": null,
+    "pattern": "if_prime"
+   },
+   {
+    "en": "Start at 3 and count back 2.",
+    "tr": "Mula dari 3 dan kira ke belakang 2.",
+    "check": null,
+    "pattern": "count_back"
+   }
+  ],
+  "frame": [
+   {
+    "en": "That is the meaning of “recall”.",
+    "tr": "Itulah maksud “mengingat semula”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “contract” mean?",
+    "tr": "Apakah maksud “kontrak”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To bend paper over itself.”",
+    "tr": "Perkataan manakah yang bermaksud: “Membengkokkan kertas sehingga bertindih dengan dirinya sendiri.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A hand tool with a heavy head, used for driving nails, is a _____.",
+    "tr": "Isikan tempat kosong: Alat tangan yang berkepala berat dan digunakan untuk mengetuk paku ialah _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “century” mean?",
+    "tr": "Apakah maksud “abad”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The list of everything in a library.”",
+    "tr": "Perkataan manakah yang bermaksud: “Senarai semua bahan di perpustakaan.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “decomposer” mean?",
+    "tr": "Apakah maksud “pengurai”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The study of the basic questions about knowledge, truth and how to live is _____.",
+    "tr": "Isikan tempat kosong: Kajian tentang persoalan asas mengenai pengetahuan, kebenaran dan cara hidup ialah _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “virus” mean?",
+    "tr": "Apakah maksud “virus”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “catalogue” mean?",
+    "tr": "Apakah maksud “katalog”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “feedback”.",
+    "tr": "Itulah maksud “maklum balas”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Spreads out to fill all the space.”",
+    "tr": "Perkataan manakah yang bermaksud: “Merebak untuk memenuhi semua ruang.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “loop” mean?",
+    "tr": "Apakah maksud “gelung”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “borrow” mean?",
+    "tr": "Apakah maksud “meminjam”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “interest” mean?",
+    "tr": "Apakah maksud “faedah”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “literacy” mean?",
+    "tr": "Apakah maksud “literasi”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A material burned to give energy.”",
+    "tr": "Perkataan manakah yang bermaksud: “Sesuatu yang dibakar untuk menghasilkan tenaga.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “canopy” mean?",
+    "tr": "Apakah maksud “kanopi”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Force is measured in _____.",
+    "tr": "Isikan tempat kosong: Daya diukur dalam _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Finding and fixing errors in a program is called _____.",
+    "tr": "Isikan tempat kosong: Mencari dan membetulkan kesilapan dalam program dipanggil _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “seed” mean?",
+    "tr": "Apakah maksud “biji benih”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “patient”.",
+    "tr": "Itulah maksud “pesakit”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “soap”.",
+    "tr": "Itulah maksud “sabun”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “timeline” mean?",
+    "tr": "Apakah maksud “garis masa”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The human heart has _____ chambers.",
+    "tr": "Isikan tempat kosong: Jantung manusia mempunyai _____ ruang.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “chlorophyll”.",
+    "tr": "Itulah maksud “klorofil”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “People living together in an organised way.”",
+    "tr": "Perkataan manakah yang bermaksud: “Orang yang hidup bersama secara teratur.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The name and image of a product or company.”",
+    "tr": "Perkataan manakah yang bermaksud: “Nama dan imej sesuatu produk atau syarikat.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Things we would like but can live without are _____.",
+    "tr": "Isikan tempat kosong: Perkara yang kita mahukan tetapi tanpanya kita masih boleh hidup ialah _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “What happens in a story.”",
+    "tr": "Perkataan manakah yang bermaksud: “Apa yang berlaku dalam cerita.”?",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "education",
+    "tr": "pendidikan",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "generator",
+    "tr": "penjana",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Prevent cross-contamination.",
+    "tr": "Mencegah pencemaran silang.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Food chains",
+    "tr": "Rantai makanan",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "One litre is equal to 1000 millilitres.",
+    "tr": "Satu liter sama dengan 1000 mililiter.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "need",
+    "tr": "keperluan",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Good care keeps patients safe, clean, comfortable and respected.",
+    "tr": "Penjagaan yang baik memastikan pesakit selamat, bersih, selesa dan dihormati.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A device that opens or closes a circuit.",
+    "tr": "Peranti yang membuka atau menutup litar.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people pull stitches too tight.",
+    "tr": "Sesetengah orang menarik jahitan terlalu ketat.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Families and communities",
+    "tr": "Keluarga dan komuniti",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Latitude is measured from the equator.",
+    "tr": "Latitud diukur dari khatulistiwa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Governments make laws.",
+    "tr": "Kerajaan membuat undang-undang.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "focus",
+    "tr": "fokus",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people write thirteen as 31.",
+    "tr": "Sesetengah orang menulis tiga belas sebagai 31.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "red",
+    "tr": "merah",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "source",
+    "tr": "sumber",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "People in every religion hold a range of views and practices.",
+    "tr": "Orang dalam setiap agama mempunyai pelbagai pandangan dan amalan.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Computers follow algorithms written as programs.",
+    "tr": "Komputer mengikut algoritma yang ditulis sebagai program.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "ventilation",
+    "tr": "pengudaraan",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A contract is not a tax.",
+    "tr": "Kontrak bukan cukai.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "lens",
+    "tr": "lensa",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "needs",
+    "tr": "keperluan",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Read and draw a timeline.",
+    "tr": "Baca dan lukis garis masa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Read a medicine label.",
+    "tr": "Baca label ubat.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "magma (underground)",
+    "tr": "magma (di bawah tanah)",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Places are worth 4, 2, 1.",
+    "tr": "Tempat bernilai 4, 2, 1.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "customer",
+    "tr": "pelanggan",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Simultaneous equations",
+    "tr": "Persamaan serentak",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A school or class for children too young for primary school is called a what?",
+    "tr": "Sekolah atau kelas untuk kanak-kanak yang terlalu muda untuk sekolah rendah dipanggil apa?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Read terms carefully before signing.",
+    "tr": "Baca syarat dengan teliti sebelum menandatangani.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "Water freezes at _____ degrees Celsius.",
+    "tr": "Air membeku pada suhu _____ darjah Celsius.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Notice how your friend feels.",
+    "tr": "Perhatikan perasaan kawan anda.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Divide by 4: x = 6.",
+    "tr": "Bahagi dengan 4: x = 6.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "An equation says two things are equal.",
+    "tr": "Persamaan menyatakan bahawa dua perkara adalah sama.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "equator: 0° latitude",
+    "tr": "khatulistiwa: latitud 0°",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The transfer of harmful bacteria from one food or surface to another is _____.",
+    "tr": "Perpindahan bakteria berbahaya daripada satu makanan atau permukaan kepada yang lain ialah _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How do we know whether a traditional remedy really works?",
+    "tr": "Bagaimanakah kita tahu sama ada ubat tradisional benar-benar berkesan?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Programmers test their code with different inputs to find bugs early.",
+    "tr": "Pengaturcara menguji kod mereka dengan input yang berbeza untuk mengesan pepijat lebih awal.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A good goal is specific and has a deadline.",
+    "tr": "Matlamat yang baik adalah khusus dan mempunyai tarikh akhir.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How many dots? ●●●●",
+    "tr": "Berapakah bilangan titik? ●●●●",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Telling people about a product.",
+    "tr": "Memberitahu orang tentang sesuatu produk.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain why the United Nations was founded.",
+    "tr": "Terangkan mengapa Pertubuhan Bangsa-Bangsa Bersatu ditubuhkan.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Order the planets from the Sun.",
+    "tr": "Susun planet mengikut urutan dari Matahari.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Molten rock that reaches the Earth's surface is called _____.",
+    "tr": "Batuan cair yang sampai ke permukaan Bumi dipanggil _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fold one corner across to the opposite edge.",
+    "tr": "Lipat satu sudut merentasi ke tepi yang bertentangan.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Energy efficiency is useful output divided by total input; an LED turns far more of its electrical energy into light than a filament bulb.",
+    "tr": "Kecekapan tenaga ialah output berguna dibahagi dengan jumlah input; LED menukarkan jauh lebih banyak tenaga elektriknya kepada cahaya berbanding mentol berfilamen.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Nearby objects look larger, not faraway ones.",
+    "tr": "Objek yang dekat kelihatan lebih besar, bukan objek yang jauh.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Computers linked to share information.",
+    "tr": "Komputer yang disambungkan untuk berkongsi maklumat.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In algebra, a variable is a letter that represents a number.",
+    "tr": "Dalam algebra, pemboleh ubah ialah huruf yang mewakili nombor.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain retrieval practice.",
+    "tr": "Terangkan latihan mengingat semula.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Theology is the study of religion.",
+    "tr": "Teologi ialah kajian tentang agama.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Use separate boards, or wash well between uses.",
+    "tr": "Gunakan papan yang berasingan, atau basuh dengan bersih antara setiap penggunaan.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "development",
+    "tr": "perkembangan",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Electricity is a form of energy that powers lights and machines.",
+    "tr": "Elektrik ialah satu bentuk tenaga yang menghidupkan lampu dan mesin.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people start again from one in the middle of a count.",
+    "tr": "Sesetengah orang mula semula dari satu di tengah-tengah kiraan.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "To put things in their place.",
+    "tr": "Meletakkan barang di tempatnya.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Draw the front of your home or school.",
+    "tr": "Lukis bahagian depan rumah atau sekolah anda.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Newest first.",
+    "tr": "Yang terbaharu dahulu.",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Clean their hands",
+    "tr": "Bersihkan tangan",
+    "check": "LaBSE 0.913 >= calibrated threshold 0.762",
+    "pattern": null
+   },
+   {
+    "en": "The internet is a global network; routers pass data along.",
+    "tr": "Internet ialah rangkaian global; penghala memajukan data.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "LCM: smallest number both divide into.",
+    "tr": "GSTK: nombor terkecil yang boleh dibahagi oleh kedua-duanya.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.579, bi 0.0089); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In how many rows is it true?",
+    "tr": "Dalam berapa baris pernyataan itu benar?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.418, bi 0.3955); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A spreadsheet",
+    "tr": "Hamparan elektronik",
+    "check": "deterministic checks pass; round trip logged (chrF 0.086, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "In 4/4 time, a quarter note lasts _____ beat.",
+    "tr": "Dalam tanda masa 4/4, krocet bernilai _____ detik.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.307, bi 0.1381); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a rectangle made of squares",
+    "tr": "segi empat tepat yang terdiri daripada petak-petak segi empat sama",
+    "check": "deterministic checks pass; round trip logged (chrF 0.479, bi 0.0076); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Earning interest on previously earned interest is called compound interest.",
+    "tr": "Memperoleh faedah atas faedah yang diperoleh sebelumnya dipanggil faedah kompaun.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.45, bi 0.3706); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "insulation",
+    "tr": "penebatan",
+    "check": "deterministic checks pass; round trip logged (chrF 0.067, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "an internship",
+    "tr": "latihan industri",
+    "check": "deterministic checks pass; round trip logged (chrF 0.13, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Integrate powers of x.",
+    "tr": "Kamirkan kuasa x.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.399, bi 0.376); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Any non-zero number raised to the power zero is equal to one.",
+    "tr": "Sebarang nombor bukan sifar yang dikuasakan sifar sama dengan satu.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.586, bi 0.0283); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Least-squares regression",
+    "tr": "Regresi kuasa dua terkecil",
+    "check": "deterministic checks pass; round trip logged (chrF 0.464, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Push a bicycle pump with the end blocked.",
+    "tr": "Tolak pam basikal dengan hujungnya tertutup.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.543, bi 0.0279); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Taking away within 10",
+    "tr": "Menolak dalam lingkungan 10",
+    "check": "deterministic checks pass; round trip logged (chrF 0.122, bi 0.0214); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Attend",
+    "tr": "Beri perhatian",
+    "check": "deterministic checks pass; round trip logged (chrF 0.356, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Practising recalling information from memory is called retrieval practice.",
+    "tr": "Berlatih mendapatkan kembali maklumat yang tersimpan dalam minda dipanggil latihan mengingat semula.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.453, bi 0.0047); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Musical notes",
+    "tr": "Not muzik",
+    "check": "deterministic checks pass; round trip logged (chrF 0.334, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "shin",
+    "tr": "tulang kering",
+    "check": "deterministic checks pass; round trip logged (chrF 0.1, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Multiply and divide fractions.",
+    "tr": "Darab dan bahagi pecahan.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.158, bi 0.0022); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Splash!",
+    "tr": "Percik!",
+    "check": "deterministic checks pass; round trip logged (chrF 0.048, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A property describes how a material behaves.",
+    "tr": "Sifat menghuraikan kelakuan sesuatu bahan.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.531, bi 0.0192); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Compound interest grows savings faster.",
+    "tr": "Faedah kompaun menjadikan simpanan bertambah lebih cepat.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.277, bi 0.0018); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The method of least squares chooses the line that minimises the sum of the squared residuals.",
+    "tr": "Kaedah kuasa dua terkecil memilih garis yang meminimumkan hasil tambah kuasa dua reja.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.47, bi 0.0006); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Carrying moves a ten from the ones column to the tens column.",
+    "tr": "Pengumpulan semula memindahkan satu puluh dari lajur sa ke lajur puluh.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.506, bi 0.4124); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A skill most children reach by a certain age is a milestone.",
+    "tr": "Kemahiran yang dicapai oleh kebanyakan kanak-kanak pada usia tertentu ialah pencapaian perkembangan.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.537, bi 0.5884); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "exhaust",
+    "tr": "ekzos",
+    "check": "deterministic checks pass; round trip logged (chrF 0.163, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Who or what the sentence is about.",
+    "tr": "Siapa atau apa yang diperkatakan dalam ayat itu.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.474, bi 0.0325); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "contaminant",
+    "tr": "bahan cemar",
+    "check": "deterministic checks pass; round trip logged (chrF 0.107, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "chunk",
+    "tr": "kelompok",
+    "check": "deterministic checks pass; round trip logged (chrF 0.04, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Reflect",
+    "tr": "Buat refleksi",
+    "check": "deterministic checks pass; round trip logged (chrF 0.039, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "SOH CAH TOA.",
+    "tr": "Sinus: bertentangan/hipotenus, kosinus: bersebelahan/hipotenus, tangen: bertentangan/bersebelahan.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.081, bi 0.0116); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

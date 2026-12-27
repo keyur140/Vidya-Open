@@ -11,7 +11,7 @@ J = lambda p: json.load(open(p, encoding='utf-8'))
 LANG = {'guj': 'Gujarati', 'amh': 'Amharic', 'arb': 'Arabic', 'ben': 'Bengali', 'cmn': 'Chinese (Mandarin)', 'fra': 'French',
         'hau': 'Hausa', 'hin': 'Hindi', 'ind': 'Indonesian', 'pbt': 'Pashto', 'por': 'Portuguese (Brazil)', 'prs': 'Dari',
         'rus': 'Russian', 'spa': 'Spanish', 'swh': 'Swahili', 'urd': 'Urdu'}
-NEW_LANG = {'swe': 'Swedish (built for the next release, not in the app yet; D77)', 'afr': 'Afrikaans (built for the next release, not in the app yet; D78)', 'dan': 'Danish (built for the next release, not in the app yet; D79)'}   # new languages are listed in the audit table only
+NEW_LANG = {'swe': 'Swedish (built for the next release, not in the app yet; D77)', 'afr': 'Afrikaans (built for the next release, not in the app yet; D78)', 'dan': 'Danish (built for the next release, not in the app yet; D79)', 'zsm': 'Standard Malay (built for the next release, not in the app yet; D80)'}   # new languages are listed in the audit table only
 
 
 def audits():

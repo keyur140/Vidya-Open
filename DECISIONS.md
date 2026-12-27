@@ -4087,3 +4087,89 @@ Three of six blind checks failed, on four wrong words in all (a calculus step, "
 definition that gave its answer away); all were fixed and checked again. Two fixed texts had been missed by the next check, so a
 small extra check graded them; it passed. No native speaker has read the Danish yet. It comes to learners with the next release.
 Standard Malay is next.
+
+## D80 (2026-12-27, 11:20 London): Standard Malay, the fourth of the new app languages
+
+**Order.** Standard Malay is fourth in the build order of D77 (Study 5: 193 of 200 sentences accepted, coverage 0.965, mean chrF++
+62.40 for the accepted sentences). The order is still the one accepted by the AI assistant of the project chat, not by the author,
+who can change it. Catalan is next.
+
+**The method is the one of D77 to D79** (and of the 16 languages, D61 to D63): NLLB-200 (600M, int8), the number, sign, script and
+round-trip checks, an AI reviewer (Claude) reading every sentence and every interface string, the release gate for rewrites that
+fail the round trip (D61), blind audits by separate AI graders with fresh seeds. No engine file is changed.
+
+**Malay conventions:** Standard Malay as written in Malaysia (Dewan Bahasa dan Pustaka spelling, KSSR/KSSM school terms), "anda",
+imperatives for instructions, quotation marks “ ”, the decimal point (0.25, as Malaysia writes it) and no thousands separator
+(12000, because the app checks digits exactly; Malaysia normally writes 12,000), "20%", ordinals with digits as "abad ke‑18" with a
+non-breaking hyphen, BCE / CE as SM / M (Sebelum Masihi / Masihi), the logic words DAN / ATAU / TIDAK and JIKA … MAKA with benar /
+palsu (B, P), HCF / LCM as FSTB / GSTK, heads / tails of a coin as gambar / angka, SOH CAH TOA written out as the three ratios, the
+planets as in Malaysian primary science (Utarid, Zuhrah, Marikh, Musytari, Zuhal), "tanpa internet" for offline and "kuiz" for
+quiz. The words a native speaker should confirm first are in `review/native/zsm.json` (26 entries).
+
+**Review.** Lessons (`vidya/mt_review/zsm.json`): 4,977 entries, 4,130 rewritten and 847 confirmed; 13 of them hold for one course
+only (`word@course`), for example `plan@engineering` = pelan, `plan@teaching` = rancangan pengajaran, `feed@farming` = makanan
+ternakan, `Product@science` = Hasil, `Assembly@civics` = Perhimpunan Agung and four food words in engineering (keracunan makanan,
+pemprosesan makanan, pelabelan makanan, pewarna makanan). Interface (`vidya/mt_review/zsm-ui.json`): 1,603 strings, 1,062 rewritten
+and 541 confirmed (4 of the confirmed are file and key names kept as they are). The 77 maths patterns were written for Malay. The
+list of words written the same in Malay and English (`vidya/mt_terms/zsm.json`, same_spelling) has 120 entries; interface strings
+are listed in the form the check compares (for example "Key Stage 9000", "Year 9000: 9001", "9000 kB", "Unit:"). The certificate
+line reads "Ini mengesahkan bahawa <name> telah lulus ujian tahap <level> dalam <subject> dengan skor <score>% pada <date>."
+
+**The checks of D77 ran before the first audit**, as in D78 and D79. 74 changes to 72 texts: 31 in the word-sense check (12 of the 13
+course keys, a probability question that said "kepala" (a head of the body) for heads, now "gambar", and the definitions and facts
+that go with them), 14 facts or answers reworded so that the fill-the-gap answer appears once as a whole word (with the 13th course
+key, `pay@money` = membayar), and 29 in the giveaway check (26 definitions that contained their own card word, two of them changed
+already in the word-sense check, two texts of the concrete-pictorial-abstract approach given commas so that the gap answer is a whole
+word, and a missing full stop). Whole-quiz check,
+with the release gate opened in memory only (no file written): at first 1 lesson would have stayed in English, 1 blank cut a word,
+219 of 221 fill-the-gap items could be built and 29 definitions gave their card word away; after the fixes 0 lessons in English, 0
+cut words, 221 of 221 and 3 definitions that share a word with their card as the English ones do (screwdriver, tooth decay, compound
+interest). Report: `review/zsm_quizcheck.py` (it prints the counts).
+
+**Blind audits** (3 in all, 3,720 items graded, in `runs/translate/audit/` and `runs/ui_translate/audit/`; graders in private
+folders):
+- 820, interface, 1,599 strings (all but the 4 names, the 69 strings held for audit included), 4 graders: **FAILED**, 1 serious,
+  36 minor. "Best quiz score: {0}%" was "Skor kuis terbaik: {0}%": "kuis" is the Indonesian spelling, the Malaysian one is "kuiz".
+  I had confirmed this string in my own review. Fixed; a search of all Malay lesson and interface files for this and other common
+  Indonesian forms (uang, kendaraan, kantor, sepeda, rumah sakit, mengetik, ekuator, aljabar) found none.
+- 821, lessons, 522 texts (all 397 audit-gated texts, the 5 course variants that differ from the gated text of the same word, and 30
+  from each other route), 4 graders: passed, 0 serious, 47 minor. The release gate opened for the 397 gated texts.
+- 822, interface after the fix, 1,599 strings with the fixed one, 4 graders: passed, 0 serious, 41 minor. The 69 held strings are
+  released.
+Minor findings that were not changed are in `review/zsm_minor_queue_821.json` (47) and `review/zsm_ui_minor_queue_820.json`,
+`_822.json` (77), for a native speaker. Recurring ones: a few count-on texts say "Mula dari 3 dan kira ke hadapan 4" where the house
+form is "Mula pada 3 dan kira 4 ke hadapan", "adalah" before an adjective, "Diterjemah" for "Diterjemahkan", and "Bahasa Melayu"
+for "Standard Malay".
+
+**A gap in the release record, found in the final pass.** The first final pass (pass 5) offered 161 of 161 lessons, but engineering
+kept 106 of 108 quiz items and counted 372 lesson sentences where Danish has 373. The cause: the script that records a passed lesson
+audit (`review/zsm_record_lesson.py`, copied from the Danish one) put into the gate's released pool only one text per English word,
+the text of the last course built. Two course variants that audit 821 had graded ok were therefore not released: "plan" = "pelan"
+on the engineering word card (teaching has "rancangan pengajaran"), and "Wash" = "Mandi" in the daily-routines picture (services has
+"Cuci"). The card and the picture label stayed in English and the two quiz items of the card were left out. A short word or label
+that is not ready stays in English without being counted as a failed sentence, so the pass totals did not show it. Fix, without
+grading again or changing a text: `review/zsm_record_variants.py` adds the variants graded in 821 to the gate (two `later_audits`
+entries of seed 821, one text per English word in each, with the item ids of the grades), and the record script now runs it after
+every passed audit. The same check of every course found no such gap in Swedish, Afrikaans, Danish or the 16 app languages; it
+found one Amharic picture label that stays in English because its rewrite waits for an audit (ISSUES row 72).
+
+**The final build** (pass 7, `runs/logs/translate_zsm_pass7.log`): 161 of 161 lessons offered, none in English; 6,379 of 6,379
+texts ready (reviewed rewrites 3,727, frames 1,055, first pass 798, gated rewrites released by audit 821 397, code-built 360, n-best
+37, wide beam 5); 4,097 of 4,097 lesson sentences; 3,380 of 3,380 quiz items, 221 of 221 fill-the-gap items; 264 of 264 maths
+templates. Interface (`app/data/ui/zsm.json`, build 4): 1,603 of 1,603 strings in Malay, none left in English. While writing this record I saw
+that the revision tool had marked the 72 texts of the checks before the first audit as "revised: after audit", though no audit had
+run yet; the labels in `vidya/mt_review/zsm.json` now name the check that changed them ("word-sense check before audits",
+"whole-quiz check before audits"). No text changed, and the pass was run once more after it (pass 7; the packs are byte for byte the
+same as in pass 6).
+
+**Records and what is not done.** Standard Malay is AI-checked only (🟡); no native speaker has read it. It is built on the branch
+`more-languages` and enters the app with the next release. `BENCHMARKS.md` lists the 3 Malay audits and counts them apart.
+`runs/ui_translate/summary.json` holds Hausa (as on main), Swedish, Afrikaans, Danish and Standard Malay. The English interface
+strings now number 1,635 with the name "Standard Malay"; the interface files built before lack it (ISSUES row 68).
+
+#### In plain words (D80)
+Standard Malay is the fourth new language, and it is finished: every lesson, quiz question and screen is in Malay and passed every
+check. One of three blind checks failed, on one word in the Indonesian spelling ("kuis" for quiz), which I had missed; it was fixed
+and the whole interface was checked again. The last build then showed that two words checked in the lesson audit had not been let
+through, because of a gap in how the audit was recorded; that is now fixed for this and every later language. No native speaker has
+read the Malay yet. It comes to learners with the next release. Catalan is next.

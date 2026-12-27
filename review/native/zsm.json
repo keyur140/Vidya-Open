@@ -1,0 +1,242 @@
+{
+ "language": "zsm",
+ "note": "AI-chosen terms that a native speaker should confirm (🟡→🔵 handoff). Each: term, options, chosen, why. Standard Malay (Bahasa Melayu as written in Malaysia, DBP spelling, KSSR/KSSM school terms).",
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)",
+ "items": [
+  {
+   "en": "form of address",
+   "options": [
+    "anda",
+    "kamu",
+    "awak"
+   ],
+   "chosen": "anda in lessons and interface (314 times in the lessons, never kamu); imperatives for instructions (Kira, Tulis, Pilih); saya where the user speaks on a button (Sijil saya)",
+   "why": "anda is the neutral polite form of Malaysian textbooks and apps for children and adults"
+  },
+  {
+   "en": "decimal numbers and large numbers",
+   "options": [
+    "0.25 and 12000",
+    "0.25 and 12,000"
+   ],
+   "chosen": "0.25 (point, as Malaysia writes it); no thousands separator (12000)",
+   "why": "the number check copies digits exactly; Malaysia normally writes 12,000 with a comma"
+  },
+  {
+   "en": "quotation marks",
+   "options": [
+    "“ ”",
+    "\" \"",
+    "‘ ’"
+   ],
+   "chosen": "“ ” (1,440 pairs in the lessons); ' ' kept inside code and short phrases as in the English",
+   "why": "usual Malaysian print typography; no engine change was needed"
+  },
+  {
+   "en": "ordinals with digits",
+   "options": [
+    "abad ke-18 (hyphen)",
+    "abad ke‑18 (non-breaking hyphen)",
+    "abad kelapan belas"
+   ],
+   "chosen": "ke‑18 with a non-breaking hyphen (U+2011), 49 times",
+   "why": "the number check needs the 18 of the English, and the line never breaks between ke and the number; a plain hyphen is the usual spelling"
+  },
+  {
+   "en": "BCE / CE",
+   "options": [
+    "SM / M (Sebelum Masihi / Masihi)",
+    "SM / TM"
+   ],
+   "chosen": "SM / M",
+   "why": "the usual Malaysian history-book form"
+  },
+  {
+   "en": "offline (interface)",
+   "options": [
+    "tanpa internet",
+    "luar talian",
+    "offline"
+   ],
+   "chosen": "tanpa internet",
+   "why": "plain for children; luar talian is the formal DBP term a native speaker may prefer"
+  },
+  {
+   "en": "quiz",
+   "options": [
+    "kuiz",
+    "kuis"
+   ],
+   "chosen": "kuiz everywhere (kuiz pelajaran, kuiz penempatan)",
+   "why": "kuiz is the Malaysian spelling; kuis is Indonesian. One interface string had kuis after my own review; blind audit 820 found it and it was fixed (ISSUES row 70)"
+  },
+  {
+   "en": "check / review (two senses)",
+   "options": [
+    "semak / semakan",
+    "periksa / pemeriksaan"
+   ],
+   "chosen": "semak, semakan, disemak for a check of facts or a teacher's review (Mod semakan, Semak pelajaran); ulang kaji for spaced review of earlier lessons (Perlu diulang kaji, Masa untuk ulang kaji)",
+   "why": "keeps the two ideas apart, as the English interface does"
+  },
+  {
+   "en": "the name of the language (interface)",
+   "options": [
+    "Bahasa Melayu",
+    "Bahasa Melayu Standard",
+    "Bahasa Malaysia"
+   ],
+   "chosen": "Bahasa Melayu for “Standard Malay”; other names as Bahasa X (Bahasa Inggeris, Bahasa Denmark)",
+   "why": "the usual name of the language; one grader of audit 822 noted that “Standard” is not rendered (minor)"
+  },
+  {
+   "en": "school stages (interface)",
+   "options": [
+    "Sekolah rendah / Menengah rendah / Menengah atas",
+    "Tahap 1 / Tahap 2 / Tingkatan"
+   ],
+   "chosen": "Sekolah rendah, Menengah rendah, Menengah atas, Lepas menengah, Vokasional, Universiti: Sarjana Muda, with the app's own ages; England's names (Key Stage {0}, Year {0}) stay in English",
+   "why": "the app's stages are its own, not the Malaysian Tahun/Tingkatan system"
+  },
+  {
+   "en": "certificate line (interface fragments in a fixed order)",
+   "options": [
+    "Ini mengesahkan bahawa <name> telah lulus ujian tahap <level> dalam <subject> dengan skor <score>% pada <date>."
+   ],
+   "chosen": "as shown",
+   "why": "the fragments are joined in the English order in app/js/app.js; a native speaker should read the whole line on a real certificate"
+  },
+  {
+   "en": "heads / tails of a coin",
+   "options": [
+    "gambar / angka",
+    "kepala / ekor"
+   ],
+   "chosen": "gambar / angka (62 times)",
+   "why": "the usual Malaysian words for the two sides of a coin; kepala / ekor are body words"
+  },
+  {
+   "en": "HCF / LCM",
+   "options": [
+    "FSTB / GSTK",
+    "FSB / GSK"
+   ],
+   "chosen": "FSTB (faktor sepunya terbesar) and GSTK (gandaan sepunya terkecil)",
+   "why": "KSSR/KSSM school abbreviations"
+  },
+  {
+   "en": "logic words in truth tables",
+   "options": [
+    "DAN / ATAU / TIDAK",
+    "AND / OR / NOT"
+   ],
+   "chosen": "DAN / ATAU / TIDAK, JIKA … MAKA; benar / palsu with the letters B and P",
+   "why": "the lesson teaches the Malay words; the code-built truth-table texts use the same"
+  },
+  {
+   "en": "SOH CAH TOA",
+   "options": [
+    "written out",
+    "kept as SOH CAH TOA"
+   ],
+   "chosen": "“Sinus: bertentangan/hipotenus, kosinus: bersebelahan/hipotenus, tangen: bertentangan/bersebelahan.”",
+   "why": "the English mnemonic has no Malay form"
+  },
+  {
+   "en": "planets",
+   "options": [
+    "Utarid, Zuhrah, Marikh, Musytari, Zuhal",
+    "Merkuri, Venus, Marikh, Jupiter, Saturnus"
+   ],
+   "chosen": "Utarid, Zuhrah, Bumi, Marikh, Musytari, Zuhal, Uranus, Neptun",
+   "why": "the names in Malaysian primary science; the other set is also understood"
+  },
+  {
+   "en": "algebra, equator, bar chart",
+   "options": [
+    "algebra / aljabar",
+    "khatulistiwa / ekuator",
+    "carta palang / carta bar"
+   ],
+   "chosen": "algebra, khatulistiwa, carta palang",
+   "why": "Malaysian school forms; aljabar and ekuator are closer to Indonesian use"
+  },
+  {
+   "en": "physics power and maths power",
+   "options": [
+    "kuasa (watt) / kuasa dua, dikuasakan",
+    "daya"
+   ],
+   "chosen": "kuasa for power in watts, kuasa dua for a square, dikuasakan for raising to a power; daya is force",
+   "why": "KSSM terms; daya means force"
+  },
+  {
+   "en": "compound interest",
+   "options": [
+    "faedah kompaun",
+    "faedah majmuk"
+   ],
+   "chosen": "faedah kompaun; its definition is “Faedah yang diperoleh daripada faedah.”, so the card word faedah is in its definition, as interest is in the English one",
+   "why": "the usual banking term in Malaysia; the repeated word is inherent"
+  },
+  {
+   "en": "homework and chores",
+   "options": [
+    "kerja sekolah / tugas rumah",
+    "kerja rumah / tugas rumah"
+   ],
+   "chosen": "tugas rumah for household chores, kerja sekolah for homework",
+   "why": "kerja rumah means homework in Malaysian schools, so it would blur the chores lesson; a native speaker may prefer kerja rumah for homework"
+  },
+  {
+   "en": "memory (two senses)",
+   "options": [
+    "ingatan / memori"
+   ],
+   "chosen": "ingatan for human memory (psychology and teaching), memori for computer memory",
+   "why": "usual Malaysian split"
+  },
+  {
+   "en": "germs",
+   "options": [
+    "kuman",
+    "mikrob",
+    "bakteria"
+   ],
+   "chosen": "kuman",
+   "why": "plain word used with children"
+  },
+  {
+   "en": "course words with two senses (word@course)",
+   "options": [
+    "one word everywhere",
+    "a word for each course"
+   ],
+   "chosen": "13 course keys, for example plan@engineering = pelan (a drawing), plan@teaching = rancangan pengajaran, feed@farming = makanan ternakan, feed in engineering = suapan, Product@science = Hasil, Wash@services = Cuci, Assembly@civics = Perhimpunan Agung, and four food words in engineering (keracunan makanan, pemprosesan makanan, pelabelan makanan, pewarna makanan)",
+   "why": "the English word has a different meaning in each course"
+  },
+  {
+   "en": "Indonesian words",
+   "options": [
+    "Malaysian form",
+    "Indonesian form"
+   ],
+   "chosen": "Malaysian forms throughout (kenderaan, wang, pejabat, basikal, hospital, menaip, boleh, kuiz); a word search of all Malay lesson and interface files found none of the Indonesian forms after the fix of audit 820",
+   "why": "the model sometimes writes Indonesian; a native speaker should still look for others"
+  },
+  {
+   "en": "inherent repeats in definitions",
+   "options": [
+    "kept"
+   ],
+   "chosen": "screwdriver = pemutar skru (definition “Alat untuk memusing skru.”), tooth decay = gigi reput (“Kerosakan gigi akibat asid.”), compound interest = faedah kompaun (see above); the pedestrian fact was reworded instead (“Orang yang bergerak tanpa kenderaan di atas atau di tepi jalan raya ialah _____.”), so the answer pejalan kaki is not given away by berjalan",
+   "why": "the English definitions repeat the same idea; another wording would be less clear. A native speaker should say whether the pedestrian wording reads naturally"
+  },
+  {
+   "en": "minor findings of the three audits",
+   "options": [],
+   "chosen": "47 lesson minors (review/zsm_minor_queue_821.json) and 36 + 41 interface minors (review/zsm_ui_minor_queue_820.json, review/zsm_ui_minor_queue_822.json), not changed after the audits",
+   "why": "recurring: the count-on pattern “Mula dari … kira ke hadapan N” in a few texts where the house form is “Mula pada … kira N ke hadapan”, “adalah” before an adjective, “Diterjemah” for “Diterjemahkan”, and a few word-for-word phrases"
+  }
+ ]
+}
