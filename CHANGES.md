@@ -565,3 +565,12 @@ Catalan is the fifth new language. Every lesson, quiz question and screen is in 
 screens failed on two subject names, which were fixed and checked again. Some quiz texts improved after the lesson check had picked
 its sample got a check of their own, which passed on its second run. No native speaker has read the Catalan yet, and learners get it
 with the next release.
+
+## 27 Dec 2026: licence and robots check of official word sources (D83)
+- New: `.github/workflows/word-sources-check.yml`, `scripts/wordsources/check.py`, `tests/test_wordsources.py`.
+- The author approved the open sources of the draft list on 27 Dec at 13:09; the check reads only robots.txt and licence pages.
+- No app file, lesson, registered file or PDF was changed.
+
+### In plain words
+A small program checks what each official word list allows before any of it is used.
+

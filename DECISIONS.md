@@ -4285,3 +4285,26 @@ The blind check of the screens failed on two subject names (a Spanish spelling o
 check picked its sample, so they got a check of their own; its first run failed because my own check file showed two answers in
 English, and the corrected run passed. No native speaker has read the Catalan yet. It comes to learners with the next release.
 Esperanto is next.
+
+## D83 (2026-12-27, 13:15 London): official open word sources for the next languages, and a check of their licences first
+
+**What the author asked and chose.** On 27 Dec at 12:25 and 12:30 the author suggested using language packs from official language
+authorities to build more languages. A draft list of such sources was shown to the author before anything was read (EU term base
+IATE, EuroVoc, Unicode CLDR, Wikidata lexemes, Akademio de Esperanto, Congrès Permanent de la Lenga Occitana, Portal das Palabras and
+Termigal for Galician, TermCymru and Porth Termau Cenedlaethol Cymru for Welsh, Ġabra for Maltese, Norsk ordbank for Norwegian). At
+13:09 the author chose "Yes, the open ones" on a decision card: each source is read only after its licence and robots.txt are checked.
+
+**How they are used.** Only as review word lists, to choose the right school term while a language is reviewed. They are not lessons,
+nothing from them is copied into the app except single words chosen in review, and no third-party file is committed. A source whose
+licence is unclear waits. A site that refuses automated readers is dropped. Any source not on the list is shown to the author first.
+Each language's D entry says which source helped and for how many words.
+
+**The first step** is `.github/workflows/word-sources-check.yml` with `scripts/wordsources/check.py`: on GitHub Actions (the cloud
+session's network does not reach these hosts) it reads each robots.txt and, where allowed, only the licence or terms page, one
+request at a time, 5 seconds apart, with the project's User-Agent. It writes nothing to the repository; the run log shows the HTTP
+status, the SHA-256 of each page and its lines about licence and reuse. No Claude API money is used.
+
+#### In plain words (D83)
+The author agreed to use official word lists, such as the EU term base, to check the words of the next languages. Before any list is
+used, a small program on GitHub checks that each site allows it and reads what its licence says. Only clearly open lists are used,
+and only to pick the right words.
