@@ -1,0 +1,607 @@
+{
+ "flags": {
+  "At the beginning of a word, the long vowel {0} has its own letter: {1}.": [
+   "vowels: nearly the same as the shared phrase: A vowel at the beginning of a word has its own letter: {0}."
+  ],
+  "Between two vowels we often write the sign {0}: {1}.": [
+   "vowels: nearly the same as the shared phrase: Between two vowels we add {0}: {1}"
+  ],
+  "How do you say \"nothing\"?": [
+   "no: nearly the same as the shared phrase: How do you say \"nobody\"?"
+  ],
+  "The word {0} also means \"week\".": [
+   "time: nearly the same as the shared phrase: The word {0} also means \"with\": {1}"
+  ],
+  "روی گھر گیا ہے۔": [
+   "meaning given: Ravi has gone home. / back-translation: Roy is home."
+  ],
+  "یہ گھڑا اونچا ہے۔": [
+   "meaning given: This pot is tall. / back-translation: This clock is high."
+  ]
+ },
+ "form_errors": [],
+ "kept": {
+  "At the beginning of a word, the long vowel {0} has its own letter: {1}.": "the shared sentence speaks about every vowel; here only the long a has a letter of its own",
+  "Between two vowels we often write the sign {0}: {1}.": "the shared sentence says that the sign is always added; this is not true here",
+  "How do you say \"nothing\"?": "the shared question asks for another word (\"nobody\"); both are taught here",
+  "The word {0} also means \"week\".": "the shared sentence is about another meaning; here the word for Saturday also means week",
+  "روی گھر گیا ہے۔": "the form means that he has gone home and is there or on the way; the model gives only the result",
+  "یہ گھڑا اونچا ہے۔": "گھڑا is the tall clay water jar of the story; the model does not know the word"
+ },
+ "meaning": {
+  "اسے اردو میں کیا کہتے ہیں؟": {
+   "back": "What do they call it in Urdu?",
+   "chrf": 0.503,
+   "en": "What is this called in Urdu?",
+   "entail": 0.983,
+   "ok": true,
+   "t": "اسے اردو میں کیا کہتے ہیں؟"
+  },
+  "امینہ اردو سیکھ رہی ہے۔": {
+   "back": "Amina is learning Urdu.",
+   "chrf": 1.0,
+   "en": "Amina is learning Urdu.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "امینہ اردو سیکھ رہی ہے۔"
+  },
+  "امینہ اپنے بھائی کے ساتھ ہے۔": {
+   "back": "Amina is with her brother.",
+   "chrf": 1.0,
+   "en": "Amina is with her brother.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "امینہ اپنے بھائی کے ساتھ ہے۔"
+  },
+  "امینہ صبح آئی۔": {
+   "back": "Amina came in the morning.",
+   "chrf": 1.0,
+   "en": "Amina came in the morning.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "امینہ صبح آئی۔"
+  },
+  "امینہ مجھے پڑھاتی ہے۔": {
+   "back": "Amina teaches me.",
+   "chrf": 1.0,
+   "en": "Amina teaches me.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "امینہ مجھے پڑھاتی ہے۔"
+  },
+  "امینہ نہیں آ سکتی۔": {
+   "back": "Amina can't come.",
+   "chrf": 0.703,
+   "en": "Amina cannot come.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "امینہ نہیں آ سکتی۔"
+  },
+  "امینہ کام کے بعد گھر آتی ہے۔": {
+   "back": "Amina comes home after work.",
+   "chrf": 1.0,
+   "en": "Amina comes home after work.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "امینہ کام کے بعد گھر آتی ہے۔"
+  },
+  "امینہ کل گھر پر تھی۔": {
+   "back": "Amina was home yesterday.",
+   "chrf": 0.832,
+   "en": "Amina was at home yesterday.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "امینہ کل گھر پر تھی۔"
+  },
+  "امینہ کے پاس ایک گاڑی ہے۔": {
+   "back": "Amina has a car.",
+   "chrf": 1.0,
+   "en": "Amina has a car.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "امینہ کے پاس ایک گاڑی ہے۔"
+  },
+  "امینہ گھر جا کر چائے پیتی ہے۔": {
+   "back": "Amina goes home and drinks tea.",
+   "chrf": 1.0,
+   "en": "Amina goes home and drinks tea.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "امینہ گھر جا کر چائے پیتی ہے۔"
+  },
+  "امینہ گھر جاتی ہے۔": {
+   "back": "Amina goes home.",
+   "chrf": 1.0,
+   "en": "Amina goes home.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "امینہ گھر جاتی ہے۔"
+  },
+  "اگر تم بیمار ہو تو گھر جاؤ۔": {
+   "back": "If you are sick, go home.",
+   "chrf": 0.736,
+   "en": "If you are ill, go home.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "اگر تم بیمار ہو تو گھر جاؤ۔"
+  },
+  "بچے سات بجے اٹھے۔": {
+   "back": "The children got up at seven o'clock.",
+   "chrf": 1.0,
+   "en": "The children got up at seven o'clock.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "بچے سات بجے اٹھے۔"
+  },
+  "بچے پارک میں کھیل رہے تھے۔": {
+   "back": "Children were playing in the park.",
+   "chrf": 0.908,
+   "en": "The children were playing in the park.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "بچے پارک میں کھیل رہے تھے۔"
+  },
+  "جب امینہ خوش ہوتی ہے تو وہ گاتی ہے۔": {
+   "back": "When Amina is happy, she sings.",
+   "chrf": 1.0,
+   "en": "When Amina is happy, she sings.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "جب امینہ خوش ہوتی ہے تو وہ گاتی ہے۔"
+  },
+  "جس گھر میں وہ رہتے ہیں، وہ پرانا ہے۔": {
+   "back": "The house they live in is old.",
+   "chrf": 0.726,
+   "en": "The house in which they live is old.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "جس گھر میں وہ رہتے ہیں، وہ پرانا ہے۔"
+  },
+  "جو لڑکی وہاں ہے، وہ میری بہن ہے۔": {
+   "back": "The girl there is my sister.",
+   "chrf": 0.763,
+   "en": "The girl who is there is my sister.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "جو لڑکی وہاں ہے، وہ میری بہن ہے۔"
+  },
+  "جو کتاب میز پر ہے، وہ میری ہے۔": {
+   "back": "The book on the table is mine.",
+   "chrf": 0.759,
+   "en": "The book that is on the table is mine.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "جو کتاب میز پر ہے، وہ میری ہے۔"
+  },
+  "رات کو سردی ہوتی ہے۔": {
+   "back": "It's cold at night.",
+   "chrf": 0.804,
+   "en": "It is cold at night.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "رات کو سردی ہوتی ہے۔"
+  },
+  "روی دفتر سے گھر آتا ہے۔": {
+   "back": "Roy comes home from the office.",
+   "chrf": 0.875,
+   "en": "Ravi comes home from the office.",
+   "entail": 0.0,
+   "ok": true,
+   "t": "روی دفتر سے گھر آتا ہے۔"
+  },
+  "روی نے دو سیب کھائے۔": {
+   "back": "Rowe ate two apples.",
+   "chrf": 0.778,
+   "en": "Ravi ate two apples.",
+   "entail": 0.003,
+   "ok": true,
+   "t": "روی نے دو سیب کھائے۔"
+  },
+  "روی گھر گیا ہے۔": {
+   "back": "Roy is home.",
+   "chrf": 0.279,
+   "en": "Ravi has gone home.",
+   "entail": 0.001,
+   "ok": false,
+   "t": "روی گھر گیا ہے۔"
+  },
+  "عمر کام سے پہلے چائے پیتا ہے۔": {
+   "back": "Omar drinks tea before work.",
+   "chrf": 1.0,
+   "en": "Omar drinks tea before work.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "عمر کام سے پہلے چائے پیتا ہے۔"
+  },
+  "عمر کی بہن ڈاکٹر ہے۔": {
+   "back": "Omar's sister is a doctor.",
+   "chrf": 1.0,
+   "en": "Omar's sister is a doctor.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "عمر کی بہن ڈاکٹر ہے۔"
+  },
+  "مجھے دوا لینی ہے۔": {
+   "back": "I have to take medicine.",
+   "chrf": 1.0,
+   "en": "I have to take medicine.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "مجھے دوا لینی ہے۔"
+  },
+  "مجھے لال والی ٹوپی پسند ہے۔": {
+   "back": "I like red-colored hats.",
+   "chrf": 0.574,
+   "en": "I like the red hat.",
+   "entail": 0.977,
+   "ok": true,
+   "t": "مجھے لال والی ٹوپی پسند ہے۔"
+  },
+  "مجھے گھر جانا ہے۔": {
+   "back": "I have to go home.",
+   "chrf": 1.0,
+   "en": "I have to go home.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "مجھے گھر جانا ہے۔"
+  },
+  "میرا بھائی دکاندار ہے۔": {
+   "back": "My brother is a salesman.",
+   "chrf": 0.612,
+   "en": "My brother is a shopkeeper.",
+   "entail": 0.001,
+   "ok": true,
+   "t": "میرا بھائی دکاندار ہے۔"
+  },
+  "میرا بیٹا پانچ سال کا ہے۔": {
+   "back": "My son is five years old.",
+   "chrf": 1.0,
+   "en": "My son is five years old.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "میرا بیٹا پانچ سال کا ہے۔"
+  },
+  "میری دادی چائے پیتی تھیں۔": {
+   "back": "My grandmother drank tea.",
+   "chrf": 0.611,
+   "en": "My grandmother used to drink tea.",
+   "entail": 0.985,
+   "ok": true,
+   "t": "میری دادی چائے پیتی تھیں۔"
+  },
+  "میرے پاس کچھ نہیں ہے۔": {
+   "back": "I have nothing.",
+   "chrf": 1.0,
+   "en": "I have nothing.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "میرے پاس کچھ نہیں ہے۔"
+  },
+  "میرے پاس کچھ کتابیں ہیں۔": {
+   "back": "I have some books.",
+   "chrf": 1.0,
+   "en": "I have some books.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "میرے پاس کچھ کتابیں ہیں۔"
+  },
+  "میرے ہاتھ میں درد ہے۔": {
+   "back": "I have pain in my hand.",
+   "chrf": 0.37,
+   "en": "My hand hurts.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "میرے ہاتھ میں درد ہے۔"
+  },
+  "میں بھی ڈاکٹر ہوں۔": {
+   "back": "I'm also a doctor.",
+   "chrf": 0.498,
+   "en": "I am a doctor too.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "میں بھی ڈاکٹر ہوں۔"
+  },
+  "میں ڈاکٹر نہیں ہوں۔": {
+   "back": "I am not a doctor.",
+   "chrf": 1.0,
+   "en": "I am not a doctor.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "میں ڈاکٹر نہیں ہوں۔"
+  },
+  "میں کیا کروں؟": {
+   "back": "What do I do?",
+   "chrf": 0.434,
+   "en": "What should I do?",
+   "entail": 0.938,
+   "ok": true,
+   "t": "میں کیا کروں؟"
+  },
+  "نہیں، یہ میرا بیگ نہیں ہے۔": {
+   "back": "No, that's not my bag.",
+   "chrf": 0.68,
+   "en": "No, this is not my bag.",
+   "entail": 0.544,
+   "ok": true,
+   "t": "نہیں، یہ میرا بیگ نہیں ہے۔"
+  },
+  "وہ اسکول ہے۔": {
+   "back": "It's the school.",
+   "chrf": 0.456,
+   "en": "That is a school.",
+   "entail": 0.966,
+   "ok": true,
+   "t": "وہ اسکول ہے۔"
+  },
+  "وہ ایک درخت ہے۔": {
+   "back": "It's a tree.",
+   "chrf": 0.56,
+   "en": "That is a tree.",
+   "entail": 0.991,
+   "ok": true,
+   "t": "وہ ایک درخت ہے۔"
+  },
+  "وہ پھول ہیں۔": {
+   "back": "They are flowers.",
+   "chrf": 0.72,
+   "en": "Those are flowers.",
+   "entail": 0.981,
+   "ok": true,
+   "t": "وہ پھول ہیں۔"
+  },
+  "وہ چابیاں ہیں۔": {
+   "back": "They're the keys.",
+   "chrf": 0.438,
+   "en": "Those are keys.",
+   "entail": 0.965,
+   "ok": true,
+   "t": "وہ چابیاں ہیں۔"
+  },
+  "ٹرین نو بجے پہنچی۔": {
+   "back": "The train arrived at nine o'clock.",
+   "chrf": 1.0,
+   "en": "The train arrived at nine o'clock.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "ٹرین نو بجے پہنچی۔"
+  },
+  "ٹرین کتنے بجے آتی ہے؟": {
+   "back": "What time does the train arrive?",
+   "chrf": 0.762,
+   "en": "At what time does the train come?",
+   "entail": 0.995,
+   "ok": true,
+   "t": "ٹرین کتنے بجے آتی ہے؟"
+  },
+  "کل روی گھر گیا۔": {
+   "back": "Ravi went home yesterday.",
+   "chrf": 0.806,
+   "en": "Yesterday Ravi went home.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "کل روی گھر گیا۔"
+  },
+  "کل عمر بیمار تھا۔": {
+   "back": "Omar was ill yesterday.",
+   "chrf": 1.0,
+   "en": "Omar was ill yesterday.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "کل عمر بیمار تھا۔"
+  },
+  "کیا آپ ڈاکٹر ہیں؟ جی ہاں۔": {
+   "back": "Are you a doctor?",
+   "chrf": 0.782,
+   "en": "Are you a doctor? Yes.",
+   "entail": 0.054,
+   "ok": true,
+   "t": "کیا آپ ڈاکٹر ہیں؟ جی ہاں۔"
+  },
+  "کیا تم کل آؤ گے؟": {
+   "back": "Will you come tomorrow?",
+   "chrf": 1.0,
+   "en": "Will you come tomorrow?",
+   "entail": 0.996,
+   "ok": true,
+   "t": "کیا تم کل آؤ گے؟"
+  },
+  "کیا میں یہاں بیٹھ سکتا ہوں؟": {
+   "back": "Can I sit here?",
+   "chrf": 1.0,
+   "en": "Can I sit here?",
+   "entail": 0.994,
+   "ok": true,
+   "t": "کیا میں یہاں بیٹھ سکتا ہوں؟"
+  },
+  "کیا یہ تمہاری کتاب ہے؟ نہیں۔": {
+   "back": "Is this your book?",
+   "chrf": 0.827,
+   "en": "Is this your book? No.",
+   "entail": 0.002,
+   "ok": true,
+   "t": "کیا یہ تمہاری کتاب ہے؟ نہیں۔"
+  },
+  "گھڑے میں تھوڑا سا پانی تھا۔": {
+   "back": "There was a little water in the jar.",
+   "chrf": 0.885,
+   "en": "There was a little water in the pot.",
+   "entail": 0.005,
+   "ok": true,
+   "t": "گھڑے میں تھوڑا سا پانی تھا۔"
+  },
+  "ہم بہت خوش تھے۔": {
+   "back": "We were so happy.",
+   "chrf": 0.605,
+   "en": "We were very happy.",
+   "entail": 0.987,
+   "ok": true,
+   "t": "ہم بہت خوش تھے۔"
+  },
+  "ہم کل ایک فلم دیکھیں گے۔": {
+   "back": "We'll see a movie tomorrow.",
+   "chrf": 0.38,
+   "en": "We will watch a film tomorrow.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "ہم کل ایک فلم دیکھیں گے۔"
+  },
+  "ہمارے پاس کتابیں ہیں۔": {
+   "back": "We have books.",
+   "chrf": 1.0,
+   "en": "We have books.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "ہمارے پاس کتابیں ہیں۔"
+  },
+  "یہ امینہ کا گھر ہے۔": {
+   "back": "This is Amina's home.",
+   "chrf": 0.825,
+   "en": "This is Amina's house.",
+   "entail": 0.991,
+   "ok": true,
+   "t": "یہ امینہ کا گھر ہے۔"
+  },
+  "یہ ایک کرسی ہے۔": {
+   "back": "This is a chair.",
+   "chrf": 1.0,
+   "en": "This is a chair.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "یہ ایک کرسی ہے۔"
+  },
+  "یہ ایک کمرہ ہے۔": {
+   "back": "This is a room.",
+   "chrf": 1.0,
+   "en": "This is a room.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "یہ ایک کمرہ ہے۔"
+  },
+  "یہ بیگ دو سو روپے کا ہے۔": {
+   "back": "This bag is worth two hundred rupees.",
+   "chrf": 0.764,
+   "en": "This bag costs two hundred rupees.",
+   "entail": 0.99,
+   "ok": true,
+   "t": "یہ بیگ دو سو روپے کا ہے۔"
+  },
+  "یہ بیگ میرا ہے۔": {
+   "back": "This bag is mine.",
+   "chrf": 1.0,
+   "en": "This bag is mine.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "یہ بیگ میرا ہے۔"
+  },
+  "یہ لکڑی کی میز ہے۔": {
+   "back": "This is a wooden table.",
+   "chrf": 1.0,
+   "en": "This is a wooden table.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "یہ لکڑی کی میز ہے۔"
+  },
+  "یہ پھول ہیں۔": {
+   "back": "These are flowers.",
+   "chrf": 1.0,
+   "en": "These are flowers.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "یہ پھول ہیں۔"
+  },
+  "یہ کتابیں ہیں۔": {
+   "back": "These are books.",
+   "chrf": 1.0,
+   "en": "These are books.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "یہ کتابیں ہیں۔"
+  },
+  "یہ کمرے ہیں۔": {
+   "back": "These are the rooms.",
+   "chrf": 0.863,
+   "en": "These are rooms.",
+   "entail": 0.977,
+   "ok": true,
+   "t": "یہ کمرے ہیں۔"
+  },
+  "یہ گھر ہے۔": {
+   "back": "This is home.",
+   "chrf": 0.506,
+   "en": "This is a house.",
+   "entail": 0.942,
+   "ok": true,
+   "t": "یہ گھر ہے۔"
+  },
+  "یہ گھڑا اونچا ہے۔": {
+   "back": "This clock is high.",
+   "chrf": 0.287,
+   "en": "This pot is tall.",
+   "entail": 0.008,
+   "ok": false,
+   "t": "یہ گھڑا اونچا ہے۔"
+  },
+  "یہاں تیرنا منع ہے۔": {
+   "back": "Swimming is forbidden here.",
+   "chrf": 0.515,
+   "en": "Swimming is not allowed here.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "یہاں تیرنا منع ہے۔"
+  },
+  "یہاں مت بیٹھو۔": {
+   "back": "Don't sit here.",
+   "chrf": 0.676,
+   "en": "Do not sit here.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "یہاں مت بیٹھو۔"
+  },
+  "یہاں کوئی نہیں ہے۔": {
+   "back": "There's no one here.",
+   "chrf": 0.422,
+   "en": "There is nobody here.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "یہاں کوئی نہیں ہے۔"
+  }
+ },
+ "new_texts": [
+  "At the beginning of a word, {0} can stand for every short vowel: {1}.",
+  "In many books and newspapers, a word goes down a little from right to left. The letters are the same.",
+  "The letter {0} stands only at the end of a word. In the middle we write {1}: {2}.",
+  "Most people do not say the letter {0}. We only hear the vowel next to it: {1}.",
+  "At the beginning of a word, the long vowel {0} has its own letter: {1}.",
+  "At the beginning of a word, the other long vowels need two letters: {0}.",
+  "Between two vowels we often write the sign {0}: {1}.",
+  "work",
+  "In a few words, {0} stands for the short vowel {1}: {2}.",
+  "A small sign under the last letter can join two words. We say {0}: {1}.",
+  "at once",
+  "very good",
+  "The word {0} also means \"they\". The verb shows the difference: {1}.",
+  "Look at the verb. It shows if there is one thing or more: {0}",
+  "How do you say \"nothing\"?",
+  "The word {0} also means \"week\".",
+  "from Monday to Friday",
+  "ten past three",
+  "On signs, the word for \"not\" is often {0}: {1}",
+  "Which form goes with {0}?",
+  "We write {0} with a space before it, but we say it together with the verb.",
+  "a cook"
+ ],
+ "summary": {
+  "examples_checked": 67,
+  "examples_not_checked": 0,
+  "explanation_texts": 638,
+  "flagged": 6,
+  "form_errors": 0,
+  "language": "urd",
+  "lessons": 46,
+  "new_texts": 22,
+  "open_flags": 0,
+  "questions": 244,
+  "shared_phrases": 552,
+  "spelling": true
+ }
+}

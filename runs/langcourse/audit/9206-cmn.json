@@ -1,0 +1,29 @@
+{
+ "seed": 9206,
+ "language": "cmn",
+ "kind": "bank",
+ "texts": 499,
+ "planted": 28,
+ "planted_found": 27,
+ "planted_missed": [
+  "c30bbf26a9"
+ ],
+ "serious": [],
+ "minor": [
+  {
+   "no": "A164",
+   "severity": "minor",
+   "problem": "'After a plural that ends in s' is translated as 'if the ending of the plural word already has this letter'. The letter s is never named, so 这个字母 has no clear reference and the rule is hard to follow.",
+   "fix": "在人名或者指一个人的单词后面加 «'s»：«Amina's house, my father's car»。如果复数单词以字母 s 结尾，就只加撇号 «'»：«my parents' house»。",
+   "id": "bbede049e6"
+  },
+  {
+   "no": "A270",
+   "severity": "minor",
+   "problem": "说一个点 for 'a point' is too literal and unnatural. 点 alone also suggests a clock time, although the line is about places.",
+   "fix": "说里面的东西时用 «in»，说放在上面或者贴着平面的东西时用 «on»，说某个具体的地点或者一个地址时用 «at»。",
+   "id": "72f9eb1969"
+  }
+ ],
+ "passed": true
+}

@@ -1,0 +1,66 @@
+{
+ "language": "hin",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "I translated all 499 explanation texts into Hindi and wrote them to data/langcourse/bank/hin.txt. The check (--explain hin --no-model) reports 499 texts, 0 missing, 0 form errors and 0 open flags. The model-based meaning check was not run. I read the texts with places filled in with their English fragments and corrected about ten that were ambiguous or awkward.\n\nChoices recorded in the 7 @convention lines:\n- **Address:** instructions use आप with -एँ forms (पढ़ें, लिखें), as core/hin.txt does for written instructions.\n- **Goals:** \"You can ...\" is written \"आपको ... आ जाएगा\". This follows the app label \"इस पाठ के बाद\" and fits every gender.\n- **Grammar words:** क्रिया, वाक्य, बहुवचन, स्वर, व्यंजन, ध्वनि, विशेषण, नकारात्मक, वर्तमान काल, भूतकाल.\n- **Loan words:** everyday ones such as स्पेलिंग, साइलेंट, फ़ुल स्टॉप and कॉमा are used.\n\nPoints for a native reviewer:\n- A few texts keep the general masculine form with आप (for example \"आप अंदर जा सकते हैं\", \"आप क्या नहीं करते\"), because a neutral sentence sounded unnatural.\n- In the possessive lesson the English letter s is written \"अक्षर एस\", because the English text has it outside a {n} place.\n- The table heading \"Now\" is translated as वर्तमान काल, to pair with भूतकाल.\n- 19 correct words that the spelling list does not know are in the @known line.\n\nThe only other file touched is the check's own report, runs/langcourse/check/explain_hin.json. Git was not used."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "bbe30df52b",
+     "severity": "serious",
+     "problem": "In Hindi, 'X से सवाल पूछना' means 'to ask X a question'. Filled in, the title reads 'am, is, are से सवाल पूछना' or 'do, does से सवाल पूछना', that is, asking the words a question. The school expression for forming questions with a word is 'से सवाल बनाना'. The title is used in two lessons.",
+     "new_text": "{0} से सवाल बनाना"
+    },
+    {
+     "key": "72f9eb1969",
+     "severity": "minor",
+     "problem": "'किसी के अंदर' and 'किसी के ऊपर' without a noun sound like 'inside / above someone'. 'के ऊपर हो' can also mean 'above, without touching', but the source says that the thing touches the top. The sentence is also heavy.",
+     "new_text": "किसी चीज़ के अंदर रखी चीज़ के लिए {0} का इस्तेमाल करें, ऊपर रखी या किसी सपाट सतह से लगी चीज़ के लिए {1} का, और किसी खास जगह या पते के लिए {2} का।"
+    },
+    {
+     "key": "9e71834948",
+     "severity": "minor",
+     "problem": "'फूँकें' means blowing hard, as into a flute or on a fire. That is not how the sound is made, and without an object it sounds odd. The lesson on consonants already says 'हवा बाहर निकालें' for the same idea.",
+     "new_text": "अक्षर {0} की दो ध्वनियाँ हैं। जीभ को दाँतों के बीच रखें और हवा बाहर निकालें: {1}। फिर ऐसा ही करें और गले से आवाज़ निकालें: {2}।"
+    },
+    {
+     "key": "169c336e41",
+     "severity": "minor",
+     "problem": "Grammar: after 'बहुत से ... में' the noun must be in the oblique plural, so 'फ़ॉर्मों में' (compare 'बहुत से देशों में' elsewhere in the file).",
+     "new_text": "राष्ट्रीयता के लिए बहुत से फ़ॉर्मों में देश का नाम नहीं, बल्कि वहाँ के लोगों के लिए आने वाला शब्द लिखना होता है: {0}।"
+    },
+    {
+     "key": "98ebda748d",
+     "severity": "minor",
+     "problem": "'तब' has nothing to refer to after the general statement 'हर किसी का सरनेम नहीं होता', so the learner may not see when the advice applies. Hindi needs the condition spelled out.",
+     "new_text": "हर किसी का सरनेम नहीं होता। अगर आपका सरनेम नहीं है, तो अपने नाम का आखिरी हिस्सा वैसे ही लिखें जैसे वह आपके पासपोर्ट या पहचान पत्र में लिखा है।"
+    },
+    {
+     "key": "6487a5ec54",
+     "severity": "minor",
+     "problem": "'उसका' is the normal word for 'his/her' and 'वह है' also means 'he/she is', so the glosses do not show that the word is about a thing. 'इसका' and 'यह है' are clearer and match 'यह नया है' for 'It is new' in the pronoun lesson.",
+     "new_text": "{0} (इसका) और {1} (यह है) को एक न समझें।"
+    },
+    {
+     "key": "2aed478f92",
+     "severity": "minor",
+     "problem": "'हर देश का बोलने का अपना ढंग है' is clumsy because of the double 'का', and it does not say what is spoken.",
+     "new_text": "लोग बहुत से देशों में अंग्रेज़ी बोलते हैं, और हर देश में इसे बोलने का अपना ढंग है।"
+    }
+   ],
+   "remarks": "I read all three files completely. I compared all 499 texts with the source and read every text that has fragments with those fragments filled in. All keys are present, there are no duplicates, every {n} matches the source, there are no Latin letters outside the fragments, and there is no doubled or missing end punctuation.\n\nOverall the translation is very good: correct, natural, polite and gender-neutral towards the learner. The school words are consistent (क्रिया, वाक्य, स्वर, व्यंजन, बहुवचन, विशेषण, सामान्य वर्तमान काल, भूतकाल).\n\nIf the correction for 169c336e41 is applied, the spelling list may not know \"फ़ॉर्मों\". In that case add it to the @known line.\n\nI left these as they are because they are acceptable:\n- \"समझ आना\" instead of the more formal \"समझ में आना\" (f4a7f92ea6, 16a290ce12, e12fe96705). It is common in friendly modern Hindi.\n- The invariable infinitive in the goals (\"ध्वनियाँ बोलना आ जाएगा\"). It is accepted and is used the same way everywhere.\n- \"अक्षर एस\" in bbede049e6, because the source gives no fragment for that letter."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 7,
+   "rejected": [],
+   "summary": "All 7 proposed corrections were compared with the English text and its lesson, found right, and applied with the editor's wording: bbe30df52b, 72f9eb1969, 9e71834948, 169c336e41, 98ebda748d, 6487a5ec54, 2aed478f92. None was rejected.\n\nThe first check run gave 0 missing, 0 form errors and 32 open flags. I read all 32 and found no mistake in the Hindi, so no text was changed because of a flag. One flag was the spelling of \"फ़ॉर्मों\", now on the @known line. The other 31 were back-translation flags; each now has an \"@keep key | reason\" line. Typical causes: the model does not know the \"... आ जाएगा\" pattern used for the goals, it left out a sentence, or it misread a word (व्यंजन as \"dish\", बस as \"just\").\n\nFinal check run: 499 texts, 0 missing, 0 form errors, 31 flagged and all kept with a reason, 0 open flags.\n\nI did not re-read the whole file against the English. I read roughly the first third in full, plus the flagged and corrected texts; for the rest I rely on the editor's complete reading and the automatic check.\n\nThe only source file changed is data/langcourse/bank/hin.txt. The check also rewrote its own result file, runs/langcourse/check/explain_hin.json. Git was not used."
+  }
+ }
+}

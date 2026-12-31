@@ -1,0 +1,224 @@
+{
+ "language": "swh",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1104,
+   "summary": "I wrote all 1,011 Swahili texts, in worksheet order with every id exactly once. They are in work folder/swh/part1.txt to part5.txt and joined in data/langcourse/core/swh.txt, which has 1,104 lines including the @ lines.\n\n`python3 -m vidya.langcourse.check swh --no-model` gives 0 form errors. It raised 202 flags. I closed 136 by adding 152 correct word forms to @known, mostly inflected verbs. The other 66 are words not found in the dictionaries, each with a @keep reason. No flags are open. The back-translation (meaning) check was not run, because --no-model was asked for.\n\nMain decisions, all recorded in the @convention lines:\n- Adjectives have the class 9 form (nzuri, ndefu). Words that only describe people have the person form (mrefu, mgonjwa, mwenye njaa).\n- States that Swahili expresses with a verb are given in the third person: amechoka, imejaa, imelowa.\n- g is the noun class pair by the form of the noun; people and animals still take class 1/2 agreement in sentences.\n- A single number in g (6, 9, 10, 11 and so on) means there is no separate plural to show.\n- Clock times are in Swahili time.\n- The four seasons are majira ya kuchipua, joto, vuli and baridi, kept apart from masika and kiangazi.\n- Six word pairs are marked @same_word: karibu, mkono, mguu, nzuri, yeye and kupenda.\n\nI checked the season and colour words with two web searches. They supported vuli and kahawia, but found no source for \"majira ya kuchipua\". The other choices rest on the worksheet dictionaries and my own knowledge.",
+   "uncertain": [
+    {
+     "id": "w:weather:spring",
+     "why": "majira ya kuchipua: East Africa has no such season, and a web search found no source for this phrase. Some textbooks say masika, which means the long rains."
+    },
+    {
+     "id": "w:weather:autumn",
+     "why": "majira ya vuli: vuli alone is the short rains in East Africa. The alternative is majira ya kupukutika (majani)."
+    },
+    {
+     "id": "w:weather:cool",
+     "why": "baridi kidogo is a phrase; Swahili has no single everyday word for pleasantly cool."
+    },
+    {
+     "id": "w:weather:warm",
+     "why": "joto covers both warm and hot; vuguvugu is only lukewarm."
+    },
+    {
+     "id": "s:clothes:8",
+     "why": "nguo za joto for clothes for cold weather. Some speakers say nguo za baridi or nguo nzito."
+    },
+    {
+     "id": "w:food:apple",
+     "why": "tufaha, tofaa, tufaa and the English loan are all in use. Please confirm the best one for both Tanzania and Kenya. The same word is in s:food:1 and s:colours:7."
+    },
+    {
+     "id": "w:describing:tired",
+     "why": "The third person verb amechoka is given as the dictionary form, with imejaa, imelowa, ameshangaa and amechoshwa treated the same way. Please confirm that this suits learners better than aliyechoka or -chovu."
+    },
+    {
+     "id": "w:feelings:bored",
+     "why": "amechoshwa can also mean fed up; young people say ameboeka. The same verb is in s:feelings:4."
+    },
+    {
+     "id": "w:feelings:proud",
+     "why": "mwenye fahari is correct but not frequent; people more often use the verb kujivunia, as in s:feelings:5."
+    },
+    {
+     "id": "w:describing:beautiful",
+     "why": "nzuri is also the word for good (marked @same_word). A reviewer could prefer maridadi, ya kupendeza or mrembo."
+    },
+    {
+     "id": "w:greetings:sorry",
+     "why": "nisamehe was chosen so that it differs from samahani (excuse me). For a small mistake many people simply say samahani."
+    },
+    {
+     "id": "w:greetings:good morning",
+     "why": "habari za asubuhi or habari ya asubuhi: both are common, and usage differs between Tanzania and Kenya. The same applies to good afternoon and good evening."
+    },
+    {
+     "id": "w:home:bag",
+     "why": "begi is the word in most sentences, but the paper bag in s:environment:5 is mfuko. Kenyan speakers may prefer mkoba or mfuko."
+    },
+    {
+     "id": "w:places:park",
+     "why": "bustani also means garden; there is no other short everyday word for a town park."
+    },
+    {
+     "id": "w:places:station",
+     "why": "kituo cha treni was preferred to stesheni, which railways also use."
+    },
+    {
+     "id": "w:places:restaurant",
+     "why": "mkahawa was chosen; in Tanzania mgahawa is more frequent (given in also=)."
+    },
+    {
+     "id": "w:cooking:sour",
+     "why": "chachu can also mean yeast or fermented; some speakers say kali for a lemon taste."
+    },
+    {
+     "id": "w:cooking:spicy",
+     "why": "yenye pilipili is a phrase; kali is the short word but also means sharp or fierce."
+    },
+    {
+     "id": "w:actions2:dance",
+     "why": "kucheza ngoma, kucheza muziki and kucheza dansi are all used. Please check which is most neutral, also in s:actions2:6."
+    },
+    {
+     "id": "s:describing:6",
+     "why": "kaka yake mdogo for a younger brother is common today, but strict usage is mdogo wake wa kiume."
+    },
+    {
+     "id": "t:photo:2",
+     "why": "dada yangu mdogo for a younger sister is common today, but strict usage is mdogo wangu wa kike. The same question applies to dada alone in t:photo:6 and t:lin:3."
+    },
+    {
+     "id": "t:interview:4",
+     "why": "ami is the exact standard word for the father's brother. Many people say baba mdogo or baba mkubwa, or loosely mjomba."
+    },
+    {
+     "id": "s:questions:4",
+     "why": "lini asks for the day or date. For a clock time people would say Treni inaondoka saa ngapi."
+    },
+    {
+     "id": "s:greetings:4",
+     "why": "Nzuri, asante answers Habari yako. Sijambo, asante would be the answer to Hujambo."
+    },
+    {
+     "id": "s:body:7",
+     "why": "Ninahisi baridi miguuni; speakers may prefer Nasikia baridi miguuni."
+    },
+    {
+     "id": "s:health:10",
+     "why": "karanga are mainly peanuts; there is no everyday word for all nuts."
+    },
+    {
+     "id": "s:technology:3",
+     "why": "Betri ya simu imeisha chaji: please confirm this wording in Tanzania and Kenya."
+    },
+    {
+     "id": "s:shopping:7",
+     "why": "lina bei rahisi kuliko sokoni for a cheaper shop; bei nafuu is an alternative."
+    },
+    {
+     "id": "t:phone:2",
+     "why": "Mambo Lin! Habari yako? mixes an informal and a neutral greeting."
+    },
+    {
+     "id": "t:clothes:1",
+     "why": "koti kama hili la saizi kubwa zaidi: please check that this is the natural way to ask for a bigger size."
+    },
+    {
+     "id": "x:sourceai",
+     "why": "Please check mzungumzaji asilia for native speaker."
+    },
+    {
+     "id": "u:community",
+     "why": "Jamii na uraia (community and citizenship) is a free translation of Community and public life."
+    }
+   ]
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "x:check",
+     "severity": "minor",
+     "problem": "\"Angalia jibu\" reads as \"look at / see the answer\", as if the button showed the solution. The button checks the learner's answer. \"Kagua\" is the verb for checking and matches \"kukaguliwa\" already used in x:sourceai.",
+     "new_line": "x:check | Kagua jibu"
+    },
+    {
+     "id": "x:tomany",
+     "severity": "minor",
+     "problem": "\"kwa watu wengi\" means \"to many people\" (a crowd). The plural forms karibuni, asanteni and kwaherini are already used for two people, so a learner would misunderstand the label.",
+     "new_line": "x:tomany | kwa watu zaidi ya mmoja"
+    },
+    {
+     "id": "x:englishnote",
+     "severity": "minor",
+     "problem": "\"Maelezo haya yako\" is first read as \"these explanations of yours\", because yako is also the possessive \"your\" (and stands as such at the end of the same sentence). \"yameandikwa kwa Kiingereza\" is clear and is the normal way to say it.",
+     "new_line": "x:englishnote | Maelezo haya yameandikwa kwa Kiingereza kwa sababu bado hayajatayarishwa katika lugha yako."
+    },
+    {
+     "id": "w:questions:why",
+     "severity": "minor",
+     "problem": "also=mbona is not an equal everyday word for a neutral \"why\". It shows surprise or reproach (\"how come?\"), as the file's own @keep line for this id says. A learner who uses it instead of kwa nini can sound accusing. Remove the also field.",
+     "new_line": "w:questions:why | kwa nini"
+    }
+   ],
+   "remarks": "I read swh.txt, the worksheet, and the rule and master files completely, and checked every u:, w:, d:, n: and x: line and all @ decisions. The quality is high. I found no serious error: noun classes, plurals, number words, class 9 adjective forms, spelling and speaker names are right.\n\nA script check found no missing or extra ids, no duplicate ids, and no non-ASCII or stray-space problems. All six pairs of identical words inside one topic are covered by a true @same_word line, and every @keep id exists.\n\nIf the x:englishnote correction is taken, \"yameandikwa\" may have to be added to an @known line.\n\nPoints I looked at and left unchanged, because they are acceptable:\n- u:nature \"Asili na hali ya hewa\": asili also means \"origin\". \"Mazingira ya asili na hali ya hewa\" would be a little clearer, but the present title is understood.\n- w:weather:spring: \"majira ya machipuko\" is an equally common name and could be added as also=. The present text is correct.\n- w:describing:hot \"moto\": right as a predicate. Before a noun people say \"ya moto\" (chai ya moto), which could be explained in the grammar part.\n- w:feelings:brave also=hodari: in today's use it mostly means capable or hard-working, but dictionaries also give \"brave\".\n- @keep w:greetings:good afternoon says masalkheri is only for the evening. Some dictionaries, including the worksheet, also give it for the afternoon. The choice of \"habari za mchana\" is right anyway.\n\nThe s: and t: lines were outside my task. I read them only for consistency with the word list and saw no serious problem there."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "s:greetings:11",
+     "severity": "minor",
+     "problem": "This is the only polite yes-no request with unaweza/ninaweza/tunaweza that lacks 'Je,'. The file's own convention wants Je where the question could be read as a statement, and 'Unaweza kurudia' can also mean 'You can repeat'. All parallel lines have it (s:actions:4, s:cooking:6, s:freetime:8, s:technology:6, t:class:3). This change makes the pattern consistent for beginners. The rest of the sentence is right.",
+     "new_line": "s:greetings:11 | Je, unaweza kurudia, tafadhali?"
+    }
+   ],
+   "remarks": "I read all s: and t: lines (420, titles included) against the English master, plus the w: lines and the rules. No ids are missing or extra, and I found no format faults.\n\nI found no serious mistakes. Noun class agreement, animate agreement for animals and family words, Swahili clock times (saa mbili = 8:00, saa nne = 10:00, saa tisa na nusu = 3:30), negatives, object markers and singular/plural address are all correct. The conversations run naturally from line to line. No awoman/towoman forms are needed, because Swahili does not mark them.\n\nI considered these points and left them alone. They are acceptable, so please do not treat them as errors:\n- s:clothes:8 \"nguo za joto\" is understood as warm clothes. \"Nguo za kujikinga na baridi\" would be more explicit but harder.\n- s:health:10 \"karanga\" is strictly groundnuts, but it is the everyday word when people speak of a nut allergy.\n- s:questions:4 uses \"lini\" because the unit teaches that word. For a timetable, people also ask \"saa ngapi\".\n- s:describing:6 and t:photo:2 use \"kaka/dada ... mdogo\", which follows the file's convention. \"Mdogo wake\" and \"mdogo wangu\" are equally common.\n- t:interview:4 \"ami\" is correct for the father's brother. In Tanzania many people say \"baba mdogo\" or \"baba mkubwa\".\n- t:restaurant:5: the second question has no \"Je\", which is natural directly after a first question with \"Je\"."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 5,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "w:weather:spring",
+     "why": "majira ya kuchipua is a descriptive name for a season that East Africa does not have. It is understandable, but I could not check it against a source. Also used in s:weather:7 and t:farm:2."
+    },
+    {
+     "id": "w:weather:autumn",
+     "why": "majira ya vuli: vuli alone is the time of the short rains in East Africa, so some speakers may think of rain and not of falling leaves. Also used in s:weather:7 and t:farm:4."
+    },
+    {
+     "id": "w:food:apple",
+     "why": "tufaha is standard, but tofaa, tufaa and the English loan are also in use. No single form is certain to be the most frequent in both Tanzania and Kenya."
+    },
+    {
+     "id": "w:actions2:dance",
+     "why": "kucheza ngoma can suggest traditional drum dancing; kucheza muziki and kucheza dansi are given as also. A native speaker should say which is most neutral, also for s:actions2:6."
+    },
+    {
+     "id": "s:health:10",
+     "why": "karanga is mainly peanuts. Swahili has no everyday word for all nuts, so the sentence is narrower than the English, which matters for an allergy."
+    },
+    {
+     "id": "s:clothes:8",
+     "why": "nguo za joto is used for warm clothes in health advice, but a few speakers could prefer nguo nzito or nguo za kujikinga na baridi."
+    },
+    {
+     "id": "t:phone:2",
+     "why": "Mambo Lin! Habari yako? puts a youthful greeting and a neutral one together. It is possible between friends, but a native speaker could prefer one of them."
+    },
+    {
+     "id": "s:health:4",
+     "why": "I changed Je, unaumwa? to Je, wewe ni mgonjwa? No editor asked for this. In Tanzania unaumwa is also a very natural question to a friend who is ill."
+    }
+   ],
+   "summary": "The Swahili file data/langcourse/core/swh.txt is finished: the last check shows 0 form errors and 0 open flags (106 flagged, all 106 kept with a reason).\n\nCorrections: all 5 from the two editors are right, and all 5 were already in the file when I started, so I only confirmed them. They are s:greetings:11, x:check, x:tomany, x:englishnote and w:questions:why. None was rejected.\n\nMy own change: s:health:4 is now \"Je, wewe ni mgonjwa?\" instead of \"Je, unaumwa?\". The word list teaches mgonjwa for ill, s:smallwords:7 uses it too, and s:health:1 uses kuumwa for pain, so the old question could be read as \"are you in pain?\".\n\nFlags: the first check run had 42 open flags. I read each one. One led to the change above, one was a correct word form that I added to an @known line (yameandikwa), and 40 were correct texts that I kept with a reason. Most of those 40 came from Swahili clock time, or from the model leaving out or misreading words. I also read all other texts against the English master and found no further mistakes.\n\nUncertain points of the writer: I kept the present text for all of them. The ones that still need a native speaker are in the uncertain list.\n\nAudit: built after the last change with seed 9012, in data/_cache/langcourse/audit/9012-swh (591 words, 420 sentences, 28 planted mistakes). I did not open the key.\n\nNetwork: during my first check run the proxy log showed two refused connections, to en.wiktionary.org and ha.wikipedia.org. Checks for other languages seemed to be running on the machine at the same time, so I cannot say which process made them. I ran the last check with the model hub set to offline."
+  }
+ }
+}

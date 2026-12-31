@@ -1,0 +1,38 @@
+{
+ "language": "dan",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "765260ab00",
+     "severity": "minor",
+     "problem": "Adjectives in -ig normally take -ere in Danish: høflig, høfligere. \"Mere høfligt\" is understood but sounds like a word-for-word copy of \"more polite\".",
+     "new_text": "Det er høfligere at sige {0}: {1}"
+    },
+    {
+     "key": "514382a2f2",
+     "severity": "minor",
+     "problem": "Same point: the normal comparative is høfligere, not \"mere høfligt\".",
+     "new_text": "Et spørgsmål lyder høfligere end en ordre: {0}"
+    },
+    {
+     "key": "40301238d2",
+     "severity": "minor",
+     "problem": "\"Den nægtende form skal have don't\" copies \"The negative needs ...\" word for word and is unnatural: a form does not \"have\" the word. The other texts about negatives say \"I nægtende sætninger ...\", so this one should too.",
+     "new_text": "I nægtende sætninger skal man bruge {0}."
+    }
+   ],
+   "remarks": "I read the three files completely and checked all 499 texts with their fragments filled in, also the texts that are used in more than one lesson. A script check found the same keys on both sides, the same placeholders in every text, no double keys and no stray spaces or quotation marks. I judged the Danish from my own knowledge; there was no Danish dictionary on the machine to look things up in. I found no serious mistakes: the explanations are right and complete, the school words (udsagnsord, tillægsord, navneord, ental, flertal, nutid, datid, vokal, konsonant, stavelse) are used the same way everywhere, du and man are used consistently and neutrally, and the startkomma is right throughout.\n\nLooked at closely and left, because they are correct or a matter of taste:\n- 3cc599886b and a0bd729e33 (Eksempel på et ord, Eksempler på ord): clear as table headings; the compound Eksempelord would also work for both.\n- 4a68963756 (efter den hele time): a little unusual, but clear next to the clock table.\n- 08d21e886e (Jeg skal arbejde i morgen): the natural everyday sentence for \"I have to work tomorrow\".\n- 3e894f61ed (personer og kontorer): kontorer is close to the English, but correct and easy for children.\n- ae41e7d34e and 471c2c79a1 (fru Lee): follows the stated convention, since Danish has no everyday title like Ms.\n\nThe same result is saved in work folder/dan/res_explain_review.json. No other file was changed."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 3,
+   "rejected": [],
+   "summary": "I accepted and applied all three of the editor's corrections in data/langcourse/bank/dan.txt:\n- 765260ab00: \"Det er høfligere at sige {0}: {1}\"\n- 514382a2f2: \"Et spørgsmål lyder høfligere end en ordre: {0}\"\n- 40301238d2: \"I nægtende sætninger skal man bruge {0}.\"\n\nI also made one change of my own, which the editor had looked at and left. In 4a68963756, \"efter den hele time\" is unusual Danish for the hour on the clock. It now reads \"Brug {0} i de første tredive minutter af timen. Derefter skal du bruge {1} og den næste time.\"\n\nFinal check on the finished file: 499 texts, missing 0, form_errors 0, open_flags 0. The automatic back-translation accepted 367 of the 412 texts it compared.\n\nI read all 47 texts flagged in the first full run. One already had a \"@keep\" line (3b4a8fd149), and one was the text I reworded, which is no longer flagged. The other 45 are correct Danish, so I added a \"@keep\" line with a specific reason for each. The usual causes were that the model translated only the first sentence, did not know the Danish school words, or read English fragments such as \"is\" or \"to\" as Danish words. The final run flags 46 texts, all covered by \"@keep\" lines. That judgement of the Danish is mine; no native speaker or dictionary was used beyond the word lists in the check.\n\nThe check program was changed by someone else while I was working. My first two full runs reported \"missing: 458\". None of those were among the 499 texts of this English course. The current version counts such texts separately as \"missing_of_other_courses\" (1627 in the last run). I did not translate them because they are outside this task.\n\nThe audit command (bank 9219 dan) ran without errors and wrote data/_cache/langcourse/audit/9219-dan/part_a_explanations.txt with 499 texts, 28 of them with planted mistakes. I did not open the answer key. The audit itself has not been read or scored yet.\n\nThe only project file I edited is dan.txt; the check and audit commands wrote their own output files."
+  }
+ }
+}

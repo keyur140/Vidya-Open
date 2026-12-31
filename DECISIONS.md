@@ -3910,3 +3910,138 @@ status, the SHA-256 of each page and its lines about licence and reuse. No Claud
 The author agreed to use official word lists, such as the EU term base, to check the words of the next languages. Before any list is
 used, a small program on GitHub checks that each site allows it and reads what its licence says. Only clearly open lists are used,
 and only to pick the right words.
+
+
+## D90 (2026-12-27, London): full language courses: English basics, then a course for each app language
+
+**What the author asked.** On 27 Dec at 12:17 the author asked for language courses that cover "each hole lang maybe so anyone can learn
+language". Two courses of work were proposed: (A) an English basics course with explanations in every app language, (B) a course for each
+app language. The author answered at 12:20 "I guess A and B both max perfection" and at 12:30 "All has to be max perfect okay".
+
+**Outside the registered plan.** This is an addition to the app. It is not part of the study registered on OSF (osf.io/2ge6c). It changes no
+registered hypothesis, data set, threshold or result, and no study uses its texts.
+
+**The design.**
+1. One shared master in English (`data/langcourse/core/`): 479 words in 27 topics, 33 numbers, 227 sentences, 16 conversations, 11 reading
+   texts and the 38 words of the course screens. Every text has an id. It is written once in every language. The text of the language that a
+   person speaks is the meaning; the text of the language that the person learns is the lesson. So every pair of languages works.
+   445 of the 479 words have a picture.
+2. Lessons for each taught language (`data/langcourse/lessons/<iso>.txt`): writing, sounds, grammar, reading. The explanations are in English
+   and the pieces of the taught language stand in numbered places, so they are never translated.
+3. The explanations are translated once per speaker language (`data/langcourse/bank/<iso>.txt`). All courses share a plan and a list of
+   explanation sentences (`lessons/phrases.txt`), so one translation serves many courses.
+4. The app shows an explanation in English, and says so, wherever a translation is missing.
+
+**Who wrote the texts.** AI (Claude) wrote the English master, the translations and the lessons. They are not machine-translation output of
+NLLB, and the 12 machine-translated sentences of D23 are replaced. No native speaker has checked them. The app says so on every course.
+
+**Checks, in this order, for each language except English.**
+- Evidence before writing: for every word a sheet with what people wrote in dictionaries (table of sources below).
+- Writing, then editors, then a chief editor who decides about every remark. The shared texts had two editors (words; sentences), the lessons had two
+  editors (facts; teaching) and a solver, the explanations had one editor. The remarks and decisions are in `data/langcourse/review/`. Two gaps: for the
+  Hindi lessons the chief editor's report was lost when the program stopped, but a program found that all 90 proposed corrections had been made; for the
+  English lessons the 129 remarks are kept, but not the decision about each one.
+- `vidya/langcourse/check.py`: every text there, right script, reading help, punctuation, no two equal words in one topic (a quiz would have two
+  right answers); every word looked up in dictionaries and word lists; every sentence of three or more English words translated back to English with
+  the open model NLLB-200 and compared with the English. The sentence passes if each of the two follows from the other (two-way entailment at least 0.70) or if they
+  share many of the same short pieces of letters (chrF at least 0.60). 8,898 sentences and forms of sentences were compared; 906 were below both limits. For the
+  8,652 longer explanations (412 in each language) both limits are 0.50, because the model translates sentences about words and letters less well;
+  806 were below. Every flag was read, and the text was corrected or kept with a written reason.
+- `vidya/langcourse/lesson_check.py` for the lessons, and a separate solver who answered every question of the first version (3,514) without seeing
+  the solutions. Questions that were added or changed later had no solver; the blind auditors read them together with the answer that is marked as right.
+- Blind audits (`scripts/langcourse/audit.py`): a reader who does not know how the texts were made reports every mistake. Some texts have a
+  planted mistake. Pass = no serious mistake in the other texts and at least 80 % of the planted ones found. A failed audit is kept, and every
+  corrected text is read again in a new audit. A text with a planted mistake is not seen in its real form in that audit, so it is read again in another
+  one. `python3 scripts/langcourse/audit.py unread hin` lists texts that no auditor has read as they are now; a test in `tests/test_core.py` demands that
+  there are none.
+- `review/native/courses/<iso>.json`: what a native speaker should look at first.
+
+English is the master. Its 53 lessons had two readers, a solver and blind audits. Its words, sentences and conversations were read by the same readers, and by every
+auditor next to the translation, but had no audit of their own. The dictionary and back-translation checks do not run on English, and there is no list
+for native speakers of English yet.
+
+**Sources and licences.** What was downloaded, when, and the SHA-256 of every file: `data/langcourse/evidence_sources.json`.
+
+| Source | Used for | Licence |
+|---|---|---|
+| English Wiktionary (kaikki.org copy) | translations, gender, plural, word lists | CC BY-SA 4.0 |
+| World Loanword Database 4.0 (doi 10.5281/zenodo.5139859) | word evidence | CC BY 4.0 |
+| NorthEuraLex 0.9, lexibank 4.0 (doi 10.5281/zenodo.5121268) | word evidence | CC BY-SA 4.0 |
+| Intercontinental Dictionary Series 4.4 (doi 10.5281/zenodo.23245041) | word evidence | CC BY 4.0 |
+| Grambank 1.0.3 (doi 10.5281/zenodo.7844558) | facts about grammar for the lesson writers | CC BY 4.0 |
+| Unicode CLDR | letters, days, months, number spelling | Unicode licence |
+
+The author suggested material from official language authorities. Their courses are copyrighted, so nothing was copied from them.
+
+**What the checks and audits can and cannot show.** For Dari the dictionaries describe Persian in general, mostly the Persian of Iran; for Pashto one of the lists
+(NorthEuraLex) is Northern Pashto, while the course is written as Southern Pashto. So a confirmed word can still be the wrong word for the place. Writers, editors and auditors are AI models of one family. They can share a blind spot, so a passed
+audit is not the word of a native speaker. The planted mistakes show only how carefully a reader read. This is why every course says
+"Written by AI and checked by machine. No native speaker has checked it yet."
+
+**Results on 31 December 2026.** 22 languages have the shared texts. 14 languages have lessons: English (53), Arabic (47), Bengali (48), Danish (47), French (48), Gujarati (47), Hindi (46), Indonesian (44), Mandarin Chinese (47), Portuguese (46), Russian (45), Spanish (47), Swahili (45) and Urdu (46); together 656 lessons and 3580
+questions. The explanations of the English course are there in 21 languages. 232 blind audits were shown 65,374 texts and found 2,214 of
+2,238 planted mistakes; 7 audits failed (they are kept, and the table shows them). Remarks of audits that were read and not followed: 30, each
+with its reason in `data/langcourse/review/audit_remarks_kept.txt`; every other remark was followed.
+
+The numbers are the numbers of the audits: 9018 is `runs/langcourse/audit/9018-afr.json`. "-" means that there was no such audit. The last column counts 512 entries
+(479 words and 33 numbers). The translation tables of Wiktionary and its own entries in the language count as one source.
+
+| Language | Audits of the shared texts | Audits of the explanations | Audits of the lessons | Later small audits (corrected texts and texts that had a planted mistake) | Entries that two or more sources / one source / no source confirm |
+|---|---|---|---|---:|---:|
+| Afrikaans | 9018: passed | 9218: passed | - | 6 | 32 / 436 / 44 |
+| Amharic | 9016: passed | 9216: passed | - | 4 | 11 / 330 / 171 |
+| Arabic | 9005: passed | 9205: passed | 9105: passed | 9 | 262 / 234 / 16 |
+| Bengali | 9007: passed | 9207: passed | 9107: passed | 9 | 171 / 275 / 66 |
+| Catalan | 9021: passed | 9221: passed | - | 7 | 334 / 167 / 11 |
+| Danish | 9019: passed | 9219: passed | 9119: passed | 10 | 338 / 156 / 18 |
+| Dari | 9014: passed | 9214: passed | - | 5 | 240 / 217 / 55 |
+| English | - | - | 9100: passed | 4, 1 failed | - |
+| French | 9004: passed | 9204: passed | 9104: passed | 11 | 340 / 165 / 7 |
+| Gujarati | 9002: passed | 9202: passed | 9102: passed | 10 | 28 / 362 / 122 |
+| Hausa | 9015: passed | 9215: passed | - | 11, 1 failed | 228 / 135 / 149 |
+| Hindi | 9001: passed | 9201: passed | 9101: passed | 9 | 241 / 227 / 44 |
+| Indonesian | 9011: passed | 9211: passed | 9111: passed | 7 | 291 / 196 / 25 |
+| Malay | 9020: passed | 9220: passed | - | 4 | 33 / 433 / 46 |
+| Mandarin Chinese | 9006: passed | 9206: passed | 9106: passed | 6 | 176 / 213 / 123 |
+| Pashto | 9013: passed | 9213: FAILED, 0 serious; 9263: passed | - | 5 | 185 / 211 / 116 |
+| Portuguese | 9008: passed | 9208: passed | 9108: passed | 9, 2 failed | 336 / 170 / 6 |
+| Russian | 9009: passed | 9209: passed | 9109: passed | 12 | 260 / 236 / 16 |
+| Spanish | 9003: passed | 9203: passed | 9103: passed | 14 | 343 / 160 / 9 |
+| Swahili | 9012: passed | 9212: passed | 9112: passed | 7 | 291 / 153 / 68 |
+| Swedish | 9017: FAILED, 2 serious; 9317: passed | 9217: passed | - | 5 | 331 / 171 / 10 |
+| Urdu | 9010: passed | 9210: passed | 9110: passed | 10, 1 failed | 29 / 442 / 41 |
+
+Every audit, with each remark, is in `runs/langcourse/audit/`. What the auditors read, which texts had a planted mistake, and what they answered is in
+`runs/langcourse/audit/raw/`. The checks by program are in `runs/langcourse/check/`. A word that no dictionary confirms is not wrong: small languages have small dictionaries. Those words are on the list for
+native speakers (`review/native/courses/`).
+
+**What the failed audits were.** 9017 (Swedish): two serious mistakes. "To want" was given as "vilja", which needs "ha" before a thing, and "to go"
+as a word that only means to go by vehicle. Both were corrected and a complete new audit (9317) passed. 9908 (Portuguese, a small audit of new words for a
+woman): no serious mistake, but the reader found only 3 of the 4 planted ones, which is below 80 %. The same texts passed in audit 9958. 9915 (Hausa): the
+reader reported the reading help of one word as a serious mistake and asked for "mālàmī", which is what the text already said, letter by letter. The reader was wrong, but
+the audit counts as failed, because the rule was written before; the same texts passed in audit 9965. 9213 (Pashto explanations): no serious mistake, but only 22 of 28 planted ones found (79 %). Some planted texts were no real mistakes: they were
+translations of a neighbour sentence with nearly the same meaning ("With X we say Y" and "With X we use Y"). From then on a planted text has to differ in at
+least two content words (`scripts/langcourse/audit.py`, `content`), and a complete new audit of the 499 texts was made (9263). 10110 (Urdu, a small audit): one
+serious remark. The story of the train journey is told by Daniel, a man, and the reader asked for the form of a woman. The note of the text says who tells it, but the reader
+got single lines without that note. The text was not changed. From then on a sheet with single lines of a text starts with the whole English text and its note, and the
+same lines were read again in audit 10410. 10508 (Portuguese explanations, a small audit): one serious mistake among the texts around the changed ones. "Many" as the heading
+of a column was "Vários" (several); a full audit had not seen it. It is "Muitos" now and was read again in audit 10708. 10600 (English lessons, a small audit): one serious remark,
+because the title of a lesson had an empty place "{0}". The app fills that place; the sheet for the reader did not. The program that writes the sheets was corrected, and the lesson was read again in audit 10800.
+
+**What is not there yet.** Lessons for Afrikaans, Amharic, Catalan, Dari, Hausa, Malay, Pashto and Swedish. Most explanations of the lessons other than English are in English; the app says so on the page. The data have the gender
+of nouns and the measure words of Chinese, Indonesian and Malay, but the word cards do not show them yet, except where the article shows the gender. These things follow. Later changes
+of the texts are recorded as addenda here.
+
+**A review before the release.** Four AI reviewers read the app code, the programs and these documents and used the app in a browser. Other reviewers checked
+the findings of the first three; those from the browser were checked while they were corrected. Confirmed and corrected before the release were, among others: single words were spoken at full speed; the letter cards of Spanish, Portuguese and Indonesian lacked
+letters; a course that could not be downloaded was called "not yet available"; old progress of Chinese and Swahili learners went to the wrong sentences; an answered question could
+come back over another screen; answers with reading help could not be read on coloured buttons; the note about AI was missing on the English course.
+
+**Found on the way.** Three mistakes that were in releases 0.1.0 and 0.2.0: `ISSUES.md` rows LC1, LC2 and LC3.
+
+#### In plain words (D90)
+"Learn a language" was a list of words. Now it is a course. In 22 languages there are 479 words, 33 numbers, 227 sentences, 16 conversations and
+11 short texts to read, and each of them exists in every one of these languages, so a person can learn any of them from any other. For 14 languages there
+are also lessons that explain the writing, the sounds and the grammar, with questions. The English lessons are explained in 21 languages; the other lessons are explained mostly in English for now. AI wrote all
+of it. Dictionaries, programs and other AI readers checked it, and readers who did not know how it was made looked for mistakes. What nobody has done yet
+is what matters most: native speakers have not read it. The app says so, and for each of the other 21 languages there is a list of what they should look at first.

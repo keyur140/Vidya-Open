@@ -1,0 +1,1850 @@
+{
+ "language": "dan",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "if",
+     "severity": "serious",
+     "line": "q: ___ det regner i morgen, bliver vi hjemme. | Hvis* | Da | Men",
+     "problem": "Two right answers. \"Da\" also means \"as, since\" (a reason), so \"Da det regner i morgen, bliver vi hjemme\" (As it is raining tomorrow, we will stay at home) is correct Danish. \"At\" is wrong here in every reading.",
+     "new_line": "q: ___ det regner i morgen, bliver vi hjemme. | Hvis* | At | Men"
+    },
+    {
+     "lesson": "if",
+     "severity": "serious",
+     "line": "q: ___ jeg var lille, boede vi i en landsby. | Da* | Når | Hvis",
+     "problem": "Two right answers. \"Hvis jeg var lille, boede vi i en landsby\" is a correct sentence about something not real (If I were small, we would live in a village). \"Men\" is always wrong here, and the contrast da / når stays.",
+     "new_line": "q: ___ jeg var lille, boede vi i en landsby. | Da* | Når | Men"
+    },
+    {
+     "lesson": "now",
+     "severity": "serious",
+     "line": "q: ___ regner i dag. | Det* | Den | Han",
+     "problem": "Two right answers. \"regne\" also means \"to do sums, to calculate\", so \"Han regner i dag\" (He is doing sums today) is correct. \"sne\" has only the weather meaning and is in the table of this lesson.",
+     "new_line": "q: ___ sner i dag. | Det* | Den | Han"
+    },
+    {
+     "lesson": "me",
+     "severity": "serious",
+     "line": "r: ~she | hun | hende | /ˈhɛnə/",
+     "problem": "Wrong vowel. \"hende\" has the short /e/ of \"inde\" and \"kvinde\" (it rhymes with them), not the /ɛ/ of \"hest\". In the system of this file it is /ˈhenə/.",
+     "new_line": "r: ~she | hun | hende | /ˈhenə/"
+    },
+    {
+     "lesson": "many",
+     "severity": "serious",
+     "line": "p: When the word for many has no ending {0}, \"the\" is {1}: {2}. || -e, -er || -ene || dyr – dyrene, børn – børnene",
+     "problem": "The two rules in the lesson (-ne after -e and -er, -ene after no ending) give a wrong form for the large group of words for people in -er: lærere + -ne would be \"lærerene\". The table then shows \"lærerne\" without any explanation. One line with the shared sentence about the lost e is needed.",
+     "new_line": "p: When the word for many has no ending {0}, \"the\" is {1}: {2}. || -e, -er || -ene || dyr – dyrene, børn – børnene\np: Some words lose the {0} before the ending: {1}. || e || lærere – lærerne, sælgere – sælgerne"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "serious",
+     "line": "p: When the time comes first, the verb still comes second: {0} || I dag arbejder jeg.",
+     "problem": "The short answer with \"gør\" is not taught anywhere, although it is needed after every question with a normal verb (Spiser du kød? Arbejder du i dag?). With only the rule of the lesson \"yesno\" the learner says \"Ja, det spiser jeg\", which is wrong as a short answer. Keep the line and add one after it.",
+     "new_line": "p: When the time comes first, the verb still comes second: {0} || I dag arbejder jeg.\np: In a short answer we use {0} for most other verbs: {1} || gør || Spiser du kød? Ja, det gør jeg. Bor du her? Nej, det gør jeg ikke."
+    },
+    {
+     "lesson": "yesno",
+     "severity": "minor",
+     "line": "p: To answer, we often say the verb again: {0} || Er du træt? Ja, det er jeg. Har du en bil? Ja, det har jeg.",
+     "problem": "\"We say the verb again\" is true for er, har, kan, vil, skal and må, but not for other verbs: the answer to \"Spiser du kød?\" (food:4) is \"Ja, det gør jeg\", not \"Ja, det spiser jeg\". The rule must be limited to the verbs that it is true for. (The answer with gør is proposed for the lesson \"everyday\", where the verb is taught.)",
+     "new_line": "p: With {0} we say the verb again in the answer: {1} || er, har || Er du træt? Ja, det er jeg. Har du en bil? Ja, det har jeg."
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "q: ~Which letter has this sound: {0}? | j* | g | h || /j/",
+     "problem": "\"g\" is not a safe wrong answer: g is /j/ in \"regn /ʁɑjˀn/\" and \"jeg /jɑj/\", which this course teaches itself in part 3. \"h\" is not safe either, because \"hj\" is /j/ in \"hjerte\".",
+     "new_line": "q: ~Which letter has this sound: {0}? | j* | f | l || /j/"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "p: After {0} and at the end of a word, the letters {1} have no puff of air: {2}. || s || p, t, k || ske /skeˀ/, nat /nat/, tak /tʰɑk/",
+     "problem": "The rule is not complete: p, t, k also have no puff of air in the middle of a word before a weak vowel. The next lessons show this without an explanation (suppe /ˈsɔpə/, sukker /ˈsɔkɐ/, søster, hjerte /ˈjɛɐtə/). \"usually\" is needed because of words such as computer /kʰʌmˈpʰjuːtɐ/ and betale.",
+     "new_line": "p: After {0}, in the middle and at the end of a word, the letters {1} usually have no puff of air: {2}. || s || p, t, k || ske /skeˀ/, suppe /ˈsɔpə/, nat /nat/, tak /tʰɑk/"
+    },
+    {
+     "lesson": "letters4",
+     "severity": "minor",
+     "line": "r: z | /s/ | zebra | /ˈseːbʁa/ | ~a zebra",
+     "problem": "After r the letter a is always the back vowel /ɑ/ in standard Danish, also when it is weak: zebra /ˈseːbʁɑ/. The file separates /a/ and /ɑ/ everywhere else.",
+     "new_line": "r: z | /s/ | zebra | /ˈseːbʁɑ/ | ~a zebra"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: After the verb we use {0}, not {1}. || mig || jeg",
+     "problem": "Not true as a rule about the place: \"jeg\" very often stands after the verb (I dag arbejder jeg. Nej, det er jeg ikke.), and the lessons before this one teach exactly that. The shared sentence about who receives the action says the true reason. (The headings \"Before the verb\" and \"After the verb\" of the table have the same weakness.)",
+     "new_line": "p: The word {0} shows who receives the action: {1} || mig || Kan du hjælpe mig?"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "m: Kan du hjælpe jeg? => Kan du hjælpe mig? || After the verb we use {0}, not {1}. || mig || jeg",
+     "problem": "The reason is not the real reason, see the line \"After the verb we use mig, not jeg\": after a verb \"jeg\" is often right (I dag arbejder jeg).",
+     "new_line": "m: Kan du hjælpe jeg? => Kan du hjælpe mig? || Here we need {0}, not {1}. || mig || jeg"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "p: When a verb ends in {0}, this form ends in {1}: {2}. || -e || -ede || arbejde – arbejdede, vente – ventede",
+     "problem": "False as it stands: nearly all verbs end in -e, also those with -te in the next line (spise – spiste). It is the larger group of verbs, not the verbs in -e, that takes -ede (also bo – boede in the table, which does not end in -e).",
+     "new_line": "p: Most verbs have the ending {0}: {1}. || -ede || arbejde – arbejdede, vente – ventede"
+    },
+    {
+     "lesson": "perfect",
+     "severity": "minor",
+     "line": "q: Vi ___ hende i går. | så* | har set | set",
+     "problem": "\"har set\" is not a safe wrong answer: Danes do say \"Vi har set hende i går\" when the result matters now, so it is not wrong for every speaker. The form for now is always wrong with \"i går\".",
+     "new_line": "q: Vi ___ hende i går. | så* | ser | set"
+    },
+    {
+     "lesson": "future",
+     "severity": "minor",
+     "line": "q: Toget kører ___ ti minutter. Skynd dig! | om* | siden | på",
+     "problem": "\"på ti minutter\" is correct Danish for how long the trip takes (Toget kører på ti minutter), so \"på\" is not clearly wrong. \"til\" is wrong in every reading.",
+     "new_line": "q: Toget kører ___ ti minutter. Skynd dig! | om* | siden | til"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "q: Vi har ___ børn. | ingen* | nej | aldrig",
+     "problem": "\"Vi har aldrig børn\" (We never have children, for example as guests) is a grammatical sentence, so \"aldrig\" is not a safe wrong answer. \"men\" is always wrong here.",
+     "new_line": "q: Vi har ___ børn. | ingen* | nej | men"
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "q: Bussen kom ikke, ___ vi tog toget. | så* | fordi | eller",
+     "problem": "\"Bussen kom ikke, fordi vi tog toget\" (The bus did not come because we took the train) is a correct sentence and possible, for example with a bus that was ordered. \"at\" is always wrong here.",
+     "new_line": "q: Bussen kom ikke, ___ vi tog toget. | så* | at | eller"
+    },
+    {
+     "lesson": "twoverbs",
+     "severity": "minor",
+     "line": "q: Det er koldt. Tag din frakke ___! | på* | ind | til",
+     "problem": "\"Tag din frakke ind!\" is correct Danish for \"Bring your coat inside!\" and is possible when it is cold outside. \"ved\" is wrong in every reading.",
+     "new_line": "q: Det er koldt. Tag din frakke ___! | på* | ved | til"
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "p: Sometimes there is an extra {0} between the two words: {1}. || s || fødselsdag, arbejdsdag",
+     "problem": "\"arbejdsdag\" is not a good example for an extra s between two words: the first word is \"arbejde\", which also loses its -e here. \"landsby\" (land + s + by) shows the rule exactly, and all its parts are shared words.",
+     "new_line": "p: Sometimes there is an extra {0} between the two words: {1}. || s || fødselsdag, landsby"
+    }
+   ],
+   "missing": [
+    "Short answers with gør for normal verbs: Spiser du kød? Ja, det gør jeg. / Nej, det gør jeg ikke. (A new line for the lesson everyday is among the corrections.)",
+    "The difference between synes and tror (A2, used every day): Jeg synes, at bogen er god (my opinion). Jeg tror, at han kommer (I am not sure). The shared words give only tænke for \"think\", and learners then say \"Jeg tænker, at ...\". The lesson join, next to the line about at, is the right place.",
+    "The last Monday: i mandags, i lørdags. The lesson time gives only på mandag for one day, but på mandag means the next Monday. A learner will say \"Jeg arbejdede på mandag\", which is wrong. The lesson past is the right place, next to i går and i sidste uge.",
+    "Saying which language you speak: Jeg taler lidt dansk. The word dansk is nowhere in the course."
+   ],
+   "remarks": "I read dan.txt, GUIDE.md, phrases.txt, the shared words, sentences and texts in Danish, the brief and the Grambank answers completely. Of the English course I read about the first third and the last lessons, and of the English master files only the sentences with their notes. A script check found that every ex: number and every =unit:word exists, that every {n} has its fragment and that every question has one marked answer and three different answers. I judged the Danish and the sounds from my own knowledge; no dictionary and no network were used.\n\nThe course is good. In the tables I found no mistake in genders, plurals, definite forms, adjective endings, past and third forms, comparison, numbers, clock times, ordinals or word order, and the commas follow the stated convention.\n\nLooked at closely and left:\n- \"Jeg har set ham i går\" as a wrong sentence (perfect): it is the normal school rule, although Danes sometimes say it. Only the question with the same point is changed.\n- \"... fordi han er ikke rask\" as a wrong sentence and answer (join, if): this order is heard in speech, but it is wrong in the standard language that the course teaches.\n- weekend with /v/ and quiz with /kʰv/: many Danes say /w/ and /kʰw/. I believe both are heard, but could not look them up.\n- meget /ˈmɑjəð/, tage /tʰæˀ/, sagde /ˈsæːə/: other everyday forms exist, these are correct.\n- \"Lin er en ven\": correct; a woman is often called veninde, as in the shared sentence feelings:1.\n- \"Vil du have te? Nej.\" is impolite, not ungrammatical; the reason in the line says so.\n\nTwo corrections (many, everyday) keep the old line and add a second line after it. New explanation sentences should also go into phrases.txt. The same result is saved in work folder/dan/res_lessons_facts.json. No other project file was changed."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "letters3",
+     "severity": "minor",
+     "line": "p: Keep the tip of your tongue behind your lower teeth and let the air go out softly: {0}. || mad /mað/, rød /ʁœðˀ/",
+     "problem": "The tip \"This sound does not exist in many other languages\" stands at the end of the lesson after twelve different sounds, so the learner cannot know which sound is meant. It belongs directly after the explanation of the soft d (the tip at the end goes away, see the next correction).",
+     "new_line": "p: Keep the tip of your tongue behind your lower teeth and let the air go out softly: {0}. || mad /mað/, rød /ʁœðˀ/\np: This sound does not exist in many other languages. Listen to it many times."
+    },
+    {
+     "lesson": "letters3",
+     "severity": "minor",
+     "line": "tip: This sound does not exist in many other languages. Listen to it many times.",
+     "problem": "\"This sound\" points at nothing here (the table above has twelve sounds). The sentence moves to its place after the soft d.",
+     "new_line": ""
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "p: When somebody says {0}, answer {1}. || tak || velbekomme",
+     "problem": "\"Selv tak\" is a very common everyday answer to \"tak\"; it is also in the shared words (also=selv tak), but the course never shows it, so the learner does not understand it.",
+     "new_line": "p: When somebody says {0}, answer {1}. || tak || velbekomme, selv tak"
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "p: When something hurts, use {0}: {1} || har ondt i || Jeg har ondt i maven.",
+     "problem": "The learner has just learnt that the ending -en, -et means \"the\" and now sees \"ondt i maven\" without any explanation why it is not \"my\". The shared sentence for this exists and is not used.",
+     "new_line": "p: When something hurts, use {0}: {1} || har ondt i || Jeg har ondt i maven.\np: With a part of the body we usually say \"the\", not \"my\": {0} || Jeg har ondt i hovedet. Hun har ondt i foden."
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "p: Some words change in their own way. Learn them by heart.",
+     "problem": "The questions of the lessons \"mine\" and \"me\" (Hvor er ___ briller? mine; Jeg kan ikke finde ___: dem) can only be answered by a learner who knows that briller is always plural. This is never said. The sentence comes from the English course.",
+     "new_line": "p: Some words change in their own way. Learn them by heart.\np: Some words are always plural: {0}. || briller, bukser, penge"
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "p: With many things, \"the\" is {0}: {1}. || -ne || blomster – blomsterne, huse – husene",
+     "problem": "By this rule the learner builds \"lærerene\" from lærere. The table shows lærerne, against the rule and without a word about it. The other words for people in -er (sælger, skrædder, kunstner) work in the same way.",
+     "new_line": "p: With many things, \"the\" is {0}: {1}. || -ne || blomster – blomsterne, huse – husene\np: There are exceptions: {0}. || lærere – lærerne"
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "p: After a number bigger than one, use the plural.",
+     "problem": "The mistakes and all six questions use to, tre or fire, but the numbers come only in the lesson \"numbers\" in the next stage. A small table is enough.",
+     "new_line": "p: After a number bigger than one, use the plural.\nth: Number | Word | Number | Word | Number | Word\nr: 2 | to | 3 | tre | 4 | fire"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "p: There are exceptions: {0}. || et sort bord, et glad barn, to små katte",
+     "problem": "The rule says -e with many things; the table then shows \"blå tasker\" without -e. This exception is missing in the list.",
+     "new_line": "p: There are exceptions: {0}. || et sort bord, et glad barn, to små katte, to blå tasker"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "p: After a short vowel, we often write the last consonant twice: {0}. || smuk – smukke, grøn – grønne",
+     "problem": "The forms gamle (table of this lesson) and sultne (example in the lesson \"no\") are used, but nothing explains why the e disappears. The sentence from the lesson \"articles\" fits.",
+     "new_line": "p: After a short vowel, we often write the last consonant twice: {0}. || smuk – smukke, grøn – grønne\np: Some words lose the {0} before the ending: {1}. || e || gammel – gamle, sulten – sultne"
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "p: The word {0} means \"his own\" or \"her own\": {1} || sin, sit, sine || Omar tager sin taske. Amina tager sine bøger.",
+     "problem": "The difference between sin and hans is the real difficulty for learners, and only one half is shown. The sentence of the lesson \"reflexive\" fits and makes the contrast clear.",
+     "new_line": "p: The word {0} means \"his own\" or \"her own\": {1} || sin, sit, sine || Omar tager sin taske. Amina tager sine bøger.\np: With {0} it is the same person, with {1} it is another person: {2} || sin || hans || Omar tager sin taske. Omar tager hans taske."
+    },
+    {
+     "lesson": "no",
+     "severity": "serious",
+     "line": "p: You can also say in this way that you do not have a thing: {0} || Jeg har ingen bil. Jeg har ingen brødre.",
+     "problem": "The sentence does not name the new word ingen, although a question asks for it, and \"in this way\" points back to the sentences about \"ikke\", so it misleads. The rule also leads to \"Jeg har ingen hus\": with an et-word people say \"ikke noget\".",
+     "new_line": "p: To say that you do not have a thing, you can also use {0}: {1} || ingen || Jeg har ingen bil. Jeg har ingen brødre.\np: For a word with {0} we say {1}: {2}. || et || ikke noget || Jeg har ikke noget hus."
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "q: Vi har ___ børn. | ingen* | nej | aldrig",
+     "problem": "\"Vi har aldrig børn\" is a possible sentence (we never have children, for example as guests), so the question can have two right answers.",
+     "new_line": "q: Vi har ___ børn. | ingen* | nej | et"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "serious",
+     "line": "p: A few very common verbs have their own forms. Learn them by heart: {0}. || være – er, have – har, gøre – gør, vide – ved",
+     "problem": "The lesson \"yesno\" teaches \"we often say the verb again\" with er and har only. With all the new verbs of this lesson the learner now answers \"Ja, det spiser jeg\". The normal short answer with gør (Ja, det gør jeg) is never taught in the whole course.",
+     "new_line": "p: A few very common verbs have their own forms. Learn them by heart: {0}. || være – er, have – har, gøre – gør, vide – ved\np: In a short answer we say {0} instead of most verbs: {1} || gør || Bor du her? Ja, det gør jeg. Arbejder du i dag? Nej, det gør jeg ikke."
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "p: The word for how often usually stands after the verb: {0} || Jeg drikker altid te.",
+     "problem": "The word \"også\" (also) is one of the most common words of level A1 and does not appear anywhere in the course.",
+     "new_line": "p: The word for how often usually stands after the verb: {0} || Jeg drikker altid te.\np: Words such as {0} stand in the same place: {1} || også, ikke || Jeg drikker også te. Jeg drikker ikke te."
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "r: hver dag | ~every day",
+     "problem": "\"i dag\" is used in this lesson (rule, mistake and question) without its meaning; \"også\" needs its meaning too.",
+     "new_line": "r: hver dag | ~every day\nr: i dag | =time:today\nr: også | ~also"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "ex: food:2, food:5, jobs:4, places:4, time:5, home:8",
+     "problem": "The short answer with gør needs an example with its meaning.",
+     "new_line": "ex: food:2, food:5, jobs:4, places:4, time:5, home:8\ne: Spiser du kød? Ja, det gør jeg. => Do you eat meat? Yes, I do."
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "p: For a person that you go to, use {0}: {1} || til || Jeg går til lægen.",
+     "problem": "The lesson says \"use til for the place that you go to\", and then the example says \"Børnene går i skole\"; later comes \"Lad os gå i parken\". The learner must be told that some places take i. The sentence of the lesson \"where\" fits.",
+     "new_line": "p: For a person that you go to, use {0}: {1} || til || Jeg går til lægen.\np: For some places we use {0}: {1} || i || Børnene går i skole. Vi går i parken."
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "ex: greetings:6, greetings:7, places:5, travel:3",
+     "problem": "Directions (til venstre, ligeud, How do I get to ...?) are a basic need of level A1, and the shared sentences for them are not used in any lesson.",
+     "new_line": "ex: greetings:6, greetings:7, places:5, travel:3, travel:2, travel:1"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: The word for one changes: {0}. || en bog, et hus",
+     "problem": "The table jumps from 100 to 200 and 1000, so the learner cannot say a price such as 125. The sentence comes from the English course.",
+     "new_line": "p: The word for one changes: {0}. || en bog, et hus\np: After 100, say the hundreds first, then {0}, then the rest: {1}. || og || hundrede og fem, to hundrede og femogtyve"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: The week starts on {0}. || mandag",
+     "problem": "The words i morgen and i går are used in questions and rules of the lessons \"can\", \"was\" and \"past\", but no explanation or table gives them before (i morgen only in the lesson \"future\"). The shared sentence for them exists and is not used.",
+     "new_line": "p: The week starts on {0}. || mandag\np: The words {0} mean today, tomorrow and yesterday. || i dag, i morgen, i går"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "r: 3:30 | halv fire",
+     "problem": "Around the half hour people count from halv (3:25, 3:35). Without these two lines the learner does not understand the times that people say every day.",
+     "new_line": "r: 3:25 | fem minutter i halv fire\nr: 3:30 | halv fire\nr: 3:35 | fem minutter over halv fire"
+    },
+    {
+     "lesson": "some",
+     "severity": "minor",
+     "line": "r: ingen æbler | ingen mælk | ~none",
+     "problem": "In every other line the second column has vand, but here it changes to mælk without a word, because \"ingen vand\" is not good Danish. The learner will make exactly this mistake. Show the form that fits all things that we cannot count.",
+     "new_line": "r: ingen æbler | ikke noget vand | ~none"
+    },
+    {
+     "lesson": "some",
+     "severity": "minor",
+     "line": "r: et kilo | ~a kilogram of",
+     "problem": "The meanings somebody, something, nobody, nothing are basic (A2) and are never taught, although \"så spis noget\" is used in the lesson \"if\". The first new sentence is a shared one.",
+     "new_line": "r: et kilo | ~a kilogram of\np: These words can also stand alone: {0} || Er der nogen hjemme? Jeg ser noget.\nth: Word | Meaning\nr: nogen | ~somebody\nr: noget | ~something\nr: ingen | ~nobody\nr: ingenting | ~nothing"
+    },
+    {
+     "lesson": "want",
+     "severity": "serious",
+     "line": "p: To make it more friendly, we often add {0}: {1} || godt || Jeg kan godt lide kaffe.",
+     "problem": "\"Godt\" does not make the sentence more friendly; it is the normal form in a sentence without \"ikke\". The explanation misleads, and the learner then says \"Jeg kan ikke godt lide\", which is wrong. How to say \"I do not like\" is not explained at all.",
+     "new_line": "p: In a sentence without {0} we usually add {1}: {2} || ikke || godt || Jeg kan godt lide kaffe.\np: With {0} we leave out {1}: {2} || ikke || godt || Jeg kan ikke lide kaffe."
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "e: Man må ikke spise eller drikke her. => You must not eat or drink here.",
+     "problem": "The short answer with kan is missing: this verb is repeated (Ja, det kan jeg), it does not become gør.",
+     "new_line": "e: Man må ikke spise eller drikke her. => You must not eat or drink here.\ne: Kan du svømme? Ja, det kan jeg. => Can you swim? Yes, I can."
+    },
+    {
+     "lesson": "reflexive",
+     "severity": "minor",
+     "line": "q: Børnene skynder ___. | sig* | dem | de",
+     "problem": "Many people say \"de skynder dem\" in everyday speech, so \"dem\" is not wrong for every speaker.",
+     "new_line": "q: Børnene skynder ___. | sig* | han | de"
+    },
+    {
+     "lesson": "was",
+     "severity": "minor",
+     "line": "r: ville | vil | ville | ~to want to",
+     "problem": "The time words of the past have no table with their meaning: \"sidste år\" stands in a question of this lesson and \"i sidste uge\" in a rule of the next one. The lesson \"future\" has such a table, the past has none.",
+     "new_line": "r: ville | vil | ville | ~to want to\nth: Word | Meaning\nr: i går | =time:yesterday\nr: i aftes | ~yesterday evening\nr: i sidste uge | ~last week\nr: sidste år | ~last year\nr: for to dage siden | ~two days ago"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "p: Words such as {0} show that the action is finished. || i går, i sidste uge, sidste år",
+     "problem": "\"Ago\" (for ... siden) is a basic of level A2 and is not taught; the learner meets siden only with the meaning \"since\".",
+     "new_line": "p: Words such as {0} show that the action is finished. || i går, i sidste uge, sidste år\np: To say how long ago something happened, use {0}: {1}. || for … siden || for to dage siden, for et år siden"
+    },
+    {
+     "lesson": "perfect",
+     "severity": "serious",
+     "line": "p: The past is built with {0} and a special form of the verb: {1} || har || Jeg har læst bogen.",
+     "problem": "The learner has just learnt \"the past\" (arbejdede, gik). Now this other form is also called \"the past\", and three lines later \"use the past\" means the first one again: the lesson contradicts itself. The table calls the form \"Third form\". The sentence of the English course is clear.",
+     "new_line": "p: Use {0} and the third form of the verb: {1} || har || Jeg har læst bogen."
+    },
+    {
+     "lesson": "perfect",
+     "severity": "minor",
+     "line": "p: The special form ends in {0}: {1}. || -et, -t || vente – ventet, spise – spist",
+     "problem": "One thing has two names (\"special form\" here, \"Third form\" in the table). Use the same name, and add one verb that has its own past form.",
+     "new_line": "p: The third form ends in {0}: {1}. || -et, -t || vente – ventet, skrive – skrevet, spise – spist"
+    },
+    {
+     "lesson": "perfect",
+     "severity": "minor",
+     "line": "m: Jeg har set ham i går. => Jeg så ham i går. || With {0} we use the past. || i går",
+     "problem": "\"Jeg har set ham i går\" is unusual, but people do say such sentences when the result matters, so it is not a clear mistake. The confusion of i and siden, which this lesson teaches, is a clear and typical one.",
+     "new_line": "m: Jeg har boet her siden to år. => Jeg har boet her i to år. || Here we need {0}, not {1}. || i || siden"
+    },
+    {
+     "lesson": "perfect",
+     "severity": "minor",
+     "line": "q: Vi ___ hende i går. | så* | har set | set",
+     "problem": "\"Vi har set hende i går\" is only unusual, not wrong for every speaker, so the question does not have one clear answer.",
+     "new_line": "q: Vi ___ hende i går. | så* | ser | set"
+    },
+    {
+     "lesson": "future",
+     "severity": "minor",
+     "line": "q: Toget kører ___ ti minutter. Skynd dig! | om* | siden | på",
+     "problem": "\"På ti minutter\" means \"within ten minutes\", so \"Toget kører på ti minutter\" can also be understood.",
+     "new_line": "q: Toget kører ___ ti minutter. Skynd dig! | om* | siden | til"
+    },
+    {
+     "lesson": "redcar",
+     "severity": "minor",
+     "line": "p: Here the describing word always ends in {0}: {1}. || -e || den store by, det store hus, de store byer",
+     "problem": "\"Always\" is not true, and three lines later the lesson itself gives exceptions.",
+     "new_line": "p: Here the describing word usually ends in {0}: {1}. || -e || den store by, det store hus, de store byer"
+    },
+    {
+     "lesson": "redcar",
+     "severity": "minor",
+     "line": "p: There are exceptions: {0}. || den lille kat, de små katte, den blå bil",
+     "problem": "\"den lille kat\" is no exception to the rule (lille ends in -e), so the learner looks for a difference that is not there.",
+     "new_line": "p: There are exceptions: {0}. || den blå bil, det blå bord, de små katte"
+    },
+    {
+     "lesson": "compare",
+     "severity": "serious",
+     "line": "p: For number one in a group, use {0}: {1} || -est || Den her taske er billigst. Det er den billigste taske.",
+     "problem": "The rule says -est, but the example has -st (billigst), so the learner writes \"billigest\", \"hurtigest\". The -e of \"den billigste taske\" is not explained, although the question \"Det er den ___ by\" asks for it.",
+     "new_line": "p: For number one in a group, use {0}: {1} || -est || Min bror er højest.\np: When a word ends in {0}, add {1}: {2}. || -ig || -st || billig – billigst, hurtig – hurtigst\np: After {0} this form ends in {1}: {2}. || den, det, de || -e || den billigste taske, det største hus"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "q: Det er den ___ by i landet. | største* | større | størst",
+     "problem": "\"Den større by\" is a correct form (the bigger city of two). With \"stor\" every wrong answer is really wrong.",
+     "new_line": "q: Det er den ___ by i landet. | største* | stor | størst"
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "p: Use {0} to say what somebody thinks or says: {1} || at || Hun siger, at suppen er god.",
+     "problem": "\"Jeg synes\" (opinion) and \"Jeg tror\" (not sure) are basic for saying what you think (A2), and many languages have only one word for both. They are not in the course.",
+     "new_line": "p: Use {0} to say what somebody thinks or says: {1} || at || Hun siger, at suppen er god.\np: Use {0} for your opinion and {1} when you are not sure: {2} || synes || tror || Jeg synes, at suppen er god. Jeg tror, at Omar er hjemme."
+    },
+    {
+     "lesson": "if",
+     "severity": "serious",
+     "line": "q: ___ det regner i morgen, bliver vi hjemme. | Hvis* | Da | Men",
+     "problem": "\"Da\" also means \"because, since\". \"Da det regner i morgen, bliver vi hjemme\" is a correct sentence, so the question has two right answers.",
+     "new_line": "q: ___ det regner i morgen, bliver vi hjemme. | Hvis* | Hvornår | Men"
+    },
+    {
+     "lesson": "if",
+     "severity": "minor",
+     "line": "q: ___ jeg var lille, boede vi i en landsby. | Da* | Når | Hvis",
+     "problem": "\"Hvis jeg var lille, boede vi i en landsby\" can be understood as an idea that is not real (if I were small ...). Choose a word that never fits.",
+     "new_line": "q: ___ jeg var lille, boede vi i en landsby. | Da* | Når | Men"
+    },
+    {
+     "lesson": "twoverbs",
+     "severity": "minor",
+     "line": "q: Det er koldt. Tag din frakke ___! | på* | ind | til",
+     "problem": "\"Tag din frakke ind!\" is a possible sentence too (take your coat inside), and the cold weather even fits.",
+     "new_line": "q: Det er koldt. Tag din frakke ___! | på* | ved | til"
+    }
+   ],
+   "missing": [
+    "Short answers with \"gør\" (Spiser du kød? Ja, det gør jeg.); correction in the lesson \"everyday\".",
+    "The word \"også\" (also) and its place in the sentence; correction in the lesson \"everyday\".",
+    "\"I do not like\": Jeg kan ikke lide ... (without godt); correction in the lesson \"want\".",
+    "The words i dag, i morgen, i går with their meaning before they are used in rules and questions; corrections in the lessons \"everyday\" and \"time\".",
+    "\"Ago\" (for to dage siden) and a table with the time words of the past; corrections in the lessons \"was\" and \"past\".",
+    "\"No\" and \"not any\" with et-words and with things that we cannot count (ikke noget hus, ikke noget vand); corrections in the lessons \"no\" and \"some\".",
+    "Somebody, something, nobody, nothing (nogen, noget, ingen, ingenting); correction in the lesson \"some\".",
+    "Directions (til venstre, ligeud, Hvordan kommer jeg til ...?); correction in the lesson \"going\" with the shared sentences travel:1 and travel:2.",
+    "Numbers between 100 and 1000 for prices, and clock times around the half hour (fem minutter i halv fire); corrections in the lessons \"numbers\" and \"time\".",
+    "\"I think\": jeg synes and jeg tror; correction in the lesson \"join\"."
+   ],
+   "remarks": "I read all 47 lessons in order, with GUIDE.md, phrases.txt, the English course, the shared words, sentences and texts, and core/dan.txt. The order of the lessons is good; ids, titles, levels and goals are the ones of the plan; there are four own lessons (the limit); most explanations are clear and true. Where a correction repeats the old line, the lines after it are new and stand directly behind it; an empty new_line deletes the line. Most important: in the lesson \"if\" the wrong answer \"Da\" is also right; in \"perfect\" the form with har is called \"the past\" and clashes with the lessons before it; in \"compare\" the rule -est does not fit its own example billigst; in \"want\" the explanation of \"godt\" is not true; in \"no\" the word ingen is not named; in \"everyday\" the short answer with gør is missing. Not reported as a correction: after \"fordi\" many people use the normal word order in speech (fordi han er ikke rask); the course teaches the correct written order, and I would keep it. New sentences that are not in phrases.txt or in another course need a translation: they are in the corrections for no, everyday, want, past, perfect (third form ends in), redcar (usually ends in), compare (After {0} this form ends in) and join. These are my own judgements of the Danish; no native speaker and no outside source was used. The same result is saved in work folder/dan/res_lessons_teaching.json; a check showed that every \"line\" stands exactly once in dan.txt in the named lesson. I changed no project file; for a draft I used the names mk.py and out.json in the shared scratch folder, where another agent uses the same names at the same time, so that agent should check its own files there."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "D",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "Ø",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "J",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "K",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "Kenya",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "j",
+     "doubt": "Small remark only: g is also pronounced /j/ in some words (jeg, regn), so strictly g can have this sound too. As the basic sound of a letter, only j is right."
+    },
+    {
+     "no": 7,
+     "answer": "r",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "te",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "kat",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "fisk",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "/nyˀ/",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "/y/",
+     "doubt": ""
+    },
+    {
+     "no": 13,
+     "answer": "å",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "u",
+     "doubt": ""
+    },
+    {
+     "no": 15,
+     "answer": "løbe",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "/ˈlɛːsə/",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "/fesk/",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "/ˈsøstɐ/",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "e",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "æ",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "suppe",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "fisk",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "/mað/",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "/hunˀ/",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "/viðˀ/",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "rød",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "hjerte",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "/bɔwˀ/",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "/vɑjˀ/",
+     "doubt": ""
+    },
+    {
+     "no": 30,
+     "answer": "seng",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "cykel",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "/staˈɕoˀn/",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "x",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "øg",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "hund",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "bi",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "ni",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "sky",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "eleFANT",
+     "doubt": ""
+    },
+    {
+     "no": 40,
+     "answer": "beTAle",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "/jɑj/",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "/ˈhoɐti/",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "/di/",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "/ʌ/",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "syv",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "morgen",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "Godmorgen!",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "Tak.",
+     "doubt": ""
+    },
+    {
+     "no": 49,
+     "answer": "Undskyld.",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "Velbekomme.",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "hedder",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "det",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "Hun",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "Han",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "er",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "Jeg",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "I",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "De",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "en",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "et",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "et",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "bog",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "vindue",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "en",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "Bilen",
+     "doubt": ""
+    },
+    {
+     "no": 66,
+     "answer": "katten",
+     "doubt": ""
+    },
+    {
+     "no": 67,
+     "answer": "huset",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "skolen",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "Den",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "Det",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "har",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "er",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "har",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "på",
+     "doubt": ""
+    },
+    {
+     "no": 76,
+     "answer": "har",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "hunde",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "bøger",
+     "doubt": ""
+    },
+    {
+     "no": 79,
+     "answer": "børn",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "dyr",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "kvinder",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "Børnene",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "stort",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "rød",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "små",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "røde",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "en god bog",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "smukt",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "Den",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "Det",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "De",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "bil",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "Det her er en blomst.",
+     "doubt": ""
+    },
+    {
+     "no": 94,
+     "answer": "Det der er et hus.",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "min",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "mine",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "dit",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "hendes",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "vores",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "Omars",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "er ikke",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "Nej",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "ikke",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "ingen",
+     "doubt": "Small remark only: \"Vi har aldrig børn\" is grammatical, but it needs more context (for example \"på besøg\") to sound natural. \"ingen\" is the only natural answer here."
+    },
+    {
+     "no": 105,
+     "answer": "men",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "er ikke",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "Er",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "Har",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "Jo",
+     "doubt": ""
+    },
+    {
+     "no": 110,
+     "answer": "har",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "hun",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "ikke",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "Hvor",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "Hvem",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "hvornår",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "hvorfor",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "mange",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "koster den",
+     "doubt": ""
+    },
+    {
+     "no": 119,
+     "answer": "bor",
+     "doubt": ""
+    },
+    {
+     "no": 120,
+     "answer": "arbejder",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "læser",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "spiser vi",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "ved",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "aldrig",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "under",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "af",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "er",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "er der",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "mellem",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "hjemme",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "fra",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "hjem",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "hjemme",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "med",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "til",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "ude",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "femten",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "enogtyve",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "femogtredive",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "halvtreds",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "firs",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "er",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "onsdag",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "fem",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "over",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "om",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "tredje",
+     "doubt": ""
+    },
+    {
+     "no": 149,
+     "answer": "meget",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "mange",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "vand",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "nogen",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "for meget",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "noget",
+     "doubt": ""
+    },
+    {
+     "no": 155,
+     "answer": "lide",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "have",
+     "doubt": ""
+    },
+    {
+     "no": 157,
+     "answer": "læse",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "for",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "at",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "elsker",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "tale",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "Må jeg åbne vinduet?",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "Jeg kan svømme.",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "Du må ikke sove her.",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "skal",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "vente",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "mig",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "hende",
+     "doubt": ""
+    },
+    {
+     "no": 169,
+     "answer": "ham",
+     "doubt": ""
+    },
+    {
+     "no": 170,
+     "answer": "dem",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "den",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "os",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "mig",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "sig",
+     "doubt": ""
+    },
+    {
+     "no": 175,
+     "answer": "os",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "dig",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "Omar vasker sig.",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "sig",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "Luk",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "Vær",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "Lad",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "at",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "Kom",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "Træk",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "laver",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "at",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "og",
+     "doubt": ""
+    },
+    {
+     "no": 188,
+     "answer": "Det",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "regner",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "nu",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "var",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "havde",
+     "doubt": ""
+    },
+    {
+     "no": 193,
+     "answer": "var",
+     "doubt": ""
+    },
+    {
+     "no": 194,
+     "answer": "kunne",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "var",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "Havet var smukt i går.",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "arbejdede",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "spiste",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "boede",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "købte jeg",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "vi læste",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "åbnede",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "kom",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "gik",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "fandt",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "så",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "drak",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "sagde",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "glemt",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "ikke",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "er",
+     "doubt": ""
+    },
+    {
+     "no": 212,
+     "answer": "så",
+     "doubt": "\"så\" is the standard answer. But Danish is less strict than English here: \"Vi har set hende i går\" is heard in real speech (for example as an answer to \"Har I set hende?\"), so some native speakers would not call \"har set\" wrong."
+    },
+    {
+     "no": 213,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "været",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "bliver",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "rejser vi",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "besøge",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "om",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "jeg skal arbejde",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "røde",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "Det",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "taske",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "gamle",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "små",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "Den",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "hurtigere",
+     "doubt": ""
+    },
+    {
+     "no": 227,
+     "answer": "end",
+     "doubt": ""
+    },
+    {
+     "no": 228,
+     "answer": "største",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "som",
+     "doubt": ""
+    },
+    {
+     "no": 230,
+     "answer": "bedre",
+     "doubt": ""
+    },
+    {
+     "no": 231,
+     "answer": "ældre",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "og",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "fordi",
+     "doubt": ""
+    },
+    {
+     "no": 234,
+     "answer": "så",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "eller",
+     "doubt": ""
+    },
+    {
+     "no": 236,
+     "answer": "ikke er",
+     "doubt": "\"ikke er\" is the standard answer. In everyday speech many Danes also use main-clause order after \"fordi\" (\"fordi han er ikke rask\"), so \"er ikke\" is heard, but it is not correct in standard written Danish."
+    },
+    {
+     "no": 237,
+     "answer": "at",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "several",
+     "doubt": "\"Hvis\" (if) is right, but \"Da\" is also right with the meaning \"as/since\" (causal): \"Da det regner i morgen, bliver vi hjemme\" = \"As it is going to rain tomorrow, we are staying at home\". The expected answer is surely \"Hvis\". Replacing the option \"Da\" by another word (for example \"Eller\" or \"At\") would make the question clear."
+    },
+    {
+     "no": 239,
+     "answer": "drikker jeg",
+     "doubt": ""
+    },
+    {
+     "no": 240,
+     "answer": "Da",
+     "doubt": ""
+    },
+    {
+     "no": 241,
+     "answer": "er",
+     "doubt": ""
+    },
+    {
+     "no": 242,
+     "answer": "ikke er",
+     "doubt": ""
+    },
+    {
+     "no": 243,
+     "answer": "der",
+     "doubt": ""
+    },
+    {
+     "no": 244,
+     "answer": "som",
+     "doubt": ""
+    },
+    {
+     "no": 245,
+     "answer": "hvor",
+     "doubt": ""
+    },
+    {
+     "no": 246,
+     "answer": "der",
+     "doubt": ""
+    },
+    {
+     "no": 247,
+     "answer": "vi så",
+     "doubt": ""
+    },
+    {
+     "no": 248,
+     "answer": "op",
+     "doubt": ""
+    },
+    {
+     "no": 249,
+     "answer": "på",
+     "doubt": ""
+    },
+    {
+     "no": 250,
+     "answer": "Tag en paraply med",
+     "doubt": ""
+    },
+    {
+     "no": 251,
+     "answer": "ind",
+     "doubt": ""
+    },
+    {
+     "no": 252,
+     "answer": "tilbage",
+     "doubt": ""
+    },
+    {
+     "no": 253,
+     "answer": "sælger",
+     "doubt": ""
+    },
+    {
+     "no": 254,
+     "answer": "usund",
+     "doubt": ""
+    },
+    {
+     "no": 255,
+     "answer": "tandlæge",
+     "doubt": ""
+    },
+    {
+     "no": 256,
+     "answer": "langsomt",
+     "doubt": ""
+    },
+    {
+     "no": 257,
+     "answer": "et",
+     "doubt": ""
+    },
+    {
+     "no": 258,
+     "answer": "var",
+     "doubt": ""
+    },
+    {
+     "no": 259,
+     "answer": "falde",
+     "doubt": ""
+    },
+    {
+     "no": 260,
+     "answer": "steg",
+     "doubt": ""
+    },
+    {
+     "no": 261,
+     "answer": "drikke",
+     "doubt": ""
+    },
+    {
+     "no": 262,
+     "answer": "op",
+     "doubt": ""
+    },
+    {
+     "no": 263,
+     "answer": "tak",
+     "doubt": ""
+    },
+    {
+     "no": 264,
+     "answer": "Undskyld",
+     "doubt": ""
+    },
+    {
+     "no": 265,
+     "answer": "bede",
+     "doubt": ""
+    },
+    {
+     "no": 266,
+     "answer": "Vil du hjælpe mig?",
+     "doubt": ""
+    },
+    {
+     "no": 267,
+     "answer": "være",
+     "doubt": ""
+    },
+    {
+     "no": 268,
+     "answer": "lærer",
+     "doubt": ""
+    },
+    {
+     "no": 269,
+     "answer": "forstår",
+     "doubt": ""
+    },
+    {
+     "no": 270,
+     "answer": "sige",
+     "doubt": ""
+    },
+    {
+     "no": 271,
+     "answer": "udtaler",
+     "doubt": ""
+    },
+    {
+     "no": 272,
+     "answer": "skal",
+     "doubt": ""
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 57,
+   "rejected": [
+    {
+     "line": "many (teaching): p: With many things, \"the\" is {0}: {1}. ... + new line \"p: There are exceptions: {0}. || lærere – lærerne\"",
+     "why": "The facts editor found the same gap and gave a better line: \"Some words lose the {0} before the ending: {1}. || e || lærere – lærerne, sælgere – sælgerne\". It explains the form instead of only calling it an exception. Only that line was added."
+    },
+    {
+     "line": "no (facts): q: Vi har ___ børn. | ingen* | nej | men",
+     "why": "Both editors wanted \"aldrig\" removed, and it was. I took the teaching editor's replacement \"et\", because \"et børn\" is a typical learner mistake and always wrong. \"men\" would have been a third word with no link to the rule."
+    },
+    {
+     "line": "if (teaching): q: ___ det regner i morgen, bliver vi hjemme. | Hvis* | Hvornår | Men",
+     "why": "Both editors wanted \"Da\" removed, and it was. I took the facts editor's replacement \"At\", which is wrong in every reading. The solver had also suggested \"At\"."
+    }
+   ],
+   "uncertain": [
+    "The Danish and the sounds were judged from my own knowledge. No native speaker, dictionary or network was used.",
+    "join: the mistake line \"Han er hjemme, fordi han er ikke rask\" stays, as both editors advised. Many Danes say this order in everyday speech, so it is wrong only in standard written Danish. I removed \"er ikke\" as a wrong answer from the question in join for this reason. The question in the lesson \"if\" still tests the word order after hvis, where I believe the main-clause order is not used.",
+    "past: \"Most verbs have the ending -ede\" is true for the language as a whole. Among the very common verbs of A1 and A2, many take -te or have their own form; the next line and the next lesson say so.",
+    "want: \"After ikke we usually leave out godt\" is the normal pattern, but \"Jeg kan ikke godt lide ...\" may be heard in casual speech. I therefore did not make it a mistake line.",
+    "no: \"Jeg har ikke noget hus\" is correct, but \"Jeg har ikke et hus\" is also said. The lesson does not call the second one wrong.",
+    "letters4: weekend with /v/ and quiz with /kʰv/ were kept. Many Danes say /w/; the facts editor could not look this up either.",
+    "The check compares with the lesson files of the other courses. In the third run a new flag came up in a text I had not changed, so if another course file changes, a new \"nearly the same\" flag can appear for Danish although dan.txt has not changed."
+   ],
+   "summary": "The Danish lessons in data/langcourse/lessons/dan.txt are corrected. The last check gives 0 form errors and 0 open flags for 47 lessons and 273 questions; 20 or so flags are kept with a reason at the top of the file. The blind audit 9119 is built in data/_cache/langcourse/audit/9119-dan (1490 lines, 16 planted mistakes) and has not been read by an auditor yet.\n\nSolver against solutions: 271 of 272 answers agreed. The only difference was in \"if\" (Hvis / Da), and four other questions had a doubt (letters1 j, no ingen, perfect så, join ikke er). All five questions were changed.\n\nCorrections: 60 proposals (19 facts, 41 teaching). I applied 57, some with changed wording or place, and rejected 3 where the two editors offered different solutions for the same problem. The two correction files were rewritten on disk while I worked; I read them again and found the same corrections. A second solver file, res_lessons_solve.json, had the same answers and doubts.\n\nMost important changes:\n- if, now, join, future, twoverbs, compare, reflexive, no: wrong answers that could also be right were replaced.\n- me: the reading of hende is now /ˈhenə/, and the rule no longer says that mig stands \"after the verb\".\n- everyday, yesno, can: short answers are now explained (det gør jeg; det er/har/kan jeg).\n- want: the false explanation of \"godt\" is gone, and \"Jeg kan ikke lide\" is taught.\n- compare, many, past, perfect, redcar: rules that did not fit their own examples were corrected.\n- New for daily life: også, ikke noget, nogen/noget/ingen/ingenting, i dag/i morgen/i går, time words of the past with i mandags, for ... siden, prices over 100, 3:25 and 3:35, directions, synes/tror, \"Jeg taler lidt dansk\".\n\nMy own changes beyond the proposals:\n- hjemme is no longer used before it is explained (no, yesno, questions).\n- The table hjem/hjemme in going is turned round so that it is easier to read.\n- Seven questions have clearer wording or safer wrong answers (who, yesno, questions, going, please, wordbuild, polite), and everyday has one new question about gør.\n- things: \"Lin er en ven\" became \"Omar er en ven\", because the course gives veninde for a woman.\n\nNew explanation sentences that are not in phrases.txt or another course still need a translation. The check counts 129 new texts in the file, listed under new_texts in runs/langcourse/check/lessons_dan.json. I edited only dan.txt; the check and the audit script wrote their own output files. I did not use git or the network."
+  }
+ }
+}

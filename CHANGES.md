@@ -479,3 +479,25 @@ A Spanish learner who opened "Days and months" saw weekday names in Pashto and m
 
 ### In plain words
 A small program checks what each official word list allows before any of it is used.
+
+## 31 December 2026: full language courses in "Learn a language" (D90)
+- The author asked on 27 Dec 2026 for language courses "so anyone can learn language". This is an addition outside the registered plan.
+- New for 22 languages (English, the 16 app languages, Swedish, Afrikaans, Danish, Standard Malay and Catalan): 479 words in 27 topics, 33 numbers, 227 sentences,
+  16 conversations and 11 reading texts, the same in every language, so any language can be learned from any other. Before, 17 languages had about 120 words and 12 sentences.
+- New lessons (writing, sounds, grammar, reading) with questions: English (53), Arabic (47), Bengali (48), Danish (47), French (48), Gujarati (47), Hindi (46), Indonesian (44), Mandarin Chinese (47), Portuguese (46), Russian (45), Spanish (47), Swahili (45) and Urdu (46). The English lessons are explained in 21 languages; the other lessons are explained mostly in
+  English for now, and the page says so.
+- New screens: course page with lessons, topics, conversations and reading; lesson with tables, examples, typical mistakes and questions; word cards with the article (where the language has one), plural, reading
+  help, the word for a woman, forms for men and women; practice by choosing, listening, matching pairs and putting words in order. Progress in words, numbers, letters and sentences from the old
+  course is kept.
+- New code: `vidya/langcourse/core.py`, `course.py`, `check.py`, `lesson_check.py`; `scripts/langcourse/` (`evidence.py`, `audit.py`, `worksheet.py`, `native_list.py`);
+  `app/js/langcourse.js` is rewritten; tests in `tests/test_core.py` and `tests/e2e/langcourse_e2e.py`.
+- New data: `data/langcourse/` (texts, lessons, explanations, reviews), `runs/langcourse/audit/` (232 blind audits, 7 failed), `runs/langcourse/check/`,
+  `review/native/courses/` (what a native speaker should look at first).
+- All of it was written by AI (Claude) and checked by dictionaries, programs and separate AI readers. No native speaker has checked it, and every course says so.
+- Corrected on the way: the word "learned" stayed in English on the course page (`ISSUES.md` row LC2); the page gave its language to screen readers with a code that they do not know (row LC3); languages like German and Italian did not find the voice of the device; a course that could not be
+  downloaded was called "not yet available"; 24 small modules that lost wrong day names (LC1) and have no letters are now counted as word courses or information only (267 basics, 268 word courses, 7,366 information only).
+- No registered file, study, lesson of the 161 or PDF was changed.
+
+### In plain words
+"Learn a language" used to teach words. Now it teaches whole beginners' courses: words, sentences, conversations, stories, and lessons that explain how the language works.
+AI wrote them and other AI readers checked them. No native speaker has read them yet.

@@ -1,0 +1,779 @@
+{
+ "flags": {
+  "After a vowel, the letter {0} usually sounds like {1}: {2}.": [
+   "letters4: nearly the same as the shared phrase: The letters {0} usually sound like {1}: {2}."
+  ],
+  "Det bliver femogtyve dollar.": [
+   "meaning given: That is twenty-five dollars. / back-translation: It's going to be 25 bucks."
+  ],
+  "Er det din bil? Ja, det er det.": [
+   "meaning given: Is it your car? Yes, it is. / back-translation: - Is that your car?"
+  ],
+  "Er du ikke sulten? Jo, jeg er meget sulten.": [
+   "meaning given: Are you not hungry? Yes, I am very hungry. / back-translation: - Aren't you hungry?"
+  ],
+  "For a person that you love, use {0}: {1}": [
+   "want: nearly the same as the shared phrase: For a person that you go to, use {0}: {1}"
+  ],
+  "For a word with {0} we say {1}: {2}.": [
+   "thisthat: nearly the same as the shared phrase: With {0} we say {1}."
+  ],
+  "For something that happened once in the past, use {0}: {1}": [
+   "if: nearly the same as the shared phrase: For something that happened long ago, use {0}: {1}"
+  ],
+  "Har du nogen brødre? Nej, jeg har ingen brødre.": [
+   "meaning given: Do you have any brothers? No, I do not have any brothers. / back-translation: Do you have any brothers?"
+  ],
+  "Hvad laver du? Jeg er ved at lave mad.": [
+   "meaning given: What are you doing? I am cooking. / back-translation: What are you doing?"
+  ],
+  "Hvor er bussen? Den er her.": [
+   "meaning given: Where is the bus? It is here. / back-translation: Where's the bus?"
+  ],
+  "Hvor er mine nøgler? Jeg kan ikke finde dem.": [
+   "meaning given: Where are my keys? I cannot find them. / back-translation: Where are my keys?"
+  ],
+  "Kan du svømme? Ja, det kan jeg.": [
+   "meaning given: Can you swim? Yes, I can. / back-translation: - Can you swim?"
+  ],
+  "Omar washes his own body. Which sentence is right?": [
+   "reflexive: nearly the same as the shared phrase: Which sentence is right?"
+  ],
+  "The red car, the big house": [
+   "redcar: nearly the same as the shared phrase: the big house"
+  ],
+  "To say how you feel, use {0}: {1}": [
+   "have: nearly the same as the shared phrase: To say how you travel, use {0}: {1}"
+  ],
+  "To say that you do not have a thing, you can also use {0}: {1}": [
+   "no: nearly the same as the shared phrase: You can also say in this way that you do not have a thing: {0}"
+  ],
+  "Var du hjemme i går? Ja, det var jeg.": [
+   "meaning given: Were you at home yesterday? Yes, I was. / back-translation: - Were you home yesterday?"
+  ],
+  "When the place comes first, the verb still comes second: {0}": [
+   "where: nearly the same as the shared phrase: When the time comes first, the verb still comes second: {0}"
+  ],
+  "You will also hear {0} when the verb comes next. Both are correct: {1}": [
+   "which: nearly the same as the shared phrase: For {0} you will also hear {1}. Both are correct."
+  ],
+  "goodbye (to a friend)": [
+   "hello: nearly the same as the shared phrase: I (to a friend)"
+  ],
+  "in": [
+   "going: nearly the same as the shared phrase: I"
+  ],
+  "last Monday": [
+   "was: nearly the same as the shared phrase: Monday"
+  ],
+  "none": [
+   "some: nearly the same as the shared phrase: One"
+  ],
+  "to pull": [
+   "please: nearly the same as the shared phrase: pull"
+  ],
+  "to push": [
+   "please: nearly the same as the shared phrase: push"
+  ]
+ },
+ "form_errors": [],
+ "kept": {
+  "After a vowel, the letter {0} usually sounds like {1}: {2}.": "one letter (r), and only after a vowel; at the beginning of a word it has another sound",
+  "Det bliver femogtyve dollar.": "what a seller says for the total; the model reads bliver as the future",
+  "Er det din bil? Ja, det er det.": "both sentences are there; the model left out the answer",
+  "Er du ikke sulten? Jo, jeg er meget sulten.": "both sentences are there; the model left out the answer",
+  "For a person that you love, use {0}: {1}": "elsker, not the small word for a person that you go to",
+  "For a word with {0} we say {1}: {2}.": "names the group of the word (en or et) and gives an example, which the shared sentence cannot do",
+  "For something that happened once in the past, use {0}: {1}": "another content than the shared phrase, so it needs its own text",
+  "Har du nogen brødre? Nej, jeg har ingen brødre.": "both sentences are there; the model left out the answer",
+  "Hvad laver du? Jeg er ved at lave mad.": "both sentences are there; the model left out the answer",
+  "Hvor er bussen? Den er her.": "both sentences are there; the model left out the answer",
+  "Hvor er mine nøgler? Jeg kan ikke finde dem.": "both sentences are there; the model left out the second",
+  "Kan du svømme? Ja, det kan jeg.": "both sentences are there; the model left out the answer",
+  "Omar washes his own body. Which sentence is right?": "the question must say who is washed; without the first sentence two answers would be right",
+  "The red car, the big house": "another content than the shared phrase, so it needs its own text",
+  "To ask for something politely, use {0}: {1}": "a whole explanation with an example (må jeg bede om), not a meaning in a table",
+  "To say how you feel, use {0}: {1}": "har det (Jeg har det godt), not the way of travelling",
+  "To say that you do not have a thing, you can also use {0}: {1}": "the word ingen must be named, because it is new; the shared sentence points back to the sentences with ikke",
+  "Var du hjemme i går? Ja, det var jeg.": "both sentences are there; the model left out the answer",
+  "When the place comes first, the verb still comes second: {0}": "about a place at the beginning of the sentence, not about a time",
+  "With {0} we say the verb again in the answer: {1}": "true only for er, har, kan, skal and må; after most other verbs the answer has gør",
+  "You will also hear {0} when the verb comes next. Both are correct: {1}": "som for der is right only when the verb comes next, so the sentence must say it",
+  "goodbye (to a friend)": "the meaning of hej hej, not a word for a person",
+  "in": "the meaning of ind and inde in a table",
+  "last Monday": "the meaning of i mandags in a table",
+  "none": "the meaning of ingen in a table",
+  "to pull": "another content than the shared phrase, so it needs its own text",
+  "to push": "another content than the shared phrase, so it needs its own text"
+ },
+ "meaning": {
+  "Amina er læge. Omar er sygeplejerske.": {
+   "back": "Amina is a doctor, Omar is a nurse.",
+   "chrf": 0.889,
+   "en": "Amina is a doctor. Omar is a nurse.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Amina er læge. Omar er sygeplejerske."
+  },
+  "Bogen, som jeg læser, er meget god.": {
+   "back": "The book I'm reading is very good.",
+   "chrf": 0.75,
+   "en": "The book that I am reading is very good.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Bogen, som jeg læser, er meget god."
+  },
+  "Børnene går i skole.": {
+   "back": "The kids go to school.",
+   "chrf": 0.586,
+   "en": "The children go to school.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Børnene går i skole."
+  },
+  "Børnene keder sig i dag.": {
+   "back": "The kids are bored today.",
+   "chrf": 0.635,
+   "en": "The children are bored today.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Børnene keder sig i dag."
+  },
+  "Da jeg var lille, havde vi en hund.": {
+   "back": "When I was a kid, we had a dog.",
+   "chrf": 0.738,
+   "en": "When I was small, we had a dog.",
+   "entail": 0.981,
+   "ok": true,
+   "t": "Da jeg var lille, havde vi en hund."
+  },
+  "De er her om ti minutter.": {
+   "back": "They'll be here in ten minutes.",
+   "chrf": 0.833,
+   "en": "They will be here in ten minutes.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "De er her om ti minutter."
+  },
+  "Den der hund er stor.": {
+   "back": "That dog is big.",
+   "chrf": 1.0,
+   "en": "That dog is big.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Den der hund er stor."
+  },
+  "Det bliver femogtyve dollar.": {
+   "back": "It's going to be 25 bucks.",
+   "chrf": 0.104,
+   "en": "That is twenty-five dollars.",
+   "entail": 0.541,
+   "ok": false,
+   "t": "Det bliver femogtyve dollar."
+  },
+  "Det er en bog.": {
+   "back": "It's a book.",
+   "chrf": 0.661,
+   "en": "It is a book.",
+   "entail": 0.99,
+   "ok": true,
+   "t": "Det er en bog."
+  },
+  "Det er et træ.": {
+   "back": "It's a tree.",
+   "chrf": 0.661,
+   "en": "It is a tree.",
+   "entail": 0.986,
+   "ok": true,
+   "t": "Det er et træ."
+  },
+  "Det er huset, hvor jeg bor.": {
+   "back": "This is the house I live in.",
+   "chrf": 0.748,
+   "en": "This is the house where I live.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Det er huset, hvor jeg bor."
+  },
+  "Det gamle hus er smukt.": {
+   "back": "The old house is beautiful.",
+   "chrf": 1.0,
+   "en": "The old house is beautiful.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Det gamle hus er smukt."
+  },
+  "Er der nogen hjemme?": {
+   "back": "Is anyone home?",
+   "chrf": 0.436,
+   "en": "Is anybody at home?",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Er der nogen hjemme?"
+  },
+  "Er det din bil? Ja, det er det.": {
+   "back": "- Is that your car?",
+   "chrf": 0.435,
+   "en": "Is it your car? Yes, it is.",
+   "entail": 0.025,
+   "ok": false,
+   "t": "Er det din bil? Ja, det er det."
+  },
+  "Er du ikke sulten? Jo, jeg er meget sulten.": {
+   "back": "- Aren't you hungry?",
+   "chrf": 0.269,
+   "en": "Are you not hungry? Yes, I am very hungry.",
+   "entail": 0.018,
+   "ok": false,
+   "t": "Er du ikke sulten? Jo, jeg er meget sulten."
+  },
+  "Har du nogen brødre? Nej, jeg har ingen brødre.": {
+   "back": "Do you have any brothers?",
+   "chrf": 0.467,
+   "en": "Do you have any brothers? No, I do not have any brothers.",
+   "entail": 0.181,
+   "ok": false,
+   "t": "Har du nogen brødre? Nej, jeg har ingen brødre."
+  },
+  "Har du nogensinde været i Kenya? Nej, aldrig.": {
+   "back": "Have you ever been to Kenya?",
+   "chrf": 0.743,
+   "en": "Have you ever been to Kenya? No, never.",
+   "entail": 0.001,
+   "ok": true,
+   "t": "Har du nogensinde været i Kenya? Nej, aldrig."
+  },
+  "Hun gav mig en gave.": {
+   "back": "She gave me a present.",
+   "chrf": 0.695,
+   "en": "She gave me a gift.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "Hun gav mig en gave."
+  },
+  "Hun kører på arbejde.": {
+   "back": "She's driving to work.",
+   "chrf": 0.582,
+   "en": "She drives to work.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Hun kører på arbejde."
+  },
+  "Hun taler langsomt.": {
+   "back": "She's slow to talk.",
+   "chrf": 0.316,
+   "en": "She speaks slowly.",
+   "entail": 0.945,
+   "ok": true,
+   "t": "Hun taler langsomt."
+  },
+  "Hun talte ikke med mig.": {
+   "back": "She didn't talk to me.",
+   "chrf": 0.499,
+   "en": "She did not speak to me.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Hun talte ikke med mig."
+  },
+  "Hun vasker sig om morgenen.": {
+   "back": "She washes in the morning.",
+   "chrf": 1.0,
+   "en": "She washes in the morning.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Hun vasker sig om morgenen."
+  },
+  "Hvad er det? Det er et æble.": {
+   "back": "What is it? It's an apple.",
+   "chrf": 0.639,
+   "en": "What is that? It is an apple.",
+   "entail": 0.993,
+   "ok": true,
+   "t": "Hvad er det? Det er et æble."
+  },
+  "Hvad laver du? Jeg er ved at lave mad.": {
+   "back": "What are you doing?",
+   "chrf": 0.594,
+   "en": "What are you doing? I am cooking.",
+   "entail": 0.001,
+   "ok": false,
+   "t": "Hvad laver du? Jeg er ved at lave mad."
+  },
+  "Hvis du er sulten, så spis noget.": {
+   "back": "If you're hungry, eat something.",
+   "chrf": 0.854,
+   "en": "If you are hungry, eat something.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Hvis du er sulten, så spis noget."
+  },
+  "Hvor er bussen? Den er her.": {
+   "back": "Where's the bus?",
+   "chrf": 0.41,
+   "en": "Where is the bus? It is here.",
+   "entail": 0.01,
+   "ok": false,
+   "t": "Hvor er bussen? Den er her."
+  },
+  "Hvor er den sorte taske?": {
+   "back": "Where's the black bag?",
+   "chrf": 0.779,
+   "en": "Where is the black bag?",
+   "entail": 0.992,
+   "ok": true,
+   "t": "Hvor er den sorte taske?"
+  },
+  "Hvor er mine nøgler? Jeg kan ikke finde dem.": {
+   "back": "Where are my keys?",
+   "chrf": 0.491,
+   "en": "Where are my keys? I cannot find them.",
+   "entail": 0.172,
+   "ok": false,
+   "t": "Hvor er mine nøgler? Jeg kan ikke finde dem."
+  },
+  "Hvor er tasken, der lå på bordet?": {
+   "back": "Where's the bag that was on the table?",
+   "chrf": 0.879,
+   "en": "Where is the bag that was on the table?",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Hvor er tasken, der lå på bordet?"
+  },
+  "Hvornår kommer du tilbage?": {
+   "back": "When are you coming back?",
+   "chrf": 1.0,
+   "en": "When are you coming back?",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Hvornår kommer du tilbage?"
+  },
+  "I går lavede Omar mad.": {
+   "back": "Omar cooked dinner yesterday.",
+   "chrf": 0.723,
+   "en": "Yesterday Omar cooked.",
+   "entail": 0.007,
+   "ok": true,
+   "t": "I går lavede Omar mad."
+  },
+  "I går tog vi til havet.": {
+   "back": "Yesterday we went to the sea.",
+   "chrf": 1.0,
+   "en": "Yesterday we went to the sea.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "I går tog vi til havet."
+  },
+  "I morgen skal vi besøge en gammel by.": {
+   "back": "Tomorrow we're going to visit an old town.",
+   "chrf": 0.775,
+   "en": "Tomorrow we are going to visit an old city.",
+   "entail": 0.008,
+   "ok": true,
+   "t": "I morgen skal vi besøge en gammel by."
+  },
+  "Jeg går hjem nu.": {
+   "back": "I'm going home now.",
+   "chrf": 0.845,
+   "en": "I am going home now.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Jeg går hjem nu."
+  },
+  "Jeg går i seng nu.": {
+   "back": "I'm going to bed now.",
+   "chrf": 0.861,
+   "en": "I am going to bed now.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Jeg går i seng nu."
+  },
+  "Jeg har boet her i to år.": {
+   "back": "I've lived here for two years.",
+   "chrf": 0.881,
+   "en": "I have lived here for two years.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Jeg har boet her i to år."
+  },
+  "Jeg kommer på lørdag.": {
+   "back": "I'll be there on Saturday.",
+   "chrf": 0.578,
+   "en": "I will come on Saturday.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Jeg kommer på lørdag."
+  },
+  "Jeg kunne ikke finde min nøgle.": {
+   "back": "I couldn't find my key.",
+   "chrf": 0.75,
+   "en": "I could not find my key.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Jeg kunne ikke finde min nøgle."
+  },
+  "Jeg køber den røde kjole.": {
+   "back": "I'll buy the red dress.",
+   "chrf": 0.618,
+   "en": "I am buying the red dress.",
+   "entail": 0.992,
+   "ok": true,
+   "t": "Jeg køber den røde kjole."
+  },
+  "Jeg synes, at bogen er god.": {
+   "back": "I think the book is good.",
+   "chrf": 0.828,
+   "en": "I think that the book is good.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Jeg synes, at bogen er god."
+  },
+  "Jeg taler lidt dansk.": {
+   "back": "I speak a little Danish.",
+   "chrf": 1.0,
+   "en": "I speak a little Danish.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Jeg taler lidt dansk."
+  },
+  "Jeg tror, at han kommer i morgen.": {
+   "back": "I think he'll be here tomorrow.",
+   "chrf": 0.45,
+   "en": "I think that he is coming tomorrow.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Jeg tror, at han kommer i morgen."
+  },
+  "Jeg ved, at du ikke kan lide te.": {
+   "back": "I know you don't like tea.",
+   "chrf": 0.61,
+   "en": "I know that you do not like tea.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Jeg ved, at du ikke kan lide te."
+  },
+  "Kan du svømme? Ja, det kan jeg.": {
+   "back": "- Can you swim?",
+   "chrf": 0.54,
+   "en": "Can you swim? Yes, I can.",
+   "entail": 0.01,
+   "ok": false,
+   "t": "Kan du svømme? Ja, det kan jeg."
+  },
+  "Kom ind! Døren er åben.": {
+   "back": "Come on, the door is open.",
+   "chrf": 0.766,
+   "en": "Come in! The door is open.",
+   "entail": 0.886,
+   "ok": true,
+   "t": "Kom ind! Døren er åben."
+  },
+  "Kom med os!": {
+   "back": "Come with us!",
+   "chrf": 1.0,
+   "en": "Come with us!",
+   "entail": 0.99,
+   "ok": true,
+   "t": "Kom med os!"
+  },
+  "Kvinden, der synger, er min søster.": {
+   "back": "The woman who sings is my sister.",
+   "chrf": 0.738,
+   "en": "The woman who is singing is my sister.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "Kvinden, der synger, er min søster."
+  },
+  "Man må ikke spise eller drikke her.": {
+   "back": "You can't eat or drink here.",
+   "chrf": 0.688,
+   "en": "You must not eat or drink here.",
+   "entail": 0.981,
+   "ok": true,
+   "t": "Man må ikke spise eller drikke her."
+  },
+  "Min bror er lige så høj som mig.": {
+   "back": "My brother is as tall as me.",
+   "chrf": 1.0,
+   "en": "My brother is as tall as me.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Min bror er lige så høj som mig."
+  },
+  "Min bror er tandlæge.": {
+   "back": "My brother is a dentist.",
+   "chrf": 1.0,
+   "en": "My brother is a dentist.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Min bror er tandlæge."
+  },
+  "Min datter er tolv år.": {
+   "back": "My daughter is 12.",
+   "chrf": 0.472,
+   "en": "My daughter is twelve years old.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Min datter er tolv år."
+  },
+  "Min far sidder og læser.": {
+   "back": "My father is sitting there reading.",
+   "chrf": 0.805,
+   "en": "My father is sitting and reading.",
+   "entail": 0.986,
+   "ok": true,
+   "t": "Min far sidder og læser."
+  },
+  "Mine nye sko er beskidte.": {
+   "back": "My new shoes are dirty.",
+   "chrf": 1.0,
+   "en": "My new shoes are dirty.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Mine nye sko er beskidte."
+  },
+  "Nej, det er ikke min taske.": {
+   "back": "No, that's not my purse.",
+   "chrf": 0.439,
+   "en": "No, it is not my bag.",
+   "entail": 0.978,
+   "ok": true,
+   "t": "Nej, det er ikke min taske."
+  },
+  "Når det regner, tager jeg bussen.": {
+   "back": "When it rains, I'll take the bus.",
+   "chrf": 0.886,
+   "en": "When it rains, I take the bus.",
+   "entail": 0.992,
+   "ok": true,
+   "t": "Når det regner, tager jeg bussen."
+  },
+  "Omar er en ven.": {
+   "back": "Omar is a friend.",
+   "chrf": 1.0,
+   "en": "Omar is a friend.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Omar er en ven."
+  },
+  "Omar tager sin taske.": {
+   "back": "Omar takes his bag.",
+   "chrf": 1.0,
+   "en": "Omar takes his bag.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Omar tager sin taske."
+  },
+  "Skriv det nye ord ned.": {
+   "back": "Write down the new word.",
+   "chrf": 1.0,
+   "en": "Write down the new word.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Skriv det nye ord ned."
+  },
+  "Skynd dig! Bussen kører nu.": {
+   "back": "Hurry up, the bus is leaving.",
+   "chrf": 0.742,
+   "en": "Hurry up! The bus is leaving now.",
+   "entail": 0.859,
+   "ok": true,
+   "t": "Skynd dig! Bussen kører nu."
+  },
+  "Spiser du kød? Ja, det gør jeg.": {
+   "back": "- Do you eat meat?",
+   "chrf": 0.613,
+   "en": "Do you eat meat? Yes, I do.",
+   "entail": 0.008,
+   "ok": true,
+   "t": "Spiser du kød? Ja, det gør jeg."
+  },
+  "Suppen var meget god.": {
+   "back": "The soup was very good.",
+   "chrf": 1.0,
+   "en": "The soup was very good.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Suppen var meget god."
+  },
+  "Var du hjemme i går? Ja, det var jeg.": {
+   "back": "- Were you home yesterday?",
+   "chrf": 0.591,
+   "en": "Were you at home yesterday? Yes, I was.",
+   "entail": 0.015,
+   "ok": false,
+   "t": "Var du hjemme i går? Ja, det var jeg."
+  },
+  "Vi er her, og de er der.": {
+   "back": "We're here, and they're there.",
+   "chrf": 0.733,
+   "en": "We are here, and they are there.",
+   "entail": 0.993,
+   "ok": true,
+   "t": "Vi er her, og de er der."
+  },
+  "Vi er ikke sultne.": {
+   "back": "We're not hungry.",
+   "chrf": 0.777,
+   "en": "We are not hungry.",
+   "entail": 0.99,
+   "ok": true,
+   "t": "Vi er ikke sultne."
+  },
+  "Vi har brug for noget brød og nogle æbler.": {
+   "back": "We need some bread and some apples.",
+   "chrf": 1.0,
+   "en": "We need some bread and some apples.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Vi har brug for noget brød og nogle æbler."
+  },
+  "Vi har en kat og en hund.": {
+   "back": "We have a cat and a dog.",
+   "chrf": 1.0,
+   "en": "We have a cat and a dog.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Vi har en kat og en hund."
+  },
+  "Vi var trætte i går.": {
+   "back": "We were tired yesterday.",
+   "chrf": 1.0,
+   "en": "We were tired yesterday.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Vi var trætte i går."
+  }
+ },
+ "new_texts": [
+  "The sign {0} means a strong puff of air. The sign {1} means that the throat closes for a short moment.",
+  "a game with questions",
+  "a zebra",
+  "After {0}, in the middle and at the end of a word, the letters {1} usually have no puff of air: {2}.",
+  "Before two consonants, a vowel is usually short: {0}.",
+  "When the letter {0} is short, it often sounds like {1}: {2}.",
+  "Keep the tip of your tongue behind your lower teeth and let the air go out softly: {0}.",
+  "After a vowel, the letter {0} is often soft or silent: {1}.",
+  "After a vowel, the letter {0} usually sounds like {1}: {2}.",
+  "fun",
+  "This sound can change the meaning of a word: {0}.",
+  "In some regions people do not say this sound. People will understand you without it too.",
+  "When a word begins with {0}, the second part is usually strong: {1}.",
+  "In words from other languages, the strong part is often the last one: {0}.",
+  "people in general",
+  "In these short words we do not say the last letter: {0}.",
+  "In everyday speech, some common verbs are very short: {0}.",
+  "There is no single word for \"please\". We often put {0} at the end: {1}",
+  "goodbye (to a friend)",
+  "said when you give something",
+  "The word {0} always has a capital letter. With a small letter, {1} means \"in\".",
+  "The small word also means \"a\": {0}.",
+  "Most words for people and animals have {0}: {1}.",
+  "If you do not know the group, try {0}. It is right more often than {1}.",
+  "For \"the\", the small word moves to the end of the word: {0}.",
+  "After a short vowel, we often write the last consonant twice: {0}.",
+  "Some words lose the {0} before the ending: {1}.",
+  "Use {0} for a thing with {1}, and {2} for a thing with {3}: {4}",
+  "To say how you feel, use {0}: {1}",
+  "I have a fever.",
+  "I have a headache.",
+  "I am on holiday.",
+  "I have time.",
+  "I am busy.",
+  "Other words add {0}: {1}.",
+  "When the word for many has no ending {0}, \"the\" is {1}: {2}.",
+  "Learn every new word in three forms: {0}.",
+  "For a word with {0}, add {1}: {2}.",
+  "For a word with {0} we say {1}: {2}.",
+  "After these words, the thing has no ending for \"the\": {0}.",
+  "When it is clear which one we mean, we can leave out {0}: {1}",
+  "To say that you do not have a thing, you can also use {0}: {1}",
+  "With {0} we say the verb again in the answer: {1}",
+  "In a negative answer, {0} comes at the end: {1}",
+  "For the form for now, add {0} to the normal form: {1}.",
+  "In a short answer we use {0} instead of most other verbs: {1}",
+  "Words such as {0} stand in the same place: {1}",
+  "For a thing that lies we say {0}, for a thing that stands we say {1}: {2}",
+  "When the place comes first, the verb still comes second: {0}",
+  "Some small words have two forms, one for the place that you go to and one for the place where you are: {0}",
+  "in",
+  "out",
+  "The numbers from 50 to 90 are counted in twenties. Learn them by heart: {0}.",
+  "For the parts of the day and for the seasons we use {0}: {1}",
+  "When we do not say how much, we need no small word: {0}",
+  "After a word for an amount, the thing comes without a small word: {0}.",
+  "Things we can count",
+  "Things we cannot count",
+  "a small amount of",
+  "none",
+  "In normal sentences we usually add {0}: {1}",
+  "For a person that you love, use {0}: {1}",
+  "advice",
+  "Which sentence says that something is not allowed?",
+  "to hurry",
+  "to feel (well, ill, tired)",
+  "Omar washes his own body. Which sentence is right?",
+  "Take away the {0} at the end of the verb: {1}",
+  "When the verb ends in another vowel, it does not change: {0}",
+  "At the end of the word we write one consonant, not two equal ones: {0}",
+  "On signs you often see the word {0}: {1}",
+  "to push",
+  "to pull",
+  "We often say that somebody sits, stands or lies, then {0} and the second verb: {1}",
+  "last Monday",
+  "Most verbs have the ending {0}: {1}.",
+  "Some common verbs have the ending {0}: {1}.",
+  "You cannot see from the verb which ending it needs. Learn the past form together with the verb.",
+  "to lie (on a bed, on a table)",
+  "to become, to stay",
+  "The third form ends in {0}: {1}.",
+  "The word {0} stands between the two parts: {1}",
+  "When we speak about the future, {0} often becomes {1}: {2}",
+  "Be careful: with a person, {0} often means \"to want\": {1}",
+  "in two days",
+  "The red car, the big house",
+  "You can describe a thing that both people know.",
+  "Here the describing word usually ends in {0}: {1}.",
+  "We use the same form after words such as {0}: {1}.",
+  "After {0} this form ends in {1}: {2}.",
+  "Use {0} for your opinion and {1} when you are not sure: {2}",
+  "After {0}, the word {1} stands before the verb: {2}",
+  "Before words such as {0} we usually write a comma: {1}",
+  "For something that happened once in the past, use {0}: {1}",
+  "The first part counts as number one, so the verb comes next: {0}",
+  "Before the word for a thing, {0} asks for the owner: {1}",
+  "You will also hear {0} when the verb comes next. Both are correct: {1}",
+  "When another person comes next, we can leave out {0}: {1}",
+  "When we speak, the small word is the strong part: {0}.",
+  "The thing usually stands between the two parts: {0}",
+  "to put on (clothes)",
+  "to give back",
+  "to write down",
+  "to find out",
+  "to stop doing something",
+  "We always write the two words together as one word: {0}.",
+  "The last word decides the small word before it: {0}.",
+  "Sometimes there is an extra {0} between the two words: {1}.",
+  "a doctor for teeth",
+  "a coat for the rain",
+  "a bag for school",
+  "a chair for the kitchen",
+  "not friendly",
+  "to let",
+  "After a meal, say {0} to the person who made the food.",
+  "People usually use the first name, also at school and at work: {0}"
+ ],
+ "summary": {
+  "examples_checked": 67,
+  "examples_not_checked": 0,
+  "explanation_texts": 714,
+  "flagged": 25,
+  "form_errors": 0,
+  "language": "dan",
+  "lessons": 47,
+  "new_texts": 116,
+  "open_flags": 0,
+  "questions": 273,
+  "shared_phrases": 531,
+  "spelling": true
+ }
+}

@@ -17,10 +17,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import babel
 from babel import localedata
 
-from vidya.langcourse import module_file
+from vidya.langcourse import content_sha256, module_file
 from vidya.langcourse.all_languages import direction_of, registry, to639_3
 from vidya.langcourse.build import LANG, OUT, cldr_calendar
-from vidya.provenance import ROOT, sha256_bytes, write_json
+from vidya.provenance import ROOT, write_json
 
 
 def locales() -> dict:
@@ -52,8 +52,7 @@ def main():
         if iso not in LANG:
             x["dir"] = d["direction"] = direction_of([w["word"] for w in d["items"]] + d["days"], reg[iso]["direction"])
         else:
-            d["content_sha256"] = sha256_bytes(json.dumps({k: d[k] for k in ("letters", "numbers", "days", "months", "items", "sentences")},
-                                                          ensure_ascii=False, sort_keys=True).encode())
+            d["content_sha256"] = content_sha256(d)
         write_json(f, d, pretty=False)
         after = {"days": d["days"], "months": d["months"], "direction": x["dir"]}
         log[iso] = {"name": x["name"], "locale": loc.get(iso), "changed": [k for k in before if before[k] != after[k]], "before": before, "after": after}

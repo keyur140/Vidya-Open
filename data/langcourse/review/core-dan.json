@@ -1,0 +1,143 @@
+{
+ "language": "dan",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1072,
+   "uncertain": [
+    {
+     "id": "w:smallwords:this",
+     "why": "Everyday 'det her' chosen instead of the formal 'dette/denne'; the sentences also use den her / det her / de her. Someone who prefers written style may want denne/dette/disse."
+    },
+    {
+     "id": "w:smallwords:that",
+     "why": "'det der' chosen as the clear pointing form; 'det' alone is given under also."
+    },
+    {
+     "id": "w:greetings:good afternoon",
+     "why": "'goddag' is correct but a little formal today; many people just say 'hej' (given under also)."
+    },
+    {
+     "id": "w:greetings:please",
+     "why": "Danish has no single word for please; 'vær så venlig' is the general polite phrase. It is also used in s:greetings:10, s:body:4, s:home:6 and s:health:8, where some speakers would say 'Vil du ...?' or 'Vær sød at ...'."
+    },
+    {
+     "id": "w:actions:go",
+     "why": "'gå' is the same word as walk; for travel by vehicle people say 'tage' or 'køre' (given under also)."
+    },
+    {
+     "id": "w:people:grandmother",
+     "why": "General word 'bedstemor' used (likewise 'bedstefar'), because it covers both sides; many families say farmor/farfar, given under also."
+    },
+    {
+     "id": "w:jobs:builder",
+     "why": "'bygningsarbejder' or 'byggearbejder'; in speech also 'håndværker'."
+    },
+    {
+     "id": "w:environment:plastic",
+     "why": "'plastik' is the everyday form, 'plast' the other correct one; the gender varies (plastikken / plastikket)."
+    },
+    {
+     "id": "w:feelings:bored",
+     "why": "No adjective exists; the reflexive verb 'kede sig' is given."
+    },
+    {
+     "id": "w:actions2:lose",
+     "why": "'miste' chosen, with 'tabe' under also; for a lost ticket (s:actions2:3) some speakers prefer 'tabte'."
+    },
+    {
+     "id": "w:weather:storm",
+     "why": "Danish 'storm' means very strong wind; for wind with rain and thunder people also say 'uvejr' (given under also)."
+    },
+    {
+     "id": "w:community:right",
+     "why": "'rettighed' is given as the clear noun, but the sentence s:community:3 uses the fixed phrase 'har ret til'."
+    },
+    {
+     "id": "w:travel:straight on",
+     "why": "Written 'ligeud' in one word; check against Retskrivningsordbogen, because the word list did not contain it."
+    },
+    {
+     "id": "s:actions:2",
+     "why": "'Han går til arbejde' is meant as on foot; 'går på arbejde' would only mean goes to work."
+    },
+    {
+     "id": "s:actions:7",
+     "why": "'Værsgo, sæt dig ned.' as a friendly invitation; check the tone towards an adult stranger."
+    },
+    {
+     "id": "s:health:7",
+     "why": "'Du burde drikke mere vand' or the slightly more formal 'Du bør ...'."
+    },
+    {
+     "id": "t:doctor:6",
+     "why": "'Tak, doktor.' keeps the English form of address; many Danes today would just say 'Mange tak'."
+    },
+    {
+     "id": "t:restaurant:5",
+     "why": "'Skal der være andet?' is a fixed waiter phrase; 'Skal det være andet?' is also heard."
+    },
+    {
+     "id": "t:library:2",
+     "why": "'Tal venligst lavt.' on a sign; alternatives are 'Tal venligst dæmpet' or 'Vis hensyn - tal stille'."
+    },
+    {
+     "id": "t:class",
+     "why": "Title 'Første dag på kurset' chosen because the student is an adult; 'Første skoledag' would suit children."
+    },
+    {
+     "id": "t:earth",
+     "why": "Jorden, Solen and Månen are written with a capital letter in the science text (and in w:nature:earth), small in everyday sentences; check the spelling rule."
+    }
+   ],
+   "summary": "All 1,011 Danish texts are written in part1.txt to part5.txt and joined into data/langcourse/core/dan.txt (1,072 lines including the @ decision lines). The check with --no-model reports form_errors 0. All 18 remaining dictionary flags are kept with a reason, so open_flags is 0. The ids and their order match the worksheet exactly. The back-translation (meaning) check was not run, because of --no-model, so no sentence has had its meaning checked by machine.\n\nMain decisions:\n- Address: \"du\" to every single person, \"I\" to a shop as a whole or to several people. The old polite form \"De\" is not taught.\n- Demonstratives: everyday \"den her / det her\" and \"det der\" instead of the formal \"denne / dette\".\n- Nouns have en/et, the definite form and the plural. Things that are not counted have no plural.\n- Commas are placed before subordinate clauses (startkomma).\n- Two pairs share one word, with a reason given: sorry = excuse me (undskyld) and walk = go (gå).\n\nThe check also rewrote its own report file, runs/langcourse/check/dan.json. I changed no other file in the repository. The texts listed under \"uncertain\" are where a native speaker should look first."
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [],
+   "remarks": "I read all 1011 text lines (u, w, d, s, t, n, x) and all @ decisions against the master rules and the English, meaning and notes in the worksheet. I found no line that needs a correction. I had no online access to Retskrivningsordbogen or Den Danske Ordbog, so spelling and inflection were judged from my own knowledge plus the candidates in the worksheet.\n\nWhat was checked:\n- The ids are complete and identical in both files (1011 of 1011).\n- Every noun has the right gender, definite form and plural. This includes the difficult ones: øjne, høns, ænder, æslet, numre, somre, vintre, kiloet/kilo, fotos, mails, gaflen/gafler, himlen, skeen.\n- A plural is left out only where the word is normally not counted.\n- @same_spelling covers every w: word that is identical to the English. Only x:tip and the names of people are also identical. The project's checker does not test x: and n: lines, so no entry is needed there.\n- Two words of one topic share a translation only for undskyld and gå, and both are rightly declared with @same_word.\n- The comma before subordinate clauses, accents (én only where stressed), capitals in Solen/Jorden/Månen, veninde for a female friend, and the use of ligge/stå are consistent with the @convention lines. Those lines are true.\n\nThese lines are correct as they stand. The alternatives are a matter of taste and are not reported as corrections:\n- s:cooking:2 \"Skær derefter løgene.\" is correct. Recipes often add \"ud\" or \"i skiver\".\n- s:environment:6 \"Fisk lever i floder, søer og have.\" is correct, and \"have\" is the plural given in the word list. \"i floder, søer og i havet\" would avoid the look-alike words have (own) and have (garden).\n- s:travel:3 and t:day:4 \"bussen til skole / til arbejde\" are fine. \"i skole / på arbejde\" is equally common.\n- w:health:healthy \"sund\" with also=rask is fine. For a person who is not ill, \"rask\" is just as usual, and t:hands:1 uses it correctly.\n- d:1 \"en\" with also=et is fine. People count with both."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "t:neighbour:5",
+     "severity": "minor",
+     "problem": "\"spørge mig\" mostly means putting a question to someone. For an offer of help (\"If you need anything, please ask me\"), the fixed everyday Danish phrase is \"skal du bare sige til\". The present line is grammatical but sounds translated from English.",
+     "new_line": "t:neighbour:5 | Hvis du har brug for noget, skal du bare sige til."
+    }
+   ],
+   "remarks": "I read dan.txt, sentences.txt, texts.txt and words.txt completely and checked every s: and t: line, including titles, against the English. I judged from my own knowledge of Danish and did not look anything up in a dictionary. I found no serious mistakes. Agreement (rødt/brune/smukt/hurtigt), sin/hans, word order after fordi/hvis/når, startkomma, clock times (halv fire), present for future, du/I and the dollar sums are all right. The Danish is natural, and a script check found no stray spaces or extra fields in the s: and t: lines.\n\nI looked at these lines closely and left them because they are correct:\n- s:actions:2 \\\"går til arbejde\\\" is right for going on foot (\\\"går på arbejde\\\" would only mean goes to work).\n- s:feelings:1 and the t:email title use \\\"veninde\\\" correctly for a female friend.\n- t:photo:6 has the stressed \\\"én\\\", as the convention says.\n- t:meeting:6 \\\"I lige måde\\\" is correct in three words.\n- s:shopping:3 \\\"Jeg køber den her\\\" is fine; \\\"Jeg tager den her\\\" would be just as natural.\n- s:food:3 \\\"en kop te\\\" for \\\"some tea\\\" is the natural way to ask.\n\nOne optional point, not a mistake: in t:doctor:6 \\\"Tak, doktor.\\\" is correct and understood, but many Danes today simply say \\\"Tak\\\" to the doctor, and the word list has \\\"læge\\\". I would keep it, because the English has the form of address and \\\"læge\\\" is not used to address someone."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 1,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "s:greetings:10",
+     "why": "\"Vær så venlig at ...\" (also in s:body:4, s:home:6, s:health:8) is correct and polite and matches the word list, but many Danes would say \"Vil du ...?\" or \"Vær sød at ...\"; it sounds most formal in the emergency call s:health:8. Left unchanged."
+    },
+    {
+     "id": "s:cooking:2",
+     "why": "\"Skær derefter løgene.\" is correct, but recipes usually add how to cut (\"i skiver\", \"i tern\"). Left unchanged so that no meaning is added to the English."
+    },
+    {
+     "id": "t:doctor:6",
+     "why": "\"Tak, doktor.\" is correct and understood, but many Danes today just say \"Tak\" to a doctor. Left unchanged because the English has the form of address."
+    },
+    {
+     "id": "w:animals:chicken",
+     "why": "The plural is given as \"høns\", the everyday collective plural. The dictionary in the worksheet lists both \"høner\" and \"høns\"."
+    },
+    {
+     "id": "w:environment:plastic",
+     "why": "\"plastik\" is kept as the everyday form (plast under also). From my own knowledge the gender varies (plastikken / plastikket); the worksheet has no entry for plastik that would settle it."
+    }
+   ],
+   "summary": "Danish core file data/langcourse/core/dan.txt is finished: the last full check with the translation model gives form_errors 0 and open_flags 0.\n\nCorrections: editor 1 (words) proposed none. Editor 2 (sentences) proposed one, which was not yet in the file; I accepted it: t:neighbour:5 is now \"Hvis du har brug for noget, skal du bare sige til.\" Nothing was rejected.\n\nMy own reading: I compared the words, sentences, texts and labels with the English and the notes. I made one further change, which no editor proposed: s:environment:6 is now \"Fisk lever i floder, i søer og i havet.\" The old plural \"have\" (seas) is spelled like \"have\" (gardens), and the model translated it as gardens. The new line translates back correctly.\n\nFlags: the earlier work had only been checked without the translation model. The full check opened 34 new flags, all on sentences and texts. I read each one and found no mistake in the Danish; mostly the model had dropped a second sentence or did not know a fixed phrase. I added 34 @keep lines with a reason each. The 18 older dictionary flags keep their reasons, so 52 texts are flagged and all 52 are kept with a reason.\n\nNo native speaker has checked the texts, and I judged from my own knowledge and the worksheet. The points under \"uncertain\" are matters of style or usage, not known mistakes.\n\nAudit: \"audit.py build 9019 dan\" ran without error after the last change and wrote data/_cache/langcourse/audit/9019-dan (591 words, 420 sentences, 28 planted mistakes). The only repository file I edited by hand is dan.txt; the check and the audit wrote their own output files. No git and no network were used."
+  }
+ }
+}

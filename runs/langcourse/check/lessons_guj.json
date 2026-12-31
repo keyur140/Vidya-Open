@@ -1,0 +1,703 @@
+{
+ "flags": {
+  "Before a place word, a neuter word that ends in {0} changes to {1}: {2}.": [
+   "where: nearly the same as the shared phrase: Before a place word, a masculine word that ends in {0} changes to {1}: {2}."
+  ],
+  "For a friend, use only the first part of the verb: {0}": [
+   "please: nearly the same as the shared phrase: Use only the first part of the verb: {0}"
+  ],
+  "For most other words, add {0}: {1}.": [
+   "many: nearly the same as the shared phrase: For most words, add {0}: {1}."
+  ],
+  "For the family with a name, use {0}: {1}": [
+   "have: nearly the same as the shared phrase: With a name, use {0}: {1}"
+  ],
+  "These verbs change with the person, not with the thing: {0}": [
+   "doer: nearly the same as the shared phrase: These words change with the owner, not with the thing: {0}."
+  ],
+  "With many neuter things use {0}: {1}.": [
+   "thisthat: nearly the same as the shared phrase: With many things use {0}: {1}."
+  ],
+  "Words with other endings can be in any of the three groups. Learn the group of each word.": [
+   "things: nearly the same as the shared phrase: Words with other endings can be masculine or feminine. Learn the group of each word."
+  ],
+  "You will also see {0} in words from other languages. It sounds like {1}: {2}.": [
+   "vowels: nearly the same as the shared phrase: In words from other languages, the letter {0} sounds like {1}: {2}."
+  ],
+  "આ બેગ બસો રૂપિયાની છે.": [
+   "meaning given: This bag costs two hundred rupees. / back-translation: These bags are worth Rs."
+  ],
+  "આજે સોમવાર છે ને?": [
+   "meaning given: Today is Monday, isn't it? / back-translation: It's Monday, right?"
+  ]
+ },
+ "form_errors": [],
+ "kept": {
+  "Before a place word, a neuter word that ends in {0} changes to {1}: {2}.": "the shared sentence speaks only of masculine words; neuter words have another ending",
+  "For a friend, use only the first part of the verb: {0}": "only the form for a friend is the bare first part; the polite form has an ending",
+  "For most other words, add {0}: {1}.": "the word \"other\" is needed: words with two endings follow the rules above",
+  "For the family with a name, use {0}: {1}": "in this lesson a name has one form for things and another one for the family",
+  "There are also two words for \"our\". Use {0} when the listener belongs to the group, and {1} when the listener does not.": "\"our\", not \"we\"",
+  "These verbs change with the person, not with the thing: {0}": "about verbs and the person who acts; the shared sentence is about words and the owner",
+  "To say when something happens, use {0}: {1}": "about the time, not about the place",
+  "With many neuter things use {0}: {1}.": "many masculine and many feminine things have other forms",
+  "Words with other endings can be in any of the three groups. Learn the group of each word.": "the shared sentence names only two groups",
+  "You will also see {0} in words from other languages. It sounds like {1}: {2}.": "another content than the shared phrase, so it needs its own text",
+  "heat": "a word meaning, not a table head",
+  "to a person": "the language has another small word for a place",
+  "આ બેગ બસો રૂપિયાની છે.": "the normal way to give a price (word for word \"is of two hundred rupees\"); the back-translation left out the number and made the bag plural",
+  "આજે સોમવાર છે ને?": "ને at the end asks if something is right; the back-translation says the same with \"right?\""
+ },
+ "meaning": {
+  "અમારી પાસે પુસ્તકો છે.": {
+   "back": "We have books.",
+   "chrf": 1.0,
+   "en": "We have books.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "અમારી પાસે પુસ્તકો છે."
+  },
+  "અમીના આવતીકાલે ઘરે હશે.": {
+   "back": "Amina will be home tomorrow.",
+   "chrf": 0.85,
+   "en": "Amina will be at home tomorrow.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "અમીના આવતીકાલે ઘરે હશે."
+  },
+  "અમીના આવતીકાલે ભારત જવાની છે.": {
+   "back": "Amina is going to India tomorrow.",
+   "chrf": 0.787,
+   "en": "Amina is going to travel to India tomorrow.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "અમીના આવતીકાલે ભારત જવાની છે."
+  },
+  "અમીના કૉફી પીતી નથી.": {
+   "back": "Amina does not drink coffee.",
+   "chrf": 1.0,
+   "en": "Amina does not drink coffee.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "અમીના કૉફી પીતી નથી."
+  },
+  "અમીના ગઈકાલે ઘરે હતી.": {
+   "back": "Amina was home yesterday.",
+   "chrf": 0.832,
+   "en": "Amina was at home yesterday.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "અમીના ગઈકાલે ઘરે હતી."
+  },
+  "અમીના ઘરે જઈને ચા પીએ છે.": {
+   "back": "She goes to Amina's house and drinks tea.",
+   "chrf": 0.702,
+   "en": "Amina goes home and drinks tea.",
+   "entail": 0.59,
+   "ok": true,
+   "t": "અમીના ઘરે જઈને ચા પીએ છે."
+  },
+  "અમીના તરી શકતી નથી.": {
+   "back": "Amina cannot swim.",
+   "chrf": 1.0,
+   "en": "Amina cannot swim.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "અમીના તરી શકતી નથી."
+  },
+  "અમીના પાસે એક કાર છે.": {
+   "back": "Amina has a car.",
+   "chrf": 1.0,
+   "en": "Amina has a car.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "અમીના પાસે એક કાર છે."
+  },
+  "અમીના પુસ્તક વાંચી રહી છે.": {
+   "back": "Amina is reading a book.",
+   "chrf": 1.0,
+   "en": "Amina is reading a book.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "અમીના પુસ્તક વાંચી રહી છે."
+  },
+  "અમીના મને ભણાવે છે.": {
+   "back": "Amina teaches me.",
+   "chrf": 1.0,
+   "en": "Amina teaches me.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "અમીના મને ભણાવે છે."
+  },
+  "અમીના વાંચી રહી હતી.": {
+   "back": "Amina was reading.",
+   "chrf": 1.0,
+   "en": "Amina was reading.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "અમીના વાંચી રહી હતી."
+  },
+  "અમીના સવારે આવી.": {
+   "back": "Amy came in the morning.",
+   "chrf": 0.82,
+   "en": "Amina came in the morning.",
+   "entail": 0.0,
+   "ok": true,
+   "t": "અમીના સવારે આવી."
+  },
+  "અમીનાએ પાણી પીધું.": {
+   "back": "Amina drank water.",
+   "chrf": 1.0,
+   "en": "Amina drank water.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "અમીનાએ પાણી પીધું."
+  },
+  "અમીનાને એક ભાઈ છે.": {
+   "back": "Amina has a brother.",
+   "chrf": 1.0,
+   "en": "Amina has a brother.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "અમીનાને એક ભાઈ છે."
+  },
+  "અમીનાને સંગીત ગમે છે.": {
+   "back": "Amina likes music.",
+   "chrf": 1.0,
+   "en": "Amina likes music.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "અમીનાને સંગીત ગમે છે."
+  },
+  "અમે અહીં છીએ.": {
+   "back": "We are here.",
+   "chrf": 1.0,
+   "en": "We are here.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "અમે અહીં છીએ."
+  },
+  "અમે આવતીકાલે એક ફિલ્મ જોઈશું.": {
+   "back": "We will see a movie tomorrow.",
+   "chrf": 0.516,
+   "en": "We will watch a film tomorrow.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "અમે આવતીકાલે એક ફિલ્મ જોઈશું."
+  },
+  "અહીં એક ઓરડો છે.": {
+   "back": "There is a room here.",
+   "chrf": 1.0,
+   "en": "There is a room here.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "અહીં એક ઓરડો છે."
+  },
+  "અહીં એક ખુરશી છે.": {
+   "back": "There is a chair here.",
+   "chrf": 1.0,
+   "en": "There is a chair here.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "અહીં એક ખુરશી છે."
+  },
+  "અહીં કોઈ નથી.": {
+   "back": "There is no one here.",
+   "chrf": 0.645,
+   "en": "There is nobody here.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "અહીં કોઈ નથી."
+  },
+  "અહીં તરવાની મનાઈ છે.": {
+   "back": "Swimming is prohibited here.",
+   "chrf": 0.576,
+   "en": "Swimming is not allowed here.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "અહીં તરવાની મનાઈ છે."
+  },
+  "આ અમીનાનું ઘર છે.": {
+   "back": "This is Amina's home.",
+   "chrf": 0.825,
+   "en": "This is Amina's house.",
+   "entail": 0.991,
+   "ok": true,
+   "t": "આ અમીનાનું ઘર છે."
+  },
+  "આ ઘર છે.": {
+   "back": "This is the house.",
+   "chrf": 0.7,
+   "en": "This is a house.",
+   "entail": 0.964,
+   "ok": true,
+   "t": "આ ઘર છે."
+  },
+  "આ તારું પુસ્તક છે? ના, નથી.": {
+   "back": "Is this your book? No, no.",
+   "chrf": 0.736,
+   "en": "Is this your book? No, it is not.",
+   "entail": 0.948,
+   "ok": true,
+   "t": "આ તારું પુસ્તક છે? ના, નથી."
+  },
+  "આ ફૂલ તમારા માટે છે.": {
+   "back": "This flower is for you.",
+   "chrf": 1.0,
+   "en": "This flower is for you.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "આ ફૂલ તમારા માટે છે."
+  },
+  "આ ફૂલો છે.": {
+   "back": "These are flowers.",
+   "chrf": 1.0,
+   "en": "These are flowers.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "આ ફૂલો છે."
+  },
+  "આ બેગ બસો રૂપિયાની છે.": {
+   "back": "These bags are worth Rs.",
+   "chrf": 0.185,
+   "en": "This bag costs two hundred rupees.",
+   "entail": 0.001,
+   "ok": false,
+   "t": "આ બેગ બસો રૂપિયાની છે."
+  },
+  "આજે સોમવાર છે ને?": {
+   "back": "It's Monday, right?",
+   "chrf": 0.39,
+   "en": "Today is Monday, isn't it?",
+   "entail": 0.626,
+   "ok": false,
+   "t": "આજે સોમવાર છે ને?"
+  },
+  "ઈંડાં અહીં છે.": {
+   "back": "The eggs are here.",
+   "chrf": 1.0,
+   "en": "The eggs are here.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "ઈંડાં અહીં છે."
+  },
+  "ઓમર મારી સાથે કામ કરે છે.": {
+   "back": "Omar works with me.",
+   "chrf": 1.0,
+   "en": "Omar works with me.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "ઓમર મારી સાથે કામ કરે છે."
+  },
+  "ઓમરની બહેન ડૉક્ટર છે.": {
+   "back": "Omar's sister is a doctor.",
+   "chrf": 1.0,
+   "en": "Omar's sister is a doctor.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "ઓમરની બહેન ડૉક્ટર છે."
+  },
+  "ગઈકાલે ઓમર બીમાર હતો.": {
+   "back": "Omar was ill yesterday.",
+   "chrf": 1.0,
+   "en": "Omar was ill yesterday.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "ગઈકાલે ઓમર બીમાર હતો."
+  },
+  "ગઈકાલે રવિ ઘરે ગયો.": {
+   "back": "Ravi went home yesterday.",
+   "chrf": 0.806,
+   "en": "Yesterday Ravi went home.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "ગઈકાલે રવિ ઘરે ગયો."
+  },
+  "ગ્લાસમાં થોડું પાણી છે.": {
+   "back": "There is a little water in the glass.",
+   "chrf": 1.0,
+   "en": "There is a little water in the glass.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "ગ્લાસમાં થોડું પાણી છે."
+  },
+  "ઘડામાં થોડું પાણી હતું.": {
+   "back": "There was a little water in the pot.",
+   "chrf": 1.0,
+   "en": "There was a little water in the pot.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "ઘડામાં થોડું પાણી હતું."
+  },
+  "ઘોડા ત્યાં છે.": {
+   "back": "The horses are there.",
+   "chrf": 1.0,
+   "en": "The horses are there.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "ઘોડા ત્યાં છે."
+  },
+  "ચાવીઓ અહીં છે.": {
+   "back": "The keys are here.",
+   "chrf": 1.0,
+   "en": "The keys are here.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "ચાવીઓ અહીં છે."
+  },
+  "જે ઘરમાં તેઓ રહે છે, તે જૂનું છે.": {
+   "back": "The house they live in is old.",
+   "chrf": 0.726,
+   "en": "The house in which they live is old.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "જે ઘરમાં તેઓ રહે છે, તે જૂનું છે."
+  },
+  "જે છોકરી ત્યાં છે, તે મારી બહેન છે.": {
+   "back": "The girl there is my sister.",
+   "chrf": 0.763,
+   "en": "The girl who is there is my sister.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "જે છોકરી ત્યાં છે, તે મારી બહેન છે."
+  },
+  "જે પુસ્તક ટેબલ પર છે, તે મારું છે.": {
+   "back": "The book on the table is mine.",
+   "chrf": 0.759,
+   "en": "The book that is on the table is mine.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "જે પુસ્તક ટેબલ પર છે, તે મારું છે."
+  },
+  "જો તું બીમાર હોય, તો ઘરે જા.": {
+   "back": "If you are sick, go home.",
+   "chrf": 0.736,
+   "en": "If you are ill, go home.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "જો તું બીમાર હોય, તો ઘરે જા."
+  },
+  "જ્યારે વરસાદ પડે છે, ત્યારે બાળકો ઘરે રહે છે.": {
+   "back": "When it rains, children stay at home.",
+   "chrf": 0.869,
+   "en": "When it rains, the children stay at home.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "જ્યારે વરસાદ પડે છે, ત્યારે બાળકો ઘરે રહે છે."
+  },
+  "ટ્રેન કેટલા વાગ્યે આવે છે?": {
+   "back": "What time does the train arrive?",
+   "chrf": 0.762,
+   "en": "At what time does the train come?",
+   "entail": 0.995,
+   "ok": true,
+   "t": "ટ્રેન કેટલા વાગ્યે આવે છે?"
+  },
+  "ટ્રેન નવ વાગ્યે પહોંચી.": {
+   "back": "The train arrived at nine.",
+   "chrf": 0.757,
+   "en": "The train arrived at nine o'clock.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "ટ્રેન નવ વાગ્યે પહોંચી."
+  },
+  "તમારે ઘરે જવું જોઈએ.": {
+   "back": "You should go home.",
+   "chrf": 1.0,
+   "en": "You should go home.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "તમારે ઘરે જવું જોઈએ."
+  },
+  "તમે આવતીકાલે આવશો?": {
+   "back": "Will you come tomorrow?",
+   "chrf": 1.0,
+   "en": "Will you come tomorrow?",
+   "entail": 0.996,
+   "ok": true,
+   "t": "તમે આવતીકાલે આવશો?"
+  },
+  "તમે ડૉક્ટર છો? હા, છું.": {
+   "back": "Are you a doctor?",
+   "chrf": 0.62,
+   "en": "Are you a doctor? Yes, I am.",
+   "entail": 0.013,
+   "ok": true,
+   "t": "તમે ડૉક્ટર છો? હા, છું."
+  },
+  "તમે શિક્ષક છો.": {
+   "back": "You are a teacher.",
+   "chrf": 1.0,
+   "en": "You are a teacher.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "તમે શિક્ષક છો."
+  },
+  "તે ડૉક્ટર છે.": {
+   "back": "He is a doctor.",
+   "chrf": 0.939,
+   "en": "She is a doctor.",
+   "entail": 0.001,
+   "ok": true,
+   "t": "તે ડૉક્ટર છે."
+  },
+  "તેઓ અહીં કામ કરતા નથી.": {
+   "back": "They don't work here.",
+   "chrf": 0.723,
+   "en": "They do not work here.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "તેઓ અહીં કામ કરતા નથી."
+  },
+  "તેઓ અહીં નથી.": {
+   "back": "They're not here.",
+   "chrf": 0.716,
+   "en": "They are not here.",
+   "entail": 0.992,
+   "ok": true,
+   "t": "તેઓ અહીં નથી."
+  },
+  "ત્યાં એક બારણું છે.": {
+   "back": "There is a door.",
+   "chrf": 0.688,
+   "en": "There is a door there.",
+   "entail": 0.982,
+   "ok": true,
+   "t": "ત્યાં એક બારણું છે."
+  },
+  "ના, આ મારી બેગ નથી.": {
+   "back": "No, this is not my bag.",
+   "chrf": 1.0,
+   "en": "No, this is not my bag.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "ના, આ મારી બેગ નથી."
+  },
+  "પેલું સ્ટેશન છે.": {
+   "back": "There is a station.",
+   "chrf": 0.528,
+   "en": "That is the station.",
+   "entail": 0.952,
+   "ok": true,
+   "t": "પેલું સ્ટેશન છે."
+  },
+  "બાળકો સાત વાગ્યે ઊઠ્યાં.": {
+   "back": "The children got up at seven o'clock.",
+   "chrf": 1.0,
+   "en": "The children got up at seven o'clock.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "બાળકો સાત વાગ્યે ઊઠ્યાં."
+  },
+  "મને ખબર છે.": {
+   "back": "I know.",
+   "chrf": 1.0,
+   "en": "I know.",
+   "entail": 0.99,
+   "ok": true,
+   "t": "મને ખબર છે."
+  },
+  "મારાં દાદી ચા પીતાં હતાં.": {
+   "back": "My grandmother drank tea.",
+   "chrf": 0.611,
+   "en": "My grandmother used to drink tea.",
+   "entail": 0.985,
+   "ok": true,
+   "t": "મારાં દાદી ચા પીતાં હતાં."
+  },
+  "મારી પાસે કંઈ નથી.": {
+   "back": "I have nothing.",
+   "chrf": 1.0,
+   "en": "I have nothing.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "મારી પાસે કંઈ નથી."
+  },
+  "મારી પાસે કાર નથી.": {
+   "back": "I don't have a car.",
+   "chrf": 0.7,
+   "en": "I do not have a car.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "મારી પાસે કાર નથી."
+  },
+  "મારે ઘણા મિત્રો છે.": {
+   "back": "I have many friends.",
+   "chrf": 1.0,
+   "en": "I have many friends.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "મારે ઘણા મિત્રો છે."
+  },
+  "મારે ચા જોઈતી નથી.": {
+   "back": "I don't want tea.",
+   "chrf": 0.659,
+   "en": "I do not want tea.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "મારે ચા જોઈતી નથી."
+  },
+  "મારે દરરોજ કામ કરવું પડે છે.": {
+   "back": "I have to work every day.",
+   "chrf": 1.0,
+   "en": "I have to work every day.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "મારે દરરોજ કામ કરવું પડે છે."
+  },
+  "મારો દીકરો પાંચ વર્ષનો છે.": {
+   "back": "My son is five years old.",
+   "chrf": 1.0,
+   "en": "My son is five years old.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "મારો દીકરો પાંચ વર્ષનો છે."
+  },
+  "મારો ભાઈ ઈંડાં ખાતો નથી.": {
+   "back": "My brother does not eat eggs.",
+   "chrf": 1.0,
+   "en": "My brother does not eat eggs.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "મારો ભાઈ ઈંડાં ખાતો નથી."
+  },
+  "મારો ભાઈ દુકાનદાર છે.": {
+   "back": "My brother is a shopkeeper.",
+   "chrf": 1.0,
+   "en": "My brother is a shopkeeper.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "મારો ભાઈ દુકાનદાર છે."
+  },
+  "રવિ આવતીકાલે નહીં આવે.": {
+   "back": "Ravi will not come tomorrow.",
+   "chrf": 1.0,
+   "en": "Ravi will not come tomorrow.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "રવિ આવતીકાલે નહીં આવે."
+  },
+  "રવિ ઑફિસથી ઘરે આવે છે.": {
+   "back": "Ravi comes home from the office.",
+   "chrf": 1.0,
+   "en": "Ravi comes home from the office.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "રવિ ઑફિસથી ઘરે આવે છે."
+  },
+  "રવિ ગઈકાલે શાળામાં નહોતો.": {
+   "back": "Ravi was not at school yesterday.",
+   "chrf": 1.0,
+   "en": "Ravi was not at school yesterday.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "રવિ ગઈકાલે શાળામાં નહોતો."
+  },
+  "રવિ ઘરે ગયો છે.": {
+   "back": "Ravi has gone home.",
+   "chrf": 1.0,
+   "en": "Ravi has gone home.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "રવિ ઘરે ગયો છે."
+  },
+  "લાલ ટોપીવાળો છોકરો મારો ભાઈ છે.": {
+   "back": "The boy in the red hat is my brother.",
+   "chrf": 0.833,
+   "en": "The boy with the red hat is my brother.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "લાલ ટોપીવાળો છોકરો મારો ભાઈ છે."
+  },
+  "હું અહીં બેસી શકું?": {
+   "back": "Can I sit here?",
+   "chrf": 1.0,
+   "en": "Can I sit here?",
+   "entail": 0.994,
+   "ok": true,
+   "t": "હું અહીં બેસી શકું?"
+  },
+  "હું ડૉક્ટર નથી.": {
+   "back": "I am not a doctor.",
+   "chrf": 1.0,
+   "en": "I am not a doctor.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "હું ડૉક્ટર નથી."
+  },
+  "હું પણ ડૉક્ટર છું.": {
+   "back": "I am also a doctor.",
+   "chrf": 0.62,
+   "en": "I am a doctor too.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "હું પણ ડૉક્ટર છું."
+  },
+  "હું શું કરું?": {
+   "back": "What should I do?",
+   "chrf": 1.0,
+   "en": "What should I do?",
+   "entail": 0.99,
+   "ok": true,
+   "t": "હું શું કરું?"
+  }
+ },
+ "new_texts": [
+  "After a long vowel, the sign {0} usually only shows that the air goes through the nose: {1}.",
+  "You will also see {0} in words from other languages. It sounds like {1}: {2}.",
+  "a program on the phone",
+  "You will rarely see the sign {0}. Most people do not say it: {1}.",
+  "weight",
+  "lentils",
+  "a branch of a tree",
+  "a goal in football",
+  "round",
+  "Words with other endings can be in any of the three groups. Learn the group of each word.",
+  "For most other words, add {0}: {1}.",
+  "A few words take both endings: {0}.",
+  "With many neuter things use {0}: {1}.",
+  "For respect we use the masculine plural for a man and the neuter plural for a woman: {0}.",
+  "For the family with a name, use {0}: {1}",
+  "Family",
+  "The word {0} already has {1} in it, so we do not say both.",
+  "Sometimes the question starts with {0}. The meaning is the same: {1}",
+  "In a greeting, {0} means \"how\": {1} In other questions it means \"why\": {2}",
+  "Take away {0} and add {1}. Then comes {2}: {3}",
+  "With {0} the verb has the form for many people: {1}",
+  "When men and women are together, we use {0}: {1}",
+  "After a feminine word for many people or things, the verb keeps {0}: {1}",
+  "Before a place word, a neuter word that ends in {0} changes to {1}: {2}.",
+  "The same is true for a neuter word that ends in {0}: {1}.",
+  "Before a small word, words for many things that end in {0} usually add {1}: {2}.",
+  "Other words for many things keep their form: {0}.",
+  "After a number, we often leave out the ending {0}. Both forms are correct: {1}.",
+  "For food and drink we often use another verb: {0}",
+  "Before {0}, the verb ends in {1}: {2}",
+  "For a friend, use only the first part of the verb: {0}",
+  "For a stranger, add {0}: {1}",
+  "The verb form that stands before {0} can also stand before {1}. It shows what was often so: {2}",
+  "to happen",
+  "These verbs change with the person, not with the thing: {0}",
+  "Very often {0} stands before the verb. Then we use the form for now without {1}: {2}",
+  "The form for now without {0} asks what is a good idea: {1}",
+  "For a condition about now, we often use {0}: {1}",
+  "With {0} at the end, the word says what somebody or something has: {1}.",
+  "Before a second verb, the first verb ends in {0}: {1}",
+  "birth",
+  "art"
+ ],
+ "summary": {
+  "examples_checked": 74,
+  "examples_not_checked": 0,
+  "explanation_texts": 663,
+  "flagged": 10,
+  "form_errors": 0,
+  "language": "guj",
+  "lessons": 47,
+  "new_texts": 42,
+  "open_flags": 0,
+  "questions": 257,
+  "shared_phrases": 550,
+  "spelling": true
+ }
+}

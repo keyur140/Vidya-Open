@@ -358,6 +358,125 @@ def test_calendar_names_belong_to_the_language():
         assert (d["days"][0], d["months"][0]) == (day, month), iso
 
 
+COURSES = "hin spa arb fra cmn ben por rus urd ind swh pbt prs guj hau amh swe afr dan zsm cat".split()          # with English the 22 full courses of D90
+
+
+def test_language_course_files_are_complete_and_the_app_has_them():
+    """D90: every course language has its texts and all explanations of the English course, and what the app carries is what the text files say.
+    A changed, cut or exchanged text file is noticed here."""
+    from vidya.langcourse import check, content_sha256, core, course, module_file, tier_of
+    assert set(COURSES) == set(check.NLLB)
+    en, app, banks = {course.key(x["t"]): x["t"] for x in core.lesson_texts("eng")}, ROOT / "app" / "data" / "langcourse", {}
+    for iso in COURSES:
+        T, banks[iso] = core.translation(iso)["texts"], course.bank(iso)
+        assert set(T) == {x["id"] for x in core.core_texts()}, iso
+        assert not set(en) - set(banks[iso]), (iso, "explanations of the English course are missing")
+        assert not [(k, e) for k in en for e in check.explanation_errors(iso, banks[iso][k], en[k])], iso
+        assert json.loads((app / f"bank_{iso}.json").read_text(encoding="utf-8")) == banks[iso], (iso, "run python3 -m vidya.langcourse.course")
+    for a in COURSES:
+        for b in COURSES:
+            assert a == b or sum(banks[a][k] == banks[b][k] for k in en) < 120, (a, b, "one file in the place of another?")       # Malay and Indonesian share 70
+    for iso in ["eng"] + COURSES:
+        d = json.loads((app / module_file(iso)).read_text(encoding="utf-8"))
+        assert d == course.make(iso), (iso, "run python3 -m vidya.langcourse.course")
+        assert d["content_sha256"] == content_sha256(d) and bool(d["lessons"]) == (core.LESSONS / f"{iso}.txt").exists()
+    assert json.loads((app / "eng.json").read_text(encoding="utf-8"))["lessons"]
+    for m in json.loads((app / "modules.json").read_text(encoding="utf-8")):
+        if m["tier"] in (2, 3):
+            assert tier_of(json.loads((app / module_file(m["code"])).read_text(encoding="utf-8"))) == m["tier"], m["code"]
+
+
+def test_language_course_letters_and_old_progress():
+    """Every letter of the alphabet has a card, and the old number of a sentence points to the sentence that a learner saw in the first version."""
+    from vidya.langcourse import core, course
+    en = {x["id"]: x["en"] for x in core.core_texts()}
+    first = ["My name is Amina.", "I am a student.", "This is my mother.", "I have two brothers.", "I like apples.", "The cat is small.", "The sun is hot.",
+             "Where is the school?", "I drink water every day.", "We read books at school.", "How are you?", "I am fine, thank you."]
+    for iso in ["eng"] + COURSES:
+        d = json.loads((ROOT / "app" / "data" / "langcourse" / f"{iso}.json").read_text(encoding="utf-8"))
+        for x in d["letters"] if d["letter_cards"] else []:
+            assert not x[0].isalpha() or any(course.covers(c["letter"], x) for c in d["letter_cards"]), (iso, x)
+        old = {"cmn": first[:4] + first[5:9] + first[10:], "swh": first[:5] + first[6:], **{i: [] for i in ("swe", "afr", "dan", "zsm", "cat")}}.get(iso, first)
+        assert len(d["old_sentences"]) == len(old)
+        for i, t in zip(d["old_sentences"], old):
+            assert en["s:" + i].split()[:2] == t.split()[:2] or en["s:" + i] == t, (iso, i, t)
+
+
+def test_language_course_check_results_are_complete():
+    """The stored results are those of complete checks: no sentence without its meaning check, no error, no flag without a decision."""
+    from vidya.langcourse import core
+    run = ROOT / "runs" / "langcourse" / "check"
+    for iso in COURSES:
+        a, b = (json.loads((run / f).read_text(encoding="utf-8"))["summary"] for f in (f"{iso}.json", f"explain_{iso}.json"))
+        assert (a["form_errors"], a["open_flags"], a["sentences_not_checked"]) == (0, 0, 0) and a["sentences_checked"] > 400, (iso, a)
+        assert (b["missing"], b["form_errors"], b["open_flags"], b["meaning_not_checked"]) == (0, 0, 0, 0) and b["meaning_checked"] > 400, (iso, b)
+        if (core.LESSONS / f"{iso}.txt").exists():
+            c = json.loads((run / f"lessons_{iso}.json").read_text(encoding="utf-8"))["summary"]
+            assert (c["form_errors"], c["open_flags"], c["examples_not_checked"]) == (0, 0, 0), (iso, c)
+
+
+def test_language_course_texts_were_all_read_by_an_auditor():
+    """D90: no text is in a course that no blind auditor has read as it is now. A text that had a planted mistake in one audit was read again in another."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("lc_audit", ROOT / "scripts" / "langcourse" / "audit.py")
+    audit = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(audit)
+    for iso in ["eng"] + COURSES:
+        assert audit.unread(iso) == {"core": [], "bank": [], "lessons": []}, iso
+    for f in audit.RUN.glob("*.json"):                      # the stored result is what the stored answers give
+        r = json.loads(f.read_text(encoding="utf-8"))
+        key = json.loads((audit.RAW / f.stem / "key.json").read_text(encoding="utf-8"))
+        assert r["texts"] == len(key["items"]) and r["planted"] == len(key["planted"]) > 0, f.stem
+
+
+def test_language_course_sentence_in_the_readme_is_the_one_from_the_data():
+    """The answer to "Can people learn a new language?" in README.md and in the results is written from the data; an old copy must not stay there."""
+    from vidya import plain
+    q = "Can people learn a new language?"
+    line = f"**{q}** {dict(plain.summary())[q]}"
+    for p in ("README.md", "reports/RESULTS.md"):
+        assert line in (ROOT / p).read_text(encoding="utf-8").splitlines(), p
+
+
+def test_language_course_master_and_lessons_can_be_read():
+    """D90: every lesson file follows the format, every shared sentence, word and text it points to exists, and every question has one right answer."""
+    from vidya.langcourse import core, lesson_check
+    ids = [x["id"] for x in core.core_texts()]
+    assert len(ids) == len(set(ids)) > 1000
+    plan, checked = lesson_check.plan(), 0
+    for p in sorted(core.LESSONS.glob("*.txt")):
+        if p.stem == "phrases":
+            continue
+        d = core.lessons(p.stem)                            # asserts the format
+        checked += 1
+        for s in d["lessons"]:
+            if p.stem != "eng" and s["id"] in plan:
+                assert (s["title"]["t"], s["goal"]["t"]) == (plan[s["id"]]["title"], plan[s["id"]]["goal"]), (p.stem, s["id"])
+            for q in s["practice"]:
+                assert len(q["options"]) == len(set(q["options"])) >= 2 and q["answer"] in q["options"], (p.stem, s["id"], q)
+    assert (core.LESSONS / "eng.txt").exists() and checked >= 1
+
+
+def test_language_course_texts_pass_the_form_checks():
+    """D90: every text of every course language is there, in the right script, with reading help where it is needed."""
+    from vidya.langcourse import check, core
+    for iso in check.NLLB:
+        if (core.CORE / f"{iso}.txt").exists():
+            assert not check.form_errors(iso, core.translation(iso)), iso
+
+
+def test_language_course_explanations_keep_their_places():
+    """The places {0}, {1} ... of an explanation are the same in every language, and no key is left over or invented."""
+    import re
+    from vidya.langcourse import core
+    from vidya.langcourse.course import BANK, bank, key
+    want = {key(x["t"]): x["t"] for p in core.LESSONS.glob("*.txt") if p.stem != "phrases" for x in core.lesson_texts(p.stem)}
+    for p in BANK.glob("*.txt"):
+        for k, t in bank(p.stem).items():
+            assert k in want, (p.stem, k, t)
+            assert set(re.findall(r"\{\d\}", t)) == set(re.findall(r"\{\d\}", want[k])), (p.stem, want[k], t)
+
+
 def test_interface_word_lists_line_up():
     from vidya import ui_glossary as g
     for lang in g.COURSE:

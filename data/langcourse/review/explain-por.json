@@ -1,0 +1,66 @@
+{
+ "language": "por",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "Wrote data/langcourse/bank/por.txt: all 499 explanation texts in Brazilian Portuguese, each key exactly once, with 8 @convention lines, one @known (Lee) and one @keep (3b4a8fd149, the slash is also in the English text).\n\nThe check `python3 -m vidya.langcourse.check --explain por --no-model` gives missing 0, form_errors 0, flagged 1 (the kept one), open_flags 0. The back-translation check was not run, because --no-model was asked for. I also compared the {n} places with the English by script (all identical) and read the texts with the English fragments filled in. After that I reworded 8 texts, mainly where an English word looks like a Portuguese one (e, do, no).\n\nChoices a reviewer may want to know:\n- Address is você, with no word that shows the gender of the learner. Goals are written \"Você sabe ...\" after the label \"Depois desta lição\".\n- \"Describing word\" is adjetivo, \"question word\" is palavra interrogativa, \"strong part of a word\" is sílaba mais forte, \"use your voice\" is faça a garganta vibrar, a street sign is placa, and Britain is Reino Unido.\n- 6487a5ec54 (its / it's) uses the glosses \"que pertence a isso\" and \"isso é\".\n- Example sentences follow core/por.txt: short answers repeat the verb (Trabalha, sim), \"there is\" is tem, and a man speaks where a form must be chosen.\n\nBy hand I wrote only bank/por.txt; the check also rewrites its own report, runs/langcourse/check/explain_por.json."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "6487a5ec54",
+     "severity": "minor",
+     "problem": "\"que pertence a isso\" is a word-for-word gloss that no Brazilian would say, and it does not tell the learner what the word its means (dele / dela for a thing or an animal). \"isso é\" alone also suggests that it always means \"isso\".",
+     "new_text": "Não confunda {0} (dele ou dela, quando o dono é uma coisa ou um animal) com {1} (ele é, ela é ou isso é)."
+    },
+    {
+     "key": "13758a65cf",
+     "severity": "minor",
+     "problem": "This is a table heading beside \"Pessoa\" and \"Antes de uma coisa\". \"Sozinha\" alone reads as \"a woman alone\"; it is not clear that the word (mine, yours) stands alone.",
+     "new_text": "Palavra sozinha"
+    },
+    {
+     "key": "d7b6d2cce6",
+     "severity": "minor",
+     "problem": "\"dá uma escolha\" is copied from English \"gives a choice\" and is not natural Portuguese for what the word \"or\" does.",
+     "new_text": "indica uma escolha"
+    },
+    {
+     "key": "1a1a8d6e68",
+     "severity": "minor",
+     "problem": "\"dá o resultado\" means \"produces the result\" in Portuguese. The word \"so\" introduces or shows the result; \"mostra\" is also the verb used in the row \"mostra uma diferença\".",
+     "new_text": "mostra o resultado"
+    },
+    {
+     "key": "169c336e41",
+     "severity": "minor",
+     "problem": "\"Na nacionalidade, muitos formulários pedem\" is not idiomatic (it reads as \"in the nationality\"). The sentence is about what to write for the nationality.",
+     "new_text": "Para a nacionalidade, muitos formulários pedem a palavra usada para as pessoas, não o nome do país: {0}."
+    },
+    {
+     "key": "c764674417",
+     "severity": "minor",
+     "problem": "Filled in, the sentence is \"Precisamos de do antes de not\": the English \"do\" looks like the Portuguese word \"do\" right after \"de\", so it is hard to read. Without \"de\" it reads well, also with \"am, is, are\" and \"going to\".",
+     "new_text": "Precisamos usar {0} antes de {1}."
+    },
+    {
+     "key": "becad232a1",
+     "severity": "minor",
+     "problem": "For the age of a building compared with others, Brazilians say \"mais antiga\"; \"a casa mais velha\" sounds like the most worn-out house.",
+     "new_text": "Esta é a casa mais antiga do vilarejo."
+    }
+   ],
+   "remarks": "I read all three files completely and checked all the texts with their fragments filled in, including the alternative fragment sets where a text is used more than once. A script check found no missing keys, no extra keys, no duplicate keys, and the same placeholders in every translation as in the English.\n\nThe translation is very good: natural Brazilian Portuguese, with the same school words everywhere (verbo, frase, terminação, consoante, forma negativa). It uses você consistently and shows no gender for the learner. The explanations are correct and complete. The reordered placeholders in c9f2fd9de5, d010e596d3 and 394a7dc00a are right.\n\nI found no serious mistakes. The seven corrections are small improvements in clarity or naturalness. The @keep for 3b4a8fd149 is justified. I changed no file."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 7,
+   "rejected": [],
+   "summary": "The Brazilian Portuguese explanations are finished: form_errors is 0 and open_flags is 0. The checker still reports missing = 458, not 0.\n\nMISSING = 458: `check --explain` counts the texts of every lesson file in data/langcourse/lessons/, and that folder now also holds hin.txt, the course that teaches Hindi. All 458 missing texts come from hin.txt. All 499 texts of the English course (explain_eng.txt) are in por.txt, with no missing, extra or duplicate keys. I did not translate the Hindi-course texts: they are not in the source list I was given and not part of this task. Judging by line counts, the other bank files (about 505 to 543 lines each) do not have them either, so other languages will probably show the same number. Someone has to decide whether to order these texts or to limit the check to the English course.\n\nCORRECTIONS: all 7 corrections of the editor were already in the file. I read each one against the English and the lesson context, accepted all 7 and rejected none: 6487a5ec54, 13758a65cf, d7b6d2cce6, 1a1a8d6e68, 169c336e41, c764674417, becad232a1.\n\nONE CHANGE OF MY OWN: c9f2fd9de5 is now \"No passado, usamos {1} no lugar de {0}, e usamos {3} no lugar de {2}.\" Filled in, the old text ran together (\"am, is e were no lugar de are\"), and the back-translation misread it that way too.\n\nFLAGS: the check flagged 30 of the 499 texts. I read all of them and found no mistake in the translations apart from the readability point in c9f2fd9de5. One already had a @keep line; I added 29 more, each with a reason. In most cases the model translated only one sentence of the text back, or misread a word (placa as number plate, ações as stocks, \"de cor\" as colour). The meaning check passed 383 of 412 texts; the 29 that failed are kept on my reading only, and no native speaker has confirmed them.\n\nI also read all 499 texts with their English and found nothing else that had to be changed.\n\nAUDIT: `audit.py bank 9208 por` ran without error after the last change. It wrote 499 texts with 28 planted mistakes to data/_cache/langcourse/audit/9208-por/part_a_explanations.txt. This only builds the audit; nobody has read or scored it yet.\n\nFILES: the only text file I edited is data/langcourse/bank/por.txt. The check rewrote its report runs/langcourse/check/explain_por.json, and the audit wrote its own files. No git, no network."
+  }
+ }
+}

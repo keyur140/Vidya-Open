@@ -1,0 +1,129 @@
+{
+ "language": "cmn",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "Wrote data/langcourse/bank/cmn.txt: 499 texts, every key exactly once, with 6 @convention lines at the top and no @known or @keep lines. `check --explain cmn --no-model` gives missing 0, form_errors 0, flagged 0. The back-translation check was not run (--no-model), and the check has no spelling word list for Chinese, so meaning was only checked by my own reading of the texts with the English fragments filled in; no second reader has seen them.\n\nChoices:\n- Address: 您, used only where a pronoun is needed. Goals follow the label 学完本课后 and begin with 您能 or 您知道 (once 您有了). A few example sentences between friends use 你, as in core/cmn.txt.\n- Grammar words are the mainland school terms: 动词, 复数, 形容词, 疑问词, 代词, 人称, 缩写形式, 元音/辅音, 重读音节, 声带振动, 一般现在时, 过去式, 过去分词, 比较级/最高级, 可数/不可数.\n- Every {n} has a space next to Chinese characters and none next to Chinese punctuation.\n\nPlaces where the Chinese differs from the English wording:\n- bbede049e6 (\"a plural that ends in s\"): Latin letters are not allowed outside {n}, so it says \"ends in this letter\", referring to the 's just before it.\n- 7c93f97498 (\"after yes\"): written as 回答\"是\"的时候, for the same reason.\n- 5aef129032, 37c693e9bc and bcc4f852b3 (Third form, Compare two, Number one): use the school terms 过去分词, 比较级, 最高级.\n\nWorking copies of the three parts are work folder/cmn/bank1.txt, bank2.txt and bank3.txt; joined, they are identical to the final file. I edited no other project file; the check command writes its own report explain_cmn.json in its run folder. I did not use git or the network."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "d2f9024a7a",
+     "severity": "minor",
+     "problem": "Filled in, the last sentence says 'travel, travelled 的最后一个字母也要双写'. The last letter of 'travelled' is d, so the learner can read this as 'write the d twice'. The words should stand as an example after the rule, as in the rest of the text.",
+     "new_text": "短的动词以一个元音字母加一个辅音字母结尾时，要双写最后一个字母：{0}。但是 {1} 从来不双写：{2}。英式英语还会双写这个动词的最后一个字母：{3}。"
+    },
+    {
+     "key": "72f9eb1969",
+     "severity": "minor",
+     "problem": "'碰到顶部' means 'hit or reach the top' (for example the ceiling), not 'lie on top of something'. A learner would not think of 'on the table'. The three parts are also built differently.",
+     "new_text": "说里面的东西时用 {0}，说放在顶上或者贴着平面的东西时用 {1}，说一个点或者一个地址时用 {2}。"
+    },
+    {
+     "key": "d010e596d3",
+     "severity": "minor",
+     "problem": "The sentence begins '一个是……' but the second sound never gets '另一个', so the list breaks off and the condition stands in the middle of it. It is hard to follow for a beginner.",
+     "new_text": "字母 {0} 有两个音：一个是 {1} 中的音，另一个是 {2} 中的音。在 {3} 前面，它发第二个音。"
+    },
+    {
+     "key": "8fc81060e1",
+     "severity": "minor",
+     "problem": "'两种都可以是' is clumsy and does not say which two things are meant.",
+     "new_text": "只有 {0} 既可以是元音，也可以是辅音。它在 {1} 中是辅音，在 {2} 中是元音。"
+    },
+    {
+     "key": "c278876ed2",
+     "severity": "minor",
+     "problem": "'这个音' has nothing to refer to, because no sound was named before. It must be the sound of the vowel.",
+     "new_text": "字母 {0} 在元音字母后面时，也可以是这个元音的一部分：{1}。"
+    },
+    {
+     "key": "9366599cfb",
+     "severity": "minor",
+     "problem": "'我们写它们' is a word-for-word translation and sounds unnatural in Chinese.",
+     "new_text": "有些字母不发音。这些字母要写出来，但是不读：{0}。"
+    },
+    {
+     "key": "f2782b72dc",
+     "severity": "minor",
+     "problem": "Filled in, commas separate both the pronouns and the three rules: 'I 后面用 am，he, she, it 后面用 is，you, we, they 后面用 are'. The rules run into each other. Semicolons make the three groups clear.",
+     "new_text": "{1} 后面用 {0}；{3} 后面用 {2}；{5} 后面用 {4}。"
+    },
+    {
+     "key": "88ef1aeb1c",
+     "severity": "minor",
+     "problem": "Same problem: 'I, you, we, they 后面用 do not，he, she, it 后面用 does not' reads like one long list. A semicolon separates the two rules.",
+     "new_text": "表示否定时，{1} 后面用 {0}；{3} 后面用 {2}。"
+    },
+    {
+     "key": "c9f2fd9de5",
+     "severity": "minor",
+     "problem": "Same problem: 'am, is 变成 was，are 变成 were' has one comma between the words and another between the rules. A semicolon separates the two changes.",
+     "new_text": "在过去时里，{0} 变成 {1}；{2} 变成 {3}。"
+    },
+    {
+     "key": "bbede049e6",
+     "severity": "minor",
+     "problem": "'如果是复数，而且本来就以这个字母结尾' has no subject, so it is unclear what is plural. The lone apostrophe before the colon is also easy to miss, and its Chinese name 撇号 helps the reader.",
+     "new_text": "在人名或者指一个人的单词后面加 {0}：{1}。如果复数单词的词尾已经有这个字母，就只加撇号 {2}：{3}。"
+    },
+    {
+     "key": "2ca45089c4",
+     "severity": "minor",
+     "problem": "Filled in, the example follows the ban: '不要用 do：Can you swim?'. It looks like an example of 'do'. The example should follow the rule that it shows.",
+     "new_text": "提问时，不用 {1}，要把 {0} 放在表示人的词前面：{2}"
+    },
+    {
+     "key": "46d7ce8d34",
+     "severity": "minor",
+     "problem": "After the label 学完本课后, '您能礼貌地对待每一个人' says that the learner will now treat people politely, as if this were not so before. The goal is about polite speaking.",
+     "new_text": "您能有礼貌地跟每个人说话。"
+    },
+    {
+     "key": "fa6bb329d7",
+     "severity": "minor",
+     "problem": "'要改成数它有几块' is clumsy and hard to parse.",
+     "new_text": "{0} 是不可数的。不要直接数它，要数有几块。"
+    },
+    {
+     "key": "495b237726",
+     "severity": "minor",
+     "problem": "The answer '是的，我在' sounds like the present ('I am here'). The English is past ('I was'), and the lesson is about the past.",
+     "new_text": "您当时在学校吗？是的，我当时在学校。"
+    },
+    {
+     "key": "884b64ef75",
+     "severity": "minor",
+     "problem": "'第一名' is the winner of a race or an exam, so it does not fit 'the tallest'. A Chinese teacher explains this form with the word 最.",
+     "new_text": "短的单词，比较两个时加 {0}：{1}。表示一组里“最……”的一个时，加 {2}：{3}。"
+    },
+    {
+     "key": "a6b32d2764",
+     "severity": "minor",
+     "problem": "'开头先写 Hi, Hello, Dear，再写名字' reads as if all three words must be written one after the other. The same is true for the two examples with names.",
+     "new_text": "开头先写 {0} 中的一个，再写名字。写给陌生人时，要像 {1} 这样写。"
+    }
+   ],
+   "remarks": "I read all three files completely and checked every text with its fragments filled in. All 499 keys are present, every text has the same {n} as the English, and there are no Latin letters outside the fragments.\n\nOverall the translation is very good: natural, friendly and gender-neutral. The school words are correct for mainland China and the same everywhere (动词, 复数, 问句, 元音 / 辅音, 过去式, 过去分词, 比较级). I found no serious errors. The 16 corrections are all minor and concern clarity or naturalness.\n\nPoints I left unchanged on purpose:\n- **您 and 你 in example sentences:** the translated examples use both (for example 您睡得好吗 but 你多久踢一次足球). This follows the translator's convention and core/cmn.txt. The learner is always addressed as 您.\n- **Titles and headings:** 入门句子 (First sentences) and 长音的发音 (Long sound) are acceptable, though not the only good choices.\n- **\"With {0} use {1}\":** this is translated as \"{0} 后面用 {1}\" (\"after {0}\"). It is correct for the statements in those lessons. The question lesson correctly uses 要用 instead.\n\nI changed no files."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 14,
+   "rejected": [
+    {
+     "key": "72f9eb1969",
+     "why": "The problem is real and is fixed, but not with the proposed wording. The file already had 放在上面 instead of the proposed 放在顶上. 放在上面 is the everyday way to say 'on the table', while 顶上 again suggests the very top or the ceiling. I kept the wording in the file."
+    },
+    {
+     "key": "884b64ef75",
+     "why": "The problem is real (第一名 is the winner of a race) and is fixed with 最, but not with the proposed wording. The file already had 说一组里“最……”的那一个时加 {2}, which reads more smoothly than 表示一组里“最……”的一个时，加 {2}. I kept the wording in the file."
+    }
+   ],
+   "summary": "The Mandarin explanations in data/langcourse/bank/cmn.txt are finished. The last check gives 499 texts, missing 0, form_errors 0, open_flags 0.\n\n**Corrections of the editor (16).** All 16 were already in the file when I started: 14 exactly as proposed and 2 in a slightly different wording. I compared each one with the English. The 14 are right and stay. For the other 2 I kept the wording in the file; they are listed under rejected, although the problem the editor named is solved in both.\n\n**My own changes (5 texts).** I read all 499 texts next to the English and changed these:\n- 932d603a43: 用上牙轻轻碰下嘴唇 could be misread, so it is now 上牙轻轻贴着下嘴唇.\n- d31589473a and b79c210ef4: 不用带 can be read as 'need not bring', so both now have 不使用带 {0} 的形式.\n- 2caac7338c: the clumsy first sentence is now two clear steps (一件事以前就开始了，现在还是这样，这时候也用这种形式).\n- fc61ee0ac7: 很多东西 ('a lot of things') is now 多个东西 ('more than one thing'), because the rule also holds for two things.\n\n**Flags.** The check flagged 65 texts, all from the back-translation by the model. I read every one. After the changes above, the texts are right, and each has an '@keep key | reason' line. The Chinese check uses no spelling word list, so spelling was checked only by reading.\n\n**'missing' in the first run.** The first run showed missing 458. The three I looked up, and by count all of them, are texts of the new Hindi course (lessons/hin.txt), not of this English course. At that time fra, dan and spa showed the same number. The check program now counts such texts separately as missing_of_other_courses (1613 in the last run). I did not write any of them and did not change the check program.\n\n**Audit.** The last step, 'audit.py bank 9206 cmn', ran: 499 texts, 28 planted mistakes. The text for the auditor is data/_cache/langcourse/audit/9206-cmn/part_a_explanations.txt. The blind audit itself has not been done yet.\n\nI edited no other project file by hand; the check and audit commands wrote their own output files. I used no git command that changes anything (only status, log and diff) and did not use the network."
+  }
+ }
+}

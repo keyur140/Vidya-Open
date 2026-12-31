@@ -1,0 +1,549 @@
+# Vidya Open: the explanations of the lessons in Catalan. Author: KEYUR SHAILESHKUMAR PATEL (ORCID 0009-0008-5261-043X). CC BY-SA 4.0.
+@convention Address: the vós form, as in all other instructions of the app (Feu servir, Poseu, Escriviu, la vostra feina); no adjective shows the gender or the number of the learner. In example sentences a friend is tu, as in core/cat.txt.
+@convention Goals stand under the label "Després d'aquesta lliçó" and are in the future: Sabreu + infinitive (Sabreu dir ...), or Podreu, Entendreu, Coneixereu, Tindreu where that is more natural.
+@convention Grammar words: verb = verb, plural = plural, sentence = frase, question = pregunta, question word = paraula interrogativa, describing word = adjectiu, the thing after it = nom, the name of a person, a city or a country in a grammar rule = nom propi, small words = paraules petites (as in core/cat.txt), ending = terminació, spelling = ortografia, form = forma (a paper form is formulari).
+@convention Letters and sounds: letter = lletra, sound = so, vowel = vocal, consonant = consonant, part of a word = síl·laba, capital = majúscula, small letter = minúscula, full stop = punt, question mark = signe d'interrogació, silent = mut (la e muda), soft and buzzing s = so sord and so sonor, the school words for the two sounds of s.
+@convention Tenses: present = present, present simple = present simple, past = passat, past form = forma de passat, future = futur, third form = tercera forma; negative = forma negativa, short form = forma curta, long form = forma llarga.
+@convention Other words: use = fer servir, before = davant de (place in the sentence), after = després de, such as = com ara, number = nombre (número for a telephone number and for "number one"), polite = educat, amb educació, stranger = desconegut or persona desconeguda, sign in the street = rètol, sign on paper = signe, American = nord-americà.
+@convention An English word that begins with a vowel does not stand directly after "de", because Catalan would need d' there: "després de les paraules am, is, are". Names of letters have no d' (davant de e, i).
+@known formularis Lee
+@keep 019160773d | the model translated only the first sentence; the question about the sign is there
+@keep 020daa4f8e | the model translated only the first sentence; the question about the sign is there
+@keep 06422f7b9a | the model left out the greeting, the time and the name; the Catalan message is complete
+@keep 0c6e3074fe | the model left out the second sentence; com és la paraula is how the word looks
+@keep 0c9afbef6b | the model misread rètol (sign) and left out the first sentence; both sentences are right
+@keep 1765abb6d3 | aprendre de memòria is the normal expression for to learn by heart; the model says the same with other words
+@keep 248d3ecfce | majúscules (capital letters) and punt (full stop) are the school words; the model did not know this meaning
+@keep 2ca45089c4 | the model misread the English word can as the Catalan ca (dog) and left out the rest; the rule and the example are there
+@keep 32b4bae722 | the model changed the two English phrases; the sentence around them is right
+@keep 37115f46ae | the model left out the second sentence; "in English" is added because the letters have other names in Catalan
+@keep 394a7dc00a | the model translated only the first sentence; the rule for the letter before e, i, y is there
+@keep 39edab7c15 | the model misread the English words more and most; the sentence around them is right
+@keep 3b4a8fd149 | the flag is only the sign / between the two English answers, as in the English text
+@keep 495b237726 | eres is the past (you were); the model wrote the present and left out the answer
+@keep 4a68963756 | the model misread the English word past and left out the second sentence; both rules are there
+@keep 527784145c | the model left out the second sentence; the rule for too is there
+@keep 5f27601d92 | the model misread the English word can as the Catalan ca (dog); the rest came back right
+@keep 6487a5ec54 | the Catalan explains both words; és and està are both "is", and seu can be its or your, so the model wrote "your"
+@keep 68fa8a6fb8 | the model misread the English words can and to; the sentence says that there is no to after can
+@keep 6e6a672311 | the model left out the second sentence (they are not normal letters); it is there
+@keep 700919f174 | the model left out the second sentence; the rule for the short answer is there
+@keep 77ac8f6675 | the model left out the short answer; no hi són is the natural answer in Catalan
+@keep 7860fe9c47 | the person who speaks is clearer than yourself for the word I; the model misread feu servir (use) as serve
+@keep 78f726be7d | estirar una porta is to pull a door; the model took the other meaning of estirar (stretch)
+@keep 7ea36bec19 | the model misread the English words go home and to; the sentence around them is right
+@keep 84f3c99d50 | the model changed the examples and left out the second sentence; both sentences are there
+@keep 87f5f6fd8a | adjectiu and nom are the school words for the describing word and the thing; nom is noun here, the model wrote name
+@keep 8f7a21a5a1 | the model left out the second sentence (use short sentences); it is there
+@keep 9549a957ec | ja porta is already has; the model misread ja as no longer
+@keep a713a9f5ef | feu servir is use; the model misread it as serve and left out the second sentence
+@keep a8a6d0aa43 | no es posa is the normal way to say that a word is left out; the model did not translate the English word you
+@keep ae41e7d34e | the model left out the question about the first word; both sentences are there
+@keep c0d1f1f561 | the model left out the second sentence; the rule for the weather and the time is there
+@keep c45d7bc944 | amb educació is politely; the model took it for education
+@keep c764674417 | the model misread the English words do and not as two and night; the sentence is right
+@keep c8a8e37356 | the model left out the second sentence; the rule for questions and after not is there
+@keep d42659b8b4 | the model misread the English words much and not and left out the second sentence; both rules are there
+@keep e2fb51aa5f | the model left out the second sentence; majúscules and punts are named there
+@keep e626c9efc6 | el que no feu is what you do not do; the model misread the sentence
+@keep fa6bb329d7 | the model left out the second sentence (count the pieces instead); it is there
+@keep b771aa24c3 | the translation model drops the first sentence; it is in the text
+@keep 2caac7338c | the translation model drops the second sentence; it is in the text
+85ee02205f | Lletres i sons
+b969099baa | Primeres frases
+c4e42b974c | El dia a dia
+91ea2a2312 | Ara, abans i després
+3a58092568 | Dir més coses
+ebbbd91a24 | Llegir, escriure i parlar
+9a365dfe15 | L'alfabet anglès
+11861189ef | Sabreu dir i escriure les 26 lletres.
+de2095afed | L'anglès té 26 lletres.
+be640f5f11 | Cada lletra té una forma majúscula i una forma minúscula.
+8e8821ca17 | Escrivim d'esquerra a dreta.
+6e6a672311 | Els signes que hi ha entre {0} indiquen un so. No són lletres normals.
+d6225e1a7f | El signe {0} vol dir que el so és llarg. El signe {1} va davant de la síl·laba més forta d'una paraula.
+8fe5207060 | En aquests signes, {0} és el primer so de la paraula {1}, i {2} és el primer so de la paraula {3}.
+1a1cf79257 | Majúscula
+5263293fc2 | Minúscula
+6a3b261beb | Nom de la lletra
+3cc599886b | Paraula d'exemple
+2541ca35f0 | Sovint el nom d'una lletra és diferent del so que té en una paraula. Aprendreu els sons a les lliçons següents.
+4a7cfd51b7 | A la Gran Bretanya, l'última lletra es diu {0}. Als Estats Units, es diu {1}.
+6631930806 | Digueu les lletres en grups: {0}, després {1}, i així fins al final.
+248d3ecfce | Les majúscules i el punt
+35455d2dfb | Sabreu quan s'escriu una majúscula.
+05a6e3a5cb | Una frase comença amb majúscula i acaba amb un punt.
+b5ae65532e | Una pregunta acaba amb un signe d'interrogació.
+598136c990 | Els noms de persones, llocs, llengües, dies i mesos comencen amb majúscula.
+575b26e84a | La paraula {0} sempre s'escriu amb majúscula quan es refereix a la persona que parla.
+6594d27d7a | Tant la frase com el nom han de començar amb majúscula.
+e0f610429e | Els dies de la setmana comencen amb majúscula.
+d01f1f4590 | On és en Ravi?
+be3620167b | Les cinc vocals i els seus sons curts
+0285316ae2 | Sabreu llegir paraules curtes com ara {0}.
+907fb0e0f5 | Les lletres {0} són vocals. Les altres lletres són consonants.
+832553db2c | Quan hi ha una sola vocal entre dues consonants, normalment té un so curt: {0}.
+8fc81060e1 | Només la lletra {0} pot ser totes dues coses. És consonant en {1} i vocal en {2}.
+1bf163f269 | Lletra
+fcca6b572b | So curt
+a0bd729e33 | Paraules d'exemple
+c7bbe26993 | Escolteu els parells de paraules i repetiu-los: {0}, {1}.
+3e0211edce | Els sons de les consonants
+a42002c4f1 | Sabreu pronunciar els sons més importants de les consonants.
+f8cdac40a4 | La majoria de consonants tenen un sol so.
+d010e596d3 | La lletra {0} té dos sons: sona com en {1}, i davant de {3} sona com en {2}.
+394a7dc00a | La lletra {0} normalment sona com en {1}. Davant de {3} sovint sona com en {2}.
+fc9f8f7b92 | Però en algunes paraules freqüents, la lletra {0} davant de {1} sona com en {2}: {3}.
+483f01a4f4 | La lletra {0} té un so sord en {1} i un so sonor, com un brunzit, en {2}.
+932d603a43 | Per dir {0}, toqueu el llavi de baix amb les dents de dalt i feu servir la veu. Per dir {1}, arrodoniu els llavis.
+ac7171bc7c | Per dir {0}, tanqueu els llavis i deixeu sortir una mica d'aire. Per dir {1}, tanqueu els llavis i feu servir la veu.
+46124e0236 | So
+8ca1efb9b2 | Llegir paraules senceres
+22d7de6bed | Sabreu unir sons i llegir una paraula.
+7e35034eea | Digueu cada so per separat i després digueu tots els sons junts i de pressa: {0}.
+08ca5a8ce2 | Dues consonants poden anar juntes. Digueu els dos sons sense posar cap vocal al mig: {0}.
+522f85cfec | No afegiu cap vocal davant del primer so: es diu {0}, no {1}.
+6f305c4b18 | Sons
+3a2860ece5 | Paraula
+eaa0b4d638 | Dues lletres, un so
+d769687aad | Sabreu llegir paraules amb {0}.
+6f5ea79f76 | De vegades, dues lletres juntes fan un so nou.
+9e71834948 | Les lletres {0} tenen dos sons. Poseu la llengua entre les dents i bufeu: {1}. Feu el mateix, però amb la veu: {2}.
+0b38f4d7ae | Les lletres {0} sonen com {1}.
+72926415b9 | En algunes paraules, les lletres {0} sonen com {1}: {2}.
+0b438c8abb | Lletres
+090e8e0bac | Les vocals llargues i la {0} muda
+6ad2191b2c | Sabreu llegir paraules com ara {0}.
+37115f46ae | Quan una paraula acaba amb una vocal, una consonant i {0}, normalment no pronunciem la {0} final. Sovint la vocal d'abans sona igual que el seu nom en anglès: {1}.
+ef822ac2b3 | Compareu el so curt i el so llarg: {0}.
+f5d61ead3e | Curt
+d1d87c4717 | Llarg
+d6f491e12c | So llarg
+28922af270 | En algunes paraules freqüents, la {0} final és muda, però la vocal d'abans no sona igual que el seu nom en anglès: {1}.
+e9fd2cfc4a | Em dic Omar.
+643ee212fc | Dues vocals juntes
+b2d7291045 | Sovint, dues vocals juntes fan un sol so llarg.
+c278876ed2 | Les lletres {0} després d'una vocal també poden formar part del so de la vocal: {1}.
+2257df5b6c | Les lletres {0} tenen un so llarg en {1} i un so curt en {2}.
+f3f2cfac9c | Vocals amb {0}
+ae30d2e564 | La lletra {0} després d'una vocal canvia el so de la vocal.
+b8d3698f08 | Molts parlants britànics no pronuncien aquesta {0}. La majoria de parlants nord-americans sí que la pronuncien.
+1765abb6d3 | Paraules que cal aprendre de memòria
+8ec0b3eecc | Sabreu llegir paraules molt freqüents que no segueixen les regles.
+a0e739c015 | L'ortografia anglesa és antiga, i per això moltes paraules freqüents no s'escriuen tal com sonen.
+0c6e3074fe | Apreneu com és la paraula sencera i com sona. Veureu aquestes paraules molt sovint.
+9366599cfb | Algunes lletres són mudes. Les escrivim, però no les pronunciem: {0}.
+b76a093b1e | En una paraula de dues síl·labes o més, hi ha una síl·laba més forta. Digueu-la més fort i feu-la més llarga: {0}.
+b056e3f764 | Com sona
+3948a8ebcb | Escriviu una d'aquestes paraules cinc vegades i digueu-la cada vegada.
+a00644508d | {0}
+279fc6c015 | Sabreu dir qui sou i què sou.
+8f24d61621 | El verb {0} té tres formes en present: {1}.
+f2782b72dc | Feu servir {0} amb {1}, {2} amb {3} i {4} amb {5}.
+92e786e3ba | Feu servir {0} amb un sol nom propi o una sola cosa, i {1} amb dos o més: {2}
+624528a212 | En anglès, totes les frases necessiten un verb. Per això, no us deixeu aquesta paraula.
+e4b4b6b7f1 | Quan parlem, escurcem les paraules: {0}.
+015f03785a | Forma llarga
+4df919ac20 | Forma curta
+2e369556ff | Hi falta el verb.
+cab0a901df | Amb {0} fem servir {1}.
+e2f5052718 | Sabreu fer servir les paraules petites que representen persones i coses.
+7860fe9c47 | Feu servir {0} per a la persona que parla, i {1} per a la persona que parla i altres persones.
+17aaecaed8 | Feu servir {0} per a un home o un noi, {1} per a una dona o una noia, i {2} per a una cosa.
+70143f3d77 | Per a un animal diem {0}. Si coneixem bé l'animal, podem dir {1} o {2}.
+546c58a1cd | Feu servir {0} per a una sola persona i també per a moltes. És la mateixa paraula per als amics i per als desconeguts.
+646fb8f53a | Feu servir {0} per a dues o més persones, animals o coses. Hi ha qui també fa servir {0} per a una sola persona quan no sap si és un home o una dona, o quan aquesta persona ho demana.
+d9a1c6e7ec | En anglès, una frase necessita una persona o una cosa davant del verb. Per això, no us deixeu la paraula petita. Només les ordres són diferents: {0}
+c0d1f1f561 | La frase necessita una paraula davant del verb. Per dir quin temps fa i quina hora és, fem servir {0}.
+5a9a1886bf | Anomeneu la persona una sola vegada, no dues.
+3328359df7 | Aquesta és la meva bossa. És nova.
+504720fde7 | Sabreu triar entre {0}.
+633afc4557 | Davant d'una sola cosa que anomenem per primera vegada, diem {0} o {1}.
+4593651925 | Feu servir {0} davant d'un so de consonant i {1} davant d'un so de vocal: {2}.
+76886e4901 | El que compta és el so, no la lletra: {0}.
+486a76e485 | Feu servir {0} quan totes dues persones saben de quina cosa parlem, o quan només n'hi ha una.
+fc61ee0ac7 | No feu servir {0} ni {1} amb més d'una cosa ni amb coses que no es poden comptar: {2}.
+8df9876e5f | Quan parlem de les coses en general, no fem servir {0}: {1}
+2dbf885e95 | No feu servir {0} amb noms de persones, de ciutats ni de la majoria de països: {1}.
+6f1ab15639 | A les preguntes d'aquesta lliçó, el signe {0} vol dir que no cal cap paraula.
+bad034b225 | Davant d'una professió diem {0} o {1}.
+5b27184af6 | Davant d'un so de vocal diem {0}.
+349e7b8ea7 | Tinc un gat i un gos. El gat és negre.
+f9175411ca | Un i molts
+37bf1b9695 | Sabreu parlar de més d'una cosa.
+d72bec3e37 | A la majoria de paraules, afegiu-hi {0}: {1}.
+4279713b87 | Quan una paraula acaba en {0}, afegiu-hi {1}: {2}.
+2a82040a28 | Quan una paraula acaba en consonant i {0}, escriviu {1}: {2}.
+c463c255e6 | Algunes paraules canvien a la seva manera. Apreneu-les de memòria.
+1072d5eb2a | La terminació es pronuncia de tres maneres: {0} com en {1}, {2} com en {3} i {4} com en {5}.
+e86f8fea54 | Pronunciem {0} només després de sons com ara {1}.
+6647774cfd | Algunes paraules van sempre en plural: {0}.
+8b12507783 | Un
+98801fd897 | Molts
+3bf7d2b222 | Després d'un nombre més gran que u, feu servir el plural.
+ef0fbc06f2 | Aquesta paraula té una forma de plural pròpia.
+406aec9f32 | Els nombres i l'edat
+9c0b8da36b | Sabreu comptar fins a mil i dir quants anys teniu.
+bd82cf1669 | Nombre
+ae4c0c787f | Del 13 al 19, la paraula acaba en {0}. Del 20 al 90, les desenes acaben en {1}.
+4faf794309 | Del 21 al 99, escriviu un guionet entre les dues paraules: {0}.
+6b457b4130 | Després del 100, digueu primer les centenes, després {0} i al final la resta: {1}.
+4c9a12f84d | Per dir quants anys teniu, feu servir {0}, no {1}: {2}
+7a07c7b522 | Per dir l'edat fem servir {0}, no {1}.
+aef1dd19f2 | Sabreu assenyalar coses que són a prop i coses que són lluny.
+c8bba6ddcb | Per a les coses que són a prop, feu servir {0} si n'hi ha una i {1} si n'hi ha moltes.
+ad50df86cb | Per a les coses que són lluny, feu servir {0} si n'hi ha una i {1} si n'hi ha moltes.
+d9f314ef8a | A prop
+dcd75041b7 | Lluny
+7692c3ad35 | un
+1137b15c77 | molts
+a0f060c61d | La paraula {0} és plural, i per això necessitem {1}.
+1e3648f4cc | Descriure persones i coses
+db1855abf3 | Sabreu descriure el que veieu.
+6a92ca16f3 | L'adjectiu va davant del nom: {0}.
+24d614079c | També pot anar després de les paraules {0}: {1}
+c2904bfe80 | No canvia mai. No té forma de plural: {0}.
+abdfe12f39 | Quan fem servir diversos adjectius junts, normalment diem l'opinió, la mida, l'edat i el color en aquest ordre: {0}.
+527784145c | Feu servir {0} per donar més força a l'adjectiu. Feu servir {1} quan és més del que volem.
+980f469f91 | Per dir com algú fa una cosa, sovint afegim {0}: {1}.
+b30bd4e37f | La paraula {0} es converteix en {1}: {2}
+6dc993c7d2 | L'adjectiu no té plural.
+87f5f6fd8a | L'adjectiu va davant del nom.
+56a7cf38a6 | Sabreu dir de qui és una cosa.
+2cec5bfdc3 | Les paraules {0} i {1} depenen del propietari, no de la cosa. El llibre d'un home és {2} i el llibre d'una dona és {3}.
+6d5e5df92a | Aquestes paraules són iguals per a una cosa i per a moltes coses: {0}.
+bbede049e6 | Després d'un nom propi o d'una sola persona, afegiu {0}: {1}. Després d'un plural que acaba en s, afegiu només {2}: {3}.
+6487a5ec54 | No confongueu {0} (el seu, d'una cosa o d'un animal) amb {1} (és o està).
+6007db63e1 | Persona
+f00fba1f93 | Davant d'un nom
+13758a65cf | La paraula sola
+d4d5c8be5d | La Maria és una dona, i per això fem servir {0}.
+39936a4307 | Aquesta és la casa de l'Amina.
+2340202a42 | Sabreu dir què teniu.
+a713a9f5ef | Feu servir {0} amb {1}. Feu servir {2} amb {3}.
+3572f1d782 | També fem servir aquest verb per parlar de la família i del cos, i per dir que estem malalts: {0}
+599d2d2a8a | Els britànics sovint diuen {0}. Vol dir el mateix.
+d31589473a | Per a les coses que són nostres i per a la nostra família no fem servir la forma amb {0}.
+1a6cf1e7b8 | Dir que no amb {0}
+22b3001009 | Sabreu dir que una cosa no és així.
+c30bbf26a9 | Poseu {0} després de les paraules {1}: {2}
+007050a327 | Les formes curtes són {0}.
+dfba396ef9 | Feu servir només una paraula negativa en cada frase.
+2cb733a39b | En lloc de posar {1} davant del verb, posem {0} després del verb.
+c07536bd34 | Ella no és a casa.
+c7c7565b92 | No estem cansats.
+2834475adb | No és lluny.
+bbe30df52b | Preguntar amb {0}
+631a8b8c42 | Sabreu fer una pregunta i donar una resposta curta.
+4b0d546ae7 | Per fer una pregunta, poseu el verb davant de la persona: {0}
+3b4a8fd149 | Doneu una resposta curta: {0} / {1}
+7c93f97498 | Quan responeu que sí, no feu servir la forma curta. Digueu {0} No digueu {1}
+a0d67c50f4 | Ella és la teva germana? Sí, és la meva germana.
+77ac8f6675 | Ells són a casa? No, no hi són.
+7c33895823 | Coses que fem cada dia
+ae1df78534 | Sabreu parlar de costums i de fets.
+4588864c8b | Feu servir el present simple per a les coses que fem sovint i per a les coses que sempre són veritat.
+d608189ff9 | Amb {0}, afegiu {1} al verb: {2}.
+a683a0c0dd | Quan el verb acaba en {0}, afegiu-hi {1}: {2}.
+e37b97a70f | Un sol nom propi, una sola persona o una sola cosa funciona igual que {0}: {1}
+93be560a55 | Quan un verb acaba en consonant i {0}, escriviu {1}: {2}.
+4405911001 | Verb
+32b82d72b1 | Amb {0}, el verb necessita {1}.
+9fe290303b | Amb {0}, el verb no porta {1}.
+e626c9efc6 | Sabreu dir el que no feu.
+88ef1aeb1c | Per a la forma negativa, feu servir {0} amb {1}, i {2} amb {3}.
+1e380c9606 | Després de {0}, el verb no porta {1}: {2}
+2234a4c8eb | Les formes curtes són {0} i {1}.
+c764674417 | Necessitem {0} davant de {1}.
+9549a957ec | La paraula {1} ja porta la {0}.
+4348dbb46b | Ell no menja carn.
+02f6502c84 | Sabreu fer preguntes a la gent sobre la seva vida.
+aea6727346 | Poseu {0} o {1} davant de la persona: {2}
+0f6e233daf | Feu servir {0} amb {1}. El verb que ve després no porta {2}.
+0ae1b80dab | Respostes curtes: {0}
+bf1e8132be | La pregunta necessita {0} al principi.
+5a1580c93e | Després de {0}, el verb no porta {1}.
+9e923c5af7 | Ell treballa aquí? Sí, hi treballa.
+d24111dd0f | Sabreu dir amb quina freqüència feu una cosa.
+0f04d8b6c5 | Aquestes paraules van davant del verb principal: {0}
+42c589a03a | Van després de les paraules {0}: {1}
+62bb972b42 | La paraula {0} ja és negativa. Per això, no la feu servir amb {1}.
+7710cdf129 | Amb quina freqüència
+3bc30dc62f | La paraula va davant del verb principal.
+08e5057cd2 | Feu servir només una paraula negativa.
+9297533dd2 | Ella sovint llegeix al vespre.
+c917b7d82c | Amb quina freqüència jugues a futbol? Dues vegades per setmana.
+8af172bdee | Sabreu demanar informació.
+71f748ce9e | La paraula interrogativa va al principi. Després normalment va {0}, i tot seguit la persona o la cosa.
+9e9f8fca18 | Després de {0}, primer diem la cosa: {1}
+6fc653fdf0 | Paraula interrogativa
+cee8b9e56c | Preguntem per
+b826477512 | una cosa
+df381eb4bb | una persona
+d081d5ea16 | un lloc
+1e2a4a387a | un moment
+3ee53722b0 | una raó
+76ead82cc5 | la manera
+183f6efab7 | una de diverses coses
+60d707583c | el propietari
+d1f72116a5 | el nombre de coses que es poden comptar
+f6b71bd894 | el preu, o una quantitat que no es pot comptar
+afef95e2ac | Quan una pregunta comença amb {0}, comenceu la resposta amb {1}: {2}
+21d8972a2d | Podreu dir què sabeu fer i demanar ajuda.
+5f27601d92 | Feu servir {0} per a les coses que algú sap fer o pot fer.
+3fa1d9aada | La forma és la mateixa per a totes les persones, i el verb següent no porta cap terminació: {0}.
+4fbef323bb | La forma negativa és {0} o {1}.
+66b3264243 | També fem servir {0} per demanar ajuda o per preguntar si es pot fer una cosa: {1}
+2ca45089c4 | Per preguntar, poseu {0} davant de la persona. No feu servir {1}: {2}
+765260ab00 | És més educat dir {0}: {1}
+5046251e7b | Aquest verb no porta mai {0}.
+68fa8a6fb8 | Després de {1} no es posa {0}.
+54d3220dad | Sabreu dir què voleu, què necessiteu o què us agrada fer.
+fa70ac257e | Després de {0}, poseu {1} davant del verb següent: {2}
+df76fea5ed | Després de {0}, sovint fem servir el verb amb {1}: {2}
+d9aa033055 | Necessitem {0} després de {1}.
+4d773a72e0 | Necessito comprar un bitllet.
+b0bd99ac51 | Sabreu dir qui rep l'acció.
+c0d000e2d9 | Després d'un verb o d'una paraula petita com ara {0}, les paraules que representen persones canvien: {1}.
+4967d15e8a | Davant del verb
+5b62cf6d08 | Després del verb
+fccaa94e5f | Després del verb fem servir {0}.
+f6c1c20549 | El conec.
+30375fd5e4 | Aquest regal és per a ells.
+9cb4136187 | Sabreu dir què hi ha en un lloc.
+deabe97060 | Feu servir {0} per a una sola cosa o per a una cosa que no es pot comptar.
+1ca4be8c22 | Feu servir {0} per a dues coses o més.
+11e1128af8 | Per a la forma negativa, digueu {0} o {1}.
+fcc9117f1f | Per preguntar, canvieu l'ordre: {0}
+5a815a915a | Per dir que hi ha una cosa en un lloc, fem servir {0}.
+926b7df92a | Sabreu dir on són les coses.
+eab07ebd89 | Aquestes paraules petites van davant del lloc: {0}.
+72f9eb1969 | Feu servir {0} per a una cosa que és a dins, {1} per a una cosa que toca la part de dalt o un costat pla, i {2} per a un punt o una adreça.
+d029f87e3d | Exemple
+7ea36bec19 | Però diem {0}, sense {1}.
+fb747cdff9 | Dies, mesos i dates
+58617aa218 | Sabreu dir el dia, el mes i la data.
+f7d96fa2a6 | Una setmana té set dies, i un any té dotze mesos.
+8f2364e11b | Dia
+310ca503ef | Mes
+68aae5ed18 | Per a les dates fem servir una forma especial del nombre. La majoria d'aquestes formes acaben en {0}.
+7b530421fe | En una data
+a838c49d67 | Escrivim {0} i diem {1}.
+4c1ed9fc78 | Dir quan: {0}
+a0393eb687 | Sabreu dir quina hora és i quan passa una cosa.
+10131924a6 | Feu servir {0} amb les hores del rellotge, {1} amb els dies i les dates, i {2} amb els mesos, els anys i les parts del dia.
+d8ca78caa3 | Però diem {0}.
+693f592e82 | Davant de les paraules {0} no fem servir {1}: {2}.
+f70d190469 | Per dir l'hora, digueu primer els minuts, després {0} o {1}, i al final l'hora.
+4a68963756 | Feu servir {0} per als primers trenta minuts després de l'hora en punt. A partir d'aquí, feu servir {1} i l'hora següent.
+d18993abef | També podeu dir només els nombres: {0}.
+f6c5083884 | De mitjanit a migdia escrivim {0}, i de migdia a mitjanit escrivim {1}
+33b93476cf | Hora
+6c3e1bd56f | Com ho diem
+3037fc2a1a | Sabreu demanar o dir a algú que faci una cosa.
+e3afe08401 | Feu servir el verb sol, sense cap persona: {0}
+4dd6c5b852 | Per a la forma negativa, poseu {0} al principi: {1} Als rètols sovint escrivim {2}: {3}
+c45d7bc944 | Per parlar amb educació, digueu {0}.
+58e935c23d | Feu servir {0} per proposar una cosa que fareu amb altres persones. És la forma curta de {1}.
+a8a6d0aa43 | La paraula {0} no es posa.
+40301238d2 | La forma negativa necessita {0}.
+ce2ae14ef6 | Parlar anglès amb educació
+46d7ce8d34 | Sabreu parlar amb educació a tothom.
+c138a2f217 | L'anglès fa servir la mateixa paraula, {0}, per als amics i per als desconeguts. Per això, mostrem respecte amb altres paraules.
+e67cfa03bb | Digueu {0} quan demaneu una cosa, {1} quan rebeu una cosa i {2} quan us equivoqueu.
+116e36164b | Digueu {0} abans de parlar amb una persona desconeguda.
+514382a2f2 | Una pregunta sona més educada que una ordre: {0}
+36aa19fe9c | Quan demaneu una cosa, digueu {0}, no {1}.
+32b4bae722 | Quan algú diu {0}, responeu {1}.
+2f125bad6e | Sabreu parlar de quantitats.
+84f3c99d50 | Algunes coses es poden comptar, com ara {0}. Altres coses no es poden comptar, com ara {1}.
+c8a8e37356 | A les frases normals, feu servir {0}. A les preguntes i després de {1}, feu servir {2}.
+8488c9ef9c | Quan oferim o demanem una cosa, també fem servir {0} en una pregunta: {1}
+b002ec2446 | Feu servir {0} amb les coses que es poden comptar i {1} amb les coses que no es poden comptar.
+d42659b8b4 | Feu servir {0} sobretot a les preguntes i després de {1}. A les altres frases, digueu {2}: {3}
+bbd1472e73 | Podeu fer servir {0} en tots dos casos.
+cfb35c88be | Per a una quantitat petita, feu servir {0} amb les coses que es poden comptar i {1} amb les coses que no es poden comptar.
+38b7ca5643 | Les pomes es poden comptar.
+fa6bb329d7 | No podem comptar {0}. En lloc d'això, compteu els trossos.
+0c03154018 | No tinc diners.
+363f79262e | Hi ha molta gent al mercat.
+2aafffbecf | Què està passant ara
+9a0dfa1c72 | Sabreu dir què està passant en aquest moment.
+4e43b1d387 | Feu servir {0} i el verb amb {1}: {2}
+9359a9e597 | El present simple és per als costums. Aquesta forma és per al que passa ara: {0}
+022292f307 | Quan el verb acaba en una {0} muda, traieu la {0}: {1}.
+07d07b4a3d | Quan un verb curt acaba en una sola vocal i una sola consonant, escriviu l'última lletra dues vegades: {0}. Però no escriviu mai {1} dues vegades: {2}.
+70aa37779e | Amb els verbs més llargs, normalment escrivim l'última lletra una sola vegada: {0}.
+c9f1343bec | Per a la forma negativa, poseu {0} després de les paraules {1}: {2}
+a858b0fa14 | Per preguntar, poseu {0} davant de la persona: {1}
+d7b1e223ac | Alguns verbs normalment no es fan servir en aquesta forma: {0}.
+6c27cc67c3 | Necessitem {0} davant del verb amb {1}.
+b79c210ef4 | Aquest verb no es fa servir en la forma amb {0}.
+d4e9159a57 | Què estàs fent? Estic cuinant.
+5d36c72c7a | Sabreu dir com eren les coses en el passat.
+c9f2fd9de5 | En passat, les formes {0} es converteixen en {1}, i la forma {2} es converteix en {3}.
+3912d3d02a | Les formes negatives són {0}.
+fe18013d93 | Ara
+ca1530e8d7 | Passat
+cafa15f3d1 | Ahir era a casa.
+47d14eab3e | Ells estaven molt cansats.
+495b237726 | Eres a l'escola? Sí, hi era.
+477fe1144d | El passat amb {0}
+de6118599b | Sabreu parlar d'accions acabades.
+ffaf011f9c | A la majoria de verbs, afegiu-hi {0}: {1}. La forma és la mateixa per a totes les persones.
+b7aad0e6d8 | Quan el verb acaba en {0}, afegiu-hi només {1}: {2}.
+e1411bb85e | Quan el verb acaba en consonant i {0}, escriviu {1}: {2}.
+d2f9024a7a | Quan un verb curt acaba en una sola vocal i una sola consonant, escriviu l'última lletra dues vegades: {0}. Però no escriviu mai {1} dues vegades: {2}. En anglès britànic, l'última lletra també s'escriu dues vegades en {3}.
+249ce9e3a2 | Pronunciem {0} només després de {1}. En {2} no pronunciem la {3}.
+3cda12a32a | Paraules com ara {0} mostren que l'acció ja s'ha acabat.
+d6f94bd33c | L'acció ja s'ha acabat, i per això necessitem la forma de passat.
+344b18d35b | L'any passat ella va treballar en un hospital.
+25a5e25bf2 | Formes de passat que cal aprendre de memòria
+85687abcb4 | Coneixereu el passat dels verbs més freqüents.
+a23e8c49f7 | Molts verbs freqüents no porten {0}. Tenen una forma de passat pròpia.
+cc065f9149 | La forma de passat és la mateixa per a totes les persones: {0}.
+009eeb86ea | Apreneu tres verbs cada dia i feu una frase amb cadascun.
+78587c1e5b | Aquest verb té una forma de passat pròpia.
+7481151a0d | Sabreu fer preguntes sobre el passat i dir què no va passar.
+f7e02cf6be | Per preguntar sobre el passat, feu servir {0} amb totes les persones: {1}
+1aed4f5f12 | Per a la forma negativa, feu servir {0}: {1}
+68661f8608 | Després de {0}, el verb torna a la forma normal.
+8a09e83b92 | Amb {0} no fem servir {1}: {2}
+56b2244447 | La paraula {0} ja indica el passat.
+0b2967dc5a | Has dormit bé? Sí, he dormit bé.
+efbd7009ce | Ells no van venir.
+0861271133 | On vas comprar aquella bossa?
+e2a9af6fd7 | Els plans i el futur
+2f39cd2c41 | Sabreu parlar de demà.
+e663bfdbde | Feu servir {0} i el verb per als plans que ja teniu: {1}
+eda9902f39 | Feu servir {0} i el verb per al que creieu que passarà, per a les promeses i per a les decisions ràpides: {1}
+5eea0cd90d | La forma curta de {0} és {1}, i la forma negativa és {2}.
+5534219fc7 | Demà viatjarem.
+5983282ec9 | No arribaré tard.
+a8acdbb069 | Sabreu unir dues idees en una sola frase.
+5dfd02c275 | Aquestes paraules uneixen dues parts d'una frase.
+c74ea9dc9c | Què fa
+0d4b3e34b7 | afegeix una cosa
+a6c3be06a1 | mostra una diferència
+d7b6d2cce6 | permet triar
+4fb8a8038e | explica la raó
+1a1a8d6e68 | mostra el resultat
+700919f174 | Escriviu la part amb {0} i l'altra part en una sola frase. Només una resposta curta a una pregunta amb {1} pot anar sola.
+968aff152a | Estic cansat, però estic content.
+0d3849d2e8 | Sabreu comparar persones i coses.
+884b64ef75 | A les paraules curtes, afegiu-hi {0} per comparar dues persones o coses: {1}. Afegiu-hi {2} per al número u d'un grup: {3}.
+5eea7a26bf | De vegades canvia l'ortografia: {0}.
+39edab7c15 | Amb les paraules llargues, feu servir {0} i {1}: {2}.
+fbc3dfdaea | Feu servir {0} després de la comparació: {1}.
+1e055fe2b4 | Per dir que dues persones o coses són iguals, feu servir {0}: {1}.
+37c693e9bc | Comparar dues coses
+bcc4f852b3 | El número u
+d4701658ae | Les paraules curtes porten {0}.
+144909c097 | Feu servir {0} o {1}, però no tots dos junts.
+c17ea3db3d | L'elefant és més gran que el cavall.
+becad232a1 | Aquesta és la casa més vella del poble.
+41235b3ee9 | Sabreu donar normes i consells.
+0e32cd3a71 | Feu servir {0} o {1} quan una cosa és necessària.
+d25081f0ad | Feu servir {0} per donar un consell, quan una cosa és una bona idea.
+2941109f78 | Aneu amb compte: {0} vol dir que no està permès, però {1} vol dir que no és necessari.
+03e778ade6 | Després de {0} no es posa {1}: {2}
+182d4010be | Amb {0} diem {1}.
+08d21e886e | Demà he de treballar.
+d71ed1a2e6 | Aquí no es pot fumar.
+3d42d2d738 | No cal que m'esperis.
+fa131d067e | Sabreu dir què passarà en un cas determinat.
+5b28812683 | Després de la paraula {0}, feu servir el present, i a l'altra part, feu servir {1}: {2}
+6b4eb81d7f | Podeu canviar l'ordre de les dues parts. Llavors no hi ha coma: {0}
+2a55f0cf55 | Per a les coses que sempre són veritat, feu servir el present a totes dues parts: {0}
+cd91ce503f | En aquesta mena de frases, després de la paraula {1} no es posa {0}.
+dd0ebdc825 | Si tens gana, menja alguna cosa.
+d88bed20d8 | Què faràs si perds l'autobús?
+c42709953a | Sabreu parlar de la vostra vida fins ara.
+285a8cf799 | Feu servir {0} i la tercera forma del verb: {1}
+a5aeeef560 | La fem servir quan el moment exacte no és important o quan el resultat importa ara: {0}
+e5219d4584 | Amb un temps que ja s'ha acabat, com ara {0}, feu servir el passat: {1}
+4f0d4c91b4 | Aquestes paraules sovint van amb aquesta forma: {0}.
+2caac7338c | També la fem servir per a una cosa que va començar abans d'ara i que encara és veritat. Feu servir {0} amb la durada i {1} amb el moment en què va començar: {2}.
+5aef129032 | Tercera forma
+78fa9fac69 | Amb {0} fem servir el passat.
+8273a27d0e | Va començar abans d'ara i encara és veritat.
+e9a8de3c7d | Fa deu anys que visc aquí.
+bc45d370f3 | Has estat mai a Kenya? No, no hi he estat mai.
+94ba48e133 | Llegir rètols i etiquetes
+f4a7f92ea6 | Entendreu els rètols del carrer i les paraules que hi ha a les caixes.
+53eb09c58a | Els rètols tenen poques paraules i sovint no porten paraules petites com ara {0}.
+0c9618e984 | Rètol
+eed88f3aa1 | Què vol dir
+cc64deafde | Podeu entrar.
+ebca04ec53 | Ara no podeu entrar.
+72c6f7474c | Entreu per aquí.
+2d52103675 | Sortiu per aquí.
+cc6b2106f7 | Empenyeu la porta cap a l'altre costat.
+78f726be7d | Estireu la porta cap al vostre costat.
+5f8a36d187 | Els lavabos són aquí.
+aec74d8f63 | Sortiu per aquí si hi ha un incendi.
+17a60a6e51 | Per aquí no es pot entrar.
+3f089dd2e6 | Aquí hi ha una cosa que us pot fer mal.
+7d7bcac581 | Això us pot matar. No ho mengeu, ni ho begueu, ni ho toqueu mai.
+9de57c2691 | La màquina no funciona.
+b6cb68437d | No entreu.
+3b2d5a9ad2 | Mireu a terra per no caure.
+99ec97530a | No ho mengeu després d'aquest dia.
+42750298be | Els nens no ho han de poder agafar.
+0c9afbef6b | Voleu sortir. Quin rètol busqueu?
+019160773d | No es pot entrar. Què diu el rètol?
+020daa4f8e | L'ascensor no funciona. Què diu el rètol?
+d58b989791 | Escriure un missatge o un correu electrònic
+a78d77b619 | Sabreu escriure un missatge curt.
+a6b32d2764 | Comenceu amb {0} i el nom. A una persona desconeguda, escriviu-li {1}.
+337ff06337 | Escriviu {0} per a un home i {1} per a una dona, i després el cognom, no el nom de pila.
+8f7a21a5a1 | Digueu primer per què escriviu. Feu servir frases curtes.
+96455b106e | Acabeu amb {0} si escriviu a un amic i amb {1} si escriviu a una persona desconeguda.
+e2fb51aa5f | Torneu a llegir el missatge abans d'enviar-lo. Fixeu-vos en les majúscules i els punts.
+ae41e7d34e | Comenceu un correu electrònic a la senyora Lee. Quina paraula va primer?
+06422f7b9a | Hola, Lin. Faig tard. L'autobús no ha vingut. Ens veiem a les deu. Omar
+471c2c79a1 | Benvolguda senyora Lee, avui no puc venir a classe perquè estic malalt. Salutacions cordials, Ravi
+f190eab55b | Omplir un formulari
+69d4aa3027 | Sabreu omplir un formulari amb les vostres dades.
+897905d512 | Els formularis sovint demanen que escrigueu en majúscules.
+c46efb07a6 | Al formulari
+87f3e68c64 | El vostre nom de pila
+6c5bfbc0cb | El cognom de la vostra família
+cf9ea96526 | El dia, el mes i l'any en què vau néixer
+76ff28f40c | On viviu
+4555ebd632 | El codi del vostre carrer o de la vostra zona
+2c7f0cfa0d | El país del qual teniu la nacionalitat
+8cfe6cf468 | La vostra feina
+50c7537adb | Escriviu el vostre nom a mà, a la vostra manera
+169c336e41 | Per a la nacionalitat, molts formularis volen la paraula que fem servir per a les persones, no el nom del país: {0}.
+b771aa24c3 | No tothom té cognom. Si no en teniu, escriviu l'última part del vostre nom, tal com surt al passaport o al document d'identitat.
+db23410d50 | A la Gran Bretanya, el dia va davant del mes: {0} és el cinc de juny. Als Estats Units, el mes va primer, i per això {0} és el sis de maig.
+3e894f61ed | Doneu la vostra adreça, la data de naixement i el número de telèfon només a persones i oficines de confiança. Si sou un nen o una nena, pregunteu-ho primer als pares o als professors.
+b1ee794d1b | Aquesta línia demana una data, no una hora.
+fb46807e27 | Quina línia pregunta on viviu?
+3e5bf4f48f | Quina línia pregunta per la vostra feina?
+2b70ee9359 | Quina línia pregunta pel cognom de la vostra família?
+c6c717f62b | Anglès britànic i anglès nord-americà
+58154ab526 | Coneixereu les diferències més freqüents.
+2aed478f92 | L'anglès es parla en molts països, i cada país té la seva manera de parlar-lo.
+9258020f40 | Totes dues formes són correctes. Trieu-ne una i feu-la servir en tot el text.
+d692b30f00 | Aquest curs fa servir l'ortografia britànica.
+aa9b5ee999 | Britànic
+0baaf6f25d | Nord-americà
+3fe4febaf5 | Llegir una història
+16a290ce12 | Podreu seguir una història curta en anglès.
+48b359de1e | Llegiu tot el text una vegada sense parar. Després torneu-lo a llegir a poc a poc.
+417615c279 | Fixeu-vos en els verbs. En una història, la majoria de verbs són en passat.
+9e1f3ad297 | No cal que sapigueu totes les paraules. Primer intenteu endevinar-les i després mireu què volen dir.
+b5ba57b277 | Llegiu el text en veu alta. Així entreneu els ulls, les orelles i la boca.
+f8d216dde3 | Què volia fer el corb?
+a998b51c13 | Cap on va anar l'aigua quan les pedres van caure a la gerra?
+d2d0e780d1 | Com continuar aprenent
+6a7d95d6c9 | Tindreu un pla per a les setmanes vinents.
+091c16aaa8 | Valen més deu minuts cada dia que dues hores un cop per setmana.
+658bc8c621 | Digueu les paraules noves en veu alta i feu-les servir el mateix dia en una frase vostra.
+b56794ea46 | Al cap d'un dia, d'una setmana i d'un mes, repasseu les paraules que ja heu après.
+e12fe96705 | Escolteu cançons, notícies i pel·lícules en anglès, encara que no ho entengueu tot.
+73a8a47c61 | Els errors formen part de l'aprenentatge. Parleu des del primer dia.
+09f82b95b1 | Busqueu un amic que també estigui aprenent i parleu en anglès l'un amb l'altre.
+fc22e71239 | Cada vespre, escriviu tres paraules noves en un paper i mireu-les l'endemà al matí.

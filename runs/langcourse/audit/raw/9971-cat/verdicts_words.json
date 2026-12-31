@@ -1,0 +1,26 @@
+[
+  {
+    "no": "W9",
+    "severity": "serious",
+    "problem": "Wrong gender: 'tos' (cough) is feminine in Catalan, but the entry says g=m. It also contradicts its own article form 'la tos'.",
+    "fix": "g=f (full=la tos stays)"
+  },
+  {
+    "no": "W12",
+    "severity": "serious",
+    "problem": "Wrong word: 'negre' means 'black', not 'colour'. Gender and article form are also missing for this noun.",
+    "fix": "color | g=m | full=el color"
+  },
+  {
+    "no": "W15",
+    "severity": "serious",
+    "problem": "Wrong word: 'metge' (also=doctor, woman=la metgessa) means 'doctor', not 'husband'. The whole entry, including the extra forms, belongs to 'doctor'.",
+    "fix": "marit | g=m | full=el marit | also=home; espòs (remove also=doctor and woman=la metgessa)"
+  },
+  {
+    "no": "W17",
+    "severity": "serious",
+    "problem": "Wrong word: 'esperar' / 'esperar-se' means 'to wait', not 'to work'.",
+    "fix": "treballar (remove also=esperar-se)"
+  }
+]

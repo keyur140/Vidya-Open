@@ -26,8 +26,8 @@ import unicodedata
 import urllib.request
 
 from .. import AUTHOR
-from . import module_file
-from ..provenance import ROOT, sha256_bytes, write_json
+from . import content_sha256, module_file
+from ..provenance import ROOT, write_json
 from .concepts import NUMBERS, SENTENCES, UNITS
 from .wiktionary_extract import NUMBER_WORDS, OUT as WIKT
 
@@ -51,13 +51,28 @@ def norm(w: str) -> str:
     return re.sub(r"[\s‌‍\-–'’.,!?¿¡،؟。？！]+", " ", w).strip()
 
 
-def cldr_letters(locale: str) -> list[str]:
+def cldr_letters(locale: str, iso: str = "") -> list[str]:
+    """The letters of a language from Unicode CLDR. Without internet and without a saved copy: the letters that the module of iso has already."""
     f = CACHE / f"{locale}.json"
     if not f.exists():
-        url = f"https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-misc-full/main/{locale}/characters.json"
-        data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30).read()
-        CACHE.mkdir(parents=True, exist_ok=True)
-        f.write_bytes(data)
+        try:
+            return _fetch_letters(locale, f)
+        except OSError:
+            if (OUT / module_file(iso)).exists():
+                return json.loads((OUT / module_file(iso)).read_text(encoding="utf-8"))["letters"]
+            raise
+    return _letters(locale, f)
+
+
+def _fetch_letters(locale: str, f) -> list[str]:
+    url = f"https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-misc-full/main/{locale}/characters.json"
+    data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30).read()
+    CACHE.mkdir(parents=True, exist_ok=True)
+    f.write_bytes(data)
+    return _letters(locale, f)
+
+
+def _letters(locale: str, f) -> list[str]:
     j = json.loads(f.read_text(encoding="utf-8"))
     ex = j["main"][locale]["characters"]["exemplarCharacters"].strip("[]")
     out = []
@@ -180,7 +195,7 @@ def build_language(iso: str, wikt: dict, engine=None) -> dict:
         numbers.append({"n": n, "word": wword or sorted(words)[0], "roman": (wt or {}).get("roman"),
                         "check": "two sources agree" if agree or iso == "eng" else ("number rules" if not wword else "one human source")})
     cal = cldr_calendar(locale)
-    letters = cldr_letters(locale)
+    letters = cldr_letters(locale, iso)
     sentences = []
     if engine and iso != "eng":
         for en, pic in SENTENCES:
@@ -197,8 +212,7 @@ def build_language(iso: str, wikt: dict, engine=None) -> dict:
                         "words": "English Wiktionary translation tables (CC BY-SA), via the kaikki.org extraction; cross-checked with NLLB-200",
                         "sentences": "NLLB-200 distilled (CC BY-NC 4.0) with round-trip checks"},
             "licence": "CC BY-SA 4.0 (contains Wiktionary data)", "status": "automatically built; not yet checked by a native speaker"}
-    data["content_sha256"] = sha256_bytes(json.dumps({k: data[k] for k in ("letters", "numbers", "days", "months", "items", "sentences")},
-                                                     ensure_ascii=False, sort_keys=True).encode())
+    data["content_sha256"] = content_sha256(data)
     OUT.mkdir(parents=True, exist_ok=True)
     write_json(OUT / module_file(iso), data, pretty=False)
     return {"language": iso, "words": len(items), "numbers": len(numbers), "letters": len(letters), "sentences": len(sentences),

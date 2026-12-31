@@ -18,7 +18,7 @@ import re
 import unicodedata
 
 from ..provenance import ROOT, write_json
-from . import module_file
+from . import module_file, tier_of
 from .build import LANG, NUMBERS, NUMBER_WORDS, OUT, UNITS, WIKT, cldr_calendar, cldr_letters, pick_translation
 
 # Wiktionary and CLDR often use a macrolanguage code; the app's full courses use the main individual language.
@@ -100,10 +100,10 @@ def main():
             except Exception:
                 pass
             try:
-                letters = cldr_letters(cldr[iso].replace("_", "-"))
+                letters = cldr_letters(cldr[iso].replace("_", "-"), iso)
             except Exception:
                 letters = []
-        tier = 2 if (days or letters) else (3 if len(items) >= 20 else 4)
+        tier = tier_of({"letters": letters, "days": days, "items": items})
         d = direction_of([x["word"] for x in items] + days, r["direction"])
         if tier < 4 or items:
             write_json(OUT / module_file(iso), {"format": "vidya-langcourse/1", "language": iso, "language_name_native": native, "tier": tier,

@@ -66,6 +66,26 @@ def picture_audits():
     return out
 
 
+def course_audits(w):
+    """Blind audits of the language courses (D90): one row per language, from runs/langcourse/audit/."""
+    A = [J(p) for p in sorted(glob.glob('runs/langcourse/audit/*.json'))]
+    if not A:
+        return
+    names = {r['iso']: r['name'] for r in (dict(zip(('iso', 'name'), [c.strip() for c in l.split('|')])) for l in open('data/langcourse/briefs.txt', encoding='utf-8') if '|' in l and not l.startswith('#'))}
+    bad = [a for a in A if not a['passed']]
+    w('\n## Blind audits of the language courses (D90)\n')
+    w('The words, sentences, lessons and explanations of the full language courses ("Learn a language") were written by AI. An auditor (a separate AI reader of the same model family as the writer) reads them '
+      'without knowing how they were made. Some texts get a planted mistake, which shows how much an auditor finds. An audit passes with 0 serious mistakes in the other texts and at least 80 % of the planted '
+      'ones found. After every correction the changed texts are read again among other texts, and so are the texts that had a planted mistake, because their real form was not seen. No native speaker has checked the texts yet.\n')
+    w('| Language | Audits | Failed | Texts shown | Serious mistakes found | Minor remarks | Planted mistakes found |'); w('|---|---:|---:|---:|---:|---:|---:|')
+    for i in sorted({a['language'] for a in A}, key=lambda i: names.get(i, 'English' if i == 'eng' else i)):
+        X = [a for a in A if a['language'] == i]
+        w(f"| {names.get(i, 'English' if i == 'eng' else i)} | {len(X)} | {sum(not a['passed'] for a in X)} | {sum(a['texts'] for a in X):,} | {sum(len(a['serious']) for a in X)} | {sum(len(a['minor']) for a in X)} | "
+          f"{sum(a['planted_found'] for a in X)} of {sum(a['planted'] for a in X)} |")
+    w(f"\nIn all: {len(A)} audits, {len(A) - len(bad)} passed, **{len(bad)} failed**; {sum(a['texts'] for a in A):,} texts shown to auditors, {sum(a['planted'] for a in A):,} of them with a planted mistake; {sum(a['planted_found'] for a in A):,} of {sum(a['planted'] for a in A):,} planted mistakes found. "
+      'Every audit, with each remark, is in `runs/langcourse/audit/`; what the auditors read and answered is in `runs/langcourse/audit/raw/`.')
+
+
 def last_pass(iso):
     ms = sorted(glob.glob(f'runs/translate/manifests/{iso}-pass*.json'), key=lambda p: int(re.search(r'pass(\d+)', p).group(1)))
     for p in reversed(ms):
@@ -559,6 +579,7 @@ def main():
     w('\n![Minutes of the final translation pass per language](docs/figures/f13_build_minutes.png)\n')
     w('\nCharts are drawn from the same result files by `python3 scripts/benchmark_charts.py`.\n')
     w('\nSide-by-side facts with Kolibri and Kiwix (no ranking): `runs/benchmarks/offline_comparison.md`. What the infrastructure is and what was measured: `INFRASTRUCTURE.md`.\n')
+    course_audits(w)
     w('## Known limits\n')
     w('- All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.')
     w('- Benchmarks with an older date were measured before all 16 languages were finished and are re-run before each release.')

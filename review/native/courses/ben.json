@@ -1,0 +1,832 @@
+{
+ "language": "ben",
+ "note": "Texts of the language course that a native speaker should look at first. All texts were written by AI and checked by machine only.",
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)",
+ "conventions": [
+  "Variety: standard colloquial Bengali (chalito bhasha) with words that people in Bangladesh and India both understand. Where the two countries differ, the text has one word and \"also\" has the other: পানি (India: জল), লবণ (নুন), দাদি (ঠাকুমা), চাচা (কাকা), নাস্তা (জলখাবার), জুতা (জুতো), বিশ (কুড়ি), সঙ্গে (Bangladesh often: সাথে).",
+  "Address: আপনি with -ন (বসুন, খাবেন) to an adult the speaker does not know well, তুমি with -ও (এসো, দেখো) to a friend; তুই is not used.",
+  "Parents and other older or respected people are spoken of with উনি / তিনি or ইনি and the verb in -ন (উনি আমার বাবা, দাদু বসেন); other single persons, also an older sister in the family, with সে. Bengali has one word for \"he\" and \"she\", and verbs and adjectives do not change for a man or a woman.",
+  "Greetings: হ্যালো is used in these texts because everybody can say it to everybody. Muslims mostly greet with আসসালামু আলাইকুম and Hindus with নমস্কার, at every hour of the day; শুভ সকাল and শুভ সন্ধ্যা are correct but a little formal. বিদায় is the word for a farewell; a person who leaves a shop or a friend says আসি.",
+  "\"Please\": the polite verb form (দিন, দেবেন, বলবেন?) with একটু is already polite. প্লিজ is the everyday word when you ask for something; দয়া করে is a little more formal and also stands on signs.",
+  "-টা after a word means \"the\" (বইটা, \"the book\") and -গুলো is the plural of it; a number needs it too (তিনটা ঘর), but persons mostly take জন (একজন ডাক্তার); in everyday speech -টা is also used for children and close relatives (একটা বোন). -টি is the same as -টা, more polite and common in written language (শিশুটি, দুটি, পাঁচটি).",
+  "\"To be\" in the present is not said: সে অসুস্থ. \"To have\" is আছে, and the owner has -র: আমার একটা বোন আছে. \"Is not\" is নয়, \"have not / there is not\" is নেই.",
+  "Feelings of the body come to a person in Bengali: আমার তৃষ্ণা পেয়েছে, আমার জ্বর হয়েছে. The word list also gives the adjective (তৃষ্ণার্ত, রাগান্বিত, ভীত), which is more usual in writing than in speech.",
+  "Spelling: common spelling of today with -ো where it helps to read (ভালো, হলো, করো, কোনো); কী asks \"what\", কি only makes a yes-or-no question; sentences end with ।",
+  "Reading help shows the sound, not the letters: ô = open o as in \"hot\", o = closed o, ā = a as in \"father\", æ = a as in \"cat\", ṅ = ng as in \"song\", ś = sh, c = ch as in \"chair\", ch = the same with breath, ṭ ḍ ṛ with the tongue curled back, a tilde (ā̃, õ) = through the nose; oyā is said like \"wa\". Only small letters, because Bengali has no capitals.",
+  "Reading help: শ, ষ and স are all ś in Bengali words (সকাল = śôkāl) but s before t, th, r and in English loan words (রাস্তা = rāstā, বাস = bās); ফ is ph, in English loan words f (ফোন = fon), and many people always say f; ই = ঈ = i and উ = ঊ = u, because they sound the same."
+ ],
+ "items": [
+  {
+   "id": "w:greetings:goodbye",
+   "en": "goodbye",
+   "text": "বিদায়",
+   "why": "বিদায় is the dictionary word but sounds formal; people say আসি, বাই or খোদা হাফেজ. The market conversation (t:market:7) uses আসি.",
+   "from": "writer"
+  },
+  {
+   "id": "w:greetings:good afternoon",
+   "en": "good afternoon",
+   "text": "হ্যালো",
+   "why": "Bengali has no everyday afternoon greeting, so it is the same word as hello. Check that হ্যালো is the best neutral choice instead of আসসালামু আলাইকুম or নমস্কার.",
+   "from": "writer"
+  },
+  {
+   "id": "t:market:1",
+   "en": "Good morning. How much are the bananas?",
+   "text": "শুভ সকাল। কলার দাম কত?",
+   "why": "শুভ সকাল to a market seller is correct but more formal than real life; the same applies to t:doctor:1 and to শুভ সন্ধ্যা in t:restaurant:1.",
+   "from": "writer"
+  },
+  {
+   "id": "w:greetings:excuse me",
+   "en": "excuse me",
+   "text": "একটু শুনবেন",
+   "why": "একটু শুনবেন is natural, but শুনুন or এক্সকিউজ মি may be more usual; see also t:way:1.",
+   "from": "writer"
+  },
+  {
+   "id": "w:people:grandfather",
+   "en": "grandfather",
+   "text": "দাদু",
+   "why": "দাদু is understood in both countries, but Bangladesh mostly says দাদা (older brother in India), and in some families দাদু is the grandmother.",
+   "from": "writer"
+  },
+  {
+   "id": "w:people:grandmother",
+   "en": "grandmother",
+   "text": "দাদি",
+   "why": "দাদি is the Bangladeshi and Muslim word; Hindu families in India say ঠাকুমা (given as also).",
+   "from": "writer"
+  },
+  {
+   "id": "w:clothes:dress",
+   "en": "dress",
+   "text": "ড্রেস",
+   "why": "ড্রেস was chosen for a one-piece dress; জামা may be more natural, also in s:clothes:4 and s:jobs:7.",
+   "from": "writer"
+  },
+  {
+   "id": "w:feelings:angry",
+   "en": "angry",
+   "text": "রাগান্বিত",
+   "why": "রাগান্বিত is a formal adjective; people say রেগে আছে, as in s:feelings:3.",
+   "from": "writer"
+  },
+  {
+   "id": "w:feelings:afraid",
+   "en": "afraid",
+   "text": "ভীত",
+   "why": "ভীত is mostly written; people use the verb ভয় পাওয়া, as in s:feelings:2.",
+   "from": "writer"
+  },
+  {
+   "id": "w:feelings:bored",
+   "en": "bored",
+   "text": "একঘেয়ে লাগা",
+   "why": "বিরক্ত also means annoyed; s:feelings:4 therefore has একঘেয়ে লাগছিল.",
+   "from": "writer"
+  },
+  {
+   "id": "w:describing:sad",
+   "en": "sad",
+   "text": "মন খারাপ",
+   "why": "মন খারাপ is what people say, but it is a phrase used after the person (আমার মন খারাপ), not an adjective before a noun.",
+   "from": "writer"
+  },
+  {
+   "id": "w:body:arm",
+   "en": "arm",
+   "text": "বাহু",
+   "why": "বাহু is the dictionary word for arm; in everyday speech people say হাত.",
+   "from": "writer"
+  },
+  {
+   "id": "w:body:heart",
+   "en": "heart",
+   "text": "হার্ট",
+   "why": "The everyday loan word হার্ট was preferred to the anatomical হৃৎপিণ্ড.",
+   "from": "writer"
+  },
+  {
+   "id": "w:shopping:coin",
+   "en": "coin",
+   "text": "কয়েন",
+   "why": "কয়েন was preferred to মুদ্রা, which is formal and also means currency.",
+   "from": "writer"
+  },
+  {
+   "id": "w:weather:lightning",
+   "en": "lightning",
+   "text": "বিদ্যুৎ",
+   "why": "বিদ্যুৎ also means electricity; people usually say the phrase বিদ্যুৎ চমকানো.",
+   "from": "writer"
+  },
+  {
+   "id": "w:environment:lake",
+   "en": "lake",
+   "text": "হ্রদ",
+   "why": "হ্রদ is the standard word, but people often say লেক; t:weekend:2 has লেকে যাব.",
+   "from": "writer"
+  },
+  {
+   "id": "s:nature:1",
+   "en": "The sun is hot.",
+   "text": "সূর্য গরম।",
+   "why": "সূর্য গরম is short and a little bookish for \"The sun is hot\".",
+   "from": "writer"
+  },
+  {
+   "id": "s:people:3",
+   "en": "She is my sister.",
+   "text": "সে আমার বোন।",
+   "why": "সে is used for the older sister; many speakers would say উনি or ও.",
+   "from": "writer"
+  },
+  {
+   "id": "s:questions:3",
+   "en": "Who is she?",
+   "text": "উনি কে?",
+   "why": "উনি কে? is used, because that is how people ask about an unknown woman; the word list has সে.",
+   "from": "writer"
+  },
+  {
+   "id": "s:health:1",
+   "en": "I have a headache.",
+   "text": "আমার মাথাব্যথা হচ্ছে।",
+   "why": "মাথাব্যথা হচ্ছে is natural, but মাথা ধরেছে or মাথা ব্যথা করছে may be more usual; see also t:doctor:2.",
+   "from": "writer"
+  },
+  {
+   "id": "s:community:4",
+   "en": "Our neighbours are very kind.",
+   "text": "আমাদের প্রতিবেশীরা খুব দয়ালু।",
+   "why": "দয়ালু means kind in the sense of merciful; for neighbours people may prefer খুব ভালো or আন্তরিক.",
+   "from": "writer"
+  },
+  {
+   "id": "s:feelings:7",
+   "en": "Thank you, you are very kind.",
+   "text": "ধন্যবাদ, আপনার অনেক দয়া।",
+   "why": "আপনার অনেক দয়া is an idiom for \"you are very kind\"; check that it does not sound old-fashioned to young speakers.",
+   "from": "writer"
+  },
+  {
+   "id": "t:doctor:6",
+   "en": "Thank you, doctor.",
+   "text": "ধন্যবাদ, ডাক্তার ম্যাডাম।",
+   "why": "Address to a woman doctor: ডাক্তার ম্যাডাম; ডাক্তার আপা or only ম্যাডাম are other possibilities.",
+   "from": "writer"
+  },
+  {
+   "id": "t:interview:4",
+   "en": "Yes, I worked in my uncle's shop for two years.",
+   "text": "হ্যাঁ, আমি দুই বছর আমার চাচার দোকানে কাজ করেছি।",
+   "why": "চাচা is the Muslim and Bangladeshi word for the father's brother; Hindus say কাকা.",
+   "from": "writer"
+  },
+  {
+   "id": "t:restaurant:3",
+   "en": "And to drink?",
+   "text": "আর পানীয় কী নেবেন?",
+   "why": "আর পানীয় কী নেবেন? is a polite waiter's question, a little formal.",
+   "from": "writer"
+  },
+  {
+   "id": "t:photo:1",
+   "en": "Who is this?",
+   "text": "এটা কে?",
+   "why": "এটা কে? for a girl in a photo is colloquial; এই মেয়েটা কে? is the alternative.",
+   "from": "writer"
+  },
+  {
+   "id": "n:Ravi",
+   "en": "Ravi",
+   "text": "রবি",
+   "why": "Written রবি, the usual Bengali form of the Indian name; রাভি would be closer to the English sound.",
+   "from": "writer"
+  },
+  {
+   "id": "n:Teacher",
+   "en": "Teacher",
+   "text": "শিক্ষিকা",
+   "why": "শিক্ষিকা was chosen because the note says a woman; many people in Bangladesh now use শিক্ষক for both.",
+   "from": "writer"
+  },
+  {
+   "id": "d:13",
+   "en": "thirteen",
+   "text": "তেরো",
+   "why": "Reading help tero; some speakers say tæro. The open or closed o and e in the reading help (for example hrod, āhôto, durbôl, bipôd) also need a native ear.",
+   "from": "writer"
+  },
+  {
+   "id": "x:polite",
+   "en": "polite",
+   "text": "সম্মান দিয়ে বললে",
+   "why": "App labels need a look in context: সম্মান দিয়ে বললে, একাধিক (x:plural), আরও (x:also), পড়ার জন্য (x:reads).",
+   "from": "writer"
+  },
+  {
+   "id": "w:environment:lake",
+   "en": "lake",
+   "text": "হ্রদ",
+   "why": "Reading help hrod (closed o) is kept because of the usual rule for an initial consonant with r; the project's Wiktionary IPA has an open vowel (hrôd). The same reading stands in s:environment:6 and t:water:5. Needs a native ear.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:time:time",
+   "en": "time",
+   "text": "সময়",
+   "why": "The vowel before the final য় is now open (śômôy), as the IPA data says. For the first vowel the data is split: closed o in the word alone, open ô in সবসময়. The file keeps ô in both.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:feelings:bored",
+   "en": "bored",
+   "text": "একঘেয়ে লাগা",
+   "why": "একঘেয়ে লাগা is right for 'having nothing interesting to do' and matches s:feelings:4, but it is a phrase used with the person in the -র form (আমার একঘেয়ে লাগছে), not an adjective. Bengali has no simple everyday adjective for this.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:greetings:good afternoon",
+   "en": "good afternoon",
+   "text": "হ্যালো",
+   "why": "Same word as hello (হ্যালো). Real greetings depend on religion (আসসালামু আলাইকুম, নমস্কার), so a native speaker should confirm the neutral choice.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:people:grandmother",
+   "en": "grandmother",
+   "text": "দাদি",
+   "why": "দাদি is the Bangladeshi and Muslim word; Hindu families in India say ঠাকুমা (given in 'also'). The same split applies to চাচা / কাকা in t:interview:4, now named in the first @convention line.",
+   "from": "chief editor"
+  },
+  {
+   "id": "s:people:3",
+   "en": "She is my sister.",
+   "text": "সে আমার বোন।",
+   "why": "সে for an older sister is normal in daily speech and was kept; some speakers would say উনি or ও. The @convention line now says this openly.",
+   "from": "chief editor"
+  },
+  {
+   "id": "s:technology:8",
+   "en": "Have you read the news?",
+   "text": "তুমি কি খবরটা পড়েছ?",
+   "why": "খবরটা can sound like one particular piece of news; আজকের খবর would be clearer for the news in general, but it adds 'today's'. Editor 2 called this optional, so the text was kept.",
+   "from": "chief editor"
+  },
+  {
+   "id": "t:clothes:3",
+   "en": "Can I try it on?",
+   "text": "আমি কি এটা পরে দেখতে পারি?",
+   "why": "পরে দেখতে (to try on) is the usual shop phrase, but পরে is written like the word for 'later'; the reading help pore separates the two. Kept.",
+   "from": "chief editor"
+  },
+  {
+   "id": "t:doctor:6",
+   "en": "Thank you, doctor.",
+   "text": "ধন্যবাদ, ডাক্তার ম্যাডাম।",
+   "why": "ডাক্তার ম্যাডাম is a correct address to a woman doctor; only ম্যাডাম or ডাক্তার আপা may be more usual, depending on the country.",
+   "from": "chief editor"
+  },
+  {
+   "id": "x:also",
+   "en": "also",
+   "text": "আরও",
+   "why": "The app labels আরও (x:also) and একাধিক (x:plural) are correct, but should be seen in the app; এছাড়াও and বহুবচন are alternatives.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:greetings:good afternoon",
+   "en": "good afternoon",
+   "text": "হ্যালো",
+   "why": "no dictionary that we use gives this word for this meaning; people greet with the same word at every hour; শুভ অপরাহ্ন is only heard in formal speeches",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:greetings:excuse me",
+   "en": "excuse me",
+   "text": "একটু শুনবেন",
+   "why": "no dictionary that we use gives this word for this meaning; the usual polite call to a stranger before a question (\"would you listen a moment\")",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:greetings:see you later",
+   "en": "see you later",
+   "text": "আবার দেখা হবে",
+   "why": "no dictionary that we use gives this word for this meaning; the usual friendly farewell, \"we will see each other again\"",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:greetings:you are welcome",
+   "en": "you are welcome",
+   "text": "কোনো ব্যাপার না",
+   "why": "no dictionary that we use gives this word for this meaning; what people really answer to thanks; no dictionary entry was found",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:people:grandfather",
+   "en": "grandfather",
+   "text": "দাদু",
+   "why": "no dictionary that we use gives this word for this meaning; understood as grandfather in both countries; দাদা in the dictionaries is the older brother in India",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:people:parents",
+   "en": "parents",
+   "text": "বাবা-মা",
+   "why": "no dictionary that we use gives this word for this meaning; what people say; পিতামাতা in the dictionaries is formal",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:colours:pink",
+   "en": "pink",
+   "text": "গোলাপি",
+   "why": "no dictionary that we use gives this word for this meaning; the dictionary writes গোলাপী; the spelling of today has the short sign",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:food:soup",
+   "en": "soup",
+   "text": "স্যুপ",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word on every menu",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:food:lunch",
+   "en": "lunch",
+   "text": "দুপুরের খাবার",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday phrase, \"food of noon\"; লাঞ্চ is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:food:dinner",
+   "en": "dinner",
+   "text": "রাতের খাবার",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday phrase, \"food of the night\"; the dictionary words are old or formal",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:home:bathroom",
+   "en": "bathroom",
+   "text": "বাথরুম",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word in both countries; গোসলখানা is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:home:plate",
+   "en": "plate",
+   "text": "প্লেট",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word today; থালা in the dictionaries is a large metal plate",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions:speak",
+   "en": "speak",
+   "text": "কথা বলা",
+   "why": "no dictionary that we use gives this word for this meaning; কথা বলা is to speak, বলা alone is to say something",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions:cook",
+   "en": "cook",
+   "text": "রান্না করা",
+   "why": "no dictionary that we use gives this word for this meaning; the usual verb today; রাঁধা in the dictionaries is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions:have",
+   "en": "have",
+   "text": "আছে",
+   "why": "no dictionary that we use gives this word for this meaning; Bengali has no verb \"to have\"; আমার গাড়ি আছে is the usual way, so the form that people use is given",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions:need",
+   "en": "need",
+   "text": "দরকার হওয়া",
+   "why": "no dictionary that we use gives this word for this meaning; everyday phrase, as in আমার পানি দরকার; লাগা in the dictionaries has many meanings and is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions:get up",
+   "en": "get up",
+   "text": "ঘুম থেকে ওঠা",
+   "why": "no dictionary that we use gives this word for this meaning; the exact everyday phrase \"to get up from sleep\"; ওঠা alone is to rise or climb",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:describing:sad",
+   "en": "sad",
+   "text": "মন খারাপ",
+   "why": "no dictionary that we use gives this word for this meaning; what people say when somebody is sad; দুঃখিত in the dictionaries means \"sorry\" today",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:questions:how many",
+   "en": "how many",
+   "text": "কয়টা",
+   "why": "no dictionary that we use gives this word for this meaning; the form for things that can stand alone; the dictionaries have কটা and কয়",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:smallwords:he",
+   "en": "he",
+   "text": "সে",
+   "why": "no dictionary that we use gives this word for this meaning; the basic word for he and she; the dictionaries give the respectful forms",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:smallwords:she",
+   "en": "she",
+   "text": "সে",
+   "why": "no dictionary that we use gives this word for this meaning; the basic word for he and she; the dictionaries give the respectful forms",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:smallwords:in",
+   "en": "in",
+   "text": "মধ্যে",
+   "why": "no dictionary that we use gives this word for this meaning; the word after the noun, as in বাক্সের মধ্যে (in the box); very often the ending -এ or -তে is enough",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:smallwords:on",
+   "en": "on",
+   "text": "উপরে",
+   "why": "no dictionary that we use gives this word for this meaning; the usual form after a noun, টেবিলের উপরে; the dictionary has the base form উপর",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:clothes:dress",
+   "en": "dress",
+   "text": "ড্রেস",
+   "why": "no dictionary that we use gives this word for this meaning; the word people use for a one-piece dress; the dictionary word means decoration",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:time:afternoon",
+   "en": "afternoon",
+   "text": "বিকেল",
+   "why": "no dictionary that we use gives this word for this meaning; both forms are correct today; the dictionary has বিকাল, which is usual in Bangladesh and is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:time:early",
+   "en": "early",
+   "text": "তাড়াতাড়ি",
+   "why": "no dictionary that we use gives this word for this meaning; what people say for \"to get up early\"; শীঘ্র in the dictionary means soon",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:time:late",
+   "en": "late",
+   "text": "দেরিতে",
+   "why": "no dictionary that we use gives this word for this meaning; the adverb of দেরি (delay)",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:time:never",
+   "en": "never",
+   "text": "কখনো না",
+   "why": "no dictionary that we use gives this word for this meaning; the normal phrase; না alone in the dictionary is \"not\"",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:places:pharmacy",
+   "en": "pharmacy",
+   "text": "ওষুধের দোকান",
+   "why": "no dictionary that we use gives this word for this meaning; \"medicine shop\", understood by everybody; ফার্মেসি is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:travel:near",
+   "en": "near",
+   "text": "কাছে",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; the dictionary words are formal",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:travel:far",
+   "en": "far",
+   "text": "দূরে",
+   "why": "no dictionary that we use gives this word for this meaning; the form in sentences, অনেক দূরে; the dictionary has the base form দূর",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:travel:straight on",
+   "en": "straight on",
+   "text": "সোজা",
+   "why": "no dictionary that we use gives this word for this meaning; what people say when they show the way",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:jobs:builder",
+   "en": "builder",
+   "text": "রাজমিস্ত্রি",
+   "why": "no dictionary that we use gives this word for this meaning; the man who builds houses; no dictionary entry was found",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:jobs:engineer",
+   "en": "engineer",
+   "text": "ইঞ্জিনিয়ার",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; প্রকৌশলী in the dictionary is formal",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:jobs:job",
+   "en": "job",
+   "text": "চাকরি",
+   "why": "no dictionary that we use gives this word for this meaning; paid work; the dictionaries write চাকরী, and কাজ is work of every kind",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:health:headache",
+   "en": "headache",
+   "text": "মাথাব্যথা",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word made of মাথা (head) and ব্যথা (pain)",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:health:tired",
+   "en": "tired",
+   "text": "ক্লান্ত",
+   "why": "no dictionary that we use gives this word for this meaning; the normal adjective; no dictionary entry was found",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:ask",
+   "en": "ask",
+   "text": "জিজ্ঞেস করা",
+   "why": "no dictionary that we use gives this word for this meaning; what people say every day; জিজ্ঞাসা করা in the dictionaries is the same verb and a little more formal",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:sell",
+   "en": "sell",
+   "text": "বিক্রি করা",
+   "why": "no dictionary that we use gives this word for this meaning; the usual verb today; বেচা in the dictionaries is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:sing",
+   "en": "sing",
+   "text": "গান গাওয়া",
+   "why": "no dictionary that we use gives this word for this meaning; everyday way to say \"to sing\" when no song is named; গাওয়া in the dictionaries is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:travel",
+   "en": "travel",
+   "text": "ভ্রমণ করা",
+   "why": "no dictionary that we use gives this word for this meaning; the clear word for travelling; বেড়ানো and ঘোরা in the dictionaries also mean to stroll",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:study",
+   "en": "study",
+   "text": "পড়াশোনা করা",
+   "why": "no dictionary that we use gives this word for this meaning; \"to do one's studies\"; পড়া in the dictionaries also means to read",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:make",
+   "en": "make",
+   "text": "তৈরি করা",
+   "why": "no dictionary that we use gives this word for this meaning; the general everyday verb; গড়া in the dictionaries means to build or shape",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:meet",
+   "en": "meet",
+   "text": "দেখা করা",
+   "why": "no dictionary that we use gives this word for this meaning; \"to meet a person\"; the dictionary words for this meaning are regional or bookish",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:angry",
+   "en": "angry",
+   "text": "রাগান্বিত",
+   "why": "no dictionary that we use gives this word for this meaning; the adjective for a person who is angry now; রাগী in the dictionaries is a person who easily gets angry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:afraid",
+   "en": "afraid",
+   "text": "ভীত",
+   "why": "no dictionary that we use gives this word for this meaning; the adjective made from ভয়; the dictionary has only a verb phrase",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:bored",
+   "en": "bored",
+   "text": "একঘেয়ে লাগা",
+   "why": "no dictionary that we use gives this word for this meaning; what people say when they have nothing interesting to do, as in আমার একঘেয়ে লাগছে; বিরক্ত means annoyed and হয়রান in the dictionary means worn out",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:proud",
+   "en": "proud",
+   "text": "গর্বিত",
+   "why": "no dictionary that we use gives this word for this meaning; the normal adjective in a good sense; no dictionary entry was found",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:worried",
+   "en": "worried",
+   "text": "চিন্তিত",
+   "why": "no dictionary that we use gives this word for this meaning; the normal adjective; the dictionary words mean impatient or something else",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:expensive",
+   "en": "expensive",
+   "text": "দামি",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word made from দাম (price)",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:coin",
+   "en": "coin",
+   "text": "কয়েন",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word for a coin; মুদ্রা in the dictionaries also means currency",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:customer",
+   "en": "customer",
+   "text": "ক্রেতা",
+   "why": "no dictionary that we use gives this word for this meaning; the general word on signs and in shops, the partner of বিক্রেতা",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:kilogram",
+   "en": "kilogram",
+   "text": "কেজি",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday short form; কিলোগ্রাম is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:size",
+   "en": "size",
+   "text": "সাইজ",
+   "why": "no dictionary that we use gives this word for this meaning; what people say in a clothes shop; মাপ is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:cooking:mix",
+   "en": "mix",
+   "text": "মেশানো",
+   "why": "no dictionary that we use gives this word for this meaning; normal verb for mixing; মাখা is to knead or mix with the hand",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:cooking:pot",
+   "en": "pot",
+   "text": "হাঁড়ি",
+   "why": "no dictionary that we use gives this word for this meaning; the round pot for cooking rice, known in both countries; পাতিল is mostly said in Bangladesh",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:weather:autumn",
+   "en": "autumn",
+   "text": "শরৎকাল",
+   "why": "no dictionary that we use gives this word for this meaning; the season with the word কাল (time), as people say it; শরৎ is in the dictionaries",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:weather:dry",
+   "en": "dry",
+   "text": "শুকনো",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday form; শুষ্ক in the dictionaries is formal",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:weather:wet",
+   "en": "wet",
+   "text": "ভেজা",
+   "why": "no dictionary that we use gives this word for this meaning; the usual form in speech; ভিজা in the dictionaries is the other correct form and is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:weather:rainy season",
+   "en": "rainy season",
+   "text": "বর্ষাকাল",
+   "why": "no dictionary that we use gives this word for this meaning; the season with the word কাল (time), as people say it; বর্ষা is in the dictionaries",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:weather:dry season",
+   "en": "dry season",
+   "text": "শুষ্ক মৌসুম",
+   "why": "no dictionary that we use gives this word for this meaning; the usual phrase; no dictionary entry was found",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:technology:message",
+   "en": "message",
+   "text": "মেসেজ",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word for a text message; বার্তা is given as another word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:technology:screen",
+   "en": "screen",
+   "text": "স্ক্রিন",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word for the screen of a phone; the dictionary writes স্ক্রীন",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:community:vote",
+   "en": "vote",
+   "text": "ভোট দেওয়া",
+   "why": "no dictionary that we use gives this word for this meaning; normal phrase \"to give a vote\"",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:community:form",
+   "en": "form",
+   "text": "ফর্ম",
+   "why": "no dictionary that we use gives this word for this meaning; the paper to fill in; the dictionary words mean shape",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:community:safe",
+   "en": "safe",
+   "text": "নিরাপদ",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; the dictionary words are rare",
+   "from": "dictionary check"
+  }
+ ],
+ "lessons": [
+  {
+   "lesson": "numbers",
+   "why": "Readings of some numbers differ between speakers and dictionaries: tæro or tero (13), śottor or śôttor (70), couddo or coddo (14). Both unotriś spellings of 29 (ঊনত্রিশ, উনত্রিশ) are in use. The price example says 'taka', which fits Bangladesh; in India টাকা is said for the rupee."
+  },
+  {
+   "lesson": "letters5",
+   "why": "কঁ is given as [kõ] because the reading system has no sign for an open nasal o. The sign ঃ is shown on a letter (কঃ) with the sound cell [–], because the sign alone shows a dotted circle."
+  },
+  {
+   "lesson": "joined2",
+   "why": "The tables hold 31 joined signs. Rarer ones that appear later (for example ষ্ম, স্প, ক্ট, ল্ল, ব্ব, জ্ব) have no row of their own; only the general rule covers them."
+  },
+  {
+   "lesson": "hello",
+   "why": "Three greetings are taught for any time of the day, without saying who uses which, because the guide excludes religion. A native speaker should confirm that this is enough for a beginner."
+  },
+  {
+   "lesson": "who",
+   "why": "The rule 'in speech উনি, in writing তিনি' is simplified; তিনি is also heard in careful speech, and in India ওঁরা is more usual in writing than ওনারা."
+  },
+  {
+   "lesson": "many",
+   "why": "-রা and -এরা after a consonant vary between regions and speakers. The lesson gives the simple rule and says that some words take both."
+  },
+  {
+   "lesson": "yesno",
+   "why": "The mistake কী for কি exists only in spelling; both are read [ki], so a learner who looks only at the reading sees no difference. The lesson says that they sound the same."
+  },
+  {
+   "lesson": "please",
+   "why": "For a friend the course uses এসো as an order and আসো in statements and after যদি. In Bangladesh আসো is also heard as an order; it is not used as a wrong answer."
+  },
+  {
+   "lesson": "past",
+   "why": "In eastern everyday speech forms such as করছি are also said for করেছি, and the form for habits is used in telling stories. I took these forms out of the wrong answers in this lesson and in storypast, but a native speaker should look at the tense questions once more."
+  },
+  {
+   "lesson": "can",
+   "why": "আমাকে যেতে হবে is taught as the main form and আমার যেতে হবে as a regional one; how common the second one is differs by region."
+  },
+  {
+   "lesson": "",
+   "why": "No native speaker of Bengali has read the file. The rules rest on core/ben.txt and on my own knowledge, because work folder/ben/grammar.txt does not exist."
+  },
+  {
+   "lesson": "",
+   "why": "want: 'In everyday speech we often say (লাগবে). In writing we use (দরকার).' is a tendency, not a strict rule. The wording is the shared phrase."
+  },
+  {
+   "lesson": "",
+   "why": "time: the reading of বৃহস্পতিবার [brihôśpotibār] could also be written [brihośpotibār]. I left it as it is."
+  },
+  {
+   "lesson": "",
+   "why": "comparing: I changed the word order to 'কফির চেয়ে চা আমার বেশি ভালো লাগে।'. The old order, with আমার first, could be read as 'than my coffee'. This is my own judgement; no editor asked for it."
+  },
+  {
+   "lesson": "",
+   "why": "conditions/joined2: জ্ঞ is shown as [gô] and জ্ঞান as [gæn]. The reading of this joined sign differs a little between regions."
+  }
+ ],
+ "audit_remarks": [
+  {
+   "id": "future:example4",
+   "problem": "The Bengali says \"at ten in the morning\" (সকাল দশটায়), but the English only says \"at ten o'clock\". Compare L878, where সকাল is translated.",
+   "fix": "The plane leaves at ten in the morning. (or Bengali: প্লেনটা দশটায় ছাড়বে।)",
+   "why_not_followed": "the sentence is shared by all courses; its note for the translators says that it is in the morning"
+  }
+ ]
+}

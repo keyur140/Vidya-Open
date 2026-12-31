@@ -1,0 +1,38 @@
+{
+ "language": "swh",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "a5aeeef560",
+     "severity": "minor",
+     "problem": "'Wakati kamili wa jambo' reads as 'the complete time of the thing' and echoes 'saa kamili' (o'clock), not 'the exact time when it happened'. The learner needs the simple idea: it does not matter exactly when it happened.",
+     "new_text": "Tunatumia umbo hili ikiwa si muhimu kujua hasa jambo lilitokea lini, au ikiwa matokeo yake ni muhimu sasa: {0}"
+    },
+    {
+     "key": "4c1ed9fc78",
+     "severity": "minor",
+     "problem": "'Kusema lini' reads as a direct question 'to speak when?'. The embedded question needs 'ni lini' (compare 'kusema ni mara ngapi', 'kusema ni nani' in the other texts).",
+     "new_text": "Kusema ni lini: {0}"
+    },
+    {
+     "key": "22b3001009",
+     "severity": "minor",
+     "problem": "'Jambo fulani si hivyo' is clumsy: the bare 'si' before 'hivyo' after a full subject sounds unfinished. The natural phrase is 'haliko hivyo'.",
+     "new_text": "Utaweza kusema kwamba jambo fulani haliko hivyo."
+    }
+   ],
+   "remarks": "All three files were read completely and all 499 texts were checked with every fragment set filled in. Keys and placeholders match the English file, with no missing or extra key. The translation is correct, natural and polite, uses u- and the command form throughout, and keeps the same school words everywhere (kitenzi, kivumishi, irabu, konsonanti, silabi, nafsi, umbo, wingi). There is no serious error; the three corrections are only about naturalness and clarity."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 3,
+   "rejected": [],
+   "summary": "All 3 of the editor's corrections are applied in data/langcourse/bank/swh.txt; none were rejected. I read all 499 texts against the English. The final check shows missing 0, form_errors 0, open_flags 0.\n\nCorrections:\n- 22b3001009: applied as proposed (\"haliko hivyo\").\n- 4c1ed9fc78: applied as proposed (\"Kusema ni lini: {0}\").\n- a5aeeef560: applied with a small word-order change of mine: \"...si muhimu kujua jambo lilitokea lini hasa...\" instead of the editor's \"kujua hasa jambo lilitokea lini\". The meaning is the same and \"lini hasa\" is the natural way to say \"exactly when\".\n\nOne extra change of my own, not proposed by the editor and not seen by a second reader: d88bed20d8 is now \"Utafanya nini ukilikosa basi?\" (was \"ukikosa basi\"). \"Basi\" also means \"then\", and the object marker makes it clearly the bus.\n\nAutomatic check:\n- Spelling: 188 words were unknown to the word list. All are regular inflected Swahili forms; I found no misspelling and added them on 7 @known lines.\n- Back-translation: 380 of 412 texts passed. I read the other 32 and kept each with an @keep reason. In most of them the model dropped the second sentence or misread a school word (irabu, kivumishi, kibao). The open_flags count of 0 therefore rests on my judgement for these 32, not on the model agreeing.\n\nThe first check run hit my time limit while other languages were using the models, so I repeated it. The figures above are from the last complete run, made after the last edit. The audit was then built with seed 9212: 499 texts, 28 planted mistakes, in data/_cache/langcourse/audit/9212-swh. It has not been scored.\n\nI edited no other source file. data/langcourse/core/swh.txt also changed while I was working, but not by me."
+  }
+ }
+}

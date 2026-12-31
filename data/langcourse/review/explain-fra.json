@@ -1,0 +1,66 @@
+{
+ "language": "fra",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "I translated all 499 explanation texts into French, in data/langcourse/bank/fra.txt. The check, run with --explain fra --no-model, reports 0 missing, 0 form_errors and 0 open flags. One flag is kept with a reason: key 3b4a8fd149, where the check only objects to the \"/\" between two English answers.\n\nI also read every text that contains {n} with its English fragments filled in and corrected the awkward ones. The back-translation (meaning) check was not run, because of --no-model, and no native speaker has reviewed the texts.\n\nConventions, also written as 7 @convention lines at the top of the file:\n- **Address:** vous everywhere, including the example sentences. No adjective or participle shows whether the learner is a man or a woman.\n- **Goals:** nearly all begin with \"Vous savez + infinitive\", to follow the heading \"Après cette leçon\".\n- **Grammar words:** verbe, phrase, mot, lettre, majuscule, minuscule, son, voyelle, consonne, syllabe, singulier / pluriel, adjectif, nom, mot interrogatif, forme négative, forme courte, troisième forme, forme en -ing, présent simple, passé.\n- **Punctuation:** a no-break space before ? ! : ; and inside « », as in core/fra.txt.\n\nChoices a reviewer may want to look at:\n- The \"soft\" s of \"sun\" is described as \"un son qui siffle\", because French schools use \"s doux\" for the sound in \"nose\".\n- \"One / many\" is translated as singulier / pluriel.\n- \"Your own name\" on the form is \"Votre prénom\", because it explains \"First name\".\n- Sentences spoken by \"I\" keep the masculine form (\"Je suis fatigué\"), as in the core file.\n- \"Have you ever been to Kenya?\" is \"Avez-vous déjà été au Kenya ?\", which avoids a gendered participle.\n\nI changed only fra.txt and my part files, work folder/fra/bank1.txt and work folder/fra/bank2.txt. The check itself writes its report to runs/langcourse/check/explain_fra.json."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "6487a5ec54",
+     "severity": "serious",
+     "problem": "\"(son, sa ou ses, pour une chose)\" can be read as \"son/sa/ses before a thing that is owned\". In this same lesson \"la chose\" is the owned thing (2cec5bfdc3: \"dépendent du propriétaire, et non de la chose\"), so a learner could use its for \"son livre\" of a man. The English says \"belonging to it\": the owner is the thing.",
+     "new_text": "Ne confondez pas {0} (son, sa ou ses, quand le propriétaire est une chose ou un animal) et {1} (c'est, il est ou elle est)."
+    },
+    {
+     "key": "92e786e3ba",
+     "severity": "minor",
+     "problem": "\"un seul nom\" is ambiguous. The course uses \"nom\" as the grammar word for noun, and \"The books are new\" also has one single noun, so the rule seems to contradict its own example. Here \"name\" is a person's name (Ravi). The my lesson already says \"prénom\" for this (bbede049e6).",
+     "new_text": "Utilisez {0} avec un seul prénom ou une seule chose, et {1} avec deux ou plus : {2}"
+    },
+    {
+     "key": "e37b97a70f",
+     "severity": "minor",
+     "problem": "Same ambiguity as in 92e786e3ba: \"un seul nom\" reads as \"one noun\", because \"nom\" is the word for noun in this course. A person's name is meant.",
+     "new_text": "Un seul prénom, une seule personne ou une seule chose, c'est comme {0} : {1}"
+    },
+    {
+     "key": "cee8b9e56c",
+     "severity": "minor",
+     "problem": "Table heading over \"une chose\", \"une personne\", \"le propriétaire\" and so on. \"On demande une personne\" or \"On demande une chose\" means asking for somebody or requesting something, not asking about it. \"La question porte sur\" is the normal school wording and fits every row.",
+     "new_text": "La question porte sur"
+    },
+    {
+     "key": "76ead82cc5",
+     "severity": "minor",
+     "problem": "\"la façon\" alone is incomplete in French (la façon de faire quoi ?). The school word for what \"how\" asks about is \"la manière\", and it can stand alone.",
+     "new_text": "la manière"
+    },
+    {
+     "key": "f4a7f92ea6",
+     "severity": "minor",
+     "problem": "\"Vous savez comprendre\" is not natural French. One says \"Vous comprenez\". Other goals also leave the pattern where it does not fit (\"Vous connaissez ...\").",
+     "new_text": "Vous comprenez les panneaux dans la rue et les mots sur les boîtes."
+    },
+    {
+     "key": "3e894f61ed",
+     "severity": "minor",
+     "problem": "\"bureaux auxquels vous faites confiance\" is a calque of \"offices\". In French \"bureaux\" makes one think of rooms or desks, above all for a child, and one does not trust a \"bureau\". \"services\" is the natural word for the offices that ask for personal details.",
+     "new_text": "Donnez votre adresse, votre date de naissance et votre numéro de téléphone seulement aux personnes et aux services auxquels vous faites confiance. Si vous êtes un enfant, demandez d'abord à vos parents ou à votre professeur."
+    }
+   ],
+   "remarks": "I read all three files completely and checked every translation with its fragments filled in, in the context of its lesson. The French is correct, simple, polite and consistent.\n\n- **Mechanics:** no key is missing or extra, and the {n} are the same as in the English everywhere. The no-break spaces and straight apostrophes are consistent.\n- **School words:** verbe, pluriel, adjectif, mot interrogatif, forme négative, terminaison and syllabe are used the same way everywhere. \"Nom\" is the exception: it means both noun and name. That matters only in the two rules corrected here.\n- **Story words:** corbeau and cruche match core/fra.txt.\n- **Left as it is:** 968aff152a \"Je suis fatigué, mais je suis heureux.\" has the masculine form for the speaker \"I\". This follows the convention in core/fra.txt (man in the text, woman in awoman), and no neutral French version keeps the meaning. It is an example sentence and does not address the learner.\n\nNo file was changed."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 7,
+   "rejected": [],
+   "summary": "The French explanations of the English course are finished, but the check still reports missing = 458, not 0. All 458 belong only to the new Hindi course.\n\nMISSING TEXTS: data/langcourse/lessons/hin.txt was saved on 27 Dec at 13:31, after the French texts were written. The check now also asks for the French explanations of that course. All 499 texts in explain_eng.txt are translated, and no English-course text is missing. I did not translate the Hindi-course texts: they are outside this task and those lessons are marked \"first writing\". The last check results for por, ind, swe, cmn and other languages also show 455 to 458 missing. A new lessons/por.txt has appeared since, so the number may rise.\n\nCORRECTIONS: All 7 were already in the file when I started. I read each one in its lesson and accept all 7, rejecting none:\n- 6487a5ec54: its = the owner is a thing or an animal\n- 92e786e3ba and e37b97a70f: \"prénom\" instead of \"nom\"\n- cee8b9e56c: \"La question porte sur\"\n- 76ead82cc5: \"la manière\"\n- f4a7f92ea6: \"Vous comprenez ...\"\n- 3e894f61ed: \"services\" instead of \"bureaux\"\nThe file has a no-break space before the colon in 92e786e3ba and e37b97a70f, where the editor's JSON has a normal space. That follows the file's own convention. I agree with the editor's remark to leave 968aff152a as it is.\n\nFLAGS: I read all 499 texts next to the English, and all 30 flagged texts. None of the flagged texts has a mistake. In most cases the model translated only the first sentence or misread a word. One already had a @keep; I added 29 @keep lines with short reasons. No translation was changed in this session.\n\nFINAL CHECK: texts 499, form_errors 0, flagged 30, open_flags 0, missing 458 (Hindi course only). The check program itself contacted huggingface.co (it was rate limited once and then went on); I made no other network use.\n\nAUDIT: \"audit.py bank 9204 fra\" ran after the last change. It wrote 499 texts with 28 planted mistakes to data/_cache/langcourse/audit/9204-fra/part_a_explanations.txt. The audit has not been read or scored yet.\n\nThe only file I edited is data/langcourse/bank/fra.txt; the check and the audit wrote their own output files. My 29 lines are already in commit c1cd1481, which another session made; I did not use git to change anything. runs/langcourse/check/explain_fra.json is changed and not committed."
+  }
+ }
+}

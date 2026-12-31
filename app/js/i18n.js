@@ -143,6 +143,8 @@
   }
 
   let generation = 0;                                   // only the latest call may change the page: an earlier call still waiting for
+  // screen readers know "es", not "spa" (ISSUES LC3)
+  const shortCode = (c) => { if (c === "pbt") return "ps"; try { return Intl.getCanonicalLocales(c)[0]; } catch (e) { return c === "eng" ? "en" : c; } };
   async function setLanguage(code, direction, numbers, tag) {   // its file (e.g. the course screen's) must not win after leaving it
     const mine = ++generation;
     restore(); num = numbers || null; plurals = null; pr = null;
@@ -161,7 +163,7 @@
         if (dict) compile();
       }
     }
-    document.documentElement.lang = lang === "eng" ? "en" : lang;
+    document.documentElement.lang = shortCode(lang);
     document.documentElement.dir = dict ? dir : "ltr";
     document.body.classList.toggle("ui-translated", !!dict);
     watch();

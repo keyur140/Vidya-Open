@@ -1,0 +1,180 @@
+{
+ "language": "afr",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1107,
+   "uncertain": [
+    {
+     "id": "t:day:2",
+     "why": "Spelling of sewe-uur. I hyphenated it because the vowels meet; the LibreOffice Afrikaans word list has seweuur. I could not reach the official AWS word list to settle it."
+    },
+    {
+     "id": "t:ticket:4",
+     "why": "Spelling of nege-uur: same open question (the LibreOffice list has negeuur)."
+    },
+    {
+     "id": "w:greetings:good morning",
+     "why": "The four time-of-day greetings are written as two words (goeie môre, goeie middag, goeie naand, goeie nag), with the one-word forms under also=. I believe both are accepted but could not confirm which the AWS prefers."
+    },
+    {
+     "id": "w:cooking:spicy",
+     "why": "skerp has dictionary support, but people also say sterk, brand or pikant for chilli-hot food. Check with s:cooking:8."
+    },
+    {
+     "id": "w:cooking:fry",
+     "why": "braai is the recipe word for cooking in hot oil, but most people think first of grilling on a fire. bak is given under also=."
+    },
+    {
+     "id": "w:actions2:teach",
+     "why": "onderrig is precise but a little formal; the everyday leer also means learn. s:actions2:4 'Sy onderrig kinders.' may sound formal next to 'Sy gee skool'."
+    },
+    {
+     "id": "w:home:student",
+     "why": "leerder is the word schools use; some speakers and media prefer leerling (given under also=). Used again in s:jobs:1."
+    },
+    {
+     "id": "w:home:phone",
+     "why": "foon chosen as the everyday word, plural fone; selfoon is more exact for a mobile phone, and one dictionary gives the plural foons."
+    },
+    {
+     "id": "w:travel:car",
+     "why": "kar is what most people say; motor is more formal and preferred by some teachers."
+    },
+    {
+     "id": "w:jobs:driver",
+     "why": "drywer chosen because bestuurder alone is also manager, and Bestuurder is used for the Manager role; bestuurder is common for a car driver."
+    },
+    {
+     "id": "w:shopping:receipt",
+     "why": "kwitansie is standard; for a till slip many people say strokie or slippie."
+    },
+    {
+     "id": "w:feelings:smile",
+     "why": "Plural glimlagge; the dictionary also gives glimlagte."
+    },
+    {
+     "id": "w:body:stomach",
+     "why": "Plural mae; the dictionary also gives mage, and the LibreOffice word list does not know mae."
+    },
+    {
+     "id": "d:18",
+     "why": "agtien chosen; CLDR has agttien, given under also=."
+    },
+    {
+     "id": "t:clothes:1",
+     "why": "'groter grootte' is correct but a little clumsy; a shop customer might say 'groter nommer'."
+    },
+    {
+     "id": "t:lost:1",
+     "why": "vind matches the word list; in speech 'Ek kan nie my foon kry nie' is at least as common."
+    },
+    {
+     "id": "t:meeting:6",
+     "why": "'Ek is ook bly om u te ontmoet' keeps the meaning 'too'; some speakers would just repeat 'Aangename kennis'."
+    },
+    {
+     "id": "t:doctor:1",
+     "why": "'Wat is die probleem?' is polite and clear; the idiomatic 'Wat makeer?' is also common at the doctor's."
+    },
+    {
+     "id": "t:water:4",
+     "why": "'Kook maak kieme dood' uses the bare verb as subject; check that it reads well in a written text."
+    },
+    {
+     "id": "s:travel:9",
+     "why": "'Ek het verdwaal' chosen; 'Ek is verdwaal' is also heard."
+    },
+    {
+     "id": "t:hands",
+     "why": "Health advice for everyone uses jou, as in t:water, while the library rules use u; confirm that this split feels natural."
+    }
+   ],
+   "summary": "All 1,011 Afrikaans texts are written, in worksheet order with every id once, plus 96 @ decision lines (1,107 lines in total). The joined file is data/langcourse/core/afr.txt, built from work folder/afr/part1.txt to part5.txt.\n\n**Check result** (`python3 -m vidya.langcourse.check afr --no-model`): form_errors 0, open_flags 0. 43 words not found in the dictionaries are kept, each with a written reason. The back-translation check was not run, because --no-model was asked for.\n\n**Spelling:** the project's Afrikaans word list is small (about 13,000 entries) and flagged many ordinary words. I also ran every text through the LibreOffice Afrikaans dictionary, downloaded to the scratchpad only. Apart from 'n, s'n, ma's, pa's and names, it rejected nine words, which I judged correct: gunstelingkleur, gunstelingkos, gesinsfoto, werksonderhoud, kaartjiekantoor, e-posse, agttien, ambulanse, televisies. It also rejected the plural mae, which is on the uncertain list. The flagged words are recorded under @known.\n\n**Main decisions:**\n- **Address:** u to strangers, jy to friends, julle to a group.\n- **Word choice:** everyday words over formal ones, such as ma, pa, hoekom, foon, kar and fliek.\n- **Same word twice:** seun = boy and son, man = man and husband, vrou = woman and wife, lank = long and tall.\n- **Field:** land (where crops grow), not the dictionary's veld, which is open country.\n\n**Not verified:** the network blocked the Afrikaans sites I tried, so the spelling of sewe-uur and nege-uur and the choice of one-word or two-word greetings are not confirmed against the official AWS list. They are on the uncertain list.\n\nI changed no other source file and did not commit anything. The check rewrites its own report, runs/langcourse/check/afr.json."
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "t:ticket",
+     "severity": "minor",
+     "problem": "The compound takes a linking s. The af_ZA spelling dictionary has only 'kaartjieskantoor'; the file passed 'kaartjiekantoor' only because it was added by hand to the @known list. (Web search found no Afrikaans page to confirm either form, so the evidence is the spelling dictionary.)",
+     "new_line": "t:ticket | By die kaartjieskantoor"
+    },
+    {
+     "id": "t:water:4",
+     "severity": "minor",
+     "problem": "'Kook maak ...' puts two verb forms side by side with a bare verb stem as the subject. It sounds translated word for word from 'Boiling kills', and a beginner cannot parse it because Afrikaans normally starts with 'Om ... te' here. The full infinitive is natural and keeps the meaning.",
+     "new_line": "t:water:4 | Om water te kook, maak kieme dood, maar dit verwyder nie chemikalieë nie."
+    }
+   ],
+   "remarks": "I read both files completely, plus the comment lines at the top of the three master files. All worksheet ids are present, with no duplicates, stray spaces or odd characters. I also ran every word of the texts through the af_ZA Hunspell dictionary. The quality is high: double nie, separable verbs, clock times, plurals, u/jy/julle and the 'n capital rule are right throughout.\n\nIf the t:ticket correction is taken, also change 'kaartjiekantoor' to 'kaartjieskantoor' in the @known line, or remove it, because the dictionary already knows the s form.\n\nThe @ decisions are true, with one small gap. The convention says that \"do not\" is 'Moenie ... nie', but t:help:6 has 'Moet hom asseblief nie beweeg nie'. That sentence is correct and natural, because asseblief stands in the middle. The convention could mention this variant, or the sentence could be 'Moenie hom beweeg nie, asseblief.'\n\nI checked these and left them as they are:\n- w:cooking:fry 'braai' is right for frying in oil. The other word, 'bak', would clash with 'bak' = bowl in the same topic.\n- w:community:neighbour has also=buurvrou, which is only for a woman. It is correct, but a learner could think it is a free synonym.\n- s:actions2:4 'Sy onderrig kinders' is correct but slightly formal. It uses the word from the word list.\n- s:home:5 'Hierdie is my boek' is normal in modern usage.\n- 'agttien' is not in the spelling dictionary, but CLDR has it (see the worksheet), so it is fine as an 'also' form.\n- 'mae', 'e-posse', 'ambulanse', 'televisies' and \"u s'n\" are flagged by the spelling list but are correct."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "t:clothes:1",
+     "severity": "minor",
+     "problem": "\"'n groter grootte\" is a clumsy repetition (groot ... groot) that a native speaker avoids. In a clothes shop people say \"'n groter nommer\"; nommer is already given as the other everyday word at w:shopping:size.",
+     "new_line": "t:clothes:1 | Hallo. Het u hierdie jas in 'n groter nommer?"
+    },
+    {
+     "id": "t:day:6",
+     "severity": "minor",
+     "problem": "After \"dan\" the subject stands behind the verb (lees ek), so the second verb should have its subject too: \"of luister ek na musiek\". Without ek the sentence sounds cut off. The course's own farm text also repeats the subject (maak hy ... en plant hy).",
+     "new_line": "t:day:6 | Ek kook aandete, en dan lees ek of luister ek na musiek."
+    },
+    {
+     "id": "t:farm:4",
+     "severity": "minor",
+     "problem": "Same point: after the fronted \"In die herfs\" the second verb should repeat the subject (oes hy ... en verkoop hy dit), exactly as t:farm:2 (en plant hy) and t:farm:5 (en rus hy) do. Without hy the pattern of the text is broken for a beginner.",
+     "new_line": "t:farm:4 | In die herfs oes hy die mielies en verkoop hy dit by die mark."
+    }
+   ],
+   "remarks": "I read all four files completely: afr.txt, sentences.txt, texts.txt and words.txt. All 420 s: and t: ids of the master are present, none twice; there are no stray spaces and no wrong characters.\n\nThe work is of high quality. The following are right throughout:\n- the double nie\n- word order and split verbs\n- u / jy / julle as the notes ask\n- clock times (agtuur, halfvier, sewe-uur)\n- the past tense\n- the capital letter after 'n\n\nAfrikaans needs no separate forms for a woman speaking or being spoken to. The one place where gender shows, \"vriendin\" in s:feelings:1, is right.\n\nI found no serious mistake, only three minor corrections of style and sentence pattern.\n\nI left these lines unchanged on purpose, because they are correct:\n- s:actions2:4 \"Sy onderrig kinders\" is a little formal. In daily talk people often say \"Sy gee skool\", but the line matches the word list and keeps the full meaning.\n- s:cooking:8 \"skerp kos\" is understood by everybody and matches the word list. \"Pikant\" and \"sterk\" are also heard.\n- t:help:6 \"Moet hom asseblief nie beweeg nie\" is a correct and polite form next to Moenie ... nie.\n- s:travel:9 \"Ek het verdwaal\" is the standard form; \"Ek is verdwaal\" is also heard."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 5,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "t:day:2",
+     "why": "sewe-uur is kept with a hyphen because e and u meet; the writer found seweuur in the LibreOffice list. Not checked against the official AWS word list (no network)."
+    },
+    {
+     "id": "t:ticket:4",
+     "why": "nege-uur: same open spelling question as sewe-uur."
+    },
+    {
+     "id": "w:greetings:good morning",
+     "why": "Written as two words (goeie môre), with goeiemôre under also=. The same goes for good afternoon, good evening and good night. I believe both forms are accepted, but could not confirm which one AWS prefers."
+    },
+    {
+     "id": "w:actions:want",
+     "why": "The entry is wil, with also=wil hê. For wanting a thing, the full form wil hê is needed (s:smallwords:6), so a native speaker may prefer it as the main form. Neither editor objected, so I left it."
+    },
+    {
+     "id": "s:actions2:4",
+     "why": "Sy onderrig kinders is correct but a little formal; many people would say Sy gee skool. Kept because onderrig is the word in the list."
+    },
+    {
+     "id": "s:shopping:4",
+     "why": "'n Kleiner grootte is kept to match the word list, while t:clothes:1 now has 'n groter nommer. Both are used in shops; a native speaker could say whether one word should be used in both."
+    },
+    {
+     "id": "w:cooking:fry",
+     "why": "braai is the recipe word for frying in oil, but many people think first of grilling on a fire; bak is given under also=."
+    },
+    {
+     "id": "w:body:stomach",
+     "why": "I believe the plural mae is right, but the LibreOffice list used by the writer does not know it and one dictionary gives mage."
+    }
+   ],
+   "summary": "Afrikaans is finished: the last full check with the translation model gives 1011 texts, 0 form errors and 0 open flags. 66 texts are still flagged, each kept with a written reason.\n\nCorrections: all 5 proposed corrections (t:ticket, t:water:4, t:clothes:1, t:day:6, t:farm:4) were already in the file from the editor who stopped. I checked each one, judged it right and kept it. None was rejected.\n\nMy own reading: I read all 1011 texts against the English and changed one. t:farm:2 is now \"In die lente berei hy die grond voor en plant hy die saad\", because \"maak ... reg\" can also mean \"repairs\". I added its verb form \"berei\" to @known.\n\nFlags: the full check raised 24 new flags on sentences and titles. 23 were weak back-translations of correct texts (for example halfvier read as 4:30, or a second sentence left out), and each now has a @keep reason. The other was t:farm:2, which passes after the change.\n\nAudit: the blind audit 9018 for afr was built after the last change (591 words, 420 sentences, 28 planted mistakes).\n\nNot verified: no official Afrikaans word list could be consulted, so the points under \"uncertain\" rest on my own knowledge and the writer's dictionaries. The writer's other word choices (such as kar, foon, leerder, drywer, kwitansie) I judged acceptable and left as they were.\n\nThe only source file I changed is data/langcourse/core/afr.txt. The check also rewrote its report runs/langcourse/check/afr.json, and the audit build wrote its files under data/_cache/langcourse/audit."
+  }
+ }
+}

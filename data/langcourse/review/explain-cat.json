@@ -1,0 +1,56 @@
+{
+ "language": "cat",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "92e786e3ba",
+     "severity": "minor",
+     "problem": "\"un sol nom\" is ambiguous. The course uses \"nom\" as the grammar word for noun (L'adjectiu va davant del nom). Read that way, the rule contradicts its own example, because \"The books\" is also one single noun but takes \"are\". The name of a person (Ravi) is meant, and the school word for that is \"nom propi\".",
+     "new_text": "Feu servir {0} amb un sol nom propi o una sola cosa, i {1} amb dos o més: {2}"
+    },
+    {
+     "key": "e37b97a70f",
+     "severity": "minor",
+     "problem": "Same ambiguity as in 92e786e3ba: \"un sol nom\" reads as \"one noun\". A person's name is meant. Both rules should use the same words.",
+     "new_text": "Un sol nom propi, una sola persona o una sola cosa funciona igual que {0}: {1}"
+    },
+    {
+     "key": "bbede049e6",
+     "severity": "minor",
+     "problem": "Same ambiguity, and here inside one lesson: the table heading \"Davant d'un nom\" (f00fba1f93) means \"before a noun\", while \"Després d'un nom\" in this rule means \"after a name\" (Amina). With \"nom propi\" the two are clearly different.",
+     "new_text": "Després d'un nom propi o d'una sola persona, afegiu {0}: {1}. Després d'un plural que acaba en s, afegiu només {2}: {3}."
+    },
+    {
+     "key": "37115f46ae",
+     "severity": "minor",
+     "problem": "The rule is about the English name of the letter (a = /eɪ/, i = /aɪ/). A Catalan learner knows other names for the same letters (a = /a/, i = /i/), so \"sona igual que el seu nom\" can be read as the Catalan name, and then the rule is wrong for name, five, home. \"en anglès\" removes the misunderstanding.",
+     "new_text": "Quan una paraula acaba amb una vocal, una consonant i {0}, normalment no pronunciem la {0} final. Sovint la vocal d'abans sona igual que el seu nom en anglès: {1}."
+    },
+    {
+     "key": "28922af270",
+     "severity": "minor",
+     "problem": "Same ambiguity as in 37115f46ae: the English name of the vowel is meant, not the Catalan one. Both texts stand in the same lesson and should use the same words.",
+     "new_text": "En algunes paraules freqüents, la {0} final és muda, però la vocal d'abans no sona igual que el seu nom en anglès: {1}."
+    },
+    {
+     "key": "6f1ab15639",
+     "severity": "minor",
+     "problem": "The English says \"In the questions\", that is, in the exercise questions of this lesson. In Catalan \"A les preguntes\" is also what the course says for question sentences in general (c8a8e37356, d42659b8b4: A les preguntes ... feu servir), so this reads like a grammar rule about English questions.",
+     "new_text": "A les preguntes d'aquesta lliçó, el signe {0} vol dir que no cal cap paraula."
+    }
+   ],
+   "remarks": "I read bank/cat.txt, explain_eng.txt and lessons/eng.txt completely and checked every text with its fragments filled in, including all the alternative fragment sets of texts that are used in several lessons. A script check found 499 of 499 keys, none missing or extra, the same {n} as in the English everywhere, and the same punctuation at the end.\n\nThe translation is very good: correct, natural standard Catalan, polite and consistent (vós form everywhere). The school words (verb, frase, pregunta, vocal, consonant, síl·laba, adjectiu, terminació, forma negativa, present simple) are right and the same everywhere. There are no serious mistakes. The six corrections are small and only remove possible misunderstandings. If the three \"nom propi\" corrections are taken over, the @convention line for grammar words should also say: name of a person in a rule = nom propi.\n\nPoints I weighed and left as they are:\n- 483f01a4f4 \"so sord / so sonor\": these are the words that Catalan schools use for the two sounds of s, and \"com un brunzit\" explains the second one.\n- a5aeeef560 \"La fem servir\": strictly this could point back to \"la tercera forma\" alone, but the example shows the whole form, and \"aquesta forma\" would have the same weakness.\n- 56dae239dd \"un amic ... l'un amb l'altre\" is the generic masculine. A version with both forms would be: Busqueu un amic o una amiga que també estigui aprenent i parleu-hi en anglès.\n- fa6bb329d7 \"compteu les peces\" is as general as the English \"pieces\"; the right sentence (loaves of bread) stands beside it.\n- c917b7d82c \"Amb quina freqüència jugues a futbol?\" is correct; in everyday speech \"Cada quant\" is also common.\n- 968aff152a and 471c2c79a1 have the masculine cansat, content, malalt. They are example sentences (the second is signed by Ravi) and follow the convention of core/cat.txt.\n\nThe same result is saved in work folder/cat/res_explain_review.json. I changed no course file. I also made helper scripts in the shared scratchpad; one of them had the same name (fill.py) as a script of the Afrikaans review agent, so for a short time each of us overwrote the other's. That file now holds only the Afrikaans script, and my Catalan results do not depend on it."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 6,
+   "rejected": [],
+   "summary": "I accepted all 6 editor corrections and rejected none. All six were already in data/langcourse/bank/cat.txt when I started, left there by the previous editor. I checked each one against the English and the lesson context and kept it: \"nom propi\" in 92e786e3ba, e37b97a70f and bbede049e6; \"en anglès\" in 37115f46ae and 28922af270; \"d'aquesta lliçó\" in 6f1ab15639, where the sign \"–\" appears as an answer option only in the articles lesson. The @convention line for grammar words already had \"nom propi\" as well.\n\nI read all 499 texts with the first set of English fragments filled in; for texts used with more than one set, I looked at the other sets in the English lessons. I found no serious mistakes. I also left the points from the editor's remarks that were left as they are.\n\nI made one correction of my own, on a flagged text: f4a7f92ea6 now reads \"Entendreu els rètols del carrer i les paraules que hi ha a les caixes.\", because \"les paraules de les caixes\" was slightly unclear.\n\nThe first check run showed 44 open flags, and I read every one:\n- 1 was solved by the f4a7f92ea6 correction.\n- 3 were solved by one new line, \"@known formularis Lee\". One of these, ae41e7d34e, also had a back-translation flag and so has a @keep line too.\n- 40 have a \"@keep\" line with a short reason. In most cases the model dropped the second sentence or misread the English fragments, for example \"can\" as Catalan \"ca\" (dog).\n\nFinal check: 499 texts, missing 0, form_errors 0, flagged 40, open_flags 0. The file has 7 @convention lines.\n\nAfter the last change I ran \"audit.py bank 9221 cat\". It wrote data/_cache/langcourse/audit/9221-cat/part_a_explanations.txt with 499 texts, 28 of them with planted mistakes. That audit still has to be read and scored. The only course file I edited is bank/cat.txt; the check and the audit wrote their own output files. No git and no network were used."
+  }
+ }
+}

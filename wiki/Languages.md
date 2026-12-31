@@ -35,7 +35,7 @@ Total: 136 blind audits, 60 failed. A failed audit stays on record; every findin
 - Not translated yet: the 10,119 England-curriculum lessons from Oak National Academy (shown in English) and the 18,328 lessons added after the registration (613 on 18 December and 17,715 on 25 December 2026; almost all of them still wait for the fact check).
 - "Lessons shown" in the table means that the translation is ready. A lesson opens for a learner only when its facts are confirmed too: today that is 66 of the 161 in every language (the 65 maths lessons and 1 geography lesson).
 - Portuguese is Brazilian Portuguese. The Persian of Afghanistan is listed as Dari.
-- "Learn a language" has a module for each of the 7,923 languages in ISO 639-3; how much a module teaches depends on how much checked open data exists (details in the [README](https://github.com/keyur140/Vidya-Open/blob/main/README.md)).
+- "Learn a language" has a module for each of the 7,923 languages in ISO 639-3; 22 of them are full courses for beginners written by AI, not yet checked by native speakers (what to look at first is in [review/native/courses/](https://github.com/keyur140/Vidya-Open/tree/main/review/native/courses)); how much the other modules teach depends on how much checked open data exists (details in the [README](https://github.com/keyur140/Vidya-Open/blob/main/README.md)).
 
 ## Can you help?
 If you speak one of these languages, the most useful thing is to read the short list for your language (last column) and say which words a teacher would really use. Please open an issue: https://github.com/keyur140/Vidya-Open/issues

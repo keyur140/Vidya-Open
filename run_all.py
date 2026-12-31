@@ -74,10 +74,11 @@ def main():
         from vidya import apply_verification
         step("apply_verification_gate", apply_verification.apply, R)
     from vidya import ui_translate
-    from vidya.langcourse import build as lc_build, all_languages as lc_all, fonts as lc_fonts
+    from vidya.langcourse import build as lc_build, all_languages as lc_all, course as lc_course, fonts as lc_fonts
     step("interface_translation", lambda: ui_translate.main([]), R)
     step("language_courses_full", lambda: lc_build.main([]), R)
     step("language_courses_all_modules", lc_all.main, R)
+    step("language_courses_lessons_D90", lambda: lc_course.main([]), R)
     step("language_course_fonts", lc_fonts.main, R)
     # Phase 3 additions (decisions D27, D31, D32, D35, D36): all offline; each uses what is already on disk
     from vidya import language_quality, phase3_cards, search_words

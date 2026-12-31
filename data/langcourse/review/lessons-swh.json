@@ -1,0 +1,1650 @@
+{
+ "language": "swh",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lessons": 45,
+   "questions": 253,
+   "new_sentences": 173,
+   "uncertain": [
+    {
+     "lesson": "stress / sounds",
+     "why": "The syllabic m- and n- (m-to, N-chi, stressed M in mto) are taught as part of the word that carries the stress. This is the standard description, but a native speaker should confirm it with the audio."
+    },
+    {
+     "lesson": "letters3",
+     "why": "The rule says many people pronounce gh like g and kh like h. This is true for many inland speakers, much less so on the coast."
+    },
+    {
+     "lesson": "time",
+     "why": "19:00 is given as saa moja usiku and 15:30 as saa tisa na nusu mchana. Many people also say saa moja jioni and ... alasiri. No question depends on this."
+    },
+    {
+     "lesson": "dont / perfect",
+     "why": "The lessons teach the standard sili and sijala. In everyday speech sijakula is also very common; the course does not mention it and does not use it as a wrong answer."
+    },
+    {
+     "lesson": "can",
+     "why": "The lesson teaches ni lazima + ku- (Ni lazima kulipa), and the next-but-one lesson (should) teaches lazima + the -e form (Lazima niende). Both are correct, but a native speaker should say whether the first sounds natural enough as an everyday sentence."
+    },
+    {
+     "lesson": "now",
+     "why": "hu- is taught for habits, as in the shared sentences (Siku zote mimi hunywa chai). In everyday speech in both countries -na- is more frequent for habits. The lesson says that -na- covers both."
+    },
+    {
+     "lesson": "which",
+     "why": "Relative clauses are taught with amba- (kitabu ambacho nilinunua), without the object marker. Some speakers and teachers prefer nilichonunua or ambacho nilikinunua. The short form is only shown for recognition."
+    },
+    {
+     "lesson": "polite",
+     "why": "Bwana and Bi before a name, Hodi/Karibu at the door and Mambo among friends are common in both countries, but frequency differs by region. Hodi! at the door is stronger in Tanzania."
+    }
+   ],
+   "summary": "The Swahili course is finished in data/langcourse/lessons/swh.txt: 45 lessons with 253 questions. I ran the check without the model: 0 form errors and 21 flags, all kept with a reason. So no model has back-translated the 58 examples I or the first writer composed, and no native speaker has seen the course.\n\n**What was there:** parts 1 and 2 (24 lessons, \"writing\" to \"where\") were already written. I kept them and wrote the remaining 21 lessons, from \"going\" to \"goon\".\n\n**Own lessons:** four lessons are not in the shared plan: dont, should (the -e form), perfect (-me- and -ja-) and verbparts (extra parts of a verb).\n\n**Corrections in parts 1 and 2:**\n- \"me\": one wrong answer (Mwalimu ananisaidia) was in fact possible, so I replaced it.\n- \"mine\": one wrong answer (kitabu chenu) was possible if you speak to the owners, so I replaced it. I also added the row rafiki yangu / marafiki zangu.\n- \"where\": the table now also shows the negative forms (siko, hayuko and so on).\n- \"describe\" and \"thisthat\": I replaced examples that used grammar or words from later lessons.\n- \"many\": I added a line on na. \"questions\": I added one typical mistake.\n- \"links\": I took out one example.\n\n**Shared sentences:** 456 of 686 explanation texts are shared ones, and 173 are new and need translating.\n\n**Spelling:** 125 or so regular verb forms that the word list does not know are listed as @known lines at the top of the file.\n\n**Letters:** every letter and letter group (ch, dh, gh, kh, ng, ng', ny, sh, th, mb, nd, nj) is taught with its sound and an example word. I left out \"readwords\" because Swahili spelling is regular.\n\nThe four parts are in work folder/swh/ (swh_1.txt to swh_4.txt) and match the joined file. I changed no other source file in the repository; the check itself rewrote runs/langcourse/check/lessons_swh.json. I read the user's memory for nothing here and have nothing new to save."
+  },
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "describe",
+     "severity": "serious",
+     "line": "p: These words do not change: {0}. || safi, rahisi, ghali, tupu",
+     "problem": "False for tupu. -tupu is a normal describing word that takes the beginning of the thing: kichwa kitupu, mikono mitupu, maneno matupu, vikombe vitupu. In 'Chupa ni tupu' it only looks unchanged because chupa is in the group of nyumba. A learner would say 'kikombe tupu'. The words safi, rahisi, ghali and sahihi really do not change.",
+     "new_line": "p: These words do not change: {0}. || safi, rahisi, ghali, sahihi"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "serious",
+     "line": "p: Dictionaries show the verb with {0} at the beginning: {1}. || ku- || kusoma, kupika",
+     "problem": "Not true for Swahili. The standard dictionaries (Kamusi ya Kiswahili Sanifu, the TUKI dictionaries, Wiktionary) list the verb without ku-: soma, pika. A learner who looks for kusoma under K does not find it. Only the word list of this course shows ku-. (New sentence, so it needs a @keep line if the check flags it.)",
+     "new_line": "p: The normal form of a verb begins with {0}: {1}. Many dictionaries show the verb without {0}: {2}. || ku- || kusoma, kupika || soma, pika"
+    },
+    {
+     "lesson": "should",
+     "severity": "minor",
+     "line": "p: After {0} the next verb needs {1}: {2} || lazima || -e || Lazima niende sasa.",
+     "problem": "As it stands the rule contradicts the lesson 'can', which teaches 'Ni lazima kulipa' and 'Si lazima kulipa' (lazima with the normal form). Both are correct: the normal form when no person is meant, the form with -e when we say who must do it.",
+     "new_line": "p: After {0} the normal form is for everyone. To say who must do it, use the form with {1}: {2} || lazima || -e || Ni lazima kwenda. Lazima niende."
+    },
+    {
+     "lesson": "perfect",
+     "severity": "minor",
+     "line": "p: Use {0} when something has not happened, but can still happen: {1} || -ja- || Sijasoma kitabu hiki. Basi halijafika.",
+     "problem": "The lesson says that very short verbs keep ku- (nimekula), but not that they lose it after -ja-. The learner must then build the wrong 'sijakula' for the most common sentence of this kind ('I have not eaten yet'); standard Swahili has sijala, hajanywa, hajaja. Add one line directly after this one. (sijala, hajanywa and hajaja must be added to @known.)",
+     "new_line": "p: Use {0} when something has not happened, but can still happen: {1} || -ja- || Sijasoma kitabu hiki. Basi halijafika.\np: After {0} very short verbs lose {1}: {2}. || -ja- || ku- || nimekula – sijala, amekunywa – hajanywa, amekuja – hajaja"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "q: ~Which of these words does not change? | safi* | kidogo | mrefu",
+     "problem": "kidogo has a second meaning, 'a little', and in this meaning it never changes (maji kidogo, chumvi kidogo; the course itself uses it so in 'Ninaongea Kiswahili kidogo'). So it is also a right answer. kizuri always follows the group of the thing.",
+     "new_line": "q: ~Which of these words does not change? | safi* | kizuri | mrefu"
+    },
+    {
+     "lesson": "sounds",
+     "severity": "minor",
+     "line": "p: But the letters {0} belong together: {1}. || mb || mbuzi, mboga",
+     "problem": "The line before says that m before another consonant is usually a part of its own. This is also not true before w, which is very common: mwalimu is mwa-li-mu, mwezi is mwe-zi (the lesson 'stress' has the part MWA). mw must stand here next to mb.",
+     "new_line": "p: But the letters {0} belong together: {1}. || mb, mw || mbuzi, mboga, mwalimu"
+    },
+    {
+     "lesson": "things",
+     "severity": "minor",
+     "line": "p: Many words for animals and words from other languages are in this group: {0}. || paka, ndizi, kompyuta",
+     "problem": "ndizi (banana) is neither an animal nor a word from another language, and the line before says that many words for fruit are in another group. The example does not show the rule and confuses. ndege (bird) fits and also shows the beginning n-. ndizi can stay in the table.",
+     "new_line": "p: Many words for animals and words from other languages are in this group: {0}. || paka, ndege, kompyuta"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "q: Sisi ni wanafunzi. Mwalimu ___. | anatusaidia* | inatusaidia | unatusaidia",
+     "problem": "'Mwalimu, unatusaidia' is a correct sentence when a student speaks to the teacher ('Teacher, you help us'), and pupils do address a teacher with mwalimu. Only the comma is missing. Take a form that is wrong in every situation.",
+     "new_line": "q: Sisi ni wanafunzi. Mwalimu ___. | anatusaidia* | inatusaidia | kinatusaidia"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "m: Simba ni zaidi mkubwa kuliko paka. => Simba ni mkubwa kuliko paka. || Here we do not need {0}. || zaidi",
+     "problem": "The reason is not the real reason. zaidi together with kuliko is correct when it stands after the describing word (Simba ni mkubwa zaidi kuliko paka; the course text has 'thamani zaidi kuliko dhahabu'). The mistake is that zaidi stands before the describing word.",
+     "new_line": "m: Simba ni zaidi mkubwa kuliko paka. => Simba ni mkubwa kuliko paka. || We do not say {0} before the describing word. || zaidi"
+    },
+    {
+     "lesson": "polite",
+     "severity": "minor",
+     "line": "p: Put {0} before a name to show respect: {1}. || Bwana, Bi || Bwana Omar, Bi Amina",
+     "problem": "The rule does not say that Bwana is only for a man and Bi only for a woman. As written, both words seem to fit every name, and 'Bwana Amina' would be a rude mistake.",
+     "new_line": "p: To show respect, put {0} before the name of a man and {1} before the name of a woman: {2}. || Bwana || Bi || Bwana Omar, Bi Amina"
+    }
+   ],
+   "missing": [
+    "How to say what hurts: Kichwa kinaniuma. / Ninaumwa na kichwa. (A1; both are in the shared sentences body:2 and health:1, and phrases.txt has 'When something hurts, use {0}: {1}')",
+    "The place word kwenye (in, at, on), the most common one in everyday speech; the shared sentences use it (kwenye mti, kwenye kituo cha treni, kwenye benki), but no lesson explains it",
+    "Amounts: -ingi (watu wengi, maji mengi, vitabu vingi), -chache, kidogo as 'a little', and kila with a thing for one (kila mtu)",
+    "The group m- / mi- in the tables for describing words and numbers (mti mrefu, miti mirefu, miti miwili), although miaka mingapi and ishirini na mitano are taught",
+    "First, second, third: wa kwanza, ya pili, la tatu (A2)",
+    "here and there with the three distances: hapa, hapo, pale / kule",
+    "The usual answers and forms for several people in greetings: Mambo! – Poa!; Hujambo? – Sijambo; asanteni, karibuni, kwaherini"
+   ],
+   "remarks": "All basis files and all 1,329 lines of the lessons were read, and every question was read with each of its answers. The agreement tables (this/that, my/your, -a of connection, -na, -ko, object markers, amba-, -enye, numbers), the verb tables (present, negative, past, perfect, future, -e form, hu-, -ki-, -po-), the clock times, numbers, days and months, the sounds in slashes and the strong parts are correct. I found two false statements (tupu does not stay unchanged; dictionaries do not list the verb with ku-); the other points are smaller. -tupu as a changing word, soma as the dictionary form and the two ways to say lazima were also confirmed in the local dictionary data (data/_cache/langcourse/dict_swh.jsonl.gz). The other judgements rest on my own knowledge of standard Swahili. Not reported as corrections: (1) lazima is said LAzima in careful speech, against the usual rule for the strong part; many people say laZIma, and the lesson says 'usually', so it is not wrong. (2) In the last question of 'me', 'Ninapenda mama yangu' is wrong in standard Swahili and the lesson teaches this, but some speakers in Kenya say it. (3) The new sentences and the new forms sijala, hajanywa, hajaja, kinatusaidia may need @keep and @known lines. The same result is saved in work folder/swh/res_lessons_facts.json; no other file was changed."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "vowels",
+     "severity": "serious",
+     "line": "q: b_ta (🦆) | a* | e | o",
+     "problem": "The word for duck stands nowhere in the course before this question, so a beginner can only guess. The word with u from the table of this lesson is fair, and the vowel u has no question yet.",
+     "new_line": "q: k_ku (🐔) | u* | a | i"
+    },
+    {
+     "lesson": "sounds",
+     "severity": "minor",
+     "line": "p: This sound does not exist in many other languages. Listen to it many times.",
+     "problem": "'This sound' points to nothing. The sentence stands after the line about mb, so the learner thinks that mb is meant, but the sound in ng'ombe is meant. Name the sound first.",
+     "new_line": "p: The air goes through the nose: {0}. || ng'ombe\np: This sound does not exist in many other languages. Listen to it many times."
+    },
+    {
+     "lesson": "stress",
+     "severity": "minor",
+     "line": "p: Two vowels next to each other are two parts: {0}. || SA-a, U-a",
+     "problem": "The lesson about vowels says that the same vowel twice sounds like ONE long vowel, with saa as the example. Here the same word saa is TWO parts. For a beginner this is a contradiction. Use words with two different vowels that the learner knows from the vowel table.",
+     "new_line": "p: Two vowels next to each other are two parts: {0}. || U-a, YA-i, CHA-i"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "r: nisamehe | =greetings:sorry | samahani | =greetings:excuse me",
+     "problem": "The words for yes and no are never introduced before the lesson 'Questions with yes or no'. But the lesson before it, 'Saying no', already uses hapana: twice as a wrong answer and once in the reason of a mistake ('Here we need sina, not hapana'). They are among the first words that a beginner needs, so they belong in this table.",
+     "new_line": "r: nisamehe | =greetings:sorry | samahani | =greetings:excuse me\nr: ndiyo | =greetings:yes | hapana | =greetings:no"
+    },
+    {
+     "lesson": "things",
+     "severity": "minor",
+     "line": "p: Many words for animals and words from other languages are in this group: {0}. || paka, ndizi, kompyuta",
+     "problem": "The word for banana is no animal and no word from another language, so the example does not fit the sentence. The line before it says that words for fruit are in another group, so the learner is confused twice. A bird is an animal and begins with n- as well.",
+     "new_line": "p: Many words for animals and words from other languages are in this group: {0}. || paka, ndege, kompyuta"
+    },
+    {
+     "lesson": "classes",
+     "severity": "minor",
+     "line": "p: After some words for one thing, the describing word has no extra beginning: {0}. || jina zuri, gari zuri",
+     "problem": "The rule 'the describing word takes the same beginning as the thing' does not explain wimbo mzuri in the table. Nothing in the course says that words of the u- group take m-. The learner would build a wrong form.",
+     "new_line": "p: After some words for one thing, the describing word has no extra beginning: {0}. || jina zuri, gari zuri\np: After words such as {0}, the describing word starts with {1}: {2}. || ufunguo, wimbo || m- || ufunguo mzuri, wimbo mzuri"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "p: Use {0} when it is more than we want: {1}. || mno || ghali mno",
+     "problem": "Missing basic: the table of persons has no word for 'it', and no lesson says how to say 'it is big'. The course uses such sentences all the time (Ni mbali, Ni saa mbili) without an explanation.",
+     "new_line": "p: Use {0} when it is more than we want: {1}. || mno || ghali mno\np: In this kind of sentence there is no word for \"it\": {0} || Nyumba hii ni mpya. Ni kubwa sana."
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "e: Nyumba hii ni kubwa sana. => This house is very big.",
+     "problem": "Gives the meaning of the new example for 'it is' (see the correction above).",
+     "new_line": "e: Nyumba hii ni mpya. Ni kubwa sana. => This house is new. It is very big."
+    },
+    {
+     "lesson": "describe",
+     "severity": "serious",
+     "line": "r: =colours:red | mwekundu | chekundu | jekundu | nyekundu",
+     "problem": "Two gaps. (1) The words for 'many' and 'a few' (-ingi, -chache) are taught nowhere, although they are A1 words and other courses teach them. (2) The table shows only forms for one thing. The learner sees -zuri with many things, but never the forms of other common words with many things (viatu vyeusi, magari mekundu). A second table for many things closes both gaps. The line about kidogo is needed because 'a little' (Kiswahili kidogo, maji kidogo) is used in later lessons and does not follow the rule of this lesson. The row for 'another' helps with wakati mwingine and moja baada ya jingine in later lessons.",
+     "new_line": "r: =colours:red | mwekundu | chekundu | jekundu | nyekundu\nr: ~another | mwingine | kingine | jingine | nyingine\np: The word {0} changes with the thing: {1}. || -ingi || mbwa wengi, vitabu vingi\nth: Meaning | Many | Many | Many | Many\nr: ~Example words | mbwa | vitabu | magari | nyumba\nr: ~a lot of | wengi | vingi | mengi | nyingi\nr: ~a few | wachache | vichache | machache | chache\nr: =describing:small | wadogo | vidogo | madogo | ndogo\nr: =describing:new | wapya | vipya | mapya | mpya\nr: =colours:black | weusi | vyeusi | meusi | nyeusi\nr: =colours:red | wekundu | vyekundu | mekundu | nyekundu\np: The word {0} also means \"a little\". Then it does not change: {1} || kidogo || maji kidogo, chumvi kidogo"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "e: Vitabu hivi ni vipya. => These books are new.",
+     "problem": "An example with its meaning for the new word 'many' (see the correction above).",
+     "new_line": "e: Vitabu hivi ni vipya. => These books are new.\ne: Vitabu vingi ni vipya. => Many books are new."
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "q: ~Which of these words does not change? | safi* | kidogo | mrefu",
+     "problem": "Not fully fair: kidogo has a second meaning, 'a little' (maji kidogo, chumvi kidogo), and in this meaning it never changes. So kidogo is also a right answer. A question about the new word for 'many' is added.",
+     "new_line": "q: ~Which of these words does not change? | safi* | kikubwa | mrefu\nq: vitabu ___ | vingi* | wengi | nyingi"
+    },
+    {
+     "lesson": "have",
+     "severity": "serious",
+     "line": "p: For hunger, thirst, pain and fever we say that a person is with them: {0} || Nina njaa. Una kiu. Ana homa.",
+     "problem": "The sentence names four things, but there are only three examples in the same order. The learner matches them one by one and learns that homa means pain. Add the example for pain, so that the order fits.",
+     "new_line": "p: For hunger, thirst, pain and fever we say that a person is with them: {0} || Nina njaa. Una kiu. Nina maumivu. Ana homa."
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "e: Nina gari jipya. => I have a new car.",
+     "problem": "The line about feelings shows Nina furaha and Ana hasira, but the lesson does not give the meaning of furaha and hasira (rule 5 of the guide). Two short examples give it.",
+     "new_line": "e: Nina gari jipya. => I have a new car.\ne: Nina furaha leo. => I am happy today.\ne: Amina ana hasira. => Amina is angry."
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "ex: questions:2, questions:3, questions:5, questions:8, questions:9, jobs:2",
+     "problem": "The table introduces wapi and bei gani, but the lesson has no sentence with them, although 'Where are you from?' and 'How much does it cost?' are the questions that a beginner needs most. Both sentences are in the shared list.",
+     "new_line": "ex: questions:2, questions:3, greetings:6, questions:5, questions:7, questions:8, questions:9, jobs:2"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: For a thing, the short word follows the group of the thing. We use it when the thing is known: {0} || Hiki ni kitabu changu. Ninakipenda.",
+     "problem": "Missing basic: the course never teaches how to say what hurts, although phrases.txt has the shared sentence and the core has the sentence Kichwa kinaniuma. It belongs here, because -ni- (me) stands inside the verb.",
+     "new_line": "p: For a thing, the short word follows the group of the thing. We use it when the thing is known: {0} || Hiki ni kitabu changu. Ninakipenda.\np: When something hurts, use {0}: {1} || -uma || Kichwa kinaniuma."
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "ex: actions:4",
+     "problem": "The shared sentence body:2 gives the meaning of the new example (My head hurts).",
+     "new_line": "ex: actions:4, body:2"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "p: When the place has a describing word, use {0}, not {1}: {2} || katika || -ni || katika nyumba kubwa",
+     "problem": "The word kwenye is one of the most common place words. The course uses it (animals:3 in the lesson about numbers: Kuna ndege watatu kwenye mti) and never explains it.",
+     "new_line": "p: When the place has a describing word, use {0}, not {1}: {2} || katika || -ni || katika nyumba kubwa\np: For {0} you will also hear {1}. Both are correct. || katika || kwenye"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "p: For the opposite, use {0}: {1} || hakuna || Hakuna maji hapa.",
+     "problem": "Missing basic: how to speak about the weather. The lesson 'How things were' already expects the learner to know Kuna baridi (mistake: Jana kuna baridi) and upepo, but it is never explained. phrases.txt has the shared sentence.",
+     "new_line": "p: For the opposite, use {0}: {1} || hakuna || Hakuna maji hapa.\np: For the weather we use {0}: {1} || kuna || Leo kuna upepo. Kuna baridi."
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "ex: home:1, home:2, home:3, home:7, animals:4, smallwords:8",
+     "problem": "All tables of this lesson use hapa, but no example gives its meaning. The shared sentence smallwords:1 (I am here, and you are there) does this and also shows niko and uko. nature:5 (It is very windy today) and clothes:5 (It is cold) give the meaning of the weather examples.",
+     "new_line": "ex: smallwords:1, home:1, home:2, home:3, home:7, animals:4, smallwords:8, nature:5, clothes:5"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "p: When you go on foot, say {0}. When you go by car or bus, say {1}. || kwa miguu || kwa gari, kwa basi",
+     "problem": "Asking for the way ('How do I get to ...?') is a daily need, and the shared sentences and texts use the ending -je for 'how' (Nitafikaje, Hali ya hewa ikoje), but no lesson explains it. The question table only has vipi.",
+     "new_line": "p: When you go on foot, say {0}. When you go by car or bus, say {1}. || kwa miguu || kwa gari, kwa basi\np: To ask how, you can also put {0} at the end of the verb: {1} || -je || Nitafikaje kwenye kituo cha treni?"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "ex: greetings:6, greetings:7, places:5, travel:3, actions:2, travel:6",
+     "problem": "The shared sentence travel:2 gives the meaning of the new example (How do I get to the station?).",
+     "new_line": "ex: greetings:6, greetings:7, places:5, travel:2, travel:3, actions:2, travel:6"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: The numbers are easy to build: {0}. || 25 = ishirini na tano, 300 = mia tatu, 2000 = elfu mbili",
+     "problem": "Only round hundreds and thousands are shown. Prices in East Africa are often a hundred or a thousand with a rest, and a learner cannot build or understand 125 or 1500 from this line.",
+     "new_line": "p: The numbers are easy to build: {0}. || 25 = ishirini na tano, 300 = mia tatu, 125 = mia moja ishirini na tano, 2000 = elfu mbili, 1500 = elfu moja mia tano"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "r: 8 | watoto wanane | vitabu vinane | magari manane | nyumba nane",
+     "problem": "Missing basic: first, second, third. The shared texts use them (sentensi ya kwanza), and they are not built like the counting numbers (kwanza, pili). They need the small word from the lesson 'How two words are linked'.",
+     "new_line": "r: 8 | watoto wanane | vitabu vinane | magari manane | nyumba nane\np: For first, second and third we also need the small word between the two words: {0}. || ya, la, wa\nth: Word | Meaning | Example\nr: kwanza | ~first | siku ya kwanza\nr: pili | ~second | somo la pili\nr: tatu | ~third | mtoto wa tatu"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "e: Nina miaka ishirini na mitano. => I am twenty-five years old.",
+     "problem": "The lesson teaches how to ask for a price, but shows no answer with a price. The word dola appears only in a wrong answer of a question.",
+     "new_line": "e: Nina miaka ishirini na mitano. => I am twenty-five years old.\ne: Kitabu hiki ni dola tano. => This book is five dollars."
+    },
+    {
+     "lesson": "time",
+     "severity": "serious",
+     "line": "p: On a day of the week we say {0}: {1} || Jumatatu || Ninafanya kazi Jumatatu.",
+     "problem": "With this fragment the sentence says 'On a day of the week we say Monday'. It is made for languages with a small word or an ending for 'on', and Swahili has none, so the sentence is meaningless and misleading in every translation. Another shared sentence fits exactly. It shows that the day stands alone, and it also teaches kila (every), a basic word that the course uses but does not explain.",
+     "new_line": "p: Use {0} for one day and {1} for every week: {2} || Jumatatu || kila Jumatatu || Ninafanya kazi Jumatatu. Ninafanya kazi kila Jumatatu."
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "p: To one person say {0} To several people say {1} || Usisome! || Msisome!",
+     "problem": "The lesson says that very short verbs keep ku- (Kula! Kunywa!). In the negative they lose it (usile, usije), but this stands only in the table, without a word. The learner would say usikule, and Usile! is an answer in a question of this lesson.",
+     "new_line": "p: To one person say {0} To several people say {1} || Usisome! || Msisome!\np: In the negative, very short verbs lose {0}: {1} || ku- || Usile! Usije!"
+    },
+    {
+     "lesson": "should",
+     "severity": "serious",
+     "line": "p: After {0} the next verb needs {1}: {2} || lazima || -e || Lazima niende sasa.",
+     "problem": "This contradicts the lesson 'I can, I must', where the learner has just learnt Ni lazima kulipa with the normal form of the verb. The rule must say when the form with -e is needed: when we say who must do it.",
+     "new_line": "p: When we say who must do it, the verb after {0} needs {1}: {2} || lazima || -e || Ni lazima kwenda. Lazima niende sasa."
+    },
+    {
+     "lesson": "perfect",
+     "severity": "minor",
+     "line": "ex: people:6, health:6, actions2:2, technology:7, freetime:7",
+     "problem": "Amevaa kofia is an example in the explanation and the answer of the last question, but the lesson does not give its meaning. The shared sentence clothes:6 (He is wearing a hat) gives it.",
+     "new_line": "ex: people:6, health:6, clothes:6, actions2:2, technology:7, freetime:7"
+    },
+    {
+     "lesson": "polite",
+     "severity": "minor",
+     "line": "p: With friends you can also say {0}. || mambo",
+     "problem": "The learner hears Mambo! very often, but the course does not say how to answer it. Marahaba and Nzuri, asante, the only answers that were taught, do not fit well. phrases.txt has the sentence for it.",
+     "new_line": "p: With friends you can also say {0}. || mambo\np: The answer to {0} is {1}. || mambo || poa"
+    }
+   ],
+   "missing": [
+    "-ingi (many, a lot of), -chache (a few) and kidogo (a little): not taught anywhere (lines given in the lesson describe)",
+    "Forms of the describing words and colours with many things (vyeusi, mekundu, wapya): only -zuri is shown (table given in describe)",
+    "How to say 'it is ...' when there is no word for 'it' (line given in describe)",
+    "-ingine (another): used in wakati mwingine and moja baada ya jingine, not taught (row given in describe)",
+    "kila (every): used, not explained (line given in time)",
+    "Saying what hurts: Kichwa kinaniuma (line given in me)",
+    "Speaking about the weather: Kuna baridi, Kuna upepo (line given in where)",
+    "kwenye, the everyday word next to katika (line given in where)",
+    "First, second, third: kwanza, pili, tatu (table given in numbers)",
+    "Hundreds and thousands with a rest, as in prices (line changed in numbers)",
+    "Asking 'how' with -je: Nitafikaje ...? (line given in going)",
+    "Yes and no (ndiyo, hapana) before they are used in the lesson no (row given in hello)"
+   ],
+   "remarks": "I read all files of the basis and all 45 lessons in order as a beginner. The course is good: the order is clear, the groups of words come back in many lessons with tables, almost all questions have exactly one right answer, and the shared sentences are used wherever they fit, with one exception (days of the week in the lesson time).\n\nSerious points:\n- vowels: one question about a word that was never shown\n- have: one explanation whose examples do not match its words\n- time: one shared sentence that makes no sense for Swahili\n- can and should: a contradiction about lazima between the two lessons\n- describe: no word for 'many' in the whole course\n\nAll other points are smaller: a word or form is used before it is explained, an example does not fit, or a small basic thing is missing.\n\nThe corrections of one lesson belong together: in describe the second table, the example with vingi and the new question; in where, me and going the new line and the changed ex line.\n\nNew texts for translation: the cells 'another' and 'a few', and seven short new sentences.\n\nCheck: I applied all corrections together to a copy in the scratchpad and ran the check program without the translation model. There was no form error, but the new examples have no back-translation yet.\n- One new sentence needs this line at the top of the file: @keep In this kind of sentence there is no word for \"it\": {0} | about the word for it; the word ni is there\n- Two old sentences are now also flagged, only because other courses got similar ones in the meantime: 'The book belongs to Omar and Ravi. What do you say?' (mine) and 'Which form means \"if I read\"?' (if). Both are right and only need a @keep line.\n\nThe same result is saved in work folder/swh/res_lessons_teaching.json. I changed no file of the course."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "m",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "Jumatatu",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "Amina",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "Jina",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "?",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "o",
+     "doubt": "The picture is a basket (kikapu), but the word soko means market; the answer is still clear because only soko is a word here."
+    },
+    {
+     "no": 7,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "a",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "taa",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "o",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "p",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "g",
+     "doubt": ""
+    },
+    {
+     "no": 13,
+     "answer": "k",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "s",
+     "doubt": "The picture is a basket (kikapu), but the word soko means market; the answer is still clear."
+    },
+    {
+     "no": 15,
+     "answer": "gari",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "y",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "ch",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "sh",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "ny",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "jana",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "th",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "dh",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "ng'",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "nd",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "ng'ombe",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "o",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "ch",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "g",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "ghali",
+     "doubt": ""
+    },
+    {
+     "no": 30,
+     "answer": "mti",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "LI",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "TA",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "KO",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "haBAri",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "chaKUla",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "asante",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "karibu",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "nisamehe",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "habari za asubuhi",
+     "doubt": ""
+    },
+    {
+     "no": 40,
+     "answer": "marahaba",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "langu",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "ni",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "ninyi",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "yeye",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "Wao",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "Mimi ni Lin.",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "kiti",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "mwalimu",
+     "doubt": ""
+    },
+    {
+     "no": 49,
+     "answer": "wimbo",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "chumba",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "ni",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "vitabu",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "miti",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "vyumba",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "magari",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "walimu",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "meza",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "kizuri",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "wazuri",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "mizuri",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "nzuri",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "mazuri",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "mzuri",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "ua hili",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "nyumba zile",
+     "doubt": ""
+    },
+    {
+     "no": 66,
+     "answer": "nyumba ile",
+     "doubt": ""
+    },
+    {
+     "no": 67,
+     "answer": "hiki",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "hawa",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "Huyu",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "kidogo",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "kubwa",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "vipya",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "wadogo",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "jekundu",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "safi",
+     "doubt": "Safi is the best answer, but kidogo in the meaning 'a little' (maji kidogo, chumvi kidogo, ninasoma kidogo) does not change either, so a learner could defend it. Another form of the adjective, such as mdogo or wadogo, would avoid this."
+    },
+    {
+     "no": 76,
+     "answer": "changu",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "lako",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "vyangu",
+     "doubt": ""
+    },
+    {
+     "no": 79,
+     "answer": "yangu",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "kitabu chao",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "nyumba yetu",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "cha",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "ya",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "wa",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "la",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "vya",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "la",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "nina",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "ana",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "tuna",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "kina",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "ina",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "homa",
+     "doubt": ""
+    },
+    {
+     "no": 94,
+     "answer": "si",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "hana",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "hatuna",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "si",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "haina",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "Sina gari.",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "Je",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "Ndiyo",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "Hapana",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "una",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "sivyo",
+     "doubt": ""
+    },
+    {
+     "no": 105,
+     "answer": "nini",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "nani",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "wapi",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "lini",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "wangapi",
+     "doubt": ""
+    },
+    {
+     "no": 110,
+     "answer": "Kwa nini",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "ninasoma",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "anapika",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "tunakunywa",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "wanacheza",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "inaenda",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "anakula",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "hasomi",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "hatunywi",
+     "doubt": ""
+    },
+    {
+     "no": 119,
+     "answer": "sili",
+     "doubt": ""
+    },
+    {
+     "no": 120,
+     "answer": "hawali",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "Sijui.",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "Ninakupenda.",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "ninampenda",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "Ninakipenda",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "Omar",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "anatusaidia",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "Ninampenda mama yangu.",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "chini ya",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "yuko",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "kiko",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "ni",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "Kuna",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "kijiji",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "Ninatoka",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "kwa",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "kwa",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "ninaenda",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "Ninaenda kazini kwa miguu.",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "kumi na tano",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "arobaini",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "vitatu",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "wawili",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "Nina miaka thelathini.",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "bei gani",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "saa moja",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "saa nne",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "nusu",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "Jumatano",
+     "doubt": ""
+    },
+    {
+     "no": 149,
+     "answer": "usiku",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "Ni saa ngapi?",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "kulala",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "kusoma",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "sipendi",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "Ninahitaji",
+     "doubt": ""
+    },
+    {
+     "no": 155,
+     "answer": "Naomba chai, tafadhali.",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "wanataka",
+     "doubt": ""
+    },
+    {
+     "no": 157,
+     "answer": "Ninajua kuogelea.",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "Je, ninaweza kufungua dirisha?",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "anaweza",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "Siwezi",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "lazima",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "hairuhusiwi",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "njoo",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "fungueni",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "usifunge",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "Usiogope!",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "Twende bustanini.",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "lete",
+     "doubt": ""
+    },
+    {
+     "no": 169,
+     "answer": "niende",
+     "doubt": ""
+    },
+    {
+     "no": 170,
+     "answer": "asome",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "uje",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "nipe",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "nipate",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "Tule sasa.",
+     "doubt": ""
+    },
+    {
+     "no": 175,
+     "answer": "sasa",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "hunywa",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "wanacheza",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "Ninapika",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "inanyesha",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "hutoa",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "alinunua",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "Nilipika wali.",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "tulisoma",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "jana",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "sikula",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "hakuenda",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "Nimechoka.",
+     "doubt": ""
+    },
+    {
+     "no": 188,
+     "answer": "amelala",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "nimesoma",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "haijafika",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "Bado.",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "amevaa",
+     "doubt": ""
+    },
+    {
+     "no": 193,
+     "answer": "nilikuwa",
+     "doubt": ""
+    },
+    {
+     "no": 194,
+     "answer": "kulikuwa",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "ilikuwa",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "alikuwa",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "hatukuwa",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "Nyumba ilikuwa ndogo.",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "itanyesha",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "Nitapika wali.",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "tutaenda",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "ujao",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "hataenda",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "atakuwa",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "kuliko",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "kama",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "zote",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "zaidi",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "vyote",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "kuliko",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "na",
+     "doubt": ""
+    },
+    {
+     "no": 212,
+     "answer": "lakini",
+     "doubt": ""
+    },
+    {
+     "no": 213,
+     "answer": "kwa sababu",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "kwa hiyo",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "au",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "kwamba",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "ikinyesha",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "nilipofika",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "kabla",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "Kama",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "nikisoma",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "tutakunywa",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "ambaye",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "ambacho",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "ambao",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "ambayo",
+     "doubt": ""
+    },
+    {
+     "no": 227,
+     "answer": "mwenye",
+     "doubt": ""
+    },
+    {
+     "no": 228,
+     "answer": "chenye",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "muuzaji",
+     "doubt": ""
+    },
+    {
+     "no": 230,
+     "answer": "Kiingereza",
+     "doubt": ""
+    },
+    {
+     "no": 231,
+     "answer": "urafiki",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "chumba cha kulala",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "Wakenya",
+     "doubt": ""
+    },
+    {
+     "no": 234,
+     "answer": "wanasaidiana",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "nilimnunulia",
+     "doubt": ""
+    },
+    {
+     "no": 236,
+     "answer": "imeandikwa",
+     "doubt": ""
+    },
+    {
+     "no": 237,
+     "answer": "kunipigia",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "kujiosha",
+     "doubt": ""
+    },
+    {
+     "no": 239,
+     "answer": "alikuwa",
+     "doubt": ""
+    },
+    {
+     "no": 240,
+     "answer": "kuyafikia",
+     "doubt": ""
+    },
+    {
+     "no": 241,
+     "answer": "akapata",
+     "doubt": ""
+    },
+    {
+     "no": 242,
+     "answer": "kunywa",
+     "doubt": ""
+    },
+    {
+     "no": 243,
+     "answer": "juu",
+     "doubt": ""
+    },
+    {
+     "no": 244,
+     "answer": "Shikamoo.",
+     "doubt": ""
+    },
+    {
+     "no": 245,
+     "answer": "Pole!",
+     "doubt": ""
+    },
+    {
+     "no": 246,
+     "answer": "Hodi!",
+     "doubt": ""
+    },
+    {
+     "no": 247,
+     "answer": "naomba",
+     "doubt": ""
+    },
+    {
+     "no": 248,
+     "answer": "Samahani, unaweza kunisaidia?",
+     "doubt": ""
+    },
+    {
+     "no": 249,
+     "answer": "kujifunza",
+     "doubt": ""
+    },
+    {
+     "no": 250,
+     "answer": "sielewi",
+     "doubt": ""
+    },
+    {
+     "no": 251,
+     "answer": "polepole",
+     "doubt": ""
+    },
+    {
+     "no": 252,
+     "answer": "nitajifunza",
+     "doubt": ""
+    },
+    {
+     "no": 253,
+     "answer": "matatu",
+     "doubt": ""
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 37,
+   "rejected": [
+    {
+     "line": "should (teaching): p: When we say who must do it, the verb after {0} needs {1}: {2} || lazima || -e || Ni lazima kwenda. Lazima niende sasa.",
+     "why": "The problem is real and is fixed, but in this wording the first example (Ni lazima kwenda) does not show the rule that is announced. I used the facts editor's version, which explains both forms, with one verb in both examples: Ni lazima kulipa. Lazima nilipe."
+    },
+    {
+     "line": "describe (facts): q: ~Which of these words does not change? | safi* | kizuri | mrefu",
+     "why": "Both editors found the same fault (kidogo also means 'a little' and then does not change). Only one replacement was possible, so I took the teaching editor's kikubwa, which stands in the table of the lesson."
+    }
+   ],
+   "uncertain": [
+    "hello: I added Hujambo? - Sijambo. as a second usual greeting. It is standard, but core/swh.txt notes that jambo is mostly said to tourists. A native speaker should say whether it belongs next to Habari yako?",
+    "can / should: 'Ni lazima kulipa' (in general) next to 'Lazima nilipe' (who must do it). Both are correct; how natural the first one is in everyday speech should be confirmed by a native speaker.",
+    "perfect: the new line teaches standard sijala, hajanywa, hajaja. 'Sijakula' is also very common in speech. The course does not mention it and does not use it as a wrong answer.",
+    "me: the mistake line 'Ninaona Amina => Ninamwona Amina' follows standard Swahili, but some speakers in Kenya leave the short word out. I removed the same pattern (Ninapenda mama yangu) from the wrong answers of the last question for this reason.",
+    "describe: gari jingine is taught for 'another car'; gari lingine is also correct and is not mentioned.",
+    "time: 19:00 is given as saa moja usiku and 15:30 as saa tisa na nusu mchana; saa moja jioni and alasiri are also heard. No question depends on this.",
+    "letters3: 'many people say gh like g and kh like h' is less true on the coast.",
+    "The describe lesson is now one of the longest lessons (two tables, 11 explanation lines). It may be worth splitting later, but the four own lessons allowed are already used."
+   ],
+   "summary": "The Swahili lessons in data/langcourse/lessons/swh.txt are corrected and pass the check: 45 lessons, 254 questions, 0 form errors, 0 open flags. 28 flags remain, each kept with a reason. The audit files for seed 9112 are written (1299 lines, 16 planted mistakes). No native speaker has seen the course.\n\n**Solver against solutions:** all 253 answers were the same. The solver had three doubts, and I corrected all three questions:\n- The two soko questions had a picture of a basket. They now ask for yai (vowels) and begi (letters1).\n- In the question 'which word does not change', kidogo was also a right answer. It is now kikubwa.\n\n**Corrections:** the editors proposed 39. I applied 37, some with a shared sentence or a small change of wording, and replaced 2 with the other editor's version of the same fix. The serious ones:\n- **describe:** tupu does change, so it is out of the list of unchanging words. Many, a few, another and 'a little' are now taught, with a table for many things.\n- **everyday:** most dictionaries list soma, not kusoma.\n- **time:** the sentence about days of the week made no sense for Swahili and is replaced.\n- **have:** the examples now match hunger, thirst, pain and fever.\n- **can and should:** the contradiction about lazima is gone.\n- **vowels:** the question about bata, a word never shown, is replaced.\n\n**My own additions and changes:**\n- Trees (miti) in the number and describing tables; hapa, hapo and pale; Hujambo and Sijambo; asanteni, karibuni and kwaherini.\n- Three wrong answers replaced because they could be right or were unsuitable: 'Mtoto lazima usome' (should), 'Ninapenda mama yangu' (me), and _aka with b (letters1), which gave an unsuitable word.\n- 'Nilete nini?' now means 'What should I bring?', which fits its lesson.\n\n**Something to know about the shared folder:** while I was working, all translation files in data/langcourse/core vanished for about 45 seconds and came back. None of my commands did this; another session probably did. The restored core/swh.txt is identical to the copy in /home/user/rel, and I repeated the full check and ran the audit after that.\n\nThe two correction files were also rewritten during my work; their corrections are the same, only the remarks changed. In the repository I edited only swh.txt; the check and the audit wrote their own output files. I did not use git, the network or the user's memory."
+  }
+ }
+}

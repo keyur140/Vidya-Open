@@ -178,12 +178,23 @@ def summary(R=None, e2e=None, a11y=None) -> list[tuple[str, str]]:
     FN = _opt("runs/langcourse/fonts.json")
     if LC:
         t = LC["by_tier"]
+        C, M = _opt("runs/langcourse/course.json") or {}, _opt("app/data/langcourse/modules.json") or []
+        W, E = C.get("eng", {}), _opt("app/data/langcourse/eng.json") or {"items": [], "texts": []}
+        les = [v["lessons"] for v in C.values() if v.get("lessons")]
+        pics, talks = sum(bool(x["picture"]) for x in E["items"]), sum(x["kind"] == "talk" for x in E["texts"])
+        plain_menu = sorted(m["name"].replace("Standard ", "").replace(" (macrolanguage)", "") for m in M if m["tier"] == 1 and m["code"] != "eng" and not (ROOT / "app/data/ui" / f"{m['code']}.json").exists())
         out.append(("Can people learn a new language?",
                     f"Yes. 'Learn a language' has a module for every one of the {LC['modules']:,} languages in the international standard list (ISO 639-3, which also includes extinct and historical languages). You choose "
-                    "'I speak' and 'I want to learn'; instructions stay in your own language. How much a module can teach depends only on how much "
-                    f"checked open data exists: {t.get('full course', 0)} full courses (letters, numbers, days, everyday words with pictures, sentences), "
+                    "'I speak' and 'I want to learn'; menus and instructions stay in your own language"
+                    + (f" (for {', '.join(plain_menu[:-1])} and {plain_menu[-1]} the general menus are still in English)" if len(plain_menu) > 1 else "")
+                    + ". How much a module can teach depends on how much checked material exists: "
+                    f"{t.get('full course', 0)} full courses for beginners ({W.get('words', 0)} words, {pics} of them with a picture, {W.get('sentences', 0)} sentences, {talks} conversations and {W.get('texts', 0) - talks} short "
+                    "reading texts, the same in every language, so you can learn any of them from any other), "
                     f"{t.get('basics course', 0)} basics courses, {t.get('word course', 0)} word courses, and {t.get('information only', 0):,} languages "
-                    "where the app honestly says there is not yet enough data instead of guessing."
+                    "where the app honestly says there is not yet enough data instead of guessing. "
+                    f"{len(les)} of the full courses also have step-by-step lessons about writing, sounds and grammar ({min(les, default=0)} to {max(les, default=0)} lessons each). The English lessons are explained in "
+                    f"{sum(bool(v.get('explanations')) for v in C.values())} languages; the lessons of the other languages are explained mostly in English for now, and the app says so. "
+                    "AI wrote the full courses; dictionaries, programs and separate AI readers checked them; no native speaker has checked them yet, and every course says so (DECISIONS.md D90)."
                     + (f" So that letters do not show as empty boxes, the app carries {FN['fonts_bundled']} free Noto fonts for "
                        f"{FN['scripts']} writing systems, downloaded only when needed." if FN else "")))
     OK = _opt("runs/oak/courses.json")

@@ -1,0 +1,1696 @@
+{
+ "language": "urd",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lessons": 46,
+   "questions": 243,
+   "new_sentences": 36,
+   "uncertain": [
+    {
+     "lesson": "time",
+     "why": "The word for Saturday is also the word for week. The lesson teaches it only as Saturday, because it already has nine explanation lines. A note could help."
+    },
+    {
+     "lesson": "things",
+     "why": "The rule that most words ending in the long a are masculine is simplified. Several common Arabic words with this ending are feminine; the lesson names only the words for medicine and air as exceptions."
+    },
+    {
+     "lesson": "polite",
+     "why": "The respect word after a name is read sahab, as most people say it, not the dictionary form sahib. A native speaker should confirm the reading and the feminine form used with first names."
+    },
+    {
+     "lesson": "vowels",
+     "why": "Two new sentences are kept with @keep. The similar shared sentences say that every initial vowel has its own letter and that the hamza sign is always added, and neither is true for Urdu."
+    },
+    {
+     "lesson": "letters5",
+     "why": "The letter ain is described as not spoken by most people, only the vowel next to it. That is true for everyday speech, but careful speakers sometimes make a small stop."
+    },
+    {
+     "lesson": "story",
+     "why": "The text has a few forms that the lessons do not teach, such as the word for up to and the idiom for having an idea. The learner needs the meaning of each line for these."
+    },
+    {
+     "lesson": "please",
+     "why": "The lesson says that signs often use the word na for not. This new sentence was added so that the shared example about rubbish in the river is explained. It is simplified, because na is also used in polite speech."
+    }
+   ],
+   "summary": "I wrote data/langcourse/lessons/urd.txt with 46 lessons and 243 questions, joined from the parts in work folder/urd/. The last run of lesson_check with --no-model shows 0 form errors and 0 open flags. Two flags are kept with a reason, and one @known line lists 13 correct forms that the word lists do not have.\n\nThere are 10 letter lessons, which teach every letter with its sound and an example word, the forms alone, at the beginning, in the middle and at the end, and the vowel and rare signs. The 36 other lessons follow the shared plan, with cases, links, twoverbs and doer from part 1b and no lessons of our own. Story reads the text crow, and story, polite and goon close the course.\n\nI read the whole file again as a learner and as a teacher and changed several wrong answers that could also have been right. I also compared the reading help word by word with core/urd.txt and looked at the letter forms in Chrome with the app's Noto Naskh Arabic font; they display correctly.\n\nNot checked: the meanings of my own example sentences were not tested with the translation model, because the task asked for --no-model, and no native speaker has read the file. There is no grammar.txt for Urdu, so I used the Hindi one as a related check.\n\nThe checker also wrote its result to runs/langcourse/check/lessons_urd.json. I changed no other file of the repository by hand and did not use git. My local Chrome test did try one connection to a Google update address by itself; it was blocked."
+  },
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "letters2",
+     "severity": "minor",
+     "line": "p: The letter {0} has two sounds: as in {1} and as in {2}. || و [v, o] || چاول [cāval] || دو [do]",
+     "problem": "The rule is not true: the letter has more than two sounds. The line directly above and the table of the same lesson give it [v, ū, o, au], and the lesson itself uses words with [ū] and [au] (sun, weather). What is true is that the letter is either a consonant or a vowel.",
+     "new_line": "p: The letter {0} can be a consonant, as in {1}, or a vowel, as in {2}. || و [v, ū, o, au] || چاول [cāval] || دو [do]"
+    },
+    {
+     "lesson": "letters2",
+     "severity": "minor",
+     "line": "p: The letter {0} has two sounds: as in {1} and as in {2}. || ی [y, ī] || یا [yā] || تین [tīn]",
+     "problem": "The same problem: the line says \"two sounds\" [y, ī], but the line above and the table give [y, ī, e, ai], and the example word of the table (apple, [seb]) has the sound [e], which this rule leaves out.",
+     "new_line": "p: The letter {0} can be a consonant, as in {1}, or a vowel, as in {2}. || ی [y, ī, e, ai] || یا [yā] || تین [tīn]"
+    },
+    {
+     "lesson": "vowels",
+     "severity": "minor",
+     "line": "r: ئ | [ī, e] | بھائی [bhāī] | =people:brother",
+     "problem": "The sign alone does not sound [ī, e]. It only carries the hamza, which this lesson gives as [–]; the vowel is written by the letter after it. So the sound column is wrong for the sign shown. Together with the next letter the row is right, and both vowels get an example (the question about the word for tea needs the second one).",
+     "new_line": "r: ئی | [ī] | بھائی [bhāī] | =people:brother\nr: ئے | [e] | چائے [cāe] | =food:tea"
+    },
+    {
+     "lesson": "links",
+     "severity": "minor",
+     "line": "p: There are exceptions: {0}. || دادا کا نام [dādā kā nām], دریا کا پانی [daryā kā pānī]",
+     "problem": "The shared example places:8 in this same lesson has a third kind of exception that is not named: the name of the continent ends in the letter of the rule, but it does not change before the small word. Names of countries and continents usually stay as they are. Without this the learner sees an example that breaks the rule just taught.",
+     "new_line": "p: There are exceptions: {0}. || دادا کا نام [dādā kā nām], دریا کا پانی [daryā kā pānī], افریقہ کا ایک ملک [afrīqā kā ek mulk]"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "m: بچے میں کمرے ہیں۔ [bacce mẽ kamre haĩ.] => بچے کمرے میں ہیں۔ [bacce kamre mẽ haĩ.] || The small word for the place comes after the thing: {0}. || کمرے میں [kamre mẽ]",
+     "problem": "The \"wrong\" sentence is a grammatical sentence with another meaning: \"There are rooms in the child\" (the first word is also the right form before the small word). A mistake must be really wrong. With a name and the verb for one person the sentence cannot be read in another way.",
+     "new_line": "m: امینہ میں کمرے ہے۔ [amīnā mẽ kamre hai.] => امینہ کمرے میں ہے۔ [amīnā kamre mẽ hai.] || The small word for the place comes after the thing: {0}. || کمرے میں [kamre mẽ]"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "p: Before the small words the person changes its form: {0}. || مجھ سے [mujh se], تم سے [tum se], اس سے [us se], ہم سے [ham se]",
+     "problem": "The rule says that the word for the person changes its form, but two of the four examples (\"you\" and \"we\") do not change at all; only the words for I, he, she and they change. The learner cannot see from the line what changes. The new lines show the change and name the words that stay the same.",
+     "new_line": "p: Before the small words the person changes its form: {0}. || میں [maĩ] – مجھ سے [mujh se], وہ [vo] – اس سے [us se], وہ [vo] – ان سے [un se]\np: These words do not change: {0}. || تم سے [tum se], آپ سے [āp se], ہم سے [ham se]"
+    }
+   ],
+   "missing": [
+    "The difference between ہے [hai] (now, this case) and ہوتا ہے [hotā hai] (usually, in general). The lessons use the second form in time (example time:8) and in if (جب بارش ہوتی ہے), but no lesson explains it. One line in the lesson everyday would be enough.",
+    "سے پہلے [se pahle] before, کے بعد [ke bād] after and تک [tak] until: everyday words for time (A1, A2) that no lesson teaches.",
+    "کوئی [koī] and کچھ [kuch] in a positive sentence or a question (somebody, any, something). The lesson no teaches only the negative pairs, but the example places:3 in the lesson yesno already uses the first word."
+   ],
+   "remarks": "I read the basis files and all 1281 lines of the lesson file. There is no grammar.txt for Urdu, so I checked the rules from my own knowledge. I found no serious mistake. The tables of the verb (habits, now, past, was, future), of the words for the owner, of the numbers, days, months and clock times, and the rules for the small word of the past are right.\n\nBy script I compared every Urdu word that has a reading with core/urd.txt; there is no real difference (only ان = in / un, چھ = ch as a letter, تو = tū / to, and endings). I also checked by script all forms in the letter tables (alone, beginning, middle, end); empty cells stand only where the form does not exist. I read all 243 questions with every answer filled in: the marked answers are right, and I found no wrong answer that could also be right. This check was not blind: I had opened the answers in res_lessons_solve.json before. I did not run the checker of the repository, because it writes files, so the new lines have not been through it.\n\nLeft as they are, on purpose:\n(1) letters1, \"two sounds\" of the first letter of the alphabet: simplified, but the lesson vowels completes it.\n(2) please, the mistake with نہیں [nahī̃] before an order: many people say this in everyday speech, but it is wrong in standard Urdu, and the correction is a useful one.\n(3) compare, \"no special form\": true as a rule; بہتر [behtar] (better) is a common word of its own that could be added.\n(4) vowels, the example word for [ai] at the beginning starts with the silent letter ع, not with the two letters of the rule; that letter was taught in the lesson before.\n(5) please and polite, \"Which form is right for a friend?\": some people use the polite form with friends too, but the lesson states the rule clearly.\n\nThe new sentence \"The letter {0} can be a consonant, as in {1}, or a vowel, as in {2}.\" is not in phrases.txt, because no shared sentence fits. It names no language and could be used for other languages. With the corrections of two lines, the lessons vowels and compare each get one line more.\n\nThe same result is saved in work folder/urd/res_lessons_facts.json. No other project file was changed."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "(top of the file)",
+     "severity": "minor",
+     "line": "@known وعلیکم پیچھے سوا لینی بیٹھو بیٹھی بیٹھے بیٹھیں پہنچی جتنا جتنی جتنے",
+     "problem": "Only needed if the correction of the lesson vowels (table of signs) is applied: the automatic check does not know the two signs as words.",
+     "new_line": "@known وعلیکم پیچھے سوا لینی بیٹھو بیٹھی بیٹھے بیٹھیں پہنچی جتنا جتنی جتنے ئی ئے"
+    },
+    {
+     "lesson": "letters2",
+     "severity": "serious",
+     "line": "p: Three letters are also used for the long vowels: {0}. || ا [ā], و [ū, o, au], ی [ī, e, ai]",
+     "problem": "The three lines about و and ی contradict each other: this line gives each of them three vowel sounds, the next two lines say that each has two sounds, and the table below gives four. First say the consonant sound with the shared sentence; the vowels follow with an example for every sound. This correction and the next two belong together.",
+     "new_line": "p: The letter {0} sounds as in {1}. || و [v] || چاول [cāval]\np: The letter {0} sounds as in {1}. || ی [y] || یا [yā]"
+    },
+    {
+     "lesson": "letters2",
+     "severity": "serious",
+     "line": "p: The letter {0} has two sounds: as in {1} and as in {2}. || و [v, o] || چاول [cāval] || دو [do]",
+     "problem": "False: و has four sounds in this lesson ([v, ū, o, au]). Second part of the correction above: the vowel sounds, each with an example word made only of letters that are already known.",
+     "new_line": "p: Three letters are also used for the long vowels: {0}. || ا [ā] – شام [śām]; و [ū, o, au] – سورج [sūraj], دو [do], موسم [mausam]; ی [ī, e, ai] – تین [tīn], سیب [seb], کیسے [kaise]"
+    },
+    {
+     "lesson": "letters2",
+     "severity": "serious",
+     "line": "p: The letter {0} has two sounds: as in {1} and as in {2}. || ی [y, ī] || یا [yā] || تین [tīn]",
+     "problem": "False: ی has four sounds in this lesson ([y, ī, e, ai]). Delete the line; the two corrections above say it.",
+     "new_line": ""
+    },
+    {
+     "lesson": "letters5",
+     "severity": "minor",
+     "line": "p: The letters have this order: {0}. || ا ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ہ ی ے [ā, b, p, t, ṭ, s, j, c, h, x, d, ḍ, z, r, ṛ, z, ž, s, ś, s, z, t, z, –, ġ, f, q, k, g, l, m, n, v, h, ī, e]",
+     "problem": "Missing basic: the names of the letters are taught nowhere. A learner needs them to spell a name or an address, and they are the only way to say which s, z, t or h a word has. The sentence is the one of the Spanish, French, Danish, Russian and Indonesian courses.",
+     "new_line": "p: The letters have this order: {0}. || ا ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ہ ی ے [ā, b, p, t, ṭ, s, j, c, h, x, d, ḍ, z, r, ṛ, z, ž, s, ś, s, z, t, z, –, ġ, f, q, k, g, l, m, n, v, h, ī, e]\np: The table also shows the names of the letters. You need them when you spell your name.\nth: Letter | Name of the letter | Letter | Name of the letter | Letter | Name of the letter\nr: ا [ā, a] | [alif] | ذ [z] | [zāl] | غ [ġ] | [ġain]\nr: ب [b] | [be] | ر [r] | [re] | ف [f] | [fe]\nr: پ [p] | [pe] | ڑ [ṛ] | [ṛe] | ق [q] | [qāf]\nr: ت [t] | [te] | ز [z] | [ze] | ک [k] | [kāf]\nr: ٹ [ṭ] | [ṭe] | ژ [ž] | [že] | گ [g] | [gāf]\nr: ث [s] | [se] | س [s] | [sīn] | ل [l] | [lām]\nr: ج [j] | [jīm] | ش [ś] | [śīn] | م [m] | [mīm]\nr: چ [c] | [ce] | ص [s] | [svād] | ن [n] | [nūn]\nr: ح [h] | [baṛī he] | ض [z] | [zvād] | و [v] | [vāo]\nr: خ [x] | [xe] | ط [t] | [toe] | ہ [h] | [choṭī he]\nr: د [d] | [dāl] | ظ [z] | [zoe] | ی [ī] | [choṭī ye]\nr: ڈ [ḍ] | [ḍāl] | ع [–] | [ain] | ے [e] | [baṛī ye]"
+    },
+    {
+     "lesson": "vowels",
+     "severity": "minor",
+     "line": "r: ئ | [ī, e] | بھائی [bhāī] | =people:brother",
+     "problem": "Misleading: the sign ئ alone does not sound [ī] or [e]. The explanation above gives the hamza no sound ([–]), and in بھائی the sound [ī] comes from the ی after it. The learner would read ئی as two vowels. Show the sign together with its vowel letter.",
+     "new_line": "r: ئی | [ī] | بھائی [bhāī] | =people:brother\nr: ئے | [e] | چائے [cāe] | =food:tea"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "r: معاف کیجیے [māf kījiye] | =greetings:sorry",
+     "problem": "Missing basic: \"excuse me\" to a stranger comes only in the lesson polite, near the end of the course. It is one of the first words that a visitor needs.",
+     "new_line": "r: معاف کیجیے [māf kījiye] | =greetings:sorry\nr: سنیے [suniye] | =greetings:excuse me"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "ex: greetings:1, greetings:2, greetings:3, greetings:4, greetings:5",
+     "problem": "\"I do not understand\" and \"Please speak slowly\" come only in the very last lesson (goon). A beginner needs them on the first day. They are fixed phrases with their meaning, so they can stand here; goon repeats them.",
+     "new_line": "ex: greetings:1, greetings:2, greetings:3, greetings:4, greetings:5, greetings:9, greetings:10"
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "p: The same word means \"his\" and \"her\": {0}. || اس کا [us kā]",
+     "problem": "Missing basic: \"mine\", \"yours\" without a thing. The lesson never says that these words can stand alone, but questions:9 (کون سا بیگ آپ کا ہے؟) and the lesson which (وہ میری ہے) use them so. A shared sentence says it.",
+     "new_line": "p: The same word means \"his\" and \"her\": {0}. || اس کا [us kā]\np: These words can also stand alone: {0} || یہ بیگ میرا ہے۔ [ye baig merā hai.]"
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "ex: home:5, describing:2, describing:8, body:3, people:8, technology:1",
+     "problem": "Example with its meaning for the correction above (\"mine\" without a thing).",
+     "new_line": "ex: home:5, describing:2, describing:8, body:3, people:8, technology:1\ne: یہ بیگ میرا ہے۔ [ye baig merā hai.] => This bag is mine."
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "p: With {0} we also build other words. Look at the table. || نہیں [nahī̃]",
+     "problem": "The learner gets \"nobody\" and \"nothing\" but not کوئی and کچھ alone, so it stays hidden how they are built. کوئی is then used without explanation in the next lesson (places:3). The shared sentence with \"Compare\" shows the pairs; the table (next correction) gives the four meanings.",
+     "new_line": "p: Compare: {0} || کوئی [koī] – کوئی نہیں [koī nahī̃], کچھ [kuch] – کچھ نہیں [kuch nahī̃]"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "r: کوئی نہیں [koī nahī̃] | ~nobody",
+     "problem": "Belongs to the correction above: the words without نہیں with their meaning.",
+     "new_line": "r: کوئی [koī] | ~somebody\nr: کوئی نہیں [koī nahī̃] | ~nobody\nr: کچھ [kuch] | ~something"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "ex: colours:7, technology:5",
+     "problem": "Missing basic: \"I do not know\" (مجھے نہیں معلوم) is in no lesson, although it is one of the most useful sentences for a beginner. It is a shared sentence and fits here as a fixed phrase with its meaning.",
+     "new_line": "ex: colours:7, technology:5, actions:9"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "serious",
+     "line": "p: In the negative, the verb {0} is often left out: {1} || ہے [hai] || عمر انڈے نہیں کھاتا۔ [umar anḍe nahī̃ khātā.]",
+     "problem": "ہوتا ہے is used and never explained: time:8 (میری سالگرہ مئی میں ہوتی ہے), the lesson if (جب بارش ہوتی ہے, جب امینہ خوش ہوتی ہے), wordbuild (weather:4). The learner knows only ہے for \"is\" and cannot understand why there are two words. The shared sentence for it is not used.",
+     "new_line": "p: In the negative, the verb {0} is often left out: {1} || ہے [hai] || عمر انڈے نہیں کھاتا۔ [umar anḍe nahī̃ khātā.]\np: Use {0} for habits and {1} for now: {2} || ہوتا ہے، ہوتی ہے [hotā hai, hotī hai] || ہے [hai] || رات کو سردی ہوتی ہے۔ اب سردی ہے۔ [rāt ko sardī hotī hai. ab sardī hai.]"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "p: The verb also changes for a man and a woman: {0} || عمر چائے پیتا ہے۔ امینہ چائے پیتی ہے۔ [umar cāe pītā hai. amīnā cāe pītī hai.]",
+     "problem": "The table gives \"we\" and \"they\" as Masculine and Feminine, and the learner cannot know what to say for a group of men and women. The answer comes only at level A2 in the lesson now. It is needed here, where the two forms are new.",
+     "new_line": "p: The verb also changes for a man and a woman: {0} || عمر چائے پیتا ہے۔ امینہ چائے پیتی ہے۔ [umar cāe pītā hai. amīnā cāe pītī hai.]\np: For a group of men and women we use the masculine form: {0}. || عمر اور امینہ چائے پیتے ہیں۔ [umar aur amīnā cāe pīte haĩ.]"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "r: ہمیشہ [hameśā] | =time:always",
+     "problem": "ہر روز is used in the explanation, later in now and past and in a question of goon, but its meaning is given nowhere as a word. It is the key word of a lesson about every day.",
+     "new_line": "r: ہر روز [har roz] | ~every day\nr: ہمیشہ [hameśā] | =time:always"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "ex: food:2, food:4, food:8, animals:5, time:5, time:6",
+     "problem": "The question تم کیا کام ___؟ asks for کام کرنا, which no example of the lesson shows. \"What is your job?\" and \"She works in an office\" are shared sentences, basic for daily life, and used nowhere. The last example shows ہوتی ہے (see the correction above).",
+     "new_line": "ex: food:2, food:4, food:8, animals:5, time:5, time:6, jobs:2, jobs:4\ne: رات کو سردی ہوتی ہے۔ [rāt ko sardī hotī hai.] => It is cold at night."
+    },
+    {
+     "lesson": "me",
+     "severity": "serious",
+     "line": "p: When you are ill, you say that it is to you: {0} || مجھے بخار ہے۔ [mujhe buxār hai.]",
+     "problem": "Misleading: read as it stands, the learner says مجھے بیمار ہے for \"I am ill\". The course itself says تم بیمار ہو and میں بیمار نہیں ہوں (lessons yesno and no). The sentence of the Gujarati course is exact, and \"Compare\" shows the difference.",
+     "new_line": "p: For pain and fever we say that they come to a person: {0} || مجھے بخار ہے۔ [mujhe buxār hai.]\np: Compare: {0} || میں بیمار ہوں۔ مجھے بخار ہے۔ [maĩ bīmār hū̃. mujhe buxār hai.]"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: With a name, use {0}: {1} || کو [ko] || عمر کو بخار ہے۔ [umar ko buxār hai.]",
+     "problem": "Missing basic: the learner can say \"headache\" but not that a hand, a foot or the back hurts. It is needed at the doctor's. The shared sentence for it is not used.",
+     "new_line": "p: With a name, use {0}: {1} || کو [ko] || عمر کو بخار ہے۔ [umar ko buxār hai.]\np: When something hurts, use {0}: {1} || میں درد ہے [mẽ dard hai] || میرے ہاتھ میں درد ہے۔ [mere hāth mẽ dard hai.]"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "ex: actions2:4, health:1, health:5, clothes:2",
+     "problem": "Shared example with its meaning for \"something hurts\" (see the correction above).",
+     "new_line": "ex: actions2:4, health:1, health:5, body:2, clothes:2"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: The numbers up to 100 have their own forms. Learn a few of them every day.",
+     "problem": "The plural after a number is only shown in a mistake and asked in a question, but no explanation line says it. Two shared sentences do.",
+     "new_line": "p: The numbers up to 100 have their own forms. Learn a few of them every day.\np: The number comes before the thing: {0}. || تین کمرے [tīn kamre]\np: After a number bigger than one, use the plural."
+    },
+    {
+     "lesson": "numbers",
+     "severity": "serious",
+     "line": "r: 9 | نو [nau] | 19 | انیس [unnīs] | 1000 | ہزار [hazār]",
+     "problem": "The lesson says that the numbers up to 100 have their own forms and that the learner should learn a few every day, but it shows none between the tens, and they cannot be guessed. The learner cannot say an age, a price or a date such as 25 and cannot follow the advice without other help. At least 21 to 29 are needed (the dates of a month).",
+     "new_line": "r: 9 | نو [nau] | 19 | انیس [unnīs] | 1000 | ہزار [hazār]\nr: 21 | اکیس [ikkīs] | 24 | چوبیس [caubīs] | 27 | ستائیس [sattāīs]\nr: 22 | بائیس [bāīs] | 25 | پچیس [paccīs] | 28 | اٹھائیس [aṭhāīs]\nr: 23 | تیئیس [teīs] | 26 | چھبیس [chabbīs] | 29 | انتیس [untīs]"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "q: 15 = ___ | پندرہ [pandrā]* | پچاس [pacās] | پانچ [pā̃c]",
+     "problem": "Practice for the numbers from 21 to 29 (see the correction above): 25, 15 and 50 sound similar and are easily mixed up, so one question can ask for all three.",
+     "new_line": "q: 25 = ___ | پچیس [paccīs]* | پچاس [pacās] | پندرہ [pandrā]"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "r: اتوار [itvār] | ~Sunday",
+     "problem": "ہفتہ is given only as Saturday. The learner knows it from the shared words as \"week\" (time:week, time:7) and will think that one of the two is a mistake. One short line removes the doubt.",
+     "new_line": "r: اتوار [itvār] | ~Sunday\np: The word {0} also means \"week\". || ہفتہ [haftā]"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "r: 6 | جون [jūn] | 12 | دسمبر [disambar]",
+     "problem": "Missing basics for \"when\": in the morning, in the evening, at night (صبح stands without کو, the others with it), from Monday to Friday (سے ... تک, needed for opening hours), and minutes after the hour (needed for trains). They are taught nowhere. A small table costs no extra explanation line.",
+     "new_line": "r: 6 | جون [jūn] | 12 | دسمبر [disambar]\nth: Word | Meaning\nr: صبح [subah] | ~in the morning\nr: دوپہر کو [dopahar ko] | ~in the afternoon\nr: شام کو [śām ko] | ~in the evening\nr: رات کو [rāt ko] | ~at night\nr: پیر سے جمعے تک [pīr se jume tak] | ~from Monday to Friday\nr: تین بج کر دس منٹ [tīn baj kar das minaṭ] | ~ten past three"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "ex: time:1, time:2, time:3, time:4, freetime:2, time:8",
+     "problem": "The learner can say when something happens but cannot ask at what time (کتنے بجے with a verb). The three added shared examples show ہفتہ as \"week\", رات کو and کل as \"tomorrow\"; none of them is used in the course so far.",
+     "new_line": "ex: time:1, time:2, time:3, time:4, freetime:2, time:8, time:7, jobs:6, greetings:8\ne: ٹرین کتنے بجے آتی ہے؟ [ṭren kitne baje ātī hai?] => At what time does the train come?"
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "p: To say that you want something, use {0}: {1} || چاہیے [cāhiye] || مجھے چائے چاہیے۔ [mujhe cāe cāhiye.]",
+     "problem": "Missing basic: \"I do not want\" and \"I do not like\" are taught nowhere. In a shop or as a guest this is needed as often as \"I want\". A shared sentence fits.",
+     "new_line": "p: To say that you want something, use {0}: {1} || چاہیے [cāhiye] || مجھے چائے چاہیے۔ [mujhe cāe cāhiye.]\np: For the negative, use {0}: {1} || نہیں [nahī̃] || مجھے چائے نہیں چاہیے۔ [mujhe cāe nahī̃ cāhiye.]"
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "p: When you want only a small amount, use {0}: {1} || تھوڑا سا، تھوڑی سی [thoṛā sā, thoṛī sī] || تھوڑا سا پانی [thoṛā sā pānī], تھوڑی سی چائے [thoṛī sī cāe]",
+     "problem": "A new sentence where the English and the Hindi course already have one for the same idea (rule 4 of GUIDE.md). It also leaves a gap: \"some\" with things that we can count (کچھ کتابیں) is taught nowhere.",
+     "new_line": "p: Use {0} with things we can count and {1} with things we cannot count, for a small amount. || کچھ [kuch] || تھوڑا سا، تھوڑی سی [thoṛā sā, thoṛī sī]\np: Compare: {0} || کچھ کتابیں، تھوڑا سا پانی، تھوڑی سی چائے [kuch kitābẽ, thoṛā sā pānī, thoṛī sī cāe]"
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "ex: food:1, freetime:1, smallwords:6, clothes:8, actions:5, health:9",
+     "problem": "Examples with their meaning for the two corrections above (\"I do not like\", \"some\").",
+     "new_line": "ex: food:1, freetime:1, smallwords:6, clothes:8, actions:5, health:9, cooking:8\ne: میرے پاس کچھ کتابیں ہیں۔ [mere pās kuch kitābẽ haĩ.] => I have some books."
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "p: Use only the first part of the verb: {0} || دوڑنا [dauṛnā] – دوڑ [dauṛ]",
+     "problem": "Missing basic: \"cannot\". No sentence of the lesson shows where نہیں stands when there are two verbs. A shared sentence fits.",
+     "new_line": "p: Use only the first part of the verb: {0} || دوڑنا [dauṛnā] – دوڑ [dauṛ]\np: For the negative, use {0}: {1} || نہیں [nahī̃] || امینہ نہیں آ سکتی۔ [amīnā nahī̃ ā saktī.]"
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "p: With {0} we use {1}. || -نا ہے، -نا چاہیے [-nā hai, -nā cāhiye] || مجھے، تمہیں، آپ کو [mujhe, tumhẽ, āp ko]",
+     "problem": "The line does not show what happens with a name. The learner would say امینہ گھر جانا ہے.",
+     "new_line": "p: With {0} we use {1}. || -نا ہے، -نا چاہیے [-nā hai, -nā cāhiye] || مجھے، تمہیں، آپ کو، امینہ کو [mujhe, tumhẽ, āp ko, amīnā ko]"
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "ex: animals:6, actions:4, health:7",
+     "problem": "The question for permission (کیا میں ... سکتا ہوں؟) stands in the explanation without its meaning, and the negative (correction above) needs an example. The shared sentences \"Can I ask a question?\" and \"She can swim very well\" (it also shows \"well\", اچھی طرح, which is taught nowhere) are not used in the course.",
+     "new_line": "ex: animals:6, actions:4, freetime:5, actions2:1, health:7\ne: کیا میں یہاں بیٹھ سکتا ہوں؟ [kyā maĩ yahā̃ baiṭh saktā hū̃?] => Can I sit here?\ne: امینہ نہیں آ سکتی۔ [amīnā nahī̃ ā saktī.] => Amina cannot come."
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "p: To a friend, {0} makes an order softer: {1} || ذرا [zarā] || ذرا یہاں آؤ۔ [zarā yahā̃ āo.]",
+     "problem": "Too narrow: ذرا is just as usual with آپ, and the lesson polite uses it to a stranger (places:9 ذرا بتائیے، ٹوائلٹ کہاں ہے؟). The learner would think that it is only for friends. A sentence of phrases.txt fits, with one example for each form.",
+     "new_line": "p: Add {0} to be polite: {1} || ذرا [zarā] || ذرا یہاں آؤ۔ ذرا بیٹھیے۔ [zarā yahā̃ āo. zarā baiṭhiye.]"
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "ex: actions:7, actions:8, freetime:4, travel:1, environment:1",
+     "problem": "The lesson teaches دیجیے and لیجیے but shows no sentence for the most common use: asking for something in a shop or a restaurant. Two shared sentences do this and are used nowhere in the course.",
+     "new_line": "ex: actions:7, actions:8, freetime:4, travel:1, environment:1, shopping:6, cooking:7"
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "q: ~Which form is right for a friend? | سنو۔ [suno.]* | سنیے۔ [suniye.] | سنتا۔ [suntā.]",
+     "problem": "Not fair for every speaker (rules 8 and 10 of GUIDE.md): many people say آپ and سنیے to friends too, so سنیے is not wrong for a friend. The blind solver also answered \"several\". Ask for the form that belongs to تم; then only one answer is right.",
+     "new_line": "q: ~Which form goes with {0}? | سنو۔ [suno.]* | سنیے۔ [suniye.] | سنتا۔ [suntā.] || تم [tum]"
+    },
+    {
+     "lesson": "now",
+     "severity": "minor",
+     "line": "ex: people:6, actions:1, animals:8, nature:2, places:5, actions:3",
+     "problem": "The word اردو does not stand anywhere in the course. A learner must be able to say which language he or she is learning.",
+     "new_line": "ex: people:6, actions:1, animals:8, nature:2, places:5, actions:3\ne: امینہ اردو سیکھ رہی ہے۔ [amīnā urdū sīkh rahī hai.] => Amina is learning Urdu."
+    },
+    {
+     "lesson": "doer",
+     "severity": "serious",
+     "line": "p: In the past, the verb with a thing changes with the thing, not with the person: {0} || روی نے پھل کھایا۔ روی نے روٹی کھائی۔ [ravī ne phal khāyā. ravī ne roṭī khāī.]",
+     "problem": "The forms for many things (کھائے, دیکھے, کیے) are not taught: the line and the table have only one masculine and one feminine thing. But the questions of story (پتھر ڈالے) and goon (تین نئے الفاظ سیکھے) can only be answered with them.",
+     "new_line": "p: In the past, the verb with a thing changes with the thing, not with the person: {0} || روی نے پھل کھایا۔ روی نے روٹی کھائی۔ روی نے دو کیلے کھائے۔ [ravī ne phal khāyā. ravī ne roṭī khāī. ravī ne do kele khāe.]"
+    },
+    {
+     "lesson": "doer",
+     "severity": "serious",
+     "line": "th: Verb | Masculine | Feminine",
+     "problem": "Belongs to the correction above: two more columns for many things, with shared words in the head. The six rows below must get the two cells too.",
+     "new_line": "th: Verb | Masculine | Feminine | Masculine, many | Feminine, many"
+    },
+    {
+     "lesson": "doer",
+     "severity": "serious",
+     "line": "r: کھانا [khānā] | کھایا [khāyā] | کھائی [khāī]",
+     "problem": "Cells for the two new columns (many things), see the correction of the table head.",
+     "new_line": "r: کھانا [khānā] | کھایا [khāyā] | کھائی [khāī] | کھائے [khāe] | کھائیں [khāī̃]"
+    },
+    {
+     "lesson": "doer",
+     "severity": "serious",
+     "line": "r: دیکھنا [dekhnā] | دیکھا [dekhā] | دیکھی [dekhī]",
+     "problem": "Cells for the two new columns (many things), see the correction of the table head.",
+     "new_line": "r: دیکھنا [dekhnā] | دیکھا [dekhā] | دیکھی [dekhī] | دیکھے [dekhe] | دیکھیں [dekhī̃]"
+    },
+    {
+     "lesson": "doer",
+     "severity": "serious",
+     "line": "r: کرنا [karnā] | کیا [kiyā] | کی [kī]",
+     "problem": "Cells for the two new columns (many things), see the correction of the table head.",
+     "new_line": "r: کرنا [karnā] | کیا [kiyā] | کی [kī] | کیے [kiye] | کیں [kī̃]"
+    },
+    {
+     "lesson": "doer",
+     "severity": "serious",
+     "line": "r: دینا [denā] | دیا [diyā] | دی [dī]",
+     "problem": "Cells for the two new columns (many things), see the correction of the table head.",
+     "new_line": "r: دینا [denā] | دیا [diyā] | دی [dī] | دیے [diye] | دیں [dī̃]"
+    },
+    {
+     "lesson": "doer",
+     "severity": "serious",
+     "line": "r: لینا [lenā] | لیا [liyā] | لی [lī]",
+     "problem": "Cells for the two new columns (many things), see the correction of the table head.",
+     "new_line": "r: لینا [lenā] | لیا [liyā] | لی [lī] | لیے [liye] | لیں [lī̃]"
+    },
+    {
+     "lesson": "doer",
+     "severity": "serious",
+     "line": "r: پینا [pīnā] | پیا [piyā] | پی [pī]",
+     "problem": "Cells for the two new columns (many things), see the correction of the table head.",
+     "new_line": "r: پینا [pīnā] | پیا [piyā] | پی [pī] | پیے [piye] | پیں [pī̃]"
+    },
+    {
+     "lesson": "future",
+     "severity": "minor",
+     "line": "ex: weather:2, shopping:3, technology:2",
+     "problem": "The form without -گا (میں کیا کروں؟) has only one example. The shared question \"How do I get to the station?\" (میں اسٹیشن کیسے جاؤں؟) uses exactly this form, is needed by every visitor and stands nowhere in the course.",
+     "new_line": "ex: weather:2, shopping:3, technology:2, travel:2"
+    },
+    {
+     "lesson": "polite",
+     "severity": "minor",
+     "line": "q: ~Which form is right for a friend? | یہاں بیٹھو۔ [yahā̃ baiṭho.]* | یہاں بیٹھیے۔ [yahā̃ baiṭhiye.] | یہاں بیٹھتا۔ [yahā̃ baiṭhtā.]",
+     "problem": "Same problem as in the lesson please: many people say آپ and بیٹھیے to friends too, so the second answer is not wrong for every speaker. The blind solver also answered \"several\".",
+     "new_line": "q: ~Which form goes with {0}? | یہاں بیٹھو۔ [yahā̃ baiṭho.]* | یہاں بیٹھیے۔ [yahā̃ baiṭhiye.] | یہاں بیٹھتا۔ [yahā̃ baiṭhtā.] || تم [tum]"
+    },
+    {
+     "lesson": "goon",
+     "severity": "minor",
+     "line": "ex: greetings:9, greetings:10, greetings:11, questions:6",
+     "problem": "The most useful sentence for learning new words from people is missing, and with it the name of the language in a useful phrase.",
+     "new_line": "ex: greetings:9, greetings:10, greetings:11, questions:6\ne: اسے اردو میں کیا کہتے ہیں؟ [ise urdū mẽ kyā kahte haĩ?] => What is this called in Urdu?"
+    }
+   ],
+   "missing": [
+    "The names of the letters, needed to spell a name (table given in lesson letters5)",
+    "\"Excuse me\", \"I do not understand\" and \"Please speak slowly\" at the start of the course (lines given in lesson hello)",
+    "\"I do not know\" (line given in lesson no)",
+    "Somebody and something: کوئی, کچھ (lines given in lesson no)",
+    "Mine, yours without a thing: یہ بیگ میرا ہے (lines given in lesson mine)",
+    "ہوتا ہے for what is usually so, next to ہے (lines given in lesson everyday)",
+    "\"Every day\" as a word, \"What is your job?\", and the form for a group of men and women (lines given in lesson everyday)",
+    "When a part of the body hurts (lines given in lesson me)",
+    "The numbers from 21 to 29; the numbers 31 to 99 between the tens are still not shown (lines for 21 to 29 given in lesson numbers)",
+    "In the morning, in the evening, at night; from Monday to Friday (سے ... تک); minutes after the hour; \"At what time?\"; ہفتہ as \"week\" (lines given in lesson time)",
+    "I do not want, I do not like; some (کچھ) with things that we can count (lines given in lesson want)",
+    "Cannot; \"well\" (اچھی طرح) (lines given in lesson can)",
+    "Asking for something in a shop or a restaurant with دے دیجیے, لے آئیے (examples given in lesson please)",
+    "The past forms for many things: کھائے, دیکھیں, کیے (lines given in lesson doer)",
+    "\"How do I get to ...?\" (example given in lesson future)",
+    "The word اردو and \"What is this called in Urdu?\" (lines given in lessons now and goon)"
+   ],
+   "remarks": "I read GUIDE.md, phrases.txt, eng.txt, the shared words, sentences and texts, core/urd.txt, the brief and all 46 lessons with their 243 questions. There is no grammar.txt for Urdu. The course is well built: the order of the lessons works, almost every form is explained before it is used, the reading help is the same everywhere, and nearly all questions have exactly one right answer. The serious points are the three contradicting lines in letters2, the unexplained ہوتا ہے, the sentence about being ill in lesson me, the missing numbers between the tens and the missing plural forms in doer. The 14 corrections marked serious are these five points; eight of them are the lines of doer.\n\nCorrections that belong together: letters2 (all three), vowels and the @known line, no (table and explanation), me (all three), numbers (table and question), want (all three), can (explanations and examples), doer (all eight).\n\nTest: I applied all 47 corrections together to a temporary copy and ran lesson_check with --no-model there: 0 form errors and no open flag for a corrected line. One open flag was there before: How do you say \"nothing\"? is close to the \"nobody\" question of the Gujarati course and needs a @keep line. The translation model was not run, and no native speaker has seen the new sentences; the spelling and reading of 21 to 29 and the names of the letters should get a second look.\n\nFour explanation texts are new for all courses: the line that a word also means \"week\", the question \"Which form goes with {0}?\", and the cells \"from Monday to Friday\" and \"ten past three\". Lessons everyday, me, numbers, time, want and can get 10 or 11 explanation lines, a little more than usual; if one is too long, leave out the group line in everyday (now has it) and the first added line in numbers.\n\nNot reported: (1) environment:4 in lesson if has an order in the normal form of the verb (بند کر دینا), which is not explained; it has its meaning, so it can stay. (2) The story has a few forms that are not taught (سوجھی, سکا); the meaning of each line helps. (3) A few questions are easy to guess, such as یہ ___ کتاب ہے in lesson things, but they are fair. (4) Leaf and address in lesson sounds: many people write both words in the same way, but the reading help makes the answer clear.\n\nWhile I worked, somebody else changed two lines of lessons/urd.txt (lessons going and compare) and added cells to phrases.txt; all 47 old lines still stood exactly once in the file at my last check (18:18). The same result is saved in work folder/urd/res_lessons_teaching.json; I changed no file of the repository."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "[bas]",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "[namak]",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "کتاب [?]",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "[ā]",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "[rāt]",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "[sāl]",
+     "doubt": ""
+    },
+    {
+     "no": 7,
+     "answer": "[bāl]",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "پ [?]",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "[n]",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "[k]",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "ناک [?]",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "بال [?]",
+     "doubt": ""
+    },
+    {
+     "no": 13,
+     "answer": "[kisān]",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "[purānā]",
+     "doubt": ""
+    },
+    {
+     "no": 15,
+     "answer": "ر [?]",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "[pānī]",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "[śahr]",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "[cāval]",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "[kamrā]",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "ج [?]",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "[d]",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "[baṛā]",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "[qalam]",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "[xālī]",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "[garm]",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "ٹ [?]",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "[z]",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "[ghar]",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "[dūdh]",
+     "doubt": ""
+    },
+    {
+     "no": 30,
+     "answer": "[hā̃]",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "[khet]",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "چھ [?]",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "[th]",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "[sābun]",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "[lafz]",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "[ġalat]",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "[kāġaz]",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "ض [?]",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "[h]",
+     "doubt": ""
+    },
+    {
+     "no": 40,
+     "answer": "آج [?]",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "[bhāī]",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "[cāe]",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "[jāo]",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "[bi]",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "پتّا [pattā]",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "ساٹھ [sāṭh]",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "سات [sāt]",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "میں [maĩ]",
+     "doubt": ""
+    },
+    {
+     "no": 49,
+     "answer": "پتّا [pattā]",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "[khiṛkī]",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "[isṭeśan]",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "[sabzī]",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "[ṭikaṭ]",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "فون [fon]",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "کرسی [kursī]",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "نام [nām]",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "وعلیکم السلام [va alaikum assalām]",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "السلام علیکم [assalāmu alaikum]",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "شکریہ [śukriyā]",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "معاف کیجیے [māf kījiye]",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "کوئی بات نہیں [koī bāt nahī̃]",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "ہوں [hū̃]",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "ہے [hai]",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "ہو [ho]",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "ہیں [haĩ]",
+     "doubt": ""
+    },
+    {
+     "no": 66,
+     "answer": "آپ [āp]",
+     "doubt": "Minor: to an unknown child people also say تم [tum]. \"An adult you do not know\" would be fully clear."
+    },
+    {
+     "no": 67,
+     "answer": "یہ پھول ہے۔ [ye phūl hai.]",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "وہ گھر ہے۔ [vo ghar hai.]",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "وہ گھر ہیں۔ [vo ghar haĩ.]",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "ہے [hai]",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "ہیں [haĩ]",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "کرسی [kursī]",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "کمرہ [kamrā]",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "پانی [pānī]",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "دوا [davā]",
+     "doubt": ""
+    },
+    {
+     "no": 76,
+     "answer": "ایک [ek]",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "کمرے [kamre]",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "چابیاں [cābiyā̃]",
+     "doubt": ""
+    },
+    {
+     "no": 79,
+     "answer": "کتابیں [kitābẽ]",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "گھر [ghar]",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "لڑکے [laṛke]",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "بڑا [baṛā]",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "اچھی [acchī]",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "پیلے [pīle]",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "نئی [naī]",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "لال [lāl]",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "میری [merī]",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "ہمارا [hamārā]",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "میرے [mere]",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "تمہارا [tumhārā]",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "اس کی [us kī]",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "کا [kā]",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "کی [kī]",
+     "doubt": ""
+    },
+    {
+     "no": 94,
+     "answer": "کے [ke]",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "لڑکے [laṛke]",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "کس کی [kis kī]",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "میرے [mere]",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "تمہارے [tumhāre]",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "ہیں [haĩ]",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "کے [ke]",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "میری [merī]",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "نہیں [nahī̃]",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "نہیں ہے [nahī̃ hai]",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "نہیں ہیں [nahī̃ haĩ]",
+     "doubt": ""
+    },
+    {
+     "no": 105,
+     "answer": "کوئی نہیں [koī nahī̃]",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "کچھ نہیں [kuch nahī̃]",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "کیا [kyā]",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "ہاں [hā̃]",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "نہیں [nahī̃]",
+     "doubt": ""
+    },
+    {
+     "no": 110,
+     "answer": "ہے [hai]",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "جی [jī]",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "کہاں [kahā̃]",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "کون [kaun]",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "کتنے [kitne]",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "کیا [kyā]",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "کب [kab]",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "کیوں [kyū̃]",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "پیتا ہے [pītā hai]",
+     "doubt": ""
+    },
+    {
+     "no": 119,
+     "answer": "کھاتی ہے [khātī hai]",
+     "doubt": ""
+    },
+    {
+     "no": 120,
+     "answer": "کرتے ہو [karte ho]",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "پیتے ہیں [pīte haĩ]",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "نہیں [nahī̃]",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "ہمیشہ [hameśā]",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "پر [par]",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "کمرے [kamre]",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "کے [ke]",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "سامنے [sāmne]",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "کے نیچے [ke nīce]",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "چھوٹے [choṭe]",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "اس [us]",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "کمروں [kamrõ]",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "لڑکیوں [laṛkiyõ]",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "کے [ke]",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "ہمیں [hamẽ]",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "مجھے [mujhe]",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "تمہارے [tumhāre]",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "لڑکے [laṛke]",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "اپنی [apnī]",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "کو [ko]",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "سے [se]",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "سے [se]",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "کے پاس [ke pās]",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "پیدل [paidal]",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "بائیں [bāẽ]",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "سات [sāt]",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "پندرہ [pandrā]",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "دو سو [do sau]",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "کمرے [kamre]",
+     "doubt": ""
+    },
+    {
+     "no": 149,
+     "answer": "کی [kī]",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "کا [kā]",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "ساڑھے [sāṛhe]",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "سوا [savā]",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "پونے [paune]",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "بجے [baje]",
+     "doubt": ""
+    },
+    {
+     "no": 155,
+     "answer": "کو [ko]",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "بدھ [budh]",
+     "doubt": ""
+    },
+    {
+     "no": 157,
+     "answer": "آپ کو [āp ko]",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "اسے [use]",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "کو [ko]",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "سیکھنا [sīkhnā]",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "چاہتا ہے [cāhtā hai]",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "ضرورت [zarūrat]",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "دوڑ [dauṛ]",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "کر [kar]",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "ہمیں [hamẽ]",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "چاہیے [cāhiye]",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "سکتا ہے [saktā hai]",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "آئیے۔ [āiye.]",
+     "doubt": "Minor: to an unknown child people also say آؤ [āo]. \"An adult you do not know\" would be fully clear."
+    },
+    {
+     "no": 169,
+     "answer": "several",
+     "doubt": "The expected answer is surely سنو۔ [suno.], but سنیے۔ [suniye.] is not wrong: many Urdu speakers say آپ [āp] to their friends too. \"A close friend whom you call تم [tum]\" would be clear."
+    },
+    {
+     "no": 170,
+     "answer": "لیجیے [lījiye]",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "مت [mat]",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "چلو [calo]",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "رہی ہے [rahī hai]",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "رہے ہیں [rahe haĩ]",
+     "doubt": ""
+    },
+    {
+     "no": 175,
+     "answer": "سو [so]",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "رہی [rahī]",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "ہوں [hū̃]",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "تھی [thī]",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "تھے [the]",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "تھا [thā]",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "رہا [rahā]",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "تھیں [thī̃]",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "گئی [gaī]",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "آیا [āyā]",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "بیٹھے [baiṭhe]",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "پہنچی [pahũcī]",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "روی گھر گیا۔ [ravī ghar gayā.]",
+     "doubt": ""
+    },
+    {
+     "no": 188,
+     "answer": "ہم نے [ham ne]",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "کھائی [khāī]",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "خریدا [xarīdā]",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "امینہ [amīnā]",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "کہا [kahā]",
+     "doubt": ""
+    },
+    {
+     "no": 193,
+     "answer": "پیا [piyā]",
+     "doubt": ""
+    },
+    {
+     "no": 194,
+     "answer": "ہو گی [hogī]",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "جائے گی [jāegī]",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "دیکھیں گے [dekhẽge]",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "آؤ گے [āoge]",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "کروں گا [karū̃gā]",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "وہ آئے گا۔ [vo āegā.]",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "سے [se]",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "سب سے [sab se]",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "بڑا [baṛā]",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "مجھ سے [mujh se]",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "سستی [sastī]",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "لیکن [lekin]",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "کیونکہ [kyū̃ke]",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "اس لیے [is liye]",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "کہ [ke]",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "بھی [bhī]",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "جا کر [jā kar]",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "اگر [agar]",
+     "doubt": ""
+    },
+    {
+     "no": 212,
+     "answer": "تو [to]",
+     "doubt": ""
+    },
+    {
+     "no": 213,
+     "answer": "جب [jab]",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "جائیں گے [jāẽge]",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "جو [jo]",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "وہ [vo]",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "جس [jis]",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "والی [vālī]",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "کرتی ہے [kartī hai]",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "کر [kar]",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "گیا [gayā]",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "لو [lo]",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "امینہ [amīnā]",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "درد [dard]",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "-دار [-dār]",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "دکاندار [dukāndār]",
+     "doubt": ""
+    },
+    {
+     "no": 227,
+     "answer": "غیر محفوظ [ġair mahfūz]",
+     "doubt": ""
+    },
+    {
+     "no": 228,
+     "answer": "گرمی [garmī]",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "پیاس [pyās]",
+     "doubt": "Minor spelling: کوے [kavve] has a double v; the careful spelling is کوّے. Without the mark it is common, but a beginner cannot see the double sound."
+    },
+    {
+     "no": 230,
+     "answer": "ڈالے [ḍāle]",
+     "doubt": "Minor spelling: کوے [kavve], the careful spelling is کوّے (see 229)."
+    },
+    {
+     "no": 231,
+     "answer": "گیا [gayā]",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "پینا [pīnā]",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "اوپر [ūpar]",
+     "doubt": ""
+    },
+    {
+     "no": 234,
+     "answer": "آپ کیسے ہیں؟ [āp kaise haĩ?]",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "یہ لیجیے۔ [ye lījiye.]",
+     "doubt": "Minor: to an unknown child people also say یہ لو [ye lo]. \"An adult you do not know\" would be fully clear."
+    },
+    {
+     "no": 236,
+     "answer": "several",
+     "doubt": "The expected answer is surely یہاں بیٹھو۔ [yahā̃ baiṭho.], but یہاں بیٹھیے۔ [yahā̃ baiṭhiye.] is not wrong: many Urdu speakers say آپ [āp] to their friends too. \"A close friend whom you call تم [tum]\" would be clear."
+    },
+    {
+     "no": 237,
+     "answer": "سنیے [suniye]",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "صاحب [sāhab]",
+     "doubt": ""
+    },
+    {
+     "no": 239,
+     "answer": "سمجھا [samjhā]",
+     "doubt": ""
+    },
+    {
+     "no": 240,
+     "answer": "سکتے [sakte]",
+     "doubt": ""
+    },
+    {
+     "no": 241,
+     "answer": "سیکھے [sīkhe]",
+     "doubt": ""
+    },
+    {
+     "no": 242,
+     "answer": "پڑھیں گے [paṛhẽge]",
+     "doubt": ""
+    },
+    {
+     "no": 243,
+     "answer": "پڑھتی [paṛhtī]",
+     "doubt": ""
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 50,
+   "rejected": [
+    {
+     "line": "letters2 (facts): p: The letter {0} has two sounds: as in {1} and as in {2}. || و [v, o] || چاول [cāval] || دو [do]",
+     "why": "The problem is real and is corrected, but not with the proposed new sentence. The teaching editor's version uses only shared sentences and gives an example word for every vowel sound."
+    },
+    {
+     "line": "letters2 (facts): p: The letter {0} has two sounds: as in {1} and as in {2}. || ی [y, ī] || یا [yā] || تین [tīn]",
+     "why": "Same reason: corrected with the teaching editor's version, so the new sentence is not needed."
+    },
+    {
+     "line": "me (teaching): ex: actions2:4, health:1, health:5, body:2, clothes:2",
+     "why": "body:2 (میرے سر میں درد ہو رہا ہے) uses the form for now, which is taught only later in the lesson 'now'. I added an own example with the form just taught: میرے ہاتھ میں درد ہے۔ => My hand hurts."
+    }
+   ],
+   "uncertain": [
+    "numbers: the numbers 21 to 29 are now shown, but 31 to 99 between the tens are still not in the course. 23 is written تیئیس (it is in the word list); تئیس is also common.",
+    "letters5: the names of the letters (svād, zvād, toe, zoe, baṛī he, choṭī he) are given as people usually say them. Books also write suād, zuād or to'e. A native speaker should look at this table.",
+    "story: the core text writes کوے [kavve] without the doubling mark. The solver noted that the careful spelling is کوّے. I kept the spelling of the core.",
+    "who, please, polite: 'Which form is right for a stranger?' stays. The solver noted that people also say تم to an unknown child. The lessons state the rule clearly (children: تم, strangers: آپ).",
+    "vowels: the example for [ai] at the beginning of a word is عینک, which starts with the silent letter ع and not with the two letters of the rule. The silent letter is taught in the lesson before.",
+    "core/urd.txt, which I did not change: the woman's forms طالبہ and فنکارہ have the readings tāliba and fankāra. The convention in the same file and the sentence jobs:1 require tālibā. The lessons use tālibā."
+   ],
+   "summary": "The Urdu lessons in data/langcourse/lessons/urd.txt are corrected. The last full check (with the translation model) shows 46 lessons, 244 questions, 0 form errors and 0 open flags. No native speaker has read the new lines.\n\n**Questions**\n- The solver's 243 answers agree with the solutions except numbers 169 and 236, where the solver answered \"several\".\n- Both asked for the form for a friend, but many people also say آپ to friends. They now ask which form goes with تم.\n- The other doubts are minor; I kept those questions.\n\n**Corrections**\n- There were 53 proposals (6 on facts, 47 on teaching). I accepted 50 and rejected 3.\n- Some accepted ones were changed:\n  - The order and the names of the letters now stand at the end of letters5, with one new question.\n  - \"See you tomorrow!\" went to the lesson hello instead of time.\n  - The example with many things in doer uses apples, because the word for bananas is taught nowhere.\n  - The numbers 21 to 29 have their own table.\n\n**My own changes**\n- letters1: the first letter was said to have two sounds, which is not true; it now stands for the long vowel and for every short vowel at the beginning of a word.\n- time: before and after (سے پہلے, کے بعد) are added with examples.\n- many: \"Those are houses\" is replaced by \"Those are flowers\", because the Urdu could also mean \"they are at home\".\n- letters3 uses a shared sentence for غ, and a line in numbers no longer ends in a question mark plus a full stop.\n\n**Flags**\n- Six flags are kept with a reason: four explanation texts that are close to shared ones but have another meaning, and two correct sentences that the translation model misreads.\n- Other courses are being edited at the same time, so a later run can show new \"nearly the same\" flags. This happened twice while I worked.\n\nI read the whole file again from the first to the last line after the corrections. After that I only split the numbers table and added one @keep line.\n\nThe audit command ran at the very end and wrote 1302 lines with 16 planted mistakes to data/_cache/langcourse/audit/9110-urd. It only prepares the audit; nobody has read or scored it yet.\n\nIn the first full check the model library contacted huggingface.co by itself; I ran the later checks offline. I did not use git. The lesson file is the only source file I changed."
+  }
+ }
+}

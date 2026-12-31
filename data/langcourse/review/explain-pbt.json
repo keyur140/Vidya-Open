@@ -1,0 +1,54 @@
+{
+ "language": "pbt",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "All 499 explanation texts are translated into Pashto in data/langcourse/bank/pbt.txt, each key once. `python3 -m vidya.langcourse.check --explain pbt --no-model` reports missing 0, form_errors 0 and open flags 0.\n\nWhat the check does not show:\n- The back-translation check was not run (--no-model), so meaning was not checked by a model. I read the texts with the English fragments filled in. No native speaker has read them.\n- The Pashto word list is small. I put 246 words it did not know in @known after reading them as correct, so \"0 flags\" rests on my reading of those words. No @keep lines were needed.\n\nThe file starts with 7 @convention lines:\n- Address: تاسو with -ئ. Goals begin with تاسو, mostly in the form \"-لی شئ\".\n- Grammar words: فعل، جمله، کلمه، پوښتنه، مفرد / جمع، صفت، منفي، بڼه، املا.\n- Letters and sounds: توری، غږ، لوی توری / کوچنی توری. Vowel is خپلواک and consonant is بېواک, explained once with واول and کانسوننټ.\n- Tenses: اوسنۍ زمانه، تېره زمانه، راتلونکې زمانه، درېیمه بڼه.\n\nChoices a reviewer may want to look at:\n- خپلواک / بېواک are used instead of the English-class words واول / کانسوننټ.\n- Ms Lee is written اغلې لي.\n- The name امینه takes its normal oblique form in one sentence (د امینې کور), although core/pbt.txt says that names keep one form.\n- The rule about a plural ending in s (bbede049e6) has the Latin letter s in the text, as several other languages do and as the checker allows.\n\nNo other project file was changed; git and the network were not used. Three temporary part files in work folder/pbt/ were joined and then deleted."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "11861189ef",
+     "severity": "serious",
+     "problem": "\"شپږویشت واړه توري\" is meant as \"all 26 letters\", but واړه is also the plural of \"small\", and واړه توري is a common name for the small letters. In a lesson about capital and small letters the learner reads \"you can say and write the 26 small letters\". ټول is clear.",
+     "new_text": "تاسو ټول شپږویشت توري ویلی او لیکلی شئ."
+    },
+    {
+     "key": "bbede049e6",
+     "severity": "minor",
+     "problem": "\"د یوه نوم یا د یوه کس تر کلمې وروسته\" reads as \"after the word of a name or of a person\" and is hard to understand. What is meant is: after a name, or after a word for one person.",
+     "new_text": "تر نوم وروسته، یا تر هغې کلمې وروسته چې یو کس ښيي، {0} زیات کړئ: {1}. کله چې جمع کلمه د s په توري ختمېږي، یوازې {2} زیات کړئ: {3}."
+    },
+    {
+     "key": "8273a27d0e",
+     "severity": "minor",
+     "problem": "The plural \"دا ... شروع شوي دي\" reads as \"these have started\" and refers to nothing. The text explains one state (\"I have been here since Monday\"), so a singular with a noun is needed.",
+     "new_text": "دا حالت مخکې شروع شوی دی او اوس هم دوام لري."
+    },
+    {
+     "key": "cc6b2106f7",
+     "severity": "minor",
+     "problem": "\"له ځانه لرې خوا ته\" (\"to the far-from-oneself side\") is clumsy; Pashto says simply له ځانه لرې.",
+     "new_text": "ور له ځانه لرې ټېله کړئ."
+    },
+    {
+     "key": "d9a1c6e7ec",
+     "severity": "minor",
+     "problem": "School word not the same everywhere: in rules about the place of a word the file uses شخص (its own convention, and \"شخص یا شی\" in 71f748ce9e), but here it says کس.",
+     "new_text": "په انګلیسي جمله کې باید تر فعل مخکې یو شخص یا یو شی راشي، نو دا کوچنۍ کلمه مه حذفوئ. یوازې امر بل ډول دی: {0}"
+    }
+   ],
+   "remarks": "All 499 texts were read with their fragments filled in, against the English and the lesson file. Keys are complete, every {n} is kept and none is repeated. The translation is of good quality: address with تاسو and the grammar words are the same throughout, and terms match the core file (پیل, آس, بکس, لا مخکې, مې for May). Only one mistake changes the meaning (11861189ef). Checked and deliberately left: bbede049e6 has a bare Latin s, as the English source does, and it cannot be put into a fragment; 3e894f61ed has له خپل مور او پلار, which is everyday usage, while strict grammar would write خپلو; لسیزې and سلیزې for tens and hundreds can also mean decades and centuries, but the examples make them clear. This is a review by an AI; no Pashto speaker has read the texts. The same result is saved in work folder/pbt/res_explain_review.json; no other project file was changed."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 5,
+   "rejected": [],
+   "summary": "I read all 499 Pashto explanations against the English with the fragments filled in, and applied all five proposed corrections: 11861189ef, bbede049e6, 8273a27d0e, cc6b2106f7 and d9a1c6e7ec. None were rejected.\n\nI also corrected four texts that the editor had not proposed:\n- 3e894f61ed: the singular خپل did not agree with مور او پلار, so it now reads \"له مور او پلار یا له ښوونکي څخه\". The editor had left this one on purpose as everyday usage.\n- 73a8a47c61: a plural subject had a singular verb; it is now \"تېروتنې د زده کړې برخه دي\".\n- 48b359de1e: \"again\" was unclear; it is now \"وروسته یې یو ځل بیا ورو ولولئ\".\n- 7d7bcac581: مو can also mean \"us\", and this is a danger sign; it is now \"دا تاسو وژلی شي\".\n\nFinal check with the translation model: missing 0, form_errors 0, open_flags 0. It flagged 48 texts. I read each one, judged it right, and gave it an @keep line with a reason. Most flags came from the model not knowing the school words (توري, خپلواک, بېواک), dropping a sentence or garbling the English fragments. I also removed واړه from the @known list because no text uses it any more.\n\nThe blind audit is built with seed 9213: data/_cache/langcourse/audit/9213-pbt/part_a_explanations.txt, 499 texts, 28 planted mistakes. It has not been read or scored yet.\n\nLimits:\n- No Pashto speaker has read these texts; the review is by an AI.\n- bbede049e6 still has a bare Latin \"s\" in the text, as the English source does; the form check accepts it.\n- d24111dd0f uses څو ځله for \"how often\", which can also mean \"several times\". I kept it because the question in the same lesson uses the same words.\n\nThe only source file I changed is data/langcourse/bank/pbt.txt. The check and audit scripts wrote their own output files. I used neither git nor the network."
+  }
+ }
+}

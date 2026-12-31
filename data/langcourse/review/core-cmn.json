@@ -1,0 +1,174 @@
+{
+ "language": "cmn",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1146,
+   "summary": "All 1,011 Mandarin texts are written, in worksheet order with every id once, plus 12 @convention and 123 @keep lines (1,146 lines in total).\n\nFiles: work folder/cmn/part1.txt to part5.txt, joined to data/langcourse/core/cmn.txt. No git was used and no other repository file was edited by hand; the check program wrote its own report, runs/langcourse/check/cmn.json.\n\nFinal check (python3 -m vidya.langcourse.check cmn --no-model): form_errors 0 and open_flags 0. The 123 flagged words are all \"not in the dictionaries\", and each has a @keep reason. The back-translation (meaning) check was not run, because of --no-model. No native speaker has read the texts.\n\nAbout 60 of those 123 flags are false alarms. The evidence file writes these words in a double form such as \"听 /听\", and the check compares the whole string, so it never matches. Splitting on \" /\" in vidya/langcourse/check.py would remove them; I did not change that file.\n\nExtra checks I ran with a script:\n- Every pinyin line matches its characters syllable by syllable. The one exception is 喂, written wéi on purpose because that is how it is said on the phone.\n- I read every place where my tones differ from the pypinyin library. They are neutral tones, the dictionary tones of 一 and 不, or characters with two readings, and I kept mine.\n- Apostrophes, capitals, simplified characters and full-width punctuation are in order.\n\nMain choices:\n- Address is 您 to adults and 你 to friends.\n- Pinyin follows GB/T 16159 with dictionary tones. The spoken tone changes of 一 and 不 are not marked; a convention line explains this.\n- Words are the everyday mainland ones, with regional or formal ones under \"also\".\n- Brother and sister cards are 哥哥 and 姐姐, because Chinese has no everyday word for one sibling of unknown age. 兄弟 is used for brothers in general.\n- Lin is written 琳, a character used in women's names.\n- Moon is 月亮 on the card and 月球 in the science text.\n- Measure words are given without pinyin, because the format has no field for it.\n\nI read the project memory notes on the Chinese app texts and on the language courses. Only the interface words 课程, 检查, 再试一次, 练习 and 提示 were matched to the existing Chinese app texts. There is nothing new to save to memory except the false-alarm finding above, which comes from data/langcourse/evidence/cmn.json and check.py.",
+   "uncertain": [
+    {
+     "id": "w:people:brother",
+     "why": "哥哥 is only the older brother; 兄弟 is the general word but often means 'buddy' for one person. Same question for w:people:sister (姐姐 / 姐妹)."
+    },
+    {
+     "id": "w:people:baby",
+     "why": "宝宝 is the warm everyday word and is sometimes used for older small children; 婴儿 is exact but more formal."
+    },
+    {
+     "id": "w:animals:cow",
+     "why": "奶牛 (dairy cow) fits the note 'gives milk' and the picture; a native speaker may prefer the general 牛."
+    },
+    {
+     "id": "w:describing:bad",
+     "why": "差 was chosen for 'low quality'; many courses give 坏 or 不好."
+    },
+    {
+     "id": "w:actions2:carry",
+     "why": "Chinese has no general verb 'carry'; 搬 fits the box in the picture, 提 / 拿 / 背 are for bags and other ways of carrying."
+    },
+    {
+     "id": "w:feelings:kind",
+     "why": "友善 (friendly and kind) against 善良 (good-hearted) or 热心 (helpful); it is also used in s:community:4."
+    },
+    {
+     "id": "w:shopping:receipt",
+     "why": "小票 is the mainland word for a shop slip; 收据 is understood in more regions, and people often ask for 发票. Also in s:shopping:5."
+    },
+    {
+     "id": "w:shopping:seller",
+     "why": "卖家 is common for market and online sellers; in a clothes shop 售货员 or 店员 is more usual. It is also the role name n:Seller for both conversations."
+    },
+    {
+     "id": "w:technology:message",
+     "why": "信息 against 消息 or 短信; usage today varies with the app. Also in s:technology:2, s:technology:7 and t:email:2."
+    },
+    {
+     "id": "w:health:blood",
+     "why": "Pinyin given as xuè; the character said alone in speech is traditionally xiě."
+    },
+    {
+     "id": "w:places:toilet",
+     "why": "洗手间 is the polite public word; 厕所 is the plain one. w:home:bathroom is 浴室, but in mainland flats people often say 卫生间."
+    },
+    {
+     "id": "w:travel:straight on",
+     "why": "The card is the phrase 一直往前, because 一直 alone also means 'all the time'; it is normally followed by 走."
+    },
+    {
+     "id": "s:food:8",
+     "why": "他经常做米饭和蔬菜 is simple, but 做蔬菜 is a little plain; a native speaker might say 煮米饭、炒菜."
+    },
+    {
+     "id": "s:animals:6",
+     "why": "狮子能跑得很快 keeps 'can'; many speakers would just say 狮子跑得很快."
+    },
+    {
+     "id": "s:actions2:4",
+     "why": "她给孩子们上课 is natural but does not use the card word 教; 她教孩子们 sounds slightly incomplete."
+    },
+    {
+     "id": "s:cooking:7",
+     "why": "麻烦您，买单 for 'The bill, please'; check politeness and rhythm against 结账 or 您好，买单. Also in t:restaurant:6."
+    },
+    {
+     "id": "s:jobs:6",
+     "why": "上夜班 (to be on the night shift) is what people say, but it is freer than 'works at night'."
+    },
+    {
+     "id": "s:smallwords:4",
+     "why": "我喝加牛奶的茶 is correct; 我喝茶加牛奶 may be more usual in speech."
+    },
+    {
+     "id": "t:hands:1",
+     "why": "把手洗干净，能让我们保持健康 is a free version of 'Clean hands keep us healthy'."
+    },
+    {
+     "id": "t:lost:2",
+     "why": "你最后一次用是什么时候 has no object, as in speech; check that beginners can follow it."
+    },
+    {
+     "id": "t:email:7",
+     "why": "希望很快见到你！ for 'See you soon'; Chinese has no fixed phrase for this at the end of a letter."
+    },
+    {
+     "id": "t:farm:3",
+     "why": "庄稼 (crops) is used instead of the card word 植物, because this is what grows on a farm."
+    },
+    {
+     "id": "n:Lin",
+     "why": "琳 was chosen for a woman's name; standing alone in 我叫琳 it is short for a Chinese name."
+    },
+    {
+     "id": "x:plural",
+     "why": "复数 (plural) was used for the small label 'many'; 多个 would be the plain wording."
+    }
+   ]
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "w:food:vegetable",
+     "severity": "minor",
+     "problem": "\"also=青菜\" is too narrow. In most of mainland China 青菜 means green leafy vegetables. The master's own example and picture is a carrot, and a carrot is not 青菜. A learner would take it as a full synonym of \"vegetable\". 菜 can stay.",
+     "new_line": "w:food:vegetable | 蔬菜 | r=shūcài | mw=种 | also=菜"
+    },
+    {
+     "id": "w:freetime:music",
+     "severity": "minor",
+     "problem": "首 is the measure word of a song or a piece (一首歌, 一首乐曲), and it is already given for 歌 in the same topic. For 音乐 the careful standard combination is 一段音乐. 一首音乐 is heard, but it is often criticised as wrong.",
+     "new_line": "w:freetime:music | 音乐 | r=yīnyuè | mw=段"
+    },
+    {
+     "id": "@convention (the line that starts with \"I\", \"he\" and \"she\" have the same form for men and women)",
+     "severity": "minor",
+     "problem": "The first half is not true as written and contradicts the second half. Only 我 is the same for men and women. 他 and 她 are different characters that sound the same.",
+     "new_line": "@convention 我 (I) is the same for men and women. 他 (he) and 她 (she) are different only in writing, both are \"tā\"; animals are 它, also \"tā\"."
+    }
+   ],
+   "remarks": "I read cmn.txt and the worksheet completely. I also read the rule lines and the full text of words.txt, sentences.txt and texts.txt. In the worksheet, long dictionary glosses were cut at about 120 characters.\n\n**Result:** the file is very good. I found no serious mistake, only the three minor corrections listed.\n\n**What I checked**\n- **Completeness:** all 1011 ids of the worksheet are in the file, once each. No topic has two words with the same translation.\n- **Pinyin:** I compared every line with an automatic converter (pypinyin) and read every difference myself. All the differences were errors of the converter: neutral tones, 长, 只, 谁, 转, 种 as a verb, the changes of 一 and 不, and 儿. The pinyin in the file is right, follows one system, and its punctuation matches the Chinese text.\n- **Sentences, conversations and reading texts:** natural and simple, with the full meaning of the English. 您 and 你 follow the notes. Signs, recipes and health advice have no word for \"you\", as the convention says.\n- **@keep and @convention lines:** true, except the pronoun convention corrected here.\n\n**Correct as they are, so not reported as mistakes.** These are only options:\n- s:food:8 做米饭和蔬菜 is understandable textbook Chinese; 做米饭和青菜 is a little more usual in speech.\n- s:smallwords:4 我喝加牛奶的茶 is right; 我喝茶加牛奶 is an equal alternative.\n- t:farm:2 整理土地 is right; 翻地 is the farmers' word, but it is harder for A2.\n- x:lessons 课程 can also mean the whole course, and x:ourorder uses 本课程 in that sense. As a heading above the list of lessons it is normal in Chinese apps."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "t:library:4",
+     "severity": "minor",
+     "problem": "借期 (loan period) is a formal library word, too hard for an A1 text. The English is simple: \"You can borrow five books for two weeks.\" Repeating 可以借 is just as natural on a sign and uses only words the learner already has.",
+     "new_line": "t:library:4 | 每人最多可以借五本书，可以借两个星期。 | r=Měi rén zuì duō kěyǐ jiè wǔ běn shū, kěyǐ jiè liǎng gè xīngqī."
+    }
+   ],
+   "remarks": "I read cmn.txt, sentences.txt and texts.txt completely, plus the rules at the top of words.txt. All 227 sentences and 193 conversation and reading lines (titles included) are present, with no missing, extra or duplicate ids, and each has exactly a text and r=.\n\nThe quality is high. The lines are natural mainland Mandarin, keep the meaning of the English, and use 您 / 你 as the notes ask. No awoman / towoman forms are needed in Chinese, and none are given. Word choice agrees with the w: lines, or differs for a good reason (袋子 for a paper shopping bag, 看书 for reading, 阳光 for sunlight).\n\nI read the pinyin line by line and also compared it with an automatic converter. Every difference came from the file's own conventions (dictionary tones, neutral tones, 儿) or from a converter error on characters with two readings. I found no pinyin mistake, and the punctuation of text and pinyin matches everywhere.\n\nI looked at these lines and left them alone, because they are correct and the alternatives are only a matter of taste:\n- s:health:10: 吃了会生病 is clear and follows the English. For an allergy many speakers would say 吃了会过敏 or 吃了会不舒服.\n- s:smallwords:4: 我喝加牛奶的茶 is correct. 我喝茶加牛奶 is a little more colloquial.\n- s:actions2:4: 她给孩子们上课 is natural, but it does not use the unit's word 教. 她教孩子们 would also be possible.\n- s:body:7: 我的脚很冷 is fine. 很凉 is also common.\n\nI changed no course file. While installing the pinyin converter, my download command briefly saved two package files (pypinyin and jieba) into data/langcourse/core. I deleted both straight away, and the folder now holds only the course files. The pypinyin package is still installed in the system Python."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 4,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "w:shopping:seller",
+     "why": "卖家 is in the dictionaries and works for both conversations (also the role name n:Seller), but today it is most common for online and private sellers. In a clothes shop people say 售货员 or 店员, at a market 摊主. Kept; a native speaker should confirm."
+    },
+    {
+     "id": "s:actions2:4",
+     "why": "她给孩子们上课 is natural, but it does not use the card word 教. Kept, because 她教孩子们 sounds a little incomplete."
+    },
+    {
+     "id": "s:food:8",
+     "why": "他经常做米饭和蔬菜 is clear and simple; many speakers would name the ways of cooking (煮米饭、炒菜). Kept for level A1."
+    },
+    {
+     "id": "t:hands:1",
+     "why": "把手洗干净，能让我们保持健康 is a free version of 'Clean hands keep us healthy'. Correct, but a native speaker may prefer another rhythm."
+    },
+    {
+     "id": "s:cooking:7",
+     "why": "麻烦您结一下账 is polite and usual; 买单 is equally common in restaurants. The same words are in t:restaurant:6."
+    }
+   ],
+   "summary": "All 4 proposed corrections are right and accepted, none rejected: w:food:vegetable (青菜 removed from \"also\"), w:freetime:music (measure word 段), the @convention line about 我 / 他 / 她, and t:library:4 (simpler sentence without 借期). All four were already in data/langcourse/core/cmn.txt when I started, put there before the earlier editor stopped, so I did not have to apply them.\n\nI read all 1,011 texts against the English master and its rules, and compared the pinyin, letters and tones, with the pypinyin converter. Every difference was a neutral tone, a character with two readings, or the convention for 一 and 不. I found no mistake and changed no course text.\n\nThe first full check gave 0 form errors and 63 open flags, all from the back-translation. I read each one: the Chinese was right every time and the model had translated badly, left something out or used other words with the same meaning. I added 63 @keep lines with a short reason each, and corrected the wording of two older @keep reasons (w:animals:chicken, w:weather:wet).\n\nFinal full check with the model: form_errors 0, open_flags 0, 186 flagged and all kept with a reason; 351 of 414 sentences passed the back-translation test on their own. After that I ran the audit build for 9006 cmn: 591 words and 420 sentences, 28 planted mistakes, in data/_cache/langcourse/audit/9006-cmn. No native speaker has read the texts; the \"uncertain\" list names the five places where one would help most."
+  }
+ }
+}

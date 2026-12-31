@@ -1,0 +1,248 @@
+{
+ "language": "ben",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1011,
+   "summary": "The Bengali course file is finished. All 1,011 texts are in work folder/ben/part1.txt to part5.txt and joined in data/langcourse/core/ben.txt (1,105 lines, including 94 lines with @ decisions).\n\nLast run of `python3 -m vidya.langcourse.check ben --no-model`: form_errors 0, flagged 66, flagged_and_kept_with_reason 66, open_flags 0. Of the 512 words and numbers, 351 are in two or more kinds of dictionary, 95 in one and 66 in none; each of the 66 has a @keep line with a reason. No native speaker and no back-translation has checked the meaning of the sentences.\n\nHow the files were made:\n- I wrote every text by hand in a source file in the scratchpad. A script then produced the part files with the reading help from one hand-written list of about 1,050 word forms, so a word is always transcribed the same way. The part files were therefore not written with the Write tool directly.\n- The 320 words that the spelling list did not know were read and added as @known. Many are ordinary inflected forms or loan words.\n\nMain decisions, all recorded as @convention or @same_word lines:\n- Where Bangladesh and India differ, the text has one word and \"also\" has the other: পানি / জল, লবণ / নুন, দাদি / ঠাকুমা, নাস্তা / জলখাবার, জুতা / জুতো, বিশ / কুড়ি.\n- হ্যালো is the neutral greeting, because the greetings people really use depend on religion (আসসালামু আলাইকুম, নমস্কার).\n- Nine word pairs share one word: hello / good afternoon, boy / son, girl / daughter, mouth / face, foot / leg, eat / drink, small / short, long / tall, he / she.\n- Beyond the brief, I added a form for a woman speaker in s:jobs:1 (ছাত্রী) and a polite form for \"he\" and \"she\" (তিনি).\n\nOutside the part files and ben.txt, the check program wrote its own report, runs/langcourse/check/ben.json. Git was not used. No facts came from memory.",
+   "uncertain": [
+    {
+     "id": "w:greetings:goodbye",
+     "why": "বিদায় is the dictionary word but sounds formal; people say আসি, বাই or খোদা হাফেজ. The market conversation (t:market:7) uses আসি."
+    },
+    {
+     "id": "w:greetings:good afternoon",
+     "why": "Bengali has no everyday afternoon greeting, so it is the same word as hello. Check that হ্যালো is the best neutral choice instead of আসসালামু আলাইকুম or নমস্কার."
+    },
+    {
+     "id": "t:market:1",
+     "why": "শুভ সকাল to a market seller is correct but more formal than real life; the same applies to t:doctor:1 and to শুভ সন্ধ্যা in t:restaurant:1."
+    },
+    {
+     "id": "w:greetings:excuse me",
+     "why": "একটু শুনবেন is natural, but শুনুন or এক্সকিউজ মি may be more usual; see also t:way:1."
+    },
+    {
+     "id": "w:people:grandfather",
+     "why": "দাদু is understood in both countries, but Bangladesh mostly says দাদা (older brother in India), and in some families দাদু is the grandmother."
+    },
+    {
+     "id": "w:people:grandmother",
+     "why": "দাদি is the Bangladeshi and Muslim word; Hindu families in India say ঠাকুমা (given as also)."
+    },
+    {
+     "id": "w:clothes:dress",
+     "why": "ড্রেস was chosen for a one-piece dress; জামা may be more natural, also in s:clothes:4 and s:jobs:7."
+    },
+    {
+     "id": "w:feelings:angry",
+     "why": "রাগান্বিত is a formal adjective; people say রেগে আছে, as in s:feelings:3."
+    },
+    {
+     "id": "w:feelings:afraid",
+     "why": "ভীত is mostly written; people use the verb ভয় পাওয়া, as in s:feelings:2."
+    },
+    {
+     "id": "w:feelings:bored",
+     "why": "বিরক্ত also means annoyed; s:feelings:4 therefore has একঘেয়ে লাগছিল."
+    },
+    {
+     "id": "w:describing:sad",
+     "why": "মন খারাপ is what people say, but it is a phrase used after the person (আমার মন খারাপ), not an adjective before a noun."
+    },
+    {
+     "id": "w:body:arm",
+     "why": "বাহু is the dictionary word for arm; in everyday speech people say হাত."
+    },
+    {
+     "id": "w:body:heart",
+     "why": "The everyday loan word হার্ট was preferred to the anatomical হৃৎপিণ্ড."
+    },
+    {
+     "id": "w:shopping:coin",
+     "why": "কয়েন was preferred to মুদ্রা, which is formal and also means currency."
+    },
+    {
+     "id": "w:weather:lightning",
+     "why": "বিদ্যুৎ also means electricity; people usually say the phrase বিদ্যুৎ চমকানো."
+    },
+    {
+     "id": "w:environment:lake",
+     "why": "হ্রদ is the standard word, but people often say লেক; t:weekend:2 has লেকে যাব."
+    },
+    {
+     "id": "s:nature:1",
+     "why": "সূর্য গরম is short and a little bookish for \"The sun is hot\"."
+    },
+    {
+     "id": "s:people:3",
+     "why": "সে is used for the older sister; many speakers would say উনি or ও."
+    },
+    {
+     "id": "s:questions:3",
+     "why": "উনি কে? is used, because that is how people ask about an unknown woman; the word list has সে."
+    },
+    {
+     "id": "s:health:1",
+     "why": "মাথাব্যথা হচ্ছে is natural, but মাথা ধরেছে or মাথা ব্যথা করছে may be more usual; see also t:doctor:2."
+    },
+    {
+     "id": "s:community:4",
+     "why": "দয়ালু means kind in the sense of merciful; for neighbours people may prefer খুব ভালো or আন্তরিক."
+    },
+    {
+     "id": "s:feelings:7",
+     "why": "আপনার অনেক দয়া is an idiom for \"you are very kind\"; check that it does not sound old-fashioned to young speakers."
+    },
+    {
+     "id": "t:doctor:6",
+     "why": "Address to a woman doctor: ডাক্তার ম্যাডাম; ডাক্তার আপা or only ম্যাডাম are other possibilities."
+    },
+    {
+     "id": "t:interview:4",
+     "why": "চাচা is the Muslim and Bangladeshi word for the father's brother; Hindus say কাকা."
+    },
+    {
+     "id": "t:restaurant:3",
+     "why": "আর পানীয় কী নেবেন? is a polite waiter's question, a little formal."
+    },
+    {
+     "id": "t:photo:1",
+     "why": "এটা কে? for a girl in a photo is colloquial; এই মেয়েটা কে? is the alternative."
+    },
+    {
+     "id": "n:Ravi",
+     "why": "Written রবি, the usual Bengali form of the Indian name; রাভি would be closer to the English sound."
+    },
+    {
+     "id": "n:Teacher",
+     "why": "শিক্ষিকা was chosen because the note says a woman; many people in Bangladesh now use শিক্ষক for both."
+    },
+    {
+     "id": "d:13",
+     "why": "Reading help tero; some speakers say tæro. The open or closed o and e in the reading help (for example hrod, āhôto, durbôl, bipôd) also need a native ear."
+    },
+    {
+     "id": "x:polite",
+     "why": "App labels need a look in context: সম্মান দিয়ে বললে, একাধিক (x:plural), আরও (x:also), পড়ার জন্য (x:reads)."
+    }
+   ]
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "w:feelings:bored",
+     "severity": "serious",
+     "problem": "বিরক্ত means annoyed or irritated. A learner who says আমি বিরক্ত tells people that he is annoyed with them, not that he has nothing interesting to do. The course's own sentence s:feelings:4 uses the right expression, একঘেয়ে লাগছিল, so the word list should give the same one (a phrase, like মন খারাপ for sad). The reason in the @keep line for this id (\"the usual word\") is not true and must change too.",
+     "new_line": "w:feelings:bored | একঘেয়ে লাগা | r=ækgheye lāgā | also=বোর লাগা; বোর হওয়া"
+    },
+    {
+     "id": "w:places:toilet",
+     "severity": "minor",
+     "problem": "পায়খানা in 'also' is also the ordinary word for excrement and for a bowel movement. A learner who asks a stranger for the পায়খানা sounds crude, so it should not be offered as an equal everyday word.",
+     "new_line": "w:places:toilet | টয়লেট | r=ṭôyleṭ | also=বাথরুম; শৌচাগার"
+    },
+    {
+     "id": "d:13",
+     "severity": "minor",
+     "problem": "Reading help: the first vowel of তেরো is the open æ (the Wiktionary data in the project has /t̪æɹo/), as in এগারো = ægāro.",
+     "new_line": "d:13 | তেরো | r=tæro"
+    },
+    {
+     "id": "u:time",
+     "severity": "minor",
+     "problem": "Reading help: before the final য় the vowel is the open ô, as the file itself writes in nôy, chôy, bhôy, hôy and poricôy. The Wiktionary data in the project also gives an open second vowel first (/ʃomɔe̯/).",
+     "new_line": "u:time | সময় | r=śômôy"
+    },
+    {
+     "id": "w:time:time",
+     "severity": "minor",
+     "problem": "Reading help: same as u:time, the vowel before the final য় is the open ô.",
+     "new_line": "w:time:time | সময় | r=śômôy"
+    },
+    {
+     "id": "w:time:always",
+     "severity": "minor",
+     "problem": "Reading help: the last vowel is the open ô (the Wiktionary data in the project has /ʃɔbʃɔmɔe̯/).",
+     "new_line": "w:time:always | সবসময় | r=śôbśômôy"
+    }
+   ],
+   "remarks": "I read ben.txt, the worksheet and the rule lines of words.txt, sentences.txt and texts.txt. I checked all 591 u:, w:, d:, n: and x: lines, and compared the vowels of the reading help with the Wiktionary IPA in data/_cache/langcourse/dict_ben.jsonl.gz where a word had one. Many of those IPA entries look machine-made, so I reported a difference only where I judged the file wrong. The other lines have no mistake that I could find. I found no missing r=, no wrong field and no undeclared double word inside a topic. I am an AI editor, not a human native speaker.\n\n@ lines, to change by hand (not in the corrections list, because they are not text ids):\n1. @keep w:feelings:bored must follow the new text. Proposal: \"@keep w:feelings:bored | what people say when they have nothing interesting to do; বিরক্ত means annoyed and হয়রান worn out\". The word বোর may need a place in an @known line.\n2. The @convention line on -টা says that persons take জন, but the next convention line and t:photo:6 have আমার একটা বোন আছে, which is natural. Proposal for the end of that sentence: \"but persons mostly take জন (একজন ডাক্তার); in everyday speech -টা is also used for children and close relatives (একটা বোন)\".\n3. @keep w:time:afternoon calls বিকাল \"the older form\". It is a normal form today, above all in Bangladesh. Better: \"both forms are used today; বিকাল is usual in Bangladesh\". The same holds for ভিজা in @keep w:weather:wet.\nAll @same_word decisions are true.\n\nIf the reading of সময় is changed, change it in the sentences too: s:time:5, s:environment:4, t:ticket:5, t:phone:3, t:library:5 (śômôymôto) and t:water:6. I am sure of the open vowel before য়. For the first vowel, Wiktionary has a closed o in the word alone and an open ô in সবসময়; I kept the ô of the file.\n\nSeen by the way, outside my ids: t:farm:5 has biśrām, but the file's own convention (s before r) gives bisrām.\n\nStyle only, not a mistake: u:shopping would sound a little more natural as কেনাকাটা ও টাকাপয়সা."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "s:clothes:2",
+     "severity": "minor",
+     "problem": "\"too small\" is given as \"বেশি ছোট\". In this file \"too\" is always \"খুব বেশি\" (s:describing:1, s:shopping:2), and \"বেশি\" + adjective alone means the comparative (s:environment:8 \"বেশি পরিষ্কার\" = cleaner). A learner will therefore read \"বেশি ছোট\" as \"smaller\". \"খুব বেশি ছোট\" is clear, natural and consistent.",
+     "new_line": "s:clothes:2 | এই জুতাগুলো আমার জন্য খুব বেশি ছোট। | r=ei jutāgulo āmār jonno khub beśi choṭo."
+    },
+    {
+     "id": "s:environment:3",
+     "severity": "minor",
+     "problem": "A finished action with a definite, distant time (\"last year\") normally takes the -ছিলাম past in Bengali. The present perfect with গত বছর is heard, but it is not the form to teach. The file itself uses -ছিলাম for the same kind of sentence (s:travel:7, t:train:1, t:email:4).",
+     "new_line": "s:environment:3 | গত বছর আমরা একটা গাছ লাগিয়েছিলাম। | r=gôto bôchor āmrā ækṭā gāch lāgiyechilām."
+    },
+    {
+     "id": "t:weekend:7",
+     "severity": "minor",
+     "problem": "\"ভালো!\" alone as a happy reaction to a plan is a word-for-word copy of English \"Good!\". Speakers say \"খুব ভালো!\" here, as already used in t:ticket:5.",
+     "new_line": "t:weekend:7 | খুব ভালো! আমি কিছু খাবার নিয়ে আসব। | r=khub bhālo! āmi kichu khābār niye āśbo."
+    }
+   ],
+   "remarks": "I read all 420 s: and t: lines and the w: lines against sentences.txt and texts.txt. The quality is high: I found no serious mistakes. Meaning, আপনি/তুমি, respectful verb forms for parents and strangers, spelling, punctuation and reading help are correct and consistent. A script check found no duplicate ids, no Latin letters in the Bengali texts, and matching word counts and end punctuation between each text and its reading help. The only woman's form that is needed (s:jobs:1 ছাত্রী) is present.\n\nOptional points, not mistakes, so I did not list them as corrections:\n1. s:technology:8 \"খবরটা\" sounds like one particular piece of news that both people know. For the news in general people would say \"আজকের খবর পড়েছ?\".\n2. s:people:3 uses সে for an older sister, although the third @convention line says older people are spoken of with উনি. সে or ও for a sister is normal in daily speech, so the sentence can stay.\n3. s:environment:8 \"গ্রামের বাতাস বেশি পরিষ্কার\" would be slightly more idiomatic than \"গ্রামে বাতাস ...\", but both are correct.\n4. t:interview:4 uses চাচা, which is the usual word in Bangladesh and among Muslims; in West Bengal many people say কাকা. The first @convention line could mention this pair."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 9,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "w:environment:lake",
+     "why": "Reading help hrod (closed o) is kept because of the usual rule for an initial consonant with r; the project's Wiktionary IPA has an open vowel (hrôd). The same reading stands in s:environment:6 and t:water:5. Needs a native ear."
+    },
+    {
+     "id": "w:time:time",
+     "why": "The vowel before the final য় is now open (śômôy), as the IPA data says. For the first vowel the data is split: closed o in the word alone, open ô in সবসময়. The file keeps ô in both."
+    },
+    {
+     "id": "w:feelings:bored",
+     "why": "একঘেয়ে লাগা is right for 'having nothing interesting to do' and matches s:feelings:4, but it is a phrase used with the person in the -র form (আমার একঘেয়ে লাগছে), not an adjective. Bengali has no simple everyday adjective for this."
+    },
+    {
+     "id": "w:greetings:good afternoon",
+     "why": "Same word as hello (হ্যালো). Real greetings depend on religion (আসসালামু আলাইকুম, নমস্কার), so a native speaker should confirm the neutral choice."
+    },
+    {
+     "id": "w:people:grandmother",
+     "why": "দাদি is the Bangladeshi and Muslim word; Hindu families in India say ঠাকুমা (given in 'also'). The same split applies to চাচা / কাকা in t:interview:4, now named in the first @convention line."
+    },
+    {
+     "id": "s:people:3",
+     "why": "সে for an older sister is normal in daily speech and was kept; some speakers would say উনি or ও. The @convention line now says this openly."
+    },
+    {
+     "id": "s:technology:8",
+     "why": "খবরটা can sound like one particular piece of news; আজকের খবর would be clearer for the news in general, but it adds 'today's'. Editor 2 called this optional, so the text was kept."
+    },
+    {
+     "id": "t:clothes:3",
+     "why": "পরে দেখতে (to try on) is the usual shop phrase, but পরে is written like the word for 'later'; the reading help pore separates the two. Kept."
+    },
+    {
+     "id": "t:doctor:6",
+     "why": "ডাক্তার ম্যাডাম is a correct address to a woman doctor; only ম্যাডাম or ডাক্তার আপা may be more usual, depending on the country."
+    },
+    {
+     "id": "x:also",
+     "why": "The app labels আরও (x:also) and একাধিক (x:plural) are correct, but should be seen in the app; এছাড়াও and বহুবচন are alternatives."
+    }
+   ],
+   "summary": "data/langcourse/core/ben.txt is finished. The last run of the check, with the translation model, gives 1,011 texts, form_errors 0 and open_flags 0. None of the 9 proposed corrections was in the file yet. I checked each one against the worksheet, the rules at the top of the master files and the project's IPA data, accepted all 9 and rejected none.\n\nEDITOR 1 (6 accepted)\n- w:feelings:bored is now একঘেয়ে লাগা, because বিরক্ত means annoyed.\n- পায়খানা is removed from the \"also\" words of w:places:toilet.\n- Reading help: d:13 is tæro; সময় is śômôy and সবসময় is śôbśômôy.\n\nEDITOR 2 (3 accepted)\n- s:clothes:2 now has খুব বেশি ছোট.\n- s:environment:3 now has লাগিয়েছিলাম.\n- t:weekend:7 now has খুব ভালো!\n\nCHANGES THAT FOLLOW FROM THE EDITORS' REMARKS\n- The new reading of সময় is also in s:time:5, s:environment:4, t:ticket:5, t:phone:3, t:library:5 and t:water:6.\n- t:farm:5 now reads bisrām, as the file's own convention and the IPA for শ্র say.\n- s:environment:8 is now গ্রামের বাতাস বেশি পরিষ্কার, which is more idiomatic (an optional point of editor 2).\n- Three @convention lines are more exact: চাচা / কাকা, সে for an older sister, and -টা with children and close relatives.\n- The @keep reasons for bored, afternoon and wet were wrong or misleading and are corrected.\n- বোর is added to @known.\n\nCHECK\n- The run recorded before this was made without the translation model, so the sentences had no meaning check until now.\n- The model run opened 42 new flags. I read all of them and found no mistake in the Bengali: the model drops the second sentence of a line, guesses he or she for সে, or misreads single words such as কলসি, ঝাল and ফোটান. Each has its own @keep reason.\n- In total 108 texts are flagged and kept with a reason: 66 words that are in no dictionary and these 42 texts.\n\nOTHER POINTS\n- The English of s:shopping:6 in the master is now \"A kilo of tomatoes, please.\"; the worksheet still has the older wording. The Bengali fits both.\n- I changed only ben.txt by hand. The check rewrote its own report, runs/langcourse/check/ben.json. I used no git command that changes anything (I only looked at the log and status).\n- No native speaker has read the texts; the uncertain list shows what one should look at first.\n- The audit was built last, with the file unchanged since the final check: 591 words, 420 sentences and 28 planted mistakes in data/_cache/langcourse/audit/9007-ben. I did not open the key.\n- No facts here came from memory."
+  }
+ }
+}

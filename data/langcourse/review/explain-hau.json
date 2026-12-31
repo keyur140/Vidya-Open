@@ -1,0 +1,66 @@
+{
+ "language": "hau",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "I translated all 499 explanation texts of the English course into Hausa and wrote them to data/langcourse/bank/hau.txt. The check `python3 -m vidya.langcourse.check --explain hau --no-model` gives missing 0, form_errors 0 and open_flags 0. Two texts are still flagged and kept with a reason: 3b4a8fd149 (only the \"/\" between two English answers) and bbede049e6 (only the letter \"s\"). Every key appears once, and every {n} is used exactly as often as in the English.\n\nChoices, recorded in 6 @convention lines at the top of the file:\n- Address: \"ku\" everywhere, which is polite and the same for every gender. It is also used in the example sentences with \"you\", where core/hau.txt uses ka/ki for one person. Goals start with \"Za ku iya ...\", to follow the label \"Bayan wannan darasin\".\n- School words:\n  - Word types: verb = aikatau, describing word = kalmar sifa, sentence = jimla, plural = jam'i, singular = tilo, form = siga, negative = korewa.\n  - Letters and sounds: letter = harafi, vowel = wasali/wasula, consonant = harafin baƙi/baƙaƙe, part of a word = gaɓa.\n  - Marks: full stop = aya, comma = wakafi.\n- Tenses: present = lokacin yanzu, present simple = lokacin yanzu na yau da kullum, past = lokacin da ya wuce, future = lokaci mai zuwa, third form = siga ta uku.\n- Several English fragments look like Hausa words (\"a\", \"an\", \"in\", \"can\", \"to\", \"me\"). In the rules about these words I put \"kalmar\" (the word) in front where a reader could mix them up.\n\nPoints for a reviewer:\n- The meaning check with the translation model was not run, because the task said --no-model. It will probably flag some grammar words (aikatau, gaɓa, tilo) that it may not know.\n- About 215 correct word forms that the spelling list does not know are in @known lines. I collected these from the check's flags and read them in the filled-in sentences.\n- \"aikatau\" was chosen over \"fi'ili\" as the school word I believe is current, but the project dictionary lists only fi'ili. A native speaker should confirm it.\n\nMy part files are work folder/hau/bank0.txt to bank3.txt. I changed no other source file; the check also wrote its usual report to runs/langcourse/check/explain_hau.json. I used no network, and git only to read the status."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "a998b51c13",
+     "severity": "serious",
+     "problem": "'ya tafi da duwatsun' is first read as 'took the stones away' (tafi da = take away), so the question seems to ask where the water took the stones, and the learner may choose the wrong answer. The time clause must stand first with 'lokacin da', so that the question about the water is clear.",
+     "new_text": "Lokacin da duwatsun suka faɗa cikin tulun, ina ruwan ya tafi?"
+    },
+    {
+     "key": "279fc6c015",
+     "severity": "minor",
+     "problem": "'mene ne ku' asks 'what (thing) are you?' and sounds rude when said to a person, and 'wane ne' is singular and does not agree with 'ku' (su wane ne). A teacher says 'introduce yourself and say something about yourself', which covers the sentences of the lesson (doctor, student, tired).",
+     "new_text": "Za ku iya gabatar da kanku, kuma ku faɗi wani abu game da kanku."
+    },
+    {
+     "key": "1a6cf1e7b8",
+     "severity": "minor",
+     "problem": "With the fragment filled in, 'Yadda ake cewa a'a da not' reads as 'how to say a'a and not', because 'da' also means 'and'. The lesson is about the negative, which is called 'korewa' everywhere else. The new title is short and is built like 'Yin tambaya da {0}'.",
+     "new_text": "Yin korewa da {0}"
+    },
+    {
+     "key": "9cb4136187",
+     "severity": "minor",
+     "problem": "'abin da akwai' is not a correct relative clause; 'akwai' needs 'ke' (or 'yake') after 'abin da'.",
+     "new_text": "Za ku iya faɗar abin da ke akwai a wani wuri."
+    },
+    {
+     "key": "169c336e41",
+     "severity": "minor",
+     "problem": "'sunan da ake kiran mutanen ƙasar' is incomplete: the name is what people are called by, so the relative clause needs 'da shi' at the end.",
+     "new_text": "Idan ana tambayar ƙasar da kuke 'yan ƙasarta, fom da yawa suna buƙatar sunan da ake kiran mutanen ƙasar da shi, ba sunan ƙasar ba: {0}."
+    },
+    {
+     "key": "a42002c4f1",
+     "severity": "minor",
+     "problem": "'mafi' is singular, but 'sautukan' is plural (it would need 'mafiya'). The simple relative clause is correct and easier for children.",
+     "new_text": "Za ku iya faɗar sautukan baƙaƙe da suka fi muhimmanci."
+    },
+    {
+     "key": "a0d67c50f4",
+     "severity": "minor",
+     "problem": "'Eh, ita ce' answers the question 'is it her?', not 'is she your sister?'. The natural short answer repeats the word, as in the other examples (Eh, yana aiki a nan).",
+     "new_text": "Ita 'yar'uwarku ce? Eh, 'yar'uwata ce."
+    }
+   ],
+   "remarks": "All three files were read completely, and all 499 texts were checked with every set of fragments filled in. Keys and placeholders match the English file, with no missing or extra key. The translation is good: natural, polite and neutral, with 'ku' everywhere and the same school words throughout (aikatau, kalmar sifa, wasali, harafin baƙi, gaɓa, jam'i, tilo, siga, korewa, aya, wakafi). The writer asked about 'aikatau' or 'fi'ili' for verb: 'aikatau' is the usual word in today's school grammar and should stay. One correction is serious (a998b51c13, a question that can be misread); the other six are about grammar or naturalness. No change to the @convention or @keep lines is needed, and the new texts use no word outside the normal vocabulary; if the spelling check does not know 'gabatar', add it to a @known line. This is an AI review; no native speaker has checked it. The same result is saved in work folder/hau/res_explain_review.json; no other project file was changed."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 7,
+   "rejected": [],
+   "summary": "The Hausa explanations in data/langcourse/bank/hau.txt are finished: 499 texts, missing 0, form_errors 0, open_flags 0 in the last full check (with the translation model).\n\nI read all 499 texts next to the English with the fragments filled in. I accepted all 7 proposed corrections and applied them unchanged; none was wrong:\n- a998b51c13: the question about the water is now clear. This was the only serious one.\n- 279fc6c015, 1a6cf1e7b8, 9cb4136187, 169c336e41, a42002c4f1, a0d67c50f4: grammar or naturalness.\n\nI changed two more texts after reading the flags:\n- 633afc4557: the old text could be read as \"a thing we already mentioned\". It is now \"Idan muka ambaci abu ɗaya a karo na farko, muna saka kalmar {0} ko {1} kafin sunansa.\"\n- 9258020f40: \"duk daidai ne\" could be read as \"both are the same\" instead of \"both are correct\". It now starts \"Kowace daga cikin sigogin biyu daidai ce.\"\n\nThe first check flagged 46 texts (44 open), and I read each one:\n- \"gabatar\" went into an @known line. It is a correct word that the spelling list did not have.\n- 41 texts have a new \"@keep\" line with a reason. In most of them the model left out a sentence or did not know a school word such as aikatau, wasali, korewa, siga or aya.\n- The older @keep for bbede049e6 (the letter s) is no longer needed, because vidya/langcourse/check.py changed during my work (not by me) and now allows letters that the English names. I left the line in; it does no harm.\n\nThe audit build ran after the last edit: 499 texts, 28 planted mistakes, written to data/_cache/langcourse/audit/9215-hau/part_a_explanations.txt.\n\nLimits:\n- This is an AI review; no native speaker has checked the texts. The writer asked for a native speaker to confirm \"aikatau\" (instead of \"fi'ili\") for verb. I kept \"aikatau\", as the editor advised.\n- The check also reports 2088 missing texts of other courses. They are not part of this task."
+  }
+ }
+}
