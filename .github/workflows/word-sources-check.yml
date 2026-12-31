@@ -1,0 +1,22 @@
+# Vidya Open: licence and robots check of the official word sources approved by the author on 27 Dec 2026 (D83).
+# Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.
+# Reads only robots.txt and the licence or terms page of each source; nothing is downloaded beyond them and nothing is written to the repository.
+name: word-sources-check
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: word-sources-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Read robots.txt and the licence pages
+        run: python3 scripts/wordsources/check.py

@@ -471,3 +471,11 @@ The AI service can now be used from GitHub to help with the next languages, and 
 
 ### In plain words
 A Spanish learner who opened "Days and months" saw weekday names in Pashto and month names in Chinese. Now every language shows its own.
+
+## 27 Dec 2026: licence and robots check of official word sources (D83)
+- New: `.github/workflows/word-sources-check.yml`, `scripts/wordsources/check.py`, `tests/test_wordsources.py`.
+- The author approved the open sources of the draft list on 27 Dec at 13:09; the check reads only robots.txt and licence pages.
+- No app file, lesson, registered file or PDF was changed.
+
+### In plain words
+A small program checks what each official word list allows before any of it is used.
