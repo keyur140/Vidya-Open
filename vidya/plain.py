@@ -192,7 +192,7 @@ def summary(R=None, e2e=None, a11y=None) -> list[tuple[str, str]]:
                     "reading texts, the same in every language, so you can learn any of them from any other), "
                     f"{t.get('basics course', 0)} basics courses, {t.get('word course', 0)} word courses, and {t.get('information only', 0):,} languages "
                     "where the app honestly says there is not yet enough data instead of guessing. "
-                    f"{len(les)} of the full courses also have step-by-step lessons about writing, sounds and grammar ({min(les, default=0)} to {max(les, default=0)} lessons each). The English lessons are explained in "
+                    f"{'All the' if len(les) == t.get('full course') else str(len(les)) + ' of the'} full courses also have step-by-step lessons about writing, sounds and grammar ({min(les, default=0)} to {max(les, default=0)} lessons each). The English lessons are explained in "
                     f"{sum(bool(v.get('explanations')) for v in C.values())} languages; the lessons of the other languages are explained mostly in English for now, and the app says so. "
                     "AI wrote the full courses; dictionaries, programs and separate AI readers checked them; no native speaker has checked them yet, and every course says so (DECISIONS.md D90)."
                     + (f" So that letters do not show as empty boxes, the app carries {FN['fonts_bundled']} free Noto fonts for "

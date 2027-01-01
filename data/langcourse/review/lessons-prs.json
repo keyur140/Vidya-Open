@@ -1,0 +1,1596 @@
+{
+ "language": "prs",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lessons": 46,
+   "questions": 241,
+   "new_sentences": 126,
+   "uncertain": [
+    {
+     "lesson": "letters4",
+     "why": "Names of the letters are given in one usual Afghan form (toy, zoy, sad, zad, he for both h-letters). Schools also use longer names such as 'he of hawz' and 'he of two eyes'; a native speaker should confirm the choice."
+    },
+    {
+     "lesson": "letters3",
+     "why": "The example word for the rare letter zh is zhala with the meaning 'hail' (Afghan use). In Iran the same word means 'dew'. It is not in the shared word list."
+    },
+    {
+     "lesson": "many",
+     "why": "Rule taught: things in the plural take a singular verb (as in core/prs.txt). Many speakers also use the plural verb; the questions avoid asking about this variant."
+    },
+    {
+     "lesson": "numbers",
+     "why": "300 is written as two words (si sad) and 200 as one (dusad, as in the core file). 18 and 19 follow the core file (hajdah, nuzdah); the variants hazhdah and nawzdah are not mentioned."
+    },
+    {
+     "lesson": "time",
+     "why": "'hasht baja' is given as an equally correct way to say 'eight o'clock'. The start dates of the Afghan months can differ by one day from year to year, so the table says 'around'. Quarter hours are only taught with minutes, because the regional forms differ."
+    },
+    {
+     "lesson": "me / compare",
+     "why": "The shared sentence says the object word ra is not used with things in general, but the shared example 'I like spring more than autumn' has it. A note in 'compare' explains this; a native speaker should check that the note is enough."
+    },
+    {
+     "lesson": "can",
+     "why": "'rafta metawanam' is taught first and 'metawanam birawam' as the written variant, following the convention in core/prs.txt."
+    },
+    {
+     "lesson": "spoken",
+     "why": "The short forms of Kabul speech (as, da, mera, mekuna, mega, mexaya, mesha, shar, char) are given only as sounds. Vowels differ between regions, and first-person short forms were left out because I was not sure of them."
+    },
+    {
+     "lesson": "polite",
+     "why": "The greeting 'manda nabashed' is described as a greeting for somebody who is working; it is also used more widely. 'kaka' and 'khala' for older people are common, but may sound too familiar in very formal situations."
+    },
+    {
+     "lesson": "all lessons",
+     "why": "The check was run with --no-model as asked, so the 50 own example sentences have not had the machine check of their meaning (examples_not_checked: 50)."
+    }
+   ],
+   "summary": "The Dari course is written in data/langcourse/lessons/prs.txt: 46 lessons and 241 questions. That is one more than the suggested 35 to 45. lesson_check prs --no-model reports 0 form errors and 0 open flags. 17 flags are kept with a reason, and 32 correct forms that the word lists lack are listed under @known. Of 727 explanation texts, 554 are shared and 126 are new by the check's count.\n\nPlan: letters (9): writing, letters1, joined, letters2, letters3, letters4, vowels, sounds, readwords. first (12): hello, who, thisthat, things, many, links, describe, mine, have, no, yesno, questions. daily (10): everyday, ownforms, me, where, going, numbers, time, want, can, please. tenses (5): now, past, was, perfect, future. more (7): compare, join, if, which, twoverbs, wordbuild, spoken. reading (3): story (reads the text crow), polite, goon.\n\nOwn lessons outside the shared plan: ownforms, perfect, spoken. Left out from the plan: letters5, tones, and stress as a separate lesson (it is part of readwords), plus the part 1b lessons that do not fit Dari (articles, classes, measure, cases, aspect, doer, reflexive, focus).\n\nAll 32 letters are taught with sound, an example word and, in a second table, their joined forms. The extra signs, the silent small hamza, the half space and the digits are covered too. A script compared every reading with core/prs.txt: the only differences are the capital letters that mark the strong part of a word in readwords.\n\nI re-read the lessons as a learner and as a strict teacher. I replaced questions with a second possible right answer, for example on the linking sound in 'describe', and wrong options that are correct in everyday Dari. No native speaker has seen the text, and the meaning of the 50 own example sentences has not been machine-checked because of --no-model.\n\nThe parts are in work folder/prs/ (head.txt, prs_1.txt to prs_4.txt); there <J> stands for the joiner U+200D, which is put in when the parts are joined. I changed no other file of the repository by hand. The check itself writes its report to runs/langcourse/check/lessons_prs.json. I used neither git nor the network."
+  },
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "spoken",
+     "severity": "serious",
+     "line": "q: ~Which word do you write when you hear {0}? | در [?]* | ده [?] | دو [?] || [da]",
+     "problem": "Two answers are right. In everyday Kabul speech the number ده \"ten\" [dah] is also said [da], because the last h is dropped. The spoken form of در is even often spelled ده (see the @convention line in core/prs.txt: \"ده for در\"). The word به is said [ba] and is really wrong.",
+     "new_line": "q: ~Which word do you write when you hear {0}? | در [?]* | به [?] | دو [?] || [da]"
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "q: عمر داکتر است. امینه ___ داکتر است. [umar dāktar ast. amīna ___ dāktar ast.] | هم [ham]* | یا [yā] | که [ki]",
+     "problem": "The wrong answer که also gives a possible sentence: in speech که after a name is used for emphasis (امینه که داکتر است = \"but Amina IS a doctor, you know\"). With را the sentence is wrong for everybody.",
+     "new_line": "q: عمر داکتر است. امینه ___ داکتر است. [umar dāktar ast. amīna ___ dāktar ast.] | هم [ham]* | یا [yā] | را [rā]"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "q: موتر از بایسکل ___ است. [mōtar az bāysikil ___ ast.] | کلان‌تر [kalāntar]* | کلان [kalān] | کلان‌ترین [kalāntarīn]",
+     "problem": "In spoken Dari از ... کلان است without -تر is really used for a comparison (دو سال از من کلان است = \"two years older than me\"), so the answer کلان is not wrong for every speaker. With کوچک the sentence is wrong in form and in meaning.",
+     "new_line": "q: موتر از بایسکل ___ است. [mōtar az bāysikil ___ ast.] | کلان‌تر [kalāntar]* | کوچک [kōčak] | کلان‌ترین [kalāntarīn]"
+    },
+    {
+     "lesson": "polite",
+     "severity": "minor",
+     "line": "m: ببخشید، نام تو چیست؟ [bibaxšēd, nām-i tu čīst?] => ببخشید، نام شما چیست؟ [bibaxšēd, nām-i šumā čīst?] || This is the form for a friend. Here we need the polite form.",
+     "problem": "The \"wrong\" sentence is right when somebody speaks to a child; nothing in it says who is meant (GUIDE rule 10: the sentence must name the person clearly). With داکتر صاحب, which this lesson teaches, it is clear that the polite form is needed.",
+     "new_line": "m: داکتر صاحب، نام تو چیست؟ [dāktar sāhib, nām-i tu čīst?] => داکتر صاحب، نام شما چیست؟ [dāktar sāhib, nām-i šumā čīst?] || This is the form for a friend. Here we need the polite form."
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "p: We also use this verb for the family, for the body and for being ill: {0} || یک خواهر دارم. موهای دراز دارم. تب دارم. [yak xāhar dāram. mūhā-yi darāz dāram. tab dāram.]",
+     "problem": "Not true as it stands: for \"to be ill\" Dari uses \"to be\" (مریض هستم, as in the lessons no and yesno and in health:4), not داشتن. A learner would build مریض دارم. Only تب and سردرد are \"had\". The sentence of cmn.txt (\"for the family and for the body\") is true here with the same three examples; it needs a @keep line as in cmn.txt.",
+     "new_line": "p: We also use this verb for the family and for the body: {0} || یک خواهر دارم. موهای دراز دارم. تب دارم. [yak xāhar dāram. mūhā-yi darāz dāram. tab dāram.]"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: Ask {0} The usual answer is {1} || ساعت چند است؟ [sā'at čand ast?] || ساعت سه است. [sā'at si ast.]",
+     "problem": "Filled in, the sentence is not true: \"it is three o'clock\" is not the usual answer to \"what time is it?\", it is only an example. The shared sentence \"To say what time it is now, use {0}: {1}\" fits.",
+     "new_line": "p: To say what time it is now, use {0}: {1} || ساعت ... است [sā'at ... ast] || ساعت چند است؟ ساعت سه است. [sā'at čand ast? sā'at si ast.]"
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "p: When a word ends in {0}, add {1}: {2}. || ه [-a] || ‌ام، ‌ات، ‌اش [-am, -at, -aš] || خانه‌ام [xāna-am], خانه‌ات [xāna-at], خانه‌اش [xāna-aš]",
+     "problem": "The rule is incomplete: after ا the endings are یم، یت، یش. Every plural with -ها ends in ا, so without this line the learner builds wrong forms such as پاهاام for \"my feet\". The shared words and texts use these forms (پاهایم, بوت‌هایم, دندان‌هایش). Add a second line.",
+     "new_line": "p: When a word ends in {0}, add {1}: {2}. || ه [-a] || ‌ام، ‌ات، ‌اش [-am, -at, -aš] || خانه‌ام [xāna-am], خانه‌ات [xāna-at], خانه‌اش [xāna-aš]\np: When a word ends in {0}, add {1}: {2}. || ا [-ā] || یم، یت، یش [-yam, -yat, -yaš] || پاهایم [pāhāyam], دندان‌هایش [dandānhāyaš]"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "p: The letter {0} has two sounds: as in {1} and as in {2}. || ا [ā, a] || نان [nān] || اسپ [asp]",
+     "problem": "Not true: at the beginning of a word ا is also [i] and [u] (امروز, اتاق), as the lesson vowels says itself. No word of this lesson or the next ones before vowels begins with ا, so here only the sound [ā] is needed; the lesson vowels teaches the beginning of a word. Change the two table rows too.",
+     "new_line": "p: The letter {0} sounds as in {1}. || ا [ā] || نان [nān]"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "r: ا | [ā, a] | نام [nām] | =people:name",
+     "problem": "Goes with the correction of the sentence about ا: the two sounds are not the full list, and the example word shows only [ā].",
+     "new_line": "r: ا | [ā] | نام [nām] | =people:name"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "r: ا [ā, a] | ا | ‍ا | ‍ا",
+     "problem": "Goes with the correction of the sentence about ا. In the middle and at the end of a word ا is only [ā], never [a].",
+     "new_line": "r: ا [ā] | ا | ‍ا | ‍ا"
+    }
+   ],
+   "missing": [
+    "Ordinal numbers: اول [awwal], دوم [duwum], سوم [siwum], چهارم [čahārum] (first, second, third, fourth), and with them how to say a date. The shared texts use اول (روز اول, جملهٔ اول).",
+    "The short endings for the person who receives the action, written together with the verb: می‌بینمت [mēbīnamat]. The lesson future shows greetings:8 (فردا می‌بینمت!), but no lesson explains the ending. The shared sentence \"The short word is written together with the verb: {0}\" fits in the lesson me.",
+    "The form of داشتن after \"I want\", \"must\" and \"if\": داشته باشم [dāšta bāšam]. The learner knows only the rule with ب, which does not work for this very common verb.",
+    "Words for amounts: چقدر [čiqadr] (how much), زیاد [ziyād] as \"much, many\", کم [kam] (little, few), همه [hama] (all, everybody)."
+   ],
+   "remarks": "I read the whole lesson file and the basis files. I also compared the readings in the lessons with the readings in core/prs.txt by script, word by word where the words could be paired, and checked the other lines by eye: no reading is wrong or in another system. The forms of the verbs, the months with their starting days, the numbers, the letter names, the letter order and the joined forms are right. Singular است with things, هستند with people, خوش داشتن / دوست داشتن, رفته می‌توانم and the spoken forms are right for Dari of Afghanistan. The sentence m: امینه از عمر قدبلند است in the lesson compare may stay: in writing it is clearly wrong, although speech sometimes leaves out -تر. The points about spoken use (ده said as [da], که for emphasis, از ... کلان است) come from my knowledge of the language, not from the files, except the spelling ده for در, which core/prs.txt names. The same result is saved in work folder/prs/res_lessons_facts.json; no other file was changed."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "spoken",
+     "severity": "serious",
+     "line": "q: ~Which word do you write when you hear {0}? | در [?]* | ده [?] | دو [?] || [da]",
+     "problem": "Two right answers. In everyday speech the word for ten, ده, is also said without its last h, close to [da], and ده is at the same time the everyday spelling of در (the @convention line of core/prs.txt names it). So a learner who chooses ده is not wrong. Take از, which never sounds like this.",
+     "new_line": "q: ~Which word do you write when you hear {0}? | در [?]* | از [?] | دو [?] || [da]"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "p: The letter {0} has two sounds: as in {1} and as in {2}. || ا [ā, a] || نان [nān] || اسپ [asp]",
+     "problem": "False rule. Here the letter has \"two sounds\", [ā] and [a], but the lesson \"vowels\" says (rightly) that at the beginning of a word it stands for every short vowel: [a], [i], [u] (امروز imrōz, اتاق utāq). No word of the first letter lessons needs the sound [a] at the beginning, so teach only [ā] here and leave the beginning of a word to \"vowels\". (The two table lines below change with it.)",
+     "new_line": "p: The letter {0} sounds as in {1}. || ا [ā] || نان [nān]"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "r: ا | [ā, a] | نام [nām] | =people:name",
+     "problem": "Goes with the correction above: the example word shows only [ā], and [a] is not the only other sound.",
+     "new_line": "r: ا | [ā] | نام [nām] | =people:name"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "r: ا [ā, a] | ا | ‍ا | ‍ا",
+     "problem": "Goes with the correction above: same reading in all tables (letters4 also has [ā]).",
+     "new_line": "r: ا [ā] | ا | ‍ا | ‍ا"
+    },
+    {
+     "lesson": "letters4",
+     "severity": "minor",
+     "line": "p: In other places, this letter can be a very short stop in the throat: {0}. Many people do not say it. || ساعت [sā'at], بعد [ba'd]",
+     "problem": "Unclear when it is translated alone: \"In other places\" can mean other towns or countries, and \"this letter\" has no letter beside it. Name the letter and the place in the word.",
+     "new_line": "p: In the middle or at the end of a word, the letter {0} can be a very short stop in the throat: {1}. Many people do not say it. || ع ['] || ساعت [sā'at], بعد [ba'd]"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "p: To say your name, use {0}: {1} || نام من ... است [nām-i man ... ast] || نام من امینه است. [nām-i man amīna ast.]",
+     "problem": "Used before it is explained: the very first sentence has [-i] in the reading (nām-i man), but no letter shows it. The learner meets it again in \"thisthat\" (mādar-i man) and \"many\" (dōstān-i man) and gets the explanation only in \"links\". Two sentences that the course already has are enough here.",
+     "new_line": "p: To say your name, use {0}: {1} || نام من ... است [nām-i man ... ast] || نام من امینه است. [nām-i man amīna ast.]\np: Between the two words we use {0}: {1}. || [-i] || نام من [nām-i man]\np: We say this small sound, but we usually do not write it."
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "p: When a word ends in {0}, add {1}: {2}. || ه [-a] || ‌ام، ‌ات، ‌اش [-am, -at, -aš] || خانه‌ام [xāna-am], خانه‌ات [xāna-at], خانه‌اش [xāna-aš]",
+     "problem": "Gap: the rule covers words that end in a consonant and in -a, but not \"my books\", \"my hair\", \"my feet\". After ‌ها this is the most frequent case of all (کتاب‌هایم, بوت‌هایم). With the rules of the lesson the learner would write کتاب‌هام. New words for @known: کتاب‌هایم موهایت.",
+     "new_line": "p: When a word ends in {0}, add {1}: {2}. || ه [-a] || ‌ام، ‌ات، ‌اش [-am, -at, -aš] || خانه‌ام [xāna-am], خانه‌ات [xāna-at], خانه‌اش [xāna-aš]\np: When a word ends in {0}, add {1}: {2}. || ا، و [-ā, -ū] || یم، یت، یش [-yam, -yat, -yaš] || کتاب‌هایم [kitābhāyam], موهایت [mūhāyat]"
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "p: To say \"to have\", use {0}: {1} || داشتن [dāštan] || من یک موتر دارم. [man yak mōtar dāram.]",
+     "problem": "Used before it is explained: the learner reads \"use داشتن\" and the example has دارم, a word that looks different. Dictionary forms are explained only in \"everyday\", four lessons later. Show the form that is really used; داشتن then comes in the table of \"ownforms\" (see there).",
+     "new_line": "p: To say \"to have\", use {0}: {1} || دارم [dāram] || من یک موتر دارم. [man yak mōtar dāram.]"
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "p: After {0} we use the word for one thing: {1}. || چند [čand] || چند کتاب [čand kitāb]",
+     "problem": "Missing basic: چقدر (how much water, how much time). چند is taught for the number and the price only, and it cannot stand with things that are not counted. The reading text \"ticket\" also uses چقدر. This is a shared sentence.",
+     "new_line": "p: After {0} we use the word for one thing: {1}. || چند [čand] || چند کتاب [čand kitāb]\np: Use {0} for things we can count and {1} for things we cannot count. || چند [čand] || چقدر [čiqadr]"
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "ex: home:1, people:5, questions:5, questions:8, colours:1, weather:1",
+     "problem": "Example for the new line about چقدر (see above).",
+     "new_line": "ex: home:1, people:5, questions:5, questions:8, colours:1, weather:1\ne: چقدر نان داریم؟ [čiqadr nān dārēm?] => How much bread do we have?"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "p: Take away {0}, put {1} at the front and add the ending for the person: {2}. || -دن، -یدن [-dan, -īdan] || می‌ [mē-] || خوردن [xurdan] – می‌خورم [mēxuram], نوشیدن [nōšīdan] – می‌نوشم [mēnōšam]",
+     "problem": "Hard to follow: two endings stand in one rule, and every verb in -یدن also ends in -دن. A learner who takes away only -دن from نوشیدن gets نوشی- and writes می‌نوشیم, which means \"we drink\". Give one ending for each rule and say that the longer one goes away completely.",
+     "new_line": "p: Take away {0}, put {1} at the front and add the ending for the person: {2}. || -دن [-dan] || می‌ [mē-] || خوردن [xurdan] – می‌خورم [mēxuram], خواندن [xāndan] – می‌خوانم [mēxānam]\np: When the verb ends in {0}, take all of this ending away: {1}. || -یدن [-īdan] || نوشیدن [nōšīdan] – می‌نوشم [mēnōšam], خریدن [xarīdan] – می‌خرم [mēxaram]"
+    },
+    {
+     "lesson": "ownforms",
+     "severity": "minor",
+     "line": "r: کردن [kardan] | ~to do, to make | می‌کنم [mēkunam] | می‌کند [mēkunad]",
+     "problem": "Three of the most frequent verbs are missing in this table: شدن (used in \"can\", \"please\" and \"twoverbs\", but its meaning comes only in a row of \"spoken\"), خواستن (می‌خواهم comes in \"want\" without its dictionary form) and داشتن (the only one without می‌).",
+     "new_line": "r: کردن [kardan] | ~to do, to make | می‌کنم [mēkunam] | می‌کند [mēkunad]\nr: شدن [šudan] | ~to become | می‌شوم [mēšawam] | می‌شود [mēšawad]\nr: خواستن [xāstan] | =actions:want | می‌خواهم [mēxāham] | می‌خواهد [mēxāhad]\nr: داشتن [dāštan] | =actions:have | دارم [dāram] | دارد [dārad]"
+    },
+    {
+     "lesson": "ownforms",
+     "severity": "minor",
+     "line": "m: او به مکتب می‌روم. [ō ba maktab mērawam.] => او به مکتب می‌رود. [ō ba maktab mērawad.] || The verb does not fit the person.",
+     "problem": "Exception not named: \"everyday\" says that می‌ stands at the front of the form for now, but دارم has no می‌. Nothing in the course warns the learner. New word for @known or @keep: می‌دارم (wrong form on purpose).",
+     "new_line": "m: او به مکتب می‌روم. [ō ba maktab mērawam.] => او به مکتب می‌رود. [ō ba maktab mērawad.] || The verb does not fit the person.\nm: من یک خواهر می‌دارم. [man yak xāhar mēdāram.] => من یک خواهر دارم. [man yak xāhar dāram.] || Here we do not need {0}. || می‌ [mē-]"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "r: ~they | آن‌ها را [ānhā rā] | برای آن‌ها [barāy-i ānhā] | با آن‌ها [bā ānhā]",
+     "problem": "Used without explanation: برایت (technology:2 in \"future\"), برایم (food:3 in \"polite\") and می‌بینمت (greetings:8 in \"future\"). The learner knows these endings only on things (کتابم). A shared sentence explains it.",
+     "new_line": "r: ~they | آن‌ها را [ānhā rā] | برای آن‌ها [barāy-i ānhā] | با آن‌ها [bā ānhā]\np: The words for persons have a short form, which means the same: {0}. || برای من [barāy-i man] = برایم [barāyam], برای تو [barāy-i tu] = برایت [barāyat], تو را می‌بینم [tu rā mēbīnam] = می‌بینمت [mēbīnamat]"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "q: دکان ___ بانک و هوتل است. [dukān ___ bānk wa hōtal ast.] | بین [bayn-i]* | را [rā] | آیا [āyā]",
+     "problem": "Too easy to guess: را and آیا can never stand in this place, so the learner needs no place word to answer. The situation in words makes three real place words possible, and only one is right.",
+     "new_line": "q: ~The shop has the bank on one side and the hotel on the other side. Which word do you need? | بین [bayn-i]* | زیر [zēr-i] | پشت [pušt-i]"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "p: Use {0} for the beginning and {1} for the end: {2} || از [az] || تا [tā] || از خانه تا مکتب [az xāna tā maktab]",
+     "problem": "Vague, and misleading in translation: \"the beginning\" and \"the end\" of what? (Of a word, a story, a day?) The example is a way.",
+     "new_line": "p: Use {0} for the place where the way begins and {1} for the place where it ends: {2} || از [az] || تا [tā] || از خانه تا مکتب [az xāna tā maktab]"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "q: من مریض هستم. من ___ داکتر می‌روم. [man marīz hastam. man ___ dāktar mērawam.] | پیش [pēš-i]* | را [rā] | آیا [āyā]",
+     "problem": "Too easy to guess: را and آیا are no small words for a place at all. Use two that the learner knows from \"where\"; both are clearly wrong here.",
+     "new_line": "q: من مریض هستم. من ___ داکتر می‌روم. [man marīz hastam. man ___ dāktar mērawam.] | پیش [pēš-i]* | زیر [zēr-i] | روی [rōy-i]"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: For bigger numbers, say the hundreds first, then the rest: {0}. || 125 = صد و بیست و پنج [sad-u bīst-u panj]",
+     "problem": "Missing basic: first, second, third. Most other courses have this shared sentence here. The learner needs it for dates, lessons and floors, and the reading texts use روز اول and جملهٔ اول. New words for @known: دوم سوم چهارم پنجم.",
+     "new_line": "p: For bigger numbers, say the hundreds first, then the rest: {0}. || 125 = صد و بیست و پنج [sad-u bīst-u panj]\np: For the first, the second and the third in a row we say {0}. || روز اول [rōz-i awwal], روز دوم [rōz-i duwum], روز سوم [rōz-i siwum]\np: From four on, add {0} to the number: {1}. || -م [-um] || چهار [čahār] – چهارم [čahārum], پنج [panj] – پنجم [panjum]"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: After a word for an amount, the thing comes without a small word: {0}. || یک کیلو سیب [yak kīlō sēb], یک گیلاس آب [yak gēlās āb]",
+     "problem": "Missing: the small counting words دانه (things) and نفر (people). In a shop or a restaurant people often say دو دانه, not only the number, and the learner will hear it every day. The sentence is already used in another course.",
+     "new_line": "p: After a word for an amount, the thing comes without a small word: {0}. || یک کیلو سیب [yak kīlō sēb], یک گیلاس آب [yak gēlās āb]\np: Between the number and the thing there is often a small counting word: {0}. || دو دانه سیب [du dāna sēb], سه نفر داکتر [si nafar dāktar]"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: On a day of the week we say {0}: {1} || روز [rōz-i] || روز دوشنبه کار می‌کنم. [rōz-i dušanba kār mēkunam.]",
+     "problem": "Missing basic: امروز is taught nowhere in the lessons, فردا and دیروز come only in level A2. The lesson about days needs them (time:3 in this lesson begins with امروز). Shared sentence.",
+     "new_line": "p: On a day of the week we say {0}: {1} || روز [rōz-i] || روز دوشنبه کار می‌کنم. [rōz-i dušanba kār mēkunam.]\np: The words {0} mean today, tomorrow and yesterday. || امروز، فردا، دیروز [imrōz, fardā, dīrōz]"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: Many people also use the months in the next table. The year starts in spring, around 21 March.",
+     "problem": "Missing basic: the months January to December. Nearly all other courses have this table. Here the word \"also\" points to months that the learner has never seen, and the example time:8 has ماه می without any explanation. The Dari news use these names. Spelling and readings are those of the dictionary for Dari; اگست is also written for August. New words for @known: جنوری فبروری مارچ اپریل می جون جولای آگست سپتمبر اکتوبر نومبر دسمبر.",
+     "new_line": "th: Number | Month | Number | Month\nr: 1 | جنوری [janwarī] | 7 | جولای [jūlāy]\nr: 2 | فبروری [fibruwarī] | 8 | آگست [āgast]\nr: 3 | مارچ [mārč] | 9 | سپتمبر [siptimbar]\nr: 4 | اپریل [aprēl] | 10 | اکتوبر [aktōbar]\nr: 5 | می [may] | 11 | نومبر [nawimbar]\nr: 6 | جون [jūn] | 12 | دسمبر [disimbar]\np: For a date we say the day first, then the month: {0} || پنجم می [panjum-i may]\np: Many people also use the months in the next table. The year starts in spring, around 21 March."
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "p: With {0} we often leave out {1}: {2} || کردن [kardan] || ب [bi-] || می‌خواهم کار کنم. [mēxāham kār kunam.]",
+     "problem": "Missing basic: \"I like to read\". The lesson teaches خوش دارم only with a thing. Shared sentence; it belongs after the rule about ب, because the next verb needs it.",
+     "new_line": "p: With {0} we often leave out {1}: {2} || کردن [kardan] || ب [bi-] || می‌خواهم کار کنم. [mēxāham kār kunam.]\np: To say what you like to do, use {0}: {1} || خوش دارم [xuš dāram] || من خوش دارم کتاب بخوانم. [man xuš dāram kitāb bixānam.]"
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "p: To say that you need something, use {0}: {1} || ضرورت دارم [zarūrat dāram] || من به آب ضرورت دارم. [man ba āb zarūrat dāram.]",
+     "problem": "The pattern is not complete: this verb needs به before the thing. The learner who follows the rule says من آب ضرورت دارم. Show the whole pattern, as the lesson \"hello\" does with نام من ... است.",
+     "new_line": "p: To say that you need something, use {0}: {1} || به ... ضرورت دارم [ba ... zarūrat dāram] || من به آب ضرورت دارم. [man ba āb zarūrat dāram.]"
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "p: To say that something is not necessary, use {0}: {1} || لازم نیست [lāzim nēst] || لازم نیست بروید. [lāzim nēst birawēd.]",
+     "problem": "Missing basic: نباید (must not). Without it the learner has only لازم نیست as the negative of باید and will use it for things that are forbidden. Shared sentence. New word for @known: نباید.",
+     "new_line": "p: To say that something is not allowed, use {0}: {1} || نباید [nabāyad] || نباید اینجا بنشینید. [nabāyad īnjā binišīnēd.]\np: To say that something is not necessary, use {0}: {1} || لازم نیست [lāzim nēst] || لازم نیست بروید. [lāzim nēst birawēd.]"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "p: For the negative, put {0} first: {1} || ن [na-] || من نرفتم. [man naraftam.]",
+     "problem": "Exception not named: before آ the small word is نی, not ن. آمدن is in the table of this lesson, so the learner will build نآمدم; \"I did not come\" is an everyday sentence. Shared sentence. New word for @known: نیامدم.",
+     "new_line": "p: For the negative, put {0} first: {1} || ن [na-] || من نرفتم. [man naraftam.]\np: Before a vowel we write {0}: {1}. || نی [nay-] || آمدن [āmadan] – نیامدم [nayāmadam]"
+    },
+    {
+     "lesson": "perfect",
+     "severity": "minor",
+     "line": "p: With the negative form, {0} means \"not yet\": {1} || هنوز [hanōz] || قطار هنوز نرسیده است. [qatār hanōz narasīda ast.]",
+     "problem": "Missing and easily wrong: \"I have been ill since yesterday\" has the form for now, not the form of this lesson. Speakers of many languages will use the form of this lesson. Shared sentence; the conversation \"doctor\" has از دیروز.",
+     "new_line": "p: With the negative form, {0} means \"not yet\": {1} || هنوز [hanōz] || قطار هنوز نرسیده است. [qatār hanōz narasīda ast.]\np: When something started before and is still true, use the form for now with {0}: {1} || از [az] || من از دیروز مریض هستم. [man az dīrōz marīz hastam.]"
+    },
+    {
+     "lesson": "if",
+     "severity": "minor",
+     "line": "p: For the verb \"to be\" we use {0}: {1} || باشم، باشد [bāšam, bāšad] || اگر هوا خوب باشد، به پارک می‌رویم. [agar hawā xūb bāšad, ba pārk mērawēm.]",
+     "problem": "Exception not named: after اگر, باید and می‌خواهم the verb \"to have\" also has its own form. With the rule of the lesson (put ب) the learner builds بدارم, a form that nobody says. New words for @known: داشته باشم باشی.",
+     "new_line": "p: For the verb \"to be\" we use {0}: {1} || باشم، باشد [bāšam, bāšad] || اگر هوا خوب باشد، به پارک می‌رویم. [agar hawā xūb bāšad, ba pārk mērawēm.]\np: For the verb \"to have\" we use {0}: {1} || داشته باشم، داشته باشد [dāšta bāšam, dāšta bāšad] || اگر وقت داشته باشی، به پارک می‌رویم. [agar waqt dāšta bāšī, ba pārk mērawēm.]"
+    },
+    {
+     "lesson": "twoverbs",
+     "severity": "minor",
+     "line": "p: Use {0} when somebody does it, and {1} when it happens: {2} || کردن [kardan] || شدن [šudan] || من دروازه را باز می‌کنم. دروازه باز می‌شود. [man darwāza rā bāz mēkunam. darwāza bāz mēšawad.]",
+     "problem": "Misleading in translation: \"when it happens\" will be understood as a time. What is meant is \"without a person who does it\".",
+     "new_line": "p: Use {0} when a person does something, and {1} when it happens by itself: {2} || کردن [kardan] || شدن [šudan] || من دروازه را باز می‌کنم. دروازه باز می‌شود. [man darwāza rā bāz mēkunam. darwāza bāz mēšawad.]"
+    },
+    {
+     "lesson": "spoken",
+     "severity": "minor",
+     "line": "r: این [īn] | [ī] | =smallwords:this",
+     "problem": "Missing: the word for \"no\" that the learner will hear every day in Kabul is نی [nē], not نه. The course never shows it. (Reading from the dictionary, Kabul pronunciation.)",
+     "new_line": "r: این [īn] | [ī] | =smallwords:this\nr: نه [na] | [nē] | =greetings:no"
+    }
+   ],
+   "missing": [
+    "how much (things we cannot count): چقدر; lines given in \"questions\"",
+    "today, tomorrow, yesterday in level A1: امروز، فردا، دیروز; line given in \"time\"",
+    "the months January to December and the date; lines given in \"time\"",
+    "first, second, third: اول، دوم، سوم; lines given in \"numbers\"",
+    "the counting words دانه and نفر; line given in \"numbers\"",
+    "to like to do something: خوش دارم + verb; line given in \"want\"",
+    "must not: نباید; line given in \"can\"",
+    "my books, your hair (short endings after a vowel): کتاب‌هایم; line given in \"mine\"",
+    "the short endings for persons: برایم، برایت، می‌بینمت; line given in \"me\"",
+    "to become, to want, to have as verbs with their own forms (and no می‌ with دارم); lines given in \"ownforms\"",
+    "did not come: نیامدم; line given in \"past\"",
+    "since (form for now): من از دیروز مریض هستم; line given in \"perfect\"",
+    "to have after if, must and want: داشته باشم; line given in \"if\"",
+    "the everyday word for no: نی; line given in \"spoken\""
+   ],
+   "remarks": "I read all 1385 lines and every question with each wrong answer in it. The course is good: the order is sensible, titles, goals, levels and icons are the same as in the plan, every question has one marked answer and three different choices, and the fragments fit their places. I found one question with two right answers (serious); the other 28 corrections are minor: gaps, things used before they are explained, rules with an unnamed exception, and English sentences that are unclear when they are translated alone. 17 of them add lines that are missing, with the old line repeated; the one in everyday splits a rule into two lines. With all corrections put into a copy, my own check of the format (number of fragments, table columns, one right answer, brackets) found no error. I did not find the course's own check program, so flags for @known words and @keep sentences can still come up; I name the new words in the corrections. New English sentences that are not in phrases.txt or in another course: the changed sentence about ع (letters4), 'When the verb ends in {0}, take all of this ending away' (everyday), 'Use {0} for the place where the way begins ...' (going), 'From four on, add {0} to the number' (numbers), 'For the verb \"to have\" we use {0}' (if), 'Use {0} when a person does something, and {1} when it happens by itself' (twoverbs), and the question about the shop (where). Least certain, for a native speaker: the readings of the months, اگست or آگست for August, how often دانه and نفر are said, and نی [nē]; months and نی are in the dictionary file for Dari, the rest is my knowledge. Not reported, because I am not sure: هست in the sense of 'there is' (نان هست؟) is common in speech and is not in the course; the shared sentences use است. All of this was checked by an AI, not by a native speaker. res_lessons_solved.json of another check was in the folder; I did not open it. The result is saved in work folder/prs/res_lessons_teaching.json. Besides this file I wrote helper files only in the scratchpad (temporary folder/prs_teach), although the task names only one file. No network, nothing changed in the repository, nothing taken from memory."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "[nān]",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "[namak]",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "سلام [?]",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "[ē]",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "[sāl]",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "[dard]",
+     "doubt": ""
+    },
+    {
+     "no": 7,
+     "answer": "[mādar]",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "پ [?]",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "[n]",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "[k]",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "نام [?]",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "کلان [?]",
+     "doubt": ""
+    },
+    {
+     "no": 13,
+     "answer": "[bārān]",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "[dandān]",
+     "doubt": ""
+    },
+    {
+     "no": 15,
+     "answer": "د [?]",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "[čāy]",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "[rōz]",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "[mēwa]",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "[sag]",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "ج [?]",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "[z]",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "[xāna]",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "[qalam]",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "[xāhar]",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "غ [?]",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "[ž]",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "[f]",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "[sābūn]",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "[kāġaz]",
+     "doubt": "Minor: [kāġad] also exists as an old and regional pronunciation (old spelling کاغد). With the spelling ذ only [kāġaz] is right in standard Dari, so the question is still fair; another wrong answer would be safer."
+    },
+    {
+     "no": 30,
+     "answer": "[aynak]",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "ض [?]",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "[h]",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "[mīm]",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "آب [?]",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "[bi]",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "[gul]",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "معلّم [?]",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "نان [?]",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "شیر [šēr]",
+     "doubt": ""
+    },
+    {
+     "no": 40,
+     "answer": "باد [bād]",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "تشکر [tašakkur]",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "مرغ [?]",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "[ō]",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "[kilkīn]",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "[šifāxāna]",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "[xuš]",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "[ra]",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "چوکی [čawkī]",
+     "doubt": ""
+    },
+    {
+     "no": 49,
+     "answer": "بایسکل [bāysikil]",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "شما [šumā]",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "صبح بخیر [subh baxayr]",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "تشکر [tašakkur]",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "معذرت می‌خواهم [ma'zarat mēxāham]",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "قابل تشکر نیست [qābil-i tašakkur nēst]",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "وعلیکم السلام [wa alaykum assalām]",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "هستم [hastam]",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "است [ast]",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "هستی [hastī]",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "هستیم [hastēm]",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "هستند [hastand]",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "شما [šumā]",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "این گل است. [īn gul ast.]",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "آن خانه است. [ān xāna ast.]",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "این چیست؟ [īn čīst?]",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "این [īn]",
+     "doubt": "Minor: without the picture آن [ān] is right too, so only the small hand 👇 decides (I read it as 'here, near me'). If the picture is not shown or not understood, two answers are right."
+    },
+    {
+     "no": 66,
+     "answer": "است [ast]",
+     "doubt": ""
+    },
+    {
+     "no": 67,
+     "answer": "یک [yak]",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "یک کلید [yak kilīd]",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "است [ast]",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "یک درخت [yak daraxt]",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "یک موتر [yak mōtar]",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "خانه [xāna]",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "موترها [mōtarhā]",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "معلمان [mu'allimān]",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "است [ast]",
+     "doubt": ""
+    },
+    {
+     "no": 76,
+     "answer": "هستند [hastand]",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "دروازهٔ خانه [darwāza-yi xāna]",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "مادر امینه [mādar-i amīna]",
+     "doubt": ""
+    },
+    {
+     "no": 79,
+     "answer": "[kilīd-i mōtar]",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "[xāna-yi umar]",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "خانهٔ امینه [xāna-yi amīna]",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "خانهٔ کلان [xāna-yi kalān]",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "زرد [zard]",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "خانهٔ کلان [xāna-yi kalān]",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "[mōtar-i surx īnjā ast.]",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "کلان [kalān]",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "خانهٔ شما [xāna-yi šumā]",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "بکست [baksat]",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "کتابش [kitābaš]",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "خانهٔ ما [xāna-yi mā]",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "این بکس از کیست؟ [īn baks az kīst?]",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "دارم [dāram]",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "دارد [dārad]",
+     "doubt": ""
+    },
+    {
+     "no": 94,
+     "answer": "داری [dārī]",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "هستم [hastam]",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "من موتر ندارم. [man mōtar nadāram.]",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "نیستم [nēstam]",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "نیست [nēst]",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "نداریم [nadārēm]",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "هیچ‌کس [hēčkas]",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "هیچ چیز [hēč čīz]",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "بلی [balē]",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "نه [na]",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "دارم [dāram]",
+     "doubt": ""
+    },
+    {
+     "no": 105,
+     "answer": "آیا [āyā]",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "نخیر [naxayr]",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "کجاست [kujāst]",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "کیست [kīst]",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "چند [čand]",
+     "doubt": ""
+    },
+    {
+     "no": 110,
+     "answer": "چرا [čirā]",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "چه وقت [či waqt]",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "چند [čand]",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "می‌نوشم [mēnōšam]",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "می‌خواند [mēxānad]",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "می‌خورند [mēxurand]",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "می‌خورید [mēxurēd]",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "نمی‌نوشد [namēnōšad]",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "همیشه [hamēša]",
+     "doubt": ""
+    },
+    {
+     "no": 119,
+     "answer": "می‌روم [mērawam]",
+     "doubt": ""
+    },
+    {
+     "no": 120,
+     "answer": "می‌دهد [mēdihad]",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "می‌بینم [mēbīnam]",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "می‌گوید [mēgōyad]",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "می‌کنیم [mēkunēm]",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "می‌نویسد [mēnawīsad]",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "مرا [marā]",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "را [rā]",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "برای [barāy-i]",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "عمر به امینه کمک می‌کند. [umar ba amīna kumak mēkunad.]",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "این کتاب برای عمر است. [īn kitāb barāy-i umar ast.]",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "زیر [zēr-i]",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "روی میز [rōy-i mēz]",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "من در خانه هستم. [man dar xāna hastam.]",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "پهلوی بانک [pahlū-yi bānk]",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "بین [bayn-i]",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "به بازار می‌روم. [ba bāzār mērawam.]",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "با [bā]",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "پیش [pēš-i]",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "از [az]",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "تا [tā]",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "هفت [haft]",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "بیست و پنج [bīst-u panj]",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "دارم [dāram]",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "این چند است؟ [īn čand ast?]",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "شما چند سال دارید؟ [šumā čand sāl dārēd?]",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "چهار [čahār]",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "سه و نیم [si-u nīm]",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "هشت [hašt]",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "شنبه [šanba]",
+     "doubt": "The question does not name the country. In Afghanistan the week starts on شنبه, but for many learners it starts on دوشنبه (Monday) or یکشنبه (Sunday). Better: 'On which day does the week start in Afghanistan?'"
+    },
+    {
+     "no": 149,
+     "answer": "سه‌شنبه [sišanba]",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "ساعت چند است؟ [sā'at čand ast?]",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "بروم [birawam]",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "بخواند [bixānad]",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "دارم [dāram]",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "من به کمک ضرورت دارم. [man ba kumak zarūrat dāram.]",
+     "doubt": ""
+    },
+    {
+     "no": 155,
+     "answer": "من مادرم را دوست دارم. [man mādaram rā dōst dāram.]",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "من قهوه خوش ندارم. [man qahwa xuš nadāram.]",
+     "doubt": ""
+    },
+    {
+     "no": 157,
+     "answer": "می‌توانید [mētawānēd]",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "خوانده [xānda]",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "برویم [birawēm]",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "باید [bāyad]",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "لازم نیست [lāzim nēst]",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "لطفاً بنشینید. [lutfan binišīnēd.]",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "بیا [biyā]",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "نرو. [naraw.]",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "کنید [kunēd]",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "برویم [birawēm]",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "می‌شود دروازه را ببندید؟ [mēšawad darwāza rā bibandēd?]",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "می‌بارد [mēbārad]",
+     "doubt": ""
+    },
+    {
+     "no": 169,
+     "answer": "می‌خواند [mēxānad]",
+     "doubt": ""
+    },
+    {
+     "no": 170,
+     "answer": "نشسته است [nišasta ast]",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "پوشیده‌ام [pōšīda-am]",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "خواب [xāb]",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "دیدم [dīdam]",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "رفت [raft]",
+     "doubt": ""
+    },
+    {
+     "no": 175,
+     "answer": "ما کار کردیم. [mā kār kardēm.]",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "من نرفتم. [man naraftam.]",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "هفتهٔ گذشته [hafta-yi guzašta]",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "بود [būd]",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "بودیم [būdēm]",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "نبود [nabūd]",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "من یک سگ داشتم. [man yak sag dāštam.]",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "می‌رفتم [mēraftam]",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "دیده‌ام [dīda-am]",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "نرسیده است [narasīda ast]",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "رفته است [rafta ast]",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "من این فلم را ندیده‌ام. [man īn film rā nadīda-am.]",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "نخورده‌ام [naxurda-am]",
+     "doubt": ""
+    },
+    {
+     "no": 188,
+     "answer": "می‌بارد [mēbārad]",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "او فردا می‌آید. [ō fardā mē-āyad.]",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "سال آینده [sāl-i āyanda]",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "فردا [fardā]",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "می‌رویم [mērawēm]",
+     "doubt": ""
+    },
+    {
+     "no": 193,
+     "answer": "کلان‌تر [kalāntar]",
+     "doubt": "Minor: in everyday Kabul speech people also say the plain word with از (از من کلان است 'he is older than me'), so a speaker may accept کلان [kalān]. In the standard written language only کلان‌تر is right."
+    },
+    {
+     "no": 194,
+     "answer": "از [az]",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "ارزان‌ترین [arzāntarīn]",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "بهتر [bihtar]",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "من چای را از قهوه بیشتر خوش دارم. [man čāy rā az qahwa bēštar xuš dāram.]",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "اما [ammā]",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "چون [čūn]",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "یا [yā]",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "که [ki]",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "هم [ham]",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "اگر [agar]",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "وقتی [waqtē]",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "باشد [bāšad]",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "بیاید [biyāyad]",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "پیش از خوردن [pēš az xurdan]",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "که [ki]",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "است [ast]",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "بکسی که خریدم [baksē ki xarīdam]",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "شهری که در آن زندگی می‌کنم [šahrē ki dar ān zindagī mēkunam]",
+     "doubt": ""
+    },
+    {
+     "no": 212,
+     "answer": "می‌شوم [mēšawam]",
+     "doubt": ""
+    },
+    {
+     "no": 213,
+     "answer": "می‌زند [mēzanad]",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "نکردم [nakardam]",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "من دروازه را باز می‌کنم. [man darwāza rā bāz mēkunam.]",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "یاد گرفتن [yād giriftan]",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "خانه [xāna]",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "مریضی [marīzī]",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "دکاندار [dukāndār]",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "دواخانه [dawāxāna]",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "دوستی [dōstī]",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "می‌رود [?]",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "است [?]",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "شهر [?]",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "می‌کند [?]",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "several",
+     "doubt": "در is surely the intended answer (spoken [da] = 'in'). But ده can be right too: the number ten, [dah], loses its final h in everyday Kabul speech and sounds like [da], and many people also write the spoken [da] 'in' as ده in informal messages. Replace the wrong answer ده with another word (for example از), or ask 'Somebody says [da xāna]. Which word is [da]?' without the answer ده."
+    },
+    {
+     "no": 227,
+     "answer": "تشنه [tišna]",
+     "doubt": ""
+    },
+    {
+     "no": 228,
+     "answer": "نوشیدن [nōšīdan]",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "سنگ‌ها [sanghā]",
+     "doubt": ""
+    },
+    {
+     "no": 230,
+     "answer": "انداخت [andāxt]",
+     "doubt": ""
+    },
+    {
+     "no": 231,
+     "answer": "بالا [bālā]",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "چطور هستید؟ [čitawr hastēd?]",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "اینجا بنشین. [īnjā binišīn.]",
+     "doubt": ""
+    },
+    {
+     "no": 234,
+     "answer": "ببخشید [bibaxšēd]",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "صاحب [sāhib]",
+     "doubt": ""
+    },
+    {
+     "no": 236,
+     "answer": "بفرمایید. [bifarmāyēd.]",
+     "doubt": ""
+    },
+    {
+     "no": 237,
+     "answer": "من نمی‌فهمم. [man namēfahmam.]",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "این کلمه چطور تلفظ می‌شود؟ [īn kalima čitawr talaffuz mēšawad?]",
+     "doubt": ""
+    },
+    {
+     "no": 239,
+     "answer": "بزنید [bizanēd]",
+     "doubt": ""
+    },
+    {
+     "no": 240,
+     "answer": "بگیرم [bigīram]",
+     "doubt": ""
+    },
+    {
+     "no": 241,
+     "answer": "می‌شود لطفاً دوباره بگویید؟ [mēšawad lutfan dubāra bigōyēd?]",
+     "doubt": ""
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 38,
+   "rejected": [
+    {
+     "line": "facts / spoken: q: ~Which word do you write when you hear {0}? | در [?]* | به [?] | دو [?] || [da]",
+     "why": "The fault is real (ده also sounds like [da]), but به is not a safe wrong answer: in Kabul speech [da] is also used where people write به (da xāna raft, \"he went home\"). I used از, as the teaching editor proposed."
+    },
+    {
+     "line": "solver's doubt 65 / thisthat: q: ___ سیب است. (👇) | این* | آن | تو",
+     "why": "Not changed. The hand sign shows \"near me\", and the English model course uses the same sign in the same way."
+    }
+   ],
+   "uncertain": [
+    "Month names: the readings come from the Dari dictionary file (siptimbar, nawimbar, disimbar, fibruwarī). August is written اگست [agast], as in the locale data for Afghanistan; آگست is also common.",
+    "How often the counting words دانه and نفر are really said (دو دانه سیب, سه نفر داکتر). The sentence says \"often\".",
+    "The everyday word for no, نی [nē], is taken from the dictionary (Kabul pronunciation). No native speaker has confirmed it.",
+    "The short forms in the lesson 'spoken' ([mēxāya], [mēga], [mēra], [čī]) differ a little from city to city.",
+    "The claim that spoken [da] also stands for به, which decided the wrong answer in the question about در, is my own knowledge and not from the files.",
+    "The shared sentence \"Older people and strangers always get the polite form\" is not true for a child who is a stranger. I left it because other courses use it letter by letter.",
+    "تب دارم (\"I have a fever\") now stands under \"for the family and for the body\". This is a loose fit, but the sentence is already shared with the Chinese course."
+   ],
+   "summary": "The Dari lessons (data/langcourse/lessons/prs.txt) are corrected. The last check run gave 46 lessons, 244 questions, 0 form errors and 0 open flags; 21 flags are kept, each with a reason.\n\n**Solver's list:** of 241 answers only one differed from the solutions, no. 226 (\"which word do you write when you hear [da]\"), where two answers were right. It is corrected. Of the four other doubts I changed three questions:\n- کاغذ: new wrong answers.\n- The start of the week: replaced by \"today is Saturday, tomorrow is ___\" in Dari.\n- موتر از بایسکل: wrong answer کلان replaced by کوچک.\n\nThe fourth, این / آن with the hand sign, stays.\n\n**Editors' corrections:** I accepted 38 of 39, some with my own wording, and rejected one new answer. The main changes:\n- **False or unclear rules:** the sounds of ا, \"to have\" for being ill, the answer to ساعت چند است, the letter ع, the verb endings -دن and -یدن, کردن and شدن, and به ... ضرورت دارم.\n- **Basics that were missing:**\n  - Words and numbers: چقدر, first to fifth, counting words, today / tomorrow / yesterday, the months January to December with the date, and everyday نی.\n  - Verb forms: نباید, نیامدم, داشته باشم, از with the form for now, \"like to do\", شدن / خواستن / داشتن as verbs with their own forms, and دارم without می.\n  - Short endings: after vowels, and for persons (برایم, می‌بینمت).\n\n**My own additions:**\n- A small table of amount words (زیاد, کمی, چند, همه) and a table row for چقدر.\n- The short endings after ی (چوکی‌اش).\n- Three new questions: ordinal numbers, months, \"not allowed\".\n- A safer typical mistake in the lesson \"compare\", because speech sometimes leaves out -تر.\n\n**Checks:** I read the whole file again from first to last line. A script compared the readings with core/prs.txt and found no wrong reading. I changed no other source file of the repository by hand. The check program itself contacted Hugging Face while it loaded its models.\n\n**Audit:** built as the last step with seed 9114: data/_cache/langcourse/audit/9114-prs/part_lessons.txt (1347 lines, 16 planted mistakes).\n\nNo native speaker has read these lessons. The points a native speaker should look at first are in the list of uncertain points."
+  }
+ }
+}

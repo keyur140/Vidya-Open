@@ -3947,7 +3947,7 @@ NLLB, and the 12 machine-translated sentences of D23 are replaced. No native spe
   share many of the same short pieces of letters (chrF at least 0.60). 8,898 sentences and forms of sentences were compared; 906 were below both limits. For the
   8,652 longer explanations (412 in each language) both limits are 0.50, because the model translates sentences about words and letters less well;
   806 were below. Every flag was read, and the text was corrected or kept with a written reason.
-- `vidya/langcourse/lesson_check.py` for the lessons, and a separate solver who answered every question of the first version (4,561) without seeing
+- `vidya/langcourse/lesson_check.py` for the lessons, and a separate solver who answered every question of the first version (5,568) without seeing
   the solutions. Questions that were added or changed later had no solver; the blind auditors read them together with the answer that is marked as right.
 - Blind audits (`scripts/langcourse/audit.py`): a reader who does not know how the texts were made reports every mistake. Some texts have a
   planted mistake. Pass = no serious mistake in the other texts and at least 80 % of the planted ones found. A failed audit is kept, and every
@@ -3978,9 +3978,9 @@ The author suggested material from official language authorities. Their courses 
 audit is not the word of a native speaker. The planted mistakes show only how carefully a reader read. This is why every course says
 "Written by AI and checked by machine. No native speaker has checked it yet."
 
-**Results on 1 January 2027.** 22 languages have the shared texts. 18 languages have lessons: English (53), Afrikaans (45), Arabic (47), Bengali (48), Catalan (47), Danish (47), French (48), Gujarati (47), Hindi (46), Indonesian (44), Malay (44), Mandarin Chinese (47), Portuguese (46), Russian (45), Spanish (47), Swahili (45), Swedish (48) and Urdu (46); together 840 lessons and 4631
-questions. The explanations of the English course are there in 21 languages. 252 blind audits were shown 73,382 texts and found 2,340 of
-2,364 planted mistakes; 8 audits failed (they are kept, and the table shows them). Remarks of audits that were read and not followed: 36, each
+**Results on 1 January 2027.** 22 languages have the shared texts. 22 languages have lessons: English (53), Afrikaans (45), Amharic (48), Arabic (47), Bengali (48), Catalan (47), Danish (47), Dari (46), French (48), Gujarati (47), Hausa (45), Hindi (46), Indonesian (44), Malay (44), Mandarin Chinese (47), Pashto (48), Portuguese (46), Russian (45), Spanish (47), Swahili (45), Swedish (48) and Urdu (46); together 1027 lessons and 5642
+questions. The explanations of the English course are there in 21 languages. 266 blind audits were shown 80,654 texts and found 2,437 of
+2,461 planted mistakes; 8 audits failed (they are kept, and the table shows them). Remarks of audits that were read and not followed: 37, each
 with its reason in `data/langcourse/review/audit_remarks_kept.txt`; every other remark was followed.
 
 The numbers are the numbers of the audits: 9018 is `runs/langcourse/audit/9018-afr.json`. "-" means that there was no such audit. The last column counts 512 entries
@@ -3989,27 +3989,27 @@ The numbers are the numbers of the audits: 9018 is `runs/langcourse/audit/9018-a
 | Language | Audits of the shared texts | Audits of the explanations | Audits of the lessons | Later small audits (corrected texts and texts that had a planted mistake) | Entries that two or more sources / one source / no source confirm |
 |---|---|---|---|---:|---:|
 | Afrikaans | 9018: passed | 9218: passed | 9118: passed | 8 | 32 / 436 / 44 |
-| Amharic | 9016: passed | 9216: passed | - | 4 | 11 / 330 / 171 |
-| Arabic | 9005: passed | 9205: passed | 9105: passed | 10 | 262 / 234 / 16 |
+| Amharic | 9016: passed | 9216: passed | 9116: passed | 6 | 11 / 330 / 171 |
+| Arabic | 9005: passed | 9205: passed | 9105: passed | 11 | 262 / 234 / 16 |
 | Bengali | 9007: passed | 9207: passed | 9107: passed | 9 | 171 / 275 / 66 |
 | Catalan | 9021: passed | 9221: passed | 9121: passed | 12, 1 failed | 334 / 167 / 11 |
 | Danish | 9019: passed | 9219: passed | 9119: passed | 11 | 338 / 156 / 18 |
-| Dari | 9014: passed | 9214: passed | - | 5 | 240 / 217 / 55 |
+| Dari | 9014: passed | 9214: passed | 9114: passed | 7 | 240 / 217 / 55 |
 | English | - | - | 9100: passed | 4, 1 failed | - |
 | French | 9004: passed | 9204: passed | 9104: passed | 12 | 340 / 165 / 7 |
 | Gujarati | 9002: passed | 9202: passed | 9102: passed | 10 | 28 / 362 / 122 |
-| Hausa | 9015: passed | 9215: passed | - | 11, 1 failed | 228 / 135 / 149 |
+| Hausa | 9015: passed | 9215: passed | 9115: passed | 12, 1 failed | 228 / 135 / 149 |
 | Hindi | 9001: passed | 9201: passed | 9101: passed | 9 | 241 / 227 / 44 |
 | Indonesian | 9011: passed | 9211: passed | 9111: passed | 8 | 291 / 196 / 25 |
 | Malay | 9020: passed | 9220: passed | 9120: passed | 6 | 33 / 433 / 46 |
 | Mandarin Chinese | 9006: passed | 9206: passed | 9106: passed | 6 | 176 / 213 / 123 |
-| Pashto | 9013: passed | 9213: FAILED, 0 serious; 9263: passed | - | 5 | 185 / 211 / 116 |
+| Pashto | 9013: passed | 9213: FAILED, 0 serious; 9263: passed | 9113: passed | 8 | 185 / 211 / 116 |
 | Portuguese | 9008: passed | 9208: passed | 9108: passed | 9, 2 failed | 336 / 170 / 6 |
 | Russian | 9009: passed | 9209: passed | 9109: passed | 13 | 260 / 236 / 16 |
 | Spanish | 9003: passed | 9203: passed | 9103: passed | 14 | 343 / 160 / 9 |
 | Swahili | 9012: passed | 9212: passed | 9112: passed | 7 | 291 / 153 / 68 |
 | Swedish | 9017: FAILED, 2 serious; 9317: passed | 9217: passed | 9117: passed | 7 | 331 / 171 / 10 |
-| Urdu | 9010: passed | 9210: passed | 9110: passed | 10, 1 failed | 29 / 442 / 41 |
+| Urdu | 9010: passed | 9210: passed | 9110: passed | 11, 1 failed | 29 / 442 / 41 |
 
 Every audit, with each remark, is in `runs/langcourse/audit/`. What the auditors read, which texts had a planted mistake, and what they answered is in
 `runs/langcourse/audit/raw/`. The checks by program are in `runs/langcourse/check/`. A word that no dictionary confirms is not wrong: small languages have small dictionaries. Those words are on the list for
@@ -4030,7 +4030,7 @@ because the title of a lesson had an empty place "{0}". The app fills that place
 audit): one serious mistake. In a question of the lesson about "can" and "have to" the answer that was marked as right gave "Jo he de estudiar avui"; Catalan needs "he d'estudiar" before
 a vowel. The full audit 9121 had not seen it. The question has another verb now and was read again in audit 11521.
 
-**What is not there yet.** Lessons for Amharic, Dari, Hausa and Pashto. Most explanations of the lessons other than English are in English; the app says so on the page. Therefore the word
+**What is not there yet.** Most explanations of the lessons other than English are in English; the app says so on the page. Therefore the word
 cards show the gender of a noun only to English speakers for now; in the other languages the word for it comes with the explanations. These things follow. Later changes
 of the texts are recorded as addenda here.
 
@@ -4044,7 +4044,7 @@ Found after that: the Danish word cards showed the form for "the sister" (søste
 
 #### In plain words (D90)
 "Learn a language" was a list of words. Now it is a course. In 22 languages there are 479 words, 33 numbers, 227 sentences, 16 conversations and
-11 short texts to read, and each of them exists in every one of these languages, so a person can learn any of them from any other. For 18 languages there
+11 short texts to read, and each of them exists in every one of these languages, so a person can learn any of them from any other. For each of them there
 are also lessons that explain the writing, the sounds and the grammar, with questions. The English lessons are explained in 21 languages; the other lessons are explained mostly in English for now. AI wrote all
 of it. Dictionaries, programs and other AI readers checked it, and readers who did not know how it was made looked for mistakes. What nobody has done yet
 is what matters most: native speakers have not read it. The app says so, and for each of the other 21 languages there is a list of what they should look at first.

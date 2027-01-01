@@ -452,29 +452,29 @@ The words, sentences, lessons and explanations of the full language courses ("Le
 | Language | Audits | Failed | Texts shown | Serious mistakes found | Minor remarks | Planted mistakes found |
 |---|---:|---:|---:|---:|---:|---:|
 | Afrikaans | 11 | 0 | 3,860 | 0 | 5 | 108 of 108 |
-| Amharic | 6 | 0 | 1,722 | 0 | 1 | 75 of 76 |
-| Arabic | 13 | 0 | 3,799 | 0 | 12 | 116 of 116 |
+| Amharic | 9 | 0 | 3,552 | 0 | 2 | 98 of 99 |
+| Arabic | 14 | 0 | 3,817 | 0 | 12 | 118 of 118 |
 | Bengali | 12 | 0 | 3,694 | 0 | 10 | 111 of 112 |
 | Catalan | 15 | 1 | 3,925 | 1 | 7 | 128 of 128 |
 | Danish | 14 | 0 | 3,836 | 0 | 7 | 120 of 120 |
-| Dari | 7 | 0 | 1,754 | 0 | 4 | 79 of 80 |
+| Dari | 10 | 0 | 3,558 | 0 | 6 | 101 of 102 |
 | English | 5 | 1 | 1,554 | 1 | 7 | 25 of 25 |
 | French | 15 | 0 | 4,134 | 0 | 11 | 123 of 124 |
 | Gujarati | 13 | 0 | 3,730 | 0 | 4 | 113 of 114 |
-| Hausa | 13 | 1 | 1,975 | 1 | 11 | 106 of 108 |
+| Hausa | 15 | 1 | 3,666 | 1 | 11 | 126 of 128 |
 | Hindi | 12 | 0 | 3,538 | 0 | 4 | 111 of 112 |
 | Indonesian | 11 | 0 | 3,309 | 0 | 6 | 104 of 106 |
 | Malay | 9 | 0 | 3,373 | 0 | 2 | 100 of 100 |
 | Mandarin Chinese | 9 | 0 | 3,477 | 0 | 7 | 99 of 100 |
-| Pashto | 8 | 1 | 2,231 | 0 | 4 | 102 of 108 |
+| Pashto | 12 | 1 | 4,143 | 0 | 6 | 130 of 136 |
 | Portuguese | 12 | 2 | 3,932 | 1 | 3 | 108 of 112 |
 | Russian | 16 | 0 | 3,818 | 0 | 15 | 127 of 127 |
 | Spanish | 17 | 0 | 3,898 | 0 | 18 | 136 of 136 |
 | Swahili | 10 | 0 | 3,454 | 0 | 6 | 103 of 104 |
 | Swedish | 11 | 1 | 4,767 | 2 | 8 | 127 of 128 |
-| Urdu | 13 | 1 | 3,602 | 1 | 4 | 119 of 120 |
+| Urdu | 14 | 1 | 3,619 | 1 | 4 | 121 of 122 |
 
-In all: 252 audits, 244 passed, **8 failed**; 73,382 texts shown to auditors, 2,364 of them with a planted mistake; 2,340 of 2,364 planted mistakes found. Every audit, with each remark, is in `runs/langcourse/audit/`; what the auditors read and answered is in `runs/langcourse/audit/raw/`.
+In all: 266 audits, 258 passed, **8 failed**; 80,654 texts shown to auditors, 2,461 of them with a planted mistake; 2,437 of 2,461 planted mistakes found. Every audit, with each remark, is in `runs/langcourse/audit/`; what the auditors read and answered is in `runs/langcourse/audit/raw/`.
 ## Known limits
 
 - All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.

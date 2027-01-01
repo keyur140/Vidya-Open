@@ -227,8 +227,9 @@ def bank_audit(seed: int, iso: str, only=None, clean=frozenset()):
         around = set(rng.sample([k for k in X if k not in clean], 30)) | set(clean)
         L, X = [x for x in L if x[0] in around], {k: x for k, x in X.items() if k in around}
     plants, ks = {}, [k for k in X if len(X[k]["t"].split()) > 3 and k not in clean]
-    for k in rng.sample(ks, min(len(ks), 200)):
-        if len(plants) >= (2 * PLANT if len(L) > 300 else max(4, len(L) // 12)):
+    n = max(1, round(len(L) / 520))                                         # one reader per part; every part has its own planted mistakes
+    for k in rng.sample(ks, min(len(ks), 200 if n < 3 else len(ks))):
+        if len(plants) >= (PLANT * max(2, n) if len(L) > 300 else max(4, len(L) // 12)):
             break
         slots = lambda t: sorted(set(re.findall(r"\{\d\}", t)))
         near = [j for j in ks if j != k and B[j] != B[k] and slots(X[j]["t"]) == slots(X[k]["t"]) and len(content(X[j]["t"]) ^ content(X[k]["t"])) > 1]
@@ -236,8 +237,7 @@ def bank_audit(seed: int, iso: str, only=None, clean=frozenset()):
             j = max(near, key=lambda j: chrf(X[j]["t"], X[k]["t"]))
             f = (X[k]["f"] or [[]])[0]
             plants[k] = (f"{fill(X[k]['t'], f)} => {fill(B[j], f)}", f"translation of: {X[j]['t']}")
-    n = max(1, round(len(L) / 520))
-    write(seed, iso, "bank", {f"{'abcdefgh'[i]}_explanations": L[i * len(L) // n:(i + 1) * len(L) // n] for i in range(n)}, plants)
+    write(seed, iso, "bank", {f"{'abcdefghijklmnop'[i]}_explanations": L[i * len(L) // n:(i + 1) * len(L) // n] for i in range(n)}, plants)
 
 
 def score(seed: int, iso: str):
