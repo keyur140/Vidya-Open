@@ -574,3 +574,29 @@ with the next release.
 ### In plain words
 A small program checks what each official word list allows before any of it is used.
 
+
+## 1 Jan 2027: Esperanto, the sixth of the new app languages (D84)
+- **Esperanto, built like Swedish, Afrikaans, Danish, Standard Malay, Catalan and the 16 languages** (branch `more-languages`; it
+  enters the app with the next release): 161 of 161 lessons, 6,379 of 6,379 texts, 3,380 of 3,380 quiz items and 1,605 of 1,605
+  interface strings, all past every check and the release gate. New files: `packs/*-epo.json`, `app/data/ui/epo.json`,
+  `vidya/mt_review/epo.json` and `epo-ui.json`, `vidya/mt_terms/epo.json`, `vidya/mt_drafts/epo.json`,
+  `vidya/engine/patterns/epo.json`, `review/native/epo.json` (26 words for a fluent speaker), `review/epo_terms.md`, the review
+  decisions and audit files.
+- **Checks of every word card and quiz item ran before the first blind audit:** 23 texts in the word-sense check, 85 in the
+  whole-quiz check, 44 in spelling and neighbour-language sweeps.
+- **Blind audits 828 to 833:** 6 run, 2,464 items graded. 828 (lessons) failed on three wrong words ("dekaj stangetoj kaj unuaj
+  kubetoj", "termino" for a term of a sequence, "tuko" for cloth as a material), fixed; 830 (lessons again) and 831 (mini audit of
+  every changed text that 830 had not sampled) passed. 829 (all interface strings) passed. 26 lesson texts and 5 interface strings
+  were then improved from the graders' minor findings and graded again in 832 and 833, which passed. `BENCHMARKS.md` lists them
+  apart (ISSUES rows 75 and 76; row 68 updated).
+- Two faults in the way of working are recorded (ISSUES row 76): fill-the-gap fixes first went to the wrong entries, and 15
+  rewrites of code-built maths sentences were not used until they were moved into the pattern file. The second also holds for 11
+  texts of three app languages (open).
+- `scripts/benchmarks_table.py` lists Esperanto with the new languages.
+- `runs/ui_translate/summary.json` now holds Hausa (as on main), Swedish, Afrikaans, Danish, Standard Malay, Catalan and Esperanto.
+- Main (D83) is merged into `more-languages`. No engine file changed. No text was drafted with the Claude API.
+
+### In plain words
+Esperanto is the sixth new language. Every lesson, quiz question and screen is in Esperanto and passed every check. The first check
+of the lessons failed on three wrong words, which were fixed and checked again. The checkers' small remarks were used too: 31 texts
+were improved and checked once more. No fluent speaker has read the Esperanto yet, and learners get it with the next release.

@@ -1,0 +1,2050 @@
+{
+ "patterns": {
+  "n_degrees": {
+   "template": "{N1} gradoj",
+   "by_course": {
+    "geography": {
+     "examples": [
+      [
+       "0 degrees",
+       "0 gradoj",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_seconds": {
+   "template": "{N1} sekundoj",
+   "by_course": {
+    "health": {
+     "examples": [
+      [
+       "2 seconds",
+       "2 sekundoj",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_bce": {
+   "template": "{N1} a.n.e.",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "3000 BCE",
+       "3000 a.n.e.",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "n_ce": {
+   "template": "{N1} n.e.",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1440 CE",
+       "1440 n.e.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "2000 CE",
+       "2000 n.e.",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "n_years": {
+   "template": "{N1} jaroj",
+   "by_course": {
+    "history": {
+     "examples": [
+      [
+       "1,000 years",
+       "1000 jaroj",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "10 years",
+       "10 jaroj",
+       true,
+       "round trip"
+      ],
+      [
+       "100 years",
+       "100 jaroj",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "counting_to": {
+   "template": "Kalkuli ĝis {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Counting to 10",
+       "Kalkuli ĝis 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Counting to 20",
+       "Kalkuli ĝis 20",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "adding_within": {
+   "template": "Adicii ĝis {N1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Adding within 10",
+       "Adicii ĝis 10",
+       true,
+       "round trip"
+      ],
+      [
+       "Adding within 100",
+       "Adicii ĝis 100",
+       true,
+       "LaBSE 0.825 >= calibrated threshold 0.753"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "start_with": {
+   "template": "Komencu ĉe {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start with 2.",
+       "Komencu ĉe 2.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start with 7.",
+       "Komencu ĉe 7.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "count_on": {
+   "template": "Komencu ĉe {N1} kaj kalkulu {N2} antaŭen.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 2 and count on 0.",
+       "Komencu ĉe 2 kaj kalkulu 0 antaŭen.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 1.",
+       "Komencu ĉe 8 kaj kalkulu 1 antaŭen.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 5 and count on 1.",
+       "Komencu ĉe 5 kaj kalkulu 1 antaŭen.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 8 and count on 2.",
+       "Komencu ĉe 8 kaj kalkulu 2 antaŭen.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count on 1.",
+       "Komencu ĉe 4 kaj kalkulu 1 antaŭen.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 30
+    }
+   },
+   "validated": true
+  },
+  "count_back": {
+   "template": "Komencu ĉe {N1} kaj kalkulu {N2} malantaŭen.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Start at 5 and count back 0.",
+       "Komencu ĉe 5 kaj kalkulu 0 malantaŭen.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 0.",
+       "Komencu ĉe 6 kaj kalkulu 0 malantaŭen.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 6 and count back 3.",
+       "Komencu ĉe 6 kaj kalkulu 3 malantaŭen.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 4 and count back 4.",
+       "Komencu ĉe 4 kaj kalkulu 4 malantaŭen.",
+       true,
+       "round trip"
+      ],
+      [
+       "Start at 9 and count back 8.",
+       "Komencu ĉe 9 kaj kalkulu 8 malantaŭen.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 29
+    }
+   },
+   "validated": true
+  },
+  "tens_in": {
+   "template": "Kiom da dekoj estas en {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many tens are in 63?",
+       "Kiom da dekoj estas en 63?",
+       true,
+       "round trip"
+      ],
+      [
+       "How many tens are in 7301?",
+       "Kiom da dekoj estas en 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "tens_ones": {
+   "template": "{N1} dekoj + {N2} unuoj = {N3}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "4 tens + 7 ones = 47",
+       "4 dekoj + 7 unuoj = 47",
+       true,
+       "round trip"
+      ],
+      [
+       "3 tens + 8 ones = 38",
+       "3 dekoj + 8 unuoj = 38",
+       true,
+       "round trip"
+      ],
+      [
+       "5 tens + 6 ones = 56",
+       "5 dekoj + 6 unuoj = 56",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "answer_n": {
+   "template": "Respondo: {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Answer 63.",
+       "Respondo: 63.",
+       true,
+       "round trip"
+      ],
+      [
+       "Answer 35.",
+       "Respondo: 35.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "carry": {
+   "template": "{F1}: skribu {N1} kaj transportu {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "8 + 5 = 13: write 3, carry 1.",
+       "8 + 5 = 13: skribu 3 kaj transportu 1.",
+       true,
+       "round trip"
+      ],
+      [
+       "6 + 8 = 14: write 4, carry 1.",
+       "6 + 8 = 14: skribu 4 kaj transportu 1.",
+       true,
+       "round trip"
+      ],
+      [
+       "5 + 7 + 1 = 13: write 3, carry 1.",
+       "5 + 7 + 1 = 13: skribu 3 kaj transportu 1.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "so_eq": {
+   "template": "Do {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "So 20 ÷ 4 = 5.",
+       "Do 20 ÷ 4 = 5.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 156 ÷ 4 = 39.",
+       "Do 156 ÷ 4 = 39.",
+       true,
+       "round trip"
+      ],
+      [
+       "So 1 + ½ + ¼ + … = 2.",
+       "Do 1 + ½ + ¼ + … = 2.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "times_is": {
+   "template": "Kiu nombro obligita per {N1} donas {N2}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Which number times 9 is 36?",
+       "Kiu nombro obligita per 9 donas 36?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 14?",
+       "Kiu nombro obligita per 2 donas 14?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 5 is 20?",
+       "Kiu nombro obligita per 5 donas 20?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 8 is 32?",
+       "Kiu nombro obligita per 8 donas 32?",
+       true,
+       "round trip"
+      ],
+      [
+       "Which number times 2 is 6?",
+       "Kiu nombro obligita per 2 donas 6?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 41
+    }
+   },
+   "validated": true
+  },
+  "as_decimal": {
+   "template": "Skribu {F1} kiel decimalon.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7/10 as a decimal.",
+       "Skribu 7/10 kiel decimalon.",
+       true,
+       "round trip"
+      ],
+      [
+       "Write 7301/7302 as a decimal.",
+       "Skribu 7301/7302 kiel decimalon.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "remainder": {
+   "template": "{N1} ÷ {N2} = {N3}, resto {N4}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "15 ÷ 4 = 3 remainder 3.",
+       "15 ÷ 4 = 3, resto 3.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "tri_angles": {
+   "template": "Triangulo havas angulojn de {N1}° kaj {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A triangle has angles 50° and 60°.",
+       "Triangulo havas angulojn de 50° kaj 60°.",
+       true,
+       "round trip"
+      ],
+      [
+       "A triangle has angles 7301° and 7302°.",
+       "Triangulo havas angulojn de 7301° kaj 7302°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "solve": {
+   "template": "Solvu {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 4x − 3 = 21.",
+       "Solvu 4x − 3 = 21.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7x + 12 = 0.",
+       "Solvu x² − 7x + 12 = 0.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² − 7301x + 7302 = 7303.",
+       "Solvu x² − 7301x + 7302 = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x − 7302 = 7303.",
+       "Solvu x² + 7301x − 7302 = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve x² + 7301x + 7302 = 7303.",
+       "Solvu x² + 7301x + 7302 = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 6
+    }
+   },
+   "validated": true
+  },
+  "percent_of": {
+   "template": "Kiom estas {N1} % de {N2}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is 15% of 80?",
+       "Kiom estas 15 % de 80?",
+       true,
+       "round trip"
+      ],
+      [
+       "What is 7301% of 7302?",
+       "Kiom estas 7301 % de 7302?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "bag": {
+   "template": "Sako enhavas {N1} ruĝajn globetojn kaj {N2} bluajn globetojn.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A bag has 3 red and 5 blue balls.",
+       "Sako enhavas 3 ruĝajn globetojn kaj 5 bluajn globetojn.",
+       true,
+       "round trip"
+      ],
+      [
+       "A bag has 7301 red and 7302 blue balls.",
+       "Sako enhavas 7301 ruĝajn globetojn kaj 7302 bluajn globetojn.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "share": {
+   "template": "Dividu {N1} laŭ la rilatumo {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Share 40 in the ratio 2 : 3.",
+       "Dividu 40 laŭ la rilatumo 2 : 3.",
+       true,
+       "round trip"
+      ],
+      [
+       "Share 7301 in the ratio 7302 : 7303.",
+       "Dividu 7301 laŭ la rilatumo 7302 : 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "find_math": {
+   "template": "Trovu {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find f(g(3)).",
+       "Trovu f(g(3)).",
+       true,
+       "LaBSE 0.974 >= calibrated threshold 0.753"
+      ],
+      [
+       "Find n.",
+       "Trovu n.",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "Find f′(2).",
+       "Trovu f′(2).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find x.",
+       "Trovu x.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find f(g(7303)).",
+       "Trovu f(g(7303)).",
+       true,
+       "LaBSE 0.967 >= calibrated threshold 0.753"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "ones_in": {
+   "template": "Kiom da unuoj estas en {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ones are in 7301?",
+       "Kiom da unuoj estas en 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "write_like": {
+   "template": "(skribu ĝin kiel {F1})",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(write it like 7301/7302)",
+       "(skribu ĝin kiel 7301/7302)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "simplify": {
+   "template": "Simpligu {F1} plene.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Simplify 7301/7302 fully.",
+       "Simpligu 7301/7302 plene.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rect": {
+   "template": "Rektangulo estas {N1} cm longa kaj {N2} cm larĝa.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A rectangle is 7301 cm long and 7302 cm wide.",
+       "Rektangulo estas 7301 cm longa kaj 7302 cm larĝa.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_in_m": {
+   "template": "Kiom da centimetroj estas en {N1} m?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many centimetres are in 7301 m?",
+       "Kiom da centimetroj estas en 7301 m?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "m_in_km": {
+   "template": "Kiom da metroj estas en {N1} km?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many metres are in 7301 km?",
+       "Kiom da metroj estas en 7301 km?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "cm_to_m": {
+   "template": "Skribu {N1} cm en metroj.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Write 7301 cm in metres.",
+       "Skribu 7301 cm en metroj.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "ml_in_l": {
+   "template": "Kiom da mililitroj estas en {N1} litroj?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many millilitres are in 7301 litres?",
+       "Kiom da mililitroj estas en 7301 litroj?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "g_in_kg": {
+   "template": "Kiom da gramoj estas en {N1} kg?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many grams are in 7301 kg?",
+       "Kiom da gramoj estas en 7301 kg?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "one_is": {
+   "template": "Unu estas {N1}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "One is 7301°.",
+       "Unu estas 7301°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "mean": {
+   "template": "Trovu la mezumon de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the mean of 7301, 7302, 7303.",
+       "Trovu la mezumon de 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Trovu la mezumon de 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304.",
+       "Trovu la mezumon de 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the mean of 7301, 7302, 7303, 7304, 7305.",
+       "Trovu la mezumon de 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "median": {
+   "template": "Trovu la medianon de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Trovu la medianon de 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303.",
+       "Trovu la medianon de 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "Trovu la medianon de 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304.",
+       "Trovu la medianon de 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the median of 7301, 7302, 7303, 7304, 7305.",
+       "Trovu la medianon de 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "range": {
+   "template": "Trovu la amplekson de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       "Trovu la amplekson de 7301, 7302, 7303, 7304, 7305, 7306, 7307.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304.",
+       "Trovu la amplekson de 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305, 7306.",
+       "Trovu la amplekson de 7301, 7302, 7303, 7304, 7305, 7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303, 7304, 7305.",
+       "Trovu la amplekson de 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the range of 7301, 7302, 7303.",
+       "Trovu la amplekson de 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "find_when": {
+   "template": "Trovu {F1} kiam x = {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find 7301x + 7302 when x = -7303.",
+       "Trovu 7301x + 7302 kiam x = -7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x + 7302 when x = 7303.",
+       "Trovu 7301x + 7302 kiam x = 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = -7303.",
+       "Trovu 7301x − 7302 kiam x = -7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find 7301x − 7302 when x = 7303.",
+       "Trovu 7301x − 7302 kiam x = 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "solve_x": {
+   "template": "Solvu {F1}. x = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve 7301x − 7302 = 7303. x = ?",
+       "Solvu 7301x − 7302 = 7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x − 7302 = -7303. x = ?",
+       "Solvu 7301x − 7302 = -7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = 7303. x = ?",
+       "Solvu 7301x + 7302 = 7303. x = ?",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve 7301x + 7302 = -7303. x = ?",
+       "Solvu 7301x + 7302 = -7303. x = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "gradient": {
+   "template": "Trovu la gradienton de la rekto tra {F1} kaj {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, 7304).",
+       "Trovu la gradienton de la rekto tra (7301, -7302) kaj (7303, 7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+       "Trovu la gradienton de la rekto tra (7301, -7302) kaj (7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+       "Trovu la gradienton de la rekto tra (7301, 7302) kaj (7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, -7302) and (-7303, -7304).",
+       "Trovu la gradienton de la rekto tra (-7301, -7302) kaj (-7303, -7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the gradient of the line through (-7301, 7302) and (7303, 7304).",
+       "Trovu la gradienton de la rekto tra (-7301, 7302) kaj (7303, 7304).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "circ_circ": {
+   "template": "Trovu la cirkonferencon de cirklo kun radiuso {N1}, je {N2} decimalo.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the circumference of a circle of radius 7301, to 7302 decimal place.",
+       "Trovu la cirkonferencon de cirklo kun radiuso 7301, je 7302 decimalo.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "circ_area": {
+   "template": "Trovu la areon de cirklo kun radiuso {N1}, je {N2} decimalo.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the area of a circle of radius 7301, to 7302 decimal place.",
+       "Trovu la areon de cirklo kun radiuso 7301, je 7302 decimalo.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "smallest_pf": {
+   "template": "Kiu estas la plej malgranda prima faktoro de {N1}?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "What is the smallest prime factor of 7301?",
+       "Kiu estas la plej malgranda prima faktoro de 7301?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "if_prime": {
+   "template": "(Se {N1} estas primo, skribu {N2}.)",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "(If 7302 is prime, type 7303.)",
+       "(Se 7302 estas primo, skribu 7303.)",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "lcm": {
+   "template": "Trovu la PMKO de {N1} kaj {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the LCM of 7301 and 7302.",
+       "Trovu la PMKO de 7301 kaj 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "hcf": {
+   "template": "Trovu la PGKD de {N1} kaj {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the HCF of 7301 and 7302.",
+       "Trovu la PGKD de 7301 kaj 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "rt_short": {
+   "template": "Ortangula triangulo havas katetojn {N1} kaj {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has shorter sides 7301 and 7302.",
+       "Ortangula triangulo havas katetojn 7301 kaj 7302.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "rt_hyp_side": {
+   "template": "Ortangula triangulo havas hipotenuzon {N1} kaj kateton {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right-angled triangle has hypotenuse 7301 and one side 7302.",
+       "Ortangula triangulo havas hipotenuzon 7301 kaj kateton 7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "choose": {
+   "template": "Per kiom da manieroj vi povas elekti {N1} objektojn el {N2}, se la ordo ne gravas?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you choose 7301 items from 7302 if order does not matter?",
+       "Per kiom da manieroj vi povas elekti 7301 objektojn el 7302, se la ordo ne gravas?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "arrange": {
+   "template": "Per kiom da manieroj vi povas vicigi {N1} el {N2} malsamaj objektoj?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "How many ways can you arrange 7301 of 7302 different items in a row?",
+       "Per kiom da manieroj vi povas vicigi 7301 el 7302 malsamaj objektoj?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "trial": {
+   "template": "Provo sukcesas kun probableco {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A trial succeeds with probability 7301/7302.",
+       "Provo sukcesas kun probableco 7301/7302.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "integral": {
+   "template": "Kalkulu la integralon de {F1} dx inter {N1} kaj {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Evaluate the integral of 7301x^7302 dx from 7303 to 7304.",
+       "Kalkulu la integralon de 7301x^7302 dx inter 7303 kaj 7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "log_base": {
+   "template": "log kun bazo {N1} de {N2} = ?",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "log base 7301 of 7302 = ?",
+       "log kun bazo 7301 de 7302 = ?",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "term_seq": {
+   "template": "Trovu la termon numero {N1} de la vico {F1}",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+       "Trovu la termon numero 7301 de la vico 7302, 7303, 7304, 7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+       "Trovu la termon numero 7301 de la vico 7302, 7303, 7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence 7302, 7303, -7304, -7305, …",
+       "Trovu la termon numero 7301 de la vico 7302, 7303, -7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, -7303, -7304, -7305, …",
+       "Trovu la termon numero 7301 de la vico -7302, -7303, -7304, -7305, …",
+       true,
+       "round trip"
+      ],
+      [
+       "Find term number 7301 of the sequence -7302, 7303, 7304, 7305, …",
+       "Trovu la termon numero 7301 de la vico -7302, 7303, 7304, 7305, …",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 8
+    }
+   },
+   "validated": true
+  },
+  "solve_sys": {
+   "template": "Solvu: {F1} kaj {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = -7306.",
+       "Solvu: 7301x + 7302y = -7303 kaj 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = -7305.",
+       "Solvu: x + 7301y = 7302 kaj 7303x − 7304y = -7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: 7301x + 7302y = 7303 and 7304x − 7305y = -7306.",
+       "Solvu: 7301x + 7302y = 7303 kaj 7304x − 7305y = -7306.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = -7302 and 7303x − 7304y = 7305.",
+       "Solvu: x + 7301y = -7302 kaj 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Solve: x + 7301y = 7302 and 7303x − 7304y = 7305.",
+       "Solvu: x + 7301y = 7302 kaj 7303x − 7304y = 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 19
+    }
+   },
+   "validated": true
+  },
+  "popvar": {
+   "template": "Trovu la populacian variancon de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the population variance of 7301, 7302, 7303.",
+       "Trovu la populacian variancon de 7301, 7302, 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304.",
+       "Trovu la populacian variancon de 7301, 7302, 7303, 7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the population variance of 7301, 7302, 7303, 7304, 7305.",
+       "Trovu la populacian variancon de 7301, 7302, 7303, 7304, 7305.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "rt_hyp_ang": {
+   "template": "Ortangula triangulo havas hipotenuzon {N1} kaj angulon de {N2}°.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A right triangle has hypotenuse 7301 and angle 7302°.",
+       "Ortangula triangulo havas hipotenuzon 7301 kaj angulon de 7302°.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "opp_side": {
+   "template": "Trovu la kontraŭan kateton de la angulo, je {N1} decimalo.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side opposite the angle, to 7303 d.p.",
+       "Trovu la kontraŭan kateton de la angulo, je 7303 decimalo.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "adj_side": {
+   "template": "Trovu la apudan kateton de la angulo, je {N1} decimalo.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the side adjacent to the angle, to 7303 d.p.",
+       "Trovu la apudan kateton de la angulo, je 7303 decimalo.",
+       false,
+       "meaning not confirmed"
+      ]
+     ],
+     "validated": false,
+     "uses": 1
+    }
+   },
+   "validated": false
+  },
+  "imag": {
+   "template": "Trovu la imaginaran parton de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the imaginary part of (7301 − 7302i)(7303 + 7304i).",
+       "Trovu la imaginaran parton de (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(-7303 − 7304i).",
+       "Trovu la imaginaran parton de (7301 + 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+       "Trovu la imaginaran parton de (-7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 + 7302i)(7303 − 7304i).",
+       "Trovu la imaginaran parton de (7301 + 7302i)(7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the imaginary part of (7301 − 7302i)(-7303 + 7304i).",
+       "Trovu la imaginaran parton de (7301 − 7302i)(-7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 11
+    }
+   },
+   "validated": true
+  },
+  "real": {
+   "template": "Trovu la realan parton de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the real part of (-7301 − 7302i)(-7303 − 7304i).",
+       "Trovu la realan parton de (-7301 − 7302i)(-7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 − 7302i)(7303 + 7304i).",
+       "Trovu la realan parton de (7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 − 7302i)(7303 + 7304i).",
+       "Trovu la realan parton de (-7301 − 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (-7301 + 7302i)(7303 − 7304i).",
+       "Trovu la realan parton de (-7301 + 7302i)(7303 − 7304i).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the real part of (7301 + 7302i)(7303 + 7304i).",
+       "Trovu la realan parton de (7301 + 7302i)(7303 + 7304i).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 12
+    }
+   },
+   "validated": true
+  },
+  "limit": {
+   "template": "Trovu la limeson kiam x → {N1} de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the limit as x → -7301 of (x² − 7302x − 7303) / (x + 7304).",
+       "Trovu la limeson kiam x → -7301 de (x² − 7302x − 7303) / (x + 7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+       "Trovu la limeson kiam x → 7301 de (x² − 7302x) / (x − 7303).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302) / (x − 7303).",
+       "Trovu la limeson kiam x → 7301 de (x² − 7302) / (x − 7303).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → 7301 of (x² − 7302x + 7303) / (x − 7304).",
+       "Trovu la limeson kiam x → 7301 de (x² − 7302x + 7303) / (x − 7304).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the limit as x → -7301 of (x² + 7302x + 7303) / (x + 7304).",
+       "Trovu la limeson kiam x → -7301 de (x² + 7302x + 7303) / (x + 7304).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 10
+    }
+   },
+   "validated": true
+  },
+  "det": {
+   "template": "Trovu la determinanton de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the determinant of [[7301, 7302], [7303, 7304]].",
+       "Trovu la determinanton de [[7301, 7302], [7303, 7304]].",
+       true,
+       "LaBSE sentence 0.974 >= calibrated threshold 0.847"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [-7303, 7304]].",
+       "Trovu la determinanton de [[7301, -7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the determinant of [[7301, -7302], [7303, 7304]].",
+       "Trovu la determinanton de [[7301, -7302], [7303, 7304]].",
+       true,
+       "LaBSE sentence 0.974 >= calibrated threshold 0.847"
+      ],
+      [
+       "Find the determinant of [[-7301, 7302], [7303, -7304]].",
+       "Trovu la determinanton de [[-7301, 7302], [7303, -7304]].",
+       true,
+       "LaBSE sentence 0.977 >= calibrated threshold 0.847"
+      ],
+      [
+       "Find the determinant of [[-7301, -7302], [7303, 7304]].",
+       "Trovu la determinanton de [[-7301, -7302], [7303, 7304]].",
+       true,
+       "LaBSE sentence 0.977 >= calibrated threshold 0.847"
+      ]
+     ],
+     "validated": true,
+     "uses": 20
+    }
+   },
+   "validated": true
+  },
+  "eigen": {
+   "template": "Trovu la plej grandan propran valoron de {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+       "Trovu la plej grandan propran valoron de [[7301, -7302], [7303, 7304]].",
+       true,
+       "LaBSE sentence 0.923 >= calibrated threshold 0.847"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, -7304]].",
+       "Trovu la plej grandan propran valoron de [[7301, 7302], [-7303, -7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [7303, 7304]].",
+       "Trovu la plej grandan propran valoron de [[7301, 7302], [7303, 7304]].",
+       true,
+       "LaBSE sentence 0.924 >= calibrated threshold 0.847"
+      ],
+      [
+       "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+       "Trovu la plej grandan propran valoron de [[7301, 7302], [-7303, 7304]].",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the largest eigenvalue of [[-7301, 7302], [7303, -7304]].",
+       "Trovu la plej grandan propran valoron de [[-7301, 7302], [7303, -7304]].",
+       true,
+       "LaBSE sentence 0.924 >= calibrated threshold 0.847"
+      ]
+     ],
+     "validated": true,
+     "uses": 9
+    }
+   },
+   "validated": true
+  },
+  "lsq": {
+   "template": "Trovu la deklivon b laŭ la metodo de la plej malgrandaj kvadratoj por la punktoj {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306).",
+       "Trovu la deklivon b laŭ la metodo de la plej malgrandaj kvadratoj por la punktoj (7301, 7302), (7303, 7304), (7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       "Trovu la deklivon b laŭ la metodo de la plej malgrandaj kvadratoj por la punktoj (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       "Trovu la deklivon b laŭ la metodo de la plej malgrandaj kvadratoj por la punktoj (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308), (7309, 7310).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "geo_inf": {
+   "template": "Trovu la senfinan sumon de la geometria serio kun unua termo {N1} kaj kvociento {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio -7302/7303.",
+       "Trovu la senfinan sumon de la geometria serio kun unua termo 7301 kaj kvociento -7302/7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum to infinity of the geometric series with first term 7301 and ratio 7302/7303.",
+       "Trovu la senfinan sumon de la geometria serio kun unua termo 7301 kaj kvociento 7302/7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "geo_sum": {
+   "template": "Trovu la sumon de la unuaj {N1} termoj de la geometria serio kun unua termo {N2} kaj kvociento {N3}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio 7303/7304.",
+       "Trovu la sumon de la unuaj 7301 termoj de la geometria serio kun unua termo 7302 kaj kvociento 7303/7304.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the sum of the first 7301 terms of the geometric series with first term 7302 and ratio -7303/7304.",
+       "Trovu la sumon de la unuaj 7301 termoj de la geometria serio kun unua termo 7302 kaj kvociento -7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 2
+    }
+   },
+   "validated": true
+  },
+  "dot": {
+   "template": "Trovu la skalaran produton de {F1} kaj {F2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, -7306).",
+       "Trovu la skalaran produton de (7301, -7302, 7303) kaj (-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, -7302, 7303) and (-7304, -7305, 7306).",
+       "Trovu la skalaran produton de (7301, -7302, 7303) kaj (-7304, -7305, 7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, 7303) and (7304, 7305, -7306).",
+       "Trovu la skalaran produton de (7301, 7302, 7303) kaj (7304, 7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (7301, 7302, -7303) and (-7304, -7305, -7306).",
+       "Trovu la skalaran produton de (7301, 7302, -7303) kaj (-7304, -7305, -7306).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the dot product of (-7301, 7302, 7303) and (7304, 7305, 7306).",
+       "Trovu la skalaran produton de (-7301, 7302, 7303) kaj (7304, 7305, 7306).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 28
+    }
+   },
+   "validated": true
+  },
+  "magnitude": {
+   "template": "Trovu la longon de la vektoro {F1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the magnitude of the vector (7301, 7302).",
+       "Trovu la longon de la vektoro (7301, 7302).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "disease": {
+   "template": "Malsano trafas {N1} de la homoj.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A disease affects 7301/7302 of people.",
+       "Malsano trafas 7301/7302 de la homoj.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "test": {
+   "template": "Testo trovas ĝin ĉe {N1} de la malsanaj homoj kaj erare montras pozitivan rezulton ĉe {N2} de la sanaj homoj.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A test detects it in 7303/7304 of sick people and wrongly says positive for 7305/7306 of healthy people.",
+       "Testo trovas ĝin ĉe 7303/7304 de la malsanaj homoj kaj erare montras pozitivan rezulton ĉe 7305/7306 de la sanaj homoj.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "char_root": {
+   "template": "Por {F1}, trovu la pli grandan radikon de la karakteriza ekvacio.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "For y″ − 7301y = 7302, find the larger root of the characteristic equation.",
+       "Por y″ − 7301y = 7302, trovu la pli grandan radikon de la karakteriza ekvacio.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "Por y″ − 7301y′ + 7302y = 7303, trovu la pli grandan radikon de la karakteriza ekvacio.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "Por y″ + 7301y′ − 7302y = 7303, trovu la pli grandan radikon de la karakteriza ekvacio.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ + 7301y′ + 7302y = 7303, find the larger root of the characteristic equation.",
+       "Por y″ + 7301y′ + 7302y = 7303, trovu la pli grandan radikon de la karakteriza ekvacio.",
+       true,
+       "round trip"
+      ],
+      [
+       "For y″ − 7301y′ − 7302y = 7303, find the larger root of the characteristic equation.",
+       "Por y″ − 7301y′ − 7302y = 7303, trovu la pli grandan radikon de la karakteriza ekvacio.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 5
+    }
+   },
+   "validated": true
+  },
+  "chain": {
+   "template": "Ĉeno kun du statoj iras de A al B kun probableco {N1} kaj de B al A kun probableco {N2}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "A two-state chain moves from A to B with probability 7301/7302 and from B to A with probability 7303/7304.",
+       "Ĉeno kun du statoj iras de A al B kun probableco 7301/7302 kaj de B al A kun probableco 7303/7304.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  },
+  "radconv": {
+   "template": "Trovu la konverĝradiuson de la serio {F1} (n komenciĝas je {N1} kaj iras ĝis ∞).",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the radius of convergence of the series Σ n²·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Trovu la konverĝradiuson de la serio Σ n²·xⁿ / 7301ⁿ (n komenciĝas je 7302 kaj iras ĝis ∞).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ n·xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Trovu la konverĝradiuson de la serio Σ n·xⁿ / 7301ⁿ (n komenciĝas je 7302 kaj iras ĝis ∞).",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the radius of convergence of the series Σ xⁿ / 7301ⁿ (n from 7302 to ∞).",
+       "Trovu la konverĝradiuson de la serio Σ xⁿ / 7301ⁿ (n komenciĝas je 7302 kaj iras ĝis ∞).",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 3
+    }
+   },
+   "validated": true
+  },
+  "taylor": {
+   "template": "Trovu la koeficienton de {F1} en la Taylor-serio de {F2} ĉirkaŭ {N1}.",
+   "by_course": {
+    "maths": {
+     "examples": [
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 − 7304x) about 7305.",
+       "Trovu la koeficienton de x^7301 en la Taylor-serio de 7302/(7303 − 7304x) ĉirkaŭ 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+       "Trovu la koeficienton de x^7301 en la Taylor-serio de 7302/(7303 + 7304x) ĉirkaŭ 7305.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(-7302x) about 7303.",
+       "Trovu la koeficienton de x^7301 en la Taylor-serio de e^(-7302x) ĉirkaŭ 7303.",
+       true,
+       "round trip"
+      ],
+      [
+       "Find the coefficient of x^7301 in the Taylor series of e^(7302x) about 7303.",
+       "Trovu la koeficienton de x^7301 en la Taylor-serio de e^(7302x) ĉirkaŭ 7303.",
+       true,
+       "round trip"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    }
+   },
+   "validated": true
+  },
+  "year_n": {
+   "template": "jaro {N1}",
+   "by_course": {
+    "money": {
+     "examples": [
+      [
+       "year 0",
+       "jaro 0",
+       true,
+       "round trip"
+      ],
+      [
+       "year 1",
+       "jaro 1",
+       true,
+       "round trip"
+      ],
+      [
+       "year 2",
+       "jaro 2",
+       true,
+       "n-best back-translation (short draft)"
+      ],
+      [
+       "year 3",
+       "jaro 3",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 4
+    },
+    "?": {
+     "examples": [
+      [
+       "year 9000: 9001",
+       "jaro 9000: 9001",
+       true,
+       "n-best back-translation (short draft)"
+      ]
+     ],
+     "validated": true,
+     "uses": 1
+    }
+   },
+   "validated": true
+  }
+ },
+ "language": "epo",
+ "patterns_defined": 77,
+ "patterns_matched": 76,
+ "patterns_validated_everywhere": 73,
+ "sentences_code_built_total": 358,
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

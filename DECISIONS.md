@@ -4308,3 +4308,113 @@ status, the SHA-256 of each page and its lines about licence and reuse. No Claud
 The author agreed to use official word lists, such as the EU term base, to check the words of the next languages. Before any list is
 used, a small program on GitHub checks that each site allows it and reads what its licence says. Only clearly open lists are used,
 and only to pick the right words.
+
+## D84 (2027-01-01, 00:05 London): Esperanto, the sixth of the new app languages
+
+**Order.** Esperanto is sixth in the build order of D77 (Study 5: 196 of 200 sentences accepted, coverage 0.98, mean chrF++ 60.06 for
+the accepted sentences). On 31 Dec 2026 at 18:59 the author accepted this order for all 54 languages that passed Study 5 ("We build
+all languages so all good"), so it no longer rests on the AI assistant alone. Occitan is next. D83 (the check of official word
+sources) took the number between Catalan and Esperanto.
+
+**The method is the one of D77 to D82** (and of the 16 languages, D61 to D63): NLLB-200 (600M, int8), the number, sign, script and
+round-trip checks, an AI reviewer (Claude, in this cloud session) reading every sentence and every interface string, the release gate
+for rewrites that fail the round trip (D61), blind audits by separate AI graders with fresh seeds. No engine file is changed. No
+Esperanto text was drafted with the Claude API of D81, and no run of that workflow was made for Esperanto. No official word list was
+read: the list of the Akademio de Esperanto has no clear licence on its page (D83), so it waits.
+
+**Esperanto conventions:** standard Esperanto (Fundamento, PIV and ReVo usage) with the letters ĉ ĝ ĥ ĵ ŝ ŭ, "vi", -u imperatives for
+instructions and infinitives on buttons, quotation marks “ ”, the decimal point kept (0.25) and no thousands separator (12000),
+because the app checks digits exactly (Esperanto texts normally write 0,25), "20 %", ordinals as "la 18-a jarcento", BCE / CE as
+a.n.e. / n.e., the logic words KAJ / AŬ / NE and "se p tiam q" with vera / malvera (V, M), PGKD / PMKO for HCF / LCM, SOH CAH TOA
+written out as the three ratios, gender-neutral words ("tiu" or a repeated noun for singular they; the pronoun "ri" is not used),
+"interezo" for interest on money, "ŝargo" for electric charge, "retrosciigo" for feedback, Britio and Hindio. In a fill-the-gap
+sentence the blank must take the answer word in its basic form (no -n, no plural), so such sentences are worded as "nomiĝas _____",
+"sen _____" or "estas aparato por _____". The names of England's school system stay in English (Key Stage, Year). The words a fluent
+speaker should confirm first are in `review/native/epo.json` (26 entries); the house word list is `review/epo_terms.md`.
+
+**Review.** Lessons (`vidya/mt_review/epo.json`): 6,386 entries, one for each of the 6,379 texts of the build and 7 that hold for
+one course only (`word@course`): `plan@teaching` = lecionplano, `plan@business` = plani, `processor@business` = tekstoprilaborilo,
+`exercise@services` = ekzercado, `feed@farming` = furaĝo, `concrete@teaching` = konkreta, `cloth@engineering` = teksaĵo. 3,555 are
+rewritten and 2,831 confirmed. Interface (`vidya/mt_review/epo-ui.json`): 1,605 strings, 1,153 rewritten and 452 confirmed; 15 of
+them are the same in Esperanto and English (names, key names, "Key Stage {0}", "Year {0}", "Esperanto"). The 77 maths patterns were
+written for Esperanto. The list of words written the same in both languages (`vidya/mt_terms/epo.json`, same_spelling) has 56
+entries. The certificate line reads "Ĉi tio atestas, ke <name> trapasis la nivelteston de la nivelo <level> en la fako <subject> kun
+poentaro de <score>% je <date>."
+
+**The checks of D77 ran before the first audit**: 23 texts in the word-sense check, 41 in spelling and consistency sweeps, 3 in the
+sweep for forms of neighbouring languages, and 85 in the whole-quiz check (20 facts reworded so that the fill-the-gap answer stands
+unchanged, 6 gaps that the build had dropped, word cards in the wrong form for their definition, and about 27 definitions that
+repeated their own card word). A scan of both review files for letters of other alphabets found one Cyrillic "е" inside
+"nivelteston", typed by me; it was fixed before any audit. After the fixes the whole-quiz check on the built packs showed 0 lessons
+in English, 221 of 221 fill-the-gap items, 0 dropped items, one blank inside a hyphenated name that cannot be avoided
+(konkreta-bilda-_____ aliro), and 12 questions that share a word stem with their answer as the English does or as Esperanto word
+formation requires (for example piediras / piediranto). Report: `review/epo_quizcheck.py`.
+
+**Blind audits** (6 in all, 2,464 items graded, in `runs/translate/audit/` and `runs/ui_translate/audit/`; prompts in
+`review/audit_work/audit-epo*/`; graders in private folders):
+- 828, lessons, 301 texts (all 176 audit-gated texts, 5 course variants, and 30 from each other route), 4 graders: **FAILED**, 3
+  serious, 16 minor. (1) "tens rods and ones cubes" was "dekaj stangetoj kaj unuaj kubetoj", which says "tenth rods and first
+  cubes"; now "stangetoj de dekoj kaj kubetoj de unuoj". (2) Three maths patterns wrote "termino" (a word of a special field) for the
+  term of a sequence; the maths word is "termo". (3) "cloth" as the answer of a sewing question was "tuko" (a piece of cloth); the
+  material is "teksaĵo", now a course variant. I had written all three. 11 of the 16 minor findings were fixed in the same round.
+- 829, interface, 1,601 strings (all but the 4 file and key names; the 54 held strings included), 4 graders: passed, 0 serious, 18
+  minor. The 54 held strings are released.
+- 830, lessons after the fixes, 302 texts (176 gated, 6 variants, 30 from each other route), 4 graders: passed, 0 serious, 11
+  minor. The release gate opened for the gated texts and the variants.
+- 831, mini, 200 items (the 112 texts changed after 828 that were not in the sample of 830, their 78 quiz frames, and 10 unchanged
+  texts graded ok in 828), 1 grader: passed, 0 serious, 11 minor.
+- 832, mini, 45 items (26 lesson texts changed from the minor findings of 829 to 831, 4 quiz frames, 5 fill-the-gap items as the
+  learner sees them, 10 unchanged texts), 1 grader: passed, 0 serious, 1 minor (on an unchanged text).
+- 833, interface mini, 15 strings (5 changed from the minor findings of 829, 10 unchanged), 1 grader: passed, 0 serious, 0 minor.
+No grade was changed or argued with after it was given.
+
+**Changes from minor findings (new in this language).** After audits 829 to 831 had passed, the minor findings that named a wrong
+or unclear word, not a matter of taste, were fixed and graded again in 832 and 833: "ensuĉo" for the intake stroke (was "enpreno";
+noted in two audits), "altiĝo dividita per horizontala distanco" for rise over run (was "irado"; two audits), "manaj iloj" for hand
+tools (was "maniloj", which reads as handles), "pruntepreni" where money is borrowed (plain "prunti" can also mean to lend),
+"konfidenceco" for confidentiality, "pentrado" for painting as an activity (was "pentraĵo", a picture), "je unu fojo" for a dose
+taken at one time (was "samtempe", at the same time), "retrosciigo" for feedback in one sentence, two reworded sentences (forestry,
+stadium), and in the interface "sanproblemo" (was "sana problemo", a healthy problem), the department name kept in English as in
+the other languages, "Britio" as in the lessons, and one sentence end. The other minor findings are in
+`review/epo_minor_queue_828.json` (2), `_830.json` (5), `_831.json` (3), `_832.json` (1) and `review/epo_ui_minor_queue_829.json`
+(14), for a fluent speaker. Among them: "kanopeo" for a forest canopy (a rare word), "kontrolo" in "Stokkontrolo" and "Kontrolo de
+infektoj" (kontroli means to check), "Evolua psikologio" (can be read as evolutionary psychology), "alfabeteco" for literacy, and a
+comma in "nur, kiam".
+
+**Slips of mine in this language, and what they showed (ISSUES rows 75 and 76).**
+- The first fixes of the whole-quiz check for fill-the-gap items went to the wrong entries: I changed the stored sentence with the
+  blank, but the app builds the gap question from the full fact sentence and the answer word. A second run of the whole-quiz check
+  on the built packs showed that nothing had changed; the facts and answer words were then fixed (0 dropped items, 221 of 221). The
+  stored sentences with a blank were afterwards set to the exact question the app builds (79 texts), because the audits sample them.
+- 15 of my rewrites of maths sentences never took effect: sentences built by code come from the pattern file
+  (`vidya/engine/patterns/epo.json`), and the review file is not read for them. I saw it after audit 828, when the built text and the
+  review file differed. My first repair copied the old pattern text over the reviewed wording; I restored the reviewed wording from
+  the decision files, put it into the pattern file (PGKD, PMKO, Taylor-serio, populacia varianco, rilatumo, prima faktoro, "Per kiom
+  da manieroj …"), ran a pass and made the review file equal to the built text. All 357 code-built texts pass. The same check over
+  every language found 11 such unused rewrites in three app languages (Bengali 8, Dari 2, Pashto 1); the text shown there is the
+  audited pattern text, so nothing wrong is shown (ISSUES row 76, open).
+- Each interface build writes `runs/ui_translate/summary.json` with only the language built; I merged the other six languages back
+  after each build. A copy of a tool file (`review/ortho/ortho.py`) that I had overwritten was restored from git. "rinse" was first
+  "gargari" (to gargle), then "ellavi", and is "tralavi" after audit 828. "Forestry" was first the uncommon "forstumado" and is
+  "arbarkulturo".
+- Because only the audit-gated texts are all graded and the other routes are sampled, most texts changed after an audit are not in
+  the next sample. That is why mini audits 831 and 832 list every changed text.
+
+**The final build** (pass 8, `runs/logs/translate_epo_pass8.log`): 161 of 161 lessons offered, none in English; 6,379 of 6,379
+texts ready (reviewed rewrites 3,336, first pass 1,410, frames 1,055, code-built 357, gated rewrites released by audits 830 to 832
+177, n-best 41, wide beam 3); 4,097 of 4,097 lesson sentences; 3,380 of 3,380 quiz items, 221 of 221 fill-the-gap items. Interface
+(`app/data/ui/epo.json`, build 5): 1,605 of 1,605 strings in Esperanto, none left in English.
+
+**Records and what is not done.** Esperanto is AI-checked only (🟡); no fluent speaker has read it. It is built on the branch
+`more-languages` and enters the app with the next release. `BENCHMARKS.md` lists the 6 Esperanto audits and counts them apart (169
+translation audits in all, 69 failed, 100,428 items). `runs/ui_translate/summary.json` holds Hausa (as on main), Swedish, Afrikaans,
+Danish, Standard Malay, Catalan and Esperanto. The English interface strings now number 1,637 with the name "Esperanto"; the
+interface files built before lack it (ISSUES row 68). Main (D83) was merged into `more-languages` before this record.
+
+#### In plain words (D84)
+Esperanto is the sixth new language, and it is finished: every lesson, quiz question and screen is in Esperanto and passed every
+check. The first blind check of the lessons failed on three wrong words that I had written (a word for the rods and cubes used in
+counting, the maths word "term", and the word for cloth); all three were fixed and a new blind check passed. The blind check of
+the screens passed the first time. This time the small remarks of the checkers were also used: 31 texts were improved and checked
+again. Two mistakes in my own way of working were found and are written down, so the next languages avoid them. No fluent speaker
+has read the Esperanto yet. It comes to learners with the next release. Occitan is next.

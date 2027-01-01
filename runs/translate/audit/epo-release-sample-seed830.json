@@ -1,0 +1,927 @@
+{
+ "language": "epo",
+ "seed": 830,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3335,
+  "reviewed-confirmed": 1456,
+  "code-built": 357,
+  "reviewed-rewrite-gated": 176,
+  "frame": 987
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "Find term number 7301 of the sequence 7302, 7303, 7304, -7305, …",
+    "tr": "Trovu la termon numero 7301 de la vico 7302, 7303, 7304, -7305, …",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "log base 7301 of 7302 = ?",
+    "tr": "log kun bazo 7301 de 7302 = ?",
+    "check": null,
+    "pattern": "log_base"
+   },
+   {
+    "en": "Find the gradient of the line through (7301, -7302) and (7303, -7304).",
+    "tr": "Trovu la gradienton de la rekto tra (7301, -7302) kaj (7303, -7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, 7302], [-7303, 7304]].",
+    "tr": "Trovu la plej grandan propran valoron de [[7301, 7302], [-7303, 7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, -7302], [7303, 7304]].",
+    "tr": "Trovu la plej grandan propran valoron de [[7301, -7302], [7303, 7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = -7303 and 7304x − 7305y = 7306.",
+    "tr": "Solvu: 7301x + 7302y = -7303 kaj 7304x − 7305y = 7306.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Which number times 6 is 72?",
+    "tr": "Kiu nombro obligita per 6 donas 72?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "2 seconds",
+    "tr": "2 sekundoj",
+    "check": null,
+    "pattern": "n_seconds"
+   },
+   {
+    "en": "Which number times 6 is 18?",
+    "tr": "Kiu nombro obligita per 6 donas 18?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Which number times 8 is 32?",
+    "tr": "Kiu nombro obligita per 8 donas 32?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 − 7302i)(-7303 + 7304i).",
+    "tr": "Trovu la imaginaran parton de (-7301 − 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "One is 7301°.",
+    "tr": "Unu estas 7301°.",
+    "check": null,
+    "pattern": "one_is"
+   },
+   {
+    "en": "Which number times 4 is 12?",
+    "tr": "Kiu nombro obligita per 4 donas 12?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 3 and count back 2.",
+    "tr": "Komencu ĉe 3 kaj kalkulu 2 malantaŭen.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Which number times 8 is 96?",
+    "tr": "Kiu nombro obligita per 8 donas 96?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the least-squares slope b for the points (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "tr": "Trovu la deklivon b laŭ la metodo de la plej malgrandaj kvadratoj por la punktoj (7301, 7302), (7303, 7304), (7305, 7306), (7307, 7308).",
+    "check": null,
+    "pattern": "lsq"
+   },
+   {
+    "en": "Simplify 7301/7302 fully.",
+    "tr": "Simpligu 7301/7302 plene.",
+    "check": null,
+    "pattern": "simplify"
+   },
+   {
+    "en": "Find the limit as x → 7301 of (x² − 7302x) / (x − 7303).",
+    "tr": "Trovu la limeson kiam x → 7301 de (x² − 7302x) / (x − 7303).",
+    "check": null,
+    "pattern": "limit"
+   },
+   {
+    "en": "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+    "tr": "Trovu la koeficienton de x^7301 en la Taylor-serio de 7302/(7303 + 7304x) ĉirkaŭ 7305.",
+    "check": null,
+    "pattern": "taylor"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and 7304x − y = 7305.",
+    "tr": "Solvu: 7301x + 7302y = 7303 kaj 7304x − y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Find the largest eigenvalue of [[7301, -7302], [7303, -7304]].",
+    "tr": "Trovu la plej grandan propran valoron de [[7301, -7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "eigen"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and x − 7304y = 7305.",
+    "tr": "Solvu: 7301x + 7302y = 7303 kaj x − 7304y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "Start at 6 and count back 4.",
+    "tr": "Komencu ĉe 6 kaj kalkulu 4 malantaŭen.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Find the real part of (7301 + 7302i)(-7303 + 7304i).",
+    "tr": "Trovu la realan parton de (7301 + 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Start at 1 and count on 4.",
+    "tr": "Komencu ĉe 1 kaj kalkulu 4 antaŭen.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the dot product of (7301, -7302, -7303) and (-7304, -7305, -7306).",
+    "tr": "Trovu la skalaran produton de (7301, -7302, -7303) kaj (-7304, -7305, -7306).",
+    "check": null,
+    "pattern": "dot"
+   },
+   {
+    "en": "Which number times 4 is 28?",
+    "tr": "Kiu nombro obligita per 4 donas 28?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Start at 1 and count on 3.",
+    "tr": "Komencu ĉe 1 kaj kalkulu 3 antaŭen.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Start at 8 and count back 6.",
+    "tr": "Komencu ĉe 8 kaj kalkulu 6 malantaŭen.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Which number times 11 is 55?",
+    "tr": "Kiu nombro obligita per 11 donas 55?",
+    "check": null,
+    "pattern": "times_is"
+   }
+  ],
+  "frame": [
+   {
+    "en": "Fill the gap: Finding out what illness a person has is called _____.",
+    "tr": "Plenigu la mankon: Eltrovi, kian malsanon persono havas, nomiĝas _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: In one-point perspective, parallel lines meet at a _____.",
+    "tr": "Plenigu la mankon: En unupunkta perspektivo paralelaj linioj renkontiĝas en _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The force that pulls objects towards the Earth is _____.",
+    "tr": "Plenigu la mankon: La forto, kiu tiras objektojn al la Tero, estas _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “budget” mean?",
+    "tr": "Kion signifas “buĝeto”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “seat belt” mean?",
+    "tr": "Kion signifas “sekurzono”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “hemisphere” mean?",
+    "tr": "Kion signifas “hemisfero”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A living thing that makes its own food.”",
+    "tr": "Kiu vorto signifas: “Vivaĵo, kiu faras sian propran nutraĵon.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “fuel”.",
+    "tr": "Tio estas la signifo de la vorto “brulaĵo”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A person trained to care for the sick or injured is a _____.",
+    "tr": "Plenigu la mankon: Persono trejnita por prizorgi malsanulojn aŭ vunditojn estas _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A large body that orbits a star.”",
+    "tr": "Kiu vorto signifas: “Granda korpo, kiu orbitas stelon.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “urbanisation” mean?",
+    "tr": "Kion signifas “urbanizado”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “consistent”.",
+    "tr": "Tio estas la signifo de la vorto “konsekvenca”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A vehicle that takes sick or injured people to hospital is an _____.",
+    "tr": "Plenigu la mankon: Veturilo, kiu portas malsanajn aŭ vunditajn homojn al hospitalo, estas _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The number of heartbeats per minute felt at the wrist is the _____.",
+    "tr": "Plenigu la mankon: La nombro de korbatoj en minuto sentata ĉe la pojno estas la _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “switch” mean?",
+    "tr": "Kion signifas “ŝaltilo”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “wound”.",
+    "tr": "Tio estas la signifo de la vorto “vundo”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “feed” mean?",
+    "tr": "Kion signifas “furaĝo”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “remedy”.",
+    "tr": "Tio estas la signifo de la vorto “kuracilo”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A colour you mix others from: red, yellow, blue.”",
+    "tr": "Kiu vorto signifas: “Koloro, el kiu oni miksas aliajn kolorojn: ruĝa, flava, blua.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The main thing in a photo.”",
+    "tr": "Kiu vorto signifas: “La ĉefa afero en foto.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “counsellor” mean?",
+    "tr": "Kion signifas “konsilisto”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person or animal in a story.”",
+    "tr": "Kiu vorto signifas: “Persono aŭ besto en rakonto.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person who buys goods or services.”",
+    "tr": "Kiu vorto signifas: “Persono, kiu aĉetas varojn aŭ servojn.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To gather ripe crops.”",
+    "tr": "Kiu vorto signifas: “Kolekti maturajn kultivaĵojn.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A time without war.”",
+    "tr": "Kiu vorto signifas: “Tempo sen milito.”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The natural home of a plant or animal is its _____.",
+    "tr": "Plenigu la mankon: La natura hejmo de planto aŭ besto estas ĝia _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “dignity”.",
+    "tr": "Tio estas la signifo de la vorto “digno”.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “belief” mean?",
+    "tr": "Kion signifas “kredo”?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Selling goods directly to the public is called _____.",
+    "tr": "Plenigu la mankon: Vendado de varoj rekte al la publiko nomiĝas _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Small regular jobs done at home, such as tidying, are called _____.",
+    "tr": "Plenigu la mankon: Malgrandaj regulaj laboroj hejme, ekzemple ordigado, nomiĝas _____.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "Look under a stone or in a garden.",
+    "tr": "Rigardu sub ŝtono aŭ en ĝardeno.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A stadium is a place where sport is played.",
+    "tr": "Stadiono estas loko, kie oni ludas sporton.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "thermodynamics",
+    "tr": "termodinamiko",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What happens to water vapour when it cools?",
+    "tr": "Kio okazas al akvovaporo, kiam ĝi malvarmiĝas?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A keyboard is for typing.",
+    "tr": "Klavaro estas por tajpi.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a type of school",
+    "tr": "speco de lernejo",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "comics",
+    "tr": "bildstrioj",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "1918 is when the First World War ended.",
+    "tr": "En 1918 finiĝis la Unua Mondmilito.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Tree identification",
+    "tr": "Identigo de arboj",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "clinic",
+    "tr": "kliniko",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Lines meet at one point.",
+    "tr": "La linioj renkontiĝas en unu punkto.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A square matrix has an inverse if and only if its determinant is not zero.",
+    "tr": "Kvadrata matrico havas inverson se kaj nur se ĝia determinanto ne estas nulo.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Write a simple algorithm.",
+    "tr": "Skribu simplan algoritmon.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Muscles",
+    "tr": "Muskoloj",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "water",
+    "tr": "akvo",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "For a rectangle: perimeter = 2 × (length + width).",
+    "tr": "Por rektangulo: perimetro = 2 × (longo + larĝo).",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "family, school and wider society",
+    "tr": "familio, lernejo kaj pli larĝa socio",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A manager is a person who is responsible for a team or an organisation.",
+    "tr": "Manaĝero estas persono, kiu respondecas pri teamo aŭ organizo.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Know what antibiotics can and cannot treat.",
+    "tr": "Sciu, kion antibiotikoj povas kaj ne povas kuraci.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "fossil",
+    "tr": "fosilio",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Mr Ali can button his shirt slowly.",
+    "tr": "Sinjoro Ali povas butoni sian ĉemizon malrapide.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "insulator",
+    "tr": "izolaĵo",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people write i² = 1.",
+    "tr": "Kelkaj homoj skribas i² = 1.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Look at the key facts in the lesson.",
+    "tr": "Rigardu la ĉefajn faktojn en la leciono.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "journalist",
+    "tr": "ĵurnalisto",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Architecture combines design, function and safety.",
+    "tr": "Arkitekturo kombinas dezajnon, funkcion kaj sekurecon.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Shakespeare was a writer.",
+    "tr": "Ŝekspiro estis verkisto.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "1939 is when the Second World War began.",
+    "tr": "En 1939 komenciĝis la Dua Mondmilito.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "tax",
+    "tr": "imposto",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "choice",
+    "tr": "elekto",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "income minus expenses equals profit",
+    "tr": "enspezoj minus elspezoj egalas profiton",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Helps lift dirt and germs off skin.",
+    "tr": "Helpas forigi malpuraĵon kaj mikrobojn de la haŭto.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Differentiate powers of x.",
+    "tr": "Derivu potencojn de x.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Feelings are inside us.",
+    "tr": "Sentoj estas en ni.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people forget to lower the power: d/dx x³ = 3x³.",
+    "tr": "Kelkaj homoj forgesas malpliigi la eksponenton: d/dx x³ = 3x³.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Keep food clean, cook it well and keep it cold.",
+    "tr": "Tenu manĝaĵon pura, kuiru ĝin bone kaj tenu ĝin malvarma.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Weather is today.",
+    "tr": "Vetero estas hodiaŭ.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think exercise must be hard to be useful.",
+    "tr": "Kelkaj homoj pensas, ke ekzercado devas esti malfacila por esti utila.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Forestry is the science of planting and caring for forests.",
+    "tr": "Arbarkulturo estas la scienco planti kaj prizorgi arbarojn.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Antibiotics are used to treat infections caused by bacteria.",
+    "tr": "Antibiotikojn oni uzas por kuraci infektojn kaŭzitajn de bakterioj.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Money paid for using or lending money.",
+    "tr": "Mono pagata por uzi aŭ pruntedoni monon.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "shutter",
+    "tr": "obturatoro",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "An exponent shows how many times a number is multiplied by itself.",
+    "tr": "Eksponento montras, kiomfoje nombro estas multiplikata per si mem.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "needs and wants",
+    "tr": "bezonoj kaj deziroj",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a number line",
+    "tr": "nombrolinio",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "They wrote using pictures called hieroglyphs.",
+    "tr": "Ili skribis per bildoj nomataj hieroglifoj.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Treatment that uses exercise and movement to help people recover is physiotherapy.",
+    "tr": "Kuracado, kiu uzas ekzercojn kaj movojn por helpi homojn resaniĝi, estas fizioterapio.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Count all the things together to find the total.",
+    "tr": "Kalkulu ĉiujn aĵojn kune por trovi la sumon.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Bark covers a tree trunk.",
+    "tr": "Ŝelo kovras arbotrunkon.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Breaks down dead plants and animals.",
+    "tr": "Malkomponas mortintajn plantojn kaj bestojn.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Managers give clear tasks, listen and give feedback.",
+    "tr": "Manaĝeroj donas klarajn taskojn, aŭskultas kaj donas komentojn.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Factories in the Industrial Revolution were often powered by _____ engines.",
+    "tr": "Fabrikojn en la Industria Revolucio ofte funkciigis maŝinoj, kiujn movis _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some microorganisms, such as certain bacteria and viruses, cause disease.",
+    "tr": "Kelkaj mikroorganismoj, ekzemple certaj bakterioj kaj virusoj, kaŭzas malsanojn.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Cool it under cool running water.",
+    "tr": "Malvarmigu ĝin sub malvarmeta fluanta akvo.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "turn_right()",
+    "tr": "turn_right()",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Recall",
+    "tr": "Rememori",
+    "check": "WordNet: a back-translation shares a meaning with the English word",
+    "pattern": null
+   },
+   {
+    "en": "How fast the music is.",
+    "tr": "Kiom rapide la muziko iras.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Classroom management is how a teacher organises time, space and behaviour so that every learner can learn.",
+    "tr": "Klasadministrado estas la maniero, kiel instruisto organizas tempon, spacon kaj konduton, por ke ĉiu lernanto povu lerni.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "confidentiality",
+    "tr": "konfidenco",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "A linear differential equation with constant coefficients can be solved using its characteristic equation.",
+    "tr": "Linearan diferencialan ekvacion kun konstantaj koeficientoj oni povas solvi per ĝia karakteriza ekvacio.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "halves filling a bar",
+    "tr": "duonoj, kiuj plenigas strion",
+    "check": "deterministic checks pass; round trip logged (chrF 0.255, bi 0.1151); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Insulate",
+    "tr": "Izolu",
+    "check": "deterministic checks pass; round trip logged (chrF 0.065, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Prime Meridian",
+    "tr": "Ĉefmeridiano",
+    "check": "deterministic checks pass; round trip logged (chrF 0.579, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Telling the time",
+    "tr": "Diri la horon",
+    "check": "deterministic checks pass; round trip logged (chrF 0.296, bi 0.1026); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "nursery",
+    "tr": "infanvartejo",
+    "check": "deterministic checks pass; round trip logged (chrF 0.069, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "An invoice is a bill.",
+    "tr": "Fakturo estas kalkulo por pagi.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.366, bi 0.1534); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Share an amount in a given ratio.",
+    "tr": "Disdividu kvanton laŭ donita rilatumo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.478, bi 0.3208); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The subject (non-fiction) section",
+    "tr": "La faka (nefikcia) sekcio",
+    "check": "deterministic checks pass; round trip logged (chrF 0.298, bi 0.0051); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "key",
+    "tr": "legendo",
+    "check": "deterministic checks pass; round trip logged (chrF 0.093, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a colour wheel",
+    "tr": "kolorrado",
+    "check": "deterministic checks pass; round trip logged (chrF 0.155, bi 0.0247); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Bark",
+    "tr": "Ŝelo",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "a loop",
+    "tr": "ciklo",
+    "check": "deterministic checks pass; round trip logged (chrF 0.034, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A line of stitches joining two pieces of fabric is a what?",
+    "tr": "Kiel nomiĝas linio de steboj, kiu kunigas du pecojn de ŝtofo?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.47, bi 0.0025); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "The minute hand is the longer hand on a clock.",
+    "tr": "La minutmontrilo estas la pli longa montrilo de horloĝo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.561, bi 0.1196); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "pictorial",
+    "tr": "bilda",
+    "check": "deterministic checks pass; round trip logged (chrF 0.049, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Find the eigenvalues of a 2 by 2 matrix.",
+    "tr": "Trovu la proprajn valorojn de matrico 2 oble 2.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.494, bi 0.1838); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "an algorithm as a flowchart",
+    "tr": "algoritmo kiel fluskemo",
+    "check": "deterministic checks pass; round trip logged (chrF 0.424, bi 0.3052); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Separate",
+    "tr": "Apartigu",
+    "check": "deterministic checks pass; round trip logged (chrF 0.102, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "barter",
+    "tr": "varinterŝanĝo",
+    "check": "deterministic checks pass; round trip logged (chrF 0.041, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Tens and ones (place value)",
+    "tr": "Dekoj kaj unuoj (lokvaloro)",
+    "check": "deterministic checks pass; round trip logged (chrF 0.331, bi 0.0074); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Sew a running stitch and a seam.",
+    "tr": "Kudru simplan stebaron kaj kudron.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.479, bi 0.0053); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "lava",
+    "tr": "lafo",
+    "check": "deterministic checks pass; round trip logged (chrF 0.043, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "VOTE",
+    "tr": "VOĈDONO",
+    "check": "deterministic checks pass; round trip logged (chrF 0.046, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "West is at a right angle to north.",
+    "tr": "Okcidento estas orta al nordo.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.323, bi 0.0688); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Barter is swapping goods without money.",
+    "tr": "Varinterŝanĝo estas interŝanĝi varojn sen mono.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.402, bi 0.0704); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A nut is rounded off because the spanner was too big.",
+    "tr": "Ŝraŭbingo rondiĝis, ĉar la ŝraŭbŝlosilo estis tro granda.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.542, bi 0.0608); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A helmet worn on building sites.",
+    "tr": "Malmola ĉapo portata en konstruejoj.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.437, bi 0.0233); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "play-based",
+    "tr": "ludbazita",
+    "check": "deterministic checks pass; round trip logged (chrF 0.285, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Fabric slips.",
+    "tr": "La ŝtofo glitas.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.543, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "NEEDS",
+    "tr": "BEZONOJ",
+    "check": "deterministic checks pass; round trip logged (chrF 0.062, bi None); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}
