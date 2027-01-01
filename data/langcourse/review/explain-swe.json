@@ -1,0 +1,66 @@
+{
+ "language": "swe",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "I wrote data/langcourse/bank/swe.txt with all 499 explanations in Swedish, every key exactly once. The check `python3 -m vidya.langcourse.check --explain swe --no-model` gives missing 0, form_errors 0 and open_flags 0. The back-translation check with the model was not run, as the task asked for --no-model.\n\nThe top of the file has 8 @convention lines and one @known line for correct words that are not in the spelling list (preteritum, huvudverbet, konsonantljud and others). One @keep line covers 3b4a8fd149, where the check only flagged the slash between two answers.\n\nMain choices:\n- **Address:** du to every learner, with plain imperatives. Goals are written \"Du kan ...\".\n- **Grammar words:** verb, plural, mening, fråga, frågeord, adjektiv (for \"describing word\"), nekande, uppmaning (for \"order\"), ändelse, vokal, konsonant, ljud, bokstav, stum.\n- **Tenses:** presens, enkelt presens, preteritum and tredje formen. The table headings \"Now\" and \"Past\" are Presens and Preteritum, so that they match the explanations.\n- **Titles that name an activity:** infinitive, as in core/swe.txt.\n\nI filled in the English fragments and read through every sentence with placeholders, then reworded 14 texts so that they sound natural.\n\nFor a native reviewer:\n- \"Ms Lee\" is \"fru Lee\" in the two email texts, because Swedish has no everyday title like Ms.\n- \"offices that you trust\" (3e894f61ed) is \"organisationer\".\n- The explanation of Postcode (4555ebd632) uses the word postnumret instead of \"code\".\n\nI changed no other source file. The check itself wrote its report to runs/langcourse/check/explain_swe.json."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "07d07b4a3d",
+     "severity": "minor",
+     "problem": "The English says ONE vowel and ONE consonant. In Swedish 'en vokal och en konsonant' reads as 'a vowel and a consonant', so the limit is lost and the learner would double the letter in read, rain, sleep or cook (all used in the course).",
+     "new_text": "När ett kort verb slutar på en enda vokal och en enda konsonant skriver du den sista bokstaven två gånger: {0}. Men skriv aldrig {1} två gånger: {2}."
+    },
+    {
+     "key": "d2f9024a7a",
+     "severity": "minor",
+     "problem": "Same loss of 'one vowel and one consonant' as in 07d07b4a3d: 'en' is read as the article 'a', so the rule would also seem to cover rained, cooked, needed.",
+     "new_text": "När ett kort verb slutar på en enda vokal och en enda konsonant skriver du den sista bokstaven två gånger: {0}. Men skriv aldrig {1} två gånger: {2}. I brittisk engelska skriver man den sista bokstaven två gånger också i {3}."
+    },
+    {
+     "key": "37115f46ae",
+     "severity": "minor",
+     "problem": "Filled in, 'det sista e' is not correct Swedish: after 'det sista' the definite form is needed (e:et), which cannot be hung on the fragment. 'One consonant' is also only 'en konsonant' (= a consonant). Rebuilt with 'bokstaven {0}'.",
+     "new_text": "När ett ord slutar på en vokal, en enda konsonant och {0}, uttalar vi oftast inte bokstaven {0} i slutet. Vokalen före låter ofta som sitt eget namn: {1}."
+    },
+    {
+     "key": "28922af270",
+     "severity": "minor",
+     "problem": "Same grammar problem as in 37115f46ae: 'det sista e' without the definite ending. With 'bokstaven {0}' the sentence is correct, and it matches the corrected rule before it.",
+     "new_text": "I en del vanliga ord är bokstaven {0} i slutet stum, men vokalen före låter inte som sitt eget namn: {1}."
+    },
+    {
+     "key": "b8d3698f08",
+     "severity": "minor",
+     "problem": "'det här r' is ungrammatical in standard Swedish: 'det här' needs the definite form (r:et). 'detta' takes the bare form, so 'detta r' is correct without an ending on the fragment.",
+     "new_text": "Många britter uttalar inte detta {0}. De flesta amerikaner uttalar det."
+    },
+    {
+     "key": "8fe5207060",
+     "severity": "minor",
+     "problem": "'Med de här tecknen är j det första ljudet i yes' is a word-for-word copy of 'In these signs' and is not natural Swedish; the learner does not see that j is the sign and the sound is what it stands for. The new text uses 'tecknet ... visar', as in the two explanations before it.",
+     "new_text": "Tecknet {0} visar det första ljudet i {1}, och tecknet {2} visar det första ljudet i {3}."
+    },
+    {
+     "key": "6b457b4130",
+     "severity": "minor",
+     "problem": "'Efter 100 säger du först ...' can be read as 'after you have said 100, first say ...'. What is meant is numbers above 100.",
+     "new_text": "I tal över 100 säger du först hundratalen, sedan {0} och sedan resten: {1}."
+    }
+   ],
+   "remarks": "I read all three files completely and checked every text with its fragments filled in, including texts used with several fragment sets. All 499 keys are present, and the placeholders match the English. The translation is very good: natural, friendly, the same address (du) everywhere, and the same school words everywhere (verb, plural, mening, fråga, vokal, konsonant, ljud, bokstav, ändelse, presens, preteritum). I found no serious mistakes, only the seven minor corrections above.\n\nPoints I checked and did not report as corrections:\n1. 598136c990 and e0f610429e say that languages, days and months start with a capital letter. In Swedish they do not. In a lesson about English this is clear enough, and the English text has no 'in English' either. If the project wants to be extra safe, 'På engelska' could be put at the start of 598136c990.\n2. 'fru Lee' for 'Ms Lee' (ae41e7d34e, 471c2c79a1) suggests a married woman, which Ms does not. Swedish has no neutral everyday title and English is not allowed in the text, so the documented choice is acceptable.\n3. 'enkelt presens' is grammatically right (presens is neuter), although some schoolbooks write 'enkel presens'. It is used the same way everywhere.\n4. The table heading 'Now' as 'Presens' next to 'Preteritum' fits the explanations."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 7,
+   "rejected": [],
+   "summary": "The Swedish explanations in data/langcourse/bank/swe.txt are final. The last check gave 499 texts, missing 0, form_errors 0, flagged 37, open_flags 0.\n\n**Editor's corrections:** all 7 were already in the file word for word from the interrupted run. I checked each one with its English fragments filled in and accepted all of them: 07d07b4a3d, d2f9024a7a, 37115f46ae, 28922af270, b8d3698f08, 8fe5207060, 6b457b4130. None were rejected.\n\n**My own corrections:** I read all 499 texts against the English and changed 3.\n- b76a093b1e: \"en del starkare\" can also mean \"some are stronger\". It is now \"en av delarna starkare\".\n- f8cdac40a4: \"har ett ljud\" could be read as \"has a sound\". It is now \"har bara ett ljud\", because the English means one sound.\n- 3e894f61ed: \"Lämna bara ut ...\" could be read as \"just hand out\". It is now \"Lämna ut ... bara till personer och organisationer som du litar på\", which matters because this is a safety text for children.\n\n**Flags:** I read every flagged text. The two that came from ambiguous Swedish (b76a093b1e, 3e894f61ed) were corrected and are no longer flagged. The other 37 are right and each has an @keep line with a reason. Most are cases where the translation model returned only the first sentence or did not know a word such as preteritum, uppmaning or skjut. No new @known words were needed.\n\n**Editor's remarks, no change made:**\n- 598136c990 and e0f610429e do not say \"på engelska\", although Swedish writes languages, days and months with a small letter. The English does not say it either, and the lesson context makes it clear.\n- \"fru Lee\" stays for \"Ms Lee\" (ae41e7d34e, 471c2c79a1), because Swedish has no neutral everyday title. The choice is documented in a @convention line. A native reviewer may want to look at it.\n\n**Audit:** the audit command ran at the end, after the last change, and wrote data/_cache/langcourse/audit/9217-swe with 499 explanations and 28 planted mistakes. The audit itself has not been read or scored yet.\n\nI edited no other source file. The check rewrote its own report, runs/langcourse/check/explain_swe.json."
+  }
+ }
+}

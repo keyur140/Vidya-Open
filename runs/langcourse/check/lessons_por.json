@@ -1,0 +1,489 @@
+{
+ "flags": {
+  "2/5 = dois ___ maio": [
+   "calendar: not in the word lists: 2/5"
+  ],
+  "A senhora precisa de ajuda?": [
+   "meaning given: Do you need help? (polite, to a woman) / back-translation: Do you need any help?"
+  ],
+  "At the end of a word, the letters {0} sound like {1}, and the letters {2} sound like {3}: {4}.": [
+   "sounds: nearly the same as the shared phrase: At the end of a word, the letter {0} sounds like {1}: {2}."
+  ],
+  "Before another consonant, the letter {0} also sounds like {1}: {2}.": [
+   "letters1: nearly the same as the shared phrase: The letter {0} never sounds like {1}: {2}."
+  ],
+  "O gatinho está dormindo.": [
+   "meaning given: The small cat is sleeping. / back-translation: The kitten is sleeping."
+  ],
+  "Oi, Omar! Tudo bem? – Tudo bem!": [
+   "meaning given: Hi, Omar! How are you? – I am fine! / back-translation: Hey, Omar, are you all right?"
+  ],
+  "These words change with the owner, not with the thing: {0}.": [
+   "mine: nearly the same as the shared phrase: These words change with the thing, not with the owner: {0}."
+  ],
+  "Vocês são irmãs? Somos, sim.": [
+   "meaning given: Are you sisters? Yes, we are. / back-translation: Are you sisters?"
+  ],
+  "When a word has no sign and ends in {0}, the part before the last is strong: {1}.": [
+   "stress: nearly the same as the shared phrase: When a word has no sign and ends in a vowel, {0} or {1}, the part before the last is strong: {2}."
+  ],
+  "_ilo (⚖️)": [
+   "letters2: not in the word lists: ilo"
+  ],
+  "a woman's name": [
+   "letters3: nearly the same as the shared phrase: a man's name"
+  ],
+  "an example": [
+   "letters3: nearly the same as the shared phrase: Example"
+  ],
+  "gali_a (🐔)": [
+   "letters3: not in the word lists: gali"
+  ],
+  "hear": [
+   "ownforms: nearly the same as the shared phrase: he"
+  ],
+  "maç_ (🍎)": [
+   "sounds: not in the word lists: maç"
+  ],
+  "the children's ball": [
+   "links: nearly the same as the shared phrase: the children"
+  ],
+  "the money that people use in Brazil": [
+   "numbers: nearly the same as the shared phrase: the money that people use in Sweden"
+  ]
+ },
+ "form_errors": [],
+ "kept": {
+  "2/5 = dois ___ maio": "a date in digits",
+  "A senhora precisa de ajuda?": "the question is right; the words in brackets only say who is asked",
+  "At the end of a word, the letters {0} sound like {1}, and the letters {2} sound like {3}: {4}.": "two endings that must be compared",
+  "Before another consonant, the letter {0} also sounds like {1}: {2}.": "one consonant is enough, not two; the letter is the one of the sentence before",
+  "In everyday speech, the last {0} of a verb is often not spoken: {1}.": "another content than the shared phrase, so it needs its own text",
+  "O gatinho está dormindo.": "gatinho is a small cat, as the table of the lesson says; the model wrote \"kitten\"",
+  "Oi, Omar! Tudo bem? – Tudo bem!": "the question and the answer are right; the model left out the answer",
+  "Only the first part changes: {0}": "the opposite of \"Only the last part changes\"",
+  "The sign {0} above a vowel means that the air also goes through the nose: {1}.": "here the sign belongs to the normal spelling, not to a reading help",
+  "The sign {0} stands before the strong part of a word: {1}.": "the sign itself may not stand in the English text, and the example shows it",
+  "The small word and the word for the person become one word: {0}.": "the word for a person, not the word for \"the\"",
+  "These words change with the owner, not with the thing: {0}.": "the opposite rule, for the words that mean \"his\" and \"her\"",
+  "This verb has its own form for {0}.": "about the form for one person in a sentence about now, not about the past",
+  "Vocês são irmãs? Somos, sim.": "both sentences are right; the model left out the short answer",
+  "When a word has no sign and ends in {0}, the part before the last is strong: {1}.": "the endings must be named, because in words that end in -i and -u the last part is strong (aqui)",
+  "_ilo (⚖️)": "a word with a gap",
+  "a woman's name": "a woman, not a man",
+  "an example": "the meaning of the word exemplo in a table; the shared word is the head of a column",
+  "gali_a (🐔)": "a word with a gap",
+  "hear": "another word than \"he\"",
+  "maç_ (🍎)": "a word with a gap",
+  "the children's ball": "another content than the shared phrase",
+  "the money that people use in Brazil": "another content than the shared phrase, so it needs its own text"
+ },
+ "meaning": {
+  "A bolsa que eu comprei é azul.": {
+   "back": "The bag I bought is blue.",
+   "chrf": 0.782,
+   "en": "The bag that I bought is blue.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "A bolsa que eu comprei é azul."
+  },
+  "A que horas você se levanta?": {
+   "back": "What time do you get up?",
+   "chrf": 1.0,
+   "en": "What time do you get up?",
+   "entail": 0.995,
+   "ok": true,
+   "t": "A que horas você se levanta?"
+  },
+  "A senhora precisa de ajuda?": {
+   "back": "Do you need any help?",
+   "chrf": 0.42,
+   "en": "Do you need help? (polite, to a woman)",
+   "entail": 0.001,
+   "ok": false,
+   "t": "A senhora precisa de ajuda?"
+  },
+  "A sopa estava muito boa.": {
+   "back": "The soup was very good.",
+   "chrf": 1.0,
+   "en": "The soup was very good.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "A sopa estava muito boa."
+  },
+  "Ela se senta ao lado da janela.": {
+   "back": "She sits by the window.",
+   "chrf": 0.646,
+   "en": "She sits next to the window.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Ela se senta ao lado da janela."
+  },
+  "Ela vem da escola de ônibus.": {
+   "back": "She's from the school bus.",
+   "chrf": 0.547,
+   "en": "She comes from school by bus.",
+   "entail": 0.92,
+   "ok": true,
+   "t": "Ela vem da escola de ônibus."
+  },
+  "Ele teve uma ideia.": {
+   "back": "He had an idea.",
+   "chrf": 1.0,
+   "en": "He had an idea.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Ele teve uma ideia."
+  },
+  "Eles não estão em casa.": {
+   "back": "They're not home.",
+   "chrf": 0.556,
+   "en": "They are not at home.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Eles não estão em casa."
+  },
+  "Eles vão chegar em dez minutos.": {
+   "back": "They'll be there in ten minutes.",
+   "chrf": 0.586,
+   "en": "They will arrive in ten minutes.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Eles vão chegar em dez minutos."
+  },
+  "Esta bolsa custa cinquenta reais.": {
+   "back": "This bag costs fifty reais.",
+   "chrf": 1.0,
+   "en": "This bag costs fifty reais.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Esta bolsa custa cinquenta reais."
+  },
+  "Esta é a cidade onde eu moro.": {
+   "back": "This is the city where I live.",
+   "chrf": 1.0,
+   "en": "This is the city where I live.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Esta é a cidade onde eu moro."
+  },
+  "Este presente é para ela.": {
+   "back": "This present is for her.",
+   "chrf": 0.67,
+   "en": "This gift is for her.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Este presente é para ela."
+  },
+  "Este é o livro que eu estou lendo.": {
+   "back": "This is the book I'm reading.",
+   "chrf": 0.709,
+   "en": "This is the book that I am reading.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Este é o livro que eu estou lendo."
+  },
+  "Eu acho que ela está em casa.": {
+   "back": "I think she's home.",
+   "chrf": 0.444,
+   "en": "I think that she is at home.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Eu acho que ela está em casa."
+  },
+  "Eu estava cansado, mas muito feliz.": {
+   "back": "I was tired, but very happy.",
+   "chrf": 0.885,
+   "en": "I was tired but very happy.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Eu estava cansado, mas muito feliz."
+  },
+  "Eu faço o jantar todos os dias.": {
+   "back": "I cook dinner every day.",
+   "chrf": 0.747,
+   "en": "I make dinner every day.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "Eu faço o jantar todos os dias."
+  },
+  "Eu me chamo Omar.": {
+   "back": "My name is Omar.",
+   "chrf": 1.0,
+   "en": "My name is Omar.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Eu me chamo Omar."
+  },
+  "Eu não estou cansado.": {
+   "back": "I'm not tired.",
+   "chrf": 0.779,
+   "en": "I am not tired.",
+   "entail": 0.993,
+   "ok": true,
+   "t": "Eu não estou cansado."
+  },
+  "Hoje é dia cinco de maio.": {
+   "back": "Today is May 5th.",
+   "chrf": 0.395,
+   "en": "Today is the fifth of May.",
+   "entail": 0.993,
+   "ok": true,
+   "t": "Hoje é dia cinco de maio."
+  },
+  "Meu irmão mora comigo.": {
+   "back": "My brother lives with me.",
+   "chrf": 1.0,
+   "en": "My brother lives with me.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Meu irmão mora comigo."
+  },
+  "Não tem ninguém aqui.": {
+   "back": "There's no one here.",
+   "chrf": 0.422,
+   "en": "There is nobody here.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "Não tem ninguém aqui."
+  },
+  "Nós morávamos em um vilarejo.": {
+   "back": "We lived in a village.",
+   "chrf": 0.607,
+   "en": "We used to live in a village.",
+   "entail": 0.989,
+   "ok": true,
+   "t": "Nós morávamos em um vilarejo."
+  },
+  "Nós temos que trabalhar amanhã.": {
+   "back": "We have to work tomorrow.",
+   "chrf": 1.0,
+   "en": "We have to work tomorrow.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Nós temos que trabalhar amanhã."
+  },
+  "Nós vamos ao mercado a pé.": {
+   "back": "We're going to the market on foot.",
+   "chrf": 0.838,
+   "en": "We go to the market on foot.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Nós vamos ao mercado a pé."
+  },
+  "O corvo estava com muita sede.": {
+   "back": "The raven was very thirsty.",
+   "chrf": 0.725,
+   "en": "The crow was very thirsty.",
+   "entail": 0.876,
+   "ok": true,
+   "t": "O corvo estava com muita sede."
+  },
+  "O gatinho está dormindo.": {
+   "back": "The kitten is sleeping.",
+   "chrf": 0.53,
+   "en": "The small cat is sleeping.",
+   "entail": 0.003,
+   "ok": false,
+   "t": "O gatinho está dormindo."
+  },
+  "O homem que mora aqui é médico.": {
+   "back": "The man who lives here is a doctor.",
+   "chrf": 1.0,
+   "en": "The man who lives here is a doctor.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "O homem que mora aqui é médico."
+  },
+  "O que você vai fazer amanhã?": {
+   "back": "What are you going to do tomorrow?",
+   "chrf": 1.0,
+   "en": "What are you going to do tomorrow?",
+   "entail": 0.993,
+   "ok": true,
+   "t": "O que você vai fazer amanhã?"
+  },
+  "O trem ainda não chegou.": {
+   "back": "The train hasn't arrived yet.",
+   "chrf": 0.807,
+   "en": "The train has not arrived yet.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "O trem ainda não chegou."
+  },
+  "O vendedor é muito gentil.": {
+   "back": "The salesman is very kind.",
+   "chrf": 0.652,
+   "en": "The seller is very kind.",
+   "entail": 0.961,
+   "ok": true,
+   "t": "O vendedor é muito gentil."
+  },
+  "Obrigada pela sua mensagem.": {
+   "back": "Thank you for your message.",
+   "chrf": 1.0,
+   "en": "Thank you for your message.",
+   "entail": 0.992,
+   "ok": true,
+   "t": "Obrigada pela sua mensagem."
+  },
+  "Oi, Omar! Tudo bem? – Tudo bem!": {
+   "back": "Hey, Omar, are you all right?",
+   "chrf": 0.327,
+   "en": "Hi, Omar! How are you? – I am fine!",
+   "entail": 0.053,
+   "ok": false,
+   "t": "Oi, Omar! Tudo bem? – Tudo bem!"
+  },
+  "Ontem nós fomos ao parque.": {
+   "back": "Yesterday we went to the park.",
+   "chrf": 1.0,
+   "en": "Yesterday we went to the park.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Ontem nós fomos ao parque."
+  },
+  "Quando chove, a estrada fica molhada.": {
+   "back": "When it rains, the road gets wet.",
+   "chrf": 1.0,
+   "en": "When it rains, the road gets wet.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Quando chove, a estrada fica molhada."
+  },
+  "Quando chove, eu vou de ônibus.": {
+   "back": "When it rains, I take the bus.",
+   "chrf": 0.677,
+   "en": "When it rains, I go by bus.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Quando chove, eu vou de ônibus."
+  },
+  "Quando eu cheguei, ela estava dormindo.": {
+   "back": "When I got there, she was asleep.",
+   "chrf": 0.498,
+   "en": "When I arrived, she was sleeping.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Quando eu cheguei, ela estava dormindo."
+  },
+  "Que dia é hoje?": {
+   "back": "What day is it today?",
+   "chrf": 1.0,
+   "en": "What day is it today?",
+   "entail": 0.993,
+   "ok": true,
+   "t": "Que dia é hoje?"
+  },
+  "Se o tempo estiver bom, eu vou ao lago.": {
+   "back": "If the weather's good, I'll go to the lake.",
+   "chrf": 0.777,
+   "en": "If the weather is good, I will go to the lake.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Se o tempo estiver bom, eu vou ao lago."
+  },
+  "Se você quiser, nós podemos ir a pé.": {
+   "back": "If you want, we can walk.",
+   "chrf": 0.645,
+   "en": "If you want, we can go on foot.",
+   "entail": 0.993,
+   "ok": true,
+   "t": "Se você quiser, nós podemos ir a pé."
+  },
+  "Tinha muitas pessoas no mercado.": {
+   "back": "I had a lot of people in the market.",
+   "chrf": 0.474,
+   "en": "There were many people at the market.",
+   "entail": 0.988,
+   "ok": true,
+   "t": "Tinha muitas pessoas no mercado."
+  },
+  "Você já viu o mar?": {
+   "back": "Have you ever seen the sea?",
+   "chrf": 1.0,
+   "en": "Have you ever seen the sea?",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Você já viu o mar?"
+  },
+  "Você pode escrever esta palavra, por favor?": {
+   "back": "Can you write this word, please?",
+   "chrf": 1.0,
+   "en": "Can you write this word, please?",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Você pode escrever esta palavra, por favor?"
+  },
+  "Você quer um cafezinho?": {
+   "back": "You want a cup of coffee?",
+   "chrf": 0.698,
+   "en": "Do you want a small cup of coffee?",
+   "entail": 0.005,
+   "ok": true,
+   "t": "Você quer um cafezinho?"
+  },
+  "Vocês são irmãs? Somos, sim.": {
+   "back": "Are you sisters?",
+   "chrf": 0.563,
+   "en": "Are you sisters? Yes, we are.",
+   "entail": 0.028,
+   "ok": false,
+   "t": "Vocês são irmãs? Somos, sim."
+  }
+ },
+ "new_texts": [
+  "But a letter with a sign on it keeps its own sound: {0}.",
+  "At the end of a word, {0} sounds like {1}, so {2} and {3} also have their other sound there: {4}.",
+  "Before another consonant, the letter {0} also sounds like {1}: {2}.",
+  "swimming pool",
+  "At the beginning of a word, the letter {0} sounds like {1}. The letters {2} have the same sound: {3}.",
+  "At the end of a word and before another consonant, the sound of {0} is different from region to region: {1}.",
+  "near or next",
+  "an example",
+  "a woman's name",
+  "At the end of a word and before another consonant, the letters {0} only show that the air goes through the nose: {1}.",
+  "Do not close your lips at the end of these words: {0}.",
+  "At the end of a word, the letters {0} sound like {1}, and the letters {2} sound like {3}: {4}.",
+  "planes",
+  "they speak",
+  "wool",
+  "When a word has no sign and ends in {0}, the part before the last is strong: {1}.",
+  "We can leave out {0}, because the verb shows the person: {1}",
+  "Most names of cities have no word for \"the\": {0}.",
+  "there, near the person you speak to",
+  "there, far from both of you",
+  "with a fever",
+  "with a headache",
+  "cold (how a person feels)",
+  "Omar's mother",
+  "the boys' school",
+  "the children's ball",
+  "For \"his\" and \"her\" we use {0} after the thing: {1}.",
+  "These words change with the owner, not with the thing: {0}.",
+  "In writing, {0} can also mean \"his\" or \"her\".",
+  "hear",
+  "These small words also join other words: {0}.",
+  "the money that people use in Brazil",
+  "late, not early",
+  "late, not on time",
+  "When a verb ends in {0}, the ending for an order is {1}: {2}.",
+  "to rain",
+  "After these words the verb has a special form when we speak about the future. For most verbs, it looks like the normal form: {0}",
+  "a small cup of coffee"
+ ],
+ "summary": {
+  "examples_checked": 44,
+  "examples_not_checked": 0,
+  "explanation_texts": 648,
+  "flagged": 17,
+  "form_errors": 0,
+  "language": "por",
+  "lessons": 46,
+  "new_texts": 38,
+  "open_flags": 0,
+  "questions": 271,
+  "shared_phrases": 567,
+  "spelling": true
+ }
+}

@@ -468,7 +468,8 @@
     const now = Date.now(); if (now - S.escAt < 800) quickHide(); S.escAt = now;
   });
   $("#btn-hide").onclick = quickHide;
-  $("#btn-home").onclick = () => (S.profile ? viewHome() : viewProfiles());
+  const hush = () => { try { speechSynthesis.cancel(); } catch (e) { /* no speech here */ } };      // reading aloud ends when the learner goes to another part of the app
+  $("#btn-home").onclick = () => (hush(), S.profile ? viewHome() : viewProfiles());
   $("#btn-settings").onclick = () => viewSettings();
   $("#btn-theme").onclick = () => {                              // light -> dark -> follow the device
     const order = ["auto", "light", "dark", "saver"], cur = S.prefs.theme || "auto";
@@ -476,6 +477,7 @@
     const msg = { auto: "Colours follow this device", light: "Light colours", dark: "Dark colours", saver: "Battery saver: black screen, no moving effects" }[S.prefs.theme]; say(msg); toast(msg, 2500);
   };
   document.querySelectorAll("#nav [data-nav]").forEach((b) => (b.onclick = () => {
+    hush();
     if (!S.profile) return viewProfiles();
     S.nav = b.dataset.nav;
     ({ home: viewHome, langs: openCourse, practice: () => mixedPractice(), cards: viewFlashcards, certs: viewCertificates, settings: viewSettings })[b.dataset.nav]();

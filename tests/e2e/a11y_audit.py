@@ -77,6 +77,26 @@ def topic_screens(b, url, audit, tag, theme, size):
     return len(tp)
 
 
+def course_screens(b, url, audit, tag, theme, size, speak, learn):
+    """D90: the screens of "Learn a language": the chooser, a course, word cards, a lesson with its questions (right and wrong answers), a conversation."""
+    pg = b.new_context(viewport={"width": size[0], "height": size[1]}, color_scheme=("dark" if theme == "saver" else theme), service_workers="block").new_page()
+    pg.goto(url); pg.wait_for_selector("#add")
+    pg.evaluate("([s, l, t]) => { const S = window.VidyaStore, pr = S.prefs(); pr.lang = pr.speak = s; pr.learn = l; pr.theme = t; S.savePrefs(pr); }", [speak, learn, theme])
+    pg.reload(); pg.wait_for_selector("#add")
+    pg.click("#add"); pg.fill("#nm", "Test"); pg.select_option("#age", "11–14"); pg.click("#save"); pg.wait_for_selector("#switch")
+    pg.click("#nav [data-nav=langs]"); pg.wait_for_selector("#lcGo"); audit(f"courses_choose_{tag}", pg)
+    pg.click("#lcGo"); pg.wait_for_selector("[data-l]"); audit(f"course_{tag}", pg)
+    pg.locator("[data-l]").nth(9).click(); pg.wait_for_selector(".lc-lesson"); audit(f"course_lesson_{tag}", pg)
+    pg.click("#lcpractice"); pg.wait_for_selector(".lc-opt"); audit(f"course_question_{tag}", pg)
+    pg.evaluate("() => { const later = window.later = window.setTimeout; window.setTimeout = (f, ms, ...a) => (ms > 400 && ms < 5000 ? 0 : later(f, ms, ...a)); }"); pg.locator(".lc-opt").first.click(); audit(f"course_answer_{tag}", pg)        # the coloured answer stays on the screen
+    pg.evaluate("window.setTimeout = window.later"); pg.click("#nav [data-nav=langs]"); pg.wait_for_selector("#lcGo"); pg.click("#lcGo")
+    pg.wait_for_selector("[data-t]", state="attached"); pg.evaluate("document.querySelector('[data-t]').click()"); pg.wait_for_selector("#lcshow"); pg.click("#lcshow"); audit(f"course_conversation_{tag}", pg)
+    pg.click("#nav [data-nav=langs]"); pg.wait_for_selector("#lcGo"); pg.click("#lcGo"); pg.wait_for_selector("[data-u]", state="attached")
+    pg.evaluate("document.querySelector('[data-u=people]').click()"); pg.wait_for_selector(".lc-word"); audit(f"course_words_{tag}", pg)
+    pg.evaluate("Math.random = () => 0.3"); pg.click("#lcpractice"); pg.wait_for_selector(".lc-opt, .lc-m"); audit(f"course_practice_{tag}", pg)
+    pg.context.close()
+
+
 def main(axe_path=None, chrome="/usr/bin/google-chrome"):
     axe_path = axe_path or next((c for c in CANDIDATES if c and Path(c).exists()), None)
     if not axe_path:
@@ -171,6 +191,9 @@ def main(axe_path=None, chrome="/usr/bin/google-chrome"):
             pg.click("#nav [data-nav=settings]"); pg.wait_for_selector("#theme"); audit(f"settings_{tag}")
         for tag, theme, size in (("light_phone", "light", (390, 844)), ("dark_laptop", "dark", (1366, 768)), ("battery_saver_phone", "saver", (390, 844))):
             topic_screens(b, url, audit, tag, theme, size)
+        for tag, theme, size, speak, learn in (("light_phone", "light", (390, 844), "eng", "hin"), ("dark_laptop", "dark", (1366, 768), "spa", "eng"), ("battery_saver_phone", "saver", (390, 844), "eng", "arb"),
+                                               ("rtl_phone", "light", (390, 844), "arb", "eng"), ("rtl_dark_tablet", "dark", (820, 1180), "urd", "eng")):
+            course_screens(b, url, audit, tag, theme, size, speak, learn)
         b.close()
     srv.shutdown()
     sys.path.insert(0, str(ROOT))

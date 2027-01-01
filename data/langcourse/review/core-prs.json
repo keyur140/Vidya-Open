@@ -1,0 +1,230 @@
+{
+ "language": "prs",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1086,
+   "uncertain": [
+    {
+     "id": "s:health:10",
+     "why": "\"nuts\" is given as میوهٔ خشک, the everyday Afghan word, but it also covers dried fruit such as raisins. For an allergy sentence a native speaker may prefer مغزیات or named nuts."
+    },
+    {
+     "id": "w:feelings:bored",
+     "why": "Dari has no exact adjective. دلتنگ also means low or homesick; Kabul speech has دق. The same word is in s:feelings:4."
+    },
+    {
+     "id": "w:greetings:good afternoon",
+     "why": "روز بخیر was chosen for 2 o'clock, with چاشت بخیر in also. Many people simply say سلام علیکم or وقت بخیر."
+    },
+    {
+     "id": "w:greetings:see you later",
+     "why": "به امید دیدار is understood everywhere but is a little formal for a friendly farewell. باز می‌بینمت is in also."
+    },
+    {
+     "id": "w:greetings:you are welcome",
+     "why": "قابل تشکر نیست is given from my own knowledge of Afghan usage; no dictionary has the phrase. خواهش می‌کنم is in also."
+    },
+    {
+     "id": "w:technology:battery",
+     "why": "The spelling varies in Afghanistan (بتری or بطری). بطری means a bottle in Iran, so بتری was chosen. Also in s:technology:3."
+    },
+    {
+     "id": "w:technology:internet",
+     "why": "انترنت is written without ی; the dictionaries have انترنیت and اینترنت. The reading intarnēt should be checked too."
+    },
+    {
+     "id": "w:weather:cool",
+     "why": "In Kabul speech خنک often means simply cold, not pleasantly cool."
+    },
+    {
+     "id": "w:people:baby",
+     "why": "نوزاد is strictly a newborn; for a baby of up to one year some people say طفلک or طفل شیرخوار. Also in s:people:6."
+    },
+    {
+     "id": "w:people:boy",
+     "why": "بچه is the everyday word for a boy; in more formal writing پسر is also used, but it stands for \"son\" here."
+    },
+    {
+     "id": "w:jobs:builder",
+     "why": "گلکار (bricklayer, mason) was chosen; معمار can also mean architect."
+    },
+    {
+     "id": "w:jobs:driver",
+     "why": "دریور is everyday Kabul speech; راننده and موتروان are more standard in writing."
+    },
+    {
+     "id": "w:places:street",
+     "why": "جاده is used in Kabul street names, but people often say سرک, which stands for \"road\" here."
+    },
+    {
+     "id": "w:animals:monkey",
+     "why": "شادی is the everyday Afghan word but also means joy; میمون is in also."
+    },
+    {
+     "id": "s:people:4",
+     "why": "Parents and grandparents have ایشان and the plural verb, because the master asks for the respectful form. In a simple sentence many people use the singular. Same choice in s:people:9, s:jobs:3, t:photo:4 and t:home:6."
+    },
+    {
+     "id": "s:actions2:1",
+     "why": "\"Can\" is written as participle + توانستن (پرسیده می‌توانم) in the whole course. Check that it sounds natural in requests too; same pattern in s:actions:4, s:technology:6 and t:class:3."
+    },
+    {
+     "id": "s:describing:1",
+     "why": "\"Too\" (more than it should be) is expressed with زیاد, which can also be heard as \"very\". Also in s:clothes:2 and s:shopping:2."
+    },
+    {
+     "id": "s:describing:6",
+     "why": "قدبلندتر is correct, but speakers may prefer قد امینه از برادرش بلندتر است."
+    },
+    {
+     "id": "s:nature:1",
+     "why": "آفتاب داغ است follows the word list (hot = داغ); گرم may sound more usual for the sun."
+    },
+    {
+     "id": "t:clothes:3",
+     "why": "\"try it on\" is given as بپوشم و ببینم; a shop customer may use another phrase."
+    },
+    {
+     "id": "t:clothes:5",
+     "why": "\"It is perfect\" is given as کاملاً برابر است, which says that the coat fits exactly."
+    },
+    {
+     "id": "t:hands:5",
+     "why": "دستمال is a cloth or hand towel; for \"towel\" people also say جان‌پاک or روی‌پاک."
+    },
+    {
+     "id": "t:lion:4",
+     "why": "جال for the hunter's net and بند ماند for \"was caught\" are Afghan usage; check for a children's story."
+    },
+    {
+     "id": "n:Ravi",
+     "why": "راوی gives the sound of the name but is also the word for narrator."
+    },
+    {
+     "id": "w:cooking:menu",
+     "why": "The spelling مینو is Afghan, but the reading mēnū is my estimate (it could be mīnū)."
+    },
+    {
+     "id": "x:sourceai",
+     "why": "گویندهٔ بومی for \"native speaker\" is a technical term; check that ordinary readers understand it."
+    }
+   ],
+   "summary": "All 1,011 Dari texts are written in the five part files, in worksheet order with every id once, and joined into data/langcourse/core/prs.txt (1,086 lines, 75 of them @ lines).\n\nFinal check (python3 -m vidya.langcourse.check prs --no-model): form_errors 0, open_flags 0. Of the 512 words and numbers, 388 are backed by two or more kinds of dictionary and 69 by one. The other 55 are in none; each has an @keep reason, mostly because the everyday Afghan word or spelling is missing there. About 280 correct word forms that the spelling list does not know were added as @known.\n\nThe back-translation check with the model was not run, as the task asked for --no-model, so the meaning of the sentences has not been checked by machine. I also compared the reading help word by word: each written word has one reading everywhere, except three real homographs (نه, شیر, دور).\n\nMain decisions, all in the @convention lines:\n- Language: standard written Dari with Kabul words; شما for adults, تو for friends.\n- \"Can\" is the participle with توانستن. The present with می- also covers \"now\".\n- Parents and grandparents have the respectful plural verb.\n- \"Like\" is خوش داشتن and \"love\" is دوست داشتن.\n- @same_word is used three times: girl = daughter (دختر), foot = leg (پا), he = she (او).\n\nI did not use git. Besides the part files and prs.txt, the only other file written is the check's own report, runs/langcourse/check/prs.json."
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "w:feelings:bored",
+     "severity": "minor",
+     "problem": "دلتنگ first of all means sad or homesick (so also in the dictionary), so on its own it teaches 'bored' only roughly. The short everyday Kabul word for being bored and low is دق (diq; دق شدن, دق آوردن). It is missing and should stand in also=. The main word can stay, because standard written Dari has no exact adjective (as the @keep line says).",
+     "new_line": "w:feelings:bored | دلتنگ | r=diltang | also=دق"
+    },
+    {
+     "id": "x:sourceai",
+     "severity": "minor",
+     "problem": "گویندهٔ بومی is a word-for-word copy of 'native speaker'. In Afghanistan گوینده is above all a radio or television announcer and بومی means local or indigenous, so an ordinary reader understands 'no local announcer has checked it'. The clear everyday expression is زبان مادری (mother tongue). If the line is used, مادری‌اش must be added to a @known line, because the spelling list does not know this form.",
+     "new_line": "x:sourceai | این را هوش مصنوعی نوشته و ماشین بررسی کرده است. تا حال هیچ کسی که زبان مادری‌اش این زبان باشد، آن را بررسی نکرده است."
+    },
+    {
+     "id": "@convention",
+     "severity": "minor",
+     "problem": "The line that begins with '@convention Reading help: ā as in \"father\"' says that ' stands for ع or hamza, but the file never writes it at the beginning of a word (عسل asal, عکس aks, عینک aynak, علف alaf, عمر umar, عربی arabī). The rule must say so, otherwise the reading help looks wrong to the learner.",
+     "new_line": "@convention Reading help: ā as in \"father\" but darker, ē as in French \"été\" and ō as in French \"eau\" (sounds that Iranian Persian has lost), ī and ū long, a i u short, ay and aw as two sounds; š = sh, č = ch, ž as in \"pleasure\", x = the ch of Scottish \"loch\", ġ = غ, q = ق (deep k), w = و, ' = ع or hamza (not written at the beginning of a word: عسل asal, عمر umar); only small letters."
+    }
+   ],
+   "remarks": "Read completely: prs.txt (1,086 lines) and worksheet.txt (3,895 lines), and the rules at the top of words.txt, sentences.txt and texts.txt. All 1,011 ids are there once and in worksheet order. Every u:, w:, d:, n: and x: line was compared with the English meaning. A script compared the reading help of the words, plurals and sentences: each written word has one reading everywhere except the real homographs نه, شیر and دور, and روی, which as the preposition 'on' carries its ezafe (rōy-i). No text of one topic is used twice except the three @same_word pairs, which are true. The @keep reasons were read and look right to me. No serious mistake was found in these lines; the three corrections are minor.\n\nNot certain without a native speaker, therefore not reported as corrections:\n(1) w:food:vegetable: in everyday Kabul speech the singular سبزی is often spinach or greens, and ترکاری is the clearer word for one vegetable; it is already in also=, and سبزی / سبزیجات agrees with the sentences.\n(2) w:weather:cool: خنک is right in the standard language, but in Kabul speech it is often simply 'cold'.\n(3) w:people:baby: نوزاد is strictly a newborn; طفل شیرخوار in also= covers the whole first year.\n(4) w:feelings:bored: the sense 'bored' of دق is from my own knowledge of Dari; the project's dictionary has دق only as 'unhappy, sad, depressed' (Dari), and a web search did not confirm more. s:feelings:4 uses دلتنگ too and can be understood as 'homesick'.\n\nThe lines that begin with s: and t: were read for consistency only, not reviewed. The same result is saved in work folder/prs/res_core_words.json; no other project file was changed."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "s:health:10",
+     "severity": "minor",
+     "problem": "میوهٔ خشک is the Afghan word for all dried fruit (raisins, figs, dried apricots) together with nuts. The sentence is about a nut allergy; مغزیات means only nuts (almonds, walnuts, pistachios).",
+     "new_line": "s:health:10 | من مغزیات خورده نمی‌توانم. مرا مریض می‌کند. | r=man maġziyāt xurda namētawānam. marā marīz mēkunad."
+    },
+    {
+     "id": "t:phone:6",
+     "severity": "minor",
+     "problem": "چه آورده می‌توانم؟ is a word-for-word \"what can I bring?\" and sounds like a question about ability. A friend who offers to bring something asks with the subjunctive: چه با خود بیاورم؟",
+     "new_line": "t:phone:6 | بسیار خوب! می‌آیم. چه با خود بیاورم؟ | r=bisyār xūb! mē-āyam. či bā xud biyāwaram?"
+    },
+    {
+     "id": "t:library:2",
+     "severity": "minor",
+     "problem": "In this course آهسته is taught as \"slow, slowly\" (w:describing:slow, s:greetings:10 آهسته گپ بزنید = speak slowly), so the learner reads the library rule as \"speak slowly\". با صدای آهسته says \"quietly\" without doubt.",
+     "new_line": "t:library:2 | لطفاً با صدای آهسته صحبت کنید. | r=lutfan bā sadā-yi āhista suhbat kunēd."
+    },
+    {
+     "id": "t:library:4",
+     "severity": "minor",
+     "problem": "پنج کتاب را without a limit word sounds like \"the five books\" or exactly five. The note says \"not more than five\"; Dari says this with تا (up to).",
+     "new_line": "t:library:4 | شما تا پنج کتاب را برای دو هفته به امانت گرفته می‌توانید. | r=šumā tā panj kitāb rā barāy-i du hafta ba amānat girifta mētawānēd."
+    },
+    {
+     "id": "t:neighbour:2",
+     "severity": "minor",
+     "problem": "In the written standard that the course teaches, the goal of کوچ کردن needs به (به اینجا کوچ کردم); without it the sentence is spoken style.",
+     "new_line": "t:neighbour:2 | بلی، من هفتهٔ گذشته به اینجا کوچ کردم. | r=balē, man hafta-yi guzašta ba īnjā kōč kardam."
+    },
+    {
+     "id": "s:places:8",
+     "severity": "minor",
+     "problem": "Reading help: افریقا is pronounced with a (compare Tajik Африқо), not with i as in the classical Arabic form.",
+     "new_line": "s:places:8 | کینیا یک کشور در افریقا است. | r=kēniyā yak kišwar dar afrīqā ast."
+    },
+    {
+     "id": "s:body:8",
+     "severity": "minor",
+     "problem": "Reading help: the verb شنیدن has the vowel u in t:lion:5 (šunīd) but i here (mēšinawēm). One verb should have one reading: mēšunawēm.",
+     "new_line": "s:body:8 | ما با گوش‌های خود می‌شنویم. | r=mā bā gōšhā-yi xud mēšunawēm."
+    }
+   ],
+   "remarks": "All 420 s: and t: lines were read against the English master, with the w: lines and the rules. A small script also compared them: no id is missing or extra, every line has a reading help, question and exclamation marks and full stops agree with the English and between text and reading help, there are no Arabic ي or ك and no half-space errors, and each written word has one reading except the real homographs شیر, دور, نه. No serious mistake was found. No awoman or towoman form is needed: written Dari has no gender in these sentences. Address (شما / تو), respect for parents and grandparents, and clock times follow the notes.\n\nChecked and left as they are: زیاد for \"too\" (s:describing:1, s:clothes:2, s:shopping:2), which is what people say, although بیش از حد is more exact; به کار می‌رود for \"goes to work\" (s:actions:2, t:day:4), where سر کار is equally usual; دستمال پاک in t:hands:5; the singular verb with things; برابر است in t:clothes:5. دلتنگ for \"bored\" (s:feelings:4) depends on the word list; Kabul speech says دق.\n\nCertainty: مغزیات and the wording changes come from knowledge of the language; the web search confirmed only that میوه خشک in Afghan news includes raisins, figs and dried apricots, and found no Afghan source for مغزیات. The readings afrīqā and šunaw- are supported by search extracts from Wiktionary (Tajik Африқо, Dari šunīdan / šinīdan); the pages themselves could not be opened. No native speaker has checked this review.\n\nThe same result is saved in work folder/prs/res_core_sentences.json. No course file was changed. If s:health:10 is accepted, مغزیات may have to be added to the @known line."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 10,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "w:feelings:bored",
+     "why": "I made دق (diq) the main word and moved دلتنگ to also=. The editor wanted it the other way round. This rests on knowledge of Kabul usage: the worksheet offers no dictionary word for 'bored', and the editor reports that the dictionary gives دق only as 'sad, depressed'. A native speaker should confirm it."
+    },
+    {
+     "id": "s:feelings:4",
+     "why": "Changed to او دق شده بود to match the word list, because دلتنگ بود ... به خانه رفت reads as 'he was homesick, so he went home'. It depends on the same unconfirmed sense of دق."
+    },
+    {
+     "id": "s:health:10",
+     "why": "مغزیات is more exact than میوهٔ خشک, which includes raisins and other dried fruit. But it is not in the word list of 133,527 forms, the editor found no Afghan source for it, and the model translated it as 'brains'. Everyday speech may name the nuts instead (چهارمغز، بادام)."
+    },
+    {
+     "id": "t:clothes:5",
+     "why": "کاملاً برابر است for 'It is perfect' means that the coat fits. The model read it as 'exactly the same'. Kept as Afghan usage, not confirmed by a source."
+    },
+    {
+     "id": "w:greetings:you are welcome",
+     "why": "قابل تشکر نیست is in none of the dictionaries (also used in t:way:6). Kept as typical Afghan usage; خواهش می‌کنم is in also=."
+    },
+    {
+     "id": "w:cooking:menu",
+     "why": "The spelling مینو and above all the reading mēnū are the writer's estimate; it could be mīnū."
+    },
+    {
+     "id": "w:technology:internet",
+     "why": "The spelling انترنت without ی is Afghan usage, but the dictionaries have only انترنیت and اینترنت. The reading intarnēt is also not confirmed."
+    },
+    {
+     "id": "n:Daniel",
+     "why": "The reading dāniyal does not match the spelling دانیل letter by letter. Neither editor reported it and I left it unchanged."
+    }
+   ],
+   "summary": "The Dari file data/langcourse/core/prs.txt is final. The last full check with the model gave form_errors 0 and open_flags 0. The blind audit is built (seed 9014: 591 words, 420 sentences, 28 planted mistakes) in data/_cache/langcourse/audit/9014-prs.\n\nCORRECTIONS: The two editors proposed 10 corrections, all marked minor. I accepted all 10, 8 of them exactly as written and 2 in a changed form.\n- As written: x:sourceai, the @convention line on the reading help, s:health:10, t:library:2, t:library:4, t:neighbour:2, s:places:8, s:body:8.\n- w:feelings:bored, changed: the editor wanted to keep دلتنگ and add دق in also=. I made دق the main word and put دلتنگ in also=, because دلتنگ mainly means sad or homesick. I changed s:feelings:4 to match, which neither editor had asked for.\n- t:phone:6, changed: I used the more natural word order با خود چه بیاورم؟ instead of چه با خود بیاورم؟\n\nIn all, 10 texts changed, plus the convention line, one @known line and the @keep lines.\n\nFLAGS: The check flagged 107 texts.\n- 55 words are in none of the dictionaries. Each already had a @keep reason. I read them again next to the dictionary alternatives and kept them as Afghan words or spellings. I rewrote only the reason for 'bored'.\n- 52 sentences had a bad back-translation. I read each one, found no mistake in the text, and added a @keep reason. The model does not know many Afghan words (بکس، کیله، بادنجان رومی، زاغ، سرک، بل) and confuses homographs (شیر read as milk, عمر as life).\n\nThese 52 are therefore judged right by me, not confirmed by the machine: 362 of the 414 checked sentences passed the meaning check. A comparison of the reading help found two readings only for the real homographs نه, شیر and دور.\n\nNo native speaker has checked the file. The points most in need of one are in the uncertain list, first of all دق and مغزیات. I used no git and no network, and changed no other file of the repository by hand; the check and audit programs wrote their own output files."
+  }
+ }
+}

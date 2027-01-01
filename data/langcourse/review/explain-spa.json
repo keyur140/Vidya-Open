@@ -1,0 +1,48 @@
+{
+ "language": "spa",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "All 499 explanation texts are translated into Spanish in data/langcourse/bank/spa.txt. The check \"--explain spa --no-model\" gives missing 0, form_errors 0 and open_flags 0. One flag, 3b4a8fd149 (the \"/\" between two answers), is kept with a reason.\n\nI read every text that has fragments with all its English fragments filled in and corrected 6 texts after that. The back-translation (meaning) check was not run, because the task asked for --no-model. No native speaker has read the texts.\n\nDecisions, also in the 7 @convention lines at the top of the file:\n- Address: tú, because core/spa.txt says the app's own screens speak to the learner with tú. Goals stand after the label \"Después de esta lección\" and are written Podrás / Sabrás / Conocerás / Tendrás.\n- Grammar words: sentence = frase (as in core/spa.txt, not \"oración\"), describing word = adjetivo, question word = palabra interrogativa, part of a word = sílaba, sign in the street = letrero, family name = apellido, American = estadounidense.\n- Sentences are built so that no Spanish \"y\" stands directly before English words such as it / in / is, and so that the letter y at the end of a list does not look like the word \"and\".\n\nPoints a reviewer may want to look at:\n- \"Names of ... days and months start with a capital letter\" and \"Days of the week start with a capital letter\" have no added \"en inglés\". They are not true for Spanish itself, and the lesson context makes clear that English is meant.\n- \"Surname\" is explained as \"El apellido de tu familia\", and \"Postcode\" as \"El código postal de tu calle o de tu zona\".\n- \"If you are a child\" is \"Si eres menor de edad\", so that no gender is shown.\n\nBy hand I changed no file except spa.txt. The check program also wrote its own report, runs/langcourse/check/explain_spa.json."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "37115f46ae",
+     "severity": "minor",
+     "problem": "The rule is about the English name of the letter (a = /eɪ/, i = /aɪ/). A Spanish-speaking learner knows other names for the same letters (a = /a/, i = /i/), so \"suena igual que su nombre\" can be read as the Spanish name, and then the rule is wrong for name, five, home. \"en inglés\" removes the misunderstanding.",
+     "new_text": "Cuando una palabra termina en una vocal, una consonante y {0}, normalmente no pronunciamos la {0} final. La vocal anterior muchas veces suena igual que su nombre en inglés: {1}."
+    },
+    {
+     "key": "28922af270",
+     "severity": "minor",
+     "problem": "Same ambiguity as in 37115f46ae: the English name of the vowel is meant, not the Spanish one. Both texts stand in the same lesson and should use the same words.",
+     "new_text": "En algunas palabras comunes, la {0} final es muda, pero la vocal anterior no suena igual que su nombre en inglés: {1}."
+    },
+    {
+     "key": "72f9eb1969",
+     "severity": "minor",
+     "problem": "\"una dirección\" means both \"address\" and \"direction\". In a lesson about prepositions of place the learner easily reads \"direction\", and \"at\" is not used for a direction. \"una dirección postal\" can only be an address.",
+     "new_text": "Usa {0} para algo que está dentro, {1} para algo que toca la parte de arriba o un lado plano, y {2} para un punto o una dirección postal."
+    },
+    {
+     "key": "a5aeeef560",
+     "severity": "minor",
+     "problem": "The text stands directly after \"Usa have, has y la tercera forma del verbo\", so \"La usamos\" refers grammatically to the third form alone (seen), not to the whole form have + third form. \"Usamos esta forma\" is clear and matches \"con esta forma\" in 4f0d4c91b4.",
+     "new_text": "Usamos esta forma cuando el momento exacto no es importante o cuando el resultado importa ahora: {0}"
+    }
+   ],
+   "remarks": "I read bank/spa.txt, explain_eng.txt and lessons/eng.txt completely and checked every text with its fragments filled in. For the texts used in several lessons (for example the -s and -ed endings, \"We need {0} before {1}\", \"There is no {0} after {1}\") I also checked the other fragment sets. A script confirmed that no key is missing, extra or duplicated, and that every {n} matches the English.\n\nThe translation is correct, natural and complete. There are no serious mistakes. The four corrections are all minor and concern possible misunderstandings.\n\n- School words (verbo, adjetivo, vocal, consonante, sílaba, frase, terminación, forma negativa, presente simple) are right and the same everywhere.\n- Tú is used everywhere, and goals consistently use Podrás / Sabrás / Conocerás / Tendrás.\n- The words y and o before English fragments are handled well.\n- boleto, bolsa and jarra agree with core/spa.txt.\n\nI left these points unchanged because they are matters of taste, not mistakes:\n- b56794ea46 \"Vuelve a repasar\" could be simply \"Repasa\".\n- e12fe96705 \"Escucha ... películas\" is as loose as the English \"Listen to ... films\".\n- 968aff152a and 471c2c79a1 use the masculine \"cansado\" / \"enfermo\". They are example sentences, and the second is signed by Ravi. This follows the core convention of the masculine dictionary form."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 4,
+   "rejected": [],
+   "summary": "The Spanish explanations are final in data/langcourse/bank/spa.txt: 499 texts, missing 0, form_errors 0, open_flags 0. I read all 499 texts beside the English with the fragments filled in.\n\nCORRECTIONS: none of the editor's four was in the file yet. All four are right and now applied:\n- 37115f46ae and 28922af270: \"su nombre en inglés\". The rule is about the English letter names and would be wrong for the Spanish ones.\n- 72f9eb1969: \"una dirección postal\". \"Dirección\" alone can also mean direction.\n- a5aeeef560: \"Usamos esta forma\". \"La usamos\" pointed to the third form alone.\nRejected: none. I also left unchanged the points the editor called matters of taste.\n\nONE MORE MISTAKE CORRECTED: d4d5c8be5d had \"Maria\"; it is now \"María\", as in core/spa.txt. The word-list flag showed it.\n\nCHECK WITH THE MODEL: this was the first full run for these texts; the earlier report was made with --no-model. 412 texts were translated back and 388 passed. The final run flags 25 texts. I read each one, found the Spanish correct, and kept it with its own @keep reason (24 new, 1 old). In most cases the model had simply left out the second sentence.\n\nFOR THE MAIN SESSION:\n- The final check also reports \"missing_of_other_courses\": 1094. These are explanations of the other courses' lesson files (Hindi, Gujarati, Portuguese), which were still being written during my work. They are not in explain_eng.txt, so I did not translate them. The number was 458 in my first full run and is still growing.\n- My first check run hit my time limit while waiting for a model slot, because other languages' checks were using both. I repeated it in the background and stopped nobody else's process.\n- I used no network myself, but the check program contacted huggingface.co while loading its model (one request was rate-limited, HTTP 429).\n- No native speaker has read the texts.\n\nAUDIT: built once, after the last change, with \"audit.py bank 9203 spa\": 499 texts, 28 planted mistakes, in data/_cache/langcourse/audit/9203-spa/part_a_explanations.txt. It has not been read or scored yet.\n\nBy hand I changed only spa.txt. The check and audit programs wrote their own output files, including runs/langcourse/check/explain_spa.json. I did not use git to change anything."
+  }
+ }
+}

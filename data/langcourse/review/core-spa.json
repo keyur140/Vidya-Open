@@ -1,0 +1,186 @@
+{
+ "language": "spa",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1041,
+   "uncertain": [
+    {
+     "id": "s:nature:1",
+     "why": "\"El sol está caliente\" is natural in Latin America; in Spain people would rather say \"El sol calienta mucho\"."
+    },
+    {
+     "id": "s:health:10",
+     "why": "Allergy sentence: \"frutos secos\" is the wide word for nuts, but in Mexico and some other countries people say \"nueces\", which in Spain means only walnuts."
+    },
+    {
+     "id": "s:actions2:4",
+     "why": "\"Ella enseña a niños\" keeps the list word enseñar; many speakers would say \"Ella da clases a niños\"."
+    },
+    {
+     "id": "s:actions2:6",
+     "why": "\"Cantamos y bailamos\" has the same form for present and past, so nothing in the sentence shows the past. s:travel:7 \"Viajamos en barco\" has the same problem."
+    },
+    {
+     "id": "s:jobs:7",
+     "why": "The tailor is a woman who makes a dress, so the sentence has \"La modista\", not the list word sastre (feminine sastra is rare)."
+    },
+    {
+     "id": "s:body:8",
+     "why": "The list word for the picture is oreja, but Spanish says \"Oímos con los oídos\" for hearing."
+    },
+    {
+     "id": "s:smallwords:4",
+     "why": "The list word for drink is beber, but \"Tomo té\" is what people really say for tea. s:time:5 has the same choice."
+    },
+    {
+     "id": "s:feelings:3",
+     "why": "\"¿Por qué está enojada?\" leaves out ella, so it could also be said to a woman with usted."
+    },
+    {
+     "id": "s:shopping:3",
+     "why": "\"Me llevo esta\" is the idiom in shops for \"I will buy this one\"; it does not contain comprar."
+    },
+    {
+     "id": "w:travel:car",
+     "why": "No shared everyday word: coche (Spain, Mexico), carro (Colombia, Venezuela, Central America), auto (the south). The text has coche; the others are under also."
+    },
+    {
+     "id": "w:travel:ticket",
+     "why": "boleto (most of Latin America) or billete (Spain). The choice is also used in s:travel:4, s:actions2:3 and the conversation t:ticket."
+    },
+    {
+     "id": "w:clothes:glasses",
+     "why": "gafas, lentes and anteojos are regional; gafas was chosen because it is understood in all countries. In Mexico it can suggest sunglasses."
+    },
+    {
+     "id": "w:feelings:angry",
+     "why": "enojado is the word in Latin America; Spain says enfadado (given under also)."
+    },
+    {
+     "id": "w:time:evening",
+     "why": "Spanish has no separate everyday word, so it is noche, the same as night (@same_word). Some speakers would choose tarde for the hours before dark."
+    },
+    {
+     "id": "w:people:boy",
+     "why": "boy = chico and child = niño keep the two apart, but for a small boy many speakers simply say niño (given under also)."
+    },
+    {
+     "id": "w:health:hungry",
+     "why": "Given as the phrase \"tener hambre\", not the adjective hambriento, because people say tengo hambre. Same decision for thirsty (tener sed) and afraid (tener miedo)."
+    },
+    {
+     "id": "w:cooking:sour",
+     "why": "Three dictionaries give agrio, but for the taste of lemon many speakers say ácido (under also)."
+    },
+    {
+     "id": "w:jobs:builder",
+     "why": "albañil is strictly the mason or bricklayer; constructor often means the owner of a building firm."
+    },
+    {
+     "id": "w:places:toilet",
+     "why": "baño is used for both bathroom and toilet (different topics); on signs in Spain people read servicios or aseos."
+    },
+    {
+     "id": "w:travel:straight on",
+     "why": "recto is understood everywhere, but in much of Latin America \"siga derecho\" is more usual."
+    },
+    {
+     "id": "t:water:3",
+     "why": "Written as \"Si no sabe si el agua está limpia\" (if you do not know whether) to avoid a gendered seguro/segura."
+    },
+    {
+     "id": "t:water:6",
+     "why": "grifo is the word in Spain; Latin America has llave, canilla and others. No general word exists."
+    },
+    {
+     "id": "n:Waiter",
+     "why": "camarero is the general word in dictionaries; Mexico and Central America say mesero, Argentina mozo."
+    },
+    {
+     "id": "x:polite",
+     "why": "The label is \"formal\", the usual term for the usted form in Spanish teaching, not a literal \"cortés\"."
+    }
+   ],
+   "summary": "The Spanish texts are finished: all 1,011 ids of the worksheet, each once and in worksheet order, plus 30 lines with decisions (1,041 lines in all). The check ran with --no-model and reports 0 form errors. It raised 9 dictionary flags, all kept with a reason, so no flag is open. The back-translation check of the meaning was not run, and no native speaker has read the texts.\n\nFiles: work folder/spa/part1.txt to part5.txt, joined as data/langcourse/core/spa.txt. The check itself also wrote its report to runs/langcourse/check/spa.json. I changed no other repository file and did not use git.\n\nMain decisions (written as @convention lines in the file):\n- Address: usted to an adult the speaker does not know well, tú to a friend, ustedes to several people. Signs, recipes and health advice have the usted form. The app's screen words use tú, as the existing Spanish interface does.\n- Word choice: words understood in both Spain and Latin America. Where no everyday word is shared, one word is the text and the others stand under \"also\": papa, jugo, boleto, computadora and enojado follow Latin American use, while coche, gafas and bolígrafo were chosen as understood everywhere. Coger is avoided because it is vulgar in parts of Latin America.\n- Phrases with tener: hungry, thirsty and afraid are given as \"tener hambre\", \"tener sed\" and \"tener miedo\".\n- Same word twice in a topic (@same_word): good night and good evening are both buenas noches; night and evening are both noche.\n- Morning and afternoon are \"la mañana\" and \"la tarde\", so that they differ from mañana (tomorrow) and tarde (late).\n\nOne point for the app: tomar is the text for \"take\" and also stands under \"also\" for \"drink\" (beber), and niño is the text for \"child\" and stands under \"also\" for \"boy\" (chico). A picture quiz that offers both words of such a pair would have two defensible answers."
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "s:feelings:3",
+     "severity": "minor",
+     "problem": "The \"she\" of the English is lost. In a course whose default address is usted, \"¿Por qué está enojada?\" reads just as well as \"Why are you angry?\" said politely to a woman. The file's own convention says that ella is written where a beginner could not know who is meant, and the parallel sentences (¿Quién es ella?, Ella está en casa..., Él estaba aburrido...) do so.",
+     "new_line": "s:feelings:3 | ¿Por qué está enojada ella?"
+    }
+   ],
+   "remarks": "I read spa.txt and the comment lines of the three master files completely. In the worksheet I read every id, English text and note; for each word I saw up to seven dictionary candidates with their glosses cut off. No file was changed.\n\nThe file is in very good shape. A script check found no duplicate ids, no unbalanced ¿ ? ¡ !, no wrong articles, no alternative form that repeats its text, and no stray spaces or characters. All 1011 worksheet ids are present and there are no extra ones. Spelling, accents, genders, plurals and the usted / tú address are right throughout.\n\nThe points below are not mistakes in the word and sentence lines, so I did not list them as corrections.\n\n1. The @convention on plurals is not quite true. It says all nouns without pl= take -s or -es, but arroz (arroces) and paz (paces) change their last letter and have no pl=. Suggested line:\n@convention The plural is given only when the noun changes its accent mark or its last letter, does not change at all, or is a phrase. Nouns that are hardly used in the plural (arroz, paz) have none. All other nouns take -s after a vowel and -es after a consonant.\n\n2. The @convention on spelling says \"rio without an accent mark\". This means the verb in \"se rio\" (laughed), but it can be read as the noun río (river), which does need the accent. Suggested line:\n@convention Spelling follows the present rules of the Academies: solo, este and the verb form rio (laughed) without an accent mark, but the noun río (river) with one; ¿ and ¡ at the beginning, months and days with a small letter. Names of people stay as in the English (Maria without an accent mark).\n\n3. w:people:boy = chico and w:people:girl = niña are each correct, but they are not a natural pair (niño / niña, chico / chica). The cause is the rule that child and boy must not get the same word. It is acceptable because niño stands under \"also\" for boy. The alternative is niño for both, with a @same_word line.\n\n4. t:library:4 is correct as it stands. A real library sign would more likely say \"hasta cinco libros\", which also fits the note \"not more than five\". This is optional.\n\n5. The other @same_word, @same_spelling and @keep decisions are sound. The reason given for w:greetings:sorry is slightly inexact, because the worksheet also lists disculpa and lamentar, but the decision for \"lo siento\" is right."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "t:photo:5",
+     "severity": "minor",
+     "problem": "The question asks only about brothers, but \"¿Tienes hermanos?\" means \"Do you have any brothers or sisters?\". A native speaker with one sister would then answer \"Sí, una hermana\", so the next line, \"No, solo tengo una hermana\", does not follow. With the singular \"algún hermano\" the question is about a brother and the answer fits.",
+     "new_line": "t:photo:5 | ¿Tienes algún hermano?"
+    },
+    {
+     "id": "s:feelings:3",
+     "severity": "minor",
+     "problem": "Without a subject the sentence is read just as easily as \"Why are you angry?\" (usted, to a woman), so \"she\" is lost. The file's own convention says that él, ella and usted are written where a beginner could not know who is meant, and the neighbouring sentences do this.",
+     "new_line": "s:feelings:3 | ¿Por qué está enojada ella?"
+    },
+    {
+     "id": "t:lin:5",
+     "severity": "minor",
+     "problem": "\"Por la noche aprendo inglés\" is a word-for-word translation. For a regular activity at a fixed time of day native speakers say \"estudio inglés\"; \"aprender\" describes the result or the process as a whole. \"Estudiar\" is also in the word list.",
+     "new_line": "t:lin:5 | Por la noche estudio inglés."
+    }
+   ],
+   "remarks": "I read spa.txt, words.txt, sentences.txt and texts.txt completely and checked every s: and t: line against the English and the notes. The Spanish is correct and natural almost everywhere. Meaning, agreement, tense, usted/tú, accents, ¿ ¡ and quotation marks are right. The awoman/towoman forms are present where the written form differs (travel:9, jobs:8, health:4, feelings:6). health:6 and feelings:1 rightly have the woman's form as the main text. I found no serious mistakes, only three minor ones.\n\nLooked at and left, because they are acceptable:\n- s:nature:1 \"El sol está caliente\" is understood everywhere and uses the list word; in Spain \"El sol calienta mucho\" is more usual.\n- s:health:10 \"frutos secos\" is the normal general term; some countries say \"nueces\".\n- s:actions2:6, s:travel:7: the nosotros form is the same in present and past; this cannot be avoided without adding words.\n- t:help:1 \"Ha habido un accidente\" is accepted everywhere, although \"Hubo un accidente\" is more usual in Latin America.\n- t:lion:5 \"vino enseguida\" is fine in a story told from the lion's side.\n\nOutside the task (w: lines, no correction given):\n- people:boy = \"chico\" but people:girl = \"niña\" is an uneven pair; \"niño / niña\" or \"chico / chica\" would match, but \"niño\" is already used for \"child\", so \"chica\" with also=niña; muchacha would be the simple way to match.\n- actions:sit = \"estar sentado\" follows the master note (\"be on a chair\"), while the sentence s:actions:7 uses \"sentarse\" (Siéntese)."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 4,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "s:feelings:3",
+     "why": "\"¿Por qué está enojada ella?\" is correct and makes the subject clear, but a pronoun at the end can sound a little contrastive (\"why is SHE angry\"). \"¿Por qué ella está enojada?\" is also common in Latin America. A native speaker should choose."
+    },
+    {
+     "id": "s:nature:1",
+     "why": "\"El sol está caliente\" is natural in Latin America; in Spain people would rather say \"El sol calienta mucho\". Kept because it uses the list word caliente and neither editor objected."
+    },
+    {
+     "id": "s:health:10",
+     "why": "\"frutos secos\" is the wide word for nuts, but in parts of Latin America it can also suggest dried fruit, and in Mexico people often say \"nueces\". No single general word exists."
+    },
+    {
+     "id": "s:actions2:6",
+     "why": "\"Cantamos y bailamos\" (and \"Viajamos en barco\", s:travel:7) has the same form for present and past, so the sentence alone does not show the past. Correct, but a learner sees the past only from the English."
+    },
+    {
+     "id": "w:people:boy",
+     "why": "boy = chico but girl = niña is not a matching pair. chico was kept so that boy and child (niño) are different in the topic; many speakers simply say niño for a small boy."
+    },
+    {
+     "id": "w:travel:car",
+     "why": "No shared everyday word: coche (Spain, Mexico), carro (much of northern Latin America), auto (the south). coche was kept and the others stand under \"also\"."
+    },
+    {
+     "id": "t:water:6",
+     "why": "grifo is the word in Spain and some other countries; elsewhere people say llave or canilla. No general word exists."
+    },
+    {
+     "id": "n:Waiter",
+     "why": "camarero is the general dictionary word; Mexico and Central America say mesero, Argentina mozo."
+    }
+   ],
+   "summary": "All 4 proposed corrections were accepted. They change 3 texts, because both editors proposed the same change for s:feelings:3; none was rejected.\nChanges in data/langcourse/core/spa.txt:\n- s:feelings:3 is now \"¿Por qué está enojada ella?\"\n- t:photo:5 is now \"¿Tienes algún hermano?\"\n- t:lin:5 is now \"Por la noche estudio inglés.\"\nI also read the whole file against the English master and its rules, and found no further text that had to change.\nThe first check run gave 0 form errors and 29 open flags. All 29 were back-translation flags. I read each one: every Spanish text was right, and the model had left out a sentence, translated freely or misread a word. Each got an \"@keep\" line with its reason; no text was changed because of a flag. The second run gave form_errors 0 and open_flags 0, with 38 flagged and all 38 kept with a reason (9 of those are the writer's earlier word decisions).\nThe points listed as uncertain are mostly regional choices, plus a few wording choices, that a native speaker should confirm. No other source file of the repository was changed and git was not used; the check itself rewrote its result file runs/langcourse/check/spa.json."
+  }
+ }
+}

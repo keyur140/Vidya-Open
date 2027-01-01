@@ -1,0 +1,80 @@
+{
+ "language": "zsm",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "0c6e3074fe",
+     "severity": "minor",
+     "problem": "\"melihat ... dengan sangat kerap\" is stiff and word for word. The file's own convention gives sering for \"often\"; kerap otherwise stands only in the question \"berapa kerap\".",
+     "new_text": "Pelajari rupa seluruh perkataan itu dan bunyinya. Anda akan sangat sering melihat perkataan-perkataan ini."
+    },
+    {
+     "key": "279fc6c015",
+     "severity": "minor",
+     "problem": "\"menerangkan diri anda\" sounds like \"explain (justify) yourself\". The goal is to say who and what you are, that is, to talk about yourself.",
+     "new_text": "Anda dapat mengatakan siapa anda dan bercakap tentang diri anda."
+    },
+    {
+     "key": "646fb8f53a",
+     "severity": "minor",
+     "problem": "\"dua atau lebih orang, haiwan atau benda\" copies the English word order; Malay does not put \"dua atau lebih\" directly before a list of nouns like this. The rest of the text is unchanged.",
+     "new_text": "Gunakan {0} untuk orang, haiwan atau benda yang bilangannya dua atau lebih. Ada juga orang yang menggunakan {0} untuk seorang apabila mereka tidak tahu sama ada orang itu lelaki atau wanita, atau apabila orang itu memintanya."
+    },
+    {
+     "key": "486a76e485",
+     "severity": "minor",
+     "problem": "\"kedua-dua orang\" has nothing to refer to, so the learner asks \"which two people?\". The speaker and the listener are meant. \"apabila hanya ada satu\" also lacks the thing it speaks about.",
+     "new_text": "Gunakan {0} apabila penutur dan pendengar sama-sama tahu benda yang dimaksudkan, atau apabila benda itu hanya ada satu."
+    },
+    {
+     "key": "bad034b225",
+     "severity": "minor",
+     "problem": "\"Sebelum satu pekerjaan\" can be read as \"before (doing) a piece of work\". The rule is about the word that names somebody's job (I am a teacher).",
+     "new_text": "Sebelum nama pekerjaan seseorang, kita menggunakan {0} atau {1}."
+    },
+    {
+     "key": "4faf794309",
+     "severity": "minor",
+     "problem": "The school word for this sign is \"tanda sempang\"; children learn it early because Malay writes it in doubled words (kupu-kupu). \"garis pendek\" is vague and could also mean a dash.",
+     "new_text": "Untuk nombor 21 hingga 99, tulis tanda sempang di antara dua perkataan itu: {0}."
+    },
+    {
+     "key": "bbede049e6",
+     "severity": "minor",
+     "problem": "\"kata untuk seorang\" is unclear, and \"word\" is perkataan everywhere else in the file. In the second sentence the fragment is only an apostrophe, which is easy to miss; \"tanda\" before it makes the sentence readable.",
+     "new_text": "Selepas nama orang atau perkataan untuk seorang, tambahkan {0}: {1}. Selepas bentuk jamak yang berakhir dengan huruf s, tambahkan tanda {2} sahaja: {3}."
+    },
+    {
+     "key": "4c1ed9fc78",
+     "severity": "minor",
+     "problem": "\"Menyatakan bila\" as a title is a word-for-word copy of \"Saying when\" and sounds unfinished in Malay. \"Masa\" is also the word used for \"a time\" in the table of question words.",
+     "new_text": "Menyatakan masa: {0}"
+    },
+    {
+     "key": "a0393eb687",
+     "severity": "minor",
+     "problem": "\"menyatakan pukul berapa dan bila sesuatu berlaku\" is read as \"say at what time and when something happens\". The first skill, telling the time, gets lost.",
+     "new_text": "Anda dapat menyatakan pukul berapa sekarang dan bila sesuatu berlaku."
+    },
+    {
+     "key": "fa6bb329d7",
+     "severity": "minor",
+     "problem": "The text explains \"two loaves of bread\". With bread, \"keping\" means a slice, so the learner would think that \"loaves\" are slices. A loaf is \"sebuku roti\", the measure word children learn at school.",
+     "new_text": "Kita tidak boleh mengira {0}. Sebaliknya, kira berapa buku atau berapa keping roti itu."
+    }
+   ],
+   "remarks": "I read all three files completely and checked every text with its fragments filled in, in the context of its lesson. All 499 keys are present, every {n} is there and repeated only where the English repeats it, and there are no stray characters, double spaces or Indonesian words.\n\nThe quality is high. I found no serious error: every rule is explained correctly, the school words (kata kerja, ayat, bentuk jamak, kata adjektif, akhiran, vokal, konsonan, suku kata, bentuk nafi) are the same everywhere, anda is used throughout, and kita and kami are kept apart correctly. The ten corrections are minor points of clarity or naturalness.\n\nI left these unchanged because they are acceptable:\n- 631a8b8c42: \"bertanya soalan\" is common in Malaysian schools and matches the core sentence s:actions2:1; the strictest style writes \"mengemukakan soalan\".\n- a0e739c015: \"Ejaan bahasa Inggeris sudah lama\" is understandable; \"berasal dari zaman dahulu\" would be a little clearer.\n- 56a7cf38a6: \"sesuatu benda itu milik siapa\" is correct; \"siapa pemilik sesuatu benda\" is shorter.\n- 6f5ea79f76, 658bc8c621, fc22e71239, 3328359df7: \"baru\" for \"new\" follows the decision in core/zsm.txt; schoolbooks now often write \"baharu\"."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 10,
+   "rejected": [],
+   "summary": "I read all 499 Standard Malay explanations against the English and the lessons. All 10 proposed corrections are in data/langcourse/bank/zsm.txt; none was rejected.\n\nNine went in exactly as proposed. I reworded one: fa6bb329d7 now says \"kira berapa buku roti atau berapa keping roti\", because \"berapa buku\" alone can be read as \"how many books\".\n\nI also made 3 small corrections that the editor did not propose as corrections:\n- a0e739c015: \"berasal dari zaman dahulu\" replaces \"sudah lama\". The editor's remarks had said this would be clearer.\n- 73a8a47c61: \"mulai hari pertama\" replaces \"sejak hari pertama\", because \"sejak\" looks back from the past to now.\n- fc22e71239: \"pada kertas\" replaces \"di atas kertas\".\n\nThe convention lines now also name the hyphen as \"tanda sempang\". I left the editor's other remarks unchanged (\"bertanya soalan\", \"sesuatu benda itu milik siapa\", \"baru\"), as the editor recommended.\n\nFinal full check with the model: 499 texts, 0 missing, 0 form errors, 0 open flags. I read every flag:\n- 113 words missing from the spelling list are correct (including the names Britain and Lee) and are now on \"@known\" lines.\n- 34 back-translation flags were not mistakes in the Malay and have a \"@keep\" reason each. In most of them the model had translated only one of the sentences.\n\nThe checker also reports \"missing_of_other_courses\" (1627). These are texts of other courses, not of this one, and the number rose during my work without any change by me.\n\nThe first check run hit my 10-minute limit while other languages were being checked; I ran it again in the background and it completed. The audit was built last, with nothing changed after it: data/_cache/langcourse/audit/9220-zsm (499 texts, 28 planted mistakes)."
+  }
+ }
+}

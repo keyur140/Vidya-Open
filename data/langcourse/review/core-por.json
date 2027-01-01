@@ -1,0 +1,231 @@
+{
+ "language": "por",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1038,
+   "summary": "All 1,011 Brazilian Portuguese texts are written, plus 27 decision lines (12 @convention, 3 @same_word, 7 @same_spelling, 5 @keep). Every id appears once, in worksheet order.\n\nFiles: work folder/por/part1.txt to work folder/por/part5.txt, joined into data/langcourse/core/por.txt.\n\n`python3 -m vidya.langcourse.check por --no-model` gives form_errors 0. The word lists do not know no word that is still open: 5 words are in no dictionary, all 5 are kept with a reason (desculpe, pegar, vilarejo, estação das chuvas, estação seca), and open_flags is 0. 478 words are confirmed by two kinds of dictionary and 29 by one kind. The meaning check by back-translation was not run (--no-model), and no native speaker has read the texts. A separate script found that gender and article agree for every noun and match the dictionary gender. No other repository file was changed by hand; the checker wrote its own report to runs/langcourse/check/por.json. Git was not used.\n\nMain decisions:\n- você is used for everyone; o senhor / a senhora is given only as the polite form of the word \"you\".\n- Commands have the standard form (fale, feche, venha).\n- \"There is\" is tem.\n- Possessives mostly stand without an article.\n- Foods in general statements are often singular (gosto de maçã, um quilo de tomate).\n- pl is given only when the plural is not simply -s.\n- s:health:6 has only the feminine form, because the note says a woman speaks.",
+   "uncertain": [
+    {
+     "id": "w:animals:frog",
+     "why": "rã is the exact word, but most Brazilians would call the frog in the picture sapo (given in also)."
+    },
+    {
+     "id": "w:home:bag",
+     "why": "bolsa is the general word, but the picture is a backpack (mochila). It also affects t:lost:6, where a man's bag is bolsa."
+    },
+    {
+     "id": "w:home:room",
+     "why": "cômodo is the exact word for a room of a house; people often just say quarto or sala. Also used in s:home:4 and t:home:2, where a kitchen would normally count as a cômodo too."
+    },
+    {
+     "id": "w:food:vegetable",
+     "why": "legume fits a carrot; for a cabbage many say verdura. No single everyday word covers both. Also in s:food:8, s:cooking:1 and t:lin:6."
+    },
+    {
+     "id": "w:places:village",
+     "why": "vilarejo is in none of the dictionaries; it was chosen because aldeia suggests an Indigenous village in Brazil. Used in several sentences and conversations."
+    },
+    {
+     "id": "w:places:market",
+     "why": "mercado often means a supermarket in Brazil; an open-air market is feira. Check together with t:market and s:actions2:8."
+    },
+    {
+     "id": "w:home:student",
+     "why": "The note prefers the word for a school pupil (aluno); estudante was chosen because \"Eu sou estudante\" is the natural sentence in s:jobs:1."
+    },
+    {
+     "id": "w:time:evening",
+     "why": "Same word as night (noite), declared with @same_word; check whether fim de tarde or anoitecer would be better."
+    },
+    {
+     "id": "w:smallwords:this",
+     "why": "este is the standard form, but speech mostly has esse or isso. Check the mix of este/esta, \"O que é isso?\" (s:questions:2) and \"Quem é essa?\" (t:photo:1)."
+    },
+    {
+     "id": "w:feelings:angry",
+     "why": "bravo is everyday in much of Brazil; com raiva or zangado may be more neutral in some regions."
+    },
+    {
+     "id": "w:shopping:receipt",
+     "why": "recibo is understood everywhere, but in a shop people usually ask for the nota fiscal. Also s:shopping:5."
+    },
+    {
+     "id": "w:jobs:shopkeeper",
+     "why": "lojista is correct but a little commercial; people may say dono de loja or comerciante."
+    },
+    {
+     "id": "w:travel:straight on",
+     "why": "reto is what people say in the street; em frente is on signs and in navigation apps. Also s:travel:1 and t:way:2."
+    },
+    {
+     "id": "d:14",
+     "why": "catorze and quatorze are both correct; many Brazilians use quatorze."
+    },
+    {
+     "id": "s:health:10",
+     "why": "nozes is used for nuts in general; many Brazilians would say castanhas."
+    },
+    {
+     "id": "s:greetings:9",
+     "why": "Past tense \"Não entendi\" is what people say after hearing something; the English has the present."
+    },
+    {
+     "id": "s:food:1",
+     "why": "Singular \"Eu gosto de maçã\" for \"apples\" is natural speech; the plural maçãs is also right. Same choice in s:food:5, s:shopping:6 and t:market:5."
+    },
+    {
+     "id": "s:animals:3",
+     "why": "tem for \"there is\" is what people say; a strict teacher may prefer há. Same choice in s:food:6, s:nature:7, s:places:3, s:technology:5, t:ticket:4 and t:home:5."
+    },
+    {
+     "id": "s:travel:7",
+     "why": "viajamos can be read as present or past in Brazil; the sentence gives no other sign of the past. Same in s:actions2:6 (cantamos, dançamos)."
+    },
+    {
+     "id": "t:meeting:6",
+     "why": "\"O prazer é meu\" is the usual reply but literally means \"the pleasure is mine\"."
+    },
+    {
+     "id": "t:restaurant:1",
+     "why": "A waiter may say a senhora to an adult customer; você was kept so that the course is consistent. Same question for the doctor in t:doctor."
+    },
+    {
+     "id": "t:hands:1",
+     "why": "Free translation (clean hands protect our health), because the literal sentence sounds stiff."
+    },
+    {
+     "id": "t:email:4",
+     "why": "\"Fomos à praia\" (to the beach) is used for \"went to the sea\", as Brazilians say it."
+    },
+    {
+     "id": "t:lost:5",
+     "why": "The answer \"Olhei\" repeats the verb instead of saying sim; natural, but beginners may not see the \"yes\". Same in t:phone:4."
+    },
+    {
+     "id": "t:farm:4",
+     "why": "colhe (harvests) is used for \"cuts the maize\", and \"o vende\" is a little formal."
+    }
+   ]
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "w:greetings:goodbye",
+     "severity": "minor",
+     "problem": "In Brazil 'adeus' is not an everyday goodbye. It sounds final or dramatic (a parting for ever). A beginner who reads 'also: adeus' would use it when leaving a shop or a friend. Remove it.",
+     "new_line": "w:greetings:goodbye | tchau"
+    },
+    {
+     "id": "w:greetings:sorry",
+     "severity": "minor",
+     "problem": "'Sinto muito' expresses sympathy or regret (a death, bad news). It is not what people say after a small mistake such as bumping into someone, which is the meaning in the master. The everyday variant is 'me desculpe'.",
+     "new_line": "w:greetings:sorry | desculpe | also=desculpa; me desculpe"
+    },
+    {
+     "id": "w:home:room",
+     "severity": "minor",
+     "problem": "'Quarto' (bedroom) and 'sala' (living room) are kinds of rooms, not other words for 'room, part of a house'. A house with 'quatro quartos' has four bedrooms, so the 'also' label misleads and does not fit s:home:4 and t:home:2, which use 'cômodos'.",
+     "new_line": "w:home:room | cômodo | g=m | full=o cômodo"
+    },
+    {
+     "id": "w:clothes:shirt",
+     "severity": "minor",
+     "problem": "The picture is a T-shirt, and most Brazilians call that 'camiseta'; 'camisa' is above all the shirt with buttons and a collar. The headword is right for 'worn on the upper body', but the everyday word for the picture is missing.",
+     "new_line": "w:clothes:shirt | camisa | g=f | full=a camisa | also=camiseta"
+    },
+    {
+     "id": "w:time:late",
+     "severity": "minor",
+     "problem": "The master shows this word as 'late (not on time)'. The everyday word for that is 'atrasado', and s:time:6 uses it ('Ele nunca chega atrasado'), but the word list does not give it. 'Tarde' can stay as the opposite of 'cedo', with 'atrasado' beside it.",
+     "new_line": "w:time:late | tarde | also=atrasado"
+    },
+    {
+     "id": "@same_word w:time:afternoon = w:time:late",
+     "severity": "minor",
+     "problem": "The reason hides that the language has another everyday word for 'not on time' (atrasado). State it, together with the correction of w:time:late.",
+     "new_line": "@same_word w:time:afternoon = w:time:late | tarde is the noun for the afternoon and the adverb for late, the opposite of cedo; atrasado (not on time) is given as the other word"
+    },
+    {
+     "id": "@convention A possessive stands without an article",
+     "severity": "minor",
+     "problem": "The rule is not true for this file. The article also stands in 'o nosso novo vizinho' (t:neighbour:1), 'a nossa saúde' (t:hands:1), 'do meu tio' (t:interview:4), 'nos nossos dicionários' (x:sourcedict) and 'no seu idioma' (x:englishnote).",
+     "new_line": "@convention A possessive usually stands without an article (minha mãe, seu casaco); the article is used after \"qual é\", in contrasts and often after a preposition (qual é o seu nome, este é o meu livro, na loja do meu tio); with the article is right everywhere too."
+    },
+    {
+     "id": "@convention Nouns have the article in full",
+     "severity": "minor",
+     "problem": "The rule says pl is given only when the plural is not simply the word with -s, but the file rightly gives pl for irmão (irmãos) and mão (mãos), which only add -s. Words in -ão need the plural because it cannot be guessed.",
+     "new_line": "@convention Nouns have the article in full and the gender in g; pl is given when the plural is not simply the word with -s (animal, animais; flor, flores; ônibus, ônibus) and for all words in -ão, because their plural cannot be guessed (pão, pães; mão, mãos; avião, aviões)."
+    },
+    {
+     "id": "@convention Food in general stands in the singular",
+     "severity": "minor",
+     "problem": "This is stated as a fixed rule, but the file itself has general plurals: 'arroz e legumes' (s:food:8), 'nozes' (s:health:10), 'vendem frutas' (s:actions2:8). It is a tendency.",
+     "new_line": "@convention Food in general often stands in the singular without an article, as people say it: gosto de maçã, não como ovo, um quilo de tomate; some words are usually plural (legumes, nozes)."
+    }
+   ],
+   "remarks": "I read por.txt, the master files with their rules and the English master of every id. For the worksheet I went through all candidate words with their source letters, but not the full text of every dictionary gloss.\n\nAll 591 ids that start with u, w, d, n or x are there exactly once and match the worksheet. A script checked that article, gender and text agree, that no plural field is missing for a word that needs one, and that the file has no stray spaces or broken accents. It found no error.\n\nThe headwords are right, modern Brazilian Portuguese in the official spelling. I found no serious mistake. All corrections are minor: misleading or missing 'also' words, and decision lines that do not quite match the file.\n\nUnit titles (u:), numbers (d:), speaker names (n:) and interface texts (x:) need no change.\n\nLines I looked at closely and would keep:\n- **w:home:lamp lâmpada:** strictly this is the bulb, but it fits the picture and the meaning 'gives light in a room'. Luminária and abajur are given beside it.\n- **w:home:soap sabão:** 'água e sabão' is the fixed phrase, and sabonete is given.\n- **w:home:student estudante:** 'Eu sou aluno' would sound incomplete in s:jobs:1.\n- **w:animals:donkey burro:** this is the popular word, and jumento is given.\n- **w:animals:frog rã:** this is the exact word, and sapo is given.\n- **w:freetime:song canção:** it keeps the word apart from música (music) in the same topic.\n- **w:environment:field campo:** it is correct; lavoura and plantação are narrower words.\n\nThe other @same_word, @same_spelling and @keep decisions are true. I did not change any file."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "t:day:3",
+     "severity": "minor",
+     "problem": "The question asks for a clock time (the answer is \"Às oito\"). With \"Quando\", \"Quando você começa a trabalhar?\" is normally heard in Brazil as \"On what date do you start your (new) job?\". For an hour, a native speaker says \"A que horas\", as in line 1 of the same conversation.",
+     "new_line": "t:day:3 | A que horas você começa a trabalhar?"
+    }
+   ],
+   "remarks": "I read por.txt, words.txt, sentences.txt and texts.txt completely, including the rules at the top and the w: lines. All 420 s: and t: lines, titles included, are present, with no missing, extra or duplicate ids. The file has no double spaces, slashes or brackets.\n\nThe quality is high: natural, current Brazilian Portuguese with consistent você, correct agreement and correct spelling. The words match the word list, except where the sentence needs another word: ouvidos, sacola, costureira, castanhos, aí. These exceptions are right.\n\nThe forms for a woman speaking are present wherever the text changes: greetings:4, travel:9, jobs:8, feelings:6, feelings:7. No towoman form is missing, because all adjectives about \"você\" are invariable. In the conversations and reading texts, obrigado/obrigada and similar forms fit each speaker.\n\nI found only one real correction (t:day:3, minor).\n\nThese points are matters of taste, not mistakes, and I did not list them as corrections:\n1. t:ticket:5: \"Muito bem.\" is correct, but a customer would more often say \"Ótimo.\"\n2. t:lost:6: \"sua bolsa\" follows the word list. For a man's bag many Brazilians would say \"mochila\", which the word list has under also=.\n3. s:cooking:8: \"comida picante\" is correct and follows the word list. \"Comida apimentada\" is at least as common in Brazil and is already in also=.\n4. s:health:10: \"nozes\" is the usual word in the allergy context, although in the strict sense it means walnuts.\n5. t:photo:5: \"irmãos\" also means \"siblings\". The answer \"Não, eu só tenho uma irmã\" is still natural."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 9,
+   "rejected": [
+    {
+     "id": "@same_word w:time:afternoon = w:time:late",
+     "why": "The rewritten line is not needed. The master rule says two words of one topic do not share a translation if the language has another everyday word, and it has one: atrasado. The master shows the word as 'late (not on time)' and s:time:6 already uses atrasado. So w:time:late is now 'atrasado | also=tarde', which goes further than Editor 1's proposal, and the @same_word line was deleted."
+    }
+   ],
+   "uncertain": [
+    {
+     "id": "w:time:late",
+     "why": "Now atrasado, with tarde under also. The dictionaries used here list only tarde for the adverb 'late', so the word has a @keep reason. Tarde is the more classic opposite of cedo."
+    },
+    {
+     "id": "w:places:village",
+     "why": "vilarejo kept: neutral in Brazil, but in none of the dictionaries. povoado (in the dictionaries) is under also, and aldeia suggests an Indigenous village. A native speaker should confirm it, because several sentences use it."
+    },
+    {
+     "id": "w:home:bag",
+     "why": "bolsa kept as the general word. The picture is a backpack, and in t:lost:6 the bag belongs to a man, where many Brazilians would say mochila (given under also)."
+    },
+    {
+     "id": "w:animals:frog",
+     "why": "rã kept as the exact word. Many Brazilians would call the frog in the picture sapo (given under also)."
+    },
+    {
+     "id": "s:health:10",
+     "why": "nozes kept. It is understood as nuts in this sentence, but it can also mean only walnuts; some would say castanhas."
+    },
+    {
+     "id": "t:home:2",
+     "why": "\"três cômodos e uma cozinha\" follows the English. In Brazil the kitchen is often counted as a cômodo, so the total can be read in two ways."
+    },
+    {
+     "id": "s:greetings:9",
+     "why": "\"Não entendi\" is past tense but is what Brazilians really say here. The present \"Não entendo\" would match the English form more closely."
+    },
+    {
+     "id": "w:smallwords:this",
+     "why": "este / esta kept as the standard form taught to learners. Everyday speech mostly has esse / essa / isso, which a convention line explains."
+    }
+   ],
+   "summary": "I edited data/langcourse/core/por.txt, and the last check run gives form_errors 0 and open_flags 0 (43 flagged texts, all read and kept with a reason).\n\n**Corrections:** of the 10 proposed, 9 were applied and 1 was rejected.\n- Editor 1, applied as proposed:\n  - goodbye without adeus\n  - sorry with me desculpe instead of sinto muito\n  - room without quarto and sala\n  - shirt with also=camiseta\n  - the three convention lines on possessives, plurals and food\n- Editor 1, applied in a stronger form: w:time:late is now atrasado, with tarde under also. The @same_word line for afternoon and late was therefore deleted, not rewritten.\n- Editor 2, applied: t:day:3 is now \"A que horas você começa a trabalhar?\".\n\n**My own changes:**\n- t:farm:4 is now \"No outono, ele colhe o milho e vende no mercado.\", because \"o vende\" is bookish in Brazil.\n- x:plural is now \"plural\" instead of \"vários\", which does not agree with feminine nouns.\n- The convention on \"we\" now says that viajamos and similar forms are the same in the present and the past.\n- The @keep reason for w:greetings:sorry was corrected, because it did not describe the dictionaries accurately.\n\n**Flags:** 38 @keep lines were added. Most of these flags come from the model leaving out one of two sentences or mistranslating (quilo as pound, tomates as eggs). No flagged text turned out to contain a mistake.\n\n**Writer's uncertain points:** I went through all 25. Apart from w:home:room (Editor 1's correction) and t:farm:4, those texts stay as they were; the ones a native speaker should still look at are listed under uncertain.\n\nBy hand I changed only por.txt; the check rewrote its own result file runs/langcourse/check/por.json. Git was not used, and nothing in this report came from memory."
+  }
+ }
+}

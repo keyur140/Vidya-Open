@@ -1,0 +1,1945 @@
+{
+ "language": "hau",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lessons": 45,
+   "questions": 250,
+   "new_sentences": 132,
+   "uncertain": [
+    {
+     "lesson": "letters3",
+     "why": "Sources give ts as /tsʼ/ or /sʼ/; the lesson teaches /tsʼ/ and says both are correct. The course writes 'y everywhere, although many texts use ƴ."
+    },
+    {
+     "lesson": "letters1",
+     "why": "The note that f is also said with both lips, and that final n sounds like /ŋ/, describes Kano speech. A native speaker should confirm the wording."
+    },
+    {
+     "lesson": "tones",
+     "why": "Tone and length marks of the pairs (mata, wuya, gari, kai) come from my own knowledge and the local dictionary, not from recordings."
+    },
+    {
+     "lesson": "thisthat",
+     "why": "The course teaches 'wannan littafin' with the ending and says that 'wannan littafi' is also correct. Writers differ on which is more usual; waccan for feminine 'that' is standard but not used by all speakers."
+    },
+    {
+     "lesson": "links",
+     "why": "Feminine words that do not end in -a take -n (macen, gwamnatin). You also see 'matar' for the wife or woman, which the course does not mention."
+    },
+    {
+     "lesson": "describe",
+     "why": "gajeriya is taught as the feminine of gajere; some speakers use gajera. Plurals such as gajeru also vary."
+    },
+    {
+     "lesson": "yesno",
+     "why": "The answer 'eh' after a negative question is taught as 'often' confirming the negative. Usage varies, so no question tests it."
+    },
+    {
+     "lesson": "dont",
+     "why": "The forms ba kya, ba ma, ba kwa, ba sa are the Kano standard; other regions use ba ki, ba mu, ba ku, ba su."
+    },
+    {
+     "lesson": "askdo",
+     "why": "The lesson says that 'me' is usual before a verb (Me kake yi?). 'Mene ne kake ...' is also heard."
+    },
+    {
+     "lesson": "numbers",
+     "why": "The lesson accepts both the singular and the plural after a number. 'na farko, na biyu' is the masculine form; the feminine 'ta farko' is not taught."
+    },
+    {
+     "lesson": "time",
+     "why": "Quarter and minute expressions (da kwata, saura kwata, da minti goma) are common but vary by region."
+    },
+    {
+     "lesson": "can",
+     "why": "The split between 'na iya' (a learnt skill) and 'zan iya' (possible now) is simplified; speakers sometimes mix them. 'An hana shiga' is the usual wording on signs."
+    },
+    {
+     "lesson": "now",
+     "why": "'rufe' is given as the state word 'closed'; many people say 'a rufe'."
+    },
+    {
+     "lesson": "was",
+     "why": "The pattern 'Ina barci, sai Omar ya zo' for an interrupted action is natural to me, but no native speaker has checked it."
+    },
+    {
+     "lesson": "compare",
+     "why": "The equality pattern 'ya kai Ravi tsawo' and the negative 'bai kai Ravi tsawo ba' are correct but less common than 'ya fi'. 'bas' is treated as feminine; sources disagree."
+    },
+    {
+     "lesson": "which",
+     "why": "'da yake' and 'da ke' are both presented as correct; the exact difference is left out for beginners."
+    },
+    {
+     "lesson": "polite",
+     "why": "'ku' for one older person and Malam or Malama before a name are standard respect forms, but how often strangers use 'ku' depends on place and age."
+    }
+   ],
+   "summary": "The Hausa course is in data/langcourse/lessons/hau.txt: 45 lessons, 250 questions, closing with story (reads \"crow\"), polite and goon. It was joined from hau_1.txt to hau_4.txt in work folder/hau/.\n\nLast run of `lesson_check hau --no-model`: 0 form errors, 0 open flags, 35 flagged texts, each kept with a written reason or listed as a known word. Of 714 explanation texts, 525 are shared sentences. 132 are new and will need translating. Every lesson is inside the limits for explanation lines, examples, mistakes and questions.\n\nAfter the first clean check I read the whole file again and corrected these points:\n- Five questions had a wrong answer that could be read as right, or relied on something not yet taught (hello, links, mine, me, polite). I changed them.\n- One line in \"sounds\" said \"this sound\" without naming a sound. It now follows a line that names ƙ and ts.\n- The rule on \"me\" before a verb in \"askdo\" was too absolute. It now says \"usually\".\n- Eight lessons had more than six examples. I shortened them.\n\nNot checked: the meaning check with the model was not run (59 examples unchecked, as --no-model was asked for), and no native speaker has read the course. The uncertain list shows where a native speaker should look first. My edits touched only hau.txt in the repository; the check also writes its own report, lessons_hau.json, to the run folder."
+  },
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "no",
+     "severity": "serious",
+     "line": "p: To say that something is in a place, we use {0}. || akwai",
+     "problem": "The rule is not true in this form and contradicts the lesson \"where\" (\"To say where something is, use yana, tana, suna\"). akwai means \"there is\" and brings in a new thing (Akwai ruwa); for a known thing (\"the book is in the bag\") it is wrong and we need yana (Littafin yana cikin jaka). The shared sentence with \"there is\" fits, and it also gives the missing example.",
+     "new_line": "p: To say that there is something in a place, use {0}: {1} || akwai || Akwai ruwa."
+    },
+    {
+     "lesson": "where",
+     "severity": "serious",
+     "line": "p: To say that something is in a place, we use {0}. || akwai",
+     "problem": "Same false rule, and here it stands six lines after \"To say where something is, use yana, tana, suna\". A learner cannot tell the two apart and will say akwai for \"the book is here\". The shared sentence with \"there is\" makes the difference clear, and the example shows it.",
+     "new_line": "p: To say that there is something in a place, use {0}: {1} || akwai || Akwai littafi a kan tebur."
+    },
+    {
+     "lesson": "verbthing",
+     "severity": "serious",
+     "line": "q: Ta ___ sabuwar riga. | sayi* | saya | saye",
+     "problem": "Two right answers. The verb saye also exists as a full verb before a noun (\"buy the whole of, buy up, acquire\"): Ya saye gidan, sun saye kamfanin. So \"Ta saye sabuwar riga\" is a grammatical sentence. The form with -n cannot stand after ta, so it is surely wrong.",
+     "new_line": "q: Ta ___ sabuwar riga. | sayi* | saya | sayen"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "p: Do not mix up two words that look the same: {0} means \"where\", and {1} means \"I\" before a verb. || Ina littafin yake? || Ina karanta littafi.",
+     "problem": "With the fragments filled in, the sentence says something false: \"Ina littafin yake? means 'where'\" and \"Ina karanta littafi. means 'I'\". Only the first word of each sentence has this meaning.",
+     "new_line": "p: Do not mix up two words that look the same. In {0} the first word means \"where\". In {1} the first word means \"I\" and stands before a verb. || Ina littafin yake? || Ina karanta littafi."
+    },
+    {
+     "lesson": "links",
+     "severity": "minor",
+     "line": "q: Motar ___ ce wannan? | wa* | yaushe | da",
+     "problem": "yaushe is not surely wrong: \"Motar yaushe ce wannan?\" (a car from when is this?) is a possible question, as in \"Jaridar yaushe ce wannan?\". The word is also not taught before the lesson \"questions\". ne is known and impossible here.",
+     "new_line": "q: Motar ___ ce wannan? | wa* | ne | da"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "q: Motar ___ ce. (🔴) | ja* | jan | jar",
+     "problem": "jar is the feminine form with the ending, which is also the ending for \"the\". \"Motar jar ce\" can be understood as \"the car is the red one\", so it is not wrong in every situation. The form for many is surely wrong.",
+     "new_line": "q: Motar ___ ce. (🔴) | ja* | jan | jajaye"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "q: Kyanwar ___ ce. | ƙarama* | ƙaramin | ƙaramar",
+     "problem": "Same point: \"Kyanwar ƙaramar ce\" can be understood as \"the cat is the small one\". The masculine form and the form for many without an ending are surely wrong.",
+     "new_line": "q: Kyanwar ___ ce. | ƙarama* | ƙarami | ƙanana"
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "q: Maria, ___ zo nan! | ki* | ka | ke",
+     "problem": "\"Ke zo nan!\" (you there, come here!) is a very common way to call a woman or girl, often written without a comma, so many speakers will accept ke. kina is surely wrong, because after kina the verb must be zuwa.",
+     "new_line": "q: Maria, ___ zo nan! | ki* | ka | kina"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "q: ~You speak to a woman. Which word do you need? | kike* | kake | gode",
+     "problem": "gode is neutral: na gode is said to a woman too, so the learner can also \"need\" it. The wrong answers should be forms for a man. sunanka is known from this lesson (Yaya sunanka? – Yaya sunanki?).",
+     "new_line": "q: ~You speak to a woman. Which word do you need? | kike* | kake | sunanka"
+    },
+    {
+     "lesson": "who",
+     "severity": "minor",
+     "line": "p: The word for a job changes for a woman: {0}. || malami – malama, ɗalibi – ɗaliba",
+     "problem": "Not true for every job, and the table below shows the opposite: Shi likita ne. Ita likita ce. Also direba, tela, nas and injiniya stay the same. The shared sentence with \"some\" is true.",
+     "new_line": "p: Some words for people and jobs change for a woman: {0}. || malami – malama, ɗalibi – ɗaliba"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "p: For \"at home\" we say {0}. || a gida",
+     "problem": "Only a gida is taught, but from here on the course says it without a after the person word: Tana gida (smallwords:7), Omar yana gida, Jiya ina gida (lessons was, join, if, and two questions of was). The learner does not know why a is missing. In fact a is usually left out directly after ina, yana, tana, and it stays after another verb (Ina aiki a gida).",
+     "new_line": "p: For \"at home\" we say {0}. || a gida\np: After {0} we usually leave out {1}: {2} || yana, tana || a || Omar yana gida. Lin tana gida."
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "r: kan | ~on top | kan tebur",
+     "problem": "The meaning does not fit the form (rule 12): kan stands before a thing and means \"on\", not \"on top\". The shared word has the right meaning.",
+     "new_line": "r: kan | =smallwords:on | kan tebur"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: For the first, the second and the third in a row we say {0}. || na farko, na biyu, na uku",
+     "problem": "The rule is only half: na is for masculine words (and for many things). With a feminine word it is ta (mota ta biyu), as the text \"class\" has it: jimla ta farko. Without this the learner says mota na biyu.",
+     "new_line": "p: For the first, the second and the third in a row we say {0}. || na farko, na biyu, na uku\np: With a masculine word use {0}, with a feminine word {1}: {2}. || na || ta || littafi na biyu, mota ta biyu"
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "p: Use {0} when you speak to a man and {1} when you speak to a woman. || littafinka || littafinki",
+     "problem": "The lesson gives the endings only for one masculine and one feminine thing and never says what happens with many things, although the learner has already read abokaina (people:7) and needs \"my friends, your children\" every day. The line itself is right; one line must follow it.",
+     "new_line": "p: Use {0} when you speak to a man and {1} when you speak to a woman. || littafinka || littafinki\np: With many things we use the same endings as with masculine words: {0}. || abokaina, littattafanku"
+    },
+    {
+     "lesson": "verbthing",
+     "severity": "minor",
+     "line": "p: Many other verbs do not change: {0}. || ci, sha, karanta, rubuta, dafa, buɗe, kawo",
+     "problem": "ci and sha do change: the learner has been told that they become cin and shan after ina (Ina cin nama), and the line above speaks about the form after ina, kana. The other five verbs really stay the same before a thing.",
+     "new_line": "p: Many other verbs do not change: {0}. || karanta, rubuta, dafa, buɗe, kawo"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "p: Use {0} when it is more than we want: {1}. || da yawa || Jakar ta yi tsada da yawa.",
+     "problem": "da yawa alone means \"much, many\" (Ka sha ruwa da yawa = drink a lot of water, in the text \"doctor\"). The meaning \"too\" comes from the pattern yi … da yawa, so the fragment must show the pattern.",
+     "new_line": "p: Use {0} when it is more than we want: {1}. || yi … da yawa || Jakar ta yi tsada da yawa."
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "r: gini | ~to build | magini | =jobs:builder",
+     "problem": "gini is a noun (the work of building, a building); the verb \"to build\" is gina. The meaning must fit the form (rule 12), otherwise the learner says zan gini.",
+     "new_line": "r: gini | ~the work of building | magini | =jobs:builder"
+    },
+    {
+     "lesson": "was",
+     "severity": "minor",
+     "line": "m: A da Omar ya malami. => A da Omar malami ne. || Here we do not need {0}. || ya",
+     "problem": "The reason explains only half of the correction: if the learner only leaves out ya, the result \"A da Omar malami\" is still wrong. The point is that ne stands there and not ya.",
+     "new_line": "m: A da Omar ya malami. => A da Omar malami ne. || Here we need {0}, not {1}. || ne || ya"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "p: The letter {0} sounds the same before every vowel: {1}. || g || gado, gida, gona",
+     "problem": "Not exact: before i and e, g is said a little further forward (close to gy), so it does not sound the same before every vowel. What the learner must know is that it is never the sound of j, also before i and e. The sentence that the course uses for c in the next lesson says this correctly.",
+     "new_line": "p: The letter {0} always sounds like {1}, never like {2}: {3}. || g || /ɡ/ || /dʒ/ || gado, gida, gona"
+    }
+   ],
+   "missing": [
+    "da yawa = \"many, much, a lot of\" (mutane da yawa, ruwa da yawa). The lessons use it only for \"too\" (compare) and in sau da yawa.",
+    "wasu = \"some\" for many things, next to wani and wata (wasu motoci). The lesson \"articles\" teaches only the two forms for one thing; the text \"email\" uses wasu hotuna.",
+    "How to say that a part of the body hurts: Kaina yana ciwo / Ina ciwon kai. The sentences are in the shared list (body:2, health:1), but no lesson explains them.",
+    "The usual way to ask and say where somebody is going now: Ina za ka? – Za ni kasuwa. The course has only Ina kike zuwa? – Ina zuwa gida, which is correct but less usual in the street.",
+    "kowa (everyone), kowane / kowace (every) and duka (all). Only the fixed phrase kowace rana is taught."
+   ],
+   "remarks": "All 1349 lines of the lessons were read against GUIDE.md, phrases.txt, the shared words, sentences and texts, the line of briefs.txt and grammar.txt. All tables of forms were checked cell by cell and are right: person words, ina / ba na, nake, na / ban, zan / ba zan, nakan, suka, mini, the owner endings, verbs before a thing, plurals, numbers, clock times, days and months, and the tone and length marks. The level of the Hausa is high. 3 corrections are serious (two lines with the same false rule about akwai, and one question with two right answers); 16 are minor. No contradiction with grammar.txt was found.\n\nAll new lines use shared sentences or sentences that already stand in this file, except the new text in everyday, the line about many things in mine, and the cell \"the work of building\".\n\nLooked at and left:\n(1) verbthing, \"Ina so in ___ Hausa\" with the wrong answer koya: koyi is the right form in standard Hausa, but titles such as \"Koya Turanci\" are seen, so a native speaker should confirm that koya is clearly wrong here.\n(2) Both wannan littafin and wannan littafi are called correct in the lesson, which is right; some teachers accept only the second one.\n(3) \"Omar malami\" without ne is rightly marked as wrong, although the small word is sometimes left out in fast speech.\n(4) In questions such as \"Amina ___ iya zuwa gobe\" a wrong answer with \"I\" would only be possible with a comma after the name (speaking to Amina); without the comma it is wrong, so the questions are fair.\n(5) motan, rigan instead of motar, rigar are heard in some regions, but they are wrong in the standard that this course teaches.\n\nAll 19 new lines were put into a copy of the file outside the project and the automatic lesson check was run on it without the translation model: 0 errors of form, 0 open flags. The line \"To say that something is in a place, we use {0}. || akwai\" stands in the file twice (lessons no and where); each place has its own new line, so apply them by lesson. Three corrections (where, numbers, mine) replace one line by two lines.\n\nThis is the judgement of an AI reviewer without the network; no native speaker has checked it. The same result is saved in work folder/hau/res_lessons_facts.json. No other project file was changed; data/langcourse/lessons/hau.txt was unchanged when I last looked."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "letters3",
+     "severity": "minor",
+     "line": "p: Close your throat for a short moment, then open it: {0}. || a'a",
+     "problem": "'y is one of the four special letters, but no line says how to make the sound; the learner only reads that it 'looks similar' to y. The same movement that is described here for a'a also makes 'y, so 'ya belongs in this line.",
+     "new_line": "p: Close your throat for a short moment, then open it: {0}. || a'a, 'ya"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "p: Use {0} to greet people at any time of the day. || sannu",
+     "problem": "Missing basic: the learner gets the answers to ina kwana, ina wuni and yaya kake, but not to sannu, the first greeting that he will hear. The usual answer is yauwa, sannu. (yauwa needs an @known entry.)",
+     "new_line": "p: Use {0} to greet people at any time of the day. || sannu\np: The answer to {0} is {1}. || sannu || yauwa, sannu"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "p: To say your name, use {0}: {1} || sunana || Sunana Amina.",
+     "problem": "The mistake of this lesson (Amina, yaya kake?) can only be understood by somebody who knows that Amina is a woman. This is said only one lesson later. The line about the names must stand here, in the first lesson that needs it.",
+     "new_line": "p: To say your name, use {0}: {1} || sunana || Sunana Amina.\np: In this course, {0} are women and {1} are men. || Amina, Lin, Maria || Omar, Ravi, Daniel"
+    },
+    {
+     "lesson": "who",
+     "severity": "minor",
+     "line": "p: In this course, {0} are women and {1} are men. || Amina, Lin, Maria || Omar, Ravi, Daniel",
+     "problem": "Moved to the lesson hello, where the first mistake already needs it (see the correction there).",
+     "new_line": ""
+    },
+    {
+     "lesson": "who",
+     "severity": "minor",
+     "line": "p: For \"am\", \"is\" and \"are\" we put a small word at the end of the sentence: {0} || Ni Omar ne. Ni Amina ce.",
+     "problem": "'At the end of the sentence' is not always true, and the learner sees the opposite soon: Kenya ƙasa ce a Afirka (example of the lesson things), Wannan mota ce mai kyau (lesson have). The small word follows the name or the word that says what somebody is.",
+     "new_line": "p: For \"am\", \"is\" and \"are\" we put a small word after the name or the job: {0} || Ni Omar ne. Ni Amina ce."
+    },
+    {
+     "lesson": "who",
+     "severity": "minor",
+     "line": "p: The word for a job changes for a woman: {0}. || malami – malama, ɗalibi – ɗaliba",
+     "problem": "The sentence is not true for every job: the table of the same lesson has Shi likita ne and Ita likita ce. phrases.txt has a shared sentence that is true.",
+     "new_line": "p: Some words for people and jobs change for a woman: {0}. || malami – malama, ɗalibi – ɗaliba"
+    },
+    {
+     "lesson": "who",
+     "severity": "minor",
+     "line": "r: ~they | su | Su likitoci ne.",
+     "problem": "The forms malamai, ɗalibai and likitoci are used in the rule, in the table and in a question, but the form for many is explained only three lessons later, and the words have no meaning in this lesson. A small table gives form and meaning.",
+     "new_line": "r: ~they | su | Su likitoci ne.\nth: One | Many | Meaning\nr: malami | malamai | =people:teacher\nr: ɗalibi | ɗalibai | =home:student\nr: likita | likitoci | =people:doctor"
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "p: The word {0} joins two things: {1} || da || Omar da Lin",
+     "problem": "Missing basic: 'many, much, a lot' and 'a few, a little' are taught nowhere. da yawa appears only as 'more than we want' (lesson compare) and inside sau da yawa, and kaɗan only in one example near the end. The sentence is the one of the Bengali, Gujarati and Chinese course.",
+     "new_line": "p: The word {0} joins two things: {1} || da || Omar da Lin\np: Use {0} for a small amount and {1} for a big amount: {2}. || kaɗan || da yawa || ruwa kaɗan, mutane da yawa"
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "e: Yaran ɗalibai ne. => The children are students.",
+     "problem": "Gives the meaning of the new line about kaɗan and da yawa (see the correction above).",
+     "new_line": "e: Yaran ɗalibai ne. => The children are students.\ne: mutane da yawa => many people\ne: ruwa kaɗan => a little water"
+    },
+    {
+     "lesson": "links",
+     "severity": "serious",
+     "line": "q: Motar ___ ce wannan? | wa* | yaushe | da",
+     "problem": "Two right answers: a noun + yaushe is normal Hausa (Jaridar yaushe ce wannan? 'From when is this newspaper?'), so Motar yaushe ce wannan? can be right ('From what year is this car?'). Besides, yaushe is taught only later, in the lesson questions.",
+     "new_line": "q: Motar ___ ce wannan? | wa* | na | da"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "p: To say that something is in a place, we use {0}. || akwai",
+     "problem": "The word akwai is introduced here without any example. phrases.txt has a clearer shared sentence with a place for an example; it also makes the pair with babu in the next line visible.",
+     "new_line": "p: To say that there is something in a place, use {0}: {1} || akwai || Akwai ruwa."
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "p: The word {0} means \"nobody\" and {1} means \"nothing\". || babu kowa || babu komai",
+     "problem": "Rule 12: the meaning does not fit the form. babu kowa is a whole statement, 'there is nobody'. With 'nobody' alone the learner would say babu kowa also in 'I see nobody', which is wrong.",
+     "new_line": "p: {0} means \"there is nobody\", and {1} means \"there is nothing\". || babu kowa || babu komai"
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "p: Use {0} for a man and {1} for a woman. || wane ne || wace ce",
+     "problem": "mece ce is taught nowhere, but the course uses it (lesson goon: Mece ce ma'anar wannan kalmar?) and the shared sentences too (Mece ce lambar wayarka?). The learner knows only mene ne and must think that it is a printing mistake.",
+     "new_line": "p: Use {0} for a man and {1} for a woman. || wane ne || wace ce\np: With a masculine word use {0}, with a feminine word {1}: {2}. || mene ne || mece ce || Mene ne launin motar? Mece ce lambar wayarka?"
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "r: mene ne | ~a thing",
+     "problem": "Belongs to the correction above: the feminine form stands in the table next to the masculine one, as with wane ne, wace ce.",
+     "new_line": "r: mene ne, mece ce | ~a thing"
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "ex: questions:1, questions:2, questions:3, home:1, people:5, questions:8",
+     "problem": "Gives the meanings of the two new fragments (What colour is the car? What is your phone number?).",
+     "new_line": "ex: questions:1, questions:2, questions:3, home:1, people:5, questions:8, colours:1, technology:1"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "serious",
+     "line": "p: Before a thing, the verbs {0} get the ending {1}: {2} || ci, sha, so || -n || Ina cin nama. Ina shan ruwa. Ina son shayi.",
+     "problem": "As it stands, the rule is false: the ending comes only after ina, kana and so on. Later the learner must say ka ci abinci, na ci abinci, zan ci abinci, nakan sha shayi, and the course itself marks na cin kifi as a mistake. The condition must be in the rule.",
+     "new_line": "p: After words such as {0}, the verbs {1} get the ending {2} before a thing: {3} || ina, kana || ci, sha, so || -n || Ina cin nama. Ina shan ruwa. Ina son shayi."
+    },
+    {
+     "lesson": "everyday",
+     "severity": "serious",
+     "line": "p: Do not mix up two words that look the same: {0} means \"where\", and {1} means \"I\" before a verb. || Ina littafin yake? || Ina karanta littafi.",
+     "problem": "With the fragments filled in, the line says that the whole sentence 'Ina littafin yake?' means 'where' and that the whole sentence 'Ina karanta littafi.' means 'I'. That is false and cannot be understood after translation. Name the word, then show the two sentences.",
+     "new_line": "p: The word {0} means \"where\" in a question about a place, and \"I\" before a verb: {1} || ina || Ina littafin yake? Ina karanta littafi."
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "r: kowace rana | ~every day | koyaushe | =time:always",
+     "problem": "Missing basic: 'every' is only learnt as the fixed words kowace rana. One more phrase with a masculine word shows that the word changes (kowane mako), so the learner can build 'every week, every month' himself.",
+     "new_line": "r: kowace rana | ~every day | kowane mako | ~every week"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "r: sau da yawa | ~often | wani lokaci | =time:sometimes",
+     "problem": "Belongs to the correction above: koyaushe moves to this row, so that no word is lost.",
+     "new_line": "r: koyaushe | =time:always | wani lokaci | =time:sometimes\nr: sau da yawa | ~often |  |"
+    },
+    {
+     "lesson": "dont",
+     "severity": "minor",
+     "line": "p: The verb changes its beginning for the negative: {0} || ina aiki – ba na aiki, yana aiki – ba ya aiki",
+     "problem": "The verb (aiki) does not change at all here; the small word before it changes. The lessons everyday and askdo call it 'the small word before the verb'. Say it the same way here, otherwise the learner looks for a change in the verb.",
+     "new_line": "p: In the negative, the small word before the verb has another form: {0} || ina aiki – ba na aiki, yana aiki – ba ya aiki"
+    },
+    {
+     "lesson": "dont",
+     "severity": "minor",
+     "line": "p: Do not mix up these two forms: {0} || Ba na aiki. Ba ni da aiki.",
+     "problem": "The learner is warned, but the difference in meaning is given nowhere (rule 5). Without the meanings the line does not help.",
+     "new_line": "p: Do not mix up these two forms. {0} means \"I do not work\", and {1} means \"I do not have a job\". || Ba na aiki || Ba ni da aiki"
+    },
+    {
+     "lesson": "askdo",
+     "severity": "minor",
+     "line": "p: The answer has the normal form again: {0} || Me kake yi? – Ina karanta littafi.",
+     "problem": "Missing basic: how to say which language you speak. The example community:1 (Waɗanne harsuna kake ji?) stands in this lesson, and later lessons use Ana jin Hausa a nan and Ina jin Hausa kaɗan, but ina jin in this meaning is explained nowhere; the learner only meets it for hunger and thirst.",
+     "new_line": "p: The answer has the normal form again: {0} || Me kake yi? – Ina karanta littafi.\np: To say which language you speak, use {0}: {1} || ina jin || Ina jin Hausa."
+    },
+    {
+     "lesson": "askdo",
+     "severity": "minor",
+     "line": "ex: jobs:2, questions:5, feelings:3, community:1, questions:6",
+     "problem": "Gives the answer to community:1 directly after the question (Ina jin harsuna uku).",
+     "new_line": "ex: jobs:2, questions:5, feelings:3, community:1, community:2, questions:6"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "p: To say that something is in a place, we use {0}. || akwai",
+     "problem": "After 'To say where something is, use yana, tana, suna' this sentence sounds like the same rule with another word; in many languages the two translations will be identical. The shared sentence with 'there is' and an example shows the difference.",
+     "new_line": "p: To say that there is something in a place, use {0}: {1} || akwai || Akwai kujera a ɗaki."
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "p: For \"at home\" we say {0}. || a gida",
+     "problem": "The course itself nearly always says it without a: Tana gida (smallwords:7), Jiya ina gida, Omar yana gida. The learner is told only a gida and cannot explain these sentences.",
+     "new_line": "p: For \"at home\" we say {0}. || a gida\np: Directly after {0}, words for places such as {1} can also stand without {2}: {3} || ina, yana || gida, makaranta || a || Ina gida. Yana makaranta."
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "p: After these small words, the verb has its normal form: {0} || ka ci, ki sha, ku zo",
+     "problem": "In the lesson everyday the learner learnt to leave out yi (Ina aiki). Here, for the first time, it must be there again (ka yi aiki, not ka aiki). One fragment shows it.",
+     "new_line": "p: After these small words, the verb has its normal form: {0} || ka ci, ki sha, ka yi aiki"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "p: Use {0} for coming to the place where you are, and {1} for going to another place: {2} || zo || tafi || Ka zo nan. Ka tafi can.",
+     "problem": "Missing basic: je, one of the most common verbs of going, is taught nowhere. The shared texts use it (Yaya zan je tashar jirgin ƙasa? Mun je teku. Zan je tafki).",
+     "new_line": "p: Use {0} for coming to the place where you are, and {1} for going to another place: {2} || zo || tafi || Ka zo nan. Ka tafi can.\np: For {0} you will also hear {1}. Both are correct. || Ka tafi kasuwa || Ka je kasuwa"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "r: koma | ~to go back | juya | ~to turn",
+     "problem": "Belongs to the correction above: je also stands in the table with its meaning. It always needs a place after it.",
+     "new_line": "r: je | ~to go to a place | isa | =actions2:arrive\nr: koma | ~to go back | juya | ~to turn"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "serious",
+     "line": "p: For the first, the second and the third in a row we say {0}. || na farko, na biyu, na uku",
+     "problem": "Only half of the rule: with a feminine thing it is ta farko, ta biyu (jimla ta farko in the shared conversation 'class'). The learner who follows the line says kalma na farko, which is wrong. The second sentence is a shared one.",
+     "new_line": "p: For the first, the second and the third in a row we say {0}. || na farko, na biyu, na uku\np: With a masculine word use {0}, with a feminine word {1}: {2}. || na || ta || darasi na biyu, kalma ta farko"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: Between the ten and the small number we say {0}: {1}. || da || ashirin da biyar",
+     "problem": "The table goes up to 2000, but the learner cannot say 105 or 250, although prices are nearly always numbers of this kind. The sentence is the one of the English course.",
+     "new_line": "p: Between the ten and the small number we say {0}: {1}. || da || ashirin da biyar\np: After 100, say the hundreds first, then {0}, then the rest: {1}. || da || ɗari da biyar, ɗari biyu da hamsin"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: To say how old you are, use {0}: {1} || ina da shekara || Ina da shekara ashirin.",
+     "problem": "Missing basic: 'once, twice, three times' (sau ɗaya, sau biyu). A patient needs it to understand the doctor (health:3, sau biyu a rana). The sentence is already used in other courses.",
+     "new_line": "p: To say how old you are, use {0}: {1} || ina da shekara || Ina da shekara ashirin.\np: Use {0} to say how many times something happens. One time is {1}: {2}. || sau || sau ɗaya || sau biyu, sau uku"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "ex: people:2, home:4, questions:7, shopping:1, people:9",
+     "problem": "Gives an example with its meaning for sau (Take this medicine twice a day).",
+     "new_line": "ex: people:2, home:4, questions:7, shopping:1, people:9, health:3"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: To be clear, add the part of the day: {0}. || ƙarfe takwas na safe (8:00), ƙarfe uku na rana (15:00), ƙarfe takwas na dare (20:00)",
+     "problem": "Missing basic: 'in the morning, in the evening, at night' without a clock time. The course uses da safe and da dare (time:5 in this lesson, lesson now: Nakan sha shayi da safe), but explains only na safe. The learner will mix up da and na. The sentence is a shared one; the table gives the meanings.",
+     "new_line": "p: To be clear, add the part of the day: {0}. || ƙarfe takwas na safe (8:00), ƙarfe uku na rana (15:00), ƙarfe takwas na dare (20:00)\np: To say when something happens, use {0}: {1} || da || Ina aiki da safe. Yana karatu da dare."
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "r: 8:50 | ƙarfe tara saura minti goma",
+     "problem": "Belongs to the correction above: the meanings of the phrases with da.",
+     "new_line": "r: 8:50 | ƙarfe tara saura minti goma\nth: Word | Meaning | Word | Meaning\nr: da safe | ~in the morning | da yamma | ~in the afternoon\nr: da maraice | ~in the evening | da dare | ~at night"
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "p: For hunger and thirst we use {0}: {1} || ina jin || Ina jin yunwa. Ina jin ƙishirwa.",
+     "problem": "Missing basic: how to say that something hurts, the sentence that one needs at a doctor's. The sentence is a shared one, and health:1 gives the meaning.",
+     "new_line": "p: For hunger and thirst we use {0}: {1} || ina jin || Ina jin yunwa. Ina jin ƙishirwa.\np: When something hurts, use {0}: {1} || ina ciwon || Ina ciwon kai. Yana ciwon ciki."
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "ex: food:1, food:3, actions:5, jobs:8, health:9",
+     "problem": "Gives the meaning of the new fragment (I have a headache).",
+     "new_line": "ex: food:1, food:3, actions:5, jobs:8, health:9, health:1"
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "p: To say that you are able to do something, use {0}: {1} || zan iya || Zan iya zuwa yau.",
+     "problem": "The shared sentences also use ina iya, yana iya for 'can' (animals:6 Zaki yana iya gudu da sauri, health:10 Ba na iya cin gyaɗa, the reading text about the house). The learner does not find this form anywhere in the lessons. The sentence is already used in this course.",
+     "new_line": "p: To say that you are able to do something, use {0}: {1} || zan iya || Zan iya zuwa yau.\np: For {0} you will also hear {1}. Both are correct. || zan iya || ina iya"
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "ex: actions:4, freetime:5, actions2:1, health:7, community:8",
+     "problem": "Gives an example with its meaning for yana iya (A lion can run fast).",
+     "new_line": "ex: actions:4, freetime:5, actions2:1, animals:6, health:7, community:8"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: The verb {0} means \"to give\". After it we use the words of the first group, and then comes the thing: {1} || ba || Ka ba ni ruwa. Ka ba Omar ruwa.",
+     "problem": "The learner knows ba as 'not' (Ba ni da mota) and now meets ba ni ruwa, 'give me water'. The lesson must say that the spelling is the same, otherwise Ba ni ruwa! in the lesson polite is read as 'I have no water'.",
+     "new_line": "p: The verb {0} means \"to give\". After it we use the words of the first group, and then comes the thing: {1} || ba || Ka ba ni ruwa. Ka ba Omar ruwa.\np: Do not mix up these two forms. {0} means \"I do not have water\", and {1} means \"Give me water\". || Ba ni da ruwa || Ka ba ni ruwa"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: After {0} we use the long words: {1} || tare da || tare da ni, tare da kai, tare da ita",
+     "problem": "'The long words' is explained nowhere, and ni is not longer than the ni of the table. In another language nobody will know what is meant. These are the words of the lesson 'I am, you are'.",
+     "new_line": "p: After {0} we use the same words for persons as in {1}: {2} || tare da || Kai malami ne, Ita likita ce || tare da ni, tare da kai, tare da ita"
+    },
+    {
+     "lesson": "now",
+     "severity": "minor",
+     "line": "p: A word such as {0} shows that we mean this moment: {1} || yanzu || Yanzu ina aiki.",
+     "problem": "A shared sentence of phrases.txt says the same and is clearer: it also says that there is no special form.",
+     "new_line": "p: There is no special form for now. A word such as {0} makes it clear: {1} || yanzu || Yanzu ina aiki."
+    },
+    {
+     "lesson": "now",
+     "severity": "minor",
+     "line": "r: zaune | ~sitting | tsaye | ~standing",
+     "problem": "The example places:4 of this lesson (Muna zaune a wani ƙaramin ƙauye) means 'we live', and the later lesson with the id which translates da yake zaune a nan as 'who lives here'. The learner only knows 'sitting' and cannot understand the examples.",
+     "new_line": "r: zaune | ~sitting; also: living in a place | tsaye | ~standing"
+    },
+    {
+     "lesson": "past",
+     "severity": "serious",
+     "line": "p: After these small words, the verb has its normal form: {0} || Na ci abinci. Ta sha ruwa.",
+     "problem": "The learner was taught to leave out yi (Ina aiki, Yaron yana barci). Nobody tells him that it must come back in the past (and after zan, ka, in). He will say Jiya na aiki, which is wrong; this is one of the most common mistakes of beginners.",
+     "new_line": "p: After these small words, the verb has its normal form: {0} || Na ci abinci. Ta sha ruwa.\np: After {0} we usually leave out {1}, but here we cannot leave it out: {2} || ina, kana || yi || Ina aiki. Jiya na yi aiki."
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "m: Jiya na cin kifi. => Jiya na ci kifi. || Here we need {0}, not {1}. || ci || cin",
+     "problem": "Shows the mistake that belongs to the new line about yi.",
+     "new_line": "m: Jiya na cin kifi. => Jiya na ci kifi. || Here we need {0}, not {1}. || ci || cin\nm: Jiya na aiki. => Jiya na yi aiki. || Here we need {0}. || yi"
+    },
+    {
+     "lesson": "verbthing",
+     "severity": "serious",
+     "line": "p: Many other verbs do not change: {0}. || ci, sha, karanta, rubuta, dafa, buɗe, kawo",
+     "problem": "ci and sha do change: the lesson everyday teaches ina cin nama, ina shan ruwa, and the line directly before speaks about the forms after ina. The learner now thinks that ina ci nama is right, which the course marks as a mistake. Leave these two verbs out.",
+     "new_line": "p: Many other verbs do not change: {0}. || karanta, rubuta, dafa, buɗe, rufe, kawo"
+    },
+    {
+     "lesson": "verbthing",
+     "severity": "minor",
+     "line": "p: Before words such as {0}, the verb keeps {1}: {2} || mini, wa || -a || Ka taimaka mini. Na saya wa Omar mota.",
+     "problem": "The word list has six common verbs with da (bayar da, sayar da, koyar da, ɓatar da, haɗu da, yi amfani da). No lesson says that this da belongs to the verb and must stand before the thing, although this lesson is exactly about verbs before a thing.",
+     "new_line": "p: Before words such as {0}, the verb keeps {1}: {2} || mini, wa || -a || Ka taimaka mini. Na saya wa Omar mota.\np: Some verbs need {0} before the thing: {1} || da || Tana koyar da yara. Suna sayar da burodi."
+    },
+    {
+     "lesson": "verbthing",
+     "severity": "minor",
+     "line": "ex: clothes:4, jobs:5, nature:3, shopping:8",
+     "problem": "Gives the meanings for the new line (She teaches children. He lost his ticket yesterday.).",
+     "new_line": "ex: clothes:4, jobs:5, nature:3, shopping:8, actions2:4, actions2:3"
+    },
+    {
+     "lesson": "was",
+     "severity": "serious",
+     "line": "p: There is no word for \"was\" and \"were\" either: {0} || Jiya ina gida. A da shi malami ne.",
+     "problem": "'Either' says that there is no word for 'am, is, are'. But the lesson who taught the opposite: 'For am, is and are we put a small word ...: ne, ce', and the second example has ne. The line contradicts the course and becomes nonsense in every translation.",
+     "new_line": "p: For \"was\" and \"were\" we use the same sentence as for now: {0} || Jiya ina gida. A da shi malami ne."
+    },
+    {
+     "lesson": "was",
+     "severity": "minor",
+     "line": "p: Use {0} for something that was often so: {1} || nakan, yakan || A da yakan zo kowace rana.",
+     "problem": "phrases.txt has one shared sentence for this line and the next one together, and the contrast is clearer.",
+     "new_line": "p: Use {0} for something that was often so, and {1} for something that happened once: {2} || yakan || ya || A da yakan zo kowace rana. Jiya ya zo."
+    },
+    {
+     "lesson": "was",
+     "severity": "minor",
+     "line": "p: For something that happened once in the past, use {0}: {1} || na, ya, ta || Jiya ya zo.",
+     "problem": "Now in the shared sentence of the line before.",
+     "new_line": ""
+    },
+    {
+     "lesson": "was",
+     "severity": "minor",
+     "line": "m: A da Omar ya malami. => A da Omar malami ne. || Here we do not need {0}. || ya",
+     "problem": "The reason explains only half of the correction: ya goes away, but ne is also added. A learner who follows the reason writes A da Omar malami.",
+     "new_line": "m: A da Omar ya malami. => A da Omar malami ne. || Here we need {0}, not {1}. || ne || ya"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "r: girma | =shopping:size | kyau | ~beauty",
+     "problem": "Missing basic: 'better'. kyau is given only as 'beauty', but mai kyau was 'good' in the lesson have, and ya fi kyau is the everyday word for 'is better'.",
+     "new_line": "r: girma | =shopping:size | kyau | ~good quality, beauty"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "ex: describing:6, shopping:7, places:1, weather:7, environment:8, shopping:2",
+     "problem": "Shows how to say 'better' (see the correction above).",
+     "new_line": "ex: describing:6, shopping:7, places:1, weather:7, environment:8, shopping:2\ne: Wannan littafin ya fi kyau. => This book is better."
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "p: Use {0} to say what somebody thinks or says: {1} || cewa || Na san cewa Omar yana gida.",
+     "problem": "Missing basic (A2): how to say what you want to reach ('in order to'). The sentence is a shared one. The forms in koyi, ka zo are known from the lesson want.",
+     "new_line": "p: Use {0} to say what somebody thinks or says: {1} || cewa || Na san cewa Omar yana gida.\np: Use {0} and a verb to say what you want to reach: {1} || domin || Na zo nan domin in koyi Hausa."
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "ex: smallwords:5, smallwords:6, smallwords:7, describing:3, feelings:4",
+     "problem": "Gives the meaning of the new fragment.",
+     "new_line": "ex: smallwords:5, smallwords:6, smallwords:7, describing:3, feelings:4\ne: Na zo nan domin in koyi Hausa. => I came here to learn Hausa."
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "r: lafiya | ~health | rashin lafiya | ~illness",
+     "problem": "The rule about the names of languages uses Turanci and Faransanci, and a question asks for Faransanci, but the course never says which languages they are (rule 5).",
+     "new_line": "r: lafiya | ~health | rashin lafiya | ~illness\nr: Turanci | ~the English language | Faransanci | ~the French language"
+    }
+   ],
+   "missing": [
+    "How to answer the greeting sannu (yauwa, sannu): line added in hello",
+    "many, much, a lot / a few, a little (da yawa, kaɗan): lines added in many",
+    "mece ce, the feminine form of mene ne, which the course itself uses in goon: lines added in questions",
+    "every with a masculine word (kowane mako next to kowace rana): table row added in everyday",
+    "Saying which language you speak (ina jin Hausa): line added in askdo",
+    "je, the common verb for going to a place: lines added in going",
+    "Numbers above 100 with a smaller part (ɗari biyu da hamsin), needed for prices: line added in numbers",
+    "once, twice, three times (sau ɗaya, sau biyu): line added in numbers",
+    "ta farko, ta biyu with feminine words: line added in numbers",
+    "in the morning, in the evening, at night (da safe, da maraice, da dare): line and table added in time",
+    "Saying that something hurts (ina ciwon kai): line added in want",
+    "ina iya as another way to say 'I can', which the shared sentences use: line added in can",
+    "yi must come back in the past, after zan and after ka, in (na yi aiki, not na aiki): lines added in past and please",
+    "Verbs that need da before the thing (koyar da, sayar da, ɓatar da): line added in verbthing",
+    "better (ya fi kyau): table cell and example added in compare",
+    "in order to (domin in ...): lines added in join"
+   ],
+   "remarks": "I read GUIDE.md, phrases.txt, eng.txt, the shared words, sentences and texts, core/hau.txt, the brief, grammar.txt and all 45 lessons with all 250 questions. The course is well built: the order is good, nearly all forms come in tables, and I found only one question with two right answers (links: Motar ___ ce wannan? with yaushe).\n\nThe biggest gaps for a learner:\n(1) everyday teaches to leave out yi, and no lesson says that it must come back in the past;\n(2) the rule about cin, shan, son has no condition, and verbthing then lists ci and sha as verbs that do not change;\n(3) na farko is taught without ta farko;\n(4) the lesson was says 'no word for was either', although the course teaches ne and ce for 'is';\n(5) the explanation of the two words ina cannot be understood once the fragments are filled in.\n\nEach new_line repeats the old line when lines are added. Two corrections have an empty new_line (who: the names move to hello; was: now part of the shared sentence in the line before).\n\nTest: I applied all 56 corrections to a copy outside the repository and ran lesson_check hau --no-model there: 0 form errors, 5 open flags. The flags need one @known word (yauwa) and four @keep lines: 'to go to a place'; 'After {0} we use the same words for persons as in {1}: {2}'; 'After {0} we usually leave out {1}, but here we cannot leave it out: {2}'; 'Some verbs need {0} before the thing: {1}'. The check of meanings with the translation model was not run. The @keep line for 'After {0} we use the long words: {1}' is no longer needed.\n\nLoad: numbers has 12 explanation lines after the corrections and time has 10. If that is too much, the line about sau can move to another lesson after numbers.\n\nSeen and left: have says 'for the family and for pain or fever', but the example shows only fever, and the shared sentence for pain is Ina ciwon kai without da; the sentence is shared with the Arabic course, so I only added the line about pain in want.\n\nFor a native speaker to confirm: yauwa, sannu as the answer to sannu; Ina gida and Yana makaranta without a (the shared sentences confirm only gida); domin in koyi. These are my own judgement as an AI, not taken from a source here.\n\nThe same result is saved in work folder/hau/res_lessons_teaching.json."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "ɗ",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "ƙ",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "Litinin",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "Amina",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "?",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "a",
+     "doubt": ""
+    },
+    {
+     "no": 7,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "o",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "u",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "o",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "yau",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "m",
+     "doubt": ""
+    },
+    {
+     "no": 13,
+     "answer": "g",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "z",
+     "doubt": ""
+    },
+    {
+     "no": 15,
+     "answer": "w",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "yaro",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "j",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "r",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "kw",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "ky",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "ciki",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "babba",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "ɓ",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "ƙ",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "ts",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "ƙw",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "ɗaki",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "k",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "z",
+     "doubt": ""
+    },
+    {
+     "no": 30,
+     "answer": "ƙare",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "tsaya",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "ma-ka-ran-ta",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "à",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "â",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "ā",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "kīfī",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "mātā",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "na gode",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "ba komai",
+     "doubt": ""
+    },
+    {
+     "no": 40,
+     "answer": "yi haƙuri",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "ina kwana",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "kike",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "Lafiya lau",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "ne",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "ce",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "ke",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "ku",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "Su",
+     "doubt": ""
+    },
+    {
+     "no": 49,
+     "answer": "Ita",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "ce",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "ne",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "kujera",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "ruwa",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "Kare",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "littafin",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "rigar",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "gidan",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "otal ɗin",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "wata",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "malamai",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "motoci",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "gidaje",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "ƙofofi",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "yara",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "ne",
+     "doubt": ""
+    },
+    {
+     "no": 66,
+     "answer": "ce",
+     "doubt": ""
+    },
+    {
+     "no": 67,
+     "answer": "wancan gidan",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "wannan furen",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "waɗancan gidajen",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "Ga",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "littafin",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "motar",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "gidan Amina",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "na",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "ta",
+     "doubt": ""
+    },
+    {
+     "no": 76,
+     "answer": "wa",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "littafinsa",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "littafinta",
+     "doubt": ""
+    },
+    {
+     "no": 79,
+     "answer": "gidanmu",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "motata",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "tawa",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "jakarki",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "ja",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "ƙarama",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "farar",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "sabon",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "manyan",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "sabon gidana",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "tana da",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "suna da",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "yana da",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "masu",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "Ina da mabuɗi.",
+     "doubt": ""
+    },
+    {
+     "no": 94,
+     "answer": "zafi",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "ba",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "ba",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "ba shi da",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "ba ta da",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "Babu madara a nan.",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "Ba ni da mota.",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "Eh",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "babu",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "ina da",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "ko",
+     "doubt": ""
+    },
+    {
+     "no": 105,
+     "answer": "ne",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "fa",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "wane ne",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "ina",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "several",
+     "doubt": "yaushe (surely the intended answer) and nawa: 'You ask for a time' can also mean asking for the clock time, and that is 'Ƙarfe nawa ne?' (the right answer of question 157), which needs nawa. Clearer wording: 'You ask when something happens.'"
+    },
+    {
+     "no": 110,
+     "answer": "suke",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "Wane",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "Mene ne wannan?",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "yana",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "suna",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "shan",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "karanta",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "kowace rana",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "ba ya",
+     "doubt": ""
+    },
+    {
+     "no": 119,
+     "answer": "ba sa",
+     "doubt": ""
+    },
+    {
+     "no": 120,
+     "answer": "ba ta",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "ba sa aiki",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "Ban sani ba.",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "kake",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "kike",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "take",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "suke",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "so",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "Yaya ake faɗar wannan kalmar?",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "ƙarƙashin",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "kan",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "yana",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "suna",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "ka",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "ki",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "Kada",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "Mu tafi wurin shaƙatawa.",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "Don Allah ka zauna.",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "a",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "wurin",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "zuwa",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "Ina zuwa aiki a ƙafa.",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "koma",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "mutuniyar",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "goma sha biyar",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "arba'in",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "ɗari uku",
+     "doubt": ""
+    },
+    {
+     "no": 149,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "nawa",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "rabi",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "saura",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 155,
+     "answer": "Laraba",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "Maris",
+     "doubt": ""
+    },
+    {
+     "no": 157,
+     "answer": "Ƙarfe nawa ne?",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "son",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "in",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "ta",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "mu",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "Ina jin yunwa.",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "Don Allah, ina son shayi.",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "Na iya iyo.",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "Zan iya buɗe taga?",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "dole",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "an hana",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "za ta",
+     "doubt": ""
+    },
+    {
+     "no": 169,
+     "answer": "ka",
+     "doubt": ""
+    },
+    {
+     "no": 170,
+     "answer": "shi",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "ta",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "ni",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "mini",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "wa",
+     "doubt": ""
+    },
+    {
+     "no": 175,
+     "answer": "kai",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "yanzu",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "Ana",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "tana shan",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "yakan",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "zaune",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "ta ci",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "mun ci",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "bai",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "ba",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "kin",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "Ban ci abinci ba.",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "sayi",
+     "doubt": "Small point: 'saye' also exists as a separate verb form before a noun with the meaning 'buy up, buy all of'. With one new dress this reading is unnatural, so sayi is the only normal answer; the wrong option 'saye' is still not fully impossible."
+    },
+    {
+     "no": 188,
+     "answer": "ga",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "saye",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "neman",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "koyi",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "karanta",
+     "doubt": ""
+    },
+    {
+     "no": 193,
+     "answer": "Jiya tana gida.",
+     "doubt": ""
+    },
+    {
+     "no": 194,
+     "answer": "Jiya Omar ya zo.",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "tana",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "ne",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "A da",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "za mu ci",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "za ta",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "zai",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "ba",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "Za su zo.",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "ci",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "suka",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "nake",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "kika",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "ya",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "Mun",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "fi",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "ya",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "mafi",
+     "doubt": ""
+    },
+    {
+     "no": 212,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 213,
+     "answer": "tsada",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "Jirgin ƙasa ya fi bas sauri.",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "ko",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "amma",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "saboda",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "don haka",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "cewa",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "Saboda",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "Idan",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "kafin",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "suka",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "za mu",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "idan",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 227,
+     "answer": "suka",
+     "doubt": ""
+    },
+    {
+     "no": 228,
+     "answer": "suke",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "jakar da na saya",
+     "doubt": ""
+    },
+    {
+     "no": 230,
+     "answer": "Wanda",
+     "doubt": ""
+    },
+    {
+     "no": 231,
+     "answer": "manomi",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "Faransanci",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "'yan",
+     "doubt": ""
+    },
+    {
+     "no": 234,
+     "answer": "ɗakin barci",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "gidan abinci",
+     "doubt": ""
+    },
+    {
+     "no": 236,
+     "answer": "ƙishirwa",
+     "doubt": ""
+    },
+    {
+     "no": 237,
+     "answer": "duwatsu",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "Sai",
+     "doubt": ""
+    },
+    {
+     "no": 239,
+     "answer": "sha ruwa",
+     "doubt": ""
+    },
+    {
+     "no": 240,
+     "answer": "sama",
+     "doubt": ""
+    },
+    {
+     "no": 241,
+     "answer": "Don Allah ku zauna.",
+     "doubt": ""
+    },
+    {
+     "no": 242,
+     "answer": "Ga shayi.",
+     "doubt": ""
+    },
+    {
+     "no": 243,
+     "answer": "Sannu!",
+     "doubt": ""
+    },
+    {
+     "no": 244,
+     "answer": "Gafara dai.",
+     "doubt": ""
+    },
+    {
+     "no": 245,
+     "answer": "Malama",
+     "doubt": "Capital letters are not uniform: 'Malam' and 'Malama' are capitalised, 'malamai' is not."
+    },
+    {
+     "no": 246,
+     "answer": "in",
+     "doubt": ""
+    },
+    {
+     "no": 247,
+     "answer": "ban",
+     "doubt": ""
+    },
+    {
+     "no": 248,
+     "answer": "hankali",
+     "doubt": ""
+    },
+    {
+     "no": 249,
+     "answer": "zan",
+     "doubt": ""
+    },
+    {
+     "no": 250,
+     "answer": "koyon",
+     "doubt": ""
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 68,
+   "rejected": [
+    {
+     "line": "facts, everyday: \"Do not mix up two words that look the same. In {0} the first word means ...\"",
+     "why": "The problem is real, but the other editor's wording is shorter and names the word ina itself. I used that one."
+    },
+    {
+     "line": "facts, links: q: Motar ___ ce wannan? | wa* | ne | da",
+     "why": "The old option yaushe had to go, but da is not surely wrong: \"motar da\" can mean \"a car of old times\". I used ne and ni as wrong answers."
+    },
+    {
+     "line": "teaching, links: q: Motar ___ ce wannan? | wa* | na | da",
+     "why": "Same problem with da, and \"na ce\" also reads as \"I said\". I used ne and ni."
+    },
+    {
+     "line": "teaching, where: \"To say that there is something in a place, use {0}: {1} || akwai || Akwai kujera a ɗaki.\"",
+     "why": "The rule is accepted. I took the other editor's example, Akwai littafi a kan tebur, because it contrasts better with \"Littafin yana nan\" in the same lesson."
+    },
+    {
+     "line": "teaching, where: \"Directly after {0}, words for places such as {1} can also stand without {2}: {3}\"",
+     "why": "The gap is real, but \"can also\" is too weak, because a is usually left out after yana. I used the sentence already in the course, \"After {0} we usually leave out {1}: {2}\", with Omar yana gida. Lin tana kasuwa."
+    },
+    {
+     "line": "teaching, time: table cells da yamma = in the afternoon, da maraice = in the evening",
+     "why": "The course teaches ƙarfe uku na rana for 15:00 and barka da yamma for the evening, so \"in the afternoon\" does not fit da yamma. The table now has da safe, da rana, da yamma (late afternoon, until it gets dark) and da dare."
+    },
+    {
+     "line": "teaching, me: \"After {0} we use the same words for persons as in {1}: {2}\"",
+     "why": "The old line was unclear, but this one needs two whole sentences as examples. I wrote \"After {0} we use {1}, not {2}: {3}\", with kai, ita and not ka, ta."
+    }
+   ],
+   "uncertain": [
+    "hello: \"yauwa, sannu\" as the usual answer to sannu, and the spelling yauwa. It comes from an editor's and my own knowledge, not from a source here.",
+    "where: leaving out a after yana and tana before other places (Lin tana kasuwa). The shared sentences confirm it only for gida.",
+    "going: \"Ina za ka? Za ni kasuwa.\" is a new line from my own knowledge, and no shared sentence has this form.",
+    "numbers: the lesson now has 12 explanation lines and one tip, which is a lot. The line about sau could move to another lesson.",
+    "thisthat: \"wancan motar\" is marked wrong and waccan right. This is the standard form, but some speakers use wancan for both.",
+    "yesno: eh after a question with \"not\" is taught as \"often\" confirming the negative. Usage varies, so no question tests it.",
+    "compare: bas is treated as feminine, as in the word list. The writer noted that sources disagree.",
+    "No native speaker has read the course. All decisions here are the judgement of an AI."
+   ],
+   "summary": "The Hausa course is corrected and passes the automatic check with the translation model: 45 lessons, 250 questions, 0 form errors, 0 open flags. The file is data/langcourse/lessons/hau.txt.\n\nSolver's list against the solutions: 249 of 250 answers agreed. The one difference was question 109 (questions: \"You ask for a time\"), where nawa could also be right because of Ƙarfe nawa ne?. I replaced nawa with wane ne. I also fixed the two other questions with a doubt: sayen instead of saye in verbthing, and a capital letter for Malamai in polite.\n\nCorrections: of 75 proposed (19 facts, 56 teaching) I applied 68, a few with a changed example, place or list of examples. I rejected the wording of 7; in each of those the problem was real and is solved in another way.\n\nMain repairs:\n- The rule for akwai now says \"there is\".\n- The ending -n of cin, shan, son now has its condition (after ina, kana).\n- yi must come back in the past.\n- ta farko and ta biyu stand next to na farko and na biyu.\n- mece ce, da yawa, kaɗan, kowane, je, domin, ina ciwon and ina iya are now taught.\n- The lesson \"was\" no longer contradicts \"who\".\n\nMy own changes, not proposed by the editors as corrections:\n- In please, join, verbthing and goon I replaced wrong answers that could be read as right (for example ko, which can mean \"even if\", and koya before Hausa). In verbthing the question with Hausa now asks for nemi aiki.\n- One question in past now tests yi.\n- I added lines for wasu and for Ina za ka? Za ni kasuwa. The facts editor had listed both as missing.\n- The rule that g never sounds like j moved to letters2, where j is taught.\n\nTen new @keep lines give reasons: six for the model's poor back-translations, four for new explanations or cells close to shared ones. One unused @keep line was removed, and yauwa was added to @known.\n\nI read the whole file again from first to last line after the corrections. The audit command ran last and wrote data/_cache/langcourse/audit/9115-hau/part_lessons.txt (1308 lines, 16 planted mistakes). Nothing was changed after that. I changed no other file of the repository by hand; the check and the audit wrote their own output files."
+  }
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "language": "hau",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1237,
+   "summary": "All 1,011 Hausa texts are written, in worksheet order with every id exactly once, plus 226 decision lines starting with @. The parts are joined in data/langcourse/core/hau.txt. The check (hau --no-model) gives form_errors 0 and open_flags 0.\n\nLimits of that result:\n- open_flags 0 is not independent proof. The Hausa word list of the check is small (about 6,000 entries), so 741 word forms were unknown to it. I read that list once, found no typos, and added all of them to @known on my own judgement.\n- 195 words and numbers do not match the dictionaries. 45 of them are the same word written there with tone marks. For most of the other 150 the reason in @keep rests on my own knowledge of the language.\n- The back-translation check was not run, as instructed. No native speaker has seen the texts.\n\nMain decisions:\n- Address: ka in the text, ki in towoman. ku is given only on the card for \"you\". A bare command is used to a friend, and the impersonal \"a\" / \"kada a\" in recipes and on the river sign.\n- Marks (m=) are given only for single words, taken from Wiktionary or WOLD. I left them out where the sources disagreed or the marked form had another meaning.\n- In five pairs both words have the same Hausa word: child/boy, grandmother/grandfather, hand/arm, foot/leg, sit/live.\n- \"have\" is shown as \"ina da\" (I have) and \"never\" as \"ban taɓa ba\" (I never have), because Hausa has no single word for either.\n- I left out the gender of teku (sea), ƙwallo (ball), ƙwallon ƙafa (football), talabijin (television), kudu (south), hagu (left) and dama (right), because I was not sure of it.\n\nNo other file in data/ was changed; the check command also writes its usual report to runs/langcourse/check/hau.json. Git was not used.",
+   "uncertain": [
+    {
+     "id": "w:colours:purple",
+     "why": "shunayya comes from my own knowledge of Hausa colour lists; no dictionary here has it and many speakers may use another word"
+    },
+    {
+     "id": "w:colours:orange",
+     "why": "ruwan lemo is formed like the other colour names, but it can also be understood as orange juice"
+    },
+    {
+     "id": "w:shopping:coin",
+     "why": "sule / sulalla chosen because tsabar kuɗi (in two dictionaries) mostly means cash today; sule may sound old"
+    },
+    {
+     "id": "w:greetings:excuse me",
+     "why": "gafara dai is a traditional call for attention or for making way; many people today would simply say don Allah or sannu (also used in t:way:1 and t:class:2)"
+    },
+    {
+     "id": "w:greetings:good evening",
+     "why": "barka da yamma is what people say, but yamma is also the word given for afternoon"
+    },
+    {
+     "id": "w:weather:summer",
+     "why": "lokacin zafi is descriptive; news media often use bazara for the European summer, while here bazara is spring (also s:weather:4, s:weather:7, t:farm, t:train:1)"
+    },
+    {
+     "id": "w:nature:mountain",
+     "why": "tsauni is strictly a hill or high ground; dutse is the more common word but is needed for stone in the same topic"
+    },
+    {
+     "id": "w:feelings:bored",
+     "why": "no everyday adjective known; the card is a relative phrase, wanda ya gundura, and s:feelings:4 uses the verb gundura"
+    },
+    {
+     "id": "w:health:tired",
+     "why": "given as wanda ya gaji (who is tired); people normally say the verb, na gaji"
+    },
+    {
+     "id": "w:time:never",
+     "why": "Hausa has no single word; ban taɓa ba means I never have"
+    },
+    {
+     "id": "w:actions:have",
+     "why": "no verb for have; the card shows ina da, I have"
+    },
+    {
+     "id": "w:community:right",
+     "why": "spelled haƙƙi as in today's writing; the dictionary has hakki"
+    },
+    {
+     "id": "w:food:apple",
+     "why": "tuffa is the standard name, but in daily life many people say the English word"
+    },
+    {
+     "id": "w:food:soup",
+     "why": "miya is a thick sauce or stew eaten with other food; romo (broth) may fit better for a restaurant soup eaten with a spoon"
+    },
+    {
+     "id": "w:body:finger",
+     "why": "gender given as masculine from usage such as babban yatsa, but Wiktionary says feminine"
+    },
+    {
+     "id": "w:people:family",
+     "why": "gender of iyali: sources disagree (masculine used here, also in s:people:8, Mu babban iyali ne)"
+    },
+    {
+     "id": "w:travel:boat",
+     "why": "kwalekwale is a small boat or canoe; for a bigger passenger boat people say jirgin ruwa"
+    },
+    {
+     "id": "s:greetings:6",
+     "why": "Kai mutumin ina ne? is the idiomatic question about origin; check whether Daga ina kake? is now more usual with strangers"
+    },
+    {
+     "id": "s:health:10",
+     "why": "Hausa has no everyday word for nuts in general; gyaɗa means groundnuts (peanuts)"
+    },
+    {
+     "id": "s:clothes:2",
+     "why": "sun yi mini kaɗan is the idiom for too small for me, but kaɗan alone means a little"
+    },
+    {
+     "id": "s:clothes:7",
+     "why": "safa is used as a singular for a pair of socks, so the sentence is singular in Hausa"
+    },
+    {
+     "id": "s:environment:7",
+     "why": "rewritten as Now we have reduced our use of plastic, because a literal comparison sounded unclear"
+    },
+    {
+     "id": "t:lost:2",
+     "why": "a ƙarshe for last used it; Yaushe rabon da ka yi amfani da ita? is more idiomatic but harder"
+    },
+    {
+     "id": "t:clothes:1",
+     "why": "the sentence for the same coat in a bigger size is long and may be said more simply in a shop"
+    },
+    {
+     "id": "t:earth:1",
+     "why": "there is no simple everyday word for planet; written as one of the worlds (duniyoyi) of space"
+    },
+    {
+     "id": "t:lion:4",
+     "why": "turned into the active: a hunter's net caught the lion"
+    },
+    {
+     "id": "n:Waiter",
+     "why": "Mai kawo abinci (person who brings food) is descriptive; there is no single everyday word"
+    },
+    {
+     "id": "x:sourceai",
+     "why": "Ɗan asalin harshe for native speaker follows the wording already used in the app; check that it is clear"
+    }
+   ]
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "w:time:never",
+     "severity": "serious",
+     "problem": "\"har abada\" is given as another word for \"never\", but it means \"for ever\". It only comes near \"never\" inside a negative sentence, so a learner who uses it alone says the opposite. The file's own @convention already says that \"never\" is a negative sentence with taɓa. The extra word must go.",
+     "new_line": "w:time:never | ban taɓa ba"
+    },
+    {
+     "id": "w:actions:give",
+     "severity": "minor",
+     "problem": "\"bayar\" needs \"da\" before the thing that is given (ya bayar da kuɗi). All other verbs of this type in the list are shown with it (sayar da, koyar da, ɓatar da). Without \"da\" a beginner builds a wrong sentence.",
+     "new_line": "w:actions:give | bayar da | also=ba"
+    },
+    {
+     "id": "x:listenchoose",
+     "severity": "minor",
+     "problem": "After \"sannan\" the second verb cannot be a bare command; it needs a person word (ka zaɓi, ki zaɓi, a zaɓi), as the file itself writes in s:travel:1 (sannan ka tafi). The form with \"a\" is right, natural for instructions and does not address only a man.",
+     "new_line": "x:listenchoose | A saurara, sannan a zaɓi."
+    }
+   ],
+   "remarks": "All u:, w:, d:, n: and x: lines and all @ lines were read against the worksheet; the sentences and texts were read only to check that they use the same words. The marks (m=) agree with Wiktionary or WOLD in every line that has them. No false @ decision was found; the five @same_word pairs are true. If w:actions:give is changed, the automatic check may ask for: @keep w:actions:give | bayar is in IDS; the verb always takes da. Not certain enough to correct, for a native speaker: (1) w:health:tired also=a gaje: I believe a gajiye is more common, but no source could be reached to confirm it. (2) w:shopping:coin sule is an old word (shilling); tsabar kuɗi in WOLD and IDS mostly means cash today, so there is no clearly better word. (3) w:colours:orange ruwan lemo is a listed colour name (a web search result reported it for a Boston University word list) but also means orange juice. (4) w:time:afternoon yamma is the late afternoon; soon after midday people say rana, and barka da yamma is given for good evening. (5) w:weather:spring and w:weather:summer: bazara is the hot time before the rains and news also uses it for the European summer. (6) Gender: w:body:finger m is right against Wiktionary (babban yatsa, yatsan); w:people:family is used as both m and f; w:time:minute m follows usage (kowane minti), Wiktionary has f. (7) w:food:soup miya is a sauce eaten with other food; romo is the thin soup. Most web dictionaries could not be opened in this session, so these points rest on my knowledge of Hausa and the local dictionary files. The result is also saved in work folder/hau/res_core_words.json."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "s:technology:1",
+     "severity": "minor",
+     "problem": "lamba is feminine (g=f in the word list), and the course teaches ne with masculine and ce with feminine words. Standard Kano Hausa agrees here: mece ce lambar ... Mene ne with a feminine noun is heard, but it contradicts the rule that the learner has just been taught.",
+     "new_line": "s:technology:1 | Mece ce lambar wayarka? | towoman=Mece ce lambar wayarki?"
+    },
+    {
+     "id": "t:class:2",
+     "severity": "minor",
+     "problem": "The English is only \"Excuse me, which page?\". The Hausa adds malama (teacher), which the learner does not find in the English.",
+     "new_line": "t:class:2 | Gafara dai, wane shafi ne?"
+    }
+   ],
+   "remarks": "All 420 s: and t: lines (every id of the English master, no id missing or double) were read against the English, together with the w: lines. The texts are grammatical, natural and simple. Forms for a woman are present wherever the written form changes. I found no serious mistake. Looked at and left as they are, because they are correct or only a matter of taste; a native speaker could look at them first: (1) s:travel:9 Na ɓata hanya: ɓata means to get lost (proverb: Matambayi ba ya ɓata); Na ɓace and Na yi ɓatan hanya are equally usual. I found no written source for the exact phrase. (2) t:way:1 Gafara dai: listed as \"excuse me\" in phrasebooks; many people today would open with Don Allah or Sannu. (3) s:people:8 Mu babban iyali ne: understandable and grammatical, close to the English; Iyalinmu babba ne is another way. (4) s:health:10 gyaɗa is only the groundnut, Hausa has no everyday word for all nuts. (5) s:time:6 Bai taɓa makara ba is literally \"he has never been late\"; it is the natural way to say it. (6) t:clothes:1 is long, but correct. (7) t:earth:1 says \"our world is one of the worlds of space\", because Hausa has no other everyday word for planet; duniya / duniyoyi is used for planets. (8) x:meaning has Mene ne ma'anar with a feminine noun, the same point as in s:technology:1; it was not part of this check, and mene ne ma'anar is very common, so it can stay. Limits: this is the judgement of an AI editor, not of a native speaker. The web searches confirmed only a few points (gafara dai, duniya for planet, the mece ce question pattern, na ɓace). The same result is saved in work folder/hau/res_core_sentences.json."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 5,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "w:shopping:coin",
+     "why": "sule / sulalla first meant the shilling and may sound old; tsabar kuɗi in the dictionaries mostly means cash today. I found no clearly better word."
+    },
+    {
+     "id": "w:colours:purple",
+     "why": "shunayya is in none of the dictionaries here. It rests on the writer's and my own knowledge of Hausa colour lists."
+    },
+    {
+     "id": "w:colours:orange",
+     "why": "ruwan lemo is formed like the other colour names, but it can also be understood as orange juice."
+    },
+    {
+     "id": "w:health:tired",
+     "why": "I changed the extra word from a gaje to a gajiye, which I believe is the usual form today. No dictionary here confirms either one."
+    },
+    {
+     "id": "w:people:family",
+     "why": "The sources disagree on the gender of iyali (masculine here, feminine in Wiktionary). The same doubt touches s:people:8, Mu babban iyali ne."
+    },
+    {
+     "id": "w:body:finger",
+     "why": "Masculine is kept from usage (babban yatsa, yatsan), but Wiktionary says feminine."
+    },
+    {
+     "id": "w:time:minute",
+     "why": "Masculine is kept from usage (kowane minti), but Wiktionary says feminine."
+    },
+    {
+     "id": "w:food:soup",
+     "why": "miya is a sauce or stew eaten with other food; romo, given as another word, is the thin soup. A native speaker should say which fits a restaurant soup."
+    },
+    {
+     "id": "w:weather:summer",
+     "why": "lokacin zafi is descriptive, and the news also uses bazara for the European summer. In this course bazara is spring (s:weather:7, t:farm:2)."
+    },
+    {
+     "id": "w:nature:mountain",
+     "why": "tsauni is first of all a hill. The dictionaries give dutse for mountain, but dutse is already the word for stone in the same topic."
+    },
+    {
+     "id": "s:travel:9",
+     "why": "Na ɓata hanya is understandable and I believe correct. Na ɓace is also used, and no source here confirms which is more usual."
+    },
+    {
+     "id": "t:clothes:1",
+     "why": "I shortened the end to wadda ta fi girma (which is bigger). A native speaker should confirm that this is how people ask for a bigger size in a shop."
+    },
+    {
+     "id": "t:lost:2",
+     "why": "a ƙarshe for \"last used\" is clear, but Yaushe rabon da ka yi amfani da ita is more idiomatic. It was left out as too hard for beginners."
+    },
+    {
+     "id": "t:earth:1",
+     "why": "Hausa has no everyday word for planet, so the text says \"one of the worlds of space\"."
+    }
+   ],
+   "summary": "All 5 proposed corrections were right in substance and are applied in data/langcourse/core/hau.txt; none was rejected.\n\nEditors' corrections:\n- w:time:never: \"har abada\" is removed, because alone it means \"for ever\".\n- w:actions:give: now \"bayar da\".\n- s:technology:1: now \"Mece ce lambar wayarka / wayarki?\".\n- t:class:2: \"malama\" is removed, because the English does not have it.\n- x:listenchoose: applied with a change. The editor proposed \"a zaɓi\", but without an object the verb is \"zaɓa\", so the text is \"A saurara, sannan a zaɓa.\"\n\nMy own changes, which no editor had proposed:\n- x:meaning: \"Mece ce ma'anar wannan?\", the same gender rule as in s:technology:1.\n- w:health:tired: the extra word is now \"a gajiye\" instead of \"a gaje\".\n- w:health:accident: \"hatsari\" is added as another word.\n- t:clothes:1: made shorter (\"wadda ta fi girma\").\n\nI read all 1,011 texts against the English and went through the writer's uncertain list. The points that remain open are under \"uncertain\".\n\nFinal full check: form_errors 0, open_flags 0. This is not independent proof:\n- 268 texts are flagged and kept with a reason. 72 of these are sentence flags from the back-translation, which passed 388 of 463 sentence forms. I read each one, found no mistake in the Hausa, and wrote the reason myself.\n- 196 words and numbers are not matched by the dictionaries. The writer had already given reasons for 195 of them.\n- The Hausa word list of the check is small, so many word forms are accepted only through @known lines. I added gajiye, hatsari, mece and zaɓa there on my own knowledge.\n- No native speaker has read the texts.\n\nThe audit was built at the very end with seed 9015: data/_cache/langcourse/audit/9015-hau (591 word items, 420 sentences, 28 planted mistakes). I edited no other file of the repository and did not use git or the network. The check also rewrote its report, runs/langcourse/check/hau.json."
+  }
+ }
+}

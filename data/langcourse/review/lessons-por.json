@@ -1,0 +1,1922 @@
+{
+ "language": "por",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lessons": 46,
+   "questions": 271,
+   "new_sentences": 85,
+   "uncertain": [
+    {
+     "lesson": "me",
+     "why": "Brazilian speech and writing differ here. The lesson teaches \"me ajuda / ajuda você\" as the main pattern and shows \"Eu vejo ele\" (speech) next to \"Eu o vejo\" (writing). The table has o, a, os, as only for recognition. A native reviewer may prefer less of the written forms."
+    },
+    {
+     "lesson": "please",
+     "why": "Teaches the standard você forms (feche, abra) and mentions the colloquial fecha, vem in one line. There is only one typical mistake, because many \"wrong\" imperatives are normal in speech or on signs."
+    },
+    {
+     "lesson": "if",
+     "why": "Teaches the future subjunctive (se chover, quando eu chegar) as \"a special form\". The mistake \"Se eu vou ao mercado amanhã\" is heard in relaxed speech but is not standard."
+    },
+    {
+     "lesson": "going",
+     "why": "\"Vou no mercado\" and \"pra\" are given as everyday speech, \"ao mercado\" and \"para\" as writing. The present form \"nós vimos\" (vir) is correct but rare in speech."
+    },
+    {
+     "lesson": "mine",
+     "why": "Says that seu, sua can also mean \"his\" or \"her\" in writing. This is also possible in formal speech, but the short sentence leaves that out."
+    },
+    {
+     "lesson": "letters3",
+     "why": "The /h/ sound for r and rr is one broad choice for Brazil. The regional difference for r before a consonant and at the end of a word is mentioned, but other regional sounds are not. I replaced the old example word hobby with the name Yasmin, because hobby has a spoken h and the lesson says h is never spoken."
+    }
+   ],
+   "summary": "The Portuguese of Brazil course is complete in data/langcourse/lessons/por.txt: 46 lessons with 271 questions. The format check (run with --no-model) gives 0 form errors and 0 open flags. The model check that translates my own examples back to English was not run, as the task asked for --no-model.\n\n**Lessons:** I kept the previous writer's 10 lessons (writing to who) and added 36. The course has 8 letters lessons, 13 first sentences, 12 daily, 5 tenses, 5 more and 3 reading. It has all lessons of part 1 that Portuguese needs. From part 1b I took articles, links and reflexive. Three lessons are marked @own: ownforms (irregular verbs in the present), calendar and irregular (irregular past). The last two reuse titles and goals of the English course. 46 is one more than the suggested 45.\n\n**Changes in the first 10 lessons:**\n- I added sce/sci (piscina) and the sound of \"time\".\n- I replaced \"hobby\" as the example for y, because it contradicted the rule that h is never spoken.\n- I corrected \"ui\": the nasal sound belongs only to muito, so azuis is now the example and muito stands separately.\n\n**Explanation texts:** 508 of the 593 texts are shared ones. The other 85 are new, about a third of them short table meanings such as \"the bag that I bought\". While I worked, lessons/spa.txt appeared in the folder. I changed about 20 of my sentences to its wording, so one translation can serve both courses. If spa.txt changes, a few flags may open again in por.txt.\n\n**Flags:** 16 flags were read and kept with a reason at the top of the file.\n\n**Questions:** I read every gap question from \"hello\" to the end with each wrong answer in it. I replaced those where a wrong answer could be right, for example \"Boa noite, onde fica a estação?\" and \"vou indo ao mercado\".\n\nIn the repository I edited only por.txt; the check also rewrites its own report in runs/langcourse/check/. The working parts are work folder/por/por_1.txt to por_4.txt and match the final file."
+  },
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "please",
+     "severity": "serious",
+     "line": "q: ___ a porta, por favor. | Feche* | Fechar | Fecho",
+     "problem": "\"Fechar a porta, por favor\" is a normal notice on doors in Brazil (the infinitive is used for written instructions), so a second answer is also right. With the name of a person at the front only the order form fits.",
+     "new_line": "q: Omar, ___ a porta, por favor. | feche* | fechar | fecho"
+    },
+    {
+     "lesson": "please",
+     "severity": "serious",
+     "line": "m: Abrir a porta, por favor. => Abra a porta, por favor. || This word needs another ending here.",
+     "problem": "The \"wrong\" sentence is possible as a written instruction (infinitive on signs and notices). When one person is spoken to by name, it is really wrong.",
+     "new_line": "m: Omar, abrir a porta, por favor. => Omar, abra a porta, por favor. || This word needs another ending here."
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "q: ___ aqui, por favor. | Venha* | Venho | Vir",
+     "problem": "Same problem: notices use the infinitive for instructions (\"Vir com roupa confortável\"), so \"Vir aqui, por favor\" is not wrong in every situation.",
+     "new_line": "q: Omar, ___ aqui, por favor. | venha* | venho | vir"
+    },
+    {
+     "lesson": "sounds",
+     "severity": "minor",
+     "line": "q: ~In which word does the air go through the nose? | mão* | mau | lá",
+     "problem": "\"mau\" begins with m, and in every m the air goes through the nose, so this wrong answer is not wrong. The other two words must have no m and no n.",
+     "new_line": "q: ~In which word does the air go through the nose? | lã* | lá | chá"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "q: ___ (🐟) | peixe* | peche | peise",
+     "problem": "The word peixe has not appeared in any lesson before, and x and ch have the same sound, so the learner cannot know the spelling. chuva stands in the table of Letters: part 3.",
+     "new_line": "q: ___ (🌧️) | chuva* | xuva | chuba"
+    },
+    {
+     "lesson": "who",
+     "severity": "minor",
+     "line": "p: You do not need the word for the person, because the verb shows it: {0} || Sou estudante. Estou bem.",
+     "problem": "Not true for all persons: é and está are the same for você, ele and ela (see the table of this lesson), so the verb does not show the person there. In Brazil mainly eu and nós are left out.",
+     "new_line": "p: We can leave out {0}, because the verb shows the person: {1} || eu, nós || Sou estudante. Somos amigos."
+    },
+    {
+     "lesson": "who",
+     "severity": "minor",
+     "line": "m: Eu sou cansado. => Eu estou cansado. || Here we need {0}, not {1}. || estou || sou",
+     "problem": "\"Eu sou cansado\" is only wrong for \"now\"; people do say it for a person who is always tired, and the sentence names no time (rule 10 of the guide). \"Eu sou bem\" is always wrong.",
+     "new_line": "m: Eu sou bem, obrigado. => Eu estou bem, obrigado. || Here we need {0}, not {1}. || estou || sou"
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "p: A few words have the same form for one and for many: {0}. || o ônibus, os ônibus; o lápis, os lápis",
+     "problem": "The table has mês, meses and país, países, but no rule explains them, and this line makes the learner think that words in -s do not change. The rule for -s must stand before the exceptions.",
+     "new_line": "p: When a word ends in {0}, add {1}: {2}. || -s || -es || mês, meses; país, países\np: A few words have the same form for one and for many: {0}. || o ônibus, os ônibus; o lápis, os lápis"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "p: For the negative, use {0}: {1} || não tem || Não tem açúcar no meu café.",
+     "problem": "Alone, this sentence is wrong: the general negative is não (the line before), and não tem is only the negative of \"there is\". The line needs the positive sentence before it.",
+     "new_line": "p: To say that there is something in a place, use {0}: {1} || tem || Tem açúcar no meu café.\np: For the negative, use {0}: {1} || não tem || Não tem açúcar no meu café."
+    },
+    {
+     "lesson": "yesno",
+     "severity": "minor",
+     "line": "q: ___ cansada? | Você está* | Está você | Você estou",
+     "problem": "\"Está você cansada?\" is unusual in Brazil, but it exists in formal and literary Portuguese, so it is not wrong for every speaker (the solver had the same doubt). A question about né is safe.",
+     "new_line": "q: Esta casa é bonita, ___? | né* | tem | qual"
+    },
+    {
+     "lesson": "ownforms",
+     "severity": "minor",
+     "line": "p: For the weather we use {0}: {1} || fazer || No verão, faz muito calor aqui.",
+     "problem": "Not the whole truth: for the weather now, estar is at least as common (the shared sentences have \"Está frio\", \"Está chovendo\", \"Está ventando\").",
+     "new_line": "p: For the weather we use {0}: {1} || fazer, estar || No verão, faz muito calor aqui. Hoje está frio."
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "q: Ela está em casa ___ está doente. | porque* | por que | que",
+     "problem": "que can also give a reason in Portuguese (\"..., que está doente\", spoken and literary), so it is not wrong for every speaker.",
+     "new_line": "q: Ela está em casa ___ está doente. | porque* | por que | para"
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "q: Eu estava com fome, ___ comi uma maçã. | então* | porque | ou",
+     "problem": "\"Eu estava com fome, porque comi uma maçã\" is a correct sentence (hungry, because an apple was all I ate). The new sentence makes sense only with então.",
+     "new_line": "q: Está chovendo, ___ nós vamos de ônibus. | então* | porque | ou"
+    }
+   ],
+   "missing": [
+    "Place of não with the short words (A1): the course says that não stands before the verb and that me, se stand before the verb, but not in which order. Add in the lesson reflexive: p: For the negative, {0} stands before the short word: {1} || não || Eu não me lembro do nome dele.",
+    "The words for here and there: aqui, aí, lá (ali). The shared example \"Eu estou aqui, e você está aí\" uses aí without any explanation; it fits in the lesson thisthat or where.",
+    "por and its joined forms pelo, pela (por + o, por + a) are not taught, although the texts of the course use them (Obrigada pela sua mensagem; por dois anos).",
+    "tarde in the meaning \"late\", the opposite of cedo (É tarde. Eu durmo tarde.). The lesson time gives only atrasado, which means \"not on time\".",
+    "Ordinal numbers for floors, streets and turns: primeiro, segundo, terceiro, with feminine forms. Only primeiro appears, for the date.",
+    "todo, toda, todos, todas (every, all): only the fixed phrase todos os dias is explained.",
+    "já, ainda, só (already, still or yet, only): só and ainda do not appear, já stands only in examples without an explanation."
+   ],
+   "remarks": "I read the guide, the plan, the English course, the shared words, sentences and texts, core/por.txt, grammar.txt and every line of lessons/por.txt. I checked every verb table (present, past, imperfect, future subjunctive, orders), every plural and gender, every contraction, the numbers, times and dates, every reading between slashes, every \"wrong\" and \"right\" sentence, and every question with each wrong answer in it. I found no wrong form in the tables, and the readings follow one system. 13 corrections are listed.\n\nTwo of the new lines (many, no) are two lines: the first one is new, the second one is the old line. The sentence \"We can leave out {0}, because the verb shows the person: {1}\" is new; all other corrected explanations use sentences that are already in phrases.txt. The new lines were not run through the format check; I only checked that every old line stands exactly once in the file and that the number of fragments fits.\n\nNot corrected, only for information:\n(1) The mistake \"É você médico?\" in yesno is wrong in the Portuguese of Brazil today, but the verb before the person exists in formal and literary language.\n(2) nós vimos (vir, present) is the correct form, but it is rare in speech.\n(3) The comment in line 3 of the file says \"r after a vowel = /h/\"; exact is \"r at the end of a syllable\" (caro has /ɾ/). Learners do not see it.\n(4) kg is a unit sign, not a name or a foreign word, so it is a weak example for the letter k.\n\nThe same result is saved in work folder/por/res_lessons_facts.json. No other project file was changed."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "readwords",
+     "severity": "serious",
+     "line": "q: ___ (🐟) | peixe* | peche | peise",
+     "problem": "Not answerable: the word for fish was not shown in any lesson before, so the learner can only guess the spelling. Ask for a word of this lesson.",
+     "new_line": "q: ___ (🐕) | cachorro* | cachoro | caxorro"
+    },
+    {
+     "lesson": "hello",
+     "severity": "serious",
+     "line": "p: A man says {0}, a woman says {1}. || obrigado || obrigada",
+     "problem": "The mistake 'Amina: Obrigado.' and later questions (a casa de Omar = a casa dele, a irmã de Amina = a irmã dela, dona Maria) need the knowledge who is a woman and who is a man. The shared sentence for this is missing.",
+     "new_line": "p: A man says {0}, a woman says {1}. || obrigado || obrigada\np: In this course, {0} are women and {1} are men. || Amina, Lin, Maria || Omar, Ravi, Daniel"
+    },
+    {
+     "lesson": "who",
+     "severity": "serious",
+     "line": "p: You do not need the word for the person, because the verb shows it: {0} || Sou estudante. Estou bem.",
+     "problem": "Not true for most persons in Portuguese of Brazil: é / está are the same for você, ele and ela, and são / estão for vocês, eles and elas (see the table of the lesson). There the word is normally needed. Only eu and nós are easily left out.",
+     "new_line": "p: With {0} you can leave out the word for the person, because the verb shows it: {1} || eu, nós || Sou estudante. Estamos bem."
+    },
+    {
+     "lesson": "who",
+     "severity": "serious",
+     "line": "p: The word for a job changes for a woman: {0}. || médico, médica; professor, professora",
+     "problem": "False as a general rule, and the first job of the lesson already breaks it: estudante is the same for a man and a woman (also motorista, artista, lojista). Two shared sentences fit exactly.",
+     "new_line": "p: Some words for people and jobs change for a woman: {0}. || médico, médica; professor, professora\np: The form is the same for a man and a woman: {0} || estudante, motorista, artista"
+    },
+    {
+     "lesson": "describe",
+     "severity": "serious",
+     "line": "p: In a sentence with {0}, the describing word comes after it: {1} || é, está || A casa é bonita.",
+     "problem": "The learner sees é bonita, but está vazia, está pesada, estão sujos and gets no rule. The lesson 'who' allows está only for a place and for how somebody feels, so a bag or a bottle with está contradicts the course.",
+     "new_line": "p: In a sentence with {0}, the describing word comes after it: {1} || é, está || A casa é bonita.\np: We also use {0} for a state that can change: {1} || estar || A garrafa está vazia. Meus sapatos estão sujos."
+    },
+    {
+     "lesson": "everyday",
+     "severity": "serious",
+     "line": "p: There are three groups of verbs. They end in {0}. || -ar, -er, -ir",
+     "problem": "No lesson says in which order a sentence is built. Speakers of languages with the verb at the end or at the beginning need this first. The shared sentence is missing here (the Spanish and the French course have it).",
+     "new_line": "p: The word order is person, verb, thing: {0} || Eu bebo água.\np: There are three groups of verbs. They end in {0}. || -ar, -er, -ir"
+    },
+    {
+     "lesson": "please",
+     "severity": "serious",
+     "line": "m: Abrir a porta, por favor. => Abra a porta, por favor. || This word needs another ending here.",
+     "problem": "The 'wrong' sentence is possible: Portuguese uses the normal form of the verb as a general order on notices and in instructions (Não fumar, Fechar a porta). With the name of a person it is really wrong.",
+     "new_line": "m: Amina, abrir a porta, por favor. => Amina, abra a porta, por favor. || This word needs another ending here."
+    },
+    {
+     "lesson": "please",
+     "severity": "serious",
+     "line": "q: ___ a porta, por favor. | Feche* | Fechar | Fecho",
+     "problem": "Two right answers: 'Fechar a porta, por favor' is a possible notice on a door. A named person makes only the first answer right.",
+     "new_line": "q: Maria, ___ a porta, por favor. | feche* | fechar | fecho"
+    },
+    {
+     "lesson": "writing",
+     "severity": "minor",
+     "line": "p: The sign {0} stands before the strong part of a word: {1}. || ˈ || casa /ˈkaza/",
+     "problem": "The sign ~ is used in the sound signs from this lesson on (/ˈipsilõ/ here, /ˈsɐ̃ɡi/ in letters2, /eˈzẽplu/ in letters3), but it is explained only in 'sounds'. A shared sentence explains it.",
+     "new_line": "p: The sign {0} stands before the strong part of a word: {1}. || ˈ || casa /ˈkaza/\np: In the reading help, the sign ~ above a vowel means that the air also goes through the nose: {0}. || pão /pɐ̃w/"
+    },
+    {
+     "lesson": "writing",
+     "severity": "minor",
+     "line": "r: M | m | /ˈemi/ | Z | z | /ze/",
+     "problem": "The learner sees 26 letter names with sound signs that nobody has explained yet. The course must say that these are only the names and that the sounds come later. The English course has the sentence.",
+     "new_line": "r: M | m | /ˈemi/ | Z | z | /ze/\np: The name of a letter is often different from its sound in a word. You learn the sounds in the next lessons."
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "p: The last {0} in a word sounds like {1}, so the same rule works there: {2}. || e || /i/ || cidade /siˈdadʒi/, leite /ˈlejtʃi/",
+     "problem": "'The same rule works there' is vague: the sentence is translated alone, and it does not say which rule or which letters are meant.",
+     "new_line": "p: At the end of a word, {0} sounds like {1}, so {2} and {3} have their other sound there too: {4}. || e || /i/ || d || t || cidade /siˈdadʒi/, leite /ˈlejtʃi/"
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "p: It sounds the same before another consonant: {0}. || bolsa /ˈbowsa/",
+     "problem": "Nobody knows what 'it' is when the sentence is translated alone. Name the letter.",
+     "new_line": "p: Before another consonant, the letter {0} also sounds like {1}: {2}. || l || /w/ || bolsa /ˈbowsa/"
+    },
+    {
+     "lesson": "letters3",
+     "severity": "minor",
+     "line": "p: The tip of the tongue hits the place behind the teeth once: {0}. || caro /ˈkaɾu/, prato /ˈpɾatu/",
+     "problem": "The lesson never says when r has this sound. There is a rule for the beginning of a word, for rr and for the end, but none for a single r between two vowels, although the pair caro / carro and the question ca_o depend on it.",
+     "new_line": "p: Between two vowels, the letter {0} sounds like {1}: {2}. || r || /ɾ/ || caro /ˈkaɾu/, hora /ˈɔɾa/\np: The tip of the tongue hits the place behind the teeth once: {0}. || caro /ˈkaɾu/, prato /ˈpɾatu/"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "q: n__te (🌙) | oi* | ei | ou",
+     "problem": "The same picture stood for lua in the lesson 'vowels' and stands for the moon in the shared words. The shared word 'night' has another picture.",
+     "new_line": "q: n__te (🌃) | oi* | ei | ou"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "p: With friends you can also say {0}. || Tudo bem?",
+     "problem": "The most common greeting question is taught without its answer.",
+     "new_line": "p: With friends you can also say {0}. || Tudo bem?\np: The answer to {0} is {1}. || Tudo bem? || Tudo bem, obrigado"
+    },
+    {
+     "lesson": "who",
+     "severity": "minor",
+     "line": "m: Eu sou cansado. => Eu estou cansado. || Here we need {0}, not {1}. || estou || sou",
+     "problem": "The sentence does not name the time, so it could mean 'I am always a tired person'. GUIDE rule 10: name the time.",
+     "new_line": "m: Eu sou cansado hoje. => Eu estou cansado hoje. || Here we need {0}, not {1}. || estou || sou"
+    },
+    {
+     "lesson": "things",
+     "severity": "minor",
+     "line": "p: The group of a word has nothing to do with the thing itself. Learn it together with the word.",
+     "problem": "The table shows o homem and a mulher, so the sentence alone is misleading: for persons the group does follow the person. The shared sentence for this is missing.",
+     "new_line": "p: The group of a word has nothing to do with the thing itself. Learn it together with the word.\np: Words for men are masculine and words for women are feminine."
+    },
+    {
+     "lesson": "articles",
+     "severity": "minor",
+     "line": "p: We use the word for \"the\" also when we speak about things in general: {0} || As vacas dão leite.",
+     "problem": "The rule alone leads the learner to 'Eu bebo a água' and 'Você come a carne?'. The course itself always says Eu bebo água, Você come carne? and never explains why.",
+     "new_line": "p: We use the word for \"the\" also when we speak about things in general: {0} || As vacas dão leite.\np: After the verb, food and drink in general usually stand without a word for \"the\": {0} || Eu bebo água. Você come carne?"
+    },
+    {
+     "lesson": "articles",
+     "severity": "minor",
+     "line": "p: There are exceptions: {0}. || Portugal, Angola, Moçambique",
+     "problem": "The learner hears that many countries take the small word, but nothing about cities. Then he says 'Eu sou da Lisboa'. Everybody needs this to say where he lives and comes from.",
+     "new_line": "p: There are exceptions: {0}. || Portugal, Angola, Moçambique\np: Most names of cities have no word for \"the\": {0}. || Lisboa, Londres, São Paulo"
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "p: There are exceptions: {0}. || mão, mãos; irmão, irmãos; pão, pães",
+     "problem": "The learner reads 'Você tem irmãos?' and 'Quantos filhos você tem?' and does not know that these words also mean brothers and sisters, sons and daughters together.",
+     "new_line": "p: There are exceptions: {0}. || mão, mãos; irmão, irmãos; pão, pães\np: For a group of men and women we use the masculine form: {0}. || os irmãos, os filhos, os amigos"
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "p: A few words have the same form for one and for many: {0}. || o ônibus, os ônibus; o lápis, os lápis",
+     "problem": "The table shows mês, meses and país, países, but no rule explains them. The only rule about words with -s says that they do not change.",
+     "new_line": "p: When a word ends in {0}, add {1}: {2}. || -ês, -ís || -es || mês, meses; país, países\np: A few words have the same form for one and for many: {0}. || o ônibus, os ônibus; o lápis, os lápis"
+    },
+    {
+     "lesson": "many",
+     "severity": "minor",
+     "line": "p: After a number bigger than one, use the plural.",
+     "problem": "The first mistake and all six questions of the lesson use um / uma and dois / duas, but dois and duas get their meaning and their two forms only much later, in 'numbers'.",
+     "new_line": "p: The numbers one and two change with the thing: {0}. || um carro, uma casa; dois carros, duas casas\np: After a number bigger than one, use the plural."
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "p: These two forms sound the same: {0}. || tem, têm",
+     "problem": "A shared sentence says the same and more (GUIDE rule 4).",
+     "new_line": "p: These forms are written in different ways, but they sound the same: {0}. || tem, têm"
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "r: com dor de cabeça | ~with a headache",
+     "problem": "The pattern estar com is taught, but two everyday uses are missing: a learner will say 'Eu estou frio' for 'I am cold'. 'com medo' is a shared word (Não tenha medo stands in 'please').",
+     "new_line": "r: com dor de cabeça | ~with a headache\nr: com frio | ~cold (how a person feels)\nr: com medo | =feelings:afraid"
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "p: In writing, {0} can also mean \"his\" or \"her\". || seu, sua",
+     "problem": "The lesson shows these words only before a thing. 'It is mine' is missing, but the course uses it later (Qual bolsa é a sua?, O livro que está em cima da mesa é meu).",
+     "new_line": "p: In writing, {0} can also mean \"his\" or \"her\". || seu, sua\np: To say that a thing belongs to you, use {0}: {1} || é meu, é minha || Este livro é meu. Esta bolsa é minha."
+    },
+    {
+     "lesson": "yesno",
+     "severity": "minor",
+     "line": "p: Short answers are {0} and {1}. || Está, sim || Não, não está",
+     "problem": "The double não in the whole column 'No' is not explained. The learner takes it for a printing mistake or for the 'two negative words together' of the lesson before.",
+     "new_line": "p: Short answers are {0} and {1}. || Está, sim || Não, não está\np: The first {0} is the answer. The second one stands before the verb: {1} || não || Não, não tenho irmãos."
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "p: For one thing we say {0}, for many things {1}. || qual || quais",
+     "problem": "Two everyday uses are missing. (1) que before a word (Que dia é hoje?, Que horas são?) is used in time, calendar and reflexive, but is not taught. (2) The table gives o que for 'a thing', so the learner builds 'O que é o seu nome?'; that names and numbers are asked with qual is never said.",
+     "new_line": "p: For one thing we say {0}, for many things {1}. || qual || quais\np: To ask for a name, a number or an address, use {0}: {1} || qual || Qual é o seu nome? Qual é o seu endereço?\np: Before the word for a thing we use {0}: {1} || que || Que dia é hoje? Que horas são?"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "p: The word for how often usually stands before the verb: {0} || Eu sempre bebo água.",
+     "problem": "Only sempre is shown. às vezes and muitas vezes often stand at the beginning of the sentence.",
+     "new_line": "p: The word for how often usually stands before the verb: {0} || Eu sempre bebo água.\np: The words {0} can also stand at the beginning of the sentence: {1} || às vezes, muitas vezes || Às vezes eu bebo chá."
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "r: comprar | =actions2:buy | abrir | =actions:open",
+     "problem": "The goal is to talk about habits, but the words for how often are never collected with their meanings: sempre and muitas vezes stand in no table, às vezes only in 'vowels', nunca only in 'no'.",
+     "new_line": "r: comprar | =actions2:buy | abrir | =actions:open\nth: Word | Meaning\nr: sempre | =time:always\nr: muitas vezes | ~often\nr: às vezes | =time:sometimes\nr: nunca | =time:never"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "m: Eu beber água. => Eu bebo água. || The verb must have the ending for {0}. || eu",
+     "problem": "The word order also needs a mistake: it is the typical first mistake of learners whose verb stands at the end.",
+     "new_line": "m: Eu beber água. => Eu bebo água. || The verb must have the ending for {0}. || eu\nm: Eu água bebo. => Eu bebo água. || The word order is wrong."
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "r: longe de | longe da cidade | ~far",
+     "problem": "The words for 'here' and 'there' are used in many lessons, but never taught. aí (near you) does not exist in many languages and needs an explanation; the example 'Eu estou aqui, e você está aí' in 'who' has none.",
+     "new_line": "r: longe de | longe da cidade | ~far\nth: Word | Meaning\nr: aqui | =smallwords:here\nr: aí | ~there, near the person you speak to\nr: ali, lá | ~there, far from both of you"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "p: But we say {0}, without {1}. || para casa || a",
+     "problem": "Misleading: two lines above, a is also the small word for 'to' (para, a). The learner cannot see that the word for 'the' is meant here.",
+     "new_line": "p: But we say {0}, without {1}. || para casa, de casa || o, a"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "p: To say where you are from, use {0}: {1} || ser de || Eu sou da Índia. Ela é do Brasil.",
+     "problem": "Both examples have the word for 'the'. The learner also needs the case without it (a city, Portugal, Angola).",
+     "new_line": "p: To say where you are from, use {0}: {1} || ser de || Eu sou da Índia. Ela é do Brasil. Ele é de Lisboa."
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: To ask for the price, say {0} || Quanto custa?",
+     "problem": "The form for several things is missing, although the shared text 'No mercado' starts with it (Quanto custam as bananas?).",
+     "new_line": "p: To ask for the price, say {0} || Quanto custa o pão? Quanto custam os tomates?"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: Before a thing, the word {0} changes: {1}. || muito || muito dinheiro, muita água, muitos livros, muitas pessoas",
+     "problem": "The learner can say 'a lot of' but not 'a little', which everybody needs at the market and at the table.",
+     "new_line": "p: Before a thing, the word {0} changes: {1}. || muito || muito dinheiro, muita água, muitos livros, muitas pessoas\np: For a small amount, use {0}: {1} || um pouco de || um pouco de sal, um pouco de água"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "r: 105 | cento e cinco | 200 | duzentos, duzentas | 1000 | mil",
+     "problem": "Between 200 and 1000 there is nothing. The hundreds have their own forms (trezentos, quinhentos), cannot be guessed and are needed for prices.",
+     "new_line": "r: 105 | cento e cinco | 200 | duzentos, duzentas | 1000 | mil\nr: 300 | trezentos, trezentas | 400 | quatrocentos, quatrocentas | 500 | quinhentos, quinhentas\nr: 600 | seiscentos, seiscentas | 700 | setecentos, setecentas | 800 | oitocentos, oitocentas\nr: 900 | novecentos, novecentas | 2000 | dois mil, duas mil | 10000 | dez mil\np: Some numbers change with the thing: {0}. || duzentos livros, duzentas casas"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "r: 0:00 | É meia-noite.",
+     "problem": "On tickets and in timetables in Brazil the hours from 13 to 23 are used. The learner cannot connect 15:00 with três da tarde.",
+     "new_line": "r: 0:00 | É meia-noite.\nr: 15:00 | São três da tarde. São quinze horas."
+    },
+    {
+     "lesson": "calendar",
+     "severity": "minor",
+     "line": "p: On a day of the week we say {0}: {1} || na, no || na segunda-feira, no sábado",
+     "problem": "The example of this lesson 'Eu jogo futebol toda sexta-feira' uses a form that is not explained.",
+     "new_line": "p: On a day of the week we say {0}: {1} || na, no || na segunda-feira, no sábado\np: Use {0} for one day and {1} for every week: {2} || na, no || toda, todo || na sexta-feira, toda sexta-feira"
+    },
+    {
+     "lesson": "calendar",
+     "severity": "minor",
+     "line": "p: For a date we say the day first, then the month: {0} || cinco de maio",
+     "problem": "The learner can say what date it is, but not that something happens on a date.",
+     "new_line": "p: For a date we say the day first, then the month: {0} || cinco de maio\np: To say when something happens, use {0}: {1} || no dia || A festa é no dia cinco de maio."
+    },
+    {
+     "lesson": "calendar",
+     "severity": "minor",
+     "line": "r: 6 | junho | 12 | dezembro",
+     "problem": "primeiro, segundo, terceiro are not taught as numbers in any lesson. They are needed for a floor, a street, a page or a lesson, and they explain the names of the days.",
+     "new_line": "r: 6 | junho | 12 | dezembro\np: To show the place in a row, we use other numbers. They change with the thing: {0}. || o primeiro dia, a primeira aula\nth: Number | Masculine | Feminine\nr: 1 | primeiro | primeira\nr: 2 | segundo | segunda\nr: 3 | terceiro | terceira\nr: 4 | quarto | quarta\nr: 5 | quinto | quinta"
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "p: A polite wish sounds softer: {0} || Eu gostaria de um chá, por favor. Eu queria um café, por favor.",
+     "problem": "'Me too' is one of the first things that a beginner needs in a talk. The word também is in no lesson.",
+     "new_line": "p: A polite wish sounds softer: {0} || Eu gostaria de um chá, por favor. Eu queria um café, por favor.\np: To say that the same is true for you, use {0}: {1} || eu também || Eu gosto de música. – Eu também."
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "p: Use {0} for advice, when it is a good idea. || deveria",
+     "problem": "The word stands without an example and is not in the table of the lesson. The shared sentence with an example fits better.",
+     "new_line": "p: Use {0} for advice, when it is a good idea: {1} || deveria || Você deveria beber mais água."
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: With friends you can also say {0}. || Eu te ajudo.",
+     "problem": "te is not explained and is not in the table. The learner cannot see that it means the same as você here.",
+     "new_line": "p: With friends you can also say {0}. || Eu te ajudo (= Eu ajudo você)"
+    },
+    {
+     "lesson": "reflexive",
+     "severity": "minor",
+     "line": "p: Dictionaries show the verb with the ending {0}: {1}. || -se || levantar-se, sentar-se",
+     "problem": "The lesson never says what me / se / nos are for. The Spanish course has the sentence.",
+     "new_line": "p: With some verbs we need an extra short word for the same person: {0} || Eu me lavo. Ela se senta.\np: Dictionaries show the verb with the ending {0}: {1}. || -se || levantar-se, sentar-se"
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "p: When a verb ends in {0}, the ending for an order is {1}: {2}. || -er, -ir || -a || comer, coma; abrir, abra",
+     "problem": "By the rule of the lesson the learner writes 'joge', but a question asks for jogue. The change of the spelling is explained only in 'past'.",
+     "new_line": "p: When a verb ends in {0}, the ending for an order is {1}: {2}. || -er, -ir || -a || comer, coma; abrir, abra\np: The sound stays the same, so the spelling changes before {0}: {1}. || e || jogar, jogue; ficar, fique; começar, comece"
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "q: ___ aqui, por favor. | Venha* | Venho | Vir",
+     "problem": "The same problem with the normal form as a general order. Name the person.",
+     "new_line": "q: Omar, ___ aqui, por favor. | venha* | venho | vir"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "r: ~they | eles, elas | falaram | comeram | abriram",
+     "problem": "na semana passada and no ano passado are used here and in a question of 'was' without their meaning (GUIDE rule 5). 'future' has such a table; this lesson needs it too, with the word for 'ago'.",
+     "new_line": "r: ~they | eles, elas | falaram | comeram | abriram\nth: Word | Meaning\nr: ontem | =time:yesterday\nr: na semana passada | ~last week\nr: no ano passado | ~last year\nr: dois dias atrás | ~two days ago"
+    },
+    {
+     "lesson": "future",
+     "severity": "minor",
+     "line": "m: Amanhã eu fui ao banco. => Amanhã eu vou ao banco. || The sentence is about tomorrow, so the verb needs the future form.",
+     "problem": "The reason speaks about 'the future form', but the right sentence has the form for now (vou ao banco), not vou and a verb as the lesson teaches it.",
+     "new_line": "m: Amanhã eu comprei leite. => Amanhã eu vou comprar leite. || The sentence is about tomorrow, so the verb needs the future form."
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "p: For number one in a group, use {0}: {1} || o mais, a mais || Amina é a mais alta da família.",
+     "problem": "The last question asks for 'Esta é a casa mais velha do vilarejo', where the thing stands between the two words. This pattern is not shown in the explanation.",
+     "new_line": "p: For number one in a group, use {0}: {1} || o mais, a mais || Amina é a mais alta da família. Esta é a loja mais barata da cidade."
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "p: Use {0} to say what somebody thinks or says: {1} || que || Eu acho que vai chover.",
+     "problem": "To say what you do something for (para and a verb) is missing in the whole course. It is needed every day, and there is a shared sentence.",
+     "new_line": "p: Use {0} to say what somebody thinks or says: {1} || que || Eu acho que vai chover.\np: Use {0} and a verb to say what you want to reach: {1} || para || Eu vou ao mercado para comprar pão."
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "p: To say how somebody does something, we often add {0}: {1}. || -mente || lento, lentamente; rápido, rapidamente",
+     "problem": "The ending is added to the feminine form. With lento and rápido in front the learner builds 'lentomente'.",
+     "new_line": "p: To say how somebody does something, we often add {0}: {1}. || -mente || lenta, lentamente; rápida, rapidamente"
+    },
+    {
+     "lesson": "polite",
+     "severity": "minor",
+     "line": "p: When you give or take something, a kind word helps: {0}. || aqui está, muito obrigado, muito obrigada",
+     "problem": "'Thank you for ...' and the forms pelo / pela are missing in the whole course, although the shared texts use them (Obrigada pela sua mensagem).",
+     "new_line": "p: When you give or take something, a kind word helps: {0}. || aqui está, muito obrigado, muito obrigada\np: To say what you thank somebody for, use {0}: {1} || obrigado por, obrigada por || Obrigado pelo presente. Obrigada pela mensagem.\np: The small word and the word for \"the\" become one word: {0}. || por + o = pelo, por + a = pela"
+    }
+   ],
+   "missing": [
+    "The order of the words in a sentence: person, verb, thing (lines given in 'everyday').",
+    "estar for a state of a thing that can change: está vazia, estão sujos (line given in 'describe').",
+    "que before a word (Que dia? Que horas?) and qual for a name, a number or an address (lines given in 'questions').",
+    "The words aqui, aí, ali, lá (table given in 'where').",
+    "The hundreds from 300 to 900 and the thousands (rows given in 'numbers').",
+    "primeiro, segundo, terceiro for a place in a row (table given in 'calendar').",
+    "Names of cities without the word for 'the', and 'to be from' a city (lines given in 'articles' and 'going').",
+    "Food and drink in general without the word for 'the' (line given in 'articles').",
+    "The words for how often with their meaning: sempre, muitas vezes, às vezes, nunca (lines given in 'everyday').",
+    "'Mine': Este livro é meu (line given in 'mine').",
+    "'Me too': eu também (line given in 'want').",
+    "'A little': um pouco de (line given in 'numbers').",
+    "To do something for a purpose: para and a verb (line given in 'join').",
+    "'Thank you for': obrigado por, with pelo / pela (lines given in 'polite').",
+    "On a date and every week: no dia cinco de maio, toda sexta-feira (lines given in 'calendar').",
+    "Words for the past with their meaning: na semana passada, no ano passado, dois dias atrás (table given in 'past').",
+    "A group of men and women together: os irmãos, os filhos (line given in 'many')."
+   ],
+   "remarks": "I read the whole course in order and all basis files. The course is good: plan, titles, goals and stages are kept, most explanations are shared sentences, and apart from the questions named here I found one right answer for every question. I applied all corrections to a copy in a scratch folder: the program of the project reads the file, its form check gives 0 errors, and no line is changed twice. The four flags that stay open are only near copies of shared sentences; two of them come from my new lines (letters1: 'Before another consonant ...'; who: 'With {0} you can leave out ...') and need a @keep line. I did not run the check of the meaning with the translation model, and no native speaker has read the new lines. New sentences that stand neither in phrases.txt nor in another course, so they need a new translation: letters1 (2), who (1), articles (2), questions (1, name or number), numbers (1, small amount), calendar (1, place in a row), want (1, me too), polite (1, thank for). Read and left as it is: 'É você médico?' and the wrong answer 'Está você' in 'yesno'. This order is found in old books and formal texts of Portugal, but people in Brazil do not use it, and the lesson says that the order does not change; to be on the safe side, write 'Você estão' instead of 'Está você'. Another process changed phrases.txt while I was reading; I used the new version. The same result is saved in work folder/por/res_lessons_teaching.json."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "a",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "r",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "g",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "D",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "Maria",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "a",
+     "doubt": ""
+    },
+    {
+     "no": 7,
+     "answer": "u",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "é",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "avô",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "gato",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "/ɔ/",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "v",
+     "doubt": ""
+    },
+    {
+     "no": 13,
+     "answer": "p",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "sal",
+     "doubt": ""
+    },
+    {
+     "no": 15,
+     "answer": "/ˈdʒia/",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "/ˈlejtʃi/",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "time",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "ç",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "j",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "qu",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "cedo",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "mesa",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "/lus/",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "ch",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "lh",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "nh",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "rr",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "/ˈɔɾa/",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "rua",
+     "doubt": ""
+    },
+    {
+     "no": 30,
+     "answer": "mão",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "/bõ/",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "pão",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "ã",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "ão",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "in",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "jaNEla",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "hospiTAL",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "Ônibus",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "saPAto",
+     "doubt": ""
+    },
+    {
+     "no": 40,
+     "answer": "café",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "árvore",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "/fahˈmasia/",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "/paˈsaʒẽj/",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "/kaˈʃohu/",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "oi",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "peixe",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "pão",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "bom dia",
+     "doubt": ""
+    },
+    {
+     "no": 49,
+     "answer": "obrigado, obrigada",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "de nada",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "desculpe",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "nome",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "está",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "sou",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "é",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "somos",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "está",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "estou",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "Ela",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "cadeira",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "cidade",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "mapa",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "O gato",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "A garrafa",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "A",
+     "doubt": ""
+    },
+    {
+     "no": 66,
+     "answer": "uma",
+     "doubt": ""
+    },
+    {
+     "no": 67,
+     "answer": "O",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "As",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "um",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "O",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "Os",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "livros",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "flores",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "homens",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "animais",
+     "doubt": ""
+    },
+    {
+     "no": 76,
+     "answer": "aviões",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "mãos",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "Esta",
+     "doubt": ""
+    },
+    {
+     "no": 79,
+     "answer": "Este",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "aquele",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "esta flor",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "aquelas casas",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "isso",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "bonita",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "amarelas",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "sujos",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "muito",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "carro vermelho",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "fáceis",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "tenho",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "tem",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "temos",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "têm",
+     "doubt": ""
+    },
+    {
+     "no": 94,
+     "answer": "Tem",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "com",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "do",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "das",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "de",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "De quem",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "A casa de Omar",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "Meu",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "minha",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "dele",
+     "doubt": ""
+    },
+    {
+     "no": 105,
+     "answer": "dela",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "Nossos",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "Sua",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "não é",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "não estão",
+     "doubt": ""
+    },
+    {
+     "no": 110,
+     "answer": "não",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "Não",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "tem",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "está",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "Estou",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "É",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "tenho",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "Somos",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "Você está",
+     "doubt": "Small doubt only: \"Está você cansada?\" (verb before subject) is not used in everyday Brazilian Portuguese, but it exists in very formal, literary or European Portuguese. For a Brazilian course \"Você está\" is the only natural answer."
+    },
+    {
+     "no": 119,
+     "answer": "temos",
+     "doubt": ""
+    },
+    {
+     "no": 120,
+     "answer": "Onde",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "Quem",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "Por que",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "Quantos",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "Quando",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "Qual",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "bebo",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "trabalha",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "moramos",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "falam",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "come",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "mora",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "faço",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "lê",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "vejo",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "dão",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "sai",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "dorme",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "embaixo",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "na",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "fica",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "em",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "entre",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "vou",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "vão",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "vem",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "de",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "ao",
+     "doubt": ""
+    },
+    {
+     "no": 149,
+     "answer": "da",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "treze",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "vinte e cinco",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "sessenta",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "tenho",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "duas",
+     "doubt": ""
+    },
+    {
+     "no": 155,
+     "answer": "Quanto",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "São",
+     "doubt": ""
+    },
+    {
+     "no": 157,
+     "answer": "É",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "meia",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "para",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "às",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "à",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "quarta-feira",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "maio",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "sábado",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "em",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "de",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "no",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "de",
+     "doubt": ""
+    },
+    {
+     "no": 169,
+     "answer": "quer",
+     "doubt": ""
+    },
+    {
+     "no": 170,
+     "answer": "aprender",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "de",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "gostaria",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "gosta",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "sabe",
+     "doubt": ""
+    },
+    {
+     "no": 175,
+     "answer": "pode",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "falar",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "que",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "consigo",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "podemos",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "me",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "mim",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "comigo",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "nos",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "para",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "ela",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "me",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "senta",
+     "doubt": ""
+    },
+    {
+     "no": 188,
+     "answer": "levantamos",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "Eu",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "lembra",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "me",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "Feche",
+     "doubt": "Small doubt only: the infinitive is sometimes used for instructions on signs and notices (\"Fechar a porta, por favor\"), so \"Fechar\" is not impossible there. When you ask a person, \"Feche\" is the right answer."
+    },
+    {
+     "no": 193,
+     "answer": "jogue",
+     "doubt": ""
+    },
+    {
+     "no": 194,
+     "answer": "Venha",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "abram",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "vamos",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "SAÍDA",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "dormindo",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "estão",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "comendo",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "chovendo",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "estou",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "fazendo",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "comprou",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "perdeu",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "comeram",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "falei",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "compramos",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "Eu trabalhei.",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "fui",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "vimos",
+     "doubt": ""
+    },
+    {
+     "no": 212,
+     "answer": "fez",
+     "doubt": ""
+    },
+    {
+     "no": 213,
+     "answer": "viu",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "disse",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "deu",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "estava",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "era",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "estávamos",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "tinha",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "tinha",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "morava",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "Vai",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "vamos",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "mandar",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "vão",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "Ele vai trabalhar.",
+     "doubt": ""
+    },
+    {
+     "no": 227,
+     "answer": "mais",
+     "doubt": ""
+    },
+    {
+     "no": 228,
+     "answer": "que",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "maior",
+     "doubt": ""
+    },
+    {
+     "no": 230,
+     "answer": "quanto",
+     "doubt": ""
+    },
+    {
+     "no": 231,
+     "answer": "melhor",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "mais",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "mas",
+     "doubt": ""
+    },
+    {
+     "no": 234,
+     "answer": "porque",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "ou",
+     "doubt": ""
+    },
+    {
+     "no": 236,
+     "answer": "e",
+     "doubt": ""
+    },
+    {
+     "no": 237,
+     "answer": "então",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "que",
+     "doubt": ""
+    },
+    {
+     "no": 239,
+     "answer": "Se",
+     "doubt": ""
+    },
+    {
+     "no": 240,
+     "answer": "estiver",
+     "doubt": ""
+    },
+    {
+     "no": 241,
+     "answer": "tiver",
+     "doubt": ""
+    },
+    {
+     "no": 242,
+     "answer": "formos",
+     "doubt": ""
+    },
+    {
+     "no": 243,
+     "answer": "sair",
+     "doubt": ""
+    },
+    {
+     "no": 244,
+     "answer": "fica",
+     "doubt": ""
+    },
+    {
+     "no": 245,
+     "answer": "que",
+     "doubt": ""
+    },
+    {
+     "no": 246,
+     "answer": "que",
+     "doubt": ""
+    },
+    {
+     "no": 247,
+     "answer": "onde",
+     "doubt": ""
+    },
+    {
+     "no": 248,
+     "answer": "vimos",
+     "doubt": ""
+    },
+    {
+     "no": 249,
+     "answer": "que",
+     "doubt": ""
+    },
+    {
+     "no": 250,
+     "answer": "gatinho",
+     "doubt": ""
+    },
+    {
+     "no": 251,
+     "answer": "vendedor",
+     "doubt": ""
+    },
+    {
+     "no": 252,
+     "answer": "infeliz",
+     "doubt": ""
+    },
+    {
+     "no": 253,
+     "answer": "guarda-chuva",
+     "doubt": ""
+    },
+    {
+     "no": 254,
+     "answer": "vendedor",
+     "doubt": ""
+    },
+    {
+     "no": 255,
+     "answer": "estava",
+     "doubt": ""
+    },
+    {
+     "no": 256,
+     "answer": "encontrou",
+     "doubt": ""
+    },
+    {
+     "no": 257,
+     "answer": "pedrinhas",
+     "doubt": ""
+    },
+    {
+     "no": 258,
+     "answer": "subiu",
+     "doubt": ""
+    },
+    {
+     "no": 259,
+     "answer": "beber",
+     "doubt": ""
+    },
+    {
+     "no": 260,
+     "answer": "para cima",
+     "doubt": ""
+    },
+    {
+     "no": 261,
+     "answer": "Com licença",
+     "doubt": ""
+    },
+    {
+     "no": 262,
+     "answer": "pode",
+     "doubt": ""
+    },
+    {
+     "no": 263,
+     "answer": "queria",
+     "doubt": ""
+    },
+    {
+     "no": 264,
+     "answer": "dona",
+     "doubt": ""
+    },
+    {
+     "no": 265,
+     "answer": "Como o senhor está?",
+     "doubt": ""
+    },
+    {
+     "no": 266,
+     "answer": "nada",
+     "doubt": ""
+    },
+    {
+     "no": 267,
+     "answer": "entendo",
+     "doubt": ""
+    },
+    {
+     "no": 268,
+     "answer": "repetir",
+     "doubt": ""
+    },
+    {
+     "no": 269,
+     "answer": "pronuncia",
+     "doubt": ""
+    },
+    {
+     "no": 270,
+     "answer": "aprendi",
+     "doubt": ""
+    },
+    {
+     "no": 271,
+     "answer": "estudar",
+     "doubt": ""
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 62,
+   "rejected": [
+    {
+     "line": "facts / no: p: For the negative, use {0}: {1} || não tem || Não tem açúcar no meu café. (with a new line 'To say that there is something in a place ...' before it)",
+     "why": "The problem is real, but the two lines are not needed. 'Não tem açúcar no meu café' now stands as an example under the general rule 'Put não before the verb', and 'tem' = 'there is' is taught in the lesson 'have'."
+    },
+    {
+     "line": "teaching / readwords: q: ___ (dog) | cachorro* | cachoro | caxorro",
+     "why": "Both editors wanted to replace the question about 'peixe'. The other editor's question (chuva | xuva | chuba) was used. 'cachorro' already has its own reading question in this lesson."
+    },
+    {
+     "line": "teaching / who: m: Eu sou cansado hoje. => Eu estou cansado hoje.",
+     "why": "Both editors wanted to replace the same mistake. 'Eu sou bem, obrigado' (facts editor) was used, because it is wrong at any time and needs no word for the time."
+    }
+   ],
+   "uncertain": [
+    "No native speaker has read the lessons.",
+    "Sounds: r at the beginning of a word, rr, and r at the end of a syllable are all given as /h/. This is one broad choice for Brazil. The lesson names the regional difference only for r at the end of a word or before a consonant.",
+    "Lesson 'me': 'Eu o vejo' and the table forms o, a, os, as belong to writing, and Brazilians usually say 'Eu vejo ele'. The lesson says so, but a native reviewer may want fewer written forms.",
+    "Lesson 'going': 'nós vimos' (vir, now) is correct but rare in speech.",
+    "Some 'wrong' sentences are heard in relaxed speech (dois carro, Nós estava, Se eu vou amanhã). They are wrong in the standard language that the course teaches.",
+    "Lesson 'polite': the shared sentence 'If you are not sure, choose the polite form' is safe, but among young adults in Brazil 'você' is normal and 'o senhor' can sound distant.",
+    "Two @keep lines ('The sign {0} above a vowel ...' and 'The small word and the word for the person ...') are not needed now, because other courses use the same sentences. I left them in, because the flags would come back if those courses change."
+   ],
+   "summary": "The Portuguese of Brazil course is finished: 46 lessons, 271 questions, 0 form errors and 0 open flags. 18 flags are kept, each with a reason. The file is data/langcourse/lessons/por.txt.\n\n**Solver:** all 271 answers match the solutions. The two doubts (118 'Está você cansada?' and 192 'Fechar a porta') were already corrected in the file.\n\n**Corrections:** the two editors proposed 65. Almost all were already in the file from the chief editor before me. I compared each one with the file: 62 are in, some with changed wording or a different name, and 3 were replaced by a better solution. All the points under 'missing' are covered; I added the last one, 'todos, todas' (all).\n\n**What I changed myself:**\n- **Open flags:** three were open. Two now use the shared sentences ('nunca' without 'não'; the past form for 'nós'), and 'rain' became 'to rain'.\n- **Questions:** 'a_úcar' asked for a word that no lesson had shown, so it is now 'cabe_a' (cabeça). A question in 'can' used the unexplained 'devagar', so it now asks for 'fechar a porta'. In 'polite', the wrong answer 'De novo' is a real phrase, so it became 'De nome'.\n- **Mistake in 'yesno':** 'É você médico?' exists in formal Portuguese, so it was not a safe wrong sentence. It is now 'É longe? Está, sim.'\n- **Explanations:** two sentences could not be understood alone ('do the same', 'This is so ...'). The rules for m/n and for the strong part of a word now stand on their own.\n- **Missing meanings:** added for 'Tudo bem?', 'real, reais', 'próximo, táxi, exemplo' and 'fica molhada'.\n\nI then read the whole course once more, with every wrong answer placed in its question, and found nothing else to correct.\n\n**Network:** the first run of the check contacted the Hugging Face site by itself. I ran it in offline mode after that, with the same models from the local cache.\n\n**Audit:** the last step was audit 9108 (1452 lines, 16 planted mistakes), in data/_cache/langcourse/audit/9108-por/part_lessons.txt. The course file has not changed since. In the repository I edited only por.txt; the check and the audit wrote their own output files. I did not use git."
+  }
+ }
+}

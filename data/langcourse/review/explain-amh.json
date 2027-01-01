@@ -1,0 +1,66 @@
+{
+ "language": "amh",
+ "kind": "explain",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "texts": 499,
+   "summary": "I translated all 499 explanation texts into Amharic and wrote them to data/langcourse/bank/amh.txt. The check `--explain amh --no-model` reports 499 texts, missing 0, form_errors 0 and open flags 0. The model-based meaning check was not run, and no native speaker has read the texts. I read the texts that have {n} places with the English filled in and corrected 8 awkward ones.\n\nChoices recorded in the 7 @convention lines:\n- **Address:** the polite እርስዎ form everywhere; goals end in ይችላሉ or ያውቃሉ.\n- **Letters and sounds:** ፊደል, ትልቅ ፊደል, ድምፅ, አናባቢ, ተነባቢ.\n- **Grammar words:** ግሥ, ቅጽል (describing word), ብዙ ቁጥር (plural), አሉታዊ (negative), መደብ (I, you, he ...), ቅርጽ (form of a word) and ቅጽ (paper form).\n- **English fragments:** no Amharic prefix or ending hangs on an English word. The sentences are built with \"የሚለው ቃል\", \"ከሚሉት ቃላት ጋር\" or \"ሲሆን\".\n\nPoints for a reviewer:\n- **f7d96fa2a6 (a year has twelve months):** I added \"በአውሮፓውያን አቆጣጠር\" (in the European calendar), because the Ethiopian year has thirteen months. This is a small addition to the English.\n- **06422f7b9a (see you at ten):** written as አራት ሰዓት, Ethiopian clock time, following the convention in core/amh.txt.\n- **bbede049e6 (plural that ends in s):** keeps the Latin letter s outside a {n} place, as the English does and the check allows.\n- **@known lines:** the Amharic spelling list is very small (6,362 words), so 448 of the 499 texts were flagged at first. I looked through the flagged words, found no spelling mistakes, and entered them all in @known lines. Zero open flags is therefore not independent proof of the spelling.\n\nThe part files bank1.txt to bank3.txt in work folder/amh/ are first drafts without the later corrections; the file in bank/ is the valid one. The check also wrote its usual report, runs/langcourse/check/explain_amh.json. I changed no other project file and used neither git nor the network."
+  },
+  "review": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "key": "2a82040a28",
+     "severity": "serious",
+     "problem": "The rule is wrong if it is followed as written. The text says that the ending (መጨረሻ) is a consonant plus y, and then tells the learner to change 'the ending' (መጨረሻውን) to -ies. That would also remove the consonant (city would become ci + ies). Only the letter y is changed. The new text says exactly that.",
+     "new_text": "በአንድ ቃል መጨረሻ ላይ ከተነባቢ በኋላ {0} ካለ ይህን ፊደል ወደ {1} ይለውጡ፦ {2}።"
+    },
+    {
+     "key": "93be560a55",
+     "severity": "serious",
+     "problem": "Same mistake as in 2a82040a28: 'the ending' is defined as consonant plus y and then the whole ending is changed to -ies, so the d of study would be lost. Only the letter y is changed.",
+     "new_text": "በግሡ መጨረሻ ላይ ከተነባቢ በኋላ {0} ካለ ይህን ፊደል ወደ {1} ይለውጡ፦ {2}።"
+    },
+    {
+     "key": "e1411bb85e",
+     "severity": "serious",
+     "problem": "Same mistake as in 2a82040a28: 'the ending' is defined as consonant plus y and then the whole ending is changed to -ied. Only the letter y is changed.",
+     "new_text": "በግሡ መጨረሻ ላይ ከተነባቢ በኋላ {0} ካለ ይህን ፊደል ወደ {1} ይለውጡ፦ {2}።"
+    },
+    {
+     "key": "0b2967dc5a",
+     "severity": "minor",
+     "problem": "ተኝተዋል / ተኝቻለሁ is normally understood as 'is (are) asleep' (the core course itself uses ሕፃኑ ተኝቷል for 'The baby is sleeping'), so the question sounds like 'Are you sound asleep?'. The lesson is about a finished night (did), which needs the simple past.",
+     "new_text": "በደንብ ተኙ? አዎ፣ በደንብ ተኛሁ።"
+    },
+    {
+     "key": "344b18d35b",
+     "severity": "minor",
+     "problem": "ሠርታለች is the form that the core course uses for the English present perfect (አንብቤዋለሁ = I have read it). With 'last year' and for work that went on for some time, natural Amharic is ትሠራ ነበር. As it stands, the translation suggests 'has worked' in the very lesson that teaches the past.",
+     "new_text": "እሷ ባለፈው ዓመት ሆስፒታል ውስጥ ትሠራ ነበር።"
+    },
+    {
+     "key": "e9a8de3c7d",
+     "severity": "minor",
+     "problem": "Word for word from English and not idiomatic; it also leaves open whether the person still lives here, and exactly this ('still true') is what the example shows. Natural Amharic says 'it is ten years since I started to live here'.",
+     "new_text": "እዚህ መኖር ከጀመርኩ አስር ዓመት ሆኖኛል።"
+    },
+    {
+     "key": "d18993abef",
+     "severity": "minor",
+     "problem": "ብቻም is awkward: the 'also' belongs to the verb, not to 'only'.",
+     "new_text": "ቁጥሮቹን ብቻ መናገርም ይችላሉ፦ {0}።"
+    }
+   ],
+   "remarks": "All three files were read completely and every text was checked with its fragments filled in, also the texts that are used with several sets of fragments. All 499 keys are present and all {n} fit the English. The translation is of high quality: the school words (ፊደል, ድምፅ, አናባቢ, ተነባቢ, ግሥ, ቅጽል, ብዙ ቁጥር, ዓረፍተ ነገር, መደብ) are right and the same everywhere, the learner is always addressed with polite እርስዎ, and the spelling agrees with core/amh.txt.\n\nRead and left as they are:\n(1) bbede049e6 has a Latin s outside the fragments; the English source has it there too and there is no {n} for it, as in most of the other languages.\n(2) f7d96fa2a6 adds በአውሮፓውያን አቆጣጠር; this is needed, because the Ethiopian year has thirteen months.\n(3) 06422f7b9a gives 'at ten' as አራት ሰዓት, which follows the Ethiopian time convention of the core course.\n(4) fa6bb329d7 በፍሬ ይቁጠሩ is correct Amharic for counting by the piece; Amharic itself can count ዳቦ, so this rule stays a little harder for the learner, but the example 'two loaves of bread' makes it clear.\n\nNew word forms in the corrections that the spelling list may not know and that may need @known: ተኙ, ተኛሁ, ትሠራ, ከጀመርኩ, ሆኖኛል, መናገርም. If d18993abef is changed, ብቻም is no longer needed in @known.\n\nThe same result is saved in work folder/amh/res_explain_review.json; no other project file was changed (one small helper script and its output are in the scratchpad)."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 7,
+   "rejected": [],
+   "summary": "I accepted all 7 proposed corrections in data/langcourse/bank/amh.txt and rejected none. I read all 499 texts against the English and changed no other text.\n\nAccepted, with my reason:\n- 2a82040a28, 93be560a55, e1411bb85e: the old rule told the learner to change the whole ending (consonant + y). The new text changes only the letter y.\n- 0b2967dc5a: simple past instead of a form that is usually understood as \"is asleep\"; this fits the lesson on \"did\".\n- 344b18d35b: \"ትሠራ ነበር\" is natural for work that went on during last year, and it no longer looks like the present perfect.\n- e9a8de3c7d: the idiomatic \"it is ten years since I started to live here\", which also shows that it is still true.\n- d18993abef: the \"also\" now belongs to the verb.\n\n@known lines: I added 6 new word forms and removed 7 forms that no text uses any more.\n\nFinal check with the back-translation model: 499 texts, missing 0, form_errors 0, 412 meanings checked, 48 flagged, open_flags 0. The first run flagged 50 texts, and I read each one. Two were only words missing from the spelling list, now covered by @known. The other 48 were weak back-translations of correct texts (for example the model reads the Amharic school words for vowel and consonant as \"reader\"), and each has a @keep line with its reason. No flag led to a text change.\n\nThe bank file did not change after that check. The audit for amh was then built with seed 9216: data/_cache/langcourse/audit/9216-amh, 499 explanations, 28 planted mistakes.\n\nPoints left as they are, for a native speaker to look at if wanted:\n- 06422f7b9a gives \"at ten\" as አራት ሰዓት (Ethiopian clock time), following the convention of the core course.\n- bbede049e6 has a Latin \"s\" outside the fragments, because the English source has it there too; the checker allows it."
+  }
+ }
+}

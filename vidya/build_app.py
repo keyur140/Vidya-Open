@@ -96,9 +96,13 @@ def write_version(app_dir=None, notes=None) -> dict:
     import hashlib
     from datetime import date
     app = app_dir or APP
-    lazy = lambda p: ((p.parent.name == "packs" and not p.name.endswith("-en.json")) or (p.parent.name == "ui" and p.name != "index.json")
+    lc = app / "data" / "langcourse"
+    full = set(json.loads((lc / "index.json").read_text(encoding="utf-8"))) if (lc / "index.json").exists() else set()
+    # Full language courses and their explanations (D90) are saved when first opened and refreshed by an update; the small modules are saved when first opened, have no fingerprint in this list, and are taken along by an update (update.js).
+    course = lambda p: p.parent.name == "langcourse" and p.stem.removeprefix("bank_") in full and p.name != "eng.json"
+    lazy = lambda p: (course(p) or (p.parent.name == "packs" and not p.name.endswith("-en.json")) or (p.parent.name == "ui" and p.name != "index.json")
                       or (p.parent.name == "fonts" and p.suffix == ".ttf") or p.name in ("course_titles.json", "topic_titles.json", "curriculum_links.json", "lesson_index.json"))
-    skip = lambda p: p.name in ("sw.js", "version.json") or (p.parent.name == "langcourse" and p.name not in ("modules.json", "index.json", "eng.json"))
+    skip = lambda p: p.name in ("sw.js", "version.json") or (p.parent.name == "langcourse" and p.name not in ("modules.json", "index.json", "eng.json") and not course(p))
     # D71: an added pack (D65) in which no lesson can be opened by a learner yet is of use only to a reviewer. It is not
     # saved at install; the app fetches it when reviewer mode is on, and the service worker keeps it from then on.
     waiting = set()

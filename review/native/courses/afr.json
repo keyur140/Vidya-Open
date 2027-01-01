@@ -1,0 +1,597 @@
+{
+ "language": "afr",
+ "note": "Texts of the language course that a native speaker should look at first. All texts were written by AI and checked by machine only.",
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)",
+ "conventions": [
+  "Address: u to an adult the speaker does not know well, jy (jou) to a friend; julle to several people. Many speakers today say jy to almost everybody, but u is always safe with strangers.",
+  "Notices of an office (the rules of the library) have u; health advice for everybody has jou, as on real posters in South Africa (Was jou hande). An order has no extra polite form: asseblief makes it polite.",
+  "Every sentence with \"not\" has the double nie: Ek eet nie eiers nie. Only when nothing stands after the first nie there is just one: Ek verstaan nie. \"Do not\" is Moenie ... nie.",
+  "The article 'n (a, an) is always written with an apostrophe and a small n; at the start of a sentence the next word has the capital letter: 'n Leeu kan vinnig hardloop.",
+  "Verbs are given without te. They have one form for all persons: ek eet, hy eet, ons eet; the past is het + ge- (het geëet), without ge- after be-, ge-, her-, ont-, ver- (het verloor).",
+  "Verbs such as opstaan, aankom, toemaak split in a sentence: Ek staan op. Maak die deur toe.",
+  "Clock times are one word: agtuur (8:00), sewe-uur (7:00, with a hyphen because the vowels meet), halfvier (3:30, half an hour before four). A length of time is two words: agt uur (eight hours).",
+  "Greetings are written in two words here (goeie môre, goeie naand); goeiemôre and goeienaand in one word are right too.",
+  "Everyday words are preferred to formal ones: ma and pa (not moeder, vader), hoekom (not waarom), foon, kar, fliek.",
+  "A direction with \"to\" is said with toe after the place: huis toe, werk toe, skool toe, mark toe.",
+  "pl gives the plural of nouns that people count; it is often irregular (oog, oë; dag, dae), so learn it with the word."
+ ],
+ "items": [
+  {
+   "id": "t:day:2",
+   "en": "I get up at six and I have breakfast at seven.",
+   "text": "Ek staan om sesuur op, en ek eet ontbyt om sewe-uur.",
+   "why": "Spelling of sewe-uur. I hyphenated it because the vowels meet; the LibreOffice Afrikaans word list has seweuur. I could not reach the official AWS word list to settle it.",
+   "from": "writer"
+  },
+  {
+   "id": "t:ticket:4",
+   "en": "There is a train at nine o'clock.",
+   "text": "Daar is 'n trein om nege-uur.",
+   "why": "Spelling of nege-uur: same open question (the LibreOffice list has negeuur).",
+   "from": "writer"
+  },
+  {
+   "id": "w:greetings:good morning",
+   "en": "good morning",
+   "text": "goeie môre",
+   "why": "The four time-of-day greetings are written as two words (goeie môre, goeie middag, goeie naand, goeie nag), with the one-word forms under also=. I believe both are accepted but could not confirm which the AWS prefers.",
+   "from": "writer"
+  },
+  {
+   "id": "w:cooking:spicy",
+   "en": "spicy",
+   "text": "skerp",
+   "why": "skerp has dictionary support, but people also say sterk, brand or pikant for chilli-hot food. Check with s:cooking:8.",
+   "from": "writer"
+  },
+  {
+   "id": "w:cooking:fry",
+   "en": "fry",
+   "text": "braai",
+   "why": "braai is the recipe word for cooking in hot oil, but most people think first of grilling on a fire. bak is given under also=.",
+   "from": "writer"
+  },
+  {
+   "id": "w:actions2:teach",
+   "en": "teach",
+   "text": "onderrig",
+   "why": "onderrig is precise but a little formal; the everyday leer also means learn. s:actions2:4 'Sy onderrig kinders.' may sound formal next to 'Sy gee skool'.",
+   "from": "writer"
+  },
+  {
+   "id": "w:home:student",
+   "en": "student",
+   "text": "leerder",
+   "why": "leerder is the word schools use; some speakers and media prefer leerling (given under also=). Used again in s:jobs:1.",
+   "from": "writer"
+  },
+  {
+   "id": "w:home:phone",
+   "en": "phone",
+   "text": "foon",
+   "why": "foon chosen as the everyday word, plural fone; selfoon is more exact for a mobile phone, and one dictionary gives the plural foons.",
+   "from": "writer"
+  },
+  {
+   "id": "w:travel:car",
+   "en": "car",
+   "text": "kar",
+   "why": "kar is what most people say; motor is more formal and preferred by some teachers.",
+   "from": "writer"
+  },
+  {
+   "id": "w:jobs:driver",
+   "en": "driver",
+   "text": "drywer",
+   "why": "drywer chosen because bestuurder alone is also manager, and Bestuurder is used for the Manager role; bestuurder is common for a car driver.",
+   "from": "writer"
+  },
+  {
+   "id": "w:shopping:receipt",
+   "en": "receipt",
+   "text": "kwitansie",
+   "why": "kwitansie is standard; for a till slip many people say strokie or slippie.",
+   "from": "writer"
+  },
+  {
+   "id": "w:feelings:smile",
+   "en": "smile",
+   "text": "glimlag",
+   "why": "Plural glimlagge; the dictionary also gives glimlagte.",
+   "from": "writer"
+  },
+  {
+   "id": "w:body:stomach",
+   "en": "stomach",
+   "text": "maag",
+   "why": "Plural mae; the dictionary also gives mage, and the LibreOffice word list does not know mae.",
+   "from": "writer"
+  },
+  {
+   "id": "d:18",
+   "en": "eighteen",
+   "text": "agtien",
+   "why": "agtien chosen; CLDR has agttien, given under also=.",
+   "from": "writer"
+  },
+  {
+   "id": "t:clothes:1",
+   "en": "Hello. Do you have this coat in a bigger size?",
+   "text": "Hallo. Het u hierdie jas in 'n groter nommer?",
+   "why": "'groter grootte' is correct but a little clumsy; a shop customer might say 'groter nommer'.",
+   "from": "writer"
+  },
+  {
+   "id": "t:lost:1",
+   "en": "I cannot find my phone.",
+   "text": "Ek kan nie my foon vind nie.",
+   "why": "vind matches the word list; in speech 'Ek kan nie my foon kry nie' is at least as common.",
+   "from": "writer"
+  },
+  {
+   "id": "t:meeting:6",
+   "en": "Nice to meet you too.",
+   "text": "Ek is ook bly om u te ontmoet.",
+   "why": "'Ek is ook bly om u te ontmoet' keeps the meaning 'too'; some speakers would just repeat 'Aangename kennis'.",
+   "from": "writer"
+  },
+  {
+   "id": "t:doctor:1",
+   "en": "Good morning. What is the problem?",
+   "text": "Goeie môre. Wat is die probleem?",
+   "why": "'Wat is die probleem?' is polite and clear; the idiomatic 'Wat makeer?' is also common at the doctor's.",
+   "from": "writer"
+  },
+  {
+   "id": "t:water:4",
+   "en": "Boiling kills germs, but it does not take away chemicals.",
+   "text": "Om water te kook, maak kieme dood, maar dit verwyder nie chemikalieë nie.",
+   "why": "'Kook maak kieme dood' uses the bare verb as subject; check that it reads well in a written text.",
+   "from": "writer"
+  },
+  {
+   "id": "s:travel:9",
+   "en": "I am lost.",
+   "text": "Ek het verdwaal.",
+   "why": "'Ek het verdwaal' chosen; 'Ek is verdwaal' is also heard.",
+   "from": "writer"
+  },
+  {
+   "id": "t:hands",
+   "en": "Wash your hands",
+   "text": "Was jou hande",
+   "why": "Health advice for everyone uses jou, as in t:water, while the library rules use u; confirm that this split feels natural.",
+   "from": "writer"
+  },
+  {
+   "id": "t:day:2",
+   "en": "I get up at six and I have breakfast at seven.",
+   "text": "Ek staan om sesuur op, en ek eet ontbyt om sewe-uur.",
+   "why": "sewe-uur is kept with a hyphen because e and u meet; the writer found seweuur in the LibreOffice list. Not checked against the official AWS word list (no network).",
+   "from": "chief editor"
+  },
+  {
+   "id": "t:ticket:4",
+   "en": "There is a train at nine o'clock.",
+   "text": "Daar is 'n trein om nege-uur.",
+   "why": "nege-uur: same open spelling question as sewe-uur.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:greetings:good morning",
+   "en": "good morning",
+   "text": "goeie môre",
+   "why": "Written as two words (goeie môre), with goeiemôre under also=. The same goes for good afternoon, good evening and good night. I believe both forms are accepted, but could not confirm which one AWS prefers.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:actions:want",
+   "en": "want",
+   "text": "wil hê",
+   "why": "The entry is wil, with also=wil hê. For wanting a thing, the full form wil hê is needed (s:smallwords:6), so a native speaker may prefer it as the main form. Neither editor objected, so I left it.",
+   "from": "chief editor"
+  },
+  {
+   "id": "s:actions2:4",
+   "en": "She teaches children.",
+   "text": "Sy onderrig kinders.",
+   "why": "Sy onderrig kinders is correct but a little formal; many people would say Sy gee skool. Kept because onderrig is the word in the list.",
+   "from": "chief editor"
+  },
+  {
+   "id": "s:shopping:4",
+   "en": "Do you have a smaller size?",
+   "text": "Het u 'n kleiner grootte?",
+   "why": "'n Kleiner grootte is kept to match the word list, while t:clothes:1 now has 'n groter nommer. Both are used in shops; a native speaker could say whether one word should be used in both.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:cooking:fry",
+   "en": "fry",
+   "text": "braai",
+   "why": "braai is the recipe word for frying in oil, but many people think first of grilling on a fire; bak is given under also=.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:body:stomach",
+   "en": "stomach",
+   "text": "maag",
+   "why": "I believe the plural mae is right, but the LibreOffice list used by the writer does not know it and one dictionary gives mage.",
+   "from": "chief editor"
+  },
+  {
+   "id": "w:greetings:good night",
+   "en": "good night",
+   "text": "goeie nag",
+   "why": "no dictionary that we use gives this word for this meaning; the usual farewell at night",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:greetings:excuse me",
+   "en": "excuse me",
+   "text": "verskoon my",
+   "why": "no dictionary that we use gives this word for this meaning; polite call to a stranger, not the same word as jammer",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:greetings:you are welcome",
+   "en": "you are welcome",
+   "text": "dis 'n plesier",
+   "why": "no dictionary that we use gives this word for this meaning; the usual friendly answer to dankie",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:people:parents",
+   "en": "parents",
+   "text": "ouers",
+   "why": "no dictionary that we use gives this word for this meaning; plural of ouer, which is in the dictionaries",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:body:hair",
+   "en": "hair",
+   "text": "hare",
+   "why": "no dictionary that we use gives this word for this meaning; hair on the head is always said in the plural (Hy het lang hare); haar is one hair and also means her",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:home:student",
+   "en": "student",
+   "text": "leerder",
+   "why": "no dictionary that we use gives this word for this meaning; a child at school is a leerder, the word that schools use; student is only for a university",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions:want",
+   "en": "want",
+   "text": "wil hê",
+   "why": "no dictionary that we use gives this word for this meaning; \"wil hê\" is how people say that they wish to have a thing (Wil jy tee hê?); wil alone stands before another verb",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions:need",
+   "en": "need",
+   "text": "nodig hê",
+   "why": "no dictionary that we use gives this word for this meaning; the usual way to say it: Ek het water nodig",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions:get up",
+   "en": "get up",
+   "text": "opstaan",
+   "why": "no dictionary that we use gives this word for this meaning; the separable verb for leaving the bed; opgaan and opkom mean to go up, to come up",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:describing:hot",
+   "en": "hot",
+   "text": "warm",
+   "why": "no dictionary that we use gives this word for this meaning; warm is said of hot water, a hot day and a hot sun; skerp in the dictionaries is about the taste",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:describing:sad",
+   "en": "sad",
+   "text": "hartseer",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word for a sad person; grou in the dictionaries means bleak",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:describing:wrong",
+   "en": "wrong",
+   "text": "verkeerd",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; vals in the dictionaries means false",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:questions:how much",
+   "en": "how much",
+   "text": "hoeveel kos dit",
+   "why": "no dictionary that we use gives this word for this meaning; the short question for a price in a shop; hoeveel alone is how many",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:clothes:glasses",
+   "en": "glasses",
+   "text": "bril",
+   "why": "no dictionary that we use gives this word for this meaning; the only everyday word; one pair is singular in Afrikaans",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:time:early",
+   "en": "early",
+   "text": "vroeg",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:travel:left",
+   "en": "left",
+   "text": "links",
+   "why": "no dictionary that we use gives this word for this meaning; the word for the direction (Draai links); linkerkant is the left side",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:travel:right",
+   "en": "right",
+   "text": "regs",
+   "why": "no dictionary that we use gives this word for this meaning; the word for the direction (Draai regs); reg means correct",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:jobs:shopkeeper",
+   "en": "shopkeeper",
+   "text": "winkelier",
+   "why": "no dictionary that we use gives this word for this meaning; the exact word for a person who has a shop",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:health:cough",
+   "en": "cough",
+   "text": "hoes",
+   "why": "no dictionary that we use gives this word for this meaning; noun and verb are the same word; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:health:accident",
+   "en": "accident",
+   "text": "ongeluk",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:start",
+   "en": "start",
+   "text": "begin",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; the dictionary entry aangaan is about a lamp or a machine",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:actions2:travel",
+   "en": "travel",
+   "text": "reis",
+   "why": "no dictionary that we use gives this word for this meaning; reis is the verb and the noun; the dictionaries give it only as the noun (journey)",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:surprised",
+   "en": "surprised",
+   "text": "verbaas",
+   "why": "no dictionary that we use gives this word for this meaning; the usual adjective; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:bored",
+   "en": "bored",
+   "text": "verveeld",
+   "why": "no dictionary that we use gives this word for this meaning; the usual adjective; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:calm",
+   "en": "calm",
+   "text": "kalm",
+   "why": "no dictionary that we use gives this word for this meaning; the usual adjective; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:proud",
+   "en": "proud",
+   "text": "trots",
+   "why": "no dictionary that we use gives this word for this meaning; the usual adjective, trots op; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:worried",
+   "en": "worried",
+   "text": "bekommerd",
+   "why": "no dictionary that we use gives this word for this meaning; the usual adjective, bekommerd oor; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:feelings:kind",
+   "en": "kind",
+   "text": "vriendelik",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word for friendly and helpful; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:receipt",
+   "en": "receipt",
+   "text": "kwitansie",
+   "why": "no dictionary that we use gives this word for this meaning; the standard word; slippie in the dictionaries is informal",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:seller",
+   "en": "seller",
+   "text": "verkoper",
+   "why": "no dictionary that we use gives this word for this meaning; person noun of verkoop",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:half",
+   "en": "half",
+   "text": "helfte",
+   "why": "no dictionary that we use gives this word for this meaning; the noun for one of two equal parts; half is the adjective",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:shopping:size",
+   "en": "size",
+   "text": "grootte",
+   "why": "no dictionary that we use gives this word for this meaning; the general word for the size of clothes and shoes",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:cooking:fry",
+   "en": "fry",
+   "text": "braai",
+   "why": "no dictionary that we use gives this word for this meaning; the word of recipes for cooking in hot oil (Braai die uie in olie); it is also the word for grilling on a fire; bak, given as another word, is said of an egg",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:cooking:mix",
+   "en": "mix",
+   "text": "meng",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:cooking:bill",
+   "en": "bill",
+   "text": "rekening",
+   "why": "no dictionary that we use gives this word for this meaning; the word in every restaurant; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:weather:cool",
+   "en": "cool",
+   "text": "koel",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word for cool weather; gaaf and kief in the dictionaries are slang for nice",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:weather:rainy season",
+   "en": "rainy season",
+   "text": "reënseisoen",
+   "why": "no dictionary that we use gives this word for this meaning; the usual word; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:weather:dry season",
+   "en": "dry season",
+   "text": "droë seisoen",
+   "why": "no dictionary that we use gives this word for this meaning; plain phrase that everybody understands",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:freetime:ball",
+   "en": "ball",
+   "text": "bal",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:freetime:team",
+   "en": "team",
+   "text": "span",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word for a sports team; the dictionaries had no entry",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:technology:battery",
+   "en": "battery",
+   "text": "battery",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; akkumulator is a technical word",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:technology:call",
+   "en": "call",
+   "text": "bel",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word for calling by phone; roep in the dictionaries is to call out",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:environment:field",
+   "en": "field",
+   "text": "land",
+   "why": "no dictionary that we use gives this word for this meaning; land is the ploughed field where crops grow (mielieland); veld in the dictionaries is open country",
+   "from": "dictionary check"
+  },
+  {
+   "id": "w:environment:plastic",
+   "en": "plastic",
+   "text": "plastiek",
+   "why": "no dictionary that we use gives this word for this meaning; the everyday word; the dictionaries had no entry",
+   "from": "dictionary check"
+  }
+ ],
+ "lessons": [
+  {
+   "lesson": "writing, letters1-4, vowels, sounds, readwords",
+   "why": "The IPA is simplified for beginners: ee /eə/, oo /oə/, eu /øə/, ui /œy/, û /œː/, nè /nɛː/, -tjie/-djie /ki/. Speakers differ (for example /ci/ for -tjie, or unrounded vowels). A native speaker should check it."
+  },
+  {
+   "lesson": "yesno",
+   "why": "The short answers 'Ja, ek is.' and 'Ja, ek het.' are correct, but many speakers say only 'Ja' or add a word."
+  },
+  {
+   "lesson": "going",
+   "why": "'Waar kom jy van?' is marked wrong (right: vandaan), but it may be heard in casual speech. 'Ek kom uit Kenia' is also possible beside the taught 'van Kenia af'."
+  },
+  {
+   "lesson": "want, join",
+   "why": "'Ek wil tee' and 'omdat ek is moeg' / 'omdat ek het baie gewerk' are heard in casual speech. The course marks them wrong, following the standard language."
+  },
+  {
+   "lesson": "numbers, time",
+   "why": "The spelling of numbers above 100 (tweehonderd vyf-en-twintig) and of clock times as one word (agtuur, sewe-uur) comes from my own knowledge of the standard spelling, not from a dictionary."
+  },
+  {
+   "lesson": "changes",
+   "why": "The rules for the extra ending -e are simplified with 'usually' and 'many'. The exact word groups are more complicated (for example seker - sekere)."
+  },
+  {
+   "lesson": "letters4, past, irregular, twoverbs, which, please",
+   "why": "Some words are not in the word list of the check (tjop, quiche, kwart, gelede, ooit, hoef, neerskryf, teruggee, waarmee, toegemaak, gebel, stoot). I listed them under @known as correct from my own knowledge."
+  },
+  {
+   "lesson": "all",
+   "why": "The file work folder/afr/grammar.txt named in the task does not exist, and no dictionary or native speaker was available. The meanings of the 55 own examples were not checked by a model, because the check ran with --no-model."
+  },
+  {
+   "lesson": "",
+   "why": "everyday: the new rule that a word for the time usually stands before nie (Ek werk vandag nie). In everyday speech Ek werk nie vandag nie is also common, so the rule says 'usually' and no question depends on it."
+  },
+  {
+   "lesson": "",
+   "why": "where: Ek is by huis is marked as wrong. That is standard Afrikaans, but some regional speakers may say it."
+  },
+  {
+   "lesson": "",
+   "why": "articles: only dit is taught for a thing already named. Many speakers say hy in everyday speech; the course does not mention this and never offers hy as the wrong answer in that question."
+  },
+  {
+   "lesson": "",
+   "why": "time: the hyphen in twee-uur, drie-uur, sewe-uur and nege-uur follows core/afr.txt. The fact editor saw forms without the hyphen in a dictionary, and the official word list was not consulted."
+  },
+  {
+   "lesson": "",
+   "why": "polite: mevrou now has the meaning 'Mrs, madam' instead of the shared cell 'Ms, madam', because the word for Ms is me. This is one more text to translate; cmn.txt and urd.txt still have the old cell."
+  },
+  {
+   "lesson": "",
+   "why": "No grammar.txt exists for Afrikaans, so the rules were checked only against the core file, the two editors and my own knowledge. No native speaker has confirmed them."
+  }
+ ],
+ "audit_remarks": [
+  {
+   "id": "who:row12",
+   "problem": "The gloss 'student' for «leerder» blurs the distinction that L10 teaches: a «leerder» is a child at school, a university student is «'n student». An adult or university student who learns this row (and L30 'I am a student') would call himself a schoolchild.",
+   "fix": "Meaning: pupil / learner (at school); L30 accordingly: Ek is 'n leerder. = I am a pupil.",
+   "why_not_followed": "the line before says which word is for a child at school and which one for a university; the English word student is right for both"
+  }
+ ]
+}

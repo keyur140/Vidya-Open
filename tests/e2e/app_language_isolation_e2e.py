@@ -75,6 +75,9 @@ def main(chrome="/usr/bin/google-chrome"):
                 notes[f"eng_{route}"] = (first[:200], later[:200])
         r["eng_app__saved_app_language_unchanged"] = pg.evaluate("() => window.VidyaStore.prefs().lang") == "eng"
         r["eng_app__html_lang_is_english"] = pg.evaluate("() => document.documentElement.lang").startswith("en")
+        r["page_language_is_a_code_that_screen_readers_know"] = pg.evaluate("""async () => { const out = [];
+            for (const c of ["spa", "urd", "pbt", "cmn", "eng"]) { await window.VidyaI18n.setLanguage(c); out.push(document.documentElement.lang); }
+            return out.join(" "); }""") == "es ur ps zh en"                    # LC3
         # ---- app Gujarati, course "I speak English"
         pg = start("guj")
         course_speak(pg, "eng")

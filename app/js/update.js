@@ -62,6 +62,15 @@
         if (name === "index.html") await next.put("./", new Response(buf, { headers }));
         if (onProgress) onProgress(++done, names.length);
       }
+      // The small language modules are not in the list of the update, so they have no fingerprint there, as when they are first opened (D90).
+      // Those that this learner opened are fetched again; if that does not work, the saved copy goes along.
+      const listed = new Set([...Object.keys(m.files), ...Object.keys(m.extra || {})]);
+      for (const r of old ? await old.keys() : []) {
+        const path = decodeURIComponent(new URL(r.url).pathname), i = path.indexOf("data/langcourse/");
+        if (i < 0 || listed.has(path.slice(i))) continue;
+        let copy = null; try { copy = await fetch(path.slice(i) + "?fresh=" + encodeURIComponent(m.version), { cache: "no-store" }); } catch (e) { /* the saved copy */ }
+        await next.put(r, copy && copy.ok ? copy : await old.match(r));
+      }
       await next.put("version.json", new Response(JSON.stringify(m), { headers: { "Content-Type": "application/json" } }));
       // switch: copy into the final place, then move the "current" note; only after that remove the old version
       const fin = await caches.open(PREFIX + m.version);

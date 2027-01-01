@@ -1,0 +1,1953 @@
+{
+ "language": "cmn",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lessons": 47,
+   "questions": 254,
+   "new_sentences": 185,
+   "uncertain": [
+    {
+     "lesson": "(whole course)",
+     "why": "47 lessons, slightly above the wished 35 to 45, like the finished Danish, Gujarati and Spanish courses. If it must be shorter, 'was' could be merged into 'past', and 'focus' into 'twoverbs'. Own lessons: signs1, signs2 (written by the first writer)."
+    },
+    {
+     "lesson": "signs2",
+     "why": "The parts of signs (such as the water part and the hand part) have no everyday reading, so the three questions about them carry [?] and show no reading."
+    },
+    {
+     "lesson": "past / aspect / was",
+     "why": "The rules for 了 (after the verb when the thing has a number or a description, otherwise at the end; not used for how things were) are the usual beginners' simplification. True for the A1/A2 examples, but not a complete rule."
+    },
+    {
+     "lesson": "going",
+     "why": "来 and 去 are explained only from the place of the speaker. Uses that take the listener's view are left out."
+    },
+    {
+     "lesson": "everyday",
+     "why": "每天 ... 都 is given as 'we often add'. Sentences with 每天 and no 都 are also correct, and no question treats them as wrong."
+    },
+    {
+     "lesson": "focus",
+     "why": "把 and 是 ... 的 share one lesson. Both are explained in simple form only. They are needed because the shared sentences and the crow story use 把."
+    },
+    {
+     "lesson": "join / twoverbs",
+     "why": "Some wrong answers are wrong by logic, not by form: 我在家，所以我生病了 and 我听得懂，请您再说一遍. I think they are clear in context; a second reader should confirm."
+    },
+    {
+     "lesson": "things",
+     "why": "The mistake 这是一苹果 is wrong in the standard language, but in casual Beijing speech 个 can be dropped. No question depends on it now."
+    },
+    {
+     "lesson": "numbers",
+     "why": "Only 你多大？ is taught for asking the age. The forms for small children (几岁) and for old people (多大年纪) are not mentioned."
+    }
+   ],
+   "summary": "The Mandarin Chinese course is finished: data/langcourse/lessons/cmn.txt has 47 lessons, 254 questions and 185 new explanation sentences; 500 of its 742 explanation texts are shared ones.\n\nThe check (lesson_check cmn --no-model) gives 0 form errors. It raised 19 flags; I read each one and kept it with a reason in an @keep line, so none are open. The meaning check with the translation model was not run, as you asked, so no second reader or model has compared the meanings of the new examples.\n\nWhat was there and what I added:\n- cmn_1.txt and cmn_2.txt (22 lessons, \"writing\" to \"questions\") were already written.\n- I wrote cmn_3.txt (10 lessons, \"everyday\" to \"please\") and cmn_4.txt (15 lessons, \"now\" to \"goon\"). The course closes with \"story\" (reads crow), \"polite\" and \"goon\".\n- From part 1b I used \"measure\", \"aspect\", \"twoverbs\" and \"focus\".\n\nCorrections in the first writer's parts:\n- The title line now has the wording you gave.\n- The three questions in signs2 that caused form errors are fixed.\n- letters4 now explains the apostrophe in the reading help.\n- Some of my predecessor's sentences were replaced by shared ones.\n- About ten questions got new wrong answers, because an old one could be right in some situation or dialect (for example 那是苹果 next to three apples, or 你有不有手机, which is used in some dialects).\n\nFurther checks:\n- I compared 2,256 readings sign by sign with core/cmn.txt and with the pypinyin package. I read every difference and found no wrong reading.\n- For the lessons from \"hello\" on, I put each wrong answer into its question and read the result, and replaced those that could be a correct sentence. The questions of the letter lessons were read once as a list.\n\nI changed no other file of the repository and used neither git nor the network. The checker writes its own report, lessons_cmn.json, in its run folder. The four parts in work folder/cmn/ are identical to the final file when joined."
+  },
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "join",
+     "severity": "serious",
+     "line": "p: The word {0} joins two words. Between two sentences we use {1}: {2} || 和 [hé] || 也 [yě] || 我喝茶，他也喝茶。 [Wǒ hē chá, tā yě hē chá.]",
+     "problem": "The second rule is false. 也 is not the 'and' between two sentences; it means 'also' and fits only when the second sentence says the same thing again. With this rule the learner builds the wrong sentence 我喝茶，他也喝咖啡, and the lesson contradicts itself: its own corrected mistake is 我喝茶，他喝咖啡 without 也. Between two sentences Chinese needs only a comma. 也 is explained correctly in the next line.",
+     "new_line": "p: The word {0} joins two words, not two sentences. Between two sentences a comma is enough: {1} || 和 [hé] || 我喝茶，他喝咖啡。 [Wǒ hē chá, tā hē kāfēi.]"
+    },
+    {
+     "lesson": "yesno",
+     "severity": "serious",
+     "line": "p: Short answers are {0} and {1}. || 是的 [shì de] || 不是 [bù shì]",
+     "problem": "Not true for every question: 不是 answers only a question with 是. To 你有手机吗？ or 你喝茶吗？ it is wrong, and the lesson itself marks 不是 as a wrong answer to 你有姐姐吗？. With the line as it stands, the learner must think that this answer is right.",
+     "new_line": "p: When the question has {0}, the short answers are {1} and {2}. || 是 [shì] || 是的 [shì de] || 不是 [bù shì]"
+    },
+    {
+     "lesson": "if",
+     "severity": "serious",
+     "line": "m: 如果下雨，就我在家。 [Rúguǒ xià yǔ, jiù wǒ zài jiā.] => 如果下雨，我就在家。 [Rúguǒ xià yǔ, wǒ jiù zài jiā.] || The word {0} stands after the person and before the verb: {1} || 就 [jiù] || 我就在家。 [Wǒ jiù zài jiā.]",
+     "problem": "The 'wrong' sentence has a normal second meaning: 就 before a person means 'only', so 如果下雨，就我在家 is a correct everyday sentence ('If it rains, only I am at home'). With 都 (taught in the lesson before) the meaning 'only' is not possible, and the sentence is really wrong.",
+     "new_line": "m: 如果下雨，就我们都在家。 [Rúguǒ xià yǔ, jiù wǒmen dōu zài jiā.] => 如果下雨，我们就都在家。 [Rúguǒ xià yǔ, wǒmen jiù dōu zài jiā.] || The word {0} stands after the person and before the verb: {1} || 就 [jiù] || 我们就都在家。 [Wǒmen jiù dōu zài jiā.]"
+    },
+    {
+     "lesson": "twoverbs",
+     "severity": "minor",
+     "line": "q: 我听___懂，请您再说一遍。 [Wǒ tīng ___ dǒng, qǐng nín zài shuō yī biàn.] | 不 [bu]* | 得 [de] | 是 [shì]",
+     "problem": "我听得懂，请您再说一遍 is a correct sentence too ('I can understand it, please say it once more'), so a second answer is possible. 听没懂 is wrong for everybody and trains the place of 没, which stands before both parts.",
+     "new_line": "q: 我听___懂，请您再说一遍。 [Wǒ tīng ___ dǒng, qǐng nín zài shuō yī biàn.] | 不 [bu]* | 没 [méi] | 是 [shì]"
+    },
+    {
+     "lesson": "twoverbs",
+     "severity": "minor",
+     "line": "q: 我找___钥匙了。 (🔑) [Wǒ zhǎo___ yàoshi le.] | 到 [dào]* | 干净 [gānjìng] | 懂 [dǒng]",
+     "problem": "干净 can stand directly before a thing (干净衣服), so 我找干净钥匙了 can be read as 'I looked for clean keys'. It is a strange sentence, but a grammatical one. 找进 does not exist.",
+     "new_line": "q: 我找___钥匙了。 (🔑) [Wǒ zhǎo___ yàoshi le.] | 到 [dào]* | 进 [jìn] | 懂 [dǒng]"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "p: After {0} there is no {1}: {2} || 没 [méi] || 了 [le] || 我没看电影。 [Wǒ méi kàn diànyǐng.]",
+     "problem": "Too general. The next lesson (aspect) shows the shared sentence 手机没电了, where 了 does stand after 没 (没 = 没有, a new situation). The rule is true only for an action that did not happen.",
+     "new_line": "p: When something did not happen, we use {0} without {1}: {2} || 没 [méi] || 了 [le] || 我没看电影。 [Wǒ méi kàn diànyǐng.]"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "m: 我昨天没买了票。 [Wǒ zuótiān méi mǎile piào.] => 我昨天没买票。 [Wǒ zuótiān méi mǎi piào.] || After {0} there is no {1}: {2} || 没 [méi] || 了 [le] || 我没买票。 [Wǒ méi mǎi piào.]",
+     "problem": "The same reason as in the rule above: it must name the action that did not happen (compare 手机没电了 in the lesson aspect). Change it together with that line.",
+     "new_line": "m: 我昨天没买了票。 [Wǒ zuótiān méi mǎile piào.] => 我昨天没买票。 [Wǒ zuótiān méi mǎi piào.] || When something did not happen, we use {0} without {1}: {2} || 没 [méi] || 了 [le] || 我没买票。 [Wǒ méi mǎi piào.]"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "p: The word {0} before a time means \"last\": {1}. || 上 [shàng] || 上个星期 [shàng gè xīngqī], 上个月 [shàng gè yuè]",
+     "problem": "Not true for every time word: 'last year' is 去年, not 上年 or 上个年, and 上 does not go with 天 either. The rule holds for the week and the month; the most common exception must be named (GUIDE rule 7). The @keep line at the top of the file changes with it.",
+     "new_line": "p: The word {0} before a week or a month means \"last\": {1}. For the year there is another word: {2}. || 上 [shàng] || 上个星期 [shàng gè xīngqī], 上个月 [shàng gè yuè] || 去年 [qùnián]"
+    },
+    {
+     "lesson": "future",
+     "severity": "minor",
+     "line": "p: The word {0} before a time means \"next\": {1}. || 下 [xià] || 下个星期 [xià gè xīngqī], 下个月 [xià gè yuè]",
+     "problem": "The same problem as with 上 in the lesson past: 'next year' is 明年, not 下年 or 下个年. The @keep line at the top of the file changes with it.",
+     "new_line": "p: The word {0} before a week or a month means \"next\": {1}. For the year there is another word: {2}. || 下 [xià] || 下个星期 [xià gè xīngqī], 下个月 [xià gè yuè] || 明年 [míngnián]"
+    },
+    {
+     "lesson": "(top of the file)",
+     "severity": "minor",
+     "line": "@keep The word {0} before a time means \"last\": {1}. | the word stands before the time here, not after it",
+     "problem": "Belongs to the correction of the rule for 上 in the lesson past (the text of the sentence changes).",
+     "new_line": "@keep The word {0} before a week or a month means \"last\": {1}. For the year there is another word: {2}. | the word stands before the time here, not after it"
+    },
+    {
+     "lesson": "(top of the file)",
+     "severity": "minor",
+     "line": "@keep The word {0} before a time means \"next\": {1}. | the word stands before the time here, not after it",
+     "problem": "Belongs to the correction of the rule for 下 in the lesson future (the text of the sentence changes).",
+     "new_line": "@keep The word {0} before a week or a month means \"next\": {1}. For the year there is another word: {2}. | the word stands before the time here, not after it"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: For bigger numbers, say the hundreds first, then the rest: {0}. || 325 = 三百二十五 [sānbǎi èrshíwǔ]",
+     "problem": "With this rule and the table (15 = 十五) the learner builds 115 = 一百十五. After the hundreds the ten is 一十 in standard Mandarin: 一百一十五. All prices and numbers with 110 to 119 are affected, so the exception must be named.",
+     "new_line": "p: For bigger numbers, say the hundreds first, then the rest: {0}. || 325 = 三百二十五 [sānbǎi èrshíwǔ]\np: After the hundreds, ten is {0}: {1}. || 一十 [yīshí] || 115 = 一百一十五 [yībǎi yīshíwǔ]"
+    },
+    {
+     "lesson": "measure",
+     "severity": "minor",
+     "line": "p: Between the number and the thing we need a small counting word: {0}. || 三本书 [sān běn shū], 两张票 [liǎng zhāng piào]",
+     "problem": "The course says (lessons many and have) that two is 两 before a counting word, but never that this is only true for the number two itself. In 12, 22, 32 it stays 二: 十二个苹果, not 十两个苹果. Now that the learner knows the bigger numbers, this exception must be named.",
+     "new_line": "p: Between the number and the thing we need a small counting word: {0}. || 三本书 [sān běn shū], 两张票 [liǎng zhāng piào]\np: In 12, 22, 32 and so on, two stays {0}, also before a counting word: {1}. || 二 [èr] || 十二本书 [shí'èr běn shū]"
+    },
+    {
+     "lesson": "sounds",
+     "severity": "minor",
+     "line": "p: The word {0} also changes its tone: {1}. || 一 [yī] || 一个 [yī gè] → [yí gè], 一本 [yī běn] → [yì běn]",
+     "problem": "The line gives two different results but not the rule, so the learner cannot know which tone to say. 一 is in almost every lesson and the reading help never shows the change. The rule is short: second tone before a fourth tone, fourth tone before the other tones, no change in dates and at the end of a word (一月, 十一, 星期一).",
+     "new_line": "p: The word {0} also changes its tone. Before the fourth tone it has the second tone: {1}. Before the other tones it has the fourth tone: {2}. || 一 [yī] || 一个 [yī gè] → [yí gè] || 一本 [yī běn] → [yì běn]\np: In dates and at the end of a word it does not change: {0}. || 一月 [yīyuè], 十一 [shíyī]"
+    },
+    {
+     "lesson": "letters4",
+     "severity": "minor",
+     "line": "p: A part of a word can end in a vowel or in one of these sounds: {0}. || [n, ng]",
+     "problem": "Incomplete: the same lesson then teaches words that end in r (二 [èr], 一点儿 [yīdiǎnr]). The possible sounds at the end are n, ng and r.",
+     "new_line": "p: A part of a word can end in a vowel or in one of these sounds: {0}. || [n, ng, r]"
+    },
+    {
+     "lesson": "letters4",
+     "severity": "minor",
+     "line": "p: Some words have a light {0} at the end: {1}. || [r] || 一点儿 [yīdiǎnr]",
+     "problem": "The reading help alone gives a wrong sound: in 点儿 the n is not spoken (the word sounds like 'diar'). 一点儿 and 点儿 come back in many sentences of the course (我想喝点儿水, 说慢一点儿), so the learner needs this.",
+     "new_line": "p: Some words have a light {0} at the end: {1}. || [r] || 一点儿 [yīdiǎnr]\np: Before this {0}, the letter {1} is not spoken: {2}. || [r] || [n] || 一点儿 [yīdiǎnr]"
+    },
+    {
+     "lesson": "story",
+     "severity": "minor",
+     "line": "r: 想出 [xiǎngchū] | ~to have an idea | 石头 [shítou] | =nature:stone",
+     "problem": "The meaning is not right: 想出 is 'to think of, to come up with' and needs a thing after it (想出了一个办法). The idea is 办法, which stands with its own meaning in the line above; with both meanings the learner reads 'had an idea an idea'.",
+     "new_line": "r: 想出 [xiǎngchū] | ~to think of something new | 石头 [shítou] | =nature:stone"
+    }
+   ],
+   "missing": [
+    "离 for a distance (我家离学校很近。离这里远吗？, A1). Two shared sentences have it (home:3, travel:6; the second one is an example in the lesson yesno), but no lesson explains it. The lesson going teaches only 从 … 到 ….",
+    "觉得 to say what somebody thinks or feels (我觉得这个包很贵。, A2). It stands in an example of the lesson join (feelings:4) without an explanation; the shared sentence 'Use {0} to say what somebody thinks or says' is not used.",
+    "The question 几点 (现在几点？你几点起床？) as a rule in the lesson time; it is only in one example, and the lesson has no question about it.",
+    "How often: 一次, 两次 and their place after the verb (这种药一天吃两次。, A2).",
+    "有点儿 before a describing word for something that is not so good (有点儿贵, 有点儿累) and the difference from 一点儿 after it (A2).",
+    "The answer to a negative question: 你不喝茶吗？ – 对，我不喝。 (A2). It works in another way than in many languages.",
+    "Asking about age in other situations: 你几岁？ to a small child, 您多大年纪？ to an old person (A1/A2). 你多大？ alone is not polite to an older person."
+   ],
+   "remarks": "All 1297 lines of data/langcourse/lessons/cmn.txt were read, with GUIDE, phrases, eng.txt, the core files, the brief and grammar.txt. A script compared every reading in brackets with its characters, with the core word list and with itself: no wrong reading, no difference in spelling, no wrong number of fragments, exactly one marked answer in every question. The Grambank answers do not contradict a rule of the lessons. The sound descriptions and IPA signs, the parts of signs, the tables, the marked answers and the English meanings are otherwise right. Every \"line\" was checked to stand exactly once in the file. Belonging together: the two lines of past about 没 and 了; the rules for 上 / 下 with their two @keep lines. New sentences may need @keep lines for the check of the shared sentences. Smaller points without a correction: (1) time: the example time:8 (我的生日在五月) has 在 before the month directly after the rule 'We need no small word before the time'; 在 is the verb there, but time:7 would not raise the question. (2) vowels: after b, p, m, f the letter o is really said like uo (玻璃杯 [bōlibēi] = /pwo/); /o/ is the usual simplification. (3) where: 我睡觉在家 and 我看书在学校 are only possible in a contrast of two places, so they were accepted as wrong. (4) hello: 你好 is also normal to a stranger of the same age; 您好 follows the convention of the course. The same result is saved in work folder/cmn/res_lessons_facts.json; helper scripts were written only to the session scratchpad."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "top of the file",
+     "severity": "minor",
+     "line": "@keep a worker | a person, not the activity",
+     "problem": "Three new sentences below (lessons letters3, everyday, join) look like a shared sentence for the check, but they say something else. They need a line with the reason.",
+     "new_line": "@keep a worker | a person, not the activity\n@keep Compare the middle of the tongue near the roof of the mouth and the tongue bent back: {0}. | another place of the tongue than in the shared sentence\n@keep Between two sentences we do not use {0}: {1} | says the opposite of the shared sentence\n@keep The word {0} means \"every\": {1}. | the word for \"every\", not the word for \"also\""
+    },
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "p: Compare the sound without air and the sound with air: {0}. || [ba] – [pa], [da] – [ta]",
+     "problem": "The table shows the letter b with the sound /p/ and the letter p with /pʰ/, and a question asks for /pʰ/. Nothing explains the small sign, so a learner who sees such signs for the first time thinks that the table has a mistake.",
+     "new_line": "p: Compare the sound without air and the sound with air: {0}. || [ba] – [pa], [da] – [ta]\np: The small sign {0} means a strong puff of air: {1}. || ʰ || /pʰ/, /tʰ/"
+    },
+    {
+     "lesson": "letters3",
+     "severity": "minor",
+     "line": "p: Compare the tongue at the teeth and the tongue bent back: {0}. || [za] – [zha], [ca] – [cha], [sa] – [sha]",
+     "problem": "Missing: the pairs j - zh, q - ch, x - sh. Learners all over the world mix up these pairs most often, but no lesson compares them. Only z, c, s are compared with zh, ch, sh.",
+     "new_line": "p: Compare the tongue at the teeth and the tongue bent back: {0}. || [za] – [zha], [ca] – [cha], [sa] – [sha]\np: Compare the middle of the tongue near the roof of the mouth and the tongue bent back: {0}. || [jia] – [zha], [qia] – [cha], [xia] – [sha]"
+    },
+    {
+     "lesson": "sounds",
+     "severity": "serious",
+     "line": "p: The word {0} also changes its tone: {1}. || 一 [yī] || 一个 [yī gè] → [yí gè], 一本 [yī běn] → [yì běn]",
+     "problem": "The rule is not given. The learner sees two different changes and cannot know when each one comes. This word stands in almost every lesson, and the reading help always shows the first tone, so the learner needs the rule here.",
+     "new_line": "p: Before a word with the fourth tone, {0} has the second tone: {1}. || 一 [yī] || 一个 [yī gè] → [yí gè]\np: Before a word with another tone, {0} has the fourth tone: {1}. || 一 [yī] || 一本 [yī běn] → [yì běn], 一天 [yī tiān] → [yì tiān]\np: When we count, in dates and at the end of a word, {0} keeps the first tone: {1}. || 一 [yī] || 一月 [yīyuè], 十一 [shíyī], 星期一 [xīngqīyī]"
+    },
+    {
+     "lesson": "sounds",
+     "severity": "minor",
+     "line": "r: 鸡 [jī] | =animals:chicken | 七 [qī] | 7",
+     "problem": "The pair q - ch (the same tone, a different meaning) is missing in the lesson for difficult sounds. Both words are known already.",
+     "new_line": "r: 鸡 [jī] | =animals:chicken | 七 [qī] | 7\nr: 七 [qī] | 7 | 吃 [chī] | =actions:eat"
+    },
+    {
+     "lesson": "sounds",
+     "severity": "minor",
+     "line": "q: ~How do you say these words together: {0}? | [bú shì]* | [bū shì] | [bǔ shí] || 不是 [?]",
+     "problem": "Practice for the rule about the word for one and for the pair q - ch (see the corrections above).",
+     "new_line": "q: ~How do you say these words together: {0}? | [bú shì]* | [bū shì] | [bǔ shí] || 不是 [?]\nq: ~How do you say these words together: {0}? | [yì běn]* | [yí běn] | [yǐ běn] || 一本 [?]\nq: ~How do you read this word: {0}? | [chī]* | [qī] | [cī] || 吃 [?]"
+    },
+    {
+     "lesson": "signs1",
+     "severity": "minor",
+     "line": "p: These letters look similar. Look for the small difference: {0}. || 人 [rén], 大 [dà], 天 [tiān]; 日 [rì], 月 [yuè]",
+     "problem": "Misleading table below: it gives 口 as \"mouth\", 女 as \"woman\", 子 as \"child\" and 木 as \"tree, wood\", as if these were the everyday words. In a sentence they are not used like this. The learner also meets 嘴 for \"mouth\" and 树 for \"tree\" and does not know which one to say.",
+     "new_line": "p: These letters look similar. Look for the small difference: {0}. || 人 [rén], 大 [dà], 天 [tiān]; 日 [rì], 月 [yuè]\np: Some signs rarely stand alone as words today. In a sentence we use another word: {0}. || 口 [kǒu] – 嘴 [zuǐ], 女 [nǚ] – 女人 [nǚrén], 子 [zǐ] – 孩子 [háizi], 木 [mù] – 树 [shù]"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "r: 推 [tuī] | ~to push | 拉 [lā] | ~to pull",
+     "problem": "phrases.txt has the cells \"push\" and \"pull\"; the French and the Indonesian course use them. Then no new translation is needed.",
+     "new_line": "r: 推 [tuī] | ~push | 拉 [lā] | ~pull"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "r: 欢迎 [huānyíng] | =greetings:welcome | 不客气 [bù kèqi] | =greetings:you are welcome",
+     "problem": "Missing basics: 不好意思 (small sorry, excuse me) is taught nowhere, although people say it much more often than 对不起. 请问 is taught only in the last lesson but one, although a beginner needs it for the first question to a stranger.",
+     "new_line": "r: 欢迎 [huānyíng] | =greetings:welcome | 不客气 [bù kèqi] | =greetings:you are welcome\nr: 请问 [qǐngwèn] | =greetings:excuse me | 不好意思 [bù hǎoyìsi] | ~sorry, excuse me (for a small thing)"
+    },
+    {
+     "lesson": "thisthat",
+     "severity": "minor",
+     "line": "m: 这个们人 [zhège men rén] => 这些人 [zhèxiē rén] || Here we need {0}, not {1}. || 这些 [zhèxiē] || 这个 [zhège]",
+     "problem": "Nobody makes this mistake, so it teaches nothing. A real mistake: learners whose language puts \"this\" after the thing (for example Indonesian, Swahili, Hausa) say it in that order here too, and the lesson does not warn them.",
+     "new_line": "m: 我买苹果这个。 [Wǒ mǎi píngguǒ zhège.] => 我买这个苹果。 [Wǒ mǎi zhège píngguǒ.] || The word order is wrong."
+    },
+    {
+     "lesson": "thisthat",
+     "severity": "minor",
+     "line": "q: ___是茶。 [___ shì chá.] (👇) | 这 [Zhè]* | 们 [Men] | 个 [Gè]",
+     "problem": "Too easy: the two wrong answers cannot stand at the beginning of a sentence, so the question does not test the goal (near or far). A shared question tests near and far, and one and many.",
+     "new_line": "q: ~You have one flower in your hand. What do you say? | 这是花。 [Zhè shì huā.]* | 那是花。 [Nà shì huā.] | 这些是花。 [Zhèxiē shì huā.]"
+    },
+    {
+     "lesson": "things",
+     "severity": "minor",
+     "line": "p: To show clearly which thing you mean, use {0}: {1}. || 这个 [zhège], 那个 [nàge] || 这个包 [zhège bāo]",
+     "problem": "phrases.txt has a sentence for this (rule 4 of GUIDE.md).",
+     "new_line": "p: To say which person or thing you mean, use {0}: {1} || 这个 [zhège], 那个 [nàge] || 我买这个包。 [Wǒ mǎi zhège bāo.]"
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "p: To say who owns a thing, put {0} between the owner and the thing: {1}. || 的 [de] || 我的书 [wǒ de shū], 阿米娜的包 [Āmǐnà de bāo]",
+     "problem": "The sentence \"We also use it to say ...\" stands at the end, directly after the line about 谁的. So \"it\" points to the word for \"whose\", and that is false. It must stand directly after the line about 的 (the line at the end is deleted in the next correction).",
+     "new_line": "p: To say who owns a thing, put {0} between the owner and the thing: {1}. || 的 [de] || 我的书 [wǒ de shū], 阿米娜的包 [Āmǐnà de bāo]\np: We also use it to say what a thing is part of or what it is made of: {0}. || 学校的门 [xuéxiào de mén], 木头的椅子 [mùtou de yǐzi]"
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "p: We also use it to say what a thing is part of or what it is made of: {0}. || 学校的门 [xuéxiào de mén], 木头的椅子 [mùtou de yǐzi]",
+     "problem": "Moved: it now stands directly after the line about 的 (see the correction above). Delete it here at the end of the explanation.",
+     "new_line": ""
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "r: 爷爷 [yéye] | =people:grandfather | 奶奶 [nǎinai] | =people:grandmother",
+     "problem": "Two gaps in the family words: 爷爷 and 奶奶 are only the parents of the father, and nothing says so. 兄弟 (brothers in general) is used in the examples of the lessons many and have (people:2), but it is explained nowhere, and the table has other words for brothers.",
+     "new_line": "r: 爷爷 [yéye] | =people:grandfather | 奶奶 [nǎinai] | =people:grandmother\nr: 外公 [wàigōng] | ~the father of the mother | 外婆 [wàipó] | ~the mother of the mother\nr: 兄弟 [xiōngdì] | ~brothers (older and younger) | 姐妹 [jiěmèi] | ~sisters (older and younger)"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "p: With {0} the answer sounds softer: {1} || 不太 [bù tài] || 这个包不太大。 [Zhège bāo bù tài dà.]",
+     "problem": "The meaning of 不太 is not given, and the sentence is not an answer. The learner knows 太 only as \"more than we want\" and will understand \"not too big\".",
+     "new_line": "p: Use {0} for \"not very\": {1} || 不太 [bù tài] || 这个包不太大。 [Zhège bāo bù tài dà.]"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "r: 我有钱。 [Wǒ yǒu qián.] | 我没有钱。 [Wǒ méiyǒu qián.]",
+     "problem": "Missing basic: how to say \"nobody\" is taught nowhere. It is easy to build here.",
+     "new_line": "r: 我有钱。 [Wǒ yǒu qián.] | 我没有钱。 [Wǒ méiyǒu qián.]\nr: 有人在家。 [Yǒu rén zài jiā.] | 没有人在家。 [Méiyǒu rén zài jiā.]"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "e: 今天不冷。 [Jīntiān bù lěng.] => It is not cold today.",
+     "problem": "Gives the meaning of the new line in the table (see the correction above).",
+     "new_line": "e: 今天不冷。 [Jīntiān bù lěng.] => It is not cold today.\ne: 没有人在家。 [Méiyǒu rén zài jiā.] => Nobody is at home."
+    },
+    {
+     "lesson": "yesno",
+     "severity": "serious",
+     "line": "p: Short answers are {0} and {1}. || 是的 [shì de] || 不是 [bù shì]",
+     "problem": "Misleading without the condition: the learner will answer 不是 to every question (你喝茶吗？不是。), and that is wrong. The third question of this lesson even counts 不是 as a wrong answer to 你有姐姐吗, but no line explains why.",
+     "new_line": "p: When the question has {0}, the short answers are {1} and {2}. || 是 [shì] || 是的 [shì de] || 不是 [bù shì]"
+    },
+    {
+     "lesson": "yesno",
+     "severity": "minor",
+     "line": "p: To ask the same question back, use {0}: {1} || 呢 [ne] || 我很好，你呢？ [Wǒ hěn hǎo, nǐ ne?]",
+     "problem": "Missing basic: 对 (right, yes) is one of the most frequent words in every talk, but no lesson teaches it. The shared sentence about asking if something is right fits exactly.",
+     "new_line": "p: To ask the same question back, use {0}: {1} || 呢 [ne] || 我很好，你呢？ [Wǒ hěn hǎo, nǐ ne?]\np: To ask if something is right, put {0} at the end: {1} || 对吗 [duì ma] || 你是老师，对吗？ [Nǐ shì lǎoshī, duì ma?]"
+    },
+    {
+     "lesson": "yesno",
+     "severity": "minor",
+     "line": "e: 我是学生，你呢？ [Wǒ shì xuésheng, nǐ ne?] => I am a student. And you?",
+     "problem": "Shows the question and the answer with 对 and their meaning (see the correction above).",
+     "new_line": "e: 我是学生，你呢？ [Wǒ shì xuésheng, nǐ ne?] => I am a student. And you?\ne: 你是老师，对吗？对，我是老师。 [Nǐ shì lǎoshī, duì ma? Duì, wǒ shì lǎoshī.] => You are a teacher, right? Yes, I am a teacher."
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "r: 怎么 [zěnme] | ~the way | 这个词怎么读？ [Zhège cí zěnme dú?]",
+     "problem": "Missing basic: 怎么样 (what is it like, how is it) is a question word of the first weeks. The course uses it in the shared sentences, but no lesson explains it, and the learner takes it for 怎么.",
+     "new_line": "r: 怎么 [zěnme] | ~the way | 这个词怎么读？ [Zhège cí zěnme dú?]\nr: 怎么样 [zěnmeyàng] | ~what something is like | 今天天气怎么样？ [Jīntiān tiānqì zěnmeyàng?]"
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "ex: questions:1, questions:2, questions:3, questions:4, people:5, questions:9",
+     "problem": "Shows the meaning of the new line in the table (see the correction above).",
+     "new_line": "ex: questions:1, questions:2, questions:3, questions:4, people:5, questions:9, weather:1"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "p: After {0} we often add {1} before the verb: {2} || 每天 [měi tiān] || 都 [dōu] || 我每天都工作。 [Wǒ měi tiān dōu gōngzuò.]",
+     "problem": "Missing basic: the word for \"every\". The learner sees only 每天 as one piece, but 每个星期 and 每年 are answers in the questions of the lessons past and future.",
+     "new_line": "p: The word {0} means \"every\": {1}. || 每 [měi] || 每天 [měi tiān], 每年 [měi nián], 每个星期 [měi gè xīngqī]\np: After {0} we often add {1} before the verb: {2} || 每天 [měi tiān] || 都 [dōu] || 我每天都工作。 [Wǒ měi tiān dōu gōngzuò.]"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "p: To say that something never happens, add {0}: {1} || 从来不 [cónglái bù] || 他从来不吃肉。 [Tā cónglái bù chī ròu.]",
+     "problem": "Missing basic: how to say \"nothing\" is taught nowhere. The parts of it (什么, 都, 不) are all known here.",
+     "new_line": "p: To say that something never happens, add {0}: {1} || 从来不 [cónglái bù] || 他从来不吃肉。 [Tā cónglái bù chī ròu.]\np: To say \"nothing\", use {0}: {1} || 什么都不 [shénme dōu bù] || 他早上什么都不吃。 [Tā zǎoshang shénme dōu bù chī.]"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "r: 看书 [kàn shū] | =actions:read | 学习 [xuéxí] | =actions2:study",
+     "problem": "吃饭 is used from the next lesson on in explanations, mistakes and questions, always without a meaning. It is explained only in lesson twoverbs. 上班 stands in the sentence actions:2 of lesson going and is explained nowhere.",
+     "new_line": "r: 看书 [kàn shū] | =actions:read | 学习 [xuéxí] | =actions2:study\nr: 吃饭 [chīfàn] | ~to eat a meal | 上班 [shàngbān] | ~to go to work"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "e: 她有时候做饭。 [Tā yǒushíhou zuòfàn.] => She sometimes cooks.",
+     "problem": "Gives the meaning of the new sentence with \"nothing\" (see the correction above).",
+     "new_line": "e: 她有时候做饭。 [Tā yǒushíhou zuòfàn.] => She sometimes cooks.\ne: 他早上什么都不吃。 [Tā zǎoshang shénme dōu bù chī.] => He eats nothing in the morning."
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: After small words such as {0} they do not change either: {1}. || 给 [gěi], 跟 [gēn] || 给我 [gěi wǒ], 跟他 [gēn tā]",
+     "problem": "Every sentence is translated alone. Here \"they\" has nothing to point to, and a translator can take it for the small words.",
+     "new_line": "p: The words for people also stay the same after small words such as {0}: {1}. || 给 [gěi], 跟 [gēn] || 给我 [gěi wǒ], 跟他 [gēn tā]"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: We say it in the same way for a phone call or a message: {0} || 我给你打电话。 [Wǒ gěi nǐ dǎ diànhuà.]",
+     "problem": "\"It\" and \"in the same way\" point to the line before. Every sentence is translated alone, so the small word must be named.",
+     "new_line": "p: We also use {0} for a phone call or a message: {1} || 给 [gěi] || 我给你打电话。 [Wǒ gěi nǐ dǎ diànhuà.]"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "q: 我___妈妈打电话。 [Wǒ ___ māma dǎ diànhuà.] | 给 [gěi]* | 很 [hěn] | 个 [gè]",
+     "problem": "Too easy: 很 and 个 never stand before a person, so the question can be solved without the lesson. With two verbs as wrong answers the learner must think. (跟 and 的 are not possible as wrong answers, because they are right here too.)",
+     "new_line": "q: 我___妈妈打电话。 [Wǒ ___ māma dǎ diànhuà.] | 给 [gěi]* | 有 [yǒu] | 是 [shì]"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: When there is a zero in the middle of a number, we say {0}: {1}. || 零 [líng] || 105 = 一百零五 [yībǎi líng wǔ]",
+     "problem": "The table ends with 10 000 = 一万, but nothing says that all bigger numbers are built with this word. The learner will say 十千 and 百千. Prices and salaries need these numbers.",
+     "new_line": "p: When there is a zero in the middle of a number, we say {0}: {1}. || 零 [líng] || 105 = 一百零五 [yībǎi líng wǔ]\np: There is a special word for 10 000: {0}. We build the bigger numbers with it: {1}. || 万 [wàn] || 20 000 = 两万 [liǎngwàn], 100 000 = 十万 [shíwàn]"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: To ask how old somebody is, say {0} || 你多大？ [Nǐ duō dà?]",
+     "problem": "Missing: the everyday question to a child, 你几岁. The word 几 for small numbers is known from lesson questions.",
+     "new_line": "p: To ask how old somebody is, say {0} || 你多大？ [Nǐ duō dà?]\np: To ask a child how old he or she is, say {0} || 你几岁？ [Nǐ jǐ suì?]"
+    },
+    {
+     "lesson": "measure",
+     "severity": "minor",
+     "line": "r: 把 [bǎ] | ~for chairs, knives and umbrellas | 一把椅子 [yī bǎ yǐzi]",
+     "problem": "顶 (lessons have and now), 副 (question in lesson now) and 部 (lessons past, aspect, focus) are used in examples and questions, but the course explains them nowhere.",
+     "new_line": "r: 把 [bǎ] | ~for chairs, knives and umbrellas | 一把椅子 [yī bǎ yǐzi]\nr: 顶 [dǐng] | ~for hats | 一顶帽子 [yī dǐng màozi]\nr: 副 [fù] | ~for glasses that you wear | 一副眼镜 [yī fù yǎnjìng]\nr: 部 [bù] | ~for films | 一部电影 [yī bù diànyǐng]"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "p: After the name of a country or a city we do not use {0}: {1} || 里 [li] || 他在肯尼亚。 [Tā zài Kěnníyà.]",
+     "problem": "The lesson shows 在学校 and 在银行 without a place word, but the third mistake says that 在桌子 is wrong. The learner cannot see the difference between a place and a thing, because no line explains it.",
+     "new_line": "p: After the name of a country or a city we do not use {0}: {1} || 里 [li] || 他在肯尼亚。 [Tā zài Kěnníyà.]\np: With words for places such as {0} we can leave out {1}: {2} || 学校 [xuéxiào], 银行 [yínháng] || 里 [li] || 她在银行。 [Tā zài yínháng.]"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "r: 旁边 [pángbiān] | ~next to | 在银行旁边 [zài yínháng pángbiān]",
+     "problem": "Missing basic: left and right as places. The answer to \"Where is the toilet?\" is very often 在左边 or 在右边. The words are in the shared list, but no lesson shows how to use them.",
+     "new_line": "r: 旁边 [pángbiān] | ~next to | 在银行旁边 [zài yínháng pángbiān]\nr: 左边 [zuǒbian] | =travel:left | 在银行左边 [zài yínháng zuǒbian]\nr: 右边 [yòubian] | =travel:right | 在银行右边 [zài yínháng yòubian]"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "p: To name the beginning and the end of a way, use {0}: {1} || 从 … 到 … [cóng … dào …] || 从我家到学校很近。 [Cóng wǒ jiā dào xuéxiào hěn jìn.]",
+     "problem": "Missing basic: 离, the normal word for the distance between two places. Two shared sentences use it (home:3, travel:6; the second one stands in lesson yesno), but no lesson explains it.",
+     "new_line": "p: To name the beginning and the end of a way, use {0}: {1} || 从 … 到 … [cóng … dào …] || 从我家到学校很近。 [Cóng wǒ jiā dào xuéxiào hěn jìn.]\np: To say how far one place is from another, use {0}: {1} || 离 [lí] || 我家离学校很近。 [Wǒ jiā lí xuéxiào hěn jìn.]"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "ex: travel:3, travel:2, actions:2, greetings:6, greetings:7",
+     "problem": "Shows the meaning of the new sentence with 离 (see the correction above).",
+     "new_line": "ex: travel:3, travel:2, actions:2, greetings:6, greetings:7, home:3"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "m: 我去回家。 [Wǒ qù huí jiā.] => 我回家。 [Wǒ huí jiā.] || Here we do not need {0}. || 去 [qù]",
+     "problem": "The typical mistake with the distance: learners use the word for \"from\" (see the correction above).",
+     "new_line": "m: 我去回家。 [Wǒ qù huí jiā.] => 我回家。 [Wǒ huí jiā.] || Here we do not need {0}. || 去 [qù]\nm: 我家从学校很近。 [Wǒ jiā cóng xuéxiào hěn jìn.] => 我家离学校很近。 [Wǒ jiā lí xuéxiào hěn jìn.] || Here we need {0}, not {1}. || 离 [lí] || 从 [cóng]"
+    },
+    {
+     "lesson": "going",
+     "severity": "minor",
+     "line": "q: 他___银行来。 [Tā ___ yínháng lái.] | 从 [cóng]* | 的 [de] | 很 [hěn]",
+     "problem": "Too easy: 的 and 很 are impossible before any place. The small words of this lesson and of lesson me are better wrong answers.",
+     "new_line": "q: 他___银行来。 [Tā ___ yínháng lái.] | 从 [cóng]* | 坐 [zuò] | 给 [gěi]"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: Use {0} for the time on the clock, and {1} to say how long: {2}. || 点 [diǎn] || 小时 [xiǎoshí] || 两点 [liǎng diǎn] (2:00), 两个小时 [liǎng gè xiǎoshí]",
+     "problem": "Missing basic: the learner can say how long, but the question for it (多长时间) is taught nowhere.",
+     "new_line": "p: Use {0} for the time on the clock, and {1} to say how long: {2}. || 点 [diǎn] || 小时 [xiǎoshí] || 两点 [liǎng diǎn] (2:00), 两个小时 [liǎng gè xiǎoshí]\np: To ask how long something takes, say {0} || 要多长时间？ [Yào duō cháng shíjiān?]"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: For a date we say the month first, then the day: {0} || 五月三号 [wǔyuè sān hào]",
+     "problem": "Missing: how to say a year. It is not built like the other numbers, so a learner will say 二千零二十六年 for the year in a date of birth.",
+     "new_line": "p: For a date we say the month first, then the day: {0} || 五月三号 [wǔyuè sān hào]\np: The year comes first. We say every digit alone and add {0}: {1} || 年 [nián] || 二零二六年五月三号 [èr líng èr liù nián wǔyuè sān hào]"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "ex: time:1, time:2, time:3, time:4, time:8, food:7",
+     "problem": "Example with its meaning for the question about how long (see the correction above).",
+     "new_line": "ex: time:1, time:2, time:3, time:4, time:8, food:7\ne: 坐火车要多长时间？两个小时。 [Zuò huǒchē yào duō cháng shíjiān? Liǎng gè xiǎoshí.] => How long does it take by train? Two hours."
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "ex: actions:6, freetime:5, animals:6, actions:4, actions2:1, health:7",
+     "problem": "停车 is used in this lesson and in lesson please (这里不能停车, 禁止停车) without a meaning. The short answer 可以, which people give all the time, is not shown either.",
+     "new_line": "ex: actions:6, freetime:5, animals:6, actions:4, actions2:1, health:7\ne: 我可以坐这里吗？可以。 [Wǒ kěyǐ zuò zhèlǐ ma? Kěyǐ.] => Can I sit here? Yes, you can.\ne: 这里不能停车。 [Zhèlǐ bù néng tíngchē.] => You must not park a car here."
+    },
+    {
+     "lesson": "please",
+     "severity": "minor",
+     "line": "p: To make it more friendly, we often add {0}: {1} || 一下 [yīxià] || 请等一下。 [Qǐng děng yīxià.]",
+     "problem": "Translated alone, \"it\" points to nothing.",
+     "new_line": "p: To make an order more friendly, we often add {0}: {1} || 一下 [yīxià] || 请等一下。 [Qǐng děng yīxià.]"
+    },
+    {
+     "lesson": "now",
+     "severity": "minor",
+     "line": "p: We can also use only {0}: {1} || 在 [zài] || 她在做饭。 [Tā zài zuòfàn.]",
+     "problem": "The learner knows 在 only as the word for a place. Nothing says that it has another meaning before a verb, so 她在做饭 is confusing. Lesson future explains the two meanings of 会 in the same way.",
+     "new_line": "p: You already know {0} for a place. Before a verb it shows that something is happening now: {1} || 在 [zài] || 她在学校。她在做饭。 [Tā zài xuéxiào. Tā zài zuòfàn.]"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "p: The word {0} before a time means \"last\": {1}. || 上 [shàng] || 上个星期 [shàng gè xīngqī], 上个月 [shàng gè yuè]",
+     "problem": "Missing basic: \"three days ago\" is taught nowhere. Other courses already have a sentence for it, so no new translation is needed.",
+     "new_line": "p: The word {0} before a time means \"last\": {1}. || 上 [shàng] || 上个星期 [shàng gè xīngqī], 上个月 [shàng gè yuè]\np: To say how long ago it was, use {0}: {1} || … 前 [… qián] || 三天前我买了一个包。 [Sān tiān qián wǒ mǎile yī gè bāo.]"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "e: 她昨天没来。 [Tā zuótiān méi lái.] => She did not come yesterday.",
+     "problem": "Example with its meaning for \"ago\" (see the correction above).",
+     "new_line": "e: 她昨天没来。 [Tā zuótiān méi lái.] => She did not come yesterday.\ne: 她三天前买了两张票。 [Tā sān tiān qián mǎile liǎng zhāng piào.] => She bought two tickets three days ago."
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "p: The difference stands after the describing word: {0} || 这个包比那个贵一点儿。这个包比那个贵十块。 [Zhège bāo bǐ nàge guì yīdiǎnr. Zhège bāo bǐ nàge guì shí kuài.]",
+     "problem": "Missing: 有点儿. The learner knows only 一点儿 for \"a little\" and will say 这个包一点儿贵, one of the most common mistakes of beginners.",
+     "new_line": "p: The difference stands after the describing word: {0} || 这个包比那个贵一点儿。这个包比那个贵十块。 [Zhège bāo bǐ nàge guì yīdiǎnr. Zhège bāo bǐ nàge guì shí kuài.]\np: When something is a little more than we want, put {0} before the describing word: {1} || 有点儿 [yǒudiǎnr] || 这个包有点儿贵。 [Zhège bāo yǒudiǎnr guì.]"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "m: 火车快比公交车。 [Huǒchē kuài bǐ gōngjiāochē.] => 火车比公交车快。 [Huǒchē bǐ gōngjiāochē kuài.] || The word order is wrong.",
+     "problem": "The typical mistake with the two words for \"a little\" (see the correction above).",
+     "new_line": "m: 火车快比公交车。 [Huǒchē kuài bǐ gōngjiāochē.] => 火车比公交车快。 [Huǒchē bǐ gōngjiāochē kuài.] || The word order is wrong.\nm: 这个包一点儿贵。 [Zhège bāo yīdiǎnr guì.] => 这个包有点儿贵。 [Zhège bāo yǒudiǎnr guì.] || Here we need {0}, not {1}. || 有点儿 [yǒudiǎnr] || 一点儿 [yīdiǎnr]"
+    },
+    {
+     "lesson": "join",
+     "severity": "serious",
+     "line": "p: The word {0} joins two words. Between two sentences we use {1}: {2} || 和 [hé] || 也 [yě] || 我喝茶，他也喝茶。 [Wǒ hē chá, tā yě hē chá.]",
+     "problem": "Misleading: \"Between two sentences we use 也\" tells the learner to put 也 between the sentences (我喝茶，也他喝茶). It stands before the verb, and it is only right when the second part says the same thing. In the first mistake of this lesson (我喝茶，他喝咖啡) there is no 也 at all, so the lesson contradicts its own rule.",
+     "new_line": "p: The word {0} joins two things: {1} || 和 [hé] || 我喝茶和咖啡。 [Wǒ hē chá hé kāfēi.]\np: Between two sentences we do not use {0}: {1} || 和 [hé] || 我喝茶，他喝咖啡。 [Wǒ hē chá, tā hē kāfēi.]"
+    },
+    {
+     "lesson": "join",
+     "severity": "serious",
+     "line": "p: The word {0} means \"also\": {1} || 也 [yě] || 我也是学生。 [Wǒ yě shì xuésheng.]",
+     "problem": "The place of 也 is not explained, but the second mistake (也我是学生) tests it. The sentence for it is already used in lesson if.",
+     "new_line": "p: The word {0} means \"also\": {1} || 也 [yě] || 我也是学生。 [Wǒ yě shì xuésheng.]\np: The word {0} stands after the person and before the verb: {1} || 也 [yě] || 我喝茶，他也喝茶。 [Wǒ hē chá, tā yě hē chá.]"
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "p: After these words the order in the sentence stays the same.",
+     "problem": "Missing basic: how to say what somebody thinks or says (觉得, 说). 觉得 stands in the example feelings:4 of this lesson without an explanation. The shared sentence for it is not used. There is no word for \"that\" here, and the example shows it.",
+     "new_line": "p: After these words the order in the sentence stays the same.\np: Use {0} to say what somebody thinks or says: {1} || 觉得 [juéde], 说 [shuō] || 我觉得这个包很贵。他说他很累。 [Wǒ juéde zhège bāo hěn guì. Tā shuō tā hěn lèi.]"
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "ex: describing:3, colours:8, smallwords:6, smallwords:7, feelings:4, actions:6",
+     "problem": "Example with its meaning for 觉得 (see the correction above).",
+     "new_line": "ex: describing:3, colours:8, smallwords:6, smallwords:7, feelings:4, actions:6\ne: 我觉得这个汤很好喝。 [Wǒ juéde zhège tāng hěn hǎohē.] => I think that this soup is delicious."
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "q: 我在家，___我生病了。 [Wǒ zài jiā, ___ wǒ shēngbìng le.] | 因为 [yīnwèi]* | 所以 [suǒyǐ] | 或者 [huòzhě]",
+     "problem": "Rule 10 of GUIDE.md: with 所以 the sentence is correct and possible too (I was at home, so I became ill). Reason and result must not be exchangeable.",
+     "new_line": "q: 我很饿，___我没吃早饭。 [Wǒ hěn è, ___ wǒ méi chī zǎofàn.] | 因为 [yīnwèi]* | 所以 [suǒyǐ] | 或者 [huòzhě]"
+    },
+    {
+     "lesson": "if",
+     "severity": "minor",
+     "line": "p: These words stand at the end of the first part of the sentence, not at the beginning.",
+     "problem": "\"These words\" points to nothing when the sentence is translated alone. In lesson if it can also be understood as 如果 and 就, and then it is false.",
+     "new_line": "p: The words {0} stand at the end of the first part of the sentence, not at the beginning. || 的时候 [de shíhou]"
+    },
+    {
+     "lesson": "if",
+     "severity": "serious",
+     "line": "m: 如果下雨，就我在家。 [Rúguǒ xià yǔ, jiù wǒ zài jiā.] => 如果下雨，我就在家。 [Rúguǒ xià yǔ, wǒ jiù zài jiā.] || The word {0} stands after the person and before the verb: {1} || 就 [jiù] || 我就在家。 [Wǒ jiù zài jiā.]",
+     "problem": "Rule 10 of GUIDE.md: 就 before the person means \"only\", so the \"wrong\" sentence has a correct meaning (If it rains, only I am at home). A learner from another language also puts the word for \"then\" at the end, and that is wrong in every situation.",
+     "new_line": "m: 如果下雨，我在家就。 [Rúguǒ xià yǔ, wǒ zài jiā jiù.] => 如果下雨，我就在家。 [Rúguǒ xià yǔ, wǒ jiù zài jiā.] || The word {0} stands after the person and before the verb: {1} || 就 [jiù] || 我就在家。 [Wǒ jiù zài jiā.]"
+    },
+    {
+     "lesson": "twoverbs",
+     "severity": "serious",
+     "line": "q: 我听___懂，请您再说一遍。 [Wǒ tīng ___ dǒng, qǐng nín zài shuō yī biàn.] | 不 [bu]* | 得 [de] | 是 [shì]",
+     "problem": "Two possible answers: 我听得懂，请您再说一遍 is a correct sentence too (I can understand it; please say it once more). The first part must decide.",
+     "new_line": "q: 这个词太难了，我听___懂。 [Zhège cí tài nán le, wǒ tīng ___ dǒng.] | 不 [bu]* | 得 [de] | 是 [shì]"
+    },
+    {
+     "lesson": "focus",
+     "severity": "minor",
+     "line": "p: We use it when both people already know that it happened. Only the time, the place or the way is new.",
+     "problem": "\"It\" is used for two different things, and \"the way\" can be translated as \"the road\". Translated alone, the sentence cannot be understood.",
+     "new_line": "p: We use {0} when both people already know that something happened. Only the time, the place or how it happened is new. || 是 … 的 [shì … de]"
+    },
+    {
+     "lesson": "focus",
+     "severity": "minor",
+     "line": "q: ~Which question asks about the way? | 你是怎么来的？ [Nǐ shì zěnme lái de?]* | 你是什么时候来的？ [Nǐ shì shénme shíhou lái de?] | 你是从哪里来的？ [Nǐ shì cóng nǎlǐ lái de?]",
+     "problem": "Ambiguous: \"the way\" also means the road, and then 你是从哪里来的 is a possible answer. In many languages the translator must choose one of the two meanings.",
+     "new_line": "q: ~You want to know if your friend came by train, by bus or on foot. What do you ask? | 你是怎么来的？ [Nǐ shì zěnme lái de?]* | 你是什么时候来的？ [Nǐ shì shénme shíhou lái de?] | 你是从哪里来的？ [Nǐ shì cóng nǎlǐ lái de?]"
+    },
+    {
+     "lesson": "story",
+     "severity": "minor",
+     "line": "p: When we say a describing word twice, the picture becomes livelier: {0}. || 高高的水罐 [gāogāo de shuǐguàn]",
+     "problem": "Vague: which picture? Translated literally, it says something about a drawing. Say what the form does.",
+     "new_line": "p: When we say a describing word twice, the description becomes stronger: {0}. || 高高的水罐 [gāogāo de shuǐguàn]"
+    },
+    {
+     "lesson": "story",
+     "severity": "minor",
+     "line": "p: The word {0} before the verb shows how somebody does something: {1}. || 地 [de] || 一个一个地放 [yī gè yī gè de fàng]",
+     "problem": "This is the third word with the reading de, and nothing says that they are three different signs (的 in lesson mine, 得 in lesson can). The learner sees the same reading and mixes them up. A shared sentence fits.",
+     "new_line": "p: The word {0} before the verb shows how somebody does something: {1}. || 地 [de] || 一个一个地放 [yī gè yī gè de fàng]\np: These forms are written in different ways, but they sound the same: {0}. || 的 [de], 得 [de], 地 [de]"
+    }
+   ],
+   "missing": [
+    "The rule for the tone changes of 一 (lines given in lesson sounds)",
+    "The pairs j - zh, q - ch, x - sh compared (lines given in lessons letters3 and sounds)",
+    "对 and 对吗: right, yes, is that right? (lines given in lesson yesno)",
+    "怎么样: what is it like, how is it? (line given in lesson questions)",
+    "不好意思 for a small sorry, and 请问 from the beginning (line given in lesson hello)",
+    "Nobody and nothing: 没有人, 什么都不 (lines given in lessons no and everyday)",
+    "每: every (line given in lesson everyday)",
+    "The parents of the mother, and brothers or sisters in general: 外公, 外婆, 兄弟, 姐妹 (lines given in lesson have)",
+    "离 for the distance between two places (lines given in lesson going)",
+    "Left and right as places: 在左边, 在右边 (lines given in lesson where)",
+    "The question about how long: 多长时间 (lines given in lesson time)",
+    "How to say a year (line given in lesson time)",
+    "The age question to a child: 你几岁, and numbers from 10 000 with 万 (lines given in lesson numbers)",
+    "Ago: 三天前 (lines given in lesson past)",
+    "觉得 and 说: what somebody thinks or says (lines given in lesson join)",
+    "有点儿: a little too much (lines given in lesson compare)"
+   ],
+   "remarks": "I read all 47 lessons of cmn.txt and the basis files. The course is good: the order of the sounds and signs is sensible, the readings follow the convention, the grammar goes from easy to difficult, and most questions have one clear answer. Weak points: a rule without its condition (yesno), a rule that is only shown (sounds, the word for one), a rule that contradicts the examples of its lesson (join), one 'wrong' sentence that can be right (if), one question with two right answers (twoverbs), small words such as 'it', 'they' and 'these words' that point to another line although every sentence is translated alone (me, please, if, focus, mine), and about 16 missing basics. Test: I applied all 61 corrections together to a temporary copy in the scratchpad and ran lesson_check --no-model: 0 form errors, 0 open flags, 256 questions. The check of the meanings with the translation model was not run, and no native speaker has seen the new sentences. cmn.txt itself was not changed. Besides the JSON file work folder/cmn/res_lessons_teaching.json I wrote only temporary files in the scratchpad. These corrections belong together: mine (the first one adds the line that the second one deletes; delete first), sounds (rule, table, questions), no (table and example), yesno (rule and example with 对), questions (row and ex), everyday (rule and example for nothing), going (rule, ex, mistake), time (question and example), past (rule and example), compare (rule and mistake), join (the lines about 和 and 也; rule and example with 觉得). The first correction (@keep lines) is needed only if the new sentences in letters3, everyday and join are accepted. With all corrections the lessons time and join have 11 explanation lines each, and numbers, where and going 10. If that is too long, leave out first: the year (time), the numbers with 万 (numbers), 有点儿 (compare). For the parents of the mother, people in the north say 姥爷 and 姥姥; 外公 and 外婆 are understood everywhere. Many questions have 很, 个 or 吗 as wrong answers, which is easy to guess. I replaced only three such questions, because in many of the others a better wrong answer would be right too (for example 不 for the past, 的 for 得). Not proposed, because it is above A2: the passive with 被. Cosmetic: the empty line before '== now' is missing."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "[shuǐ]",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "[rén]",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "苹果 [píngguǒ]",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "2",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "？",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "树 [shù]",
+     "doubt": ""
+    },
+    {
+     "no": 7,
+     "answer": "糖 [táng]",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "妈妈 [māma]",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "马 [mǎ]",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "书 [shū]",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "树 [shù]",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "[māo]",
+     "doubt": ""
+    },
+    {
+     "no": 13,
+     "answer": "[yú]",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "[huǒ]",
+     "doubt": ""
+    },
+    {
+     "no": 15,
+     "answer": "[niúnǎi]",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "饿 [è]",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "五 [wǔ]",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "[p]",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "[bāo]",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "[tǔdòu]",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "[lái]",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "头 [tóu]",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "飞机 [fēijī]",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "[gǒu]",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "[xiǎo]",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "[ü]",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "[q]",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "七 [qī]",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "狗 [gǒu]",
+     "doubt": ""
+    },
+    {
+     "no": 30,
+     "answer": "[chá]",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "[ròu]",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "嘴 [zuǐ]",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "[sh]",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "十 [shí]",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "四 [sì]",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "风 [fēng]",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "[chuán]",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "[tiān]",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "[yuǎn]",
+     "doubt": ""
+    },
+    {
+     "no": 40,
+     "answer": "二 [èr]",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "床 [chuáng]",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "[ní hǎo]",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "[bú shì]",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "船 [chuán]",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "跑 [pǎo]",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "路 [lù]",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "山 [shān]",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "门 [mén]",
+     "doubt": ""
+    },
+    {
+     "no": 49,
+     "answer": "八 [bā]",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "七 [qī]",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "[yuè]",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "[dà]",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "💧",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "✋",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "🌿",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "马 [mǎ]",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "河 [hé]",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "出口 [chūkǒu]",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "拉 [lā]",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "[rùkǒu]",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "[huǒshān]",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "医院 [yīyuàn]",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "叫 [jiào]",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "谢谢 [xièxie]",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "不客气 [bù kèqi]",
+     "doubt": ""
+    },
+    {
+     "no": 66,
+     "answer": "对不起 [duìbuqǐ]",
+     "doubt": ""
+    },
+    {
+     "no": 67,
+     "answer": "早上好 [zǎoshang hǎo]",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "是 [shì]",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "是 [shì]",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "我们 [wǒmen]",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "她 [tā]",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "您 [nín]",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "这 [Zhè]",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "个 [gè]",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "些 [xiē]",
+     "doubt": ""
+    },
+    {
+     "no": 76,
+     "answer": "这个 [zhège]",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "那个人 [nàge rén]",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "个 [gè]",
+     "doubt": ""
+    },
+    {
+     "no": 79,
+     "answer": "一个 [yī gè]",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "手机 [shǒujī]",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "椅子 [yǐzi]",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "子 [zi]",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "两个 [liǎng gè]",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "学生 [xuésheng]",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "们 [men]",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "些 [xiē]",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "多 [duō]",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "很 [hěn]",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "了 [le]",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "大苹果 [dà píngguǒ]",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "的 [de]",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "的 [de]",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "冷 [lěng]",
+     "doubt": "Answer is clear. Punctuation only: a Western comma stands between Chinese words (小, 热); Chinese text uses ， or ；."
+    },
+    {
+     "no": 94,
+     "answer": "的 [de]",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "阿米娜的 [Āmǐnà de]",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "他的 [tā de]",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "谁的 [shéi de]",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "我妈妈 [wǒ māma]",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "有 [yǒu]",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "没 [méi]",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "弟弟 [dìdi]",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "妹妹 [mèimei]",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "盒子 [hézi]",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "不 [bù]",
+     "doubt": ""
+    },
+    {
+     "no": 105,
+     "answer": "没 [méi]",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "不冷 [bù lěng]",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "不喝 [bù hē]",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "小 [xiǎo]",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "吗 [ma]",
+     "doubt": ""
+    },
+    {
+     "no": 110,
+     "answer": "没 [méi]",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "没有 [Méiyǒu]",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "呢 [ne]",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "不 [bu]",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "谁 [shéi]",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "哪里 [nǎlǐ]",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "为什么 [wèi shénme]",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "什么 [shénme]",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "几个 [jǐ gè]",
+     "doubt": ""
+    },
+    {
+     "no": 119,
+     "answer": "怎么 [zěnme]",
+     "doubt": "Answer is clear. Same sentence as question 254 (duplicate with one other wrong answer)."
+    },
+    {
+     "no": 120,
+     "answer": "都 [dōu]",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "总是 [zǒngshì]",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "早上喝茶 [zǎoshang hē chá]",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "不 [bù]",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "看书 [kàn shū]",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "我们 [wǒmen]",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "给 [gěi]",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "跟 [gēn]",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "我一个苹果 [wǒ yī gè píngguǒ]",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "我 [wǒ]",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "二十四 [èrshísì]",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "四十 [sìshí]",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "一百零五 [yībǎi líng wǔ]",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "岁 [suì]",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "块 [kuài]",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "多少钱 [duōshao qián]",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "本 [běn]",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "只 [zhī]",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "张 [zhāng]",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "双 [shuāng]",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "杯 [bēi]",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "条 [tiáo]",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "在 [zài]",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "下面 [xiàmiàn]",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "有 [yǒu]",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "在家睡觉 [zài jiā shuìjiào]",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "里 [li]",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "坐 [zuò]",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "从 [cóng]",
+     "doubt": ""
+    },
+    {
+     "no": 149,
+     "answer": "去 [qù]",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "到 [dào]",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "回家 [huí jiā]",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "我来自印度。 [Wǒ láizì Yìndù.]",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "半 [bàn]",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "两点 [liǎng diǎn]",
+     "doubt": "Minor: 两点 is the standard form, but 二点 is met in some formal writing and with some speakers, mainly in Taiwan. I would still count it as wrong in a beginners' course."
+    },
+    {
+     "no": 155,
+     "answer": "早上六点 [zǎoshang liù diǎn]",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "星期三 [xīngqīsān]",
+     "doubt": "Answer is clear. Punctuation only: Western commas stand between Chinese words (星期一, 星期二, ___); Chinese text uses 、 or ，."
+    },
+    {
+     "no": 157,
+     "answer": "星期六 [xīngqīliù]",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "明天 [míngtiān]",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "喜欢 [xǐhuan]",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "喜欢 [xǐhuan]",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "喝水 [hē shuǐ]",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "伞 [sǎn]",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "我想喝点儿水。 [Wǒ xiǎng hē diǎnr shuǐ.]",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "我会游泳。 [Wǒ huì yóuyǒng.]",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "我可以开窗户吗？ [Wǒ kěyǐ kāi chuānghu ma?]",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "必须 [bìxū]",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "不用 [bùyòng]",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "你应该睡觉。 [Nǐ yīnggāi shuìjiào.]",
+     "doubt": ""
+    },
+    {
+     "no": 169,
+     "answer": "得 [de]",
+     "doubt": ""
+    },
+    {
+     "no": 170,
+     "answer": "请 [Qǐng]",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "一下 [yīxià]",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "别害怕！ [Bié hàipà!]",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "我们去公园吧。 [Wǒmen qù gōngyuán ba.]",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "您能帮我一下吗？ [Nín néng bāng wǒ yīxià ma?]",
+     "doubt": ""
+    },
+    {
+     "no": 175,
+     "answer": "请坐。 [Qǐng zuò.]",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "正在 [zhèngzài]",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "正在 [zhèngzài]",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "着 [zhe]",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "做什么 [zuò shénme]",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "戴着 [dàizhe]",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "了 [le]",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "没 [méi]",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "了吗 [le ma]",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "去学校 [qù xuéxiào]",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "她买了一条连衣裙。 [Tā mǎile yī tiáo liányīqún.]",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "上个星期 [shàng gè xīngqī]",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "过 [guo]",
+     "doubt": ""
+    },
+    {
+     "no": 188,
+     "answer": "已经 [yǐjīng]",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "没 [méi]",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "还没。 [Hái méi.]",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "火车还没来。 [Huǒchē hái méi lái.]",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "还 [hái]",
+     "doubt": ""
+    },
+    {
+     "no": 193,
+     "answer": "很 [hěn]",
+     "doubt": ""
+    },
+    {
+     "no": 194,
+     "answer": "是 [shì]",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "以前 [yǐqián]",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "以前我们住在村子里。 [Yǐqián wǒmen zhù zài cūnzi li.]",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "没有 [méiyǒu]",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "会 [huì]",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "明天我会帮你。 [Míngtiān wǒ huì bāng nǐ.]",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "明年 [míngnián]",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "打算 [dǎsuàn]",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "了 [le]",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "比 [bǐ]",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "冷一点儿 [lěng yīdiǎnr]",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "一样高 [yīyàng gāo]",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "公交车没有火车快。 [Gōngjiāochē méiyǒu huǒchē kuài.]",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "这个包最大。 [Zhège bāo zuì dà.]",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "和 [hé]",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "还是 [háishi]",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "但是 [dànshì]",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "因为 [yīnwèi]",
+     "doubt": "Minor: 所以 also gives a grammatical sentence (I am at home, so I got ill); only the usual cause and effect rules it out."
+    },
+    {
+     "no": 212,
+     "answer": "也 [yě]",
+     "doubt": ""
+    },
+    {
+     "no": 213,
+     "answer": "所以 [suǒyǐ]",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "如果 [Rúguǒ]",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "就 [jiù]",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "的时候 [de shíhou]",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "然后 [ránhòu]",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "吃饭以前我洗手。 [Chīfàn yǐqián wǒ xǐ shǒu.]",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "的 [de]",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "喝茶的人 [Hē chá de rén]",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "你做的汤 [nǐ zuò de tāng]",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "蓝色的 [lánsè de]",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "我买的包 [wǒ mǎi de bāo]",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "到 [dào]",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "懂 [dǒng]",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "干净 [gānjìng]",
+     "doubt": ""
+    },
+    {
+     "no": 227,
+     "answer": "不 [bu]",
+     "doubt": "Partly unfair: 得 also gives a fully correct form (我听得懂 = I can understand). Only the second half (please say it again) speaks for 不. Better replace the wrong answer 得 with one that is not grammatical here."
+    },
+    {
+     "no": 228,
+     "answer": "出去 [chūqù]",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "苹果 [píngguǒ]",
+     "doubt": ""
+    },
+    {
+     "no": 230,
+     "answer": "把 [bǎ]",
+     "doubt": ""
+    },
+    {
+     "no": 231,
+     "answer": "干净 [gānjìng]",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "的 [de]",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "你是怎么来的？ [Nǐ shì zěnme lái de?]",
+     "doubt": "Unclear English: 'asks about the way' can be read as the route or road, which points to 你是从哪里来的. Clearer: 'Which question asks how somebody came?'"
+    },
+    {
+     "no": 234,
+     "answer": "放在桌子上 [fàng zài zhuōzi shang]",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "果 [guǒ]",
+     "doubt": ""
+    },
+    {
+     "no": 236,
+     "answer": "机 [jī]",
+     "doubt": ""
+    },
+    {
+     "no": 237,
+     "answer": "工程师 [gōngchéngshī]",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "药店 [yàodiàn]",
+     "doubt": ""
+    },
+    {
+     "no": 239,
+     "answer": "第三 [dì-sān]",
+     "doubt": "Answer is clear. Punctuation only: Western commas stand between Chinese words (第一, 第二, ___); Chinese text uses 、 or ，."
+    },
+    {
+     "no": 240,
+     "answer": "渴 [kě]",
+     "doubt": "Only the story decides. As a sentence alone, 冷 is just as right (one day a crow was very cold), and 高 is grammatical too. I chose 渴 because I know the fable of the crow and the jar; the question needs a hint such as a picture, or must stand next to the story."
+    },
+    {
+     "no": 241,
+     "answer": "把 [bǎ]",
+     "doubt": ""
+    },
+    {
+     "no": 242,
+     "answer": "了 [le]",
+     "doubt": ""
+    },
+    {
+     "no": 243,
+     "answer": "喝水 [hē shuǐ]",
+     "doubt": "Can be answered only with the story (or by knowing the fable)."
+    },
+    {
+     "no": 244,
+     "answer": "上面 [shàngmiàn]",
+     "doubt": "Slightly unclear: the water rises (up), while 上面 names a place (on top, above). The other answers are clearly wrong, so the choice is still clear."
+    },
+    {
+     "no": 245,
+     "answer": "您喝茶吗？ [Nín hē chá ma?]",
+     "doubt": ""
+    },
+    {
+     "no": 246,
+     "answer": "王老师，您好！ [Wáng lǎoshī, nín hǎo!]",
+     "doubt": ""
+    },
+    {
+     "no": 247,
+     "answer": "你饿吗？ [Nǐ è ma?]",
+     "doubt": ""
+    },
+    {
+     "no": 248,
+     "answer": "请问 [Qǐngwèn]",
+     "doubt": "Minor: 没关系 is possible in a special situation (somebody has just said sorry, you say 'never mind' and then ask the way). 请问 is the clear normal answer."
+    },
+    {
+     "no": 249,
+     "answer": "姓 [xìng]",
+     "doubt": ""
+    },
+    {
+     "no": 250,
+     "answer": "学 [xué]",
+     "doubt": ""
+    },
+    {
+     "no": 251,
+     "answer": "慢 [màn]",
+     "doubt": ""
+    },
+    {
+     "no": 252,
+     "answer": "听懂 [tīngdǒng]",
+     "doubt": ""
+    },
+    {
+     "no": 253,
+     "answer": "意思 [yìsi]",
+     "doubt": ""
+    },
+    {
+     "no": 254,
+     "answer": "怎么 [zěnme]",
+     "doubt": "Answer is clear. Same sentence as question 119 (duplicate with one other wrong answer)."
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 72,
+   "rejected": [
+    {
+     "line": "facts, join: \"The word {0} joins two words, not two sentences…\"",
+     "why": "The fault is real and was corrected, but with the teaching editor's two separate lines (one idea per line, one of them a shared sentence)."
+    },
+    {
+     "line": "facts, if: 就我们都在家 as the wrong sentence",
+     "why": "Not every speaker would surely call it wrong. The teaching editor's 如果下雨，我在家就 is wrong in every situation, so that one was used."
+    },
+    {
+     "line": "facts, sounds: the rule for 一 in two lines",
+     "why": "The same fault was corrected with the teaching editor's version in three simple lines."
+    },
+    {
+     "line": "teaching, no: table row 有人在家 / 没有人在家",
+     "why": "在家 is not explained before this lesson. \"Nobody\" is now taught in the lesson everyday with 没有人知道."
+    },
+    {
+     "line": "teaching, no: example 没有人在家",
+     "why": "Same reason: 在家 is used before it is explained."
+    },
+    {
+     "line": "teaching, everyday: the line \"To say \"nothing\", use {0}\"",
+     "why": "Replaced by a small table with 从来不, 什么都不 and 没有人, which uses shared cells and needs no new sentence."
+    }
+   ],
+   "uncertain": [
+    "No native speaker has read the new Chinese sentences, readings and questions. I checked them only by my own reading and with the checker's back-translation.",
+    "The 4 questions added after the solver worked (258 now, 254 solved), and the questions whose wording or wrong answers I changed, have not been solved by an independent person.",
+    "32 flags of the checker are kept with a written reason (@keep). Open flags are 0 because I judged each of these texts to be right, not because the checker stopped flagging them.",
+    "Not added from the \"missing\" lists: the answer to a negative question (你不喝茶吗？对，我不喝) and 您多大年纪 for old people. The lessons are already long and 您多大年纪 fits only old persons.",
+    "外公/外婆 are given for the mother's parents; in the north many people say 姥爷/姥姥, and the lesson does not mention this.",
+    "The lessons numbers, measure, time, join and where now have about 10 to 11 explanation lines, which is long for a beginner.",
+    "Some questions still have easy wrong answers such as 很, 个 or 吗. They are fair, but they test little.",
+    "In the lesson thisthat, \"a small counting word\" is mentioned before counting words are explained; the shared sentence was kept.",
+    "Other processes changed files while I worked: core/cmn.txt got only a new author line, lessons/eng.txt got some new questions, and lesson_check.py and audit.py were also changed. I touched none of them. The final check ran after these changes."
+   ],
+   "summary": "The Mandarin course data/langcourse/lessons/cmn.txt is final: 47 lessons, 258 questions, form_errors 0, open_flags 0 (32 flags kept, each with a reason). It was the only repository file I edited by hand; the checker and the audit script wrote their own output files.\n\nSolver against solutions, before any change: 254 of 254 answers agree. 13 answers had a doubt; I looked at all of them. I changed most of these questions (for example 大–小, 二点, 因为/所以, 听不懂, 渴, 请问, and the duplicate 怎么读) and kept three: 119, 243 and 244.\n\nProposals: 78 (17 facts, 61 teaching). 72 were accepted, some with changed wording, and 6 rejected. In four of the six the fault or gap was still corrected in another way; the other two (没有人在家 in the lesson no) used 在家 before it is explained.\n\nMain corrections: the tone changes of 一; the light 儿 ending; 每, 从来不, 什么都不 and 没有人; 离 for distance; asking the time and how long something takes; the year; 二 in 12, 22 and 32; 没 without 了; 上/下 only for week and month, with 去年/明年; 有点儿 against 一点儿; no 和 between sentences; the place of 就; 是…的 with a mistake that is always wrong; more family and counting words. Several wrong answers that could have been right in some situation were replaced.\n\nI read the whole file once more from the first to the last line; nothing more had to be corrected in the texts. I then deleted two @keep lines that were no longer needed and ran the full check again (0/0). The audit command ran last, without errors: 1284 lines with 16 planted mistakes, in data/_cache/langcourse/audit/9106-cmn/part_lessons.txt. The lesson file was not changed after that. The audit is only built; nobody has read or scored it yet."
+  }
+ }
+}

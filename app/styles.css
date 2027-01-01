@@ -220,11 +220,28 @@ body.contrast .certificate { background: #000; color: #fff; } body.contrast .cer
 .lc-card { text-align: center; } .lc-pic { font-size: 4.5rem; line-height: 1.15; margin: 6px 0; } .lc-num { font-size: 3.4rem; font-weight: 800; color: var(--pri); }
 .lc-word { font-size: 2.2rem; font-weight: 700; margin: 4px 0; overflow-wrap: anywhere; } .lc-word.big { font-size: 4rem; }
 .lc-roman { color: var(--muted); font-style: italic; } .lc-mean { margin: 8px 0; font-size: 1.1rem; }
-.lc-opt { font-size: 1.15rem; min-height: 60px; } .lc-opt.lc-right, .lc-m.lc-right { background: var(--ok); border-color: var(--ok); color: #fff; }
+.lc-opt { font-size: 1.15rem; min-height: 60px; } .lc-opt .lc-roman, .lc-m .lc-roman { color: inherit; } .lc-opt.lc-right, .lc-m.lc-right { background: var(--ok); border-color: var(--ok); color: #fff; }
 .lc-opt.lc-wrong, .lc-m.lc-wrong { background: var(--bad); border-color: var(--bad); color: #fff; }
 .lc-play { font-size: 1.4rem; min-height: 72px; padding-inline: 28px; }
 .lc-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .lc-match > div { display: grid; gap: 8px; }
 .lc-m { background: var(--card); color: var(--fg); border-color: var(--line); min-height: 52px; } .lc-m.lc-sel { border-color: var(--pri); box-shadow: 0 0 0 3px var(--tint-pri); }
+.lc-swatch { display: inline-block; inline-size: 5.5rem; block-size: 5.5rem; border-radius: 18px; border: 2px solid var(--line); }
+.lc-stage { padding-block: 8px; } .lc-stage summary { display: flex; align-items: center; gap: 10px; cursor: pointer; min-height: 48px; list-style: none; } .lc-stage summary::-webkit-details-marker { display: none; }
+.lc-stage[open] summary { border-block-end: 1px solid var(--line); margin-block-end: 6px; }
+.lc-row { display: flex; align-items: center; gap: 10px; inline-size: 100%; text-align: start; background: transparent; color: var(--fg); border: 0; border-block-end: 1px solid var(--line); border-radius: 0; min-height: 52px; font-weight: 500; padding: 6px 4px; }
+.lc-row:last-child { border-block-end: 0; } .lc-row:hover { background: var(--tint-pri); } .lc-row .lc-icon { font-size: 1.4rem; }
+.lc-f { font-weight: 700; color: var(--pri); unicode-bidi: isolate; } .lc-b { font-weight: 600; unicode-bidi: isolate; } .lc-nw { white-space: nowrap; }
+.lc-tablewrap { overflow-x: auto; margin: 10px 0; } .lc-table { overflow-wrap: normal; border-collapse: collapse; min-inline-size: 60%; } .lc-table th, .lc-table td { border: 1px solid var(--line); padding: 6px 10px; text-align: start; vertical-align: top; }
+.lc-table th { background: var(--tint-pri); } .lc-cell { background: transparent; color: inherit; border: 0; padding: 0; min-height: 0; font: inherit; text-align: start; cursor: pointer; }
+.lc-ex { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-block-end: 1px solid var(--line); } .lc-ex:last-child { border-block-end: 0; }
+.lc-hear { min-inline-size: 44px; } .lc-line { font-size: 1.15rem; font-weight: 600; } .lc-who { font-size: 0.85rem; color: var(--muted); }
+.lc-tip { background: var(--tint-gold); border-radius: 10px; padding: 8px 10px; } .lc-miss { padding: 8px 0; border-block-end: 1px solid var(--line); } .lc-miss:last-child { border-block-end: 0; }
+.lc-q { display: block; font-size: 1.5rem; font-weight: 700; margin: 12px 0; } .lc-blank { display: inline-block; min-inline-size: 2.6em; border-block-end: 3px solid var(--pri); }
+.lc-sent { font-size: 1.6rem; } .lc-marked { font-size: 1.3rem; color: var(--muted); } .lc-alt { margin-top: 4px; }
+.lc-build { display: flex; flex-wrap: wrap; gap: 8px; min-height: 56px; margin: 10px 0; padding: 6px; border-radius: 12px; } .card .lc-build { border: 2px dashed var(--line); }
+.lc-cell:hover, .lc-m:hover, .lc-piece:hover { background: var(--tint-pri); }
+.lc-lesson .row button, .lc-text .row button { overflow-wrap: normal; }
+.lc-piece { background: var(--card); color: var(--fg); border: 1px solid var(--line); min-height: 46px; } .lc-gap { margin: 12px 0 0; }
 
 /* lesson standard: goals, common mistakes, remember */
 .goals { border-inline-start: 5px solid var(--pri); background: var(--tint-pri); } .goals ul { margin: 6px 0 0; }

@@ -1,0 +1,1926 @@
+{
+ "language": "swe",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lessons": 48,
+   "questions": 278,
+   "new_sentences": 66,
+   "uncertain": [
+    {
+     "lesson": "(whole course)",
+     "why": "48 lessons, a little more than the 35 to 45 asked for (the Danish course has 47). The letters stage has 9 lessons, because g/k before e, i, y, ä, ö, the sj sound, and r + t/d/n/s/l each need room. If it must be shorter, 'stress' and 'readwords' could be merged."
+    },
+    {
+     "lesson": "stress",
+     "why": "The word melody (accent 2) is described very simply: the voice falls in the first part and comes up again in the second. This fits the Swedish of the Stockholm area. The learner is told that some regions do not use it. No question tests it."
+    },
+    {
+     "lesson": "letters4",
+     "why": "g and k are taught as soft before e, i, y, ä, ö at the beginning of a word and usually hard in the middle. This is a simplified rule; only kille and igen are named as exceptions. Newer loanwords such as keps are not covered."
+    },
+    {
+     "lesson": "letters5",
+     "why": "The sj sound has many variants. The course uses /ɧ/ and names /ʂ/ as an equally correct regional form. A native speaker should listen to the audio of these words."
+    },
+    {
+     "lesson": "readwords",
+     "why": "The forms jag /jɑː/, vad /vɑː/, är /ɛː/, mycket /ˈmʏkːɛ/ and hungrig /ˈhɵŋrɪ/ are normal everyday speech. Slow, careful speech keeps the last letters; the explanation says 'usually' or 'often'."
+    },
+    {
+     "lesson": "past",
+     "why": "'When the form for now ends in -ar, the past usually ends in -ade' has common exceptions (tar, har), which are taught in the lessons 'was' and 'irregular'. For -er verbs the sentence says 'often'."
+    },
+    {
+     "lesson": "thisthat",
+     "why": "'denna bok' without an ending is the written norm. In parts of western and southern Sweden people say 'denna boken', so the sentence says 'usually'."
+    },
+    {
+     "lesson": "numbers",
+     "why": "The table uses kronor as the money of Sweden, while the shared conversations keep dollars in every language. The learner meets both."
+    }
+   ],
+   "summary": "The Swedish course is finished: data/langcourse/lessons/swe.txt, 48 lessons and 278 questions in the six stages. The last lesson_check run (--no-model) gave 0 form errors and 0 open flags. 13 flags are kept with a reason, and 12 correct words that the word lists do not have are listed as @known. 611 of the 743 explanation texts are shared sentences and 66 are new.\n\nThe 66 own examples have not been translated back, because the check ran without the model. No native speaker has seen the course.\n\n**Structure:** it follows the Danish course.\n- Letters: 9 lessons. Every letter is taught with its sound and an example word.\n- First sentences: 12 lessons.\n- Every day: 11 lessons, including the own lesson 'some' (amounts).\n- Tenses: 6 lessons, including the own lessons 'irregular' and 'perfect'.\n- Saying more: 7 lessons, including the own lesson 'redcar' (den röda bilen).\n- Reading: story (reads 'crow'), polite and goon.\n\n**Where Swedish differs from Danish**, the rules were written new:\n- den här boken and den röda bilen keep the ending for 'the'.\n- 'har' is used with all verbs in the perfect.\n- 'utan' stands after 'inte' for a correction.\n- 'som' is used for people and things, 'där' for places.\n- The thing comes after both parts of a verb with two parts (Stäng av telefonen).\n- Numbers from 21 put the ten first.\n\nI read the whole file again and tried every wrong answer in its question; several questions and mistakes were changed because a second answer was possible. I once ran a read-only 'git status' by mistake, although git was not to be used; it changed nothing. In the repository only the lesson file and the check's own result file, runs/langcourse/check/lessons_swe.json, are new. The parts swe_head.txt and swe_1.txt to swe_5.txt are in work folder/swe/."
+  },
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "letters4",
+     "severity": "serious",
+     "line": "q: ~In which word does the letter {0} sound like {1}? | dricker* | kök | köpa || k || /k/",
+     "problem": "Two right answers: the last k of kök /ɕøːk/ also sounds like /k/ (the course writes it so itself). A wrong answer needs a word whose only k is /ɕ/.",
+     "new_line": "q: ~In which word does the letter {0} sound like {1}? | dricker* | kött | köpa || k || /k/"
+    },
+    {
+     "lesson": "articles",
+     "severity": "serious",
+     "line": "p: When a word ends in a vowel, we add only {0}: {1}. || -n, -t || en skola – skolan, ett äpple – äpplet",
+     "problem": "Not true for ett words that end in a strong vowel; they take the whole ending -et: te – teet, bi – biet, frö – fröet, trä – träet, batteri – batteriet, paraply – paraplyet (all in the shared word list). The learner would build \"tet\", \"paraplyt\".",
+     "new_line": "p: When a word ends in a vowel, we usually add only {0}: {1}. || -n, -t || en skola – skolan, ett äpple – äpplet\np: There are exceptions: {0}. || ett te – teet, ett paraply – paraplyet"
+    },
+    {
+     "lesson": "no",
+     "severity": "serious",
+     "line": "q: Jag vet ___. | inte* | nej | ingen",
+     "problem": "Two right answers: \"Jag vet ingen\" is a correct sentence (I know of nobody: Vet du någon som kan hjälpa? Nej, jag vet ingen).",
+     "new_line": "q: Jag vet ___. | inte* | nej | utan"
+    },
+    {
+     "lesson": "time",
+     "severity": "serious",
+     "line": "q: Vi dricker te ___ morgonen. | på* | i | den",
+     "problem": "\"Vi dricker te den morgonen\" is also a correct sentence (we drink tea that morning), so there are two right answers.",
+     "new_line": "q: Vi dricker te ___ morgonen. | på* | i | av"
+    },
+    {
+     "lesson": "twoverbs",
+     "severity": "serious",
+     "line": "q: På morgonen går jag ___ klockan sex. | upp* | till | ihåg",
+     "problem": "\"På morgonen går jag till klockan sex\" is also a correct sentence: till klockan sex = until six o'clock (I walk until six). Other small words (av, på, med, in) give correct sentences too, so a word is needed that is never right here.",
+     "new_line": "q: På morgonen går jag ___ klockan sex. | upp* | mig | ihåg"
+    },
+    {
+     "lesson": "compare",
+     "severity": "serious",
+     "line": "p: For long words, use {0} and {1}: {2}. || mer || mest || mer förvånad, mest förvånad",
+     "problem": "Not true for Swedish: the length does not decide. Long everyday words take -are, -ast: orolig – oroligare, långsam – långsammare, smutsig – smutsigare, hungrig – hungrigare. In the shared words mer and mest are needed for the long words in -ad (förvånad, uttråkad). \"Long\" must stay in the sentence because of glad – gladare.",
+     "new_line": "p: For long words that end in {0}, use {1} and {2}: {3}. || -ad || mer || mest || mer förvånad, mest förvånad"
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "serious",
+     "line": "p: Sometimes there is an extra {0} between the two words: {1}. || s || ett köksbord, en födelsedag",
+     "problem": "Wrong example: födelsedag has no extra s. It is födelse + dag, and the s belongs to the word födelse (birth). (The Danish example fødselsdag has the extra s, the Swedish word does not.) kväll + s + mat has it.",
+     "new_line": "p: Sometimes there is an extra {0} between the two words: {1}. || s || kök + bord = köksbord, kväll + mat = kvällsmat"
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "ex: time:8, food:7, animals:6, greetings:10",
+     "problem": "food:7 (Vi äter frukost klockan åtta) shows nothing of this lesson: Swedish frukost is not made of two known words (Danish morgenmad is). health:1 (Jag har huvudvärk) shows huvud + värk.",
+     "new_line": "ex: time:8, health:1, animals:6, greetings:10"
+    },
+    {
+     "lesson": "which",
+     "severity": "minor",
+     "line": "q: Boken ___ jag läser är bra. | som* | vem | där",
+     "problem": "With där the sentence can also be understood: boken där jag läser = the book in which I read (boken där jag läser om djur). With vad it is wrong in every situation.",
+     "new_line": "q: Boken ___ jag läser är bra. | som* | vem | vad"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "p: These words never change: {0}. || bra, rosa, lila",
+     "problem": "\"Never\" is not true: bra changes to bättre, bäst in the lesson compare of this course. The shared sentence without \"never\" fits.",
+     "new_line": "p: These words do not change: {0}. || bra, rosa, lila"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "p: These forms are written in different ways, but they sound the same: {0}. || de /dɔm/, dem /dɔm/",
+     "problem": "Length sign missing. The file writes ː after every long consonant, and a short strong vowel before one consonant has a long consonant (rum /rɵmː/, hem /hɛmː/, man /manː/, den /dɛnː/, oss /ɔsː/). So dom is /dɔmː/.",
+     "new_line": "p: These forms are written in different ways, but they sound the same: {0}. || de /dɔmː/, dem /dɔmː/"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "p: In some words the letters {0} sound like {1}: {2}. || ig || /ɛj/ || mig /mɛj/, dig /dɛj/",
+     "problem": "Length sign missing: after the short vowel the j is long, /mɛjː/, /dɛjː/, in the same system as /hɛmː/ and /ɔsː/.",
+     "new_line": "p: In some words the letters {0} sound like {1}: {2}. || ig || /ɛjː/ || mig /mɛjː/, dig /dɛjː/"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "r: de | /dɔm/ | =smallwords:they",
+     "problem": "Length sign missing, as in rum /rɵmː/.",
+     "new_line": "r: de | /dɔmː/ | =smallwords:they"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "r: säga | /ˈsɛja/ | =actions2:say",
+     "problem": "Length sign missing: the strong vowel is short, so the j is long, /ˈsɛjːa/ (compare penna /ˈpɛnːa/, jacka /ˈjakːa/).",
+     "new_line": "r: säga | /ˈsɛjːa/ | =actions2:say"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "q: ~How do you read this word: {0}? | /dɔm/* | /dɑː/ | /dʉː/ || de",
+     "problem": "Same length sign as in the table: /dɔmː/.",
+     "new_line": "q: ~How do you read this word: {0}? | /dɔmː/* | /dɑː/ | /dʉː/ || de"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "q: ~How do you read this word: {0}? | /mɛj/* | /mɪkː/ | /muːɡ/ || mig",
+     "problem": "Same length sign as in the explanation: /mɛjː/.",
+     "new_line": "q: ~How do you read this word: {0}? | /mɛjː/* | /mɪkː/ | /muːɡ/ || mig"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "q: ~How do you read this word: {0}? | /ˈsɛja/* | /ˈsɑːka/ | /ˈsoːɡa/ || säga",
+     "problem": "Same length sign as in the table: /ˈsɛjːa/.",
+     "new_line": "q: ~How do you read this word: {0}? | /ˈsɛjːa/* | /ˈsɑːka/ | /ˈsoːɡa/ || säga"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "r: ~I | jag | mig | /mɛj/",
+     "problem": "Length sign missing; the same table has /dɛnː/ and /ɔsː/.",
+     "new_line": "r: ~I | jag | mig | /mɛjː/"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "r: ~you (to one person) | du | dig | /dɛj/",
+     "problem": "Length sign missing; the same table has /dɛnː/ and /ɔsː/.",
+     "new_line": "r: ~you (to one person) | du | dig | /dɛjː/"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "r: ~they | de | dem | /dɔm/",
+     "problem": "Length sign missing; the same table has /dɛnː/ and /ɔsː/.",
+     "new_line": "r: ~they | de | dem | /dɔmː/"
+    },
+    {
+     "lesson": "letters5",
+     "severity": "minor",
+     "line": "r: qu | /kv/ | quiz | /kvɪs/ | ~a game with questions",
+     "problem": "Length sign missing: short vowel and one last consonant, so /kvɪsː/, as buss /bɵsː/.",
+     "new_line": "r: qu | /kv/ | quiz | /kvɪsː/ | ~a game with questions"
+    }
+   ],
+   "missing": [
+    "lägga, ställa, sätta (to put something somewhere) as the partners of ligger and står; the core convention names them, the course teaches only ligger and står",
+    "words for the order of actions: först, sedan, innan, efter (Tvätta händerna innan du äter; Gå rakt fram och sväng sedan till höger)",
+    "alla, allt, hela and annan, annat, andra (Alla måste följa lagen; ett annat land stand in the shared sentences)",
+    "brukar + verb for habits (Jag brukar äta klockan sju)",
+    "questions about time and amount of time: vilken tid / hur dags, hur länge, hur ofta",
+    "the everyday question Vad har du för ...? (Vad har du för jobb? Vad har du för telefonnummer? stand in the shared sentences without an explanation)"
+   ],
+   "remarks": "I read swe.txt line by line and all the basis files. The tables of the forms (one/many, en/ett, now/past/third form, comparison, persons, days, months, dates, clock times, numbers), the letter sounds, the word order rules and the rules for inte, sin/hans, jo, det finns, som/där are right apart from the corrections above. Every \"line\" value was checked against data/langcourse/lessons/swe.txt and matches exactly one line. The same result is saved in work folder/swe/res_lessons_facts.json.\n\nSmall points that are not mistakes:\n(1) twoverbs: sätta på and stänga av are given for \"a lamp, a phone\"; that is everyday Swedish, but the shared sentence environment:4 says Släck lampan, so \"(a phone, a computer)\" would avoid a contradiction.\n(2) hello: god dag is right but formal and a little old-fashioned (core convention); one sentence that most people simply say hej in the afternoon too would help.\n(3) mine: sin, sitt, sina also means \"their own\" (De tar sina böcker); the explanation names only \"his own\" and \"her own\".\n(4) questions: \"Vad den kostar?\" is possible as an echo question; the gap question is still clear for a beginner.\n(5) New explanation sentences in my lines: \"When a word ends in a vowel, we usually add only {0}: {1}.\" and \"For long words that end in {0}, use {1} and {2}: {3}.\"; all others are already in phrases.txt or in this file."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "letters1",
+     "severity": "minor",
+     "line": "p: Say {0} without your voice, never like {1}: {2}. || s || /z/ || sol /suːl/, hus /hʉːs/",
+     "problem": "\"Say s without your voice\" can be understood (and translated) as \"whisper it\" or \"do not say it\". The learner only needs to know that this letter never has the sound /z/.",
+     "new_line": "p: The letter {0} never sounds like {1}: {2}. || s || /z/ || sol /suːl/, hus /hʉːs/"
+    },
+    {
+     "lesson": "letters2",
+     "severity": "minor",
+     "line": "q: ~How do you read this word: {0}? | /takː/* | /tɑːk/ | /taɕ/ || tack",
+     "problem": "The wrong answer /taɕ/ uses the sign /ɕ/, which is explained only two lessons later (letters4). A learner cannot read this answer yet.",
+     "new_line": "q: ~How do you read this word: {0}? | /takː/* | /tɑːk/ | /tɛkː/ || tack"
+    },
+    {
+     "lesson": "letters4",
+     "severity": "minor",
+     "line": "p: At the beginning of a word, {0} before {1} usually sounds like {2}: {3}. || k || e, i, y, ä, ö || /ɕ/ || kök /ɕøːk/, köpa /ˈɕøːpa/",
+     "problem": "The line \"There are exceptions: kille, igen\" stands after the rule for g at the end of a word (berg), but kille is an exception to this rule (k before i) and igen to another one. Each exception belongs directly after its own rule; the old line goes away (see below).",
+     "new_line": "p: At the beginning of a word, {0} before {1} usually sounds like {2}: {3}. || k || e, i, y, ä, ö || /ɕ/ || kök /ɕøːk/, köpa /ˈɕøːpa/\np: There are exceptions: {0}. || kille /ˈkɪlːɛ/"
+    },
+    {
+     "lesson": "letters4",
+     "severity": "minor",
+     "line": "p: In the middle of a word, {0} are usually hard, also before {1}: {2}. || g, k || e, i || ligger /ˈlɪɡːɛr/, dricker /ˈdrɪkːɛr/",
+     "problem": "See the correction before: igen is the exception to this rule (g before e in the middle of a word).",
+     "new_line": "p: In the middle of a word, {0} are usually hard, also before {1}: {2}. || g, k || e, i || ligger /ˈlɪɡːɛr/, dricker /ˈdrɪkːɛr/\np: There are exceptions: {0}. || igen /ɪˈjɛnː/"
+    },
+    {
+     "lesson": "letters4",
+     "severity": "minor",
+     "line": "p: There are exceptions: {0}. || kille /ˈkɪlːɛ/, igen /ɪˈjɛnː/",
+     "problem": "The two exceptions stand after a rule that they have nothing to do with. They move to their own rules (two corrections before).",
+     "new_line": ""
+    },
+    {
+     "lesson": "letters4",
+     "severity": "serious",
+     "line": "q: ~In which word does the letter {0} sound like {1}? | dricker* | kök | köpa || k || /k/",
+     "problem": "Two right answers: the last k of kök /ɕøːk/ is also the sound /k/, and the question does not say which k is meant. kött has only one k, and it is in the table of the lesson.",
+     "new_line": "q: ~In which word does the letter {0} sound like {1}? | dricker* | kött | köpa || k || /k/"
+    },
+    {
+     "lesson": "letters5",
+     "severity": "minor",
+     "line": "p: Lift the back of your tongue, make your lips a little round and blow: {0}. || sju /ɧʉː/",
+     "problem": "The tip \"This sound does not exist in many other languages\" stands at the end of the lesson after fourteen different sounds, so the learner cannot know which sound is meant. It belongs directly after the explanation of /ɧ/ (the tip at the end changes, see the next correction).",
+     "new_line": "p: Lift the back of your tongue, make your lips a little round and blow: {0}. || sju /ɧʉː/\np: This sound does not exist in many other languages. Listen to it many times."
+    },
+    {
+     "lesson": "letters5",
+     "severity": "minor",
+     "line": "tip: This sound does not exist in many other languages. Listen to it many times.",
+     "problem": "\"This sound\" points at nothing here (the row before it is é). The sentence moves to its place after the explanation of /ɧ/; the usual tip fits at the end.",
+     "new_line": "tip: Listen first, then repeat the word slowly, then at normal speed."
+    },
+    {
+     "lesson": "stress",
+     "severity": "serious",
+     "line": "p: In other words the voice comes up only once: {0}. || bilen, köket, fönster",
+     "problem": "\"In other words\" is a fixed English expression that means \"that is to say\". The sentence then says that the words of the rule before (flicka, skola) have only one rise, the opposite of the truth, and most translations will go wrong here.",
+     "new_line": "p: There are also words in which the voice comes up only once: {0}. || bilen, köket, fönster"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "p: Use {0} to greet people at any time of the day. || hej",
+     "problem": "The next line gives three greetings for three parts of the day as if they were the normal ones. God dag is old-fashioned (it says so in the @convention lines); what people really say, also to strangers, is hej. The shared sentence for this exists.",
+     "new_line": "p: Use {0} to greet people at any time of the day. || hej\np: Most people say {0} to friends and also to strangers. || hej"
+    },
+    {
+     "lesson": "hello",
+     "severity": "minor",
+     "line": "r: hej | =greetings:hello",
+     "problem": "The lesson teaches hej hej (\"With friends you can also say hej hej, vi ses\"), but its meaning is never given; the line stands after the words for leaving, so the learner cannot know that it is also a greeting.",
+     "new_line": "r: hej | =greetings:hello\nr: hej hej | ~hello, and also goodbye"
+    },
+    {
+     "lesson": "articles",
+     "severity": "serious",
+     "line": "p: When a word ends in a vowel, we add only {0}: {1}. || -n, -t || en skola – skolan, ett äpple – äpplet",
+     "problem": "Not true for short words and words with a strong last vowel: te – teet, bi – biet, frö – fröet, paraply – paraplyet. With this rule the learner builds \"tet\" from te, a word of the first lesson.",
+     "new_line": "p: When a word ends in a vowel, we usually add only {0}: {1}. || -n, -t || en skola – skolan, ett äpple – äpplet\np: There are exceptions: {0}. || ett te – teet, ett bi – biet"
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "p: With {0} we say {1}. || jag || har på mig",
+     "problem": "The shared sentence \"With {0} we use {1}.\" says the same.",
+     "new_line": "p: With {0} we use {1}. || jag || har på mig"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "p: These words never change: {0}. || bra, rosa, lila",
+     "problem": "The shared sentence \"These words do not change: {0}.\" says the same (the lesson \"mine\" uses it already).",
+     "new_line": "p: These words do not change: {0}. || bra, rosa, lila"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "p: Use {0} when it is more than we want: {1}. || för || för tung",
+     "problem": "A basic thing is missing: the table teaches bra for \"good\", but food that tastes good is god. The learner will say \"Soppan är bra\", and later lessons use \"Soppan är god\" (was, join) without any explanation.",
+     "new_line": "p: Use {0} when it is more than we want: {1}. || för || för tung\np: When we speak about the taste of food, we use {0}, not {1}: {2} || god || bra || Soppan är god. Äpplet är gott."
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "q: Jag vet ___. | inte* | nej | ingen",
+     "problem": "\"Jag vet ingen.\" is also a correct sentence, for example as the answer to \"Do you know a good dentist?\" (I do not know anybody).",
+     "new_line": "q: Jag vet ___. | inte* | nej | utan"
+    },
+    {
+     "lesson": "yesno",
+     "severity": "minor",
+     "line": "ex: health:4, animals:7, colours:8, travel:6",
+     "problem": "The example animals:7 \"Har du hund?\" stands directly under the table row \"Har du en hund?\". The learner has just learnt that en belongs to hund and now sees the same question without it, with no explanation. One of the two looks like a mistake.",
+     "new_line": "ex: health:4, colours:8, travel:6"
+    },
+    {
+     "lesson": "questions",
+     "severity": "minor",
+     "line": "r: var | ~a place | Var är nyckeln?",
+     "problem": "The rule of this lesson teaches vart for the place that you go to, but the table of the question words does not have it, so its meaning is never given.",
+     "new_line": "r: var | ~a place | Var är nyckeln?\nr: vart | ~to a place | Vart går du?"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "serious",
+     "line": "p: The word for how often usually stands after the verb: {0} || Jag dricker alltid te.",
+     "problem": "The basic word order of the sentence is never explained in the whole course (the shared sentence is not used), although the next rule says that the verb \"still\" comes second. The word också stands in the table, but nothing shows where it goes, and nothing shows that inte works in the same way with these new verbs. The sentences are those of the related course.",
+     "new_line": "p: The word order is person, verb, thing: {0} || Hon äter ett äpple.\np: The word for how often usually stands after the verb: {0} || Jag dricker alltid te.\np: Words such as {0} stand in the same place: {1} || också, inte || Jag dricker också te. Jag dricker inte te."
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "r: hos | hos läkaren | ~with somebody",
+     "problem": "\"With somebody\" is the meaning of med (Kom med oss), and in most languages it will be translated in this way. The learner then says \"Jag reser hos min bror\". hos means at the place of a person.",
+     "new_line": "r: hos | hos läkaren | ~at the home or the office of somebody"
+    },
+    {
+     "lesson": "going",
+     "severity": "serious",
+     "line": "p: To say where you are from, use {0}: {1} || kommer från || Jag kommer från Kenya.",
+     "problem": "The question \"Var kommer du ifrån?\" is used in a mistake and in a practice question of this lesson, but its meaning is given nowhere in the course, and the form ifrån is not explained (the learner knows only från). The example greetings:6 is added in the next correction.",
+     "new_line": "p: To say where you are from, use {0}: {1} || kommer från || Jag kommer från Kenya.\np: At the end of a question we usually say {0} instead of {1}: {2} || ifrån || från || Var kommer du ifrån?"
+    },
+    {
+     "lesson": "going",
+     "severity": "serious",
+     "line": "ex: greetings:7, places:5, travel:3",
+     "problem": "\"Where are you from?\" (greetings:6) is one of the first questions that a beginner needs; it is missing here and in the whole course, although the lesson uses it. Asking for the way and understanding a direction (travel:2, travel:1) are basic needs of level A1 too, and the shared sentences for them are not used anywhere.",
+     "new_line": "ex: greetings:6, greetings:7, places:5, travel:3, travel:2, travel:1"
+    },
+    {
+     "lesson": "numbers",
+     "severity": "minor",
+     "line": "p: The word for one changes: {0}. || en bok, ett hus",
+     "problem": "The table says \"1 | en, ett\", but the learner does not know which of the two to say for counting or for reading a number aloud.",
+     "new_line": "p: The word for one changes: {0}. || en bok, ett hus\np: When we only count, we say {0}: {1} || ett || ett, två, tre"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: For the parts of the day and for the seasons we use {0}: {1} || på || på morgonen, på kvällen, på sommaren",
+     "problem": "Basic words of time are missing in the whole course: before, after, after that, from ... to. A beginner needs them to speak about a day, and sedan is used in the shared texts (Min dag).",
+     "new_line": "p: For the parts of the day and for the seasons we use {0}: {1} || på || på morgonen, på kvällen, på sommaren\nth: Word | Example | Meaning\nr: före | före klockan tio | ~before\nr: efter | efter klockan tio | ~after\nr: från … till | från måndag till fredag | ~from … to\nr: sedan | Jag äter, och sedan arbetar jag. | ~after that"
+    },
+    {
+     "lesson": "some",
+     "severity": "minor",
+     "line": "r: inget, ingenting | ~nothing",
+     "problem": "The table has somebody, something, nobody and nothing, but everybody and everything are missing in the whole course. They are basic words (Alla måste följa lagen; Alla barn ...).",
+     "new_line": "r: inget, ingenting | ~nothing\nr: alla | ~everybody\nr: allt | ~everything"
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "q: ~You want to open the window and ask if it is allowed. What do you say? | Får jag öppna fönstret?* | Ska jag öppna fönstret? | Du öppnar fönstret.",
+     "problem": "The wrong answer uses ska, which is explained only in later lessons (please, future), so the learner cannot judge this answer. måste is a word of this lesson.",
+     "new_line": "q: ~You want to open the window and ask if it is allowed. What do you say? | Får jag öppna fönstret?* | Måste jag öppna fönstret? | Du öppnar fönstret."
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "p: For a thing we use {0} or {1}, for many things {2}: {3} || den || det || dem || Var är boken? Jag ser den inte.",
+     "problem": "The example \"Jag ser den inte\" breaks the only rule that the learner knows (\"Put inte after the verb\"), and nothing explains it. It also shows only den, not det and dem.",
+     "new_line": "p: For a thing we use {0} or {1}, for many things {2}: {3} || den || det || dem || Boken är bra. Jag läser den. Äpplet är rött. Jag äter det. Skorna är bra. Jag köper dem."
+    },
+    {
+     "lesson": "reflexive",
+     "severity": "minor",
+     "line": "r: klä på sig | ~to get dressed",
+     "problem": "The example clothes:5 of this lesson (Ta på dig jackan) uses ta på sig, which is not in the table. For one piece of clothing it is the normal verb.",
+     "new_line": "r: klä på sig | ~to get dressed\nr: ta på sig | ~to put on (clothes)\nr: ta av sig | ~to take off (clothes)"
+    },
+    {
+     "lesson": "redcar",
+     "severity": "minor",
+     "line": "p: Here the describing word usually ends in {0}: {1}. || -a || den stora staden, det stora huset, de stora städerna",
+     "problem": "The exceptions stand three lines later, after a rule about min and Omars, so it is not clear what they are exceptions to. lilla also ends in -a; it is a form of its own. The shared sentence fits.",
+     "new_line": "p: Here the describing word usually ends in {0}: {1}. || -a || den stora staden, det stora huset, de stora städerna\np: Some words have their own forms: {0}. || den lilla katten, de små katterna, den blå bilen"
+    },
+    {
+     "lesson": "redcar",
+     "severity": "minor",
+     "line": "p: There are exceptions: {0}. || den lilla katten, de små katterna, den blå bilen",
+     "problem": "The line moves directly after the rule with -a (see the correction before).",
+     "new_line": ""
+    },
+    {
+     "lesson": "join",
+     "severity": "minor",
+     "line": "q: Omar är hemma eftersom han ___ frisk. | inte är* | nej är | är ingen",
+     "problem": "Too easy to guess: \"nej är\" and \"är ingen\" are not possible anywhere. The real mistake, which the lesson explains, is \"är inte\".",
+     "new_line": "q: Omar är hemma eftersom han ___ frisk. | inte är* | är inte | nej är"
+    },
+    {
+     "lesson": "if",
+     "severity": "minor",
+     "line": "q: Om du ___ hungrig kan vi vänta med maten. | inte är* | nej är | är ingen",
+     "problem": "The same as in the lesson before: the question does not test the rule. The real mistake is \"är inte\".",
+     "new_line": "q: Om du ___ hungrig kan vi vänta med maten. | inte är* | är inte | nej är"
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "p: Sometimes there is an extra {0} between the two words: {1}. || s || ett köksbord, en födelsedag",
+     "problem": "The table shows skola → skolväska and a mistake asks for skolväska, but nothing explains why the last a of skola goes away.",
+     "new_line": "p: Sometimes there is an extra {0} between the two words: {1}. || s || ett köksbord, en födelsedag\np: Some words lose their last vowel when another word follows: {0}. || skola + väska = skolväska"
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "p: The ending {0} makes a word for a thing or an idea: {1}. || -het || ny – nyhet, fri – frihet",
+     "problem": "fri and frihet are not in the shared words and are not explained anywhere, so the learner sees no meaning in the example. säker is a shared word.",
+     "new_line": "p: The ending {0} makes a word for a thing or an idea: {1}. || -het || ny – nyhet, säker – säkerhet"
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "p: With {0} at the beginning, the word gets a new meaning: {1}. || o- || vänlig – ovänlig, vanlig – ovanlig",
+     "problem": "vanlig and ovanlig are not in the shared words and are not explained anywhere; the learner cannot see the new meaning.",
+     "new_line": "p: With {0} at the beginning, the word gets a new meaning: {1}. || o- || vänlig – ovänlig, säker – osäker"
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "r: vänlig | =feelings:kind | ovänlig | ~not friendly",
+     "problem": "The new example words need their meaning (see the two corrections before).",
+     "new_line": "r: vänlig | =feelings:kind | ovänlig | ~not friendly\nr: säker | =community:safe | osäker | ~not safe, not sure"
+    },
+    {
+     "lesson": "wordbuild",
+     "severity": "minor",
+     "line": "q: vänlig – ovänlig, vanlig – ___ | ovanlig* | vanligt | vanlighet",
+     "problem": "The question must use the word that the lesson now explains.",
+     "new_line": "q: vänlig – ovänlig, säker – ___ | osäker* | säkert | säkerhet"
+    },
+    {
+     "lesson": "story",
+     "severity": "minor",
+     "line": "r: ner | ~down",
+     "problem": "The story has two more words that are neither in the shared words nor explained in a lesson: då (Då fick den en idé) and hög (en hög kruka).",
+     "new_line": "r: ner | ~down\nr: då | ~then\nr: hög | ~high, tall"
+    }
+   ],
+   "missing": [
+    "Word order of the normal sentence (person, verb, thing) and the place of också and inte with ordinary verbs: lines given in the lesson \"everyday\"",
+    "\"Where are you from?\" (Var kommer du ifrån?) with its meaning, and asking for the way: lines given in the lesson \"going\"",
+    "god (not bra) for good food: line given in the lesson \"describe\"",
+    "before, after, after that, from ... to (före, efter, sedan, från ... till): lines given in the lesson \"time\"",
+    "everybody, everything (alla, allt): lines given in the lesson \"some\"",
+    "vart in the table of the question words: line given in the lesson \"questions\""
+   ],
+   "remarks": "The course is in good order: the stages build on each other, the rules are short and the questions are nearly all fair. The most important corrections are: the question with kök (two right answers), \"In other words\" in the lesson \"stress\" (says the opposite when translated), the rule for words that end in a vowel (te - teet), the missing word order, and \"Var kommer du ifrån?\", which is used but never explained. Some corrections belong together and must be applied together: the exceptions in letters4 (three lines), the tip in letters5 (two lines), the exceptions in redcar (two lines), and the word säker in wordbuild (four lines). I applied all corrections to a copy outside the project and ran the automatic lesson check (without the translation model) on it: no form errors, no open flags. The new example sentences have not been checked by the translation model. Not a correction, only an idea: gärna (Ja, gärna) is very common in everyday Swedish and does not appear in the course. The same result is saved in work folder/swe/res_lessons_teaching.json."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "D",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "Ä",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "J",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "O",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "Kenya",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "j",
+     "doubt": ""
+    },
+    {
+     "no": 7,
+     "answer": "katt",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "vatten",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "/riːs/",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "fisk",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "/nyː/",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "/ɡoː/",
+     "doubt": ""
+    },
+    {
+     "no": 13,
+     "answer": "/yː/",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "u",
+     "doubt": ""
+    },
+    {
+     "no": 15,
+     "answer": "snö",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "/ˈlɛːsa/",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "/fɪsk/",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "/ˈsʏstɛr/",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "pp",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "hund",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "katt",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "/takː/",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "hjärta",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "/jʉːs/",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "säng",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "/rɛŋn/",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "rn",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "bord",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "kött",
+     "doubt": ""
+    },
+    {
+     "no": 30,
+     "answer": "get",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "/ɕøːk/",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "/bærj/",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "dricker",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "/ˈjœːra/",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "stjärna",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "sked",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "cykel",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "/staˈɧuːn/",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "x",
+     "doubt": ""
+    },
+    {
+     "no": 40,
+     "answer": "skjorta",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "eleFANT",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "beTAla",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "stuDEra",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "teleFON",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "syster",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "/jɑː/",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "/dɔm/",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "/ɔ/",
+     "doubt": "Minor: the careful full form is /ɔkː/, and the wrong option /ʊkː/ is close to it, so a learner who knows only the full form could choose /ʊkː/. /ɔ/ is still the only right option."
+    },
+    {
+     "no": 49,
+     "answer": "/mɛj/",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "/ˈsɛja/",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "/ɪˈjɛnː/",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "God morgon!",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "Tack.",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "Förlåt.",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "Varsågod.",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "heter",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "mår",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "Hon",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "Han",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "är",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "Jag",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "ni",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "De",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "en",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "ett",
+     "doubt": ""
+    },
+    {
+     "no": 66,
+     "answer": "ett",
+     "doubt": ""
+    },
+    {
+     "no": 67,
+     "answer": "bok",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "fönster",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "en",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "Bilen",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "katten",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "bordet",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "skolan",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "Den",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "Det",
+     "doubt": ""
+    },
+    {
+     "no": 76,
+     "answer": "har",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "är",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "har",
+     "doubt": "Minor: the wrong option \"haver\" (also in question 81) is a real but archaic form of \"har\". It is wrong in modern Swedish, so \"har\" is the only right answer."
+    },
+    {
+     "no": 79,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "på",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "har",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "bilar",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "flickor",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "böcker",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "hus",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "äpplen",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "Barnen",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "stort",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "röd",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "små",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "röda",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "en bra bok",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "vackert",
+     "doubt": ""
+    },
+    {
+     "no": 94,
+     "answer": "Den",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "Det",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "De",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "bilen",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "Det här är en blomma.",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "Det där är ett hus.",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "min",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "mina",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "ditt",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "hennes",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "vår",
+     "doubt": ""
+    },
+    {
+     "no": 105,
+     "answer": "Omars",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "är inte",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "Nej",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "inte",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "inga",
+     "doubt": ""
+    },
+    {
+     "no": 110,
+     "answer": "utan",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "är inte",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "Är",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "Har",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "Jo",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "har",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "hon",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "inte",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "Var",
+     "doubt": ""
+    },
+    {
+     "no": 119,
+     "answer": "Vem",
+     "doubt": ""
+    },
+    {
+     "no": 120,
+     "answer": "när",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "varför",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "många",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "kostar den",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "arbetar",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "läser",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "äter vi",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "vet",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "aldrig",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "gör",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "under",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "ligger",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "finns",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "finns det",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "mellan",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "hemma",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "från",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "hem",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "hemma",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "med",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "till",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "ute",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "femton",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "tjugoett",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "trettiofem",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "sjuttio",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "tvåhundra",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "är",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "onsdag",
+     "doubt": ""
+    },
+    {
+     "no": 149,
+     "answer": "fem",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "över",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "på",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "tredje",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "mycket",
+     "doubt": ""
+    },
+    {
+     "no": 155,
+     "answer": "många",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "vatten",
+     "doubt": ""
+    },
+    {
+     "no": 157,
+     "answer": "några",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "för mycket",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "lite",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "om",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "ha",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "läsa",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "behöver",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "att",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "älskar",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "tala",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "Får jag öppna fönstret?",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "Jag kan simma.",
+     "doubt": ""
+    },
+    {
+     "no": 169,
+     "answer": "Du får inte sova här.",
+     "doubt": ""
+    },
+    {
+     "no": 170,
+     "answer": "måste",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "vänta",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "mig",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "henne",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "honom",
+     "doubt": "Minor: in regional colloquial speech \"han\" is also heard as the object (\"Jag känner han\"), but this is not standard Swedish. In the standard language only \"honom\" is right."
+    },
+    {
+     "no": 175,
+     "answer": "dem",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "den",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "oss",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "mig",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "sig",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "oss",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "dig",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "Omar tvättar sig.",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "sig",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "Stäng",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "Var",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "Lyssna",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "och",
+     "doubt": ""
+    },
+    {
+     "no": 188,
+     "answer": "Kom",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "Drag",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "gör",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "att",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "och",
+     "doubt": ""
+    },
+    {
+     "no": 193,
+     "answer": "Det",
+     "doubt": ""
+    },
+    {
+     "no": 194,
+     "answer": "regnar",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "nu",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "var",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "hade",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "var",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "kunde",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "fanns",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "Havet var vackert i går.",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "arbetade",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "läste",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "bodde",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "köpte jag",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "vi dansade",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "stängde",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "kom",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "gick",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "fick",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "såg",
+     "doubt": ""
+    },
+    {
+     "no": 212,
+     "answer": "drack",
+     "doubt": ""
+    },
+    {
+     "no": 213,
+     "answer": "sa",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "glömt",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "inte",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "har",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "såg",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "varit",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "blir",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "reser vi",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "besöka",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "om",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "att",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "jag ska arbeta",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "röda",
+     "doubt": ""
+    },
+    {
+     "no": 227,
+     "answer": "Det",
+     "doubt": ""
+    },
+    {
+     "no": 228,
+     "answer": "väskan",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "gamla",
+     "doubt": ""
+    },
+    {
+     "no": 230,
+     "answer": "små",
+     "doubt": ""
+    },
+    {
+     "no": 231,
+     "answer": "Den",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "snabbare",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "än",
+     "doubt": ""
+    },
+    {
+     "no": 234,
+     "answer": "största",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "som",
+     "doubt": ""
+    },
+    {
+     "no": 236,
+     "answer": "bättre",
+     "doubt": ""
+    },
+    {
+     "no": 237,
+     "answer": "äldre",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "och",
+     "doubt": ""
+    },
+    {
+     "no": 239,
+     "answer": "eftersom",
+     "doubt": ""
+    },
+    {
+     "no": 240,
+     "answer": "så",
+     "doubt": ""
+    },
+    {
+     "no": 241,
+     "answer": "eller",
+     "doubt": ""
+    },
+    {
+     "no": 242,
+     "answer": "inte är",
+     "doubt": ""
+    },
+    {
+     "no": 243,
+     "answer": "att",
+     "doubt": ""
+    },
+    {
+     "no": 244,
+     "answer": "Om",
+     "doubt": ""
+    },
+    {
+     "no": 245,
+     "answer": "dricker jag",
+     "doubt": ""
+    },
+    {
+     "no": 246,
+     "answer": "När",
+     "doubt": ""
+    },
+    {
+     "no": 247,
+     "answer": "är",
+     "doubt": ""
+    },
+    {
+     "no": 248,
+     "answer": "inte är",
+     "doubt": ""
+    },
+    {
+     "no": 249,
+     "answer": "som",
+     "doubt": ""
+    },
+    {
+     "no": 250,
+     "answer": "som",
+     "doubt": ""
+    },
+    {
+     "no": 251,
+     "answer": "där",
+     "doubt": ""
+    },
+    {
+     "no": 252,
+     "answer": "som",
+     "doubt": ""
+    },
+    {
+     "no": 253,
+     "answer": "vi såg",
+     "doubt": ""
+    },
+    {
+     "no": 254,
+     "answer": "upp",
+     "doubt": ""
+    },
+    {
+     "no": 255,
+     "answer": "ihåg",
+     "doubt": ""
+    },
+    {
+     "no": 256,
+     "answer": "Ta med ett paraply",
+     "doubt": ""
+    },
+    {
+     "no": 257,
+     "answer": "in",
+     "doubt": ""
+    },
+    {
+     "no": 258,
+     "answer": "går du upp",
+     "doubt": ""
+    },
+    {
+     "no": 259,
+     "answer": "säljare",
+     "doubt": ""
+    },
+    {
+     "no": 260,
+     "answer": "ovanlig",
+     "doubt": ""
+    },
+    {
+     "no": 261,
+     "answer": "tandläkare",
+     "doubt": ""
+    },
+    {
+     "no": 262,
+     "answer": "långsamt",
+     "doubt": ""
+    },
+    {
+     "no": 263,
+     "answer": "en",
+     "doubt": ""
+    },
+    {
+     "no": 264,
+     "answer": "var",
+     "doubt": ""
+    },
+    {
+     "no": 265,
+     "answer": "släppte",
+     "doubt": ""
+    },
+    {
+     "no": 266,
+     "answer": "steg",
+     "doubt": ""
+    },
+    {
+     "no": 267,
+     "answer": "dricka",
+     "doubt": ""
+    },
+    {
+     "no": 268,
+     "answer": "upp",
+     "doubt": ""
+    },
+    {
+     "no": 269,
+     "answer": "tack",
+     "doubt": "Punctuation: the fixed phrase is normally written without a comma, \"Nej tack.\" The question has \"Nej, ___.\" The answer \"tack\" is still the only right one."
+    },
+    {
+     "no": 270,
+     "answer": "Ursäkta",
+     "doubt": ""
+    },
+    {
+     "no": 271,
+     "answer": "få",
+     "doubt": ""
+    },
+    {
+     "no": 272,
+     "answer": "Kan du hjälpa mig?",
+     "doubt": ""
+    },
+    {
+     "no": 273,
+     "answer": "Har",
+     "doubt": ""
+    },
+    {
+     "no": 274,
+     "answer": "lär",
+     "doubt": ""
+    },
+    {
+     "no": 275,
+     "answer": "förstår",
+     "doubt": ""
+    },
+    {
+     "no": 276,
+     "answer": "säga",
+     "doubt": ""
+    },
+    {
+     "no": 277,
+     "answer": "uttalar",
+     "doubt": ""
+    },
+    {
+     "no": 278,
+     "answer": "ska",
+     "doubt": ""
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 59,
+   "rejected": [
+    {
+     "line": "wordbuild (teaching): p: Sometimes there is an extra {0} between the two words: {1}. || s || ett köksbord, en födelsedag",
+     "why": "Only this part of the correction was rejected. The s in födelsedag belongs to the word födelse, so it is not an extra s. The facts editor's examples are used instead (köksbord, kvällsmat). The new line from the same correction about the lost vowel (skola + väska = skolväska) was accepted."
+    },
+    {
+     "line": "wordbuild (teaching): r: säker | =community:safe | osäker | ~not safe, not sure",
+     "why": "The row was accepted, but with the shared meaning \"not safe\", which fits the pair safe / not safe and needs no new translation."
+    },
+    {
+     "line": "where (teaching): r: hos | hos läkaren | ~at the home or the office of somebody",
+     "why": "The point was accepted, but the wording is now \"at the place where somebody lives or works\", because hos is also used for a shop or a hairdresser."
+    },
+    {
+     "line": "missing (facts): brukar + verb for habits",
+     "why": "Not added. The form for now with alltid, ofta and ibland already covers habits at this level."
+    },
+    {
+     "line": "missing (facts): först, innan; annan, annat, andra",
+     "why": "Not added as a separate rule. efter, före, från … till, sedan, alla and allt were added. The others appear only in shared sentences and texts that have their meaning."
+    },
+    {
+     "line": "missing (facts): vilken tid / hur dags, hur länge, hur ofta; Vad har du för ...?",
+     "why": "Not added. när and the question words in the table cover the basic need, and the shared sentences are shown with their meaning."
+    },
+    {
+     "line": "remark (teaching): add gärna",
+     "why": "The editor gave it only as an idea. It is not needed for a polite answer, which has tack."
+    }
+   ],
+   "uncertain": [
+    "me: q \"Det är Omar. Jag känner ___.\" keeps the wrong answer \"han\". It is heard as an object in regional speech, but it is wrong in standard Swedish, and the lesson teaches exactly this difference.",
+    "join and if: the wrong answer is now \"är inte\" after eftersom and om. It is wrong in standard Swedish, but after eftersom the main-clause order is sometimes heard in casual speech.",
+    "irregular: \"In writing we often use sade instead of sa\" was kept. sa is now also very common in writing.",
+    "All sound signs were checked only by reasoning. The length sign was added in dom, mig, dig, säga and quiz so that the system is the same everywhere. No native speaker or recording was used.",
+    "The new explanation fragments (for example Jag ställer stolen i köket; Jag äter, och sedan arbetar jag) are not tested by the translation model, because it checks only the \"e:\" examples.",
+    "The @keep line \"In everyday speech we often say {0} instead of {1}: {2}\" no longer matches a flag, because the lesson files of other courses were changing at the same time. It is harmless and was left in."
+   ],
+   "summary": "The Swedish lessons are finished: data/langcourse/lessons/swe.txt has 48 lessons and 278 questions, with 0 form errors and 0 open flags.\n\nSOLVER: all 278 answers agreed with the solutions, with no \"none\" or \"several\". There were four small doubts. Three led to a change: the distractor for och, the old form \"haver\", and \"Nej tack\" without a comma. The fourth (han / honom) was kept.\n\nCORRECTIONS: all 59 proposed corrections (21 facts, 38 teaching) were accepted, a few of them merged or with other wording. The most important ones:\n- the question with kök, which had two right answers\n- the rule for words that end in a vowel (te – teet)\n- \"In other words\" in the lesson stress, which said the opposite of the truth\n- the missing word order and the place of också and inte\n- \"Var kommer du ifrån?\", which was used but never explained\n- mer and mest only for long words in -ad\n- födelsedag as a wrong example of an extra s\n\nMY OWN CORRECTIONS:\n- many: the wrong answer \"bokar\" is a real plural (beech trees), so it was replaced.\n- was and twoverbs: two weak wrong answers were replaced.\n- mine: sin also means \"their own\".\n- where: lägger and ställer were added beside ligger and står.\n- twoverbs: sätta på and stänga av are no longer given for a lamp, because a shared sentence says \"Släck lampan\".\n- letters4 and letters5: kille, helg and kafé now have a meaning, and chef was replaced by chaufför.\n- going and if: examples with words that were not taught yet were replaced.\n\nFLAGS: every flag was read. Nine new @keep lines were added: seven where the translation model dropped the second sentence, one for \"Barnen går till skolan\", and one for my new sentence about sin.\n\nAt the end I read the whole file from the first to the last line. The four small fixes and one @keep line that followed were covered by the last check. No other repository file was edited by hand; the check and the audit wrote their own output files. The audit command ran without error as the last step: data/_cache/langcourse/audit/9117-swe/part_lessons.txt (1544 lines, 16 planted mistakes). It only prepares the text for an auditor, so there is no audit result yet.\n\nI used no user memory."
+  }
+ }
+}

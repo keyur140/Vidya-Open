@@ -1,0 +1,269 @@
+{
+ "language": "fra",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1011,
+   "uncertain": [
+    {
+     "id": "s:technology:5",
+     "why": "\"Il n'y a pas Internet ici\" is what people say most often, but some teachers prefer \"pas d'Internet\"."
+    },
+    {
+     "id": "s:health:10",
+     "why": "\"noix\" is walnut in the strict sense and nuts in general in everyday speech; the allergy term is \"fruits à coque\"."
+    },
+    {
+     "id": "w:people:wife",
+     "why": "\"femme\" is the everyday word but the same text as \"woman\"; \"épouse\" is formal and given under also. A choice for the quizzes."
+    },
+    {
+     "id": "w:describing:tall",
+     "why": "\"grand\" for both big and tall (same_word). \"gros\" could be used for big, but it also means fat."
+    },
+    {
+     "id": "w:smallwords:that",
+     "why": "\"ça\" was chosen (cela under also) beside the more formal \"ceci\" for \"this\"; in speech \"ça\" is used for both near and far."
+    },
+    {
+     "id": "s:home:5",
+     "why": "\"Ça, c'est mon livre, et ça, c'est ton livre\" is natural when pointing at things; textbooks often write \"Voici mon livre, et voilà ton livre\"."
+    },
+    {
+     "id": "w:smallwords:there",
+     "why": "\"là-bas\" was chosen because \"là\" often means \"here\" in speech; \"là\" is under also."
+    },
+    {
+     "id": "w:actions:sit",
+     "why": "\"être assis\" follows the note (be on a chair); \"s'asseoir\" is to sit down. Same choice for \"être debout\" (stand)."
+    },
+    {
+     "id": "w:time:late",
+     "why": "\"en retard\" follows the note \"not on time\"; the dictionaries give \"tard\", which is under also."
+    },
+    {
+     "id": "w:technology:news",
+     "why": "\"actualités\" was chosen; France also says \"les infos\" or \"les informations\", Canada \"les nouvelles\". Check together with s:technology:8."
+    },
+    {
+     "id": "w:technology:email",
+     "why": "\"e-mail\", \"email\" and \"mail\" are all common; \"courriel\" is the usual word in Canada."
+    },
+    {
+     "id": "w:cooking:pot",
+     "why": "\"marmite\" is a large deep pot; for a normal kitchen pot most people in France say \"casserole\" (under also)."
+    },
+    {
+     "id": "w:jobs:builder",
+     "why": "\"maçon\" is strictly a mason; there is no single everyday word for builder. \"ouvrier du bâtiment\" is under also."
+    },
+    {
+     "id": "s:jobs:7",
+     "why": "The tailor is a woman, so the sentence has \"La couturière\" and not a form of the list word \"tailleur\"."
+    },
+    {
+     "id": "w:weather:warm",
+     "why": "\"chaud\" is the same word as hot in another topic; \"doux\" (mild) is under also."
+    },
+    {
+     "id": "w:freetime:picture",
+     "why": "\"image\" can also be a photo; \"dessin\" (drawing) and \"tableau\" (painting) are more exact and are under also."
+    },
+    {
+     "id": "s:describing:2",
+     "why": "\"Votre maison est belle\" is correct; as a compliment many people would say \"Vous avez une belle maison\"."
+    },
+    {
+     "id": "s:shopping:3",
+     "why": "\"Je vais acheter celui-ci\" keeps the verb buy; in a shop people more often say \"Je prends celui-ci\"."
+    },
+    {
+     "id": "t:meeting:6",
+     "why": "\"Moi aussi, enchanté\" is natural, but \"Moi de même\" or just \"Enchanté\" is at least as common."
+    },
+    {
+     "id": "t:clothes:6",
+     "why": "\"Il était à cinquante dollars ... à quarante dollars seulement\": check the rhythm of the price sentence."
+    },
+    {
+     "id": "t:crow:1",
+     "why": "\"Un jour où il faisait chaud\" is a simple form; \"Un jour de grande chaleur\" is more literary."
+    },
+    {
+     "id": "t:lion:7",
+     "why": "Reworded on purpose, because \"un petit ami\" means boyfriend."
+    },
+    {
+     "id": "t:earth:5",
+     "why": "\"La Lune n'a pas sa propre lumière\" is simple; science books say \"ne produit pas de lumière\"."
+    },
+    {
+     "id": "n:Teacher",
+     "why": "\"Professeure\" (a woman) while the word list has the masculine \"professeur\"; some women prefer \"professeur\"."
+    },
+    {
+     "id": "x:plural",
+     "why": "\"pluriel\" instead of a literal word for \"many\"; it is the normal label in French."
+    }
+   ],
+   "summary": "I wrote all 1,011 French texts in worksheet order, each id once, in work folder/fra/part1.txt to part5.txt, and joined them in data/langcourse/core/fra.txt (1,063 lines including the @ lines).\n\n**Check:** `python3 -m vidya.langcourse.check fra --no-model` gives form_errors 0. It raised 8 flags. I read them all: one is closed by an @known line, the other 7 are kept with an @keep reason, so no flag is open. The back-translation check of the meaning was not run, because the brief asked for `--no-model`. Of the words, 479 are in two or more kinds of dictionary, 26 in one and 7 in none.\n\n**Main decisions (all in the @ lines of part1.txt):**\n- **Address:** vous for adults, signs, recipes and app screens; tu for friends.\n- **\"We\":** nous, but on for people in general and for a plan among friends.\n- **Punctuation and spelling:** a normal no-break space before ? ! : ; and inside « »; straight apostrophe; traditional spelling (vingt et un, boîte).\n- **Nouns:** g and full are given, and pl only where the plural is not + s. \"Internet\" has no full, because it is used without an article.\n- **Woman's form:** awoman or towoman only where the written form changes (désolée, enchantée, perdue, inquiète, ingénieure, gentille). Single adjectives stay in the masculine dictionary form.\n- **Same word twice in a topic:** bonjour for hello, good morning and good afternoon; fille for girl and daughter; femme for woman and wife; grand for big and tall. Each has a reason.\n\nI corrected spaces and @ lines in the part files with a small script in the scratchpad after using the Write tool. In the repository I changed only fra.txt; the check program also wrote its own report, runs/langcourse/check/fra.json. I did not use git. No native speaker has read these texts; the \"uncertain\" list shows where to look first."
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "s:health:10",
+     "severity": "serious",
+     "problem": "The note says this is about an allergy to nuts. In France, Belgium and Switzerland 'des noix' is first of all understood as walnuts, so a learner who is allergic to almonds, cashews or hazelnuts would be misunderstood. 'Fruits à coque' is the term on menus and food labels.",
+     "new_line": "s:health:10 | Je ne peux pas manger de fruits à coque. Ça me rend malade."
+    },
+    {
+     "id": "w:freetime:picture",
+     "severity": "serious",
+     "problem": "The master means a drawing or painting made by hand, not a photo (picture in the app: a framed painting). 'Image' is the general word that also covers photos, prints and pictures on a screen; nobody calls a painting or a drawing made by hand 'une image'. 'Tableau' is the everyday word for the framed picture and is also in the dictionaries; 'dessin' belongs under also.",
+     "new_line": "w:freetime:picture | tableau | g=m | pl=tableaux | full=le tableau | also=dessin; peinture"
+    },
+    {
+     "id": "w:shopping:size",
+     "severity": "minor",
+     "problem": "The master says 'how big clothes or shoes are'. For shoes French people say 'pointure', not 'taille'. The main word is right, but the shoe word is missing.",
+     "new_line": "w:shopping:size | taille | g=f | full=la taille | also=pointure"
+    },
+    {
+     "id": "s:travel:2",
+     "severity": "minor",
+     "problem": "'Comment aller à la gare ?' without a subject sounds like a heading or a web search more than a question to a person, and the 'I' of the English is lost. A full question is more natural when asking somebody and clearer for a beginner.",
+     "new_line": "s:travel:2 | Comment est-ce que je peux aller à la gare ?"
+    },
+    {
+     "id": "t:weekend:7",
+     "severity": "minor",
+     "problem": "'Bien !' alone as a happy reaction between friends is a word-for-word copy of 'Good!'; in French it sounds like a teacher's comment. Friends say 'Super !'.",
+     "new_line": "t:weekend:7 | Super ! J'apporterai quelque chose à manger."
+    },
+    {
+     "id": "x:polite",
+     "severity": "minor",
+     "problem": "The usual French term for this label (the vous form) is 'forme de politesse'; 'forme polie' is understood but is not what French grammars and dictionaries write.",
+     "new_line": "x:polite | forme de politesse"
+    },
+    {
+     "id": "w:health:tired",
+     "severity": "minor",
+     "problem": "The brief of French asks for awoman where the adjective changes, and désolé already has it. A woman says 'fatiguée' about herself (as in s:health:6).",
+     "new_line": "w:health:tired | fatigué | awoman=fatiguée"
+    },
+    {
+     "id": "w:feelings:surprised",
+     "severity": "minor",
+     "problem": "The form a woman uses about herself is missing (the brief asks for awoman where the adjective changes).",
+     "new_line": "w:feelings:surprised | surpris | also=étonné | awoman=surprise"
+    },
+    {
+     "id": "w:feelings:proud",
+     "severity": "minor",
+     "problem": "The form a woman uses about herself is missing, and it is irregular (è).",
+     "new_line": "w:feelings:proud | fier | awoman=fière"
+    },
+    {
+     "id": "w:feelings:worried",
+     "severity": "minor",
+     "problem": "The form a woman uses about herself is missing, and it is irregular (è); s:feelings:6 uses it.",
+     "new_line": "w:feelings:worried | inquiet | awoman=inquiète"
+    },
+    {
+     "id": "w:feelings:kind",
+     "severity": "minor",
+     "problem": "The feminine form is missing, and it is irregular (double l); s:feelings:7 uses it.",
+     "new_line": "w:feelings:kind | gentil | awoman=gentille"
+    },
+    {
+     "id": "w:feelings:brave",
+     "severity": "minor",
+     "problem": "The form a woman uses about herself is missing, and it is irregular (-eux / -euse).",
+     "new_line": "w:feelings:brave | courageux | awoman=courageuse"
+    },
+    {
+     "id": "@same_word w:describing:big = w:describing:tall",
+     "severity": "minor",
+     "problem": "The reason says that gros is only 'fat or thick', but the line w:describing:big gives gros under also as a correct everyday word for 'big'. The two contradict each other; gros is also said of big things (un gros sac, un gros chien).",
+     "new_line": "@same_word w:describing:big = w:describing:tall | grand is the everyday word for a big thing and for a tall person; gros is said of something big and thick and of a fat person, haut is for buildings and mountains"
+    }
+   ],
+   "remarks": "I read both files completely: 1011 lines, with the same ids in the same order as the worksheet. I also read the rules at the top of words.txt, sentences.txt and texts.txt, and the French line in briefs.txt.\n\nA script checked the mechanical points. There is a no-break space before every ? ! : ; and inside « », apostrophes are straight, the text is NFC, and there are no double spaces. By reading, I found the genders, articles, irregular plurals, numbers, accents and capital letters all correct. Overall the French is good and natural.\n\n- **Feminine forms (6 minor lines):** they follow the brief and the Spanish file, which gives awoman in Health and Feelings. If you accept them, add this to the @convention line on gender: \"In the topics Health and Feelings, awoman gives the form that a woman uses about herself.\" If you decide against awoman in the word list, reject all six together.\n- **@ decisions:** they are true, except for the one about gros reported above. One reason is incomplete: in \"parents\" the t is silent as well as the s, so \"said without the t and the s\" would be better than \"said with a silent s\".\n\nThese lines are correct as they stand, so I did not report them as errors:\n- **w:smallwords:this (ceci):** correct and different from ça, but in everyday speech people say ça for both \"this\" and \"that\", as s:home:5 already does. A learner should be told this somewhere.\n- **s:environment:8:** \"plus propre\" is right and matches the word list. \"L'air est plus pur\" is the more usual phrase.\n- **s:freetime:4:** \"Allons au parc.\" is correct. Friends more often say \"On va au parc ?\".\n\nThe two serious items are s:health:10, because of the allergy, and w:freetime:picture, because \"image\" does not match the meaning given in the master."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "t:train:1",
+     "severity": "minor",
+     "problem": "Capital letter: when a compass point names a region and has no complement (dans le Sud, dans le Nord), French spelling requires a capital. The small letter is only for the direction (vers le sud, au sud de la ville).",
+     "new_line": "t:train:1 | L'été dernier, je suis allé dans le Sud en train."
+    },
+    {
+     "id": "t:weekend:7",
+     "severity": "minor",
+     "problem": "\"Bien !\" alone as a happy reaction to a friend is a word-for-word copy of \"Good!\". In French it sounds like a teacher or a boss closing a point (it is right in t:interview:7). A friend who is pleased with the plan says \"Parfait !\" or \"Super !\". \"Super !\" is already used for \"Great!\" in t:phone:6, so \"Parfait !\" fits best.",
+     "new_line": "t:weekend:7 | Parfait ! J'apporterai quelque chose à manger."
+    }
+   ],
+   "remarks": "I read fra.txt, sentences.txt, texts.txt and words.txt completely (227 s: lines and 193 t: lines, titles included). The French is of high quality: correct, natural and simple. The vous/tu forms follow the notes everywhere.\n\nFeminine forms: awoman is present and right in greetings:5, travel:9, jobs:8 and feelings:6, and towoman in feelings:7. None is missing. Lines with a fixed woman speaker (health:6, feelings:1, meeting:5) are feminine in the text itself, as the notes ask.\n\nPunctuation: I checked by script that every ? ! : ; and the inside of « » has a no-break space, and that all apostrophes are straight. There were no errors. The new line for t:weekend:7 must also have a no-break space (U+00A0) before \"!\"; please check that it survives the copy.\n\nOptional points, not counted as mistakes:\n1. s:health:10 \"noix\": in France the word first means walnuts, while in Canada and much of Africa it is the general word for nuts. The line is understandable and may stay. If the European allergy term is preferred, the line would be: s:health:10 | Je ne peux pas manger de fruits à coque. Ils me rendent malade.\n2. s:body:2 and s:health:1 have the same French text (J'ai mal à la tête.). This is right, because French has one everyday sentence for \"My head hurts\" and \"I have a headache\". An exercise that asks learners to match the two should accept both.\n3. s:shopping:3 \"Je vais acheter celui-ci\" is correct and uses the word of the list. In a shop people also often say \"Je vais prendre celui-ci\".\n4. t:water:3 says \"Si vous ne savez pas si l'eau est propre\" for \"If you are not sure\". This is a good simplification, because it avoids the subjunctive and the sûr/sûre problem."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 14,
+   "rejected": [
+    {
+     "id": "t:weekend:7",
+     "why": "Editor 2's wording \"Parfait !\" was not used. The problem is real (\"Bien !\" is a copy of \"Good!\"), but both editors proposed a different word for the same line. I took editor 1's \"Super !\": it is the most usual happy reaction between friends and closer to \"Good!\" than \"Perfect!\". \"Parfait !\" would also be correct French."
+    }
+   ],
+   "uncertain": [
+    {
+     "id": "s:technology:5",
+     "why": "Kept \"Il n'y a pas Internet ici\". It is what people say; some teachers prefer \"pas d'Internet\"."
+    },
+    {
+     "id": "s:home:5",
+     "why": "Kept \"Ça, c'est mon livre, et ça, c'est ton livre\". Natural when pointing, but \"this\" and \"that\" are both \"ça\", while the word list has \"ceci\" for \"this\"."
+    },
+    {
+     "id": "w:cooking:pot",
+     "why": "Kept \"marmite\" (deep pot on the fire, in three dictionary sources). In France an ordinary kitchen pot is a \"casserole\", which is under also."
+    },
+    {
+     "id": "w:jobs:builder",
+     "why": "Kept \"maçon\". Strictly it is a mason, but French has no other single everyday word for a person who builds houses."
+    },
+    {
+     "id": "w:weather:warm",
+     "why": "Kept \"chaud\" (all dictionaries). For pleasant, mild weather people also say \"doux\", which is under also."
+    },
+    {
+     "id": "w:feelings:kind",
+     "why": "awoman=gentille was added so that the irregular feminine is shown, but the label \"a woman speaks\" fits less well here, because people mostly say this word about others."
+    },
+    {
+     "id": "s:shopping:3",
+     "why": "Kept \"Je vais acheter celui-ci\" because it uses the list word \"acheter\". In a shop many people say \"Je prends celui-ci\"."
+    },
+    {
+     "id": "t:meeting:6",
+     "why": "Kept \"Moi aussi, enchanté\". \"Enchanté, moi aussi\" or just \"Enchanté\" is at least as common."
+    },
+    {
+     "id": "t:restaurant:1",
+     "why": "Kept \"Qu'est-ce que vous désirez manger ?\". Correct and polite; a real waiter often says only \"Qu'est-ce que vous désirez ?\"."
+    },
+    {
+     "id": "w:jobs:tailor",
+     "why": "I added also=couturier so that the word list connects with \"La couturière\" in s:jobs:7. In France \"couturier\" can also mean a fashion designer."
+    }
+   ],
+   "summary": "I applied 14 of the 15 proposed corrections to data/langcourse/core/fra.txt. The last check run gives form_errors 0 and open_flags 0.\n\nApplied:\n- s:health:10 now has \"fruits à coque\" (the allergy term).\n- w:freetime:picture is now \"tableau\".\n- w:shopping:size has also=pointure.\n- s:travel:2 is the full question \"Comment est-ce que je peux aller à la gare ?\".\n- t:weekend:7 is \"Super !\".\n- t:train:1 has \"dans le Sud\" with a capital.\n- x:polite is \"forme de politesse\".\n- tired, surprised, proud, worried, kind and brave have the form a woman uses.\n- The reason for big = tall no longer contradicts also=gros.\n\nRejected: only editor 2's word \"Parfait !\" for t:weekend:7, because editor 1's \"Super !\" was used for the same line.\n\nMy own changes, not proposed by an editor:\n- Added also=couturier to w:jobs:tailor.\n- Extended two @convention lines (capital letters for regions; woman's forms in Health and Feelings).\n- Removed @keep s:jobs:8, because the check does not flag that text; \"ingénieure\" stays in @known.\n\nI read all 44 flagged texts, and none of them has a mistake. 7 are words whose dictionary form is missing or does not fit the note; they already had a reason. 37 are sentences and titles, and each now has an @keep line with its reason. In most of them the translation model left out one of two sentences or translated badly (for example \"shellfish\" for \"fruits à coque\").\n\nI also read the rest of the file and went through the writer's 25 uncertain points. Two of them (s:health:10 and w:freetime:picture) were changed by the corrections above; the others stay as written. The ones a native speaker should look at first are listed under uncertain. No native speaker has checked the file yet. I changed no other source file; the check rewrote its own result in runs/langcourse/check/fra.json."
+  }
+ }
+}

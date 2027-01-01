@@ -1,0 +1,248 @@
+{
+ "language": "pbt",
+ "kind": "core",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lines_written": 1011,
+   "uncertain": [
+    {
+     "id": "t:neighbour:2",
+     "why": "راکډه شوم (\"I moved here with my household\") is correct for migrating; for simply moving into a new flat some speakers would say دلته راغلم or کډه مې راوړه."
+    },
+    {
+     "id": "s:health:10",
+     "why": "مغزیات for \"nuts\" is known from Afghan media, but there is no single everyday word; وچه مېوه also covers raisins and dried fruit."
+    },
+    {
+     "id": "w:cooking:fry",
+     "why": "سور کول is the word in Afghan recipes; in Peshawar وریتول is often used for frying, while elsewhere it means to roast."
+    },
+    {
+     "id": "w:people:baby",
+     "why": "کوچنی ماشوم is a clear phrase, but many speakers just say ماشوم for a baby."
+    },
+    {
+     "id": "w:greetings:good afternoon",
+     "why": "ورځ مو په خیر is a greeting for the whole day; at 2 o'clock most people simply say سلام or السلام علیکم."
+    },
+    {
+     "id": "s:greetings:9",
+     "why": "زه پوه نه شوم (\"I did not get it\") was chosen to keep it apart from \"I do not know\" (زه نه پوهېږم); a phrasebook would use the second for both."
+    },
+    {
+     "id": "w:colours:blue",
+     "why": "آبي was chosen because شین is also green; many speakers still say شین for blue, above all for the sky (s:colours:3)."
+    },
+    {
+     "id": "w:describing:cold",
+     "why": "یخ (cold) and سوړ (cool) are split across two topics; the dictionaries give سوړ first for \"cold\"."
+    },
+    {
+     "id": "w:food:tomato",
+     "why": "ټماټر is understood in Peshawar and by most Afghans, but in Kandahar and Kabul رومي بانجان or رومیان is more usual."
+    },
+    {
+     "id": "w:food:vegetable",
+     "why": "In Kandahar سبزي can also mean leafy greens or spinach only; ترکاري and سابه stand under also. The plural سبزیجات is the written form."
+    },
+    {
+     "id": "w:food:dinner",
+     "why": "د ماښام ډوډۍ and د شپې ډوډۍ are both common; which is preferred depends on the region. Lunch د غرمې ډوډۍ is sure."
+    },
+    {
+     "id": "w:clothes:dress",
+     "why": "زنانه کمیس is a descriptive phrase; a shorter everyday word for a women's dress may be better (also in s:clothes:4 and s:jobs:7)."
+    },
+    {
+     "id": "w:animals:butterfly",
+     "why": "پتنګ also means moth; شاپرک may be better for the coloured butterfly in the picture."
+    },
+    {
+     "id": "w:actions2:meet",
+     "why": "لیدنه کول is more \"to have a meeting or visit\"; Pashto often just uses سره لیدل."
+    },
+    {
+     "id": "w:feelings:bored",
+     "why": "Pashto has no exact adjective for \"bored\"; زړه تنګی is also \"low, homesick\". Same in s:feelings:4."
+    },
+    {
+     "id": "w:weather:cool",
+     "why": "See w:describing:cold: check that سوړ sounds like pleasant cool weather."
+    },
+    {
+     "id": "t:doctor:6",
+     "why": "Address of a female doctor: ډاکټر صاحبې; ډاکټرې صاحبې is also heard."
+    },
+    {
+     "id": "s:feelings:7",
+     "why": "The form to one woman with تاسو has the feminine plural (ډېرې مهربانې یاست) by the grammar rule; in speech the singular ډېره مهربانه is heard too."
+    },
+    {
+     "id": "t:water:3",
+     "why": "The spelling ډاډه (\"sure\") is right; the reading help ḍāḍa for a man or several people should be confirmed."
+    },
+    {
+     "id": "s:environment:3",
+     "why": "کېنول for planting a tree is usual; some regions prefer کرل or نیالګی ایښودل."
+    },
+    {
+     "id": "s:nature:2",
+     "why": "باران ورېږي and باران اوري are both used; the reading help wareǧi should be confirmed."
+    },
+    {
+     "id": "x:sourceai",
+     "why": "There is no short standard term for \"native speaker\" or \"AI\"; مصنوعي ځیرکتیا is the usual written term, and the sentence is long for a small note."
+    },
+    {
+     "id": "d:17",
+     "why": "The stress marks on 15, 17, 18 and 19 follow the common pattern of the grammars; one dictionary puts the stress of 17 on the last syllable."
+    }
+   ],
+   "summary": "The Pashto core texts are written: all 1,011 texts, each worksheet id once and in worksheet order. They are in work folder/pbt/part1.txt to part5.txt and joined in data/langcourse/core/pbt.txt.\n\n**Check result:** `python3 -m vidya.langcourse.check pbt --no-model` gives form_errors 0. 245 words are confirmed by two or more kinds of dictionary and 151 by one. 116 are in no dictionary, and each of those has an @keep reason. Open flags are 0.\n\n**Limits of that result:**\n- The back-translation (meaning) check was not run, because the task asked for --no-model.\n- The Pashto spelling list has only about 10,000 entries, so 813 correct everyday word forms had to go into @known. \"0 open flags\" therefore says little about spelling. I read the list of these words once for typos.\n\n**Decisions, recorded as 12 @convention and 5 @same_word lines:**\n- Address is تاسو to adults and ته to friends; \"please\" is مهرباني وکړئ or مهرباني وکړه.\n- Parents take the normal singular verb.\n- Blue is آبي and green is زرغون, because شین means both.\n- \"He\", \"she\" and \"that\" are all written هغه, and the reading help tells them apart. Foot and leg are one word (پښه), and so are know and understand (پوهېدل).\n\n**Reading help:** every text except the x: ids has it, with c = څ, j = ځ, ǰ = ج, x̌ = ښ, ǧ = ږ and ġ = غ. Stress marks stand only on single words and numbers, not in sentences. A script of mine compared every written word with its reading: the consonants match, and a word has two readings only where Pashto has two different words or forms.\n\n**How the files were made:** I wrote the parts with the Write tool, then made small corrections with sed and added the @known and @keep lines to part1.txt with a script.\n\n**In the repository:** I edited only pbt.txt; the checker also wrote its report to runs/langcourse/check/pbt.json. No git or network was used.\n\nA native speaker should start with the 23 ids listed under \"uncertain\". No Pashto speaker has seen any of these texts yet."
+  },
+  "words": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "w:food:water",
+     "severity": "minor",
+     "problem": "The reading help has no stress mark, although the word has two syllables and @convention says that single words show the stress. The stress is on the ending: obə́ (oblique obó).",
+     "new_line": "w:food:water | اوبه | r=obə́ | g=f"
+    },
+    {
+     "id": "w:people:mother",
+     "severity": "minor",
+     "problem": "The reading help of the plural has no stress mark, unlike every other plural of two syllables. The stress is on the first syllable: máynde.",
+     "new_line": "w:people:mother | مور | r=mor | g=f | pl=میندې | pl.r=máynde"
+    },
+    {
+     "id": "w:food:salt",
+     "severity": "minor",
+     "problem": "Wrong stress. مالګه is stressed on the first syllable (the dictionary data has /ˈmɑlɡa/), not on the ending.",
+     "new_line": "w:food:salt | مالګه | r=mā́lga | g=f"
+    },
+    {
+     "id": "w:smallwords:that",
+     "severity": "minor",
+     "problem": "Wrong stress. The demonstrative هغه \"that\" is stressed on the first syllable (háġa); haġá with the stress at the end is the personal pronoun \"she\". The stress is the only difference between the two, so the learner should see it.",
+     "new_line": "w:smallwords:that | هغه | r=háġa"
+    },
+    {
+     "id": "w:food:tomato",
+     "severity": "minor",
+     "problem": "In the field also, رومیان is a plural, but the entry is the singular \"tomato\". The singular is رومي.",
+     "new_line": "w:food:tomato | ټماټر | r=ṭamāṭár | g=m | pl=ټماټر | pl.r=ṭamāṭár | also=رومي بانجان; رومي"
+    }
+   ],
+   "remarks": "All 591 lines with u:, w:, d:, n: and x: were read against the worksheet, together with the comment lines of the three master files and all @ lines. The s: and t: lines of pbt.txt were only looked at to see whether the words are used in the same way; their English was not compared. No wrong word, gender or plural was found; the five corrections are about the reading help (4) and one plural among the other words (1). Evidence: obə́, máynde and háġa/haġá are in the Wikipedia article Pashto grammar (https://en.wikipedia.org/wiki/Pashto_grammar); for water the worksheet entry from Wiktionary has óbə, so the sources differ there. mā́lga and the stress háġa are in the local Wiktionary data (work folder/src/dict_pbt.jsonl.gz). رومي is a candidate in the worksheet. The @convention, @same_word and @keep lines are true as far as I can judge; every @known word really occurs in the texts, every @keep id exists, and the two same_word groups (plus he/she/that) are the only equal texts inside one topic. Not corrected, for a decision: (1) w:actions2:lose and w:actions:give are both written ورکول and differ only in the reading (wrukawə́l / warkawə́l). Both are right and they are in different topics, but an exercise that shows only the Pashto script cannot tell them apart. (2) w:animals:bee: the stress of شاتو is probably šā́to, not šātó; I could not confirm it in a source. (3) Outside this check: s:cooking:3 and t:water:3 write وایشوئ but read it wešawəy; the written form is read wāyšawəy, and wešawəy would be understood as \"you distribute\". The same result is saved in work folder/pbt/res_core_words.json."
+  },
+  "sentences": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "id": "t:farm:2",
+     "severity": "minor",
+     "problem": "With هغه directly before ځمکه the line reads \"in spring that land prepares ...\": هغه ځمکه is \"that land\". Put the subject first, so that هغه can only be \"he\".",
+     "new_line": "t:farm:2 | هغه په پسرلي کې ځمکه تیاروي او تخمونه کري. | r=haġə pə pəsarli ke jməka tayārawi aw tuxmuna kari."
+    },
+    {
+     "id": "t:farm:4",
+     "severity": "minor",
+     "problem": "Same trap as t:farm:2: هغه جوار reads as \"that maize\". Subject first makes it clear.",
+     "new_line": "t:farm:4 | هغه په مني کې جوار رېبي او په بازار کې یې خرڅوي. | r=haġə pə məni ke ǰwār rebi aw pə bāzār ke ye xarcawi."
+    },
+    {
+     "id": "t:farm:5",
+     "severity": "minor",
+     "problem": "The English is \"repairs his tools\". جوړول is taught in the word list as \"make\" (w:actions2:make), so the learner reads \"he makes his tools\". ترمیمول is the everyday, unambiguous word for \"repair\".",
+     "new_line": "t:farm:5 | په ژمي کې هغه خپل وسایل ترمیموي او دمه کوي. | r=pə žəmi ke haġə xpəl wasāyil tarmimawi aw dama kawi."
+    },
+    {
+     "id": "t:crow:5",
+     "severity": "minor",
+     "problem": "The sentence begins with هغه کوچنۍ ډبرې, which a reader takes as \"those small stones\"; the doer then seems to be missing. Name the crow, as t:crow:3 and t:crow:6 do.",
+     "new_line": "t:crow:5 | کارغه کوچنۍ ډبرې یو په بل پسې په منګي کې واچولې. | r=kārġə kučnəy ḍabare yaw pə bəl pase pə mangi ke wāčawəle."
+    },
+    {
+     "id": "s:travel:8",
+     "severity": "minor",
+     "problem": "Word for word from English \"in the east\". With راختل / راخېژي Pashto says where the sun comes up from: له ختیځه.",
+     "new_line": "s:travel:8 | لمر له ختیځه راخېژي. | r=lmar lə xatija rāxeži."
+    },
+    {
+     "id": "s:technology:7",
+     "severity": "minor",
+     "problem": "\"Already\" is lost: مخکې alone is \"before, earlier\" (it is used for \"before\" in t:interview:3). \"Already\" is لا مخکې.",
+     "new_line": "s:technology:7 | ما ستا پیغام لا مخکې لوستلی دی. | r=mā stā payġām lā məxke lwastəlay day."
+    },
+    {
+     "id": "t:neighbour:3",
+     "severity": "minor",
+     "problem": "\"The city\" is this city, where Ravi now lives. تاسو ښار خوښوئ؟ without دا asks whether he likes city life in general, and the answer \"it is bigger than my village\" then does not fit well.",
+     "new_line": "t:neighbour:3 | ښه راغلاست! تاسو دا ښار خوښوئ؟ | r=x̌ə rāġlāst! tāso dā x̌ār xwax̌awəy?"
+    },
+    {
+     "id": "t:lin:6",
+     "severity": "minor",
+     "problem": "English word order: وریژې له سبزیجاتو سره دي reads like \"the rice is with vegetables\". In Pashto the phrase with سره stands before the noun that it describes.",
+     "new_line": "t:lin:6 | زما د خوښې خواړه له سبزیجاتو سره وریژې دي. | r=zmā də xwax̌e xwāṛə lə sabziǰāto sara wriže di."
+    }
+   ],
+   "remarks": "All s: and t: lines (227 sentence lines and 193 conversation/reading lines including titles), the w: lines and the @convention / @same_word lines were read against the English master; the @known and @keep lists were only partly looked through. No serious mistake was found: past tense agreement with the object, oblique forms, potential forms, the address (تاسو / ته), the women speakers and the awoman / towoman fields look right, and the reading help is consistent from line to line (checked by script for every word form). All 8 corrections are minor.\n\nPoints that are not corrections:\n(1) If t:farm:5 is accepted, add ترمیموي to a @known line.\n(2) Not sure, so not reported as a correction: s:cooking:3 and t:water:3 write وایشوئ with the reading wešawəy, while the other forms in وا are read wā (واخلئ wāxləy, واچوئ wāčawəy). A reading wāyšawəy would fit the letters better. The spelling itself is the usual one. A native speaker or a dictionary with sound should decide.\n(3) t:doctor:6 ډاکټر صاحبې is common speech; ډاکټرې صاحبې would be the stricter form for a woman. Both are acceptable.\n(4) s:travel:1 لاړ شئ is used for a woman too in the polite form, so I ask for no towoman field.\n(5) Parents and grandparents with the singular verb is what people say every day; the @convention line explains it.\n(6) This check was made by an AI model from its own knowledge of Pashto, without looking up outside sources and without a native speaker.\n\nThe same result was saved in work folder/pbt/res_core_sentences.json (its remarks are worded slightly differently). No other project file was changed."
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 13,
+   "rejected": [],
+   "uncertain": [
+    {
+     "id": "w:food:water",
+     "why": "Sources differ on the stress. Editor 1's obə́ (which I also know from grammars) was accepted, but the only dictionary entry with a stress mark in the worksheet (Wiktionary) has óbə."
+    },
+    {
+     "id": "w:animals:mouse",
+     "why": "The reading muǧák has the stress on the ending; the Wiktionary entry in the worksheet has it on the first syllable (múǵëk). Left as written."
+    },
+    {
+     "id": "w:health:blood",
+     "why": "The reading wína has the stress on the first syllable; the Wiktionary entry in the worksheet has winá. Left as written."
+    },
+    {
+     "id": "s:cooking:3",
+     "why": "واېشوئ (also in t:water:3) follows the taught infinitive اېشول and is read wešawəy. The spelling وایشوئ is also common, and both editors doubted the reading. The model translated it as 'rinse' or 'wash', so it confirms nothing."
+    },
+    {
+     "id": "t:neighbour:2",
+     "why": "راکډه شوم is right for moving with one's household; some speakers would say کډه مې راوړه."
+    },
+    {
+     "id": "s:health:10",
+     "why": "مغزیات for 'nuts' is mostly a word of health texts and media; there is no single everyday word."
+    },
+    {
+     "id": "w:feelings:bored",
+     "why": "Pashto has no exact adjective; زړه تنګی also means low or homesick. Same in s:feelings:4."
+    },
+    {
+     "id": "w:clothes:dress",
+     "why": "زنانه کمیس is a descriptive phrase; a native speaker may prefer a shorter word. Also in s:clothes:4 and s:jobs:7."
+    },
+    {
+     "id": "w:animals:butterfly",
+     "why": "پتنګ can also mean moth; شاپرک is given under also."
+    },
+    {
+     "id": "s:clothes:6",
+     "why": "هغه خولۍ پر سر کړې ده is idiomatic, but in writing it can first be read as 'that hat'; only the reading help haġə shows that 'he' is meant. s:food:8 and s:jobs:5 have the same ambiguity."
+    },
+    {
+     "id": "t:doctor:6",
+     "why": "ډاکټر صاحبې is common speech to a woman doctor; ډاکټرې صاحبې would be the stricter form."
+    }
+   ],
+   "summary": "The Pashto file data/langcourse/core/pbt.txt is finished: the last check gives form_errors 0 and open_flags 0, and the audit was built.\n\n**Corrections:** The editors proposed 13 (5 for words, 8 for sentences). All 13 were already in the file, letter for letter, from the editor before me. I checked each against the worksheet and my own knowledge, accepted all 13 and rejected none.\n\n**Flags:** The full check with the translation model first gave 60 open flags. I read each one and found no mistake in the Pashto.\n- 59 are model errors or harmless wording differences. For example, it does not know کارغه (crow), زمری (lion) or کېله (banana), and it reads the name عمر as \"age\". Each now has an @keep line with its reason.\n- One was the correct word ایا, missing from the word lists. It is now in an @known line.\n\n**My changes:** I added 59 @keep lines and one @known word. I changed no course text, reading help, gender or plural. I also read the 361 translations that the check had passed, the interface texts, and the words of all topics.\n\n**Limits:**\n- \"0 open flags\" means that every flag was read and judged by an AI. It does not prove the texts are right.\n- 175 texts are flagged and kept with a reason, 116 of them words that no dictionary confirms in that form.\n- No native speaker has seen the texts. One should start with the ids under \"uncertain\".\n\n**Audit:** `audit.py build 9013 pbt` ran without error and wrote part_words.txt (591 texts) and part_sentences.txt (420 texts) to data/_cache/langcourse/audit/9013-pbt, with 28 planted mistakes. pbt.txt was not changed after the build. I edited no other repository file; the check and audit tools wrote their own output. I did not use git or the network."
+  }
+ }
+}
