@@ -429,7 +429,7 @@ A confirmed fact has support from three publisher families. "Held" does not mean
 |---|---|---|---|
 | Maths answers checked by a second, independent solver | 2,486 of 2,486 agree, 0 disagree | 2026-12-25 | `runs/benchmarks/maths_second_solver.json` |
 | Privacy and integrity (B1 to B4) | requests to other hosts: 0; tampered pack refused: True; learner name in plain storage: False | 2026-12-25 | `runs/benchmarks/privacy_integrity.json` |
-| Accessibility (axe-core 4.14.1, WCAG 2.0/2.1 A and AA) | 114 screens, 0 violations | 2026-12-31 | `runs/a11y_audit/results.json` |
+| Accessibility (axe-core 4.14.1, WCAG 2.0/2.1 A and AA) | 114 screens, 0 violations | 2027-01-01 | `runs/a11y_audit/results.json` |
 | Screen sizes (phone to desktop, 3 languages incl. right-to-left) | 140 screens; no sideways scroll 140; buttons under 40 px 0; passed True |  | `runs/responsive/results.json` |
 | Speed (simulated: CPU 6x slower, 360x640, slow network, first visit) | first screen 4,983 ms, lesson 141 ms, 259,388 bytes |  | `runs/perf/current.json` |
 | First visit until a lesson is open, three builds (same simulated phone) | this build: first screen 4,983 ms, 259,388 bytes in 24 requests on the slow network; 435,180 bytes in 44 requests with no network limit<br>release 0.1.0, measured again on the same day: first screen 5,047 ms, 300,653 bytes in 30 requests on the slow network; 412,395 bytes in 44 requests with no network limit<br>the app on `main` from 18 Dec 2026: first screen 4,972 ms, 269,300 bytes in 27 requests on the slow network; 1,353,140 bytes in 55 requests with no network limit<br>release 0.1.0 as stored on 17 Dec 2026: first screen 5,050 ms, 274,722 bytes in 28 requests on the slow network; 412,395 bytes in 44 requests with no network limit |  | `runs/perf/` |
@@ -451,30 +451,30 @@ The words, sentences, lessons and explanations of the full language courses ("Le
 
 | Language | Audits | Failed | Texts shown | Serious mistakes found | Minor remarks | Planted mistakes found |
 |---|---:|---:|---:|---:|---:|---:|
-| Afrikaans | 8 | 0 | 1,787 | 0 | 1 | 84 of 84 |
+| Afrikaans | 11 | 0 | 3,860 | 0 | 5 | 108 of 108 |
 | Amharic | 6 | 0 | 1,722 | 0 | 1 | 75 of 76 |
-| Arabic | 12 | 0 | 3,768 | 0 | 12 | 112 of 112 |
+| Arabic | 13 | 0 | 3,799 | 0 | 12 | 116 of 116 |
 | Bengali | 12 | 0 | 3,694 | 0 | 10 | 111 of 112 |
-| Catalan | 9 | 0 | 1,855 | 0 | 4 | 92 of 92 |
-| Danish | 13 | 0 | 3,804 | 0 | 6 | 116 of 116 |
+| Catalan | 15 | 1 | 3,925 | 1 | 7 | 128 of 128 |
+| Danish | 14 | 0 | 3,836 | 0 | 7 | 120 of 120 |
 | Dari | 7 | 0 | 1,754 | 0 | 4 | 79 of 80 |
 | English | 5 | 1 | 1,554 | 1 | 7 | 25 of 25 |
-| French | 14 | 0 | 4,099 | 0 | 11 | 119 of 120 |
+| French | 15 | 0 | 4,134 | 0 | 11 | 123 of 124 |
 | Gujarati | 13 | 0 | 3,730 | 0 | 4 | 113 of 114 |
 | Hausa | 13 | 1 | 1,975 | 1 | 11 | 106 of 108 |
 | Hindi | 12 | 0 | 3,538 | 0 | 4 | 111 of 112 |
-| Indonesian | 10 | 0 | 3,289 | 0 | 6 | 102 of 104 |
-| Malay | 6 | 0 | 1,721 | 0 | 1 | 76 of 76 |
+| Indonesian | 11 | 0 | 3,309 | 0 | 6 | 104 of 106 |
+| Malay | 9 | 0 | 3,373 | 0 | 2 | 100 of 100 |
 | Mandarin Chinese | 9 | 0 | 3,477 | 0 | 7 | 99 of 100 |
 | Pashto | 8 | 1 | 2,231 | 0 | 4 | 102 of 108 |
 | Portuguese | 12 | 2 | 3,932 | 1 | 3 | 108 of 112 |
-| Russian | 15 | 0 | 3,784 | 0 | 14 | 123 of 123 |
+| Russian | 16 | 0 | 3,818 | 0 | 15 | 127 of 127 |
 | Spanish | 17 | 0 | 3,898 | 0 | 18 | 136 of 136 |
 | Swahili | 10 | 0 | 3,454 | 0 | 6 | 103 of 104 |
-| Swedish | 8 | 1 | 2,706 | 2 | 5 | 103 of 104 |
+| Swedish | 11 | 1 | 4,767 | 2 | 8 | 127 of 128 |
 | Urdu | 13 | 1 | 3,602 | 1 | 4 | 119 of 120 |
 
-In all: 232 audits, 225 passed, **7 failed**; 65,374 texts shown to auditors, 2,238 of them with a planted mistake; 2,214 of 2,238 planted mistakes found. Every audit, with each remark, is in `runs/langcourse/audit/`; what the auditors read and answered is in `runs/langcourse/audit/raw/`.
+In all: 252 audits, 244 passed, **8 failed**; 73,382 texts shown to auditors, 2,364 of them with a planted mistake; 2,340 of 2,364 planted mistakes found. Every audit, with each remark, is in `runs/langcourse/audit/`; what the auditors read and answered is in `runs/langcourse/audit/raw/`.
 ## Known limits
 
 - All translation grading is by AI. No native speaker has checked any language; lists of words for native speakers are in `review/native/`.

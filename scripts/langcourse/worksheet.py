@@ -9,7 +9,8 @@
     python3 scripts/langcourse/worksheet.py OUTDIR hin guj ...
     python3 scripts/langcourse/worksheet.py OUTDIR questions hin      the questions of a course without the solutions, for a blind solver
     python3 scripts/langcourse/worksheet.py OUTDIR explain eng        the explanation texts of one course (key, English, fragments, lesson)
-    python3 scripts/langcourse/worksheet.py OUTDIR missing hin        the explanation texts of all courses that are not in bank/hin.txt yet, in parts"""
+    python3 scripts/langcourse/worksheet.py OUTDIR missing hin        the explanation texts of all courses that are not in bank/hin.txt yet, in parts
+                                                                      (-hau: without the course for Hausa, for example while it is being written)"""
 import json
 import random
 import re
@@ -45,8 +46,8 @@ def main():
         return
     if langs[0] == "missing":                                          # explanations of all courses that one language does not have yet
         from vidya.langcourse.course import bank, key
-        size, names = 420, {x.stem for x in core.LESSONS.glob("*.txt")} - {"phrases"}
-        for iso in langs[1:]:
+        size, names = 420, {x.stem for x in core.LESSONS.glob("*.txt")} - {"phrases"} - {x[1:] for x in langs if x[0] == "-"}
+        for iso in (x for x in langs[1:] if x[0] != "-"):
             have, X = bank(iso), {}
             for course in sorted(names, key=lambda c: (c != "eng", c)):
                 for x in core.lesson_texts(course):

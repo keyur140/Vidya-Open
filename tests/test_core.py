@@ -386,6 +386,19 @@ def test_language_course_files_are_complete_and_the_app_has_them():
             assert tier_of(json.loads((app / module_file(m["code"])).read_text(encoding="utf-8"))) == m["tier"], m["code"]
 
 
+def test_language_course_cards_show_the_right_form_of_a_noun():
+    """The Danish card for "sister" shows "en søster", not "søsteren" (the sister); milk has no "en"; Chinese, Indonesian and Malay show one thing with its measure word."""
+    from vidya.langcourse import course
+    D = {iso: {x["id"]: x for x in course.make(iso)["items"]} for iso in ("dan", "swe", "cmn", "ind", "zsm", "hin")}
+    assert [D["dan"]["people:sister"][k] for k in ("full", "definite")] == ["en søster", "søsteren"]
+    assert "full" not in D["dan"]["food:milk"] and D["dan"]["food:milk"]["definite"] == "mælken"
+    for iso in ("dan", "swe"):
+        assert all(x["full"] == f"{x['gender']} {x['word']}" for x in D[iso].values() if x.get("full")), iso
+    assert [D["cmn"]["people:sister"][k] for k in ("one", "one_roman")] == ["一个姐姐", "yī gè jiějie"]
+    assert D["ind"]["animals:cat"]["one"] == D["zsm"]["animals:cat"]["one"] == "seekor kucing"
+    assert course.make("hin")["genders"]["f"] == {"t": "Feminine", "k": course.key("Feminine")}
+
+
 def test_language_course_letters_and_old_progress():
     """Every letter of the alphabet has a card, and the old number of a sentence points to the sentence that a learner saw in the first version."""
     from vidya.langcourse import core, course

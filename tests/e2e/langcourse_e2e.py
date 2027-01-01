@@ -92,6 +92,15 @@ def main(chrome="/usr/bin/google-chrome"):
                 break
             pg.click("#lcnext")
         r["word_for_a_woman_shown"] = f"{woman}: l'amie" in [x.strip() for x in seen]
+        # what a card says about a noun: Danish "en søster" and not "søsteren", one thing with its measure word in Chinese, the gender in Hindi
+        for learn, word, want in (("dan", "people:sister", {".lc-word": "en søster", ".lc-marked": "søsteren"}), ("dan", "food:milk", {".lc-word": "mælk", ".lc-marked": "mælken"}),
+                                  ("cmn", "people:sister", {"[data-one] .lc-b": "一个姐姐", "[data-one] .lc-roman": "yī gè jiějie"}), ("hin", "people:sister", {"[data-gender]": "Feminine"}),
+                                  ("ind", "animals:cat", {"[data-one] .lc-b": "seekor kucing"})):
+            pg = session("eng", learn); unit = word.split(":")[0]
+            pg.click("#lcGo"); pg.wait_for_selector("[data-u]"); pg.click(f"[data-u='{unit}']"); pg.wait_for_selector(".lc-word")
+            for _ in range([i["id"] for i in data(learn)["items"] if i["unit"] == unit].index(word)):
+                pg.click("#lcnext")
+            r[f"card_{learn}_{word.replace(':', '_')}"] = {q: pg.inner_text(q).strip() for q in want if pg.locator(q).count()} == want
         # Arabic speaker learning English: menus RTL, English words LTR
         pg = session("arb", "eng")
         pg.wait_for_timeout(400)

@@ -266,9 +266,12 @@
   const stop = (s) => /[.!?。！？।።۔؟]$/.test(String(s).replace(/\s*\[[^\]]*\]$/, "")) ? "" : ".";             // no second full stop after a sentence
   const sayable = (X) => document.querySelectorAll("[data-say]").forEach((b) => (b.onclick = () => speak(b.dataset.say, X.T)));
   const listen = (s) => `<button class="ghost small lc-hear" data-say="${esc(s)}" aria-label="${esc(C.T("🔊 Listen"))}">🔊</button>`;
-  function altLines(X, c) {                          // plural, other words, the forms for women, for several people ...
+  function altLines(X, c) {                          // gender, one thing with its measure word, plural, other words, the forms for women, for several people ...
     const line = (k, t, rom) => `<div class="lc-alt">${k === "woman" || k === "man" ? X.person(k) : X.ui(k)}: ${X.t(t, "lc-b")}${rom ? ` <span class="lc-roman" dir="ltr" data-notr>${esc(rom)}</span>` : ""}</div>`;
-    return (c.plural ? line("plural", c.plural, c.plural_roman) : "") + (c.also ? line("also", c.also.join(" · ")) : "") +
+    const g = (X.dst.genders || {})[c.gender], name = g && (X.S === "eng" ? g.t : (X.bank || {})[g.k]);   // in the language of the learner, or not at all
+    return (name ? `<div class="lc-alt" data-gender data-notr>${esc(name)}</div>` : "") +
+      (c.one ? `<div class="lc-alt" data-one><span dir="ltr" data-notr>1</span>: ${X.t(c.one, "lc-b")}${c.one_roman ? ` <span class="lc-roman" dir="ltr" data-notr>${esc(c.one_roman)}</span>` : ""}</div>` : "") +
+      (c.plural ? line("plural", c.plural, c.plural_roman) : "") + (c.also ? line("also", c.also.join(" · ")) : "") +
       Object.entries(c.alt || {}).map(([k, v]) => line(k, v[0], v[1])).join("");
   }
 
@@ -392,6 +395,7 @@
         <div class="card lc-card">
           ${c.picture ? `<div class="lc-pic">${picOf(c)}</div>` : ""}
           <div class="lc-word ${c.sentence ? "lc-sent" : ""}" lang="${tagOf(T)}" dir="${dir}" data-notr>${esc(c.full || c.word)}</div>
+          ${c.definite ? `<div class="lc-marked" lang="${tagOf(T)}" dir="${dir}" data-notr>${esc(c.definite)}</div>` : ""}
           ${c.marked && c.marked !== c.word ? `<div class="lc-marked" lang="${tagOf(T)}" dir="${dir}" data-notr>${esc(c.marked)}</div>` : ""}
           ${c.roman ? `<div class="lc-roman" dir="ltr" data-notr>${esc(c.roman)}</div>` : ""}
           ${c.meaning && S !== T ? `<div class="lc-mean"><span class="muted">Meaning:</span> <b data-notr>${esc(c.meaning)}</b></div>` : ""}

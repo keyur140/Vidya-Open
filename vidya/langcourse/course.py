@@ -130,6 +130,35 @@ def dictionaries(iso: str) -> list[str]:
     return list(dict.fromkeys(name for k, name in SOURCES.items() if k in kinds))
 
 
+PINYIN = dict(x.split(":") for x in """个:gè 只:zhī 位:wèi 张:zhāng 条:tiáo 种:zhǒng 块:kuài 把:bǎ 家:jiā 杯:bēi 片:piàn 辆:liàng 颗:kē 头:tóu 件:jiàn 根:gēn 顿:dùn 支:zhī
+    部:bù 间:jiān 场:cháng 碗:wǎn 匹:pǐ 扇:shàn 本:běn 台:tái 棵:kē 朵:duǒ 座:zuò 双:shuāng 段:duàn 份:fèn 道:dào 封:fēng 对:duì 栋:dòng 所:suǒ 盏:zhǎn 节:jié 阵:zhèn 顶:dǐng
+    副:fù 列:liè 架:jià 次:cì 起:qǐ 枚:méi 口:kǒu 首:shǒu 幅:fú 项:xiàng""".split())           # 场 is cháng for rain, snow and storms, the only things in the course that need it
+
+
+GENDERS = {"m": "Masculine", "f": "Feminine", "n": "Neuter"}
+
+
+def genders(items: list) -> dict:
+    """The names of the genders as explanations (they are words of the lesson tables, so they are in the bank of every speaker language)."""
+    used = {x.get("gender") for x in items}
+    return {g: {"t": t, "k": key(t)} for g, t in GENDERS.items() if g in used}
+
+
+def shown_forms(iso: str, o: dict) -> dict:
+    """What the word card shows for a noun besides the word. Danish and Swedish: "en søster", and "søsteren" below it. The dictionary form with the ending, "søsteren"
+    (the sister), is not the word that means "sister". Chinese, Indonesian and Malay: one thing with its measure word (一个朋友, seorang teman)."""
+    if o.get("gender") in ("en", "et", "ett"):
+        some = {"full": f"{o['gender']} {o['word']}"} if o.get("plural") else {"full": ""}    # milk, rain: "en mælk" is not what a learner should say
+        return some | ({"definite": o["full"]} if o.get("full") else {})
+    if iso in ("dan", "swe") and o.get("full"):                                              # only in the plural: bukser, bukserne
+        return {"full": "", "definite": o["full"]}
+    if o.get("measure") and iso == "cmn":
+        return {"one": "一" + o["measure"] + o["word"], "one_roman": f"yī {PINYIN[o['measure']]} {o['roman']}"}
+    if o.get("measure") and iso in ("ind", "zsm"):
+        return {"one": f"se{o['measure']} {o['word']}"}
+    return {}
+
+
 def make(iso: str) -> dict:
     """The complete module of a full course, from the texts in data/langcourse. Letters, days and months are those of the module file."""
     d = json.loads((OUT / module_file(iso)).read_text(encoding="utf-8"))
@@ -161,6 +190,8 @@ def make(iso: str) -> dict:
         for a, b in (("g", "gender"), ("pl", "plural"), ("pl.r", "plural_roman"), ("full", "full"), ("mw", "measure"), ("also", "also")):
             if x.get(a):
                 o[b] = x[a]
+        o.update(shown_forms(iso, o))
+        o = {k: v for k, v in o.items() if v != "" or k == "picture"}
         if eng and w["show"] != w["en"]:
             o["show"] = w["show"]
         o["check"] = "source language" if eng else {"two": "two sources agree", "one": "one human source"}.get(seen.get(i), "")
@@ -172,7 +203,7 @@ def make(iso: str) -> dict:
                          "lines": [{**({"who": x["who"]} if x.get("who") else {}), **form(f"t:{t['id']}:{n}")} for n, x in enumerate(t["lines"], 1)]}
                         for t in core.texts() if f"t:{t['id']}" in T],
               "names": {k[2:]: v["t"] for k, v in T.items() if k.startswith("n:")}, "ui": {k[2:]: v["t"] for k, v in T.items() if k.startswith("x:")},
-              "old_sentences": OLD_SENTENCES.get(iso, FIRST), "letter_cards": all_letters(iso, d["letters"]), "lessons": lessons_for_app(iso), "explanations": len(bank(iso)),
+              "old_sentences": OLD_SENTENCES.get(iso, FIRST), "letter_cards": all_letters(iso, d["letters"]), "lessons": lessons_for_app(iso), "genders": genders(items), "explanations": len(bank(iso)),
               "licence": "CC BY-SA 4.0", "status": STATUS})
     nums = [{"n": n, "word": T[f"d:{n}"]["t"], **({"roman": T[f"d:{n}"]["r"]} if T[f"d:{n}"].get("r") else {}),
              "check": "source language" if eng else {"two": "two sources agree", "one": "one human source"}.get(seen.get(f"d:{n}"), "")} for n in core.NUMBERS if f"d:{n}" in T]

@@ -10,7 +10,10 @@
    "sounds: nearly the same as the shared phrase: At the end of a word, the letter {0} sounds like {1}: {2}."
   ],
   "Before another consonant, the letter {0} also sounds like {1}: {2}.": [
-   "letters1: nearly the same as the shared phrase: Before two consonants, the letter {0} usually sounds like {1}: {2}."
+   "letters1: nearly the same as the shared phrase: The letter {0} never sounds like {1}: {2}."
+  ],
+  "In everyday speech, the last {0} of a verb is often not spoken: {1}.": [
+   "readwords: nearly the same as the shared phrase: In everyday speech, the {0} at the end of a word is often not spoken: {1}."
   ],
   "O gatinho está dormindo.": [
    "meaning given: The small cat is sleeping. / back-translation: The kitten is sleeping."
@@ -21,14 +24,8 @@
   "Only the first part changes: {0}": [
    "now: nearly the same as the shared phrase: Only the last part changes: {0}"
   ],
-  "The sign {0} stands before the strong part of a word: {1}.": [
-   "writing: nearly the same as the shared phrase: The sign {0} stands before the strong part of a word."
-  ],
   "These words change with the owner, not with the thing: {0}.": [
    "mine: nearly the same as the shared phrase: These words change with the thing, not with the owner: {0}."
-  ],
-  "This verb has its own form for {0}.": [
-   "ownforms: nearly the same as the shared phrase: This verb has its own past form."
   ],
   "Vocês são irmãs? Somos, sim.": [
    "meaning given: Are you sisters? Yes, we are. / back-translation: Are you sisters?"
@@ -53,6 +50,9 @@
   ],
   "maç_ (🍎)": [
    "sounds: not in the word lists: maç"
+  ],
+  "the money that people use in Brazil": [
+   "numbers: nearly the same as the shared phrase: the money that people use in Sweden"
   ]
  },
  "form_errors": [],
@@ -61,6 +61,7 @@
   "A senhora precisa de ajuda?": "the question is right; the words in brackets only say who is asked",
   "At the end of a word, the letters {0} sound like {1}, and the letters {2} sound like {3}: {4}.": "two endings that must be compared",
   "Before another consonant, the letter {0} also sounds like {1}: {2}.": "one consonant is enough, not two; the letter is the one of the sentence before",
+  "In everyday speech, the last {0} of a verb is often not spoken: {1}.": "another content than the shared phrase, so it needs its own text",
   "O gatinho está dormindo.": "gatinho is a small cat, as the table of the lesson says; the model wrote \"kitten\"",
   "Oi, Omar! Tudo bem? – Tudo bem!": "the question and the answer are right; the model left out the answer",
   "Only the first part changes: {0}": "the opposite of \"Only the last part changes\"",
@@ -76,7 +77,8 @@
   "an example": "the meaning of the word exemplo in a table; the shared word is the head of a column",
   "gali_a (🐔)": "a word with a gap",
   "hear": "another word than \"he\"",
-  "maç_ (🍎)": "a word with a gap"
+  "maç_ (🍎)": "a word with a gap",
+  "the money that people use in Brazil": "another content than the shared phrase, so it needs its own text"
  },
  "meaning": {
   "A bolsa que eu comprei é azul.": {
@@ -433,8 +435,6 @@
   }
  },
  "new_texts": [
-  "The sign {0} stands before the strong part of a word: {1}.",
-  "A sign on the letter shows you which sound it is: {0}.",
   "But a letter with a sign on it keeps its own sound: {0}.",
   "At the end of a word, {0} sounds like {1}, so {2} and {3} also have their other sound there: {4}.",
   "Before another consonant, the letter {0} also sounds like {1}: {2}.",
@@ -443,7 +443,6 @@
   "At the end of a word and before another consonant, the sound of {0} is different from region to region: {1}.",
   "near or next",
   "an example",
-  "wireless internet",
   "a woman's name",
   "At the end of a word and before another consonant, the letters {0} only show that the air goes through the nose: {1}.",
   "Do not close your lips at the end of these words: {0}.",
@@ -452,10 +451,8 @@
   "they speak",
   "wool",
   "When a word has no sign and ends in {0}, the part before the last is strong: {1}.",
-  "The part with {0} is usually strong too: {1}.",
   "In everyday speech, the last {0} of a verb is often not spoken: {1}.",
   "We can leave out {0}, because the verb shows the person: {1}",
-  "After a verb, we usually name food and drink without a word for \"the\": {0}",
   "Most names of cities have no word for \"the\": {0}.",
   "there, near the person you speak to",
   "there, far from both of you",
@@ -470,9 +467,7 @@
   "For \"his\" and \"her\" we use {0} after the thing: {1}.",
   "These words change with the owner, not with the thing: {0}.",
   "In writing, {0} can also mean \"his\" or \"her\".",
-  "To ask for a name, a number or an address, use {0}: {1}",
   "hear",
-  "This verb has its own form for {0}.",
   "These small words also join other words: {0}.",
   "the money that people use in Brazil",
   "late, not early",
@@ -480,10 +475,8 @@
   "When a verb ends in {0}, the ending for an order is {1}: {2}.",
   "Only the first part changes: {0}",
   "to rain",
-  "In books and news you will also find a short form: {0}",
   "After these words the verb has a special form when we speak about the future. For most verbs, it looks like the normal form: {0}",
-  "a small cup of coffee",
-  "a small stone"
+  "a small cup of coffee"
  ],
  "summary": {
   "examples_checked": 44,
@@ -493,10 +486,10 @@
   "form_errors": 0,
   "language": "por",
   "lessons": 46,
-  "new_texts": 51,
+  "new_texts": 42,
   "open_flags": 0,
   "questions": 271,
-  "shared_phrases": 554,
+  "shared_phrases": 563,
   "spelling": true
  }
 }

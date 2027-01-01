@@ -528,6 +528,70 @@
    "from": "dictionary check"
   }
  ],
- "lessons": [],
- "audit_remarks": []
+ "lessons": [
+  {
+   "lesson": "writing, letters1-4, vowels, sounds, readwords",
+   "why": "The IPA is simplified for beginners: ee /eə/, oo /oə/, eu /øə/, ui /œy/, û /œː/, nè /nɛː/, -tjie/-djie /ki/. Speakers differ (for example /ci/ for -tjie, or unrounded vowels). A native speaker should check it."
+  },
+  {
+   "lesson": "yesno",
+   "why": "The short answers 'Ja, ek is.' and 'Ja, ek het.' are correct, but many speakers say only 'Ja' or add a word."
+  },
+  {
+   "lesson": "going",
+   "why": "'Waar kom jy van?' is marked wrong (right: vandaan), but it may be heard in casual speech. 'Ek kom uit Kenia' is also possible beside the taught 'van Kenia af'."
+  },
+  {
+   "lesson": "want, join",
+   "why": "'Ek wil tee' and 'omdat ek is moeg' / 'omdat ek het baie gewerk' are heard in casual speech. The course marks them wrong, following the standard language."
+  },
+  {
+   "lesson": "numbers, time",
+   "why": "The spelling of numbers above 100 (tweehonderd vyf-en-twintig) and of clock times as one word (agtuur, sewe-uur) comes from my own knowledge of the standard spelling, not from a dictionary."
+  },
+  {
+   "lesson": "changes",
+   "why": "The rules for the extra ending -e are simplified with 'usually' and 'many'. The exact word groups are more complicated (for example seker - sekere)."
+  },
+  {
+   "lesson": "letters4, past, irregular, twoverbs, which, please",
+   "why": "Some words are not in the word list of the check (tjop, quiche, kwart, gelede, ooit, hoef, neerskryf, teruggee, waarmee, toegemaak, gebel, stoot). I listed them under @known as correct from my own knowledge."
+  },
+  {
+   "lesson": "all",
+   "why": "The file work folder/afr/grammar.txt named in the task does not exist, and no dictionary or native speaker was available. The meanings of the 55 own examples were not checked by a model, because the check ran with --no-model."
+  },
+  {
+   "lesson": "",
+   "why": "everyday: the new rule that a word for the time usually stands before nie (Ek werk vandag nie). In everyday speech Ek werk nie vandag nie is also common, so the rule says 'usually' and no question depends on it."
+  },
+  {
+   "lesson": "",
+   "why": "where: Ek is by huis is marked as wrong. That is standard Afrikaans, but some regional speakers may say it."
+  },
+  {
+   "lesson": "",
+   "why": "articles: only dit is taught for a thing already named. Many speakers say hy in everyday speech; the course does not mention this and never offers hy as the wrong answer in that question."
+  },
+  {
+   "lesson": "",
+   "why": "time: the hyphen in twee-uur, drie-uur, sewe-uur and nege-uur follows core/afr.txt. The fact editor saw forms without the hyphen in a dictionary, and the official word list was not consulted."
+  },
+  {
+   "lesson": "",
+   "why": "polite: mevrou now has the meaning 'Mrs, madam' instead of the shared cell 'Ms, madam', because the word for Ms is me. This is one more text to translate; cmn.txt and urd.txt still have the old cell."
+  },
+  {
+   "lesson": "",
+   "why": "No grammar.txt exists for Afrikaans, so the rules were checked only against the core file, the two editors and my own knowledge. No native speaker has confirmed them."
+  }
+ ],
+ "audit_remarks": [
+  {
+   "id": "who:row12",
+   "problem": "The gloss 'student' for «leerder» blurs the distinction that L10 teaches: a «leerder» is a child at school, a university student is «'n student». An adult or university student who learns this row (and L30 'I am a student') would call himself a schoolchild.",
+   "fix": "Meaning: pupil / learner (at school); L30 accordingly: Ek is 'n leerder. = I am a pupil.",
+   "why_not_followed": "the line before says which word is for a child at school and which one for a university; the English word student is right for both"
+  }
+ ]
 }

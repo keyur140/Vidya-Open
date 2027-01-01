@@ -1,0 +1,598 @@
+{
+ "flags": {
+  "At the end of a word, the letter {0} usually sounds like {1}: {2}.": [
+   "vowels: nearly the same as the shared phrase: At the end of a word, the letter {0} sounds like {1}: {2}."
+  ],
+  "Awak sedang buat apa? – Saya sedang memasak.": [
+   "meaning given: What are you doing? – I am cooking. / back-translation: What are you doing?"
+  ],
+  "Berapa lama perjalanan itu? – Dua jam.": [
+   "meaning given: How long is the journey? – Two hours. / back-translation: How long is the trip?"
+  ],
+  "Dia bukan guru. Dia doktor.": [
+   "meaning given: She is not a teacher. She is a doctor. / back-translation: He's not a teacher."
+  ],
+  "For a thing that you get from a person, use {0}: {1}": [
+   "me: nearly the same as the shared phrase: For a person that you go to, use {0}: {1}"
+  ],
+  "For buildings and places we can also say {0}: {1}": [
+   "where: nearly the same as the shared phrase: For buildings and places we usually say {0}: {1}"
+  ],
+  "For pain, fever, hunger and thirst we do not need {0}: {1}": [
+   "have: nearly the same as the shared phrase: For pain, fever, hunger and thirst we do not use {0}: {1}"
+  ],
+  "Harganya lima ringgit.": [
+   "meaning given: It costs five ringgit. / back-translation: It's five rings."
+  ],
+  "Hari ini berapa hari bulan? – Tiga hari bulan Mei.": [
+   "meaning given: What is the date today? – The third of May. / back-translation: What day is it today?"
+  ],
+  "Hari ini hari apa? – Hari Isnin.": [
+   "meaning given: What day is it today? – Monday. / back-translation: What day is today?"
+  ],
+  "In everyday speech, the {0} at the end of a word is often not spoken: {1}.": [
+   "sounds: nearly the same as the shared phrase: In everyday speech, the {0} in the middle of a word is often not spoken: {1}."
+  ],
+  "Lin ___ minum kopi. (100%)": [
+   "everyday: not in the word lists: 100%"
+  ],
+  "RM5.50": [
+   "numbers: not in the word lists: rm5"
+  ],
+  "Saya nak balik.": [
+   "meaning given: I want to go home. / back-translation: I'm going home."
+  ],
+  "Tak apalah. Jomlah.": [
+   "spoken: not in the word lists: apalah, jomlah"
+  ],
+  "The word {0} also has a short form after the verb: {1}": [
+   "me: nearly the same as the shared phrase: The words {0} also have a short form after the verb."
+  ],
+  "To say that you want more, use {0}: {1}": [
+   "want: nearly the same as the shared phrase: To say that you want something, use {0}: {1}"
+  ],
+  "When something started before and is still true, use {0}: {1}": [
+   "aspect: nearly the same as the shared phrase: When something started before and is still true, use the form for now with {0}: {1}"
+  ],
+  "Which words mean \"that small house\"?": [
+   "describe: nearly the same as the shared phrase: Which words mean \"this house\"?"
+  ],
+  "_ilem (🎬)": [
+   "letters3: not in the word lists: ilem"
+  ],
+  "_intu (🚪)": [
+   "letters1: not in the word lists: intu"
+  ],
+  "_opi (🎩)": [
+   "letters1: not in the word lists: opi"
+  ],
+  "a man who is a little older than you": [
+   "polite: nearly the same as the shared phrase: a person who is a little older than you"
+  ],
+  "a woman who is a little older than you": [
+   "polite: nearly the same as the shared phrase: a person who is a little older than you"
+  ],
+  "around midday, until about two o'clock": [
+   "hello: nearly the same as the shared phrase: around midday, until about three o'clock"
+  ],
+  "be-la-jar": [
+   "readwords: not in the word lists: jar"
+  ],
+  "dabliu": [
+   "writing: not in the word lists: dabliu"
+  ],
+  "eks": [
+   "writing: not in the word lists: eks"
+  ],
+  "hij__ (🟢)": [
+   "vowels: not in the word lists: hij"
+  ],
+  "in the afternoon, until it gets dark": [
+   "hello: nearly the same as the shared phrase: in the late afternoon, until it gets dark"
+  ],
+  "ku_ing (🐈)": [
+   "letters2: not in the word lists: ing"
+  ],
+  "nga": [
+   "readwords: not in the word lists: nga"
+  ],
+  "ngg": [
+   "letters2: not in the word lists: ngg",
+   "letters2: not in the word lists: ngg"
+  ],
+  "per-pus-ta-ka-an": [
+   "readwords: not in the word lists: pus"
+  ],
+  "se-ko-lah, te-li-nga": [
+   "readwords: not in the word lists: nga"
+  ],
+  "te-li-nga": [
+   "readwords: not in the word lists: nga"
+  ],
+  "te-ri-ma ka-sih": [
+   "readwords: not in the word lists: sih"
+  ]
+ },
+ "form_errors": [],
+ "kept": {
+  "At the end of a word, the letter {0} usually sounds like {1}: {2}.": "\"usually\" is needed: in some regions people say a full /a/, and the next line says so",
+  "Awak sedang buat apa? – Saya sedang memasak.": "right; the model left out the answer",
+  "Berapa lama perjalanan itu? – Dua jam.": "right; the model left out the answer",
+  "Dia bukan guru. Dia doktor.": "dia is both he and she; the model translated only the first sentence",
+  "For a thing that you get from a person, use {0}: {1}": "about something that comes from a person, not about going to a person",
+  "For buildings and places we can also say {0}: {1}": "\"can also\", because ada is right for a building too; the shared sentence says \"usually\"",
+  "For pain, fever, hunger and thirst we do not need {0}: {1}": "\"do not need\", because people also say ada demam in everyday speech",
+  "Harganya lima ringgit.": "right; the model does not know ringgit, the money of Malaysia",
+  "Hari ini berapa hari bulan? – Tiga hari bulan Mei.": "hari bulan is the date, hari alone is the day; the model left out the answer",
+  "Hari ini hari apa? – Hari Isnin.": "right; the model left out the answer",
+  "In everyday speech, the {0} at the end of a word is often not spoken: {1}.": "about the end of a word, not about the middle; the lesson \"Read whole words\" uses the shared sentence for the middle",
+  "Lin ___ minum kopi. (100%)": "the number shows how often",
+  "RM5.50": "RM is the sign for ringgit in a written price",
+  "Saya nak balik.": "nak is the everyday word for hendak (to want to); it also shows a plan, and the model chose that",
+  "Tak apalah. Jomlah.": "the friendly ending -lah is written together with the word: tak apa + -lah, jom + -lah",
+  "The word {0} also has a short form after the verb: {1}": "only one word has a short form in this course, the shared sentence speaks of several",
+  "To say that you want more, use {0}: {1}": "about lagi (more), not about mahu (to want)",
+  "When something started before and is still true, use {0}: {1}": "Malay verbs have no form for now",
+  "Which words mean \"that small house\"?": "another group of words than \"this house\"",
+  "_ilem (🎬)": "a gap in a word",
+  "_intu (🚪)": "a gap in a word",
+  "_opi (🎩)": "a gap in a word",
+  "a man who is a little older than you": "abang is only for a man",
+  "a woman who is a little older than you": "kakak is only for a woman",
+  "around midday, until about two o'clock": "selamat tengah hari ends at about two o'clock, not at three",
+  "be-la-jar": "a word divided into its parts",
+  "dabliu": "the name of the letter W",
+  "eks": "the name of the letter X",
+  "hij__ (🟢)": "a gap in a word",
+  "in the afternoon, until it gets dark": "petang covers the whole afternoon from about two o'clock, not only the late part",
+  "ku_ing (🐈)": "a gap in a word",
+  "nga": "a part of the word telinga",
+  "ngg": "letters, not a word",
+  "per-pus-ta-ka-an": "a word divided into its parts",
+  "se-ko-lah, te-li-nga": "words divided into their parts",
+  "te-li-nga": "a word divided into its parts",
+  "te-ri-ma ka-sih": "words divided into their parts"
+ },
+ "meaning": {
+  "Ada dua orang guru di kelas kami.": {
+   "back": "There are two teachers in our class.",
+   "chrf": 1.0,
+   "en": "There are two teachers in our class.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Ada dua orang guru di kelas kami."
+  },
+  "Ada ramai orang di pasar.": {
+   "back": "There's a lot of people in the market.",
+   "chrf": 0.542,
+   "en": "There are many people at the market.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Ada ramai orang di pasar."
+  },
+  "Ada sedikit air di dalam tempayan itu.": {
+   "back": "There's a little water in the tank.",
+   "chrf": 0.744,
+   "en": "There is a little water in the pot.",
+   "entail": 0.031,
+   "ok": true,
+   "t": "Ada sedikit air di dalam tempayan itu."
+  },
+  "Amina menulis surat.": {
+   "back": "Amina wrote a letter.",
+   "chrf": 0.686,
+   "en": "Amina writes a letter.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Amina menulis surat."
+  },
+  "Apa maksud perkataan ini?": {
+   "back": "What does this mean?",
+   "chrf": 0.729,
+   "en": "What does this word mean?",
+   "entail": 0.225,
+   "ok": true,
+   "t": "Apa maksud perkataan ini?"
+  },
+  "Awak bangun pukul berapa? – Pukul enam.": {
+   "back": "What time do you get up?",
+   "chrf": 0.728,
+   "en": "What time do you get up? – At six.",
+   "entail": 0.0,
+   "ok": true,
+   "t": "Awak bangun pukul berapa? – Pukul enam."
+  },
+  "Awak dah makan?": {
+   "back": "Have you eaten?",
+   "chrf": 0.738,
+   "en": "Have you eaten yet?",
+   "entail": 0.981,
+   "ok": true,
+   "t": "Awak dah makan?"
+  },
+  "Awak pernah pergi ke Malaysia? – Belum.": {
+   "back": "Have you ever been to Malaysia?",
+   "chrf": 0.764,
+   "en": "Have you ever been to Malaysia? – Not yet.",
+   "entail": 0.098,
+   "ok": true,
+   "t": "Awak pernah pergi ke Malaysia? – Belum."
+  },
+  "Awak sedang buat apa? – Saya sedang memasak.": {
+   "back": "What are you doing?",
+   "chrf": 0.562,
+   "en": "What are you doing? – I am cooking.",
+   "entail": 0.001,
+   "ok": false,
+   "t": "Awak sedang buat apa? – Saya sedang memasak."
+  },
+  "Bas itu tidak selaju kereta api.": {
+   "back": "The bus was not as fast as the train.",
+   "chrf": 0.887,
+   "en": "The bus is not as fast as the train.",
+   "entail": 0.989,
+   "ok": true,
+   "t": "Bas itu tidak selaju kereta api."
+  },
+  "Basuh tangan sebelum makan.": {
+   "back": "Wash your hands before eating.",
+   "chrf": 0.779,
+   "en": "Wash your hands before you eat.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Basuh tangan sebelum makan."
+  },
+  "Berapa lama perjalanan itu? – Dua jam.": {
+   "back": "How long is the trip?",
+   "chrf": 0.449,
+   "en": "How long is the journey? – Two hours.",
+   "entail": 0.0,
+   "ok": false,
+   "t": "Berapa lama perjalanan itu? – Dua jam."
+  },
+  "Buku ini dibaca oleh ramai orang.": {
+   "back": "This book is read by many.",
+   "chrf": 0.778,
+   "en": "This book is read by many people.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Buku ini dibaca oleh ramai orang."
+  },
+  "Cuaca di sini panas.": {
+   "back": "It's hot in here.",
+   "chrf": 0.273,
+   "en": "The weather here is hot.",
+   "entail": 0.975,
+   "ok": true,
+   "t": "Cuaca di sini panas."
+  },
+  "Dahulu kampung ini sangat kecil.": {
+   "back": "This village used to be so small.",
+   "chrf": 0.807,
+   "en": "This village used to be very small.",
+   "entail": 0.992,
+   "ok": true,
+   "t": "Dahulu kampung ini sangat kecil."
+  },
+  "Dari sini kita dapat melihat laut.": {
+   "back": "From here we can see the sea.",
+   "chrf": 1.0,
+   "en": "From here we can see the sea.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Dari sini kita dapat melihat laut."
+  },
+  "Datuk saya masih bekerja.": {
+   "back": "My grandfather is still working.",
+   "chrf": 0.824,
+   "en": "My grandfather still works.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Datuk saya masih bekerja."
+  },
+  "Dia bukan guru. Dia doktor.": {
+   "back": "He's not a teacher.",
+   "chrf": 0.439,
+   "en": "She is not a teacher. She is a doctor.",
+   "entail": 0.0,
+   "ok": false,
+   "t": "Dia bukan guru. Dia doktor."
+  },
+  "Dia seorang guru.": {
+   "back": "He's a teacher.",
+   "chrf": 0.7,
+   "en": "She is a teacher.",
+   "entail": 0.001,
+   "ok": true,
+   "t": "Dia seorang guru."
+  },
+  "Dia tidak bekerja di sini lagi.": {
+   "back": "He doesn't work here anymore.",
+   "chrf": 0.672,
+   "en": "She does not work here any more.",
+   "entail": 0.002,
+   "ok": true,
+   "t": "Dia tidak bekerja di sini lagi."
+  },
+  "Hadiah ini daripada ibu saya.": {
+   "back": "This is a gift from my mother.",
+   "chrf": 0.786,
+   "en": "This gift is from my mother.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Hadiah ini daripada ibu saya."
+  },
+  "Hadiah ini untuk anda.": {
+   "back": "This gift is for you.",
+   "chrf": 1.0,
+   "en": "This gift is for you.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "Hadiah ini untuk anda."
+  },
+  "Harganya lima ringgit.": {
+   "back": "It's five rings.",
+   "chrf": 0.5,
+   "en": "It costs five ringgit.",
+   "entail": 0.073,
+   "ok": false,
+   "t": "Harganya lima ringgit."
+  },
+  "Hari ini berapa hari bulan? – Tiga hari bulan Mei.": {
+   "back": "What day is it today?",
+   "chrf": 0.274,
+   "en": "What is the date today? – The third of May.",
+   "entail": 0.001,
+   "ok": false,
+   "t": "Hari ini berapa hari bulan? – Tiga hari bulan Mei."
+  },
+  "Hari ini hari apa? – Hari Isnin.": {
+   "back": "What day is today?",
+   "chrf": 0.528,
+   "en": "What day is it today? – Monday.",
+   "entail": 0.003,
+   "ok": false,
+   "t": "Hari ini hari apa? – Hari Isnin."
+  },
+  "Jika awak lapar, makanlah roti ini.": {
+   "back": "If you're hungry, eat this bread.",
+   "chrf": 0.859,
+   "en": "If you are hungry, eat this bread.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "Jika awak lapar, makanlah roti ini."
+  },
+  "Kedai itu buka dari pukul lapan hingga pukul lima.": {
+   "back": "The shop is open from 8:00 to 5:00.",
+   "chrf": 0.637,
+   "en": "The shop is open from eight to five.",
+   "entail": 0.58,
+   "ok": true,
+   "t": "Kedai itu buka dari pukul lapan hingga pukul lima."
+  },
+  "Kereta api itu belum sampai.": {
+   "back": "The train hasn't arrived yet.",
+   "chrf": 0.807,
+   "en": "The train has not arrived yet.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Kereta api itu belum sampai."
+  },
+  "Ketika saya bangun, hujan sedang turun.": {
+   "back": "When I woke up, it was raining.",
+   "chrf": 0.795,
+   "en": "When I got up, it was raining.",
+   "entail": 0.993,
+   "ok": true,
+   "t": "Ketika saya bangun, hujan sedang turun."
+  },
+  "Makanan dan minuman ada di atas meja itu.": {
+   "back": "Food and drinks are on the table.",
+   "chrf": 0.702,
+   "en": "The food and the drinks are on that table.",
+   "entail": 0.991,
+   "ok": true,
+   "t": "Makanan dan minuman ada di atas meja itu."
+  },
+  "Minggu depan kami akan melawat nenek.": {
+   "back": "Next week we're going to visit Grandma.",
+   "chrf": 0.675,
+   "en": "Next week we are going to visit our grandmother.",
+   "entail": 0.504,
+   "ok": true,
+   "t": "Minggu depan kami akan melawat nenek."
+  },
+  "Pada masa itu kami sedang makan.": {
+   "back": "We were eating at the time.",
+   "chrf": 0.554,
+   "en": "At that moment we were eating.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Pada masa itu kami sedang makan."
+  },
+  "Pagi tadi saya di pejabat.": {
+   "back": "I was at the office this morning.",
+   "chrf": 0.708,
+   "en": "This morning I was in the office.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Pagi tadi saya di pejabat."
+  },
+  "Roti ini dibuat oleh ibu saya.": {
+   "back": "This bread was made by my mother.",
+   "chrf": 1.0,
+   "en": "This bread was made by my mother.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Roti ini dibuat oleh ibu saya."
+  },
+  "Rumah ini untuk dijual.": {
+   "back": "This house is for sale.",
+   "chrf": 1.0,
+   "en": "This house is for sale.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Rumah ini untuk dijual."
+  },
+  "Saya belajar bahasa Melayu.": {
+   "back": "I'm learning Malay.",
+   "chrf": 0.845,
+   "en": "I am learning Malay.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Saya belajar bahasa Melayu."
+  },
+  "Saya lapar.": {
+   "back": "I'm really hungry.",
+   "chrf": 0.565,
+   "en": "I am hungry.",
+   "entail": 0.922,
+   "ok": true,
+   "t": "Saya lapar."
+  },
+  "Saya makan, kemudian saya tidur.": {
+   "back": "I ate, then I slept.",
+   "chrf": 0.502,
+   "en": "I eat, and then I sleep.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "Saya makan, kemudian saya tidur."
+  },
+  "Saya nak balik.": {
+   "back": "I'm going home.",
+   "chrf": 0.304,
+   "en": "I want to go home.",
+   "entail": 0.013,
+   "ok": false,
+   "t": "Saya nak balik."
+  },
+  "Saya sudah bekerja di sini selama dua tahun.": {
+   "back": "I've been working here for two years.",
+   "chrf": 0.675,
+   "en": "I have worked here for two years.",
+   "entail": 0.997,
+   "ok": true,
+   "t": "Saya sudah bekerja di sini selama dua tahun."
+  },
+  "Saya suka buku ini.": {
+   "back": "I love this book.",
+   "chrf": 0.712,
+   "en": "I like this book.",
+   "entail": 0.907,
+   "ok": true,
+   "t": "Saya suka buku ini."
+  },
+  "Saya tak tahu.": {
+   "back": "I don't know.",
+   "chrf": 0.527,
+   "en": "I do not know.",
+   "entail": 0.995,
+   "ok": true,
+   "t": "Saya tak tahu."
+  },
+  "Saya tidak akan lupa.": {
+   "back": "I won't forget.",
+   "chrf": 0.508,
+   "en": "I will not forget.",
+   "entail": 0.996,
+   "ok": true,
+   "t": "Saya tidak akan lupa."
+  },
+  "Saya tinggal di sini sejak tahun lepas.": {
+   "back": "I've been living here since last year.",
+   "chrf": 0.691,
+   "en": "I have lived here since last year.",
+   "entail": 0.998,
+   "ok": true,
+   "t": "Saya tinggal di sini sejak tahun lepas."
+  },
+  "Sedapnya nasi ni!": {
+   "back": "This rice is delicious!",
+   "chrf": 0.817,
+   "en": "This rice is so delicious!",
+   "entail": 0.967,
+   "ok": true,
+   "t": "Sedapnya nasi ni!"
+  },
+  "Surat itu sudah saya baca.": {
+   "back": "I read that letter.",
+   "chrf": 0.586,
+   "en": "I have already read that letter.",
+   "entail": 0.978,
+   "ok": true,
+   "t": "Surat itu sudah saya baca."
+  },
+  "Tolong baca sekali lagi.": {
+   "back": "Please read it again.",
+   "chrf": 1.0,
+   "en": "Please read it again.",
+   "entail": 0.994,
+   "ok": true,
+   "t": "Tolong baca sekali lagi."
+  },
+  "Tunggu sekejap.": {
+   "back": "Hold on a second.",
+   "chrf": 0.118,
+   "en": "Wait a moment.",
+   "entail": 0.986,
+   "ok": true,
+   "t": "Tunggu sekejap."
+  }
+ },
+ "new_texts": [
+  "At the end of a word, the letter {0} usually sounds like {1}: {2}.",
+  "Before a consonant at the end of a word, {0} often sounds like {1}, and {2} often sounds like {3}: {4}.",
+  "In everyday speech, the {0} at the end of a word is often not spoken: {1}.",
+  "around midday, until about two o'clock",
+  "in the afternoon, until it gets dark",
+  "The person who goes says {0}. The person who stays says {1}.",
+  "You go home and your friend stays. What do you say?",
+  "many (people)",
+  "Which words mean \"many people\"?",
+  "Which words mean \"that small house\"?",
+  "You do not know the owner of a bag. What do you ask?",
+  "a son or a daughter",
+  "For pain, fever, hunger and thirst we do not need {0}: {1}",
+  "There is no milk here. What do you say?",
+  "We can also put the important word first and add {0} to it: {1}",
+  "In formal texts you will also see question words with {0} at the end: {1}",
+  "to count",
+  "The word {0} also has a short form after the verb: {1}",
+  "For a thing that you get from a person, use {0}: {1}",
+  "For buildings and places we can also say {0}: {1}",
+  "for small round things",
+  "for tickets and photos",
+  "for paper and clothes",
+  "To say that you want more, use {0}: {1}",
+  "With {0} at the end of the verb, an order sounds friendly: {1}",
+  "To say \"not any more\", put {0} before the verb and {1} at the end: {2}",
+  "When something started before and is still true, use {0}: {1}",
+  "To say how long something goes on, use {0}: {1}",
+  "to stay at home",
+  "In everyday speech, {0} can also stand after the describing word: {1}",
+  "With {0} at the end, a describing word shows a strong feeling: {1}",
+  "For an animal in a story we usually say {0}, not {1}.",
+  "To a teacher or a doctor, we often say the word for the job instead of \"you\": {0}",
+  "In news and formal texts, the word for \"he\" and \"she\" with respect is {0}: {1}",
+  "a man that you do not know",
+  "a woman that you do not know",
+  "a man as old as your father",
+  "a woman as old as your mother",
+  "a man who is a little older than you",
+  "a woman who is a little older than you"
+ ],
+ "summary": {
+  "examples_checked": 48,
+  "examples_not_checked": 0,
+  "explanation_texts": 752,
+  "flagged": 37,
+  "form_errors": 0,
+  "language": "zsm",
+  "lessons": 44,
+  "new_texts": 40,
+  "open_flags": 0,
+  "questions": 244,
+  "shared_phrases": 666,
+  "spelling": true
+ }
+}

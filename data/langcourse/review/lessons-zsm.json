@@ -1,0 +1,1622 @@
+{
+ "language": "zsm",
+ "kind": "lessons",
+ "note": "Written, read and decided by AI (separate readers); no native speaker has checked it.",
+ "steps": {
+  "write": {
+   "lessons": 44,
+   "questions": 243,
+   "new_sentences": 32,
+   "uncertain": [
+    {
+     "lesson": "writing",
+     "why": "The spelled-out letter names (for example hec, dabliu, zed) come from my own knowledge of Malaysian school usage. I did not check them in a source. Some speakers say 'dabel yu', and some lists give 'zet'."
+    },
+    {
+     "lesson": "vowels",
+     "why": "Final -a as a weak vowel, and i/u sounding like e/o before a final consonant, describe the south and centre of the Peninsula and broadcast speech. Other regions differ."
+    },
+    {
+     "lesson": "sounds",
+     "why": "Final r being often silent is also regional (Peninsula) and not true of all speakers."
+    },
+    {
+     "lesson": "letters2",
+     "why": "r is described as a tongue that strikes several times. Many speakers use a single tap or another r."
+    },
+    {
+     "lesson": "who",
+     "why": "awak is taught for friends, but many people also use it with strangers of their own age. The question about strangers therefore uses only kau as a wrong answer."
+    },
+    {
+     "lesson": "polite",
+     "why": "Same point as in 'who': the border between awak, anda and encik/puan/cik varies by speaker and should be read by a native speaker."
+    },
+    {
+     "lesson": "have",
+     "why": "The lesson says ada is not needed for fever or pain, not that it is wrong, because 'ada demam' is heard in everyday speech."
+    },
+    {
+     "lesson": "measure",
+     "why": "Leaving out the counting word is described as everyday speech only. Standard writing needs it. How strictly this is felt varies."
+    },
+    {
+     "lesson": "time",
+     "why": "3:15 is taught as 'pukul tiga suku' and dates as 'tiga Mei'. People also say 'tiga hari bulan ...', which the lesson does not teach as the main form."
+    },
+    {
+     "lesson": "spoken",
+     "why": "The everyday words are those of the Kuala Lumpur area. Other regions have their own words."
+    },
+    {
+     "lesson": "describe and was",
+     "why": "'ialah' (not 'adalah') is the wrong choice before adjectives, because adalah + adjective is allowed in formal Malaysian Malay. A native teacher should confirm that these questions have only one right answer."
+    }
+   ],
+   "summary": "The Standard Malay (Malaysia) course is complete in data/langcourse/lessons/zsm.txt: 44 lessons and 243 questions, from the letters to story, polite and goon. Three lessons are own additions: meforms (meN- forms), diform (di- forms) and spoken (everyday speech).\n\nLast run of 'lesson_check zsm --no-model', on the final file: 0 form errors, 0 open flags, 27 flags kept with a written reason. Of the 726 explanation texts, 657 use shared phrases and 32 are new. No question is repeated. I re-read the whole file once as learner and strict teacher and corrected it, for example where words were used before their meaning was shown.\n\nNot checked: the back-translation check with the model was not run, so 38 of the course's own example sentences are unchecked. No native speaker has read the lessons. The points in 'uncertain' rest on my own knowledge, not on a source.\n\nFiles: zsm.txt is the only repository source file I wrote. The checker also wrote its output to runs/langcourse/check/lessons_zsm.json, and it rewrote lessons_ind.json there because I ran the check once on the Indonesian course for comparison (0 form errors, 0 open flags). The working parts are in work folder/zsm/ (zsm_0.txt to zsm_4.txt); joined with cat they are identical to zsm.txt. No git and no network were used."
+  },
+  "facts": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "past",
+     "severity": "serious",
+     "line": "q: Tahun ___ kami menanam sebatang pokok. | lepas* | sedang | sudah",
+     "problem": "The question has two right answers: 'tahun sudah' is a normal Malay expression for 'last year' (also minggu sudah, bulan sudah). 'Tahun sudah kami menanam sebatang pokok' is a correct sentence. The wrong answer must be a word that never follows tahun.",
+     "new_line": "q: Tahun ___ kami menanam sebatang pokok. | lepas* | sedang | ialah"
+    },
+    {
+     "lesson": "goon",
+     "severity": "serious",
+     "line": "q: Tolong bercakap ___. | perlahan-lahan* | mahal | kosong",
+     "problem": "'bercakap kosong' is a fixed Malay phrase (to chat about nothing, to talk idly), so 'Tolong bercakap kosong' is a correct sentence. Take a word that never follows bercakap.",
+     "new_line": "q: Tolong bercakap ___. | perlahan-lahan* | mahal | hijau"
+    },
+    {
+     "lesson": "past",
+     "severity": "minor",
+     "line": "q: Malam ___ kami menonton filem. | tadi* | sedang | sangat",
+     "problem": "In everyday speech 'malam sangat' means 'very late at night' (Jangan balik malam sangat), and the course itself teaches sangat after a word in the lesson 'spoken' (berat sangat). So 'Malam sangat kami menonton filem' can be understood as a sentence. ialah is wrong for every speaker.",
+     "new_line": "q: Malam ___ kami menonton filem. | tadi* | sedang | ialah"
+    },
+    {
+     "lesson": "spoken",
+     "severity": "minor",
+     "line": "q: Awak lapar ___? | tak* | nak | duit",
+     "problem": "'Awak lapar duit?' can be understood as 'Are you hungry for money?' (as in lapar kuasa, hungry for power). Take a word that can never follow lapar.",
+     "new_line": "q: Awak lapar ___? | tak* | nak | siapa"
+    },
+    {
+     "lesson": "readwords",
+     "severity": "minor",
+     "line": "q: ~In which word do we often not say the {0}? | lihat* | hari | rumah || h",
+     "problem": "In everyday Malay the h of hari is very often dropped too: hari ini is said (and written in messages) as 'arini'. So hari is not a wrong answer for every speaker. Use words that end in h: the lesson 'Letters: part 1' says that this h is spoken.",
+     "new_line": "q: ~In which word do we often not say the {0}? | lihat* | teh | rumah || h"
+    },
+    {
+     "lesson": "story",
+     "severity": "minor",
+     "line": "p: In a story you will often read {0} instead of {1}. || ia || dia",
+     "problem": "This line comes from the Indonesian course, where ia is also used for people. In Malay today ia is used for animals and things and not for a person (the convention line of core/zsm.txt says: animals in stories are ia). The present sentence teaches that every dia can become ia in a story, for a person too. The rule must name the animal.",
+     "new_line": "p: For an animal in a story we usually say {0}, not {1}. || ia || dia"
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "p: To say that you are able to do something, use {0}: {1} || boleh || Saya boleh berenang.",
+     "problem": "The word dapat is never taught, but it is the normal written word for 'to be able to' and stands in five shared texts, also in the story that the course reads ('Gagak itu tidak dapat mencapai air itu'). The story table gives only 'mendapat = to get', so the learner would understand 'did not get'. The Indonesian course has this line (dapat / bisa) in the same lesson; it was left out here. The new second line uses the shared sentence; the whole phrases make clear that dapat is meant for ability, not for permission.",
+     "new_line": "p: To say that you are able to do something, use {0}: {1} || boleh || Saya boleh berenang.\np: In writing we often use {0} instead of {1}. || saya dapat melihat || saya boleh melihat"
+    },
+    {
+     "lesson": "polite",
+     "severity": "minor",
+     "line": "p: To a teacher or a doctor, we often say the word for the job instead of \"you\": {0} || Apa khabar, cikgu? Terima kasih, doktor.",
+     "problem": "The examples do not show the rule: in both of them cikgu and doktor are only added at the end, no word for 'you' is replaced. One example must have the word for the job in the place of 'you', as in the line about encik and puan before it.",
+     "new_line": "p: To a teacher or a doctor, we often say the word for the job instead of \"you\": {0} || Cikgu mahu minum apa? Terima kasih, doktor."
+    },
+    {
+     "lesson": "mine",
+     "severity": "minor",
+     "line": "ex: people:3, body:3, describing:8, home:1, clothes:3, clothes:7",
+     "problem": "home:1 is 'Di mana kunci itu?'. It has no owner and no ending -nya, so it does not show what the lesson teaches (in the Indonesian course the same sentence is 'Di mana kuncinya?'). describing:2 'Rumah anda cantik.' shows the owner after the thing with the polite word.",
+     "new_line": "ex: people:3, body:3, describing:8, describing:2, clothes:3, clothes:7"
+    }
+   ],
+   "missing": [
+    "dapat (to be able to, the usual written word) is not taught, although the shared texts and the story of the crow use it. A correction for the lesson 'can' is proposed.",
+    "lagi in the meaning 'more' or 'again' (Saya mahu lagi, sekali lagi). Only 'tidak ... lagi' (not any more) is taught, but the shared sentences and texts use sekali lagi and apa-apa lagi.",
+    "The date as a question: Hari ini berapa hari bulan? The lesson 'time' teaches only how a date is read.",
+    "To say that a thing belongs to somebody without naming the thing again: Beg ini milik saya (everyday speech: saya punya).",
+    "How long: Berapa lama? (used in the shared ticket conversation, not in the lesson on question words)."
+   ],
+   "remarks": "I read the guide, the plan with the shared sentences, the English course, the shared words, sentences and texts, core/zsm.txt, the brief line and the grammar answers. I read zsm.txt completely, line by line, and compared it with ind.txt to find lines taken over from Indonesian that are not true for Malay. The rules agree with the grammar answers (no gender, no articles, no tense on the verb, noun before this/that and describing word, kami/kita, person-verb-thing order, counting words). I found no mistake in the letter names, the sound signs, the numbers, clock times, days and months, the table of the me- forms, di- as a part of the word or apart, dari / daripada / kepada, ialah, bukan / tidak, belum / sudah, the short verb after yang, and the signs. All marked answers are right. The five corrections to questions are about wrong answers that can also be right. These judgments rest on my own knowledge of Malay; I used no dictionary and no network, and I did not run the project's own check script. Not corrected, only for information: (1) The rule 'keping for flat things' stands beside a table that gives helai for paper and clothes; both are right (sekeping kertas is also said), and the table makes it clear enough. (2) Starting an answer with Kerana is normal when people speak, but school teachers do not accept it as a full written sentence. (3) baru is taught as 'new' and as 'just now'; the lesson 'aspect' does not say that it is the same word. (4) The finished Indonesian course has the same question with 'mahal | kosong' in the lesson 'goon'; it should be looked at again too, because 'bicara kosong' exists there as well. I changed no file of the course. Every 'line' was checked to stand exactly once in data/langcourse/lessons/zsm.txt. The same result is saved in work folder/zsm/res_lessons_facts.json."
+  },
+  "teaching": {
+   "read_everything": true,
+   "corrections": [
+    {
+     "lesson": "writing",
+     "severity": "minor",
+     "line": "p: Names of people, places, languages, days and months start with a capital letter.",
+     "problem": "The short line inside words is never explained, but the learner meets it from the first greetings on (sama-sama, then rama-rama, kadang-kadang, kawan-kawan). The shared sentence for it exists and is missing.",
+     "new_line": "p: Names of people, places, languages, days and months start with a capital letter.\np: Some words have a short line between their parts: {0}. || sama-sama, rama-rama"
+    },
+    {
+     "lesson": "sounds",
+     "severity": "minor",
+     "line": "q: pu_ih (⚪) | t* | d | k",
+     "problem": "With the wrong answer 'k' the gap reads 'pukih', which looks and sounds like a very vulgar Malay word. The course must be safe for children (GUIDE rule 11). 'g' gives no word.",
+     "new_line": "q: pu_ih (⚪) | t* | d | g"
+    },
+    {
+     "lesson": "describe",
+     "severity": "minor",
+     "line": "ex: animals:2, colours:2, colours:5, describing:1, describing:2, nature:4",
+     "problem": "Missing basic: how to speak about the weather. Learners look for a word for 'it' (it is hot, it is cold) and find nothing. The shared sentence for this is not used in the course. One rule and one example with its meaning are enough.",
+     "new_line": "p: For the weather we use {0}: {1} || cuaca || Cuaca di sini panas.\nex: animals:2, colours:2, colours:5, describing:1, describing:2, nature:4\ne: Cuaca di sini panas. => The weather here is hot."
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "r: adik perempuan | ~younger sister",
+     "problem": "The first example of this lesson is 'Saya ada dua orang adik-beradik lelaki', but 'adik-beradik' is not in the table, so the learner cannot connect it with abang, kakak and adik. 'anak' is missing too: the lesson 'One and many' gives 'budak' for 'child', and then 'Anak lelaki saya demam' (here) and 'Anda ada berapa orang anak?' (Question words) use another word without explaining the difference. A beginner will say 'budak saya' for 'my child', which is wrong.",
+     "new_line": "r: adik perempuan | ~younger sister\nr: adik-beradik | ~brothers and sisters\nr: anak | ~a son or a daughter"
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "ex: people:2, animals:7, colours:5, health:1, health:5, health:9",
+     "problem": "Only 'Saya sakit kepala' is taught. How to say that another part of the body hurts is a basic need at the doctor, and the shared sentence for it exists. The rule 'For the body we often say it in another way: Rambutnya panjang' also has no example with a meaning; the shared sentence body:3 shows it.",
+     "new_line": "p: When something hurts, use {0}: {1} || sakit || Kaki saya sakit.\nex: people:2, animals:7, colours:5, body:2, body:3, health:1, health:5, health:9"
+    },
+    {
+     "lesson": "have",
+     "severity": "minor",
+     "line": "q: Saya ___ dua ekor kucing. | ada* | ialah | sangat",
+     "problem": "Too easy to guess: in 17 questions of the course the two wrong answers are exactly 'ialah' and 'sangat', so a learner who has understood nothing learns to choose the third word. Words of this lesson make the learner think of the meaning, and they are surely wrong here.",
+     "new_line": "q: Saya ___ dua ekor kucing. | ada* | sakit | lapar"
+    },
+    {
+     "lesson": "no",
+     "severity": "minor",
+     "line": "q: ___ ada susu di sini. | Tidak* | Ialah | Sangat",
+     "problem": "Too easy to guess ('ialah' and 'sangat' again). A question about the meaning tests the rule 'To say that something is not there, use tidak ada' and also the difference to 'bukan'.",
+     "new_line": "q: ~There is no milk here. What do you say? | Tidak ada susu di sini.* | Ada susu di sini. | Ini bukan susu."
+    },
+    {
+     "lesson": "yesno",
+     "severity": "minor",
+     "line": "q: ___ anda makan daging? | Adakah* | Ialah | Sangat",
+     "problem": "Too easy to guess ('ialah' and 'sangat' again). A word with -kah that does not fit tests more.",
+     "new_line": "q: ___ anda makan daging? | Adakah* | Jauhkah | Ialah"
+    },
+    {
+     "lesson": "yesno",
+     "severity": "minor",
+     "line": "q: ___ dari sini? – Tidak. | Jauhkah* | Sangat | Ialah",
+     "problem": "Too easy to guess: only one answer has -kah at all. With -kah in every answer the learner must know the word 'jauh' from the example.",
+     "new_line": "q: ___ dari sini? – Tidak. | Jauhkah* | Laparkah | Beratkah"
+    },
+    {
+     "lesson": "everyday",
+     "severity": "minor",
+     "line": "q: Saya ___ air setiap hari. | minum* | ialah | sangat",
+     "problem": "Too easy to guess ('ialah' and 'sangat' again). The verbs of the table in this lesson make the learner think of the meaning.",
+     "new_line": "q: Saya ___ air setiap hari. | minum* | tidur | duduk"
+    },
+    {
+     "lesson": "me",
+     "severity": "minor",
+     "line": "q: Dia melihat ___. | saya* | ialah saya | sangat saya",
+     "problem": "The question tests nothing: 'saya' stands in every answer, and two answers only add a wrong word. The rule that -nya can stand for a thing has no question. The new question tests it, and also that -nya is written together with the verb.",
+     "new_line": "q: Buku ini baru. Saya ___ setiap hari. | membacanya* | membaca nya | nya membaca"
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "p: To say where something is, use {0}: {1} || ada || Kunci itu ada di atas meja.",
+     "problem": "The example places:7 of this lesson says 'Kedai itu terletak di antara ...'. The learner has just learnt that 'ada' does this and does not know what 'terletak' is. The shared sentence for places explains it.",
+     "new_line": "p: To say where something is, use {0}: {1} || ada || Kunci itu ada di atas meja.\np: For a place we use {0}: {1} || terletak || Bank itu terletak di sebelah hotel."
+    },
+    {
+     "lesson": "where",
+     "severity": "minor",
+     "line": "r: dekat | ~near | dekat sekolah",
+     "problem": "The example home:3 of the same lesson says 'dekat dengan sekolah'. In everyday Malay 'dekat sekolah' is often understood as 'at school', so the table teaches the unclear form. With 'sini' there is no 'dengan' (places:3), so the row should show both.",
+     "new_line": "r: dekat | ~near | dekat dengan sekolah, dekat sini"
+    },
+    {
+     "lesson": "measure",
+     "severity": "minor",
+     "line": "p: Use {0} for people, {1} for flat things and {2} for most other things. || orang || keping || buah",
+     "problem": "The rule says 'keping' for flat things, but the table gives 'helai' for paper and clothes. Paper is the first flat thing a learner thinks of, so rule and table contradict each other.",
+     "new_line": "p: Use {0} for people, {1} for flat things and {2} for most other things. || orang || keping, helai || buah"
+    },
+    {
+     "lesson": "measure",
+     "severity": "minor",
+     "line": "p: Words such as {0} also work as counting words: {1}. || gelas, pinggan, botol || segelas air, dua pinggan nasi, tiga botol air",
+     "problem": "The lesson 'I like, I want, I need' uses 'secawan kopi' for ordering, but 'cawan' as a counting word is never shown. It is the most useful one of this group.",
+     "new_line": "p: Words such as {0} also work as counting words: {1}. || gelas, cawan, pinggan, botol || segelas air, secawan kopi, dua pinggan nasi, tiga botol air"
+    },
+    {
+     "lesson": "measure",
+     "severity": "minor",
+     "line": "r: gelas | =cooking:glass | segelas air",
+     "problem": "The row for 'cawan' belongs in the table too (see the rule above it).",
+     "new_line": "r: gelas | =cooking:glass | segelas air\nr: cawan | =home:cup | secawan kopi"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: Use {0} for the time on the clock, and {1} to say how long: {2}. || pukul || jam || pukul dua (2:00), dua jam",
+     "problem": "Missing basic: the lesson teaches the answer 'dua jam', but not the question 'how long'. The course conversation 'Buying a ticket' needs it (Berapa lama perjalanannya?). A sentence that other courses already use fits.",
+     "new_line": "p: Use {0} for the time on the clock, and {1} to say how long: {2}. || pukul || jam || pukul dua (2:00), dua jam\np: To ask how long something takes, say {0} || Berapa lama?"
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "e: Kedai itu buka dari pukul lapan hingga pukul lima. => The shop is open from eight to five.",
+     "problem": "The new question 'Berapa lama?' needs an example with its meaning.",
+     "new_line": "e: Kedai itu buka dari pukul lapan hingga pukul lima. => The shop is open from eight to five.\ne: Berapa lama perjalanan itu? – Dua jam. => How long is the journey? – Two hours."
+    },
+    {
+     "lesson": "time",
+     "severity": "minor",
+     "line": "p: For a date we say the day first, then the month: {0} || 3 Mei = tiga Mei",
+     "problem": "In Malaysia people very often say the date with 'hari bulan'. A learner who only knows 'tiga Mei' does not understand the normal spoken answer to a question about the date.",
+     "new_line": "p: For a date we say the day first, then the month: {0} || 3 Mei = tiga Mei\np: In everyday speech we often say {0}. In writing we use {1}. || tiga hari bulan Mei || 3 Mei"
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "q: Saya ___ epal. | suka* | ialah | sangat",
+     "problem": "Too easy to guess ('ialah' and 'sangat' again). Two verbs that the learner knows and that surely do not fit test the meaning.",
+     "new_line": "q: Saya ___ epal. | suka* | tidur | pulang"
+    },
+    {
+     "lesson": "want",
+     "severity": "minor",
+     "line": "q: ___ beri saya teh. | Tolong* | Sangat | Ialah",
+     "problem": "Too easy to guess ('ialah' and 'sangat' again). Words of the lesson 'Greetings and polite words' are better wrong answers.",
+     "new_line": "q: ___ beri saya teh. | Tolong* | Selamat | Khabar"
+    },
+    {
+     "lesson": "can",
+     "severity": "serious",
+     "line": "p: To say that you are able to do something, use {0}: {1} || boleh || Saya boleh berenang.",
+     "problem": "Missing basic: the word 'dapat' (can, to be able to) is not in any lesson. The course texts use it again and again (home:4 'saya dapat melihat', help:3, earth:6, water:4), and the story lesson turns on it: 'Gagak itu tidak dapat mencapai air itu'. There the table only gives 'mendapat = to get', so the learner misunderstands the sentence.",
+     "new_line": "p: To say that you are able to do something, use {0}: {1} || boleh || Saya boleh berenang.\np: In writing we often use {0} instead of {1}. || dapat || boleh"
+    },
+    {
+     "lesson": "can",
+     "severity": "minor",
+     "line": "ex: actions:6, actions:4, actions2:1, freetime:5, community:8, health:7",
+     "problem": "The word 'dapat' (see the new rule at the beginning of the lesson) needs its row in the table and an example with its meaning.",
+     "new_line": "r: dapat | ~to be able to\nex: actions:6, actions:4, actions2:1, freetime:5, community:8, health:7\ne: Dari sini kita dapat melihat laut. => From here we can see the sea."
+    },
+    {
+     "lesson": "aspect",
+     "severity": "minor",
+     "line": "ex: technology:8, freetime:7",
+     "problem": "Missing basic: 'since' and 'for' (sejak, selama) are not taught, although the course conversations use them (doctor:4 'Ya, sejak semalam', interview:4 'selama dua tahun'). The shared sentence for something that started before and is still true fits. The rule for 'not any more' also has no example with a meaning.",
+     "new_line": "p: When something started before and is still true, use the form for now with {0}: {1} || sejak || Saya tinggal di sini sejak tahun lepas.\nex: technology:8, freetime:7\ne: Saya tinggal di sini sejak tahun lepas. => I have lived here since last year.\ne: Saya sudah bekerja di sini selama dua tahun. => I have worked here for two years.\ne: Dia tidak bekerja di sini lagi. => She does not work here any more."
+    },
+    {
+     "lesson": "aspect",
+     "severity": "minor",
+     "line": "q: Awak ___ membaca berita? – Sudah. | sudah* | ialah | sangat",
+     "problem": "The new rule with 'sejak' needs a question. The old question stays: 'masih' or 'belum' as wrong answers would not be surely wrong in it.",
+     "new_line": "q: Awak ___ membaca berita? – Sudah. | sudah* | ialah | sangat\nq: Saya tinggal di sini ___ tahun lepas. | sejak* | pernah | masih"
+    },
+    {
+     "lesson": "future",
+     "severity": "minor",
+     "line": "q: Hujan ___ turun esok. | akan* | ialah | sangat",
+     "problem": "Too easy to guess ('ialah' and 'sangat' again). Two words for the past test what the lesson teaches, and 'esok' makes them surely wrong.",
+     "new_line": "q: Hujan ___ turun esok. | akan* | sudah | tadi"
+    },
+    {
+     "lesson": "compare",
+     "severity": "minor",
+     "line": "ex: describing:6, shopping:7, places:1, weather:7, environment:8, shopping:4",
+     "problem": "The lesson teaches 'more', 'most' and 'the same', but not 'not as ... as'. The shared sentence for 'less' is not used. 'tidak se-' with the describing word is the normal way.",
+     "new_line": "p: When it is less, use {0}: {1} || tidak se- || Bas itu tidak selaju kereta api.\nex: describing:6, shopping:7, places:1, weather:7, environment:8, shopping:4\ne: Bas itu tidak selaju kereta api. => The bus is not as fast as the train."
+    },
+    {
+     "lesson": "if",
+     "severity": "minor",
+     "line": "r: selepas | ~after | selepas makan",
+     "problem": "The learner knows 'duduk' only as 'to sit' (lesson 'Things we do every day'). This lesson uses 'duduk di rumah' in two rules, a mistake and a question with the meaning 'to stay at home' and does not say so. 'If it rains, I sit at home' is a wrong understanding.",
+     "new_line": "r: selepas | ~after | selepas makan\nr: duduk di rumah | ~to stay at home | Jika hujan, saya duduk di rumah."
+    },
+    {
+     "lesson": "diform",
+     "severity": "minor",
+     "line": "e: Roti ini dibuat oleh ibu saya. => This bread was made by my mother.",
+     "problem": "The rule for 'saya, awak, kami' before the short form ('Surat itu sudah saya baca') is the most difficult one of the lesson and has no meaning anywhere. It needs an example with its meaning.",
+     "new_line": "e: Roti ini dibuat oleh ibu saya. => This bread was made by my mother.\ne: Surat itu sudah saya baca. => I have already read that letter."
+    },
+    {
+     "lesson": "story",
+     "severity": "minor",
+     "line": "r: mencapai | ~to reach",
+     "problem": "The third sentence of the story is 'Gagak itu tidak dapat mencapai air itu', but the table has only 'mencapai' and 'mendapat = to get'. The learner reads 'does not get' instead of 'cannot'.",
+     "new_line": "r: tidak dapat | ~cannot\nr: mencapai | ~to reach"
+    },
+    {
+     "lesson": "goon",
+     "severity": "minor",
+     "line": "q: Saya belajar tiga perkataan baru ___ hari. | setiap* | ialah | sangat",
+     "problem": "Too easy to guess ('ialah' and 'sangat' again). Two words for how often from the lesson 'Things we do every day' test the meaning.",
+     "new_line": "q: Saya belajar tiga perkataan baru ___ hari. | setiap* | sering | jarang"
+    }
+   ],
+   "missing": [
+    "The word dapat / tidak dapat (can, cannot): used in five of the course texts and in the story lesson, but never taught. Lines are given for the lessons 'can' and 'story'.",
+    "How to ask 'how long' (Berapa lama?). Lines are given for the lesson 'time'.",
+    "'Since' and 'for' with a time (sejak, selama). Lines are given for the lesson 'aspect'.",
+    "The family words adik-beradik (brothers and sisters) and anak (son or daughter, not budak). Lines are given for the lesson 'have'.",
+    "How to say that a part of the body hurts (Kaki saya sakit). A line is given for the lesson 'have'.",
+    "How to speak about the weather (Cuaca di sini panas). Lines are given for the lesson 'describe'.",
+    "'Not as ... as' (tidak se-). Lines are given for the lesson 'compare'."
+   ],
+   "remarks": "I read the lesson file, GUIDE.md, phrases.txt, core/zsm.txt, the finished Indonesian course and grammar.txt completely and went through the lessons in order as a beginner. The lessons are good: ids, titles, goals, levels and icons are those of the plan, the rules agree with grammar.txt, almost every explanation is a shared sentence, and I found no rule that is false and no question with two right answers. The corrections fill gaps, repair small contradictions and make weak questions better.\n\nI put all corrections into a copy of the file outside the repository and ran the program lesson_check on it without the translation model: no error of form. One flag stays open: the new cell 'cannot' is near the shared cell 'not'. It needs a @keep line, for example '@keep cannot | the meaning of tidak dapat; the shared cell also says must not, which this word does not mean'. The program has not translated the new examples back.\n\nSeven more questions still have exactly 'ialah' and 'sangat' as wrong answers (no, everyday, me, where twice, now, was) and one in aspect. I left them because every better word I tried could also be right in some situation.\n\nTwo kinds of new line stand after a table and directly before the ex line (have, aspect, compare). That is allowed, but the author can move them up to the other rules of the lesson.\n\nI did not listen to sounds and I am not a native speaker; the everyday date with 'hari bulan' and the reading of 'dekat sekolah' as 'at school' are from my own knowledge of the language, not from the files.\n\nThe same result is saved in work folder/zsm/res_lessons_teaching.json."
+  },
+  "solve": {
+   "answers": [
+    {
+     "no": 1,
+     "answer": "E",
+     "doubt": ""
+    },
+    {
+     "no": 2,
+     "answer": "Amina",
+     "doubt": ""
+    },
+    {
+     "no": 3,
+     "answer": "Isnin",
+     "doubt": ""
+    },
+    {
+     "no": 4,
+     "answer": "?",
+     "doubt": ""
+    },
+    {
+     "no": 5,
+     "answer": "hec",
+     "doubt": ""
+    },
+    {
+     "no": 6,
+     "answer": "C",
+     "doubt": ""
+    },
+    {
+     "no": 7,
+     "answer": "u",
+     "doubt": ""
+    },
+    {
+     "no": 8,
+     "answer": "i",
+     "doubt": ""
+    },
+    {
+     "no": 9,
+     "answer": "o",
+     "doubt": ""
+    },
+    {
+     "no": 10,
+     "answer": "au",
+     "doubt": ""
+    },
+    {
+     "no": 11,
+     "answer": "besar",
+     "doubt": ""
+    },
+    {
+     "no": 12,
+     "answer": "mata",
+     "doubt": "True only for the Kuala Lumpur/Johor pronunciation, where final a is /ə/. Speakers from Kedah, Perlis, Sabah and Sarawak, and the 'sebutan baku' style, say /a/, so for them no option fits. No other option can be right, so the question works if the lesson names the accent."
+    },
+    {
+     "no": 13,
+     "answer": "p",
+     "doubt": ""
+    },
+    {
+     "no": 14,
+     "answer": "s",
+     "doubt": ""
+    },
+    {
+     "no": 15,
+     "answer": "n",
+     "doubt": ""
+    },
+    {
+     "no": 16,
+     "answer": "k",
+     "doubt": ""
+    },
+    {
+     "no": 17,
+     "answer": "t",
+     "doubt": ""
+    },
+    {
+     "no": 18,
+     "answer": "g",
+     "doubt": ""
+    },
+    {
+     "no": 19,
+     "answer": "c",
+     "doubt": ""
+    },
+    {
+     "no": 20,
+     "answer": "j",
+     "doubt": ""
+    },
+    {
+     "no": 21,
+     "answer": "y",
+     "doubt": ""
+    },
+    {
+     "no": 22,
+     "answer": "ng",
+     "doubt": ""
+    },
+    {
+     "no": 23,
+     "answer": "ny",
+     "doubt": ""
+    },
+    {
+     "no": 24,
+     "answer": "y",
+     "doubt": ""
+    },
+    {
+     "no": 25,
+     "answer": "f",
+     "doubt": ""
+    },
+    {
+     "no": 26,
+     "answer": "v",
+     "doubt": ""
+    },
+    {
+     "no": 27,
+     "answer": "z",
+     "doubt": ""
+    },
+    {
+     "no": 28,
+     "answer": "syiling",
+     "doubt": ""
+    },
+    {
+     "no": 29,
+     "answer": "khabar",
+     "doubt": ""
+    },
+    {
+     "no": 30,
+     "answer": "d",
+     "doubt": ""
+    },
+    {
+     "no": 31,
+     "answer": "p",
+     "doubt": ""
+    },
+    {
+     "no": 32,
+     "answer": "ng",
+     "doubt": ""
+    },
+    {
+     "no": 33,
+     "answer": "t",
+     "doubt": ""
+    },
+    {
+     "no": 34,
+     "answer": "duduk",
+     "doubt": ""
+    },
+    {
+     "no": 35,
+     "answer": "lah",
+     "doubt": ""
+    },
+    {
+     "no": 36,
+     "answer": "nga",
+     "doubt": ""
+    },
+    {
+     "no": 37,
+     "answer": "ha",
+     "doubt": ""
+    },
+    {
+     "no": 38,
+     "answer": "pi",
+     "doubt": ""
+    },
+    {
+     "no": 39,
+     "answer": "several",
+     "doubt": "Intended and best answer: lihat (h between two different vowels, often said 'liat'). But many speakers also drop the first h of hari in everyday speech ('ari ni' for hari ini), so hari can be right too. A safer distractor than hari is another word with h at the end, such as mudah or putih, because that h is normally said."
+    },
+    {
+     "no": 40,
+     "answer": "terima kasih",
+     "doubt": ""
+    },
+    {
+     "no": 41,
+     "answer": "sama-sama",
+     "doubt": ""
+    },
+    {
+     "no": 42,
+     "answer": "tidak mengapa",
+     "doubt": ""
+    },
+    {
+     "no": 43,
+     "answer": "selamat pagi",
+     "doubt": ""
+    },
+    {
+     "no": 44,
+     "answer": "selamat tinggal",
+     "doubt": ""
+    },
+    {
+     "no": 45,
+     "answer": "khabar",
+     "doubt": ""
+    },
+    {
+     "no": 46,
+     "answer": "anda",
+     "doubt": ""
+    },
+    {
+     "no": 47,
+     "answer": "awak",
+     "doubt": ""
+    },
+    {
+     "no": 48,
+     "answer": "kita",
+     "doubt": ""
+    },
+    {
+     "no": 49,
+     "answer": "dia",
+     "doubt": ""
+    },
+    {
+     "no": 50,
+     "answer": "–",
+     "doubt": ""
+    },
+    {
+     "no": 51,
+     "answer": "Nama",
+     "doubt": ""
+    },
+    {
+     "no": 52,
+     "answer": "bunga ini",
+     "doubt": ""
+    },
+    {
+     "no": 53,
+     "answer": "rumah itu",
+     "doubt": ""
+    },
+    {
+     "no": 54,
+     "answer": "Apa ini?",
+     "doubt": ""
+    },
+    {
+     "no": 55,
+     "answer": "beg ini",
+     "doubt": ""
+    },
+    {
+     "no": 56,
+     "answer": "Rumah itu besar.",
+     "doubt": ""
+    },
+    {
+     "no": 57,
+     "answer": "seorang",
+     "doubt": ""
+    },
+    {
+     "no": 58,
+     "answer": "seekor",
+     "doubt": ""
+    },
+    {
+     "no": 59,
+     "answer": "sebuah",
+     "doubt": ""
+    },
+    {
+     "no": 60,
+     "answer": "budak perempuan",
+     "doubt": ""
+    },
+    {
+     "no": 61,
+     "answer": "itu",
+     "doubt": ""
+    },
+    {
+     "no": 62,
+     "answer": "kucing",
+     "doubt": ""
+    },
+    {
+     "no": 63,
+     "answer": "kawan-kawan",
+     "doubt": ""
+    },
+    {
+     "no": 64,
+     "answer": "rumah-rumah itu",
+     "doubt": ""
+    },
+    {
+     "no": 65,
+     "answer": "rama-rama",
+     "doubt": ""
+    },
+    {
+     "no": 66,
+     "answer": "sedikit air",
+     "doubt": ""
+    },
+    {
+     "no": 67,
+     "answer": "ramai orang",
+     "doubt": ""
+    },
+    {
+     "no": 68,
+     "answer": "beg hitam",
+     "doubt": ""
+    },
+    {
+     "no": 69,
+     "answer": "sangat",
+     "doubt": ""
+    },
+    {
+     "no": 70,
+     "answer": "berwarna",
+     "doubt": ""
+    },
+    {
+     "no": 71,
+     "answer": "rumah itu kecil",
+     "doubt": ""
+    },
+    {
+     "no": 72,
+     "answer": "rumah kecil itu",
+     "doubt": ""
+    },
+    {
+     "no": 73,
+     "answer": "beg saya",
+     "doubt": ""
+    },
+    {
+     "no": 74,
+     "answer": "bukunya",
+     "doubt": ""
+    },
+    {
+     "no": 75,
+     "answer": "rumah Amina",
+     "doubt": ""
+    },
+    {
+     "no": 76,
+     "answer": "awak",
+     "doubt": ""
+    },
+    {
+     "no": 77,
+     "answer": "rumah anda",
+     "doubt": ""
+    },
+    {
+     "no": 78,
+     "answer": "Ini beg siapa?",
+     "doubt": ""
+    },
+    {
+     "no": 79,
+     "answer": "ada",
+     "doubt": ""
+    },
+    {
+     "no": 80,
+     "answer": "Saya tidak ada kereta.",
+     "doubt": ""
+    },
+    {
+     "no": 81,
+     "answer": "sakit",
+     "doubt": ""
+    },
+    {
+     "no": 82,
+     "answer": "adik",
+     "doubt": ""
+    },
+    {
+     "no": 83,
+     "answer": "lapar",
+     "doubt": ""
+    },
+    {
+     "no": 84,
+     "answer": "bukan",
+     "doubt": ""
+    },
+    {
+     "no": 85,
+     "answer": "bukan",
+     "doubt": ""
+    },
+    {
+     "no": 86,
+     "answer": "tidak",
+     "doubt": ""
+    },
+    {
+     "no": 87,
+     "answer": "Tidak",
+     "doubt": ""
+    },
+    {
+     "no": 88,
+     "answer": "tidak lapar",
+     "doubt": ""
+    },
+    {
+     "no": 89,
+     "answer": "Adakah",
+     "doubt": ""
+    },
+    {
+     "no": 90,
+     "answer": "Ya",
+     "doubt": ""
+    },
+    {
+     "no": 91,
+     "answer": "Bukan",
+     "doubt": ""
+    },
+    {
+     "no": 92,
+     "answer": "Ada",
+     "doubt": ""
+    },
+    {
+     "no": 93,
+     "answer": "kan",
+     "doubt": ""
+    },
+    {
+     "no": 94,
+     "answer": "Jauhkah",
+     "doubt": ""
+    },
+    {
+     "no": 95,
+     "answer": "siapa",
+     "doubt": ""
+    },
+    {
+     "no": 96,
+     "answer": "di mana",
+     "doubt": ""
+    },
+    {
+     "no": 97,
+     "answer": "bila",
+     "doubt": ""
+    },
+    {
+     "no": 98,
+     "answer": "kenapa",
+     "doubt": ""
+    },
+    {
+     "no": 99,
+     "answer": "berapa",
+     "doubt": ""
+    },
+    {
+     "no": 100,
+     "answer": "Siapa",
+     "doubt": ""
+    },
+    {
+     "no": 101,
+     "answer": "minum",
+     "doubt": ""
+    },
+    {
+     "no": 102,
+     "answer": "selalu minum",
+     "doubt": ""
+    },
+    {
+     "no": 103,
+     "answer": "tinggal",
+     "doubt": ""
+    },
+    {
+     "no": 104,
+     "answer": "tidak pernah",
+     "doubt": ""
+    },
+    {
+     "no": 105,
+     "answer": "selalu",
+     "doubt": ""
+    },
+    {
+     "no": 106,
+     "answer": "makan",
+     "doubt": ""
+    },
+    {
+     "no": 107,
+     "answer": "membaca",
+     "doubt": ""
+    },
+    {
+     "no": 108,
+     "answer": "menulis",
+     "doubt": ""
+    },
+    {
+     "no": 109,
+     "answer": "mengira",
+     "doubt": ""
+    },
+    {
+     "no": 110,
+     "answer": "beli",
+     "doubt": ""
+    },
+    {
+     "no": 111,
+     "answer": "lihat",
+     "doubt": ""
+    },
+    {
+     "no": 112,
+     "answer": "membaca",
+     "doubt": ""
+    },
+    {
+     "no": 113,
+     "answer": "membantunya",
+     "doubt": ""
+    },
+    {
+     "no": 114,
+     "answer": "Omar membantu Amina.",
+     "doubt": ""
+    },
+    {
+     "no": 115,
+     "answer": "saya",
+     "doubt": ""
+    },
+    {
+     "no": 116,
+     "answer": "untuk",
+     "doubt": ""
+    },
+    {
+     "no": 117,
+     "answer": "kepada",
+     "doubt": ""
+    },
+    {
+     "no": 118,
+     "answer": "daripada",
+     "doubt": ""
+    },
+    {
+     "no": 119,
+     "answer": "di bawah",
+     "doubt": ""
+    },
+    {
+     "no": 120,
+     "answer": "Ada",
+     "doubt": ""
+    },
+    {
+     "no": 121,
+     "answer": "ada",
+     "doubt": ""
+    },
+    {
+     "no": 122,
+     "answer": "di sebelah",
+     "doubt": ""
+    },
+    {
+     "no": 123,
+     "answer": "di sini",
+     "doubt": ""
+    },
+    {
+     "no": 124,
+     "answer": "ke",
+     "doubt": ""
+    },
+    {
+     "no": 125,
+     "answer": "dari",
+     "doubt": ""
+    },
+    {
+     "no": 126,
+     "answer": "dengan",
+     "doubt": ""
+    },
+    {
+     "no": 127,
+     "answer": "ke",
+     "doubt": ""
+    },
+    {
+     "no": 128,
+     "answer": "pulang",
+     "doubt": ""
+    },
+    {
+     "no": 129,
+     "answer": "kiri",
+     "doubt": ""
+    },
+    {
+     "no": 130,
+     "answer": "lima belas",
+     "doubt": ""
+    },
+    {
+     "no": 131,
+     "answer": "sebelas",
+     "doubt": ""
+    },
+    {
+     "no": 132,
+     "answer": "dua ribu",
+     "doubt": ""
+    },
+    {
+     "no": 133,
+     "answer": "tahun",
+     "doubt": ""
+    },
+    {
+     "no": 134,
+     "answer": "berapa",
+     "doubt": ""
+    },
+    {
+     "no": 135,
+     "answer": "rumah ketiga",
+     "doubt": ""
+    },
+    {
+     "no": 136,
+     "answer": "ekor",
+     "doubt": ""
+    },
+    {
+     "no": 137,
+     "answer": "orang",
+     "doubt": ""
+    },
+    {
+     "no": 138,
+     "answer": "keping",
+     "doubt": ""
+    },
+    {
+     "no": 139,
+     "answer": "segelas",
+     "doubt": ""
+    },
+    {
+     "no": 140,
+     "answer": "sepasang",
+     "doubt": ""
+    },
+    {
+     "no": 141,
+     "answer": "kali",
+     "doubt": ""
+    },
+    {
+     "no": 142,
+     "answer": "pukul lima",
+     "doubt": ""
+    },
+    {
+     "no": 143,
+     "answer": "berapa",
+     "doubt": ""
+    },
+    {
+     "no": 144,
+     "answer": "pukul tiga setengah",
+     "doubt": ""
+    },
+    {
+     "no": 145,
+     "answer": "Rabu",
+     "doubt": ""
+    },
+    {
+     "no": 146,
+     "answer": "Sabtu",
+     "doubt": ""
+    },
+    {
+     "no": 147,
+     "answer": "malam",
+     "doubt": ""
+    },
+    {
+     "no": 148,
+     "answer": "suka",
+     "doubt": ""
+    },
+    {
+     "no": 149,
+     "answer": "tidur",
+     "doubt": ""
+    },
+    {
+     "no": 150,
+     "answer": "memerlukan",
+     "doubt": ""
+    },
+    {
+     "no": 151,
+     "answer": "Tolong",
+     "doubt": ""
+    },
+    {
+     "no": 152,
+     "answer": "perlu",
+     "doubt": ""
+    },
+    {
+     "no": 153,
+     "answer": "tidak",
+     "doubt": ""
+    },
+    {
+     "no": 154,
+     "answer": "Saya pandai berenang.",
+     "doubt": ""
+    },
+    {
+     "no": 155,
+     "answer": "Boleh saya buka tingkap?",
+     "doubt": ""
+    },
+    {
+     "no": 156,
+     "answer": "tidak boleh",
+     "doubt": ""
+    },
+    {
+     "no": 157,
+     "answer": "mesti",
+     "doubt": ""
+    },
+    {
+     "no": 158,
+     "answer": "tidak perlu",
+     "doubt": ""
+    },
+    {
+     "no": 159,
+     "answer": "Awak patut tidur.",
+     "doubt": ""
+    },
+    {
+     "no": 160,
+     "answer": "Sila duduk.",
+     "doubt": ""
+    },
+    {
+     "no": 161,
+     "answer": "Tolong bantu saya.",
+     "doubt": ""
+    },
+    {
+     "no": 162,
+     "answer": "Jom kita pergi ke taman.",
+     "doubt": ""
+    },
+    {
+     "no": 163,
+     "answer": "Jangan takut!",
+     "doubt": ""
+    },
+    {
+     "no": 164,
+     "answer": "Tunggu",
+     "doubt": ""
+    },
+    {
+     "no": 165,
+     "answer": "sedang",
+     "doubt": ""
+    },
+    {
+     "no": 166,
+     "answer": "sedang makan",
+     "doubt": ""
+    },
+    {
+     "no": 167,
+     "answer": "sedang",
+     "doubt": ""
+    },
+    {
+     "no": 168,
+     "answer": "memasak",
+     "doubt": ""
+    },
+    {
+     "no": 169,
+     "answer": "Saya tahu.",
+     "doubt": ""
+    },
+    {
+     "no": 170,
+     "answer": "Semalam dia membeli tiket.",
+     "doubt": ""
+    },
+    {
+     "no": 171,
+     "answer": "sudah",
+     "doubt": ""
+    },
+    {
+     "no": 172,
+     "answer": "minggu lepas",
+     "doubt": ""
+    },
+    {
+     "no": 173,
+     "answer": "lepas",
+     "doubt": ""
+    },
+    {
+     "no": 174,
+     "answer": "tadi",
+     "doubt": ""
+    },
+    {
+     "no": 175,
+     "answer": "Belum.",
+     "doubt": ""
+    },
+    {
+     "no": 176,
+     "answer": "Kereta api itu belum sampai.",
+     "doubt": ""
+    },
+    {
+     "no": 177,
+     "answer": "masih",
+     "doubt": ""
+    },
+    {
+     "no": 178,
+     "answer": "pernah",
+     "doubt": ""
+    },
+    {
+     "no": 179,
+     "answer": "sudah",
+     "doubt": ""
+    },
+    {
+     "no": 180,
+     "answer": "Dahulu",
+     "doubt": ""
+    },
+    {
+     "no": 181,
+     "answer": "Dahulu kami tinggal di kampung.",
+     "doubt": ""
+    },
+    {
+     "no": 182,
+     "answer": "sedang",
+     "doubt": ""
+    },
+    {
+     "no": 183,
+     "answer": "sakit",
+     "doubt": ""
+    },
+    {
+     "no": 184,
+     "answer": "dahulu",
+     "doubt": ""
+    },
+    {
+     "no": 185,
+     "answer": "akan",
+     "doubt": ""
+    },
+    {
+     "no": 186,
+     "answer": "depan",
+     "doubt": ""
+    },
+    {
+     "no": 187,
+     "answer": "Esok saya akan membantu awak.",
+     "doubt": ""
+    },
+    {
+     "no": 188,
+     "answer": "tahun depan",
+     "doubt": ""
+    },
+    {
+     "no": 189,
+     "answer": "akan",
+     "doubt": ""
+    },
+    {
+     "no": 190,
+     "answer": "lebih",
+     "doubt": ""
+    },
+    {
+     "no": 191,
+     "answer": "daripada",
+     "doubt": ""
+    },
+    {
+     "no": 192,
+     "answer": "terbesar",
+     "doubt": ""
+    },
+    {
+     "no": 193,
+     "answer": "dengan",
+     "doubt": ""
+    },
+    {
+     "no": 194,
+     "answer": "murah",
+     "doubt": ""
+    },
+    {
+     "no": 195,
+     "answer": "dan",
+     "doubt": ""
+    },
+    {
+     "no": 196,
+     "answer": "tetapi",
+     "doubt": ""
+    },
+    {
+     "no": 197,
+     "answer": "kerana",
+     "doubt": ""
+    },
+    {
+     "no": 198,
+     "answer": "jadi",
+     "doubt": ""
+    },
+    {
+     "no": 199,
+     "answer": "atau",
+     "doubt": ""
+    },
+    {
+     "no": 200,
+     "answer": "untuk",
+     "doubt": ""
+    },
+    {
+     "no": 201,
+     "answer": "Jika",
+     "doubt": ""
+    },
+    {
+     "no": 202,
+     "answer": "Ketika",
+     "doubt": ""
+    },
+    {
+     "no": 203,
+     "answer": "Bila",
+     "doubt": ""
+    },
+    {
+     "no": 204,
+     "answer": "sebelum",
+     "doubt": ""
+    },
+    {
+     "no": 205,
+     "answer": "minum",
+     "doubt": ""
+    },
+    {
+     "no": 206,
+     "answer": "yang",
+     "doubt": ""
+    },
+    {
+     "no": 207,
+     "answer": "yang",
+     "doubt": ""
+    },
+    {
+     "no": 208,
+     "answer": "baca",
+     "doubt": ""
+    },
+    {
+     "no": 209,
+     "answer": "rumah yang sangat besar",
+     "doubt": ""
+    },
+    {
+     "no": 210,
+     "answer": "yang",
+     "doubt": ""
+    },
+    {
+     "no": 211,
+     "answer": "Yang hitam",
+     "doubt": ""
+    },
+    {
+     "no": 212,
+     "answer": "ditulis",
+     "doubt": ""
+    },
+    {
+     "no": 213,
+     "answer": "di pasar",
+     "doubt": ""
+    },
+    {
+     "no": 214,
+     "answer": "dibaca",
+     "doubt": ""
+    },
+    {
+     "no": 215,
+     "answer": "DILARANG MASUK",
+     "doubt": ""
+    },
+    {
+     "no": 216,
+     "answer": "KELUAR",
+     "doubt": ""
+    },
+    {
+     "no": 217,
+     "answer": "TARIK",
+     "doubt": ""
+    },
+    {
+     "no": 218,
+     "answer": "penjual",
+     "doubt": ""
+    },
+    {
+     "no": 219,
+     "answer": "bilik tidur",
+     "doubt": ""
+    },
+    {
+     "no": 220,
+     "answer": "kedai makan",
+     "doubt": ""
+    },
+    {
+     "no": 221,
+     "answer": "minuman",
+     "doubt": ""
+    },
+    {
+     "no": 222,
+     "answer": "kesihatan",
+     "doubt": ""
+    },
+    {
+     "no": 223,
+     "answer": "tidak",
+     "doubt": ""
+    },
+    {
+     "no": 224,
+     "answer": "sudah",
+     "doubt": ""
+    },
+    {
+     "no": 225,
+     "answer": "bagaimana",
+     "doubt": ""
+    },
+    {
+     "no": 226,
+     "answer": "hendak",
+     "doubt": ""
+    },
+    {
+     "no": 227,
+     "answer": "tak",
+     "doubt": ""
+    },
+    {
+     "no": 228,
+     "answer": "sangat",
+     "doubt": ""
+    },
+    {
+     "no": 229,
+     "answer": "sebuah",
+     "doubt": ""
+    },
+    {
+     "no": 230,
+     "answer": "dalam",
+     "doubt": ""
+    },
+    {
+     "no": 231,
+     "answer": "minum",
+     "doubt": ""
+    },
+    {
+     "no": 232,
+     "answer": "ke atas",
+     "doubt": ""
+    },
+    {
+     "no": 233,
+     "answer": "Encik mahu teh?",
+     "doubt": ""
+    },
+    {
+     "no": 234,
+     "answer": "Selamat pagi, cikgu.",
+     "doubt": ""
+    },
+    {
+     "no": 235,
+     "answer": "Awak lapar?",
+     "doubt": ""
+    },
+    {
+     "no": 236,
+     "answer": "Anda berasal dari mana?",
+     "doubt": ""
+    },
+    {
+     "no": 237,
+     "answer": "Tumpang tanya",
+     "doubt": ""
+    },
+    {
+     "no": 238,
+     "answer": "Encik",
+     "doubt": ""
+    },
+    {
+     "no": 239,
+     "answer": "setiap",
+     "doubt": "The answer is clear. Spelling in the question: for the adjective 'new', Dewan Bahasa dan Pustaka and Malaysian schools now prefer 'baharu' (tiga perkataan baharu); 'baru' is then kept for 'just now'. 'baru' is still very common in everyday writing, so this is a point of style, not a plain mistake."
+    },
+    {
+     "no": 240,
+     "answer": "belajar",
+     "doubt": ""
+    },
+    {
+     "no": 241,
+     "answer": "faham",
+     "doubt": "The answer is clear. Small style point: with an object, formal Malay prefers 'memahami' (saya tidak memahami perkataan ini); 'tidak faham perkataan ini' is normal in speech."
+    },
+    {
+     "no": 242,
+     "answer": "perlahan-lahan",
+     "doubt": ""
+    },
+    {
+     "no": 243,
+     "answer": "maksud",
+     "doubt": ""
+    }
+   ]
+  },
+  "correct": {
+   "form_errors": 0,
+   "open_flags": 0,
+   "accepted": 35,
+   "rejected": [
+    {
+     "line": "spoken: q: Awak lapar ___? | tak* | nak | siapa",
+     "why": "Problem accepted, line changed. \"nak\" is also a short form of address (\"child\"), so \"Awak lapar, nak?\" can be understood. Now: tak* | siapa | berapa."
+    },
+    {
+     "line": "yesno: q: ___ anda makan daging? | Adakah* | Jauhkah | Ialah",
+     "why": "Idea accepted, line changed. \"Jauhkah anda makan ...?\" could be understood as a question about the distance. \"Beratkah\" cannot fit, so it is used instead."
+    },
+    {
+     "line": "where: p: For a place we use {0}: {1} || terletak || Bank itu terletak di sebelah hotel.",
+     "why": "Wording rejected. It sounds as if only terletak is right for a place, but a question of the same lesson says \"Bank itu ada di sebelah hotel\", which is also right. New sentence: \"For buildings and places we can also say {0}: {1}\", kept with a reason."
+    },
+    {
+     "line": "can: p: In writing we often use {0} instead of {1}. || dapat || boleh",
+     "why": "Both editors proposed dapat. I took the version of the facts editor with the whole phrases (saya dapat melihat / saya boleh melihat), because dapat replaces boleh only for ability, not for permission. The table row and the example of the teaching editor were taken over."
+    },
+    {
+     "line": "story: r: tidak dapat | ~cannot",
+     "why": "Idea accepted, line changed to \"tidak dapat mencapai | cannot reach\". These are the exact words of the story, and \"cannot reach\" is already a shared cell, so no new text has to be translated."
+    }
+   ],
+   "uncertain": [
+    "No native speaker and no dictionary was used. These points rest on my own knowledge of Malay: the date with \"hari bulan\", \"dekat sekolah\" understood as \"at school\", \"saya punya\" as everyday speech for \"milik saya\", \"tahun sudah\" as \"last year\", and \"bercakap kosong\" as a fixed phrase.",
+    "Final -a as /ə/ is the pronunciation of the south and of Kuala Lumpur. The lesson says that /mata/ is also correct, but the question about /ə/ can only be answered from the rule of the lesson. I changed its answer from mata to meja, which has only one letter a.",
+    "Eight questions still have exactly \"ialah\" and \"sangat\" as wrong answers (no, everyday, me, where twice, now, was, aspect). They are fair but easy to guess. I did not find better words that are surely wrong.",
+    "The finished Indonesian course has the same question with \"mahal | kosong\" in its lesson \"goon\". The facts editor says \"bicara kosong\" exists there too. I did not change that file; it should be looked at.",
+    "\"Saya nak balik.\" can mean \"I want to go home\" or \"I am going home\". The first meaning is given, and the flag is kept with this reason.",
+    "Thirty-nine explanation texts are not shared sentences. New from this edit are: a son or a daughter; to stay at home; There is no milk here. What do you say?; For buildings and places we can also say ...; To say that you want more, use ...; To say how long something goes on, use ...; For an animal in a story we usually say .... They must be translated for the app languages."
+   ],
+   "summary": "The Malay lessons in data/langcourse/lessons/zsm.txt are corrected. The last check shows 0 form errors and 0 open flags: 44 lessons, 244 questions, all 48 own examples translated back, 36 flags read and kept with a reason. After that check the lesson file was not changed. The audit files 9120-zsm are built (1250 lines, 16 planted mistakes) in data/_cache/langcourse/audit/9120-zsm. The audit has not been read or scored yet.\n\nSolver: 242 of 243 answers agreed with the solutions. The one difference was the question about the h that is not spoken: \"hari\" could also be right, so it is now \"teh\". The solver had three more doubts:\n- The question about the sound /ə/ now uses meja instead of mata.\n- For baru / baharu there is now one shared sentence about the spelling.\n- \"faham perkataan ini\" stays, because the checked core texts use it too.\n\nEditors: they proposed 40 corrections (9 facts, 31 teaching). I took 35 over as proposed. In the other 5 I kept the idea but changed the line; they are listed under \"rejected\". Nothing was dropped completely.\n- Five questions had a second possible right answer (tahun sudah, malam sangat, bercakap kosong, lapar duit, hari). All are repaired.\n- One wrong answer made a vulgar word (pu_ih with k). It is replaced.\n- New basics: dapat, Berapa lama?, the date with hari bulan, sejak, selama, the weather, sakit for a part of the body, adik-beradik and anak, tidak se-, terletak, secawan.\n\nMy own additions and corrections:\n- lagi for \"more\", sekali lagi, milik / saya punya, the date as a question, and the two meanings of baru next to each other.\n- Three weak wrong answers replaced: \"Ini beg saya?\", \"Cik\" before Omar, \"Menung\".\n- The friendly ending is now written -lah everywhere.\n\nI read the whole file from the first to the last line after the main corrections. Four small changes came out of that reading; I checked them in the final comparison with the old version and with the last check. I changed no other file of the repository by hand, and used neither git nor the network. swe.txt was changed at the same time by somebody else."
+  }
+ }
+}

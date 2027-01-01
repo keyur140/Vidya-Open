@@ -298,6 +298,82 @@
    "from": "dictionary check"
   }
  ],
- "lessons": [],
- "audit_remarks": []
+ "lessons": [
+  {
+   "lesson": "(whole course)",
+   "why": "48 lessons, a little more than the 35 to 45 asked for (the Danish course has 47). The letters stage has 9 lessons, because g/k before e, i, y, ä, ö, the sj sound, and r + t/d/n/s/l each need room. If it must be shorter, 'stress' and 'readwords' could be merged."
+  },
+  {
+   "lesson": "stress",
+   "why": "The word melody (accent 2) is described very simply: the voice falls in the first part and comes up again in the second. This fits the Swedish of the Stockholm area. The learner is told that some regions do not use it. No question tests it."
+  },
+  {
+   "lesson": "letters4",
+   "why": "g and k are taught as soft before e, i, y, ä, ö at the beginning of a word and usually hard in the middle. This is a simplified rule; only kille and igen are named as exceptions. Newer loanwords such as keps are not covered."
+  },
+  {
+   "lesson": "letters5",
+   "why": "The sj sound has many variants. The course uses /ɧ/ and names /ʂ/ as an equally correct regional form. A native speaker should listen to the audio of these words."
+  },
+  {
+   "lesson": "readwords",
+   "why": "The forms jag /jɑː/, vad /vɑː/, är /ɛː/, mycket /ˈmʏkːɛ/ and hungrig /ˈhɵŋrɪ/ are normal everyday speech. Slow, careful speech keeps the last letters; the explanation says 'usually' or 'often'."
+  },
+  {
+   "lesson": "past",
+   "why": "'When the form for now ends in -ar, the past usually ends in -ade' has common exceptions (tar, har), which are taught in the lessons 'was' and 'irregular'. For -er verbs the sentence says 'often'."
+  },
+  {
+   "lesson": "thisthat",
+   "why": "'denna bok' without an ending is the written norm. In parts of western and southern Sweden people say 'denna boken', so the sentence says 'usually'."
+  },
+  {
+   "lesson": "numbers",
+   "why": "The table uses kronor as the money of Sweden, while the shared conversations keep dollars in every language. The learner meets both."
+  },
+  {
+   "lesson": "",
+   "why": "me: q \"Det är Omar. Jag känner ___.\" keeps the wrong answer \"han\". It is heard as an object in regional speech, but it is wrong in standard Swedish, and the lesson teaches exactly this difference."
+  },
+  {
+   "lesson": "",
+   "why": "join and if: the wrong answer is now \"är inte\" after eftersom and om. It is wrong in standard Swedish, but after eftersom the main-clause order is sometimes heard in casual speech."
+  },
+  {
+   "lesson": "",
+   "why": "irregular: \"In writing we often use sade instead of sa\" was kept. sa is now also very common in writing."
+  },
+  {
+   "lesson": "",
+   "why": "All sound signs were checked only by reasoning. The length sign was added in dom, mig, dig, säga and quiz so that the system is the same everywhere. No native speaker or recording was used."
+  },
+  {
+   "lesson": "",
+   "why": "The new explanation fragments (for example Jag ställer stolen i köket; Jag äter, och sedan arbetar jag) are not tested by the translation model, because it checks only the \"e:\" examples."
+  },
+  {
+   "lesson": "",
+   "why": "The @keep line \"In everyday speech we often say {0} instead of {1}: {2}\" no longer matches a flag, because the lesson files of other courses were changing at the same time. It is harmless and was left in."
+  }
+ ],
+ "audit_remarks": [
+  {
+   "id": "writing:row10",
+   "problem": "«jacka» is a jacket. An English «coat» is normally «rock» or «kappa» in Swedish, so the meaning is imprecise.",
+   "fix": "Example word: jacka | Meaning: jacket",
+   "why_not_followed": "the example for J is «jobb» now; on the word card «jacka» stands with the other words «kappa» and «rock»"
+  },
+  {
+   "id": "who:example1",
+   "problem": "L55 has just taught that «elev» is a child at school and «student» is someone at a university. Translating «elev» as \"student\" blurs exactly this distinction; the learner will connect \"student\" with the Swedish word «student».",
+   "fix": "Jag är elev. = I am a pupil. (or: I am a student at a school.)",
+   "why_not_followed": "the line before says which word is for a child at school and which one for a university; the English word student is right for both"
+  },
+  {
+   "id": "writing:row10",
+   "problem": "«jacka» is a jacket; a coat is «kappa» or «rock» in Swedish. The gloss \"coat\" is imprecise. The same gloss is used in L616, L1010 and L1448 (regnjacka).",
+   "fix": "Meaning: jacket (and \"jacket\" in L616 and L1010, \"a jacket for the rain\" in L1448)",
+   "why_not_followed": "the example for J is «jobb» now; on the word card «jacka» stands with the other words «kappa» and «rock»"
+  }
+ ]
 }
