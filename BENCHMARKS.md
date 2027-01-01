@@ -152,6 +152,13 @@ Conducted independently; not an official Brunel University London project.
 | Indonesian | 702 | interface | 1,576 | 1,561 | 15 | 0 | PASS |
 | Indonesian | 703 | mini (lesson + interface) | 51 | 48 | 3 | 0 | PASS |
 | Indonesian | 767 | word senses by course | 46 | 46 | 0 | 0 | PASS |
+| Occitan (built for the next release, not in the app yet; D85) | 834 | lesson | 588 | 571 | 16 | 1 | **FAIL** |
+| Occitan (built for the next release, not in the app yet; D85) | 835 | interface | 1,602 | 1,588 | 13 | 1 | **FAIL** |
+| Occitan (built for the next release, not in the app yet; D85) | 836 | lesson | 583 | 577 | 6 | 0 | PASS |
+| Occitan (built for the next release, not in the app yet; D85) | 837 | interface | 1,602 | 1,594 | 8 | 0 | PASS |
+| Occitan (built for the next release, not in the app yet; D85) | 838 | mini (lesson + interface) | 118 | 117 | 1 | 0 | PASS |
+| Occitan (built for the next release, not in the app yet; D85) | 839 | interface | 21 | 21 | 0 | 0 | PASS |
+| Occitan (built for the next release, not in the app yet; D85) | 840 | mini (lesson + interface) | 12 | 11 | 1 | 0 | PASS |
 | Pashto | 581 | interface | 1,576 | 1,515 | 58 | 3 | **FAIL** |
 | Pashto | 582 | lesson | 858 | 805 | 45 | 8 | **FAIL** |
 | Pashto | 583 | lesson | 841 | 810 | 31 | 0 | PASS |
@@ -208,7 +215,7 @@ Conducted independently; not an official Brunel University London project.
 | Standard Malay (built for the next release, not in the app yet; D80) | 821 | lesson | 522 | 475 | 47 | 0 | PASS |
 | Standard Malay (built for the next release, not in the app yet; D80) | 822 | interface | 1,599 | 1,558 | 41 | 0 | PASS |
 
-In all: 169 audits, 100 passed, **69 failed**; 100,428 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release; 6 (3 failed) are of Danish, which enters the app with the next release; 3 (1 failed) are of Standard Malay, which enters the app with the next release; 5 (2 failed) are of Catalan, which enters the app with the next release; 6 (1 failed) are of Esperanto, which enters the app with the next release.
+In all: 176 audits, 105 passed, **71 failed**; 104,954 items graded. Of these, 136 audits (60 failed) are of the 16 app languages; 8 (1 failed) are of Swedish, which enters the app with the next release; 5 (1 failed) are of Afrikaans, which enters the app with the next release; 6 (3 failed) are of Danish, which enters the app with the next release; 3 (1 failed) are of Standard Malay, which enters the app with the next release; 5 (2 failed) are of Catalan, which enters the app with the next release; 6 (1 failed) are of Esperanto, which enters the app with the next release; 7 (2 failed) are of Occitan, which enters the app with the next release.
 
 ## Blind audits of the added English lessons (after registration)
 

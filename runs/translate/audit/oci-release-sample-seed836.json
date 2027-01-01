@@ -1,0 +1,927 @@
+{
+ "language": "oci",
+ "seed": 836,
+ "ready_only": true,
+ "per_route": 30,
+ "route_sizes": {
+  "reviewed-rewrite": 3846,
+  "reviewed-rewrite-gated": 459,
+  "reviewed-confirmed": 659,
+  "code-built": 360,
+  "frame": 935
+ },
+ "rule": "a route passes with 0 serious errors in its sample",
+ "sample": {
+  "code-built": [
+   {
+    "en": "How many tens are in 7301?",
+    "tr": "Quantas desenas i a dins 7301?",
+    "check": null,
+    "pattern": "tens_in"
+   },
+   {
+    "en": "2000 CE",
+    "tr": "2000 dC",
+    "check": null,
+    "pattern": "n_ce"
+   },
+   {
+    "en": "Start at 6 and count back 3.",
+    "tr": "Comença a 6 e compta 3 endarrièr.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "log base 7301 of 7302 = ?",
+    "tr": "log en basa 7301 de 7302 = ?",
+    "check": null,
+    "pattern": "log_base"
+   },
+   {
+    "en": "Which number times 5 is 20?",
+    "tr": "Quin nombre multiplicat per 5 dona 20?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "year 0",
+    "tr": "an 0",
+    "check": null,
+    "pattern": "year_n"
+   },
+   {
+    "en": "Find term number 7301 of the sequence 7302, -7303, -7304, -7305, …",
+    "tr": "Tròba lo tèrme numèro 7301 de la seguida 7302, -7303, -7304, -7305, …",
+    "check": null,
+    "pattern": "term_seq"
+   },
+   {
+    "en": "15 ÷ 4 = 3 remainder 3.",
+    "tr": "15 ÷ 4 = 3, rèsta 3.",
+    "check": null,
+    "pattern": "remainder"
+   },
+   {
+    "en": "Counting to 10",
+    "tr": "Comptar fins a 10",
+    "check": null,
+    "pattern": "counting_to"
+   },
+   {
+    "en": "Find the coefficient of x^7301 in the Taylor series of 7302/(7303 + 7304x) about 7305.",
+    "tr": "Tròba lo coeficient de x^7301 dins la seria de Taylor de 7302/(7303 + 7304x) a l'entorn de 7305.",
+    "check": null,
+    "pattern": "taylor"
+   },
+   {
+    "en": "Start at 1 and count on 7.",
+    "tr": "Comença a 1 e compta 7 endavant.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "Find the range of 7301, 7302, 7303.",
+    "tr": "Tròba l'estenduda de 7301, 7302, 7303.",
+    "check": null,
+    "pattern": "range"
+   },
+   {
+    "en": "So 20 ÷ 4 = 5.",
+    "tr": "Doncas 20 ÷ 4 = 5.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Find the imaginary part of (-7301 + 7302i)(7303 − 7304i).",
+    "tr": "Tròba la part imaginària de (-7301 + 7302i)(7303 − 7304i).",
+    "check": null,
+    "pattern": "imag"
+   },
+   {
+    "en": "3 tens + 8 ones = 38",
+    "tr": "3 desenas + 8 unitats = 38",
+    "check": null,
+    "pattern": "tens_ones"
+   },
+   {
+    "en": "Write 7301 cm in metres.",
+    "tr": "Escriu 7301 cm en mètres.",
+    "check": null,
+    "pattern": "cm_to_m"
+   },
+   {
+    "en": "Solve: 7301x + 7302y = 7303 and 7304x − y = 7305.",
+    "tr": "Resòlv: 7301x + 7302y = 7303 e 7304x − y = 7305.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "year 1",
+    "tr": "an 1",
+    "check": null,
+    "pattern": "year_n"
+   },
+   {
+    "en": "Find the determinant of [[7301, 7302], [-7303, 7304]].",
+    "tr": "Tròba lo determinant de [[7301, 7302], [-7303, 7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Find f′(2).",
+    "tr": "Tròba f′(2).",
+    "check": null,
+    "pattern": "find_math"
+   },
+   {
+    "en": "Find the gradient of the line through (7301, 7302) and (7303, -7304).",
+    "tr": "Tròba la penda de la drecha que passa per (7301, 7302) e (7303, -7304).",
+    "check": null,
+    "pattern": "gradient"
+   },
+   {
+    "en": "Find the determinant of [[7301, -7302], [7303, -7304]].",
+    "tr": "Tròba lo determinant de [[7301, -7302], [7303, -7304]].",
+    "check": null,
+    "pattern": "det"
+   },
+   {
+    "en": "Start at 7 and count on 0.",
+    "tr": "Comença a 7 e compta 0 endavant.",
+    "check": null,
+    "pattern": "count_on"
+   },
+   {
+    "en": "So 1 + ½ + ¼ + … = 2.",
+    "tr": "Doncas 1 + ½ + ¼ + … = 2.",
+    "check": null,
+    "pattern": "so_eq"
+   },
+   {
+    "en": "Solve: x + y = 7301 and 7302x − y = 7303.",
+    "tr": "Resòlv: x + y = 7301 e 7302x − y = 7303.",
+    "check": null,
+    "pattern": "solve_sys"
+   },
+   {
+    "en": "A right-angled triangle has shorter sides 7301 and 7302.",
+    "tr": "Un triangle rectangle a de catets de 7301 e 7302.",
+    "check": null,
+    "pattern": "rt_short"
+   },
+   {
+    "en": "Start at 1 and count back 0.",
+    "tr": "Comença a 1 e compta 0 endarrièr.",
+    "check": null,
+    "pattern": "count_back"
+   },
+   {
+    "en": "Which number times 8 is 80?",
+    "tr": "Quin nombre multiplicat per 8 dona 80?",
+    "check": null,
+    "pattern": "times_is"
+   },
+   {
+    "en": "Find the real part of (-7301 + 7302i)(-7303 + 7304i).",
+    "tr": "Tròba la part reala de (-7301 + 7302i)(-7303 + 7304i).",
+    "check": null,
+    "pattern": "real"
+   },
+   {
+    "en": "Find term number 7301 of the sequence 7302, 7303, 7304, 7305, …",
+    "tr": "Tròba lo tèrme numèro 7301 de la seguida 7302, 7303, 7304, 7305, …",
+    "check": null,
+    "pattern": "term_seq"
+   }
+  ],
+  "frame": [
+   {
+    "en": "Which word means: “The health and happiness of an animal.”",
+    "tr": "Quin mot vòl dire: «La santat e lo bonur d'un animal.»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “nutrient” mean?",
+    "tr": "Qué significa «nutriment»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Giving a vaccine to protect against a disease is called _____.",
+    "tr": "Emplena lo void: Donar un vaccin per protegir contra una malautiá s'apèla la _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “magma” mean?",
+    "tr": "Qué significa «magma»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Binary uses only the digits 0 and _____.",
+    "tr": "Emplena lo void: Lo binari utiliza sonque las chifras 0 e _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The part of a plant that grows into a new plant.”",
+    "tr": "Quin mot vòl dire: «La partida d'una planta que ven una planta novèla.»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The first meal of the day is called _____.",
+    "tr": "Emplena lo void: Lo primièr repais de la jornada s'apèla lo _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “privacy”.",
+    "tr": "Aquò es lo sens del mot «vida privada».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “Liquid turning into gas.”",
+    "tr": "Quin mot vòl dire: «Un liquid que se càmbia en gas.»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A statement of what to do.”",
+    "tr": "Quin mot vòl dire: «Una frasa que ditz çò que cal far.»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “clinical trial” mean?",
+    "tr": "Qué significa «ensag clinic»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A paper that proves a payment.”",
+    "tr": "Quin mot vòl dire: «Un papièr que pròva un pagament.»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “To gently lengthen a muscle.”",
+    "tr": "Quin mot vòl dire: «Alongar doçament un muscle.»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “A person who buys goods or services.”",
+    "tr": "Quin mot vòl dire: «Una persona que crompa de bens o de servicis.»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “atom”.",
+    "tr": "Aquò es lo sens del mot «atòm».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: Living things need _____ to survive.",
+    "tr": "Emplena lo void: Los èssers vivents an besonh d'_____ per subreviure.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: A plan for what will be taught in one lesson is a lesson _____.",
+    "tr": "Emplena lo void: Una preparacion de çò que s'ensenharà dins una leiçon es un _____ de leiçon.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The amount of a medicine to be taken at one time is a _____.",
+    "tr": "Emplena lo void: La quantitat d'un medicament de prene en un còp es una _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fill the gap: The branch of government that interprets laws is the _____.",
+    "tr": "Emplena lo void: La branca del govèrn qu'interprèta las leis es lo _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “flexible” mean?",
+    "tr": "Qué significa «flexible»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “password”.",
+    "tr": "Aquò es lo sens del mot «senhal».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “constitution”.",
+    "tr": "Aquò es lo sens del mot «constitucion».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “custom”.",
+    "tr": "Aquò es lo sens del mot «costuma».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “ocean”.",
+    "tr": "Aquò es lo sens del mot «ocean».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “switch”.",
+    "tr": "Aquò es lo sens del mot «interruptor».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “seed”.",
+    "tr": "Aquò es lo sens del mot «grana».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What does “packet” mean?",
+    "tr": "Qué significa «paquet»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which word means: “The usual weather over many years.”",
+    "tr": "Quin mot vòl dire: «Lo temps abitual sus fòrça annadas.»?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “emergency”.",
+    "tr": "Aquò es lo sens del mot «urgéncia».",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "That is the meaning of “beat”.",
+    "tr": "Aquò es lo sens del mot «pulsacion».",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-confirmed": [
+   {
+    "en": "A bug is a mistake.",
+    "tr": "Un bug es una error.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Division is not commutative: 12 ÷ 3 = 4 but 3 ÷ 12 = 1/4.",
+    "tr": "La division es pas commutativa: 12 ÷ 3 = 4 mas 3 ÷ 12 = 1/4.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Arts and music",
+    "tr": "Arts e musica",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Services, sport and safety",
+    "tr": "Servicis, espòrt e seguretat",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "It has factors other than 1 and 21.",
+    "tr": "A d'autres factors que 1 e 21.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "For xⁿ, the derivative is n·xⁿ⁻¹.",
+    "tr": "Per xⁿ, la derivada es n·xⁿ⁻¹.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is the second share?",
+    "tr": "Quina es la segonda part?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The Pacific Ocean",
+    "tr": "L'ocean Pacific",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Product",
+    "tr": "Produch",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "1 metre = 100 centimetres and 1 kilometre = 1000 metres.",
+    "tr": "1 mètre = 100 centimètres e 1 quilomètre = 1000 mètres.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "interview",
+    "tr": "entrevista",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Sociology is the study of human society.",
+    "tr": "La sociologia es l'estudi de la societat umana.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "f(x) = 7301x + 7302 and g(x) = x².",
+    "tr": "f(x) = 7301x + 7302 e g(x) = x².",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Explain fairness.",
+    "tr": "Explica l'equitat.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A percentage is a number expressed as a fraction of 100.",
+    "tr": "Un percentatge es un nombre exprimit coma una fraccion de 100.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "offer",
+    "tr": "ofèrta",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Energy = power × time.",
+    "tr": "Energia = poténcia × temps.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "What is its moral?",
+    "tr": "Quina es sa morala?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "blue",
+    "tr": "blau",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a story",
+    "tr": "una istòria",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "employee",
+    "tr": "emplegat",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "fossil energy",
+    "tr": "energia fossila",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A gas in the air that plants use.",
+    "tr": "Un gas dins l'aire que las plantas utilizan.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Fire",
+    "tr": "Fuòc",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "life",
+    "tr": "la vida",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "The radius is half the diameter.",
+    "tr": "Lo rai es la mitat del diamètre.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Output comes out.",
+    "tr": "La sortida sortís.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "inventory",
+    "tr": "inventari",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a chair",
+    "tr": "una cadira",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Describe properties of materials.",
+    "tr": "Descriu las proprietats dels materials.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite": [
+   {
+    "en": "The mode is the most common value.",
+    "tr": "La mòda es la valor mai frequenta.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "How much can be saved?",
+    "tr": "Quant se pòt estalviar?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Which direction is opposite to north?",
+    "tr": "Quina direccion es opausada al nòrd?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "a holiday",
+    "tr": "de vacanças",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Can you live without it?",
+    "tr": "Pòdes viure sens aquò?",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Some people think one cold day disproves climate change.",
+    "tr": "Qualques personas pensan qu'un jorn fred desmentís lo cambiament climatic.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A set of things done in the same order every day is called a routine.",
+    "tr": "Un ensemble de causas fachas dins lo meteis òrdre cada jorn s'apèla una rotina.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Listen carefully and show you understand.",
+    "tr": "Escota amb atencion e mòstra que comprenes.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "hemisphere",
+    "tr": "emisfèri",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "On the number line −3 is further left, so it is smaller.",
+    "tr": "Sus la drecha numerica −3 es mai a esquèrra, doncas es mai pichon.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "When conditions do not change with time.",
+    "tr": "Quand las condicions càmbian pas amb lo temps.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "First aid is the first help given to someone who is hurt or ill until professional help arrives.",
+    "tr": "Los primièrs secors son la primièra ajuda donada a qualqu'un qu'es nafrat o malaut fins que l'ajuda professionala arribe.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "They are usually different; Bayes' theorem connects them.",
+    "tr": "De costuma son diferentas; lo teorèma de Bayes las religa.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Blood carries oxygen.",
+    "tr": "Lo sang pòrta l'oxigèn.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Allergies are not infections.",
+    "tr": "Las allergias son pas d'infeccions.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Stories are not enough.",
+    "tr": "Las istòrias bastan pas.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Mode: most common.",
+    "tr": "Mòda: lo mai frequent.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "goggles",
+    "tr": "lunetas de proteccion",
+    "check": "n-best back-translation (short draft)",
+    "pattern": null
+   },
+   {
+    "en": "Interest is paid for saving and charged for borrowing.",
+    "tr": "L'interès se paga a qui estalvia e se fa pagar a qui manlèva.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "fabric",
+    "tr": "teissut",
+    "check": "in-context round trip: Fibres are spun into yarn, and yarn is woven or knitted into fabric; fibre type and weave decide strength and stretch.",
+    "pattern": null
+   },
+   {
+    "en": "The sign + is called plus, and = means equals.",
+    "tr": "Lo signe + s'apèla mai, e = vòl dire egal.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "0/0 means try another method, such as factorising.",
+    "tr": "0/0 vòl dire: ensaja un autre metòde, coma la factorizacion.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "an atom with a nucleus and electrons",
+    "tr": "un atòm amb un nuclèu e d'electrons",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "In one-point perspective, lines going into the distance meet at a single vanishing point on the horizon line.",
+    "tr": "Dins la perspectiva a un punt de fuga, las linhas que s'aluènhan se rejonhon en un sol punt de fuga sus la linha d'orizont.",
+    "check": "LaBSE sentence 0.849 >= calibrated threshold 0.840",
+    "pattern": null
+   },
+   {
+    "en": "A prime number has exactly two factors: 1 and itself.",
+    "tr": "Un nombre primièr a exactament dos factors: 1 e el meteis.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "One is picked at random.",
+    "tr": "Se'n tira una a l'azard.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Laws must be followed; they are not just suggestions.",
+    "tr": "Las leis devon èsser respectadas; son pas de simplas suggestions.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Force is measured in _____.",
+    "tr": "La fòrça se mesura en _____.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "Switch off any that are not needed.",
+    "tr": "Atuda las que son pas necessàrias.",
+    "check": null,
+    "pattern": null
+   },
+   {
+    "en": "A browser shows web pages.",
+    "tr": "Un navigador mòstra las paginas web.",
+    "check": null,
+    "pattern": null
+   }
+  ],
+  "reviewed-rewrite-gated": [
+   {
+    "en": "choose 2 of 6 balls",
+    "tr": "causir 2 bòlas demest 6",
+    "check": "deterministic checks pass; round trip logged (chrF 0.549, bi 0.0089); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Store",
+    "tr": "Gardar",
+    "check": "deterministic checks pass; round trip logged (chrF 0.037, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count both groups: the bigger number has more.",
+    "tr": "Compta los dos grops: lo nombre mai grand n'a mai.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.499, bi 0.0014); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "After using the toilet.",
+    "tr": "Aprèp èsser anat als comuns.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.415, bi 0.0022); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Watch an ice cube melt on a plate.",
+    "tr": "Agacha un glaçon fondre sus una sieta.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.362, bi 0.0003); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Clap the rhythm of your name: Vi-di is clap-clap.",
+    "tr": "Pica de las mans lo ritme de ton nom: Vi-di fa pica-pica.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.532, bi 0.0004); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Ice can damage the skin further.",
+    "tr": "Lo glaç pòt damatjar encara mai la pèl.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.597, bi 0.0019); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Move every day and play together.",
+    "tr": "Bolega cada jorn e jòga amb los autres.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.594, bi 0.0299); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Long hand at 6 means 30 minutes.",
+    "tr": "L'agulha longa sul 6 vòl dire 30 minutas.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.481, bi 0.1445); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Where do lines meet in one-point perspective?",
+    "tr": "Ont se rejonhon las linhas dins la perspectiva a un punt de fuga?",
+    "check": "deterministic checks pass; round trip logged (chrF 0.487, bi 0.0014); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "exhaust",
+    "tr": "escapament",
+    "check": "deterministic checks pass; round trip logged (chrF 0.097, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Treat a minor burn.",
+    "tr": "Sonha una cremadura leugièra.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.363, bi 0.394); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "pitch",
+    "tr": "nautor",
+    "check": "deterministic checks pass; round trip logged (chrF 0.097, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A magnet attracts iron.",
+    "tr": "Un aimant atira lo fèrre.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.504, bi 0.0003); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Wrong size of spanner",
+    "tr": "Clau de la marrida talha",
+    "check": "deterministic checks pass; round trip logged (chrF 0.066, bi 0.0014); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Switch off",
+    "tr": "Atudar",
+    "check": "deterministic checks pass; round trip logged (chrF 0.065, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Seedling",
+    "tr": "Plantula",
+    "check": "deterministic checks pass; round trip logged (chrF 0.159, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Look at the bottom numbers.",
+    "tr": "Agacha los nombres d'enbàs.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.344, bi 0.021); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "A tag that says what something is.",
+    "tr": "Un bocin de papièr que ditz çò qu'es una causa.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.489, bi 0.0649); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Highest common factor and lowest common multiple",
+    "tr": "Plus grand comun divisor e plus pichon comun multiple",
+    "check": "deterministic checks pass; round trip logged (chrF 0.538, bi 0.0674); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "attendance",
+    "tr": "preséncia",
+    "check": "deterministic checks pass; round trip logged (chrF 0.153, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "stitch",
+    "tr": "punt",
+    "check": "deterministic checks pass; round trip logged (chrF 0.101, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "ember",
+    "tr": "brasa",
+    "check": "deterministic checks pass; round trip logged (chrF 0.107, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "orange",
+    "tr": "irange",
+    "check": "deterministic checks pass; round trip logged (chrF 0.051, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Times tables",
+    "tr": "Taulas de multiplicacion",
+    "check": "deterministic checks pass; round trip logged (chrF 0.433, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "herb",
+    "tr": "èrba",
+    "check": "deterministic checks pass; round trip logged (chrF 0.0, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Count the toes out loud, one number for each toe.",
+    "tr": "Compta los artelhs a votz nauta, un nombre per cada artelh.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.593, bi 0.0011); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Style",
+    "tr": "Cofar",
+    "check": "deterministic checks pass; round trip logged (chrF 0.074, bi None); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Factorising and cancelling often removes a 0/0 problem.",
+    "tr": "Factorizar e simplificar lèva sovent un problèma de 0/0.",
+    "check": "deterministic checks pass; round trip logged (chrF 0.513, bi 0.0003); audit-gated",
+    "pattern": null
+   },
+   {
+    "en": "Bookkeeping basics",
+    "tr": "Las basas de la tenguda dels comptes",
+    "check": "deterministic checks pass; round trip logged (chrF 0.342, bi None); audit-gated",
+    "pattern": null
+   }
+  ]
+ },
+ "author": "KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)"
+}

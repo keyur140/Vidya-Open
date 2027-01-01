@@ -600,3 +600,29 @@ A small program checks what each official word list allows before any of it is u
 Esperanto is the sixth new language. Every lesson, quiz question and screen is in Esperanto and passed every check. The first check
 of the lessons failed on three wrong words, which were fixed and checked again. The checkers' small remarks were used too: 31 texts
 were improved and checked once more. No fluent speaker has read the Esperanto yet, and learners get it with the next release.
+
+## 1 Jan 2027: Occitan, the seventh of the new app languages (D85)
+- **Occitan, built like the six new languages before it and the 16 languages** (branch `more-languages`; it enters the app with
+  the next release): 161 of 161 lessons, 6,379 of 6,379 texts, 3,380 of 3,380 quiz items and 1,606 of 1,606 interface strings, all
+  past every check and the release gate. New files: `packs/*-oci.json`, `app/data/ui/oci.json`, `vidya/mt_review/oci.json` and
+  `oci-ui.json`, `vidya/mt_terms/oci.json`, `vidya/mt_drafts/oci.json`, `vidya/engine/patterns/oci.json`, `review/native/oci.json`
+  (28 words for a fluent speaker), `review/oci_terms.md`, the review decisions and audit files.
+- **Checks of every word card and quiz item ran before the first blind audit:** 15 fill-the-gap facts reworded and 40 texts
+  changed in the whole-quiz check.
+- **Blind audits 834 to 840:** 7 run, 4,526 items graded. 834 (lessons) failed on a definition of privacy that could be read as
+  its opposite; 835 (all interface strings) failed on one Spanish spelling ("humanas"). Both were fixed with a sweep for the same
+  slips (46 lesson texts, 13 interface strings). 836 (lessons again) and 837 (all interface strings again) passed. 4 lesson
+  texts, 4 maths patterns and 11 interface strings were then improved from the graders' minor findings and from a last sweep, and
+  graded again in 838, 839 and 840, which passed. `BENCHMARKS.md` lists them apart (ISSUES rows 77 to 79; row 68 updated).
+- One fault in the way of working is recorded (ISSUES row 79): my word sweeps read the review files, so three sentence patterns
+  kept words that the lessons no longer use. From now on the sweeps read the built texts.
+- `scripts/benchmarks_table.py` lists Occitan with the new languages.
+- `runs/ui_translate/summary.json` now holds Hausa (as on main), Swedish, Afrikaans, Danish, Standard Malay, Catalan, Esperanto
+  and Occitan.
+- No engine file changed. No text was drafted with the Claude API. No official word list was read.
+
+### In plain words
+Occitan is the seventh new language. Every lesson, quiz question and screen is in Occitan and passed every check. The first two
+blind checks failed, each on one thing (a definition that could be read the wrong way, and one word with a Spanish spelling); both
+were fixed and everything was checked again. The checkers' small remarks were used too: 19 texts were improved and checked once
+more. No fluent speaker has read the Occitan yet, and learners get it with the next release.

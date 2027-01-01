@@ -4418,3 +4418,118 @@ counting, the maths word "term", and the word for cloth); all three were fixed a
 the screens passed the first time. This time the small remarks of the checkers were also used: 31 texts were improved and checked
 again. Two mistakes in my own way of working were found and are written down, so the next languages avoid them. No fluent speaker
 has read the Esperanto yet. It comes to learners with the next release. Occitan is next.
+
+## D85 (2027-01-01, 09:40 London): Occitan, the seventh of the new app languages
+
+**Order.** Occitan is seventh in the build order of D77 (Study 5: 192 of 200 sentences accepted, coverage 0.96, mean chrF++ 60.02 for
+the accepted sentences). The author accepted this order on 31 Dec 2026 (D84). German is next.
+
+**The method is the one of D77 to D84** (and of the 16 languages, D61 to D63): NLLB-200 (600M, int8), the number, sign, script and
+round-trip checks, an AI reviewer (Claude, in this cloud session) reading every sentence and every interface string, the release gate
+for rewrites that fail the round trip (D61), blind audits by separate AI graders with fresh seeds. No engine file is changed. No
+Occitan text was drafted with the Claude API of D81, and no run of that workflow was made for Occitan. No official word list was
+read: the resources of the Congrès permanent de la lenga occitana have no clear licence on their page (D83), so they wait.
+
+**Occitan conventions:** standard Occitan on a Lengadocian base in the classical spelling (fach, drech, uèch, nuèch, amb, aqueste,
+quicòm, sonque), which is the form of the FLORES-200 texts of Study 5; "tu", tu imperatives for instructions (Calcula, Escriu,
+Causís), negative commands as subjunctive + pas, infinitives on buttons, quotation marks « », the decimal point kept (0.25) and no
+thousands separator (12000), because the app checks digits exactly, "20 %", centuries as "sègle XVIII (18)", BCE / CE as aC / dC,
+the logic words E / O / NON and «se p alara q» with verai / fals (V, F), PGCD / PPCM for HCF / LCM, plurals in -es after -s, -ç,
+-ch, -tz and -sc (faches, prèses, tèstes, corses). The names of England's school system stay in English (Key Stage, Year). The
+words a fluent speaker should confirm first are in `review/native/oci.json` (28 entries); the house word list is
+`review/oci_terms.md`.
+
+**Review.** Lessons (`vidya/mt_review/oci.json`): 4,975 entries, 4,966 for the texts that the machine translates or that a reviewer
+wrote, and 9 that hold for one course only (`word@course`): `concrete@teaching` = concret, `feed@engineering` = alimentacion,
+`positive@science` = positiva, `negative@science` = negativa, `neutral@science` = neutra, `one@computing` = un,
+`processor@business` = tractament, `two@health` = doas, `plan@business` = planificar. 4,312 are rewritten and 663 confirmed. The
+other texts of the build are quiz frames and sentences built by code. Interface (`vidya/mt_review/oci-ui.json`): 1,606 strings,
+1,256 rewritten and 350 confirmed; 33 of them are the same in Occitan and English (names, key names, "Key Stage {0}", "Year {0}",
+and words such as Animals, Arts, Catalan, Questions, Version, Error). The 77 maths patterns were written for Occitan. The list of
+words written the same in both languages (`vidya/mt_terms/oci.json`, same_spelling) has 134 entries, because Occitan and English
+share many Latin words (plan, total, circuit, virus, solid, triangle). The quiz frame for "What does “X” mean?" is «Qué significa
+«X»?»; my first wording with "vòl dire" failed the round-trip check of the frames and was not used. The certificate line reads
+"Aquò certifica que <name> a capitat lo tèst de nivèl <level> en <subject> amb un resultat de <score>% lo <date>."
+
+**The checks of D77 ran before the first audit**, on the built packs: 15 facts reworded so that the fill-the-gap answer stands
+unchanged in the sentence, and 40 texts in the whole-quiz check (definitions that repeated their own card word, "Una sortida." for
+an exit defined as a way out, "dos" for two chambers where the noun is feminine, a word card for a manager's "plan" whose
+definition describes an action, "responsa" beside "respòsta", and three forms of neighbouring languages found by a sweep: cuèit,
+dispositiu, dossièr for a file). A scan of both review files for letters of other alphabets found only maths symbols. After the
+fixes the whole-quiz check showed 0 lessons in English, 221 of 221 fill-the-gap items, 0 dropped items, 23 blanks that follow an
+elided article (l', d'), and 24 definitions that share a word stem with their card word as the English does. Report:
+`review/oci_quizcheck.py`.
+
+**Blind audits** (7 in all, 4,526 items graded, in `runs/translate/audit/` and `runs/ui_translate/audit/`; prompts in
+`review/audit_work/audit-oci*/`; graders in private folders):
+- 834, lessons, 588 texts (all 464 audit-gated texts, 4 course variants, and 30 from each other route), 4 graders: **FAILED**, 1
+  serious, 16 minor. The definition of privacy, "Being free from being watched or disturbed.", was "Èsser liure d'èsser observat o
+  desrengat.", which reads as being free TO be watched. I had written it. It is now "Poder demorar sens èsser observat ni
+  desrengat."
+- 835, interface, 1,602 strings (all but the 4 file and key names; the 123 held strings included), 4 graders: **FAILED**, 1
+  serious, 13 minor. "Humanities (except languages)" was "Sciéncias humanas (levat las lengas)", with the Spanish and Catalan
+  spelling "humanas"; Occitan writes "umanas". The grader called it a borderline case and graded it serious; the grade stands. The
+  string was one I had confirmed from the machine draft without seeing the letter h.
+- Fixes after 834 and 835: 46 lesson texts and 13 interface strings. They are the two serious findings, the minor findings, and a
+  sweep of every text for the same slips: the plural "fachs" (11 texts, now "faches"), "ralentir" (a Gallicism, 5 texts, now
+  "alentir"), "refregir" for to chill (can read as "to fry again", now "refrejar"), "pas nul" (now "non nul"), "totjorn" for still
+  (now "encara"), "Rai X" (now "rai X"), "flosa" for a blurry photo (now "trebola"), a gender agreement (Regulara, necessàrias).
+- 836, lessons after the fixes, 583 texts (459 gated, 4 variants, 30 from each other route), 4 graders: passed, 0 serious, 6 minor.
+  The release gate opened for the gated texts and the variants.
+- 837, interface after the fixes, 1,602 strings (the 123 held strings included), 4 graders: passed, 0 serious, 8 minor. The held
+  strings are released.
+- 838, mini, 118 items (66 texts and 1 course variant fixed before 836 that its sample did not hold, 4 texts and 3 code-built
+  sentences changed from the minor findings of 836, 29 quiz frames, 5 fill-the-gap items as the learner sees them, and 10
+  unchanged texts graded ok in 836), 1 grader: passed, 0 serious, 1 minor.
+- 839, interface mini, 21 strings (11 changed from the minor findings of 837, 10 unchanged), 1 grader: passed, 0 serious, 0 minor.
+- 840, mini, 12 items (2 code-built answer lines, see below, and 10 unchanged texts), 1 grader: passed, 0 serious, 1 minor (on an
+  unchanged text).
+No grade was changed or argued with after it was given.
+
+**Changes from minor findings** (as in D84: after the passing audits, the minor findings that named a wrong or unclear word were
+fixed and graded again in 838 and 839). Lessons: "Demanda … de te parlar d'un remèdi" (was "ask for a remedy"), "nivèl de novèla
+comanda" for a reorder level (was "recomanda", which reads as recommendation), "segon un rapòrt donat", "En quin estat se càmbia?",
+and three maths patterns: "espandida" for the range (the pattern still said "estenduda" while the lessons said "espandida") and
+"costats mai corts" / "costat" for the sides of a right-angled triangle (was "catets", a learned word close to Catalan).
+Interface: "Arts e umanitats" and "Umanitats (levat las lengas)" (graders of 835 and 837 both read "sciéncias umanas" as the wider
+human sciences), "mestritge" for mastery (was "mestresa", which first reads as mistress), the sort choices "Las mai aisidas de
+legir en primièr" and "Çò melhor per ieu ara", "Ne dobrir una" (one lesson), "del cors de lenga", "t'o legirai", and "Basas de
+l'imatjariá" (the word "medicala" was not in the English). The other minor findings are in `review/oci_minor_queue_834.json` (2),
+`_838.json` (1), `_840.json` (1) and `review/oci_ui_minor_queue_835.json` (1), for a fluent speaker; the queues of 836 and 837
+are empty. Among them: the gender of "Egipte" (l'Egipte antica or antic) and "jaça" for a layer of a forest.
+
+**Slips of mine in this language, and what they showed (ISSUES rows 77 to 79).**
+- The two serious findings above (rows 77 and 78).
+- My sweeps before the first audit did not look for the plural in -chs or for Gallicisms; audit 834 found them as minor findings
+  and the sweep came after it. From the next language on, a sweep for the house plural and for forms of the neighbouring big
+  languages runs before the first audit.
+- Three maths patterns kept words that the review had replaced in the lessons ("estenduda", "catets", and "Responsa:" in the line
+  "Answer 35."), because my sweeps read the review files, and sentences built by code come from the pattern file (the fault of
+  ISSUES row 76 in another form). Audit 836 found the first two. I found the third myself in a last sweep of the built texts,
+  after mini audit 838 had passed; it was changed to "Respòsta:" and graded in mini audit 840. From the next language on, every
+  sweep reads the built texts (the ledger and the interface file), not the review files (row 79).
+- The 8 graders of audits 834 and 835 were stopped at 05:30 UTC by a usage limit of this cloud session, before 6 of them had
+  written their grades (2 grade files were complete). After the limit ended at 09:00 UTC the same 6 graders were continued with
+  their own instructions and files; none was given a result or a hint. All 8 grade files are complete (every id once).
+- Each interface build writes `runs/ui_translate/summary.json` with only the language built; I merged the other seven languages
+  back after each build.
+
+**The final build** (pass 10, `runs/logs/translate_oci_pass10.log`): 161 of 161 lessons offered, none in English; 6,379 of 6,379
+texts ready (reviewed rewrites 3,848, frames 1,055, first pass 623, gated rewrites released by audits 836 to 840 457, code-built
+360, n-best 32, wide beam 4); 4,097 of 4,097 lesson sentences; 3,380 of 3,380 quiz items, 221 of 221 fill-the-gap items. Interface
+(`app/data/ui/oci.json`, build 8): 1,606 of 1,606 strings in Occitan, none left in English.
+
+**Records and what is not done.** Occitan is AI-checked only (🟡); no fluent speaker has read it. It is built on the branch
+`more-languages` and enters the app with the next release. `BENCHMARKS.md` lists the 7 Occitan audits and counts them apart (176
+translation audits in all, 71 failed, 104,954 items). `runs/ui_translate/summary.json` holds Hausa (as on main), Swedish, Afrikaans,
+Danish, Standard Malay, Catalan, Esperanto and Occitan. The English interface strings now number 1,638 with the name "Occitan (post
+1500)"; the interface files built before lack it (ISSUES row 68). Main has not moved since the merge of D83.
+
+#### In plain words (D85)
+Occitan is the seventh new language, and it is finished: every lesson, quiz question and screen is in Occitan and passed every
+check. The first blind checks failed twice, each on one thing: a definition of privacy that I had worded so that it could be read
+as its opposite, and one word on a screen with a Spanish spelling. Both were fixed, every text was searched for the same kind of
+slip, and new blind checks of all of it passed. The checkers' small remarks were used too: 19 texts were improved and checked
+again. Three built maths sentences had kept old words because my searches looked in the wrong file; that is written down and the
+way of searching is changed. No fluent speaker has read the Occitan yet. It comes to learners with the next release. German is
+next.
